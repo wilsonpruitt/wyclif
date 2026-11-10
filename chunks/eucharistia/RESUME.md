@@ -119,7 +119,7 @@ row), then stage 10 (site build + CLI deploy, each a hard stop).
 **✅ Stage 9 DONE 2026-11-09**; Wilson approved the headnote sentence (prol-a "The move", Ockham *De sacr. alt.*
 c. 28 at 67.1 / 69.10–18). 92 rows (2 errors, 38 weak, 52 style), all applied; lint 0; *serenitatem* kept; 2
 GLOSSARY rows; side-note 175.6 *for* (plate); PLAN cost row (volume ≈17.2M, ~49K/page); CONVENTIONS row.
-Cost ≈1.06M. **Next: stage 10** (generalized `site/build.py` already renders every work? check; add to `READ_NOW`;
+Cost ≈1.06M. **✅ Stage 10 DONE 2026-11-09: pushed (310e718c) and LIVE** (deploy wyclif-5itgbep52; all new URLs 200). Open: visible `[verify]`s (prol-a, pen01), PDFs, About page. (Old note follows.) **Next: stage 10** (generalized `site/build.py` already renders every work? check; add to `READ_NOW`;
 build; push + CLI deploy, each a hard stop). Stage-10 items: shared GLOSSARY keys (hover row), `(LEDGER …)` scrub,
 headnote `[verify]`s.
 
