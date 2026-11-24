@@ -149,6 +149,8 @@ set `status: translated`; lint; report.
    Wave 2: *traditor* traitor (not *proditor*) · *iuste moraliter / naturaliter* justly, morally / naturally
    (never merged) · *possidere / possessio* possess / possession · *pena dampni / sensus* the penalty of loss / of
    sense · *mundani* worldly men · *pedum posicio* the placing of feet (seisin).
+   Wave 3: *acomodare* loan, lend for use (not *prestare*) · *tyrannus* tyrant · *donatorius* donee ·
+   *simulacrum* idol · *prescius* foreknowing (not *prescitus*) · *vendicacio* claim · *conquestus* conquest.
    Expected and without rows yet (render sensibly, untagged, propose): *possidere / possessio*, *proprietas*
    (ownership), *usus / usufructus*, *communicacio bonorum*, *tyrannus*, *servitus*, *excommunicacio*,
    *dotacio*. The argument turns on **who holds what *iuste simpliciter* and who *civiliter* or

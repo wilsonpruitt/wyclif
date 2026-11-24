@@ -5,6 +5,9 @@ Adapted from `chunks/ecclesia/CLOSEOUT-PROMPTS.md` §§B–C so these checks run
 
 ## B. Connective check — wave {W}
 
+⚑ From wave 4 on this check runs on **Sonnet** (Wilson, 2026-11-24): waves 1–3 on Opus found 0 changes in 107
+occurrences. The ledger check (C) stays on Opus.
+
 Build: `.venv/bin/python chunks/civ-dom-1/_connectives/extract.py {W} <chunk ids>` → `body-{W}.md`.
 Apply: `.venv/bin/python chunks/civ-dom-1/_connectives/apply.py {W}` (exact `was` → `now`, once-only).
 
