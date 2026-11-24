@@ -146,6 +146,9 @@ set `status: translated`; lint; report.
    the pair is kept apart: *mundo dat, ecclesie donat*) · *prestare / prestarius* lend / borrower (in the
    giving argument; of an abstract object, grant / provide by sense) · *gratus* pleasing (to God), the pair of
    *ingratus* · *tyrannisare* tyrannize · *dotarius* the endowed holder · *pollitici* politic men.
+   Wave 2: *traditor* traitor (not *proditor*) · *iuste moraliter / naturaliter* justly, morally / naturally
+   (never merged) · *possidere / possessio* possess / possession · *pena dampni / sensus* the penalty of loss / of
+   sense · *mundani* worldly men · *pedum posicio* the placing of feet (seisin).
    Expected and without rows yet (render sensibly, untagged, propose): *possidere / possessio*, *proprietas*
    (ownership), *usus / usufructus*, *communicacio bonorum*, *tyrannus*, *servitus*, *excommunicacio*,
    *dotacio*. The argument turns on **who holds what *iuste simpliciter* and who *civiliter* or
