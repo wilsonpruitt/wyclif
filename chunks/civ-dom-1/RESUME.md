@@ -51,3 +51,8 @@ stopping at the first-chunk review). Margin: not answered; dropped by the recomm
 - **Text runs to p. 460, not 456** (page_numbers.json is one leaf off from the n-index): pp. ~451–460 are the medieval
   *registrum* (summary of chapters, with folio sigla), ending *Explicit registrum suum proprium super primo libro de
   civili dominio, qui est tercius in ordine.* Leaves n500+ are the Society's Second Report. plate_offsets last_page = 460.
+- **First batch translated 2026-11-24** (Opus agent): `prol` (headnote, 2 notes) + `01-a` (921 words, 18 notes),
+  lint 0, ledger Lprol-1…4, L01a-1…6 appended. **For the review:** glossary proposals *iustus/iniustus* righteous
+  /unrighteous, *iuste* justly, **⚠ *iusticia* "justice" vs "righteousness" (register: Wilson's call?)**, *occupare*
+  occupy, *quoad* with respect to, *ratificacio*, *bonum fortune*, *opus extrinsecum*, *habituatus*; Latin doubts
+  p. 2 (restated minor), p. 3 top (verbless *Cum ergo … patet*: the print, plate p. 3 read), 4.27 *exigitur obligat*.

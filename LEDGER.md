@@ -2280,3 +2280,18 @@ identification, carried over) · `to-verify` (from memory or secondhand; not yet
 | K02f-11 | eucharistia-02-f / n13 | D. 50 c. 28 *Domino sancto*, under Isidore's name | verified | 2026-11-09. Loserth foot 51.12: *Decr. Prima Pars, dist. L, cap. XXVIII*. I read Friedberg D. 50 c. 28, *Item Ysidorus ad Massanum Episcopum. Domino sancto meritisque beato fratri Massano*. Its § 3 reads *ut quotiescumque in gestis conciliorum discors sentencia inuenitur, illius concilii magis teneatur sentencia, cuius antiquior et potior extat auctoritas*, verbatim with Wyclif. (see `chunks/eucharistia/_verify/RESULTS-31.md`) |
 | K02g-1 | eucharistia-02-g / n4 | Wyclif's *De anichilacione*, where the argument for prime matter is deduced | verified | 2026-11-09. *De anichilacione* is edited. It is the *fragmentum de annihilatione* in Dziewicki's *De ente librorum duorum* (Wyclif Society 1909, latinworks11; see the csv): *De ente* II tr. 6 (*De potentia productiva Dei ad extra*), cc. 12–14. At c. 12, p. 289.12–15, the text reads *Et istud argumentum induxit philosophos ad racione convincendum materiam primam, quia antecedenter non esset dare subiectum generacionis et corrupcionis*. That is the argument Wyclif says is deduced there. (see `chunks/eucharistia/_verify/RESULTS-31.md`) |
 | K02g-2 | eucharistia-02-g / n5 | Lechler I 614; Matthew, *EHR* April 1890, on the change in Wyclif's definition | editor | Loserth foot 52.18: *Cf. Lechler, Johann von Wyclif, I, 614. Cf. Matthew, The date of Wyclif's attack on transubstantiation. The English Historical Review, April 1890*. 02-g n5 matches. His Introduction cites Lechler I, 625 and the same EHR article. (see `chunks/eucharistia/_verify/RESULTS-31.md`) |
+
+### *De civili dominio* I (prefix L) — first batch, 2026-11-24
+
+| id | chunk / note | claim | status | how / next step |
+|---|---|---|---|---|
+| Lprol-1 | prol / headnote | Book I dated Oxford c. 1375–76, after *De dominio divino* | to-verify | modern dating; Poole defers to vol. 2 |
+| Lprol-2 | prol / headnote | Gregory XI's bulls (May 1377) condemned articles drawn chiefly from this book | to-verify | check |
+| Lprol-3 | prol / headnote | cod. 1341: early 15th-century Bohemian hand, corrected before 1410 | to-verify | Poole, Preface pp. vii–x (OCR read 2026-11-24 by the coordinator: matches) |
+| Lprol-4 | prol / headnote | the lordship-in-grace doctrine takes up FitzRalph's *De pauperie Salvatoris* | to-verify | check |
+| L01a-1 | 01-a n. 3 | *tractatu primo, cap. iii* = *De mandatis divinis*, ch. 3 | editor | Poole 2.8 |
+| L01a-2 | 01-a n. 5 | Aristotle, *De anima* II.4, *vivere viventibus est esse* | editor | Poole 2.27 |
+| L01a-3 | 01-a n. 8 | *Eth. Nic.* V.1, justice outshines the evening star | to-verify | no editor note |
+| L01a-4 | 01-a n. 10 | Augustine, *In Ioh. tract.* 1 §13, *peccatum nihil est…* | to-verify | check the § number |
+| L01a-5 | 01-a n. 16 | *Eth. Nic.* V, justice is all virtue (Poole "v. 3") | editor | Poole 4.18 |
+| L01a-6 | 01-a n. 16 | Chrysostom, *Hom. in Matth.* 16 §4 | editor | Poole 4.18 (Montfaucon vol. vii, 209 A) |
