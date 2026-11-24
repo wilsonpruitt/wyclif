@@ -24,7 +24,7 @@ status: translated
 innocencie*, which it cites as the first and second treatises (*tractatu primo*, 2.8, with Poole's note; *tractatu secundo*, pp. 41, 62). Poole defers the
 question of date to his second volume. Modern accounts place Book I at Oxford c. 1375–76, after *De
 dominio divino* and before the five bulls of Gregory XI (May 1377), which condemned articles drawn
-chiefly from it `[verify]`. It takes up, and turns, the lordship founded in grace of Richard FitzRalph's *De pauperie Salvatoris* `[verify]`.
+chiefly from it. It takes up, and turns, the lordship founded in grace of Richard FitzRalph's *De pauperie Salvatoris*.
 
 **The text.** Poole's edition (Wyclif Society, 1885) prints the book from a single manuscript,
 Vienna, Hofbibliothek cod. 1341 (Books I–II; Book III is in cod. 1340), in an early fifteenth-century

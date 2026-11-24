@@ -1,7 +1,7 @@
 # Translation waves, De civ. dom. I (stage 7). Run in order; tick when translated + checked.
 
 - [x] 0: prol 01-a (first-chunk batch, reviewed)
-- [ ] 1: 01-b 02-a 02-b 02-c
+- [x] 1: 01-b 02-a 02-b 02-c
 - [ ] 2: 03-a 03-b 04-a 04-b
 - [ ] 3: 05-a 05-b 06-a 06-b
 - [ ] 4: 07-a 07-b 08-a 08-b

@@ -57,6 +57,9 @@ ledger. The OCR of it is rough: read it for sense, and read the plate foot where
 ⚠ Pages marked `[tesseract …]` were re-read from the image (the scan's OCR had lost them), rougher still; a page
 whose block looks cut short (it opens mid-note) has lost lines: read that plate foot before you call the variant
 list complete.
+⛔ **The readings block is lost from the OCR on most pages** (found in wave 1, 2026-11-24): the "apparatus" text
+usually keeps only the commentary. Read Poole's readings from the plate strip for every page,
+`text/civ-dom-1/readings_strips/pNNN.jpg`. Your brief's last section says how.
 ⚠ **Poole misnumbers his lines on pp. 319, 332 and 420** (off by one, one and five): the Latin's line
 numbers follow his print, so his apparatus still matches.
 
@@ -139,6 +142,10 @@ set `status: translated`; lint; report.
    / in re* right to / in a thing · *ratificacio* ratification (not *confirmacio*) · *bona fortune / nature /
    gracie* goods of fortune / of nature / of grace · *opus extrinsecum* outward work · *intelligere per* mean by ·
    *movere* (an argument) urge, raise · *bonum de genere* good in its kind (*bona de genere* merged into it).
+   Wave 1 (2026-11-24): *dare / dacio* give / giving · *donare / donacio* bestow / bestowal (*gratuita dacio*;
+   the pair is kept apart: *mundo dat, ecclesie donat*) · *prestare / prestarius* lend / borrower (in the
+   giving argument; of an abstract object, grant / provide by sense) · *gratus* pleasing (to God), the pair of
+   *ingratus* · *tyrannisare* tyrannize · *dotarius* the endowed holder · *pollitici* politic men.
    Expected and without rows yet (render sensibly, untagged, propose): *possidere / possessio*, *proprietas*
    (ownership), *usus / usufructus*, *communicacio bonorum*, *tyrannus*, *servitus*, *excommunicacio*,
    *dotacio*. The argument turns on **who holds what *iuste simpliciter* and who *civiliter* or

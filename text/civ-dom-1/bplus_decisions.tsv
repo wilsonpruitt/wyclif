@@ -1,7 +1,7 @@
 page	pos	rule	forms	reading	note
 1	30	SUB	bt=I. | fordham=abdicacione temporalium cum pulsus suus tangitur ferunt molestius et ex inueterato habitu cum fremitu ac stridore dencium | vote=	I	chapter numeral I printed just below the red box; box itself = DE CIVILI DOMINIO LIBER PRIMUS.
 5	153	AGREE	bt=iuste | fordham=iniuste | vote=iniuste	iniuste	print iniuste (bt iuste wrong)
-9	248	AGREE	bt=improperat. | fordham=inproperat | vote=inproperat	inproperat	print inproperat, not improperat
+9	248	AGREE	bt=improperat. | fordham=inproperat | vote=inproperat	inproperat.	print inproperat. (stop kept; 2026-11-24 fix: reader had dropped it)
 9	268	AGREE	bt=improperat | fordham=inproperat | vote=inproperat	inproperat	print inproperat, not improperat
 9	304	AGREE	bt=improperat | fordham=inproperat | vote=inproperat	inproperat	print inproperat, not improperat
 14	135	AGREE	bt=apud | fordham=aput | vote=aput	aput	print aput
@@ -9,7 +9,7 @@ page	pos	rule	forms	reading	note
 21	38	AGREE	bt=contentatus | fordham=ontentatus | vote=ontentatus	contentatus	c broken but present; print = bt
 31	235	AGREE	bt=secundum | fordham=secundam | vote=secundam	secundam	print secundam
 33	243	AGREE	bt=[?dolores] | fordham=do ores | vote=do ores	dolores	l carries a stray ink mark but is there; print = bt
-34	33	AGREE	bt=proximi, | fordham=proximo | vote=proximo	proximo	print proximo,
+34	33	AGREE	bt=proximi, | fordham=proximo | vote=proximo	proximo,	print proximo, (comma kept; 2026-11-24 fix)
 41	-1	OMIT	after=^ | fordham=quam de pecunia quam pagauit si uero domus illa a comite uel barone uel aliis fundata sit de tenementis sic alienatis habeat ille a quo uel a cuius antecessore tenementum sic alienatum collatum fuerit breue ad recuperandum illud in dominico et sequitur post forma breuis eodem modo de tenemento dato pro cantoria sustentanda uel luminari in aliqua ecclesia uel capella uel aliis elemosinis sustentandis si tenementum sic datum alienetur et si forte tenementum sic datum pro cantoria uel aliis elemosinis faciendis non fuerit alienatum si subtrahatur talis elemosina per biennium competit accio donatori uel eius heredi ad petendum tenementum sic datum in dominico sicut statutum est in statutis gloucistrie de tenementis sic dimissis unde in statutis gloucistrie capitulo iiio sic habetur si quis dimittit terram suam uel tenementum ad firmam uel ad inueniendum estouerium in uictu et uestitu ad estimacionem quarte partis ueri ualoris illius terre uel tenementi et iste qui terram tenet ipsam sic onerat uel sterilem dimittit ita quod districcio non possit inueniri per duos annos uel tres absque firme solucione uel quicquam faciendo quod in scriptis inter eos confectis continetur de illis prouisum est quod post duos annos transactos habeat sequestracionem ad petendum in dominicum tenementum per breue ad cancellariam regis et si iste conuersus quo terra petitur ante iudicium ueniat et reddat arreragium et dampna eciam inueniat securitatem sufficientem secundum consideracionem curie ad inueniendum post modum quod in scriptis predictis continetur recipiat terram illam et si moretur quousque iudicium sit redditum ipsam in perpetuum amittat ecce quod secundum iura anglie in casibus satis communibus et forte de multis bonis ecclesie appropriatis continentibus licet regibus et dominis temporalibus de regno anglie tam mobilia quam in mobilia legaliter auferre | vote=caritate deponuntur illos et eciam in istis donis dat homini uirtutes in uia et gloriam consumatam in patria et indubie solum ad fruicionem sic quod nemo potest abuti istis bonis nec perdere nisi uelit cum corpora lacerata a tortoribus seruata	∅	whole boxed line (page-top line after folio marker); asterisk is folio change [coord: line already in bt → ∅]
 42	159	AGREE	bt=tyranni | fordham=tyrranni | vote=tyrranni	tyrranni	print tyrranni (double r)
 49	70	SUB	bt=1 | fordham= i | vote=i	1	old-style figure I before Ioh.; take bt
@@ -37,7 +37,7 @@ page	pos	rule	forms	reading	note
 133	229	AGREE	bt=presuposito | fordham=presupposito | vote=presupposito	presupposito	zoomed: print has double p (bt presuposito wrong)
 135	96	AGREE	bt=1 | fordham=i | vote=i	1	old-style 1 Reg.; take bt
 135	99	AGREE	bt=1 | fordham=i | vote=i	1	old-style 1 Reg.; take bt
-143	94	SUB	bt=muti, | fordham=multi | vote=muli	mutitatem	print mutitatem (bt muti, wrong)
+143	94	SUB	bt=muti, | fordham=multi | vote=muli	muti,	print muti, (Isa 56:10 canes muti; reader had read line 12 mutitatem: reverted 2026-11-24)
 148	160	AGREE	bt=1, | fordham=i | vote=i	1,	old-style 1; take bt
 154	289	SUB	bt=parcam | fordham=par | vote=par 29 psalm xxiu uulg xxiii r	parcam	print par-/cam (p. 155 line 1 \\\\\\\\\\\\\\\"cam vite necessitatem\\\\\\\\\\\\\\\"): bt right [coord: reader guessed participes from the fragment]
 161	203	SUB	bt=v. | fordham=iacob iu | vote=iu	v.	print v. = bt
