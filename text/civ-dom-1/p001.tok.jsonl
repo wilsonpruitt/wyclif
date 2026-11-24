@@ -28,7 +28,7 @@
 {"t": "DOMINIO", "leaf": 40, "row": 6, "ln": 0, "para": false, "head": true, "arg": false, "foot": false, "wi": 27, "pos": 27}
 {"t": "LIBER", "leaf": 40, "row": 6, "ln": 0, "para": false, "head": true, "arg": false, "foot": false, "wi": 28, "pos": 28}
 {"t": "PRIMUS.", "leaf": 40, "row": 6, "ln": 0, "para": false, "head": true, "arg": false, "foot": false, "wi": 29, "pos": 29}
-{"t": "I.", "leaf": 40, "row": 6, "ln": 0, "para": false, "head": true, "arg": false, "foot": false, "wi": 30, "pos": 30}
+{"t": "I", "leaf": 40, "row": 6, "ln": 0, "para": false, "head": true, "arg": false, "foot": false, "wi": 30, "pos": 30}
 {"t": "Tractando", "leaf": 40, "row": 7, "ln": 9, "para": true, "head": false, "arg": false, "foot": false, "wi": 31, "pos": 31}
 {"t": "de", "leaf": 40, "row": 7, "ln": 9, "para": false, "head": false, "arg": false, "foot": false, "wi": 32, "pos": 32}
 {"t": "civili", "leaf": 40, "row": 7, "ln": 9, "para": false, "head": false, "arg": false, "foot": false, "wi": 33, "pos": 33}

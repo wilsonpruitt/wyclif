@@ -26,3 +26,13 @@ page	line	printed	kept	note
 162	5	one line late	moved up one	plate: 5 level with illa sit utilior
 381	5	componendam	componendum	plate: transcriber "corrected" to agree with ecclesiam (rules audit)
 432	*	legs	legis	plate: broken i in leg·s (rules audit)
+252	*	trailing N| markers (5)	moved to prefix	format fix (broke hyphen joins)
+254	*	trailing N| markers (6)	moved to prefix	format fix (broke hyphen joins)
+256	*	trailing N| markers (6)	moved to prefix	format fix (broke hyphen joins)
+258	*	trailing N| markers (5)	moved to prefix	format fix (broke hyphen joins)
+260	*	trailing N| markers (6)	moved to prefix	format fix (broke hyphen joins)
+234	*	trailing bare numbers (6)	moved to N| prefix	format fix
+236	*	trailing bare numbers (5)	moved to N| prefix	format fix
+238	*	trailing bare numbers (4)	moved to N| prefix	format fix
+240	*	trailing bare numbers (5)	moved to N| prefix	format fix
+158	1	¶Luc.	Luc.	plate: continues "patet" from p. 157; no indent, no lost word (boundaries.py)

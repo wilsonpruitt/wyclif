@@ -15,8 +15,31 @@ stopping at the first-chunk review). Margin: not answered; dropped by the recomm
 - **Poole's conventions** (for the card): two-tier foot apparatus (readings, then sources/comment, the latter rich:
   use it for the LEDGER); `*` + margin siglum = MS folio change; `†` = Poole's crux; line numbers either margin.
 
-## Stage 2B — IN PROGRESS
-46 Sonnet agents × 10 pp, 4 at a time; prompt = BT-BRIEF + BT-VOLUME. Done ranges: (update as they land)
+## ✅ Stages 2B–6 DONE 2026-11-24 — the Latin is established, 124 scaffolds written
+
+- **2B transcription:** 47 Sonnet agents (46 × 10 pp + pp. 457–460), ≈90–110K each ≈ **4.5M**. Check: 119,447
+  words; 116,204 supported; 1,985 ruled by script (incl. two half-page runs where neither OCR has text, pp. ~76,
+  ~420: transcription unchecked there, accepted by the B+ rule); **402 to the plate** (2 Sonnet readers ≈0.38M).
+  Transcription errors found on the plate: ~28 (mostly reader "corrections": *improperat/inproperat*, *apud/aput*,
+  *componendam/componendum*, *Pharisejus*, *maledicionem*); queue 0, stale 0.
+- ⚠ **Crop-reader slips caught by the coordinator** (lesson for `crops_bplus/BRIEF.md`): (1) at a line-end hyphen the
+  reader wrote the FRAGMENT (`doc-`) as the reading, 38 rows, repaired from its own notes; (2) a page-top OMIT given
+  the whole line the transcription already had (pp. 41, 114, 184) → ∅; (3) p. 154 guessed *participes* from `par-`
+  (print *par-/cam*, page break) → reverted; (4) p. 323 *numerus 36 dierum* taken for a margin numeral → restored.
+  ⇒ Next volume's brief: "a word broken at the line end: the reading is the WHOLE word"; "a number inside the
+  column is text".
+- **Format slips fixed by script/plate** (all in `text/civ-dom-1/bt_normalised.tsv`): trailing markers on pp. 224,
+  234–240, 252–260; invented markers; one-line-late markers on right-margin pages (pp. 114, 174, 426, 436, 66,
+  162); accents; registrum numeral headings removed (pp. 451–460).
+- **Scaffolds:** `chapters.py` gained `roman_heads` (Poole heads chapters with the bare numeral). 124 chunks: `prol`
+  (1.5–1.8, the two principles; ⚠ its 2nd ¶ is labelled 1.8, Poole's line 6), `01-a … 44-l`, `reg-a … reg-d`
+  (pp. 443–460). Ch. 44 is 48 pp. (12 parts). `boundaries.py`: 2 left, both as printed. Italics: 1,601 runs.
+- **Card:** `CARD.md` DRAFT (from De euch.'s): one MS (Vienna 1341, cols A–D), no sigla, `cod.`; Poole's free
+  conjectures and † obelus; ledger prefix **L**; lordship vocabulary; the qualifier rule (*simpliciter / civiliter
+  / naturaliter*). Poole's date: deferred to his vol. II → headnote `[verify]`.
+- **Stage 7 first batch:** `prol` + `01-a` (brief `_briefs/civ-dom-1-prol-01-a.md`, ~20K) → Opus agent.
+  ▶ **NEXT: the first-chunk review in a FRESH session (Fable per PLAN for a new volume's first chunk? Wilson's
+  call), card changes, then stage 7 in briefs** (est. remaining ≈17M at ~45K/page).
 - **Known, not worth plate time:** book numbers in citations (*1 Cor.* / *i Cor.*): Poole's old-style figure reads
   either way; transcribers and Fordham both vary. Sense identical; the English writes "1 Cor.". If bplus queues
   one, take the transcription's form.

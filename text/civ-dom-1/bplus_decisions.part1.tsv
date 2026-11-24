@@ -1,0 +1,209 @@
+page	pos	rule	forms	reading	note
+1	30	SUB	bt=I. | fordham=abdicacione temporalium cum pulsus suus tangitur ferunt molestius et ex inueterato habitu cum fremitu ac stridore dencium | vote=	I	chapter numeral I printed just below the red box; box itself = DE CIVILI DOMINIO LIBER PRIMUS.
+5	153	AGREE	bt=iuste | fordham=iniuste | vote=iniuste	iniuste	print iniuste (bt iuste wrong)
+9	248	AGREE	bt=improperat. | fordham=inproperat | vote=inproperat	inproperat	print inproperat, not improperat
+9	268	AGREE	bt=improperat | fordham=inproperat | vote=inproperat	inproperat	print inproperat, not improperat
+9	304	AGREE	bt=improperat | fordham=inproperat | vote=inproperat	inproperat	print inproperat, not improperat
+14	135	AGREE	bt=apud | fordham=aput | vote=aput	aput	print aput
+14	217	AGREE	bt=facilitatum | fordham=facilitatem | vote=facilitatem	facilitatum	zoomed: print = bt
+21	38	AGREE	bt=contentatus | fordham=ontentatus | vote=ontentatus	contentatus	c broken but present; print = bt
+31	235	AGREE	bt=secundum | fordham=secundam | vote=secundam	secundam	print secundam
+33	243	AGREE	bt=[?dolores] | fordham=do ores | vote=do ores	dolores	l carries a stray ink mark but is there; print = bt
+34	33	AGREE	bt=proximi, | fordham=proximo | vote=proximo	proximo	print proximo,
+41	-1	OMIT	after=^ | fordham=quam de pecunia quam pagauit si uero domus illa a comite uel barone uel aliis fundata sit de tenementis sic alienatis habeat ille a quo uel a cuius antecessore tenementum sic alienatum collatum fuerit breue ad recuperandum illud in dominico et sequitur post forma breuis eodem modo de tenemento dato pro cantoria sustentanda uel luminari in aliqua ecclesia uel capella uel aliis elemosinis sustentandis si tenementum sic datum alienetur et si forte tenementum sic datum pro cantoria uel aliis elemosinis faciendis non fuerit alienatum si subtrahatur talis elemosina per biennium competit accio donatori uel eius heredi ad petendum tenementum sic datum in dominico sicut statutum est in statutis gloucistrie de tenementis sic dimissis unde in statutis gloucistrie capitulo iiio sic habetur si quis dimittit terram suam uel tenementum ad firmam uel ad inueniendum estouerium in uictu et uestitu ad estimacionem quarte partis ueri ualoris illius terre uel tenementi et iste qui terram tenet ipsam sic onerat uel sterilem dimittit ita quod districcio non possit inueniri per duos annos uel tres absque firme solucione uel quicquam faciendo quod in scriptis inter eos confectis continetur de illis prouisum est quod post duos annos transactos habeat sequestracionem ad petendum in dominicum tenementum per breue ad cancellariam regis et si iste conuersus quo terra petitur ante iudicium ueniat et reddat arreragium et dampna eciam inueniat securitatem sufficientem secundum consideracionem curie ad inueniendum post modum quod in scriptis predictis continetur recipiat terram illam et si moretur quousque iudicium sit redditum ipsam in perpetuum amittat ecce quod secundum iura anglie in casibus satis communibus et forte de multis bonis ecclesie appropriatis continentibus licet regibus et dominis temporalibus de regno anglie tam mobilia quam in mobilia legaliter auferre | vote=caritate deponuntur illos et eciam in istis donis dat homini uirtutes in uia et gloriam consumatam in patria et indubie solum ad fruicionem sic quod nemo potest abuti istis bonis nec perdere nisi uelit cum corpora lacerata a tortoribus seruata	caritate, deponuntur eo gloriosius et securius ad beatitudinem,	whole boxed line (page-top line after folio marker); asterisk is folio change
+42	159	AGREE	bt=tyranni | fordham=tyrranni | vote=tyrranni	tyrranni	print tyrranni (double r)
+49	70	SUB	bt=1 | fordham= i | vote=i	1	old-style figure I before Ioh.; take bt
+54	200	AGREE	bt=11, | fordham=ii | vote=ii	11,	old-style figures; take bt
+54	277	SUB	bt=doctrinam | fordham=doc | vote=doc27 diffamare addidi e coniectura	doc-	print breaks doc-/trinam at line end
+59	12	AGREE	bt=1 | fordham=i | vote=i	1	old-style 1 Cor.; take bt
+62	286	SUB	bt=baptismatis, | fordham=baptis | vote=xx e corr marg locow4 restitut m cod 6 u5upra rfi3di4a rom uii	baptis-	print breaks baptis-/matis at line end
+63	109	AGREE	bt=apud | fordham=aput | vote=aput	aput	print aput
+66	24	AGREE	bt=1 | fordham=i | vote=i	1	old-style 1 Cor.; take bt
+66	131	BT-ONLY	bt=X. | fordham= | vote=	X	chapter numeral X printed below the box (no period seen); box line = Scriptura patet consimile; ideo etc.
+73	199	AGREE	bt=erant | fordham=errant | vote=errant	erant	zoomed: print = bt (single r)
+75	43	AGREE	bt=(1 | fordham=i | vote=i	(1	old-style 1 Petri; take bt
+76	295	SUB	bt=constituti | fordham=consti | vote=consti15 post in quantum inquit iegitur id quod utpote glossam pro iu quautum omittere non dubitaui 29 ciuiutas cod ciuitis	consti-	print breaks consti-/tuti at line end
+77	66	OMIT	after=hoc | fordham=quod | vote=quod	quod	print: per hoc quod quilibet servus
+79	126	SUB	bt=tue | fordham=hie | vote=lue	tue	print tue benivolencie
+80	57	AGREE	bt=sententiam | fordham=sentenciam | vote=sentenciam	sentenciam	print sentenciam
+81	281	SUB	bt=quantumcunque | fordham=quantum | vote=quantum10 laodicie cod loadicie ii quod coque 26 quod 2da manu	quantum-	print breaks quantum-/cunque at line end
+102	217	SUB	bt=paupertate | fordham=pau | vote=pau7 ostium cod hostium 25 exfensum cod susiiensnm	pau-	print breaks pau-/pertate at line end
+106	203	SUB	bt=huiusmodi | fordham=huius modi | vote=modi	modi	print: huius-/modi across line break; box line starts modi
+114	28	SUB	bt=aut | fordham=autl | vote=es tcrrcna c tilohanues exceuenciam	aut	boxed lines show only scilicet quod est terrena / Christus Iohannes; aut printed in line above (aut superbia vite); print = bt
+114	-1	OMIT	after=^ | fordham=concordat gramatica sepius in scriptura et sic intelligo quod nemo debet quitquam facere nisi in caritate capitulum undecimum quia maior pars doctorum excluditur per nostros clericos dicentes quod solus papa qui non potest deficere debet ipsos ultimate corrigere et sic antequam ipse nos correxit non debere laici correccioni subiacere ideo restat illud discutere declaratum est quidem superius et hic supponitur quod ipse potest cum petro in heresim cadere et per consequens a laicis corripi et deponi et multo euidencius a correpcione clericorum exterorum eciam de propria curia deficere et per consequens clerici possent cum papa auaro ad destruccionem particularis ecclesie uel regni quod incolunt sic facere cum pecunia partem suam quod minetur perturbacionem reipublice et eneruacionem religionis christiane unde igitur habet se dubitabiliter utrum domini temporales possunt legittime in aliquo casu papam corripere uel punire et uidetur ex dictis xxxuii capitulo plane sequi quod sic nam quacunque persona ecclesiastica habitualiter abutente diuiciis domini temporales possunt auferre ipsas legittime et cum dominus noster papa est una persona ecclesiastica uidetur quod domini temporales possunt in hoc ipsum inpetere consequens impossibile cum tunc ad destruccionem ecclesie membra insurgerent contra caput in illa materia protestor publice quod non intendo personam aliquam diffamare uel in dehonoracionem uel dedecus status papalis quitquam asserere ac aliquem clericum esse nunc pro illo peccato puniendum temere affirmare sed istas ueritates quas leges et cronice referunt recitare et ex illis condicionales uel de possibili ueritates sequentes ex legibus recitare nec uideo quomodo illud offenderet pias aures primo ergo suppono ex dictis xlii capitulo tercii libri papam esse quantumcunque peccabilem et tunc sequens | vote=of three sequens	sequens destruit	box at page top: line begins (marg. of three) sequens destruit vel minuit caritatem
+122	122	SUB	bt=defecimus, | fordham=deficimus | vote=uirlule difecimus	defecimus,	print defecimus, = bt
+131	60	AGREE	bt=Dissipabilur | fordham=dissipabitur | vote=dissipabitur	Dissipa-	print breaks Dissipa-/bitur at line end
+132	273	SUB	bt=dominantis | fordham=do | vote=do35	do-	print breaks do-/minantis at line end
+133	229	AGREE	bt=presuposito | fordham=presupposito | vote=presupposito	presupposito	zoomed: print has double p (bt presuposito wrong)
+135	96	AGREE	bt=1 | fordham=i | vote=i	1	old-style 1 Reg.; take bt
+135	99	AGREE	bt=1 | fordham=i | vote=i	1	old-style 1 Reg.; take bt
+143	94	SUB	bt=muti, | fordham=multi | vote=muli	mutitatem	print mutitatem (bt muti, wrong)
+148	160	AGREE	bt=1, | fordham=i | vote=i	1,	old-style 1; take bt
+154	289	SUB	bt=parcam | fordham=par | vote=par 29 psalm xxiu uulg xxiii r	par-	print breaks par-/ticipes? at line end (par-)
+161	203	SUB	bt=v. | fordham=iacob iu | vote=iu	v.	print v. = bt
+171	231	AGREE	bt=Redemptor | fordham=redemtor | vote=redemtor	Redemtor	zoomed: print Redemtor (no p); bt Redemptor wrong
+173	186	AGREE	bt=decem | fordham=decim | vote=decim	decim	print decim
+178	209	AGREE	bt=ommittit | fordham=omittit | vote=omittit	ommittit	zoomed: print = bt
+182	60	AGREE	bt=orditur. | fordham=ordiuntur | vote=ordiuntur	ordiuntur.	zoomed: print ordiuntur.; bt orditur. wrong
+184	-1	OMIT	after=^ | fordham=perdant plus quidem ipsis raptoribus debemus metuere quam rebus irracionabilibus defendendo inhiare illa eciam namque non rapta morientes amittimus cum illis uero et nunc condicionis ordine etsi corrigi studeant post percepcionem muneris unum sumus quis autem nesciat quod minus ea quibus utimur et plus debemus amare quod sumus qua in re illud sollerter metuendum est ne per necessitatis metum cupiditas surrepat rerum et zelo succensa prohibicio impetus inmoderacione distensa usque ad odiose contempcionis turpitudinem erumpat dumque pro terrena re pax a corde cum proximo scinditur liquide apparet quia plus res ipsa quam proximus diligitur si enim caritatis uiscera circa raptorem proximum non habemus nosmet ipsos peius ipso raptore persequimur grauiusque nos quam alter poterat deuastamus quia dileccionis bonum sponte deserentes a nobismet ipsis intus est quod amittimus quia ista sola exteriora perdebamus ex istis conclusionibus demonstrabilibus huius sancti patet sentencia quam dixi hic in solucione primi argumenti et patet solucio fuci sophistici quo dicitur quod homo peccat nisi prosequatur ius suum quod est possibile si sciat seruare predictas tres circumstancias prosequendo sed tercio generatur difficultas per hoc quod stat duos actiuos pro utilitate ecclesie caritatiue contendere quis eorum preficiatur in custodem bonorum ecclesie specialiter cum dicat apostolus i tim iii i si quis episcopatum desiderat bonum opus desiderat cum ergo in scriptura sacra docetur explicite talis contencionis sedacio uidetur quod necesse est pro talibus leges nouas condere hic dico quod uerificacio maioris nunquam uel raro contingeret pocius enim contenderemus circa excusacionem a tali officio quam circa eius acquisicionem cum uere dicat gregorius iii moralium capitulo magna inquit est seruitus secularium negociorum quibus mens uehementer atteritur quamuis in eis sponte desudetur cuius seruitus condicione carere est in mundo | vote=et rcuera cum audisset hos sermones magis timuit	Et revera per proporcionales tradiciones phariseicas et civiles	whole boxed top line of p.184 (transcription had omitted it)
+194	233	SUB	bt=regem | fordham=regent | vote=	regem	print regem
+197	298	SUB	bt=temporalium | fordham=tempo | vote=tempoz aualogas cod anologas 7 amiliarem cod familiam 22 xii cod	temporalium	print temporalium
+201	6	AGREE	bt=religiosus | fordham=religiosius | vote=religiosius	religiosius	print religiosius
+203	91	AGREE	bt=i | fordham=1 | vote=1	i	old-style I Cor.; take bt
+209	279	SUB	bt=gubernandi. | fordham=guber | vote=guber21 lingua cod ligna 25 iioc in margine additum 2da manu	guber-	print breaks guber-/nandi at line end
+210	241	AGREE	bt=i | fordham=1 | vote=1	i	old-style I Reg.; take bt
+210	289	SUB	bt=Roboam, | fordham=ro | vote=ro15 siue solicitus cod solicitus siue 33 micol cod nicol 30 psalm lxxuiii 71 uulg lxxuii 70	Ro-	print breaks Ro-/boam at line end
+214	7	AGREE	bt=(1 | fordham=i | vote=i	(1	old-style 1 Reg.; take bt
+222	80	AGREE	bt=i | fordham=1 | vote=1	i	old-style I Petr.; take bt
+222	115	AGREE	bt=i, | fordham=1 | vote=1	i,	old-style 1 in xxxi. 1; take bt
+228	65	AGREE	bt=i | fordham=1 | vote=1	i	old-style I; take bt
+228	283	AGREE	bt=(i | fordham=1 | vote=1	(i	old-style I Petr.; take bt
+228	291	AGREE	bt=i | fordham=1 | vote=1	i	old-style I; take bt
+230	153	AGREE	bt=i | fordham=1 | vote=1	i	old-style I; take bt
+230	202	SUB	bt=(i Petr. | fordham=1 petro ii 19 quia ut dicit paciendo ab iniustissimo propter christum est passio meritoria superans eorum maliciam tercia causa est ut seruitus sit frenum superbie atque inobediencie et occasio tollendi scandalum exactorum et hinc deus dedit filiis israel in furore regem ut tangitur ui et xxuii capitulis istam eciam causam tangit petrus 1 petro | vote=1 petro	(i Petr.	old-style; take bt
+231	52	AGREE	bt=facite | fordham=facile | vote=facile	facite	print eadem facite illis
+234	33	BT-ONLY	bt=5 | fordham= | vote=	∅	bt number is a margin line number, not text
+234	78	BT-ONLY	bt=10 | fordham= | vote=	∅	bt number is a margin line number, not text
+234	118	BT-ONLY	bt=15 | fordham= | vote=	∅	bt number is a margin line number, not text
+234	165	BT-ONLY	bt=20 | fordham= | vote=	∅	bt number is a margin line number, not text
+234	205	BT-ONLY	bt=25 | fordham= | vote=	∅	bt number is a margin line number, not text
+234	249	AGREE	bt=primo- 30 genitura | fordham=primogenitura | vote=primogenitura	primo-	print breaks primo-/genitura; 30 is margin line number
+236	45	BT-ONLY	bt=5 | fordham= | vote=	∅	bt number is a margin line number, not text
+236	80	BT-ONLY	bt=10 | fordham= | vote=	∅	bt number is a margin line number, not text
+236	121	BT-ONLY	bt=15 | fordham= | vote=	∅	bt number is a margin line number, not text
+236	165	BT-ONLY	bt=20 | fordham= | vote=	∅	bt number is a margin line number, not text
+236	203	BT-ONLY	bt=25 | fordham= | vote=	∅	bt number is a margin line number, not text
+238	32	BT-ONLY	bt=5 | fordham= | vote=	∅	bt number is a margin line number, not text
+238	72	BT-ONLY	bt=10 | fordham= | vote=	∅	bt number is a margin line number, not text
+238	110	BT-ONLY	bt=15 | fordham= | vote=	∅	bt number is a margin line number, not text
+238	154	BT-ONLY	bt=20 | fordham= | vote=	∅	bt number is a margin line number, not text
+240	41	BT-ONLY	bt=5 | fordham= | vote=	∅	bt number is a margin line number, not text
+240	84	BT-ONLY	bt=10 | fordham= | vote=	∅	bt number is a margin line number, not text
+240	134	BT-ONLY	bt=15 | fordham= | vote=	∅	bt number is a margin line number, not text
+240	174	BT-ONLY	bt=20 | fordham= | vote=	∅	bt number is a margin line number, not text
+240	219	BT-ONLY	bt=25 | fordham= | vote=	∅	bt number is a margin line number, not text
+244	48	SUB	bt=liber; | fordham=tiber | vote=i ber	liber;	print = bt
+245	293	SUB	bt=quotlibet | fordham=quot | vote=quot34 quotlibct cod quodlibet the register infra f 151 n are giuen unless indeed we are to take that in the prcccding paragraph as making up the number 31 u infra f 85 a 32 referring back to p	quot-	print breaks quot-/libet at line end
+246	112	AGREE	bt=sicud | fordham=sicut | vote=sicut	sicut	print sicut (bt sicud wrong)
+247	35	AGREE	bt=homines | fordham=homini | vote=homini	homini	print homini
+250	218	AGREE	bt=[?beneficiati] | fordham=beneficiatos | vote=beneficiatos	beneficiatos	last letters hidden by a stain; remains + context = beneficiatos (bt not decisive)
+252	42	AGREE	bt=inenarra- 5 bilis | fordham=inenarrabilis | vote=inenarrabilis	inenarra-	print breaks inenarra-/bilis; 5 is margin number
+252	83	AGREE	bt=imita- 10 toriis, | fordham=imitatoriis | vote=imitatoriis	imita-	print breaks imita-/toriis; 10 is margin number
+252	133	BT-ONLY	bt=15 | fordham= | vote=	∅	bt number is a margin line number, not text
+252	175	BT-ONLY	bt=20 | fordham= | vote=	∅	bt number is a margin line number, not text
+252	218	AGREE	bt=in- 25 possibiles. | fordham=inpossibiles | vote=inpossibiles	in-	print breaks in-/possibiles; 25 is margin number
+254	39	BT-ONLY	bt=5 | fordham= | vote=	∅	bt number is a margin line number, not text
+254	72	AGREE	bt=argu- 10 mentum | fordham=argumentum | vote=argumentum	argu-	print breaks argu-/mentum; 10 is margin number
+254	111	BT-ONLY	bt=15 | fordham= | vote=	∅	bt number is a margin line number, not text
+254	154	BT-ONLY	bt=20 | fordham= | vote=	∅	bt number is a margin line number, not text
+254	199	BT-ONLY	bt=25 | fordham= | vote=	∅	bt number is a margin line number, not text
+254	239	BT-ONLY	bt=30 | fordham= | vote=	∅	bt number is a margin line number, not text
+256	42	BT-ONLY	bt=5 | fordham= | vote=	∅	bt number is a margin line number, not text
+256	79	BT-ONLY	bt=10 | fordham= | vote=	∅	bt number is a margin line number, not text
+256	120	BT-ONLY	bt=15 | fordham= | vote=	∅	bt number is a margin line number, not text
+256	162	BT-ONLY	bt=20 | fordham= | vote=	∅	bt number is a margin line number, not text
+256	197	AGREE	bt=testimo- 25 nium | fordham=testimonium | vote=testimonium	testimo-	print breaks testimo-/nium (25 margin)
+256	244	BT-ONLY	bt=30 | fordham= | vote=	∅	bt number is a margin line number, not text
+258	40	AGREE	bt=sub- 5 stanciales | fordham=substanciales | vote=substanciales	sub-	print breaks sub-/stanciales; 5 is margin number
+258	82	BT-ONLY	bt=10 | fordham= | vote=	∅	bt number is a margin line number, not text
+258	170	BT-ONLY	bt=20 | fordham= | vote=	∅	bt number is a margin line number, not text
+258	211	BT-ONLY	bt=25 | fordham= | vote=	∅	bt number is a margin line number, not text
+258	259	BT-ONLY	bt=30 | fordham= | vote=	∅	bt number is a margin line number, not text
+260	38	BT-ONLY	bt=5 | fordham= | vote=	∅	bt number is a margin line number, not text
+260	119	BT-ONLY	bt=15 | fordham= | vote=	∅	bt number is a margin line number, not text
+260	159	BT-ONLY	bt=20 | fordham= | vote=	∅	bt number is a margin line number, not text
+260	197	BT-ONLY	bt=25 | fordham= | vote=	∅	bt number is a margin line number, not text
+260	243	AGREE	bt=pro- 30 sint | fordham=prosint | vote=prosint	pro-	print breaks pro-/sint; 30 is margin number
+272	92	AGREE	bt=renuncciat | fordham=renunciat | vote=renunciat	renunc-	print breaks renunc-/ciat at line end
+273	170	AGREE	bt=i | fordham=1 | vote=1	i	old-style I Cor.; take bt
+273	241	AGREE	bt=camino | fordham=canino | vote=canino	canino	print canino (bt camino wrong)
+274	6	AGREE	bt=medio | fordham=mcdio | vote=mcdio	medio	print medio (vote mcdio is damage)
+276	159	AGREE	bt=maledicionem | fordham=malediccionem | vote=malediccionem	malediccionem	zoomed: print malediccionem (bt wrong)
+277	20	AGREE	bt=i | fordham=1 | vote=1	i	old-style I; take bt
+277	38	AGREE	bt=i | fordham=1 | vote=1	i	old-style I; take bt
+277	216	AGREE	bt=i | fordham=1 | vote=1	i	old-style I; take bt
+278	210	AGREE	bt=i | fordham=1 | vote=1	i	old-style I; take bt
+279	10	BT-ONLY	bt=ex | fordham= | vote=	ex	print: ut ne velud ex (ex italic at line end, outside box edge)
+279	46	AGREE	bt=i | fordham=1 | vote=1	i	old-style I; take bt
+280	16	SUB	bt=laxanda—mitigando, | fordham=laxandamitiganda | vote=laxanda mitiganda	laxanda—mitiganda,	print mitiganda, (bt mitigando wrong)
+280	180	AGREE	bt=i | fordham=1 | vote=1	i	old-style I; take bt
+280	197	AGREE	bt=scandalizet | fordham=scandaliset | vote=scandaliset	scandaliset	zoomed: print scandaliset (bt wrong)
+281	246	SUB	bt=hominum | fordham=homi | vote=homi1 debft cod debet 4 tcrram cod terra 29 ostium cod hostium	homi-	print breaks homi-/num at line end
+299	216	AGREE	bt=casu | fordham=casa | vote=casa	casa	print in casa quo deberet velle
+300	248	SUB	bt=observare | fordham= | vote=obser1 peccando cod peccatando cf supra p 105 not crit 31 5 passiua cod	obser-	print breaks obser-/vare at line end
+303	94	SUB	bt=frater tuus, | fordham= | vote=fraier tuns	frater tuus,	print = bt
+304	252	SUB	bt=Unde | fordham= | vote=is tinde	Unde	print = bt
+304	260	SUB	bt=Ambrosii, | fordham= | vote=am26 affeccione cod afeccione 27 obseniancie cod obseruancia	Am-	print breaks Am-/brosii at line end
+305	20	SUB	bt=patet | fordham= | vote=natet	patet	print = bt
+305	48	SUB	bt=multiplices | fordham= | vote=multiiniweyi plices	multi-	print breaks multi-/plices at line end
+305	117	SUB	bt=maledicionem anathematis | fordham= | vote=malediccionem analhenatis	malediccionem	print malediccionem; anathematis begins next line (bt malediciion wrong)
+305	120	SUB	bt=Unde | fordham= | vote=uide	Unde	print = bt
+305	144	SUB	bt=in te | fordham= | vote=ii le	in	print line ends in; te begins next line
+307	72	SUB	bt=et | fordham= | vote=ei	et	print = bt
+308	80	SUB	bt=principaliter sibi | fordham= | vote=principaiiter sidi	principaliter sibi	print = bt
+309	63	SUB	bt=et | fordham= | vote=ei	et	print = bt
+310	121	SUB	bt=nolo ego | fordham= | vote=no ee	nolo ego	print = bt
+310	141	SUB	bt=Et | fordham= | vote=ei	Et	print = bt
+311	245	SUB	bt=sicut | fordham= | vote=sicui	sicut	print = bt
+311	247	SUB	bt=et | fordham= | vote=e	et	print = bt
+312	135	SUB	bt=et | fordham= | vote=etis	et	print = bt
+313	23	SUB	bt=vergere | fordham= | vote=uererere b	vergere	print = bt
+313	174	SUB	bt=ingrueret. | fordham= | vote=inrueret	ingrueret.	print = bt
+314	25	SUB	bt=vel alteri | fordham= | vote=ue alte	vel alteri	print = bt
+315	17	SUB	bt=modo | fordham= | vote=nodo	modo	print = bt
+315	20	SUB	bt=tam in | fordham= | vote=ian ii	tam in	print = bt
+315	111	SUB	bt=quod | fordham= | vote=cquod	quod	quod starts the line below the box; print = bt
+315	215	SUB	bt=intendimus, | fordham= | vote=intendiancfifwetnpioy mus	intendi-	print breaks intendi-/mus at line end
+316	15	SUB	bt=ultra | fordham= | vote=utra	ultra	print = bt
+316	21	SUB	bt=profectum ecclesie | fordham= | vote=profcctum ecclcsie	profectum	print line ends profectum; ecclesie begins next line
+316	61	SUB	bt=speculum | fordham= | vote=specuum	speculum	print = bt
+316	63	SUB	bt=regulam | fordham= | vote=reo ulam	regulam	print = bt
+316	148	SUB	bt=ergo | fordham= | vote=er	ergo	print = bt
+317	53	SUB	bt=or‘gani | fordham= | vote=or1 gani	or-	print breaks or-/gani at line end
+317	130	SUB	bt=Pharisejus | fordham= | vote=phariseus	Phariseus	print Phariseus (bt Pharisejus wrong)
+318	65	SUB	bt=reluceat | fordham= | vote=relucet	relucet	zoomed: print relucet (bt reluceat wrong)
+318	75	SUB	bt=[?que] | fordham= | vote=qu	que	e broken (damaged type) but present; print = bt
+319	151	SUB	bt=1 | fordham= | vote=i	1	old-style I Cor.; take bt
+320	44	SUB	bt=decimam | fordham= | vote=dein cimam	de-	print breaks de-/cimam at line end
+320	80	SUB	bt=gracie | fordham= | vote=eracie	gracie	print = bt
+320	200	SUB	bt=fungi; | fordham= | vote=funari	fungi;	print = bt
+321	0	BT-ONLY	bt=da | fordham= | vote=	da	print line begins da pauperibus; da sits left of box
+321	58	SUB	bt=divitium, | fordham= | vote=diuitum	divi-	print breaks divi-/tum at line end
+321	140	SUB	bt=ceteris | fordham= | vote=celeris	ceteris	print = bt
+322	0	SUB	bt=clerici | fordham= | vote=nt attithesarecerici	clerici	print = bt
+322	49	SUB	bt=ex Veteri Testamento; quia nedum | fordham= | vote=sks dum	ex Veteri Testamento; quia ne-	print breaks ne-/dum at line end; otherwise = bt
+322	57	SUB	bt=non debent, secundum doctrinam | fordham= | vote=nam	non debent, secundum doctri-	print breaks doctri-/nam at line end; otherwise = bt
+322	63	BT-ONLY	bt=negociis inplicari, sed multi laici | fordham= | vote=	negociis inplicari, sed multi laici	print = bt
+322	72	BT-ONLY	bt=corda, ultra tribum Levitarum | fordham= | vote=	corda, ultra tribum Levitarum	print = bt
+322	94	BT-ONLY	bt=non debent de civili reditu | fordham= | vote=	non debent de civili reditu	print = bt
+322	103	BT-ONLY	bt=eorum tenentes decimant de frugibus, pascuis, | fordham= | vote=	eorum tenentes decimant de frugi-	print breaks frugi-/bus at line end; otherwise = bt
+322	112	SUB	bt=domesticis, que vocantur | fordham= | vote=bus pascuis dominis	domesticis, que vocantur	print = bt
+322	125	BT-ONLY	bt=lucrum tenencium decimatum, | fordham= | vote=	lucrum tenencium decimatum,	print = bt
+322	132	BT-ONLY	bt=redecimant semel decimata); | fordham= | vote=	redecimant semel decimata);	print = bt
+322	140	BT-ONLY	bt=cum gleba et mansa dotarunt | fordham= | vote=	cum gleba et mansa dotarunt	print = bt
+322	149	BT-ONLY	bt=reditus preter opus nature sunt | fordham= | vote=	reditus preter opus nature sunt	print = bt
+322	157	BT-ONLY	bt=pensatis hiis omnibus, limitatum | fordham= | vote=	pensatis hiis omnibus, limitatum	print = bt
+322	163	BT-ONLY	bt=prima | fordham= | vote=	prima	print = bt
+322	166	SUB	bt=ex quibus et quantis elemosinis | fordham= | vote=prima sinis	ex quibus et quantis elemo-	print breaks elemo-/sinis at line end
+322	180	BT-ONLY	bt=de temporalibus ministrari. | fordham= | vote=	de temporalibus ministrari.	print = bt
+322	189	BT-ONLY	bt=parrochiani et omnes mercantes, | fordham= | vote=	parrochiani et omnes mercantes,	print = bt
+322	196	SUB	bt=artifices, non habentes unde solverent | fordham= | vote=rent	artifices, non habentes unde solve-	print breaks solve-/rent at line end
+322	211	BT-ONLY	bt=vel bonorum licite excrescencium, | fordham= | vote=	vel bonorum licite excrescencium,	print = bt
+322	220	BT-ONLY	bt=reministrant. Ille autem vocantur | fordham= | vote=	reministrant. Ille autem vocantur	print = bt
+322	227	BT-ONLY	bt=personales. | fordham= | vote=	personales.	print = bt
+322	232	SUB	bt=consuetudinis patrie quod in grata donacione continuata decimancium fundatur nobis ministerium | fordham= | vote=is donacle continuatadecimancium ceofun	consuetudinis patrie quod in grata donacione continuata decimancium fundatur nobis ministerium	print = bt (word-spacing loose in consuetud inis)
+322	245	BT-ONLY	bt=ius ad decimas vendicandum. Unde | fordham= | vote=	ius ad decimas vendicandum. Unde	print = bt
+323	92	BT-ONLY	bt=36 | fordham= | vote=	∅	36 is a margin numeral at right edge, outside the column text
+324	156	BT-ONLY	bt=10: | fordham= | vote=	10:	print Math. x. 10 : (old-style); 20 after is margin number; take bt
+325	158	SUB	bt=et latrones | fordham= | vote=ei lairones	et latrones	print et at line end, latrones starts next line; = bt
+327	99	SUB	bt=xiii. 46, | fordham= | vote=xiu 40	xiii. 46,	print = bt
+328	163	BT-ONLY	bt=que | fordham= | vote=	que	que tempore begins the line below the box; print = bt
+328	171	SUB	bt=pro qua militat, in vite | fordham= | vote=pr 3 ntilitat inuite	pro qua militat, in vite	print = bt
+328	213	SUB	bt=expugnat | fordham= | vote=expug25 nat	expug-	print breaks expug-/nat at line end; 25 is margin number
+330	55	SUB	bt=bos triturans. | fordham= | vote=hos trilurans	bos triturans.	print = bt
+330	90	SUB	bt=illa | fordham= | vote=a	illa	print = bt
+332	8	SUB	bt=fratres, | fordham= | vote=fratre si	fratres,	print = bt
+332	283	SUB	bt=peribit qui interficitur. | fordham= | vote=per 1ut intcrficiiur	peribit qui interficitur.	print = bt
+333	255	SUB	bt=amittatur, | fordham= | vote=amit3 octauo cod 13 10 tninatiua e corr 2dae manus in margine apposita	amit-	print breaks amit-/tatur at line end
+334	24	SUB	bt=tibi | fordham= | vote=libi	tibi	print = bt
+334	184	SUB	bt=10 | fordham= | vote=1 o	10	old-style figures; take bt

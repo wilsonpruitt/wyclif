@@ -1,0 +1,48 @@
+---
+chunk_id: wyc-civ-dom-1-13-b
+work_la: Tractatus de civili dominio, liber primus
+work_en: On Civil Lordship, Book I
+volume_slug: civ-dom-1
+editor: Reginald Lane Poole
+year: 1885
+pages: "92.1–96.14"
+divisions: "cap. 13 (heading 'XIII.' at 88.0); part 2 of 2, split at the editor's ¶ (CONVENTIONS §1)"
+latin_source: B+ (blind transcription, checked against Fordham and the vote)
+witnesses: [fordham, iohanniswycliffe0002wycl, latinworks04wycl]
+check: "1237 words; 1237 confirmed by Fordham or the vote; 0 runs stood by rule (both witnesses garbled); 0 read on the plate (see Transcription notes)"
+italics: none
+plates: "archive.org latinworks04wycl, leaves n131–n135 (printed p. = leaf − 39)"
+status: draft
+---
+
+# *De civili dominio I*, chapter 13, part 2: [TITLE]
+
+## ¶1 · 92.1–93.21
+
+> [p. 92] Quarto patet quod bonum virtutis est melius quam bonum amicicie humane; quia bonum virtutis, cum sit subiectum passionis, que est amicicia divina, est melius vel eque bonum cum amicicia divina: sed melius est esse amicum Dei quam esse amicum proximi; ergo melius est esse virtuosum quam amicum proximi. Hoc enim est bonum per se sufficiens ad beatitudinem, licet reliquum non ponatur, sed primum est necessarium ad salutem. Hic tamen opportet attendere quod in bono virtutis sunt quinque maneries bonorum fundate. Primum est bonum operis virtuosi, quod procedens a virtutibus intellectualibus et moralibus philosophi vocant felicitatem vie; et id dicitur ab Aristotele, primo Ethicorum, esse melius virtute, cum sit quasi fructus vel finis, gracia cuius virtutes sunt donate. Et ex operibus huiusmodi virtutis procedit bonum laudis, honoris, et fame, et consequenter bonum amicicie. Et hec omnia quinque sunt bona gracie; quia omnis virtus moralis, cum denominat subiectum formaliter gratum Deo, est donum gracie, et per idem quodlibet aliorum fundatum in gracia. Nemo enim habet amiciciam proximi nisi dominus papa ipsam sibi donaverit, et per consequens nisi prius fuerit carus Deo; et de fama dictum est supra, octavo capitulo, quod oportet ipsam fundari in gracia et terminari ad primum Iudicem arbitrantem. Unde de istis quinque modis bonorum, quod sit reliquo melius, est difficultas, cum sint contexta adinvicem: certum tamen videtur quod actus caritatis sit melior virtute mediante ad ipsum; honor autem differt a laude, cum laudamus lapidem ex virtute, honor autem est solum merces iusticie; virtus autem videtur esse melior, quia per se sufficiencior, quam aliqua istarum quatuor habitudinum, honor, laus, fama, vel amicicia: omnia autem hec quinque, ut sonant in bonum, pullulant ex virtute, tamquam ex per se causa ad quam consequuntur inseparabiliter, sicut passio ad subiectum; non sic autem bonum [p. 93] virtutis ad bonum nature, nec actus ad habitum, vel merces ad meritum. Ideoque oportet efficientem secundum graciam superadditam in istis meliorando procedere; et cum multe sunt raciones boni, nil obest unum istorum habere plus de una racione boni et reliquum de reliqua. Nam virtus habet plus racionem permanencie et sufficiencie, cum caritas non excidit sed sufficit ad salutem: operacio virtuosa habet enim plus racionem delectabilis et utilis quam virtus; fama, de quanto est utilis, sicut laus et honor, consequitur ad virtutem, et amicicia consequitur ad posicionem extremorum observancium caritatem: unde cum hec quinque bona superaddunt virtutem, quam presupponunt in subiecto, videtur quod computando virtutem habent racionem excellencie bonitatis. Unde, quia hec bona videntur esse permixta, alii dicunt quod bona gracie, bona nature, bona sciencie, bona potestatis sive potencie, et bona fortune sunt quinque genera bonorum que Deus servis suis distribuit hic in via; et cum sciencia inflat aut potestate contingit abuti, patet quod virtus sit melior quam hec duo, que videntur esse bona nature, sicut alia accidencia acquisita. Sed ista consideracio plus habet curiositatis quam utilitatis, ideo ista dimissa ad propositum redeundo manifestum est.
+
+[ENGLISH]
+
+## ¶2 · 93.22–94.3
+
+> [p. 93] Quintoque omnibus istis bonis est melius bonum glorie, cum hec omnia media sint ad id. Et iterum manifestum est quod omne bonum glorie subiectum, cum sit clarivisio, sive fruicio, sive caritas consumata, vel aggregatum ex omnibus istis et dotibus utriusque nature, est infinitum minus bonum quam bonum increatum, quod est primum obiectum. Unde satis est ad divisionem boni quod aliquod est bonum inconmutabile increatum, et aliquod bonum conmutabile et creatum; et super descripcione et adherencia istorum bonorum stat tota religio Christiana: cum nemo observat religionem Christi nisi dum bonum prestancius, scilicet insensibilius, preficit in amore; nec evanescit a religione Christi, nisi dum bonum conmutabile prefert bono inconmutabili, vel [p. 94] bonum sensibile bono insensibili meliori. Sicut enim sensibilia sunt minus encia et bestialibus plus cognita, sic sunt regulariter minus bona.
+
+[ENGLISH]
+
+## ¶3 · 94.4–95.34
+
+> [p. 94] Unde Veritas, Math. xxv. 14, 15, comparat se ipsum homini cuidam qui peregre proficiscens vocavit servos suos et distribuit illis secundum gradus triplices bona sua. Christus enim, secundum Gregorium, peregre profectus est quando, relinquens patriam nativitatis sue, ascendendo in celestem Ierusalem, visitat limina beatorum; et cum perante fundavit ecclesiam, vocavit tempore peregrinacionis sue servos triplices, ad mercandum, ad laborandum, ad edificandum ecclesiam usque ad eius adventum ad finale iudicium. De bonis vero predestinatis vocavit alios contemplativos et alios activos, ex illis constituendo ecclesiam, tamquam ex anima et corpore. Unde contemplativis dedit quinque talenta, activis duo, et generacioni reprobe dedit unum. Per talentum enim, quod est maximum in mensuris ponderum, secundum Hugonem de Sancto Victore ponderans centum libras, intelligitur donum sapiencie, discernendi bonum, ad regulam Prov. xvi. 16, Posside sapienciam, quia auro melior est. Ista quidem sapiencia est cunctis aliis scienciis humanis preponderans. Contemplativis vero dat Deus, secundum elaboracionem quinque sensuum, discrecionem intellectualiter discernendi, secundum quinque gradus, de quinque dictis bonis et malis eis oppositis: primo discernendo inter bonum et malum, secundo discernendo de bonis meliora et de melioribus optima, tercio discernendo de malis peyora et de peyoribus pessima, quarto distinguendo sagaciter et universaliter omne bonum (unde Rom. xiv. 5, Alius iudicat inter diem et diem, alius iudicat omnem diem: et tale talentum creditur Moysen, apostolum, et alios celestes theologos habuisse), et quinto discernendo estimacione sagaci universaliter omne malum: qui autem secundum hos quinque gradus discrecionis iugi [p. 95] meditacione informat affectum superlucratur quinque maneries actuum meritoriorum in voluntate, condelectando legi Dei de omnibus istis quinque, quodlibet quinque bonorum diligendo in suo ordine, sed bonum preponderans magis care et omnia in mensura et pondere primi boni. Oportet autem activos ecclesie inter bonum et malum scire et discutere sive discernere ac deliberacione consultiva cognoscere, quomodo bonum complendum sit in opere. Unde duplex talentum activi geminatur, quando sciencia et consilium sanum in opere conpletur: et signanter attribuuntur activo duo talenta, tum propter scienciam et consilium, tum quia satis est sibi scire et discernere inter utile et inutile et quid utilium sit magis utile: cum constat quod discutere de gradibus malorum vel universaliter de omnibus malis foret activo inpertinens, et cognoscere utiliter quidquid foret nobis utilius esset statui activi viatoris inconpossibilis. Ideo de istis quinque combinacionibus, activis solum pertinent duo membra; unde apostolus Rom. viii. 26, Quid, inquit, oremus sicut oportet nescimus: unde de bonis mediis et operibus circa illa, quod foret expedicius, solum noverunt illi qui supernaturaliter Spiritu Domini ducti, ut patet de bonis fortune et nature; cum apostolus ter rogavit Deum propter amocionem stimuli carnis et non obtinuit, 2 Cor. xii. 8, 9. Sic et Moises stulto labore consumtus est, ut patet Exod. xviii. 18. Et multo magis nos ignoramus de multis agibilibus, quid foret nobis plus utile in bona expedicione nostra: bene ergo est sibi qui habet alteram istarum multitudinem talentorum [?et] apponit diligenciam ad corrigendum cum Deo meritorie talentum creditum geminando, quia indubie intrabit in gaudium Domini pro labore, emendo pro talento fructum centesimum; ubi habens secundum sui capacitatem bona naturalia vel donum intellectus, et nec utitur eis speculative nec practice, sed contra mandatum Domini involvit se terrenis negociis, spoliabitur perpetuo cunctis bonis.
+
+[ENGLISH]
+
+## ¶4 · 95.35–96.14
+
+> [p. 95] In noticia ergo istorum bonorum completa in actu vel [p. 96] opere stat conservacio predicti dominii, et in eorum defectu eius perdicio. Nec obest istam Scripturam sensum habere alterum plus splendentem, quia campus Scripture propter eius fertilitatem in floribus est longe copiosior quam est sufficiencia ecclesie ad carpendum; ymmo in qualibet eius parte potest, cui Deus donaverit, varios flores colligere et medicinas salubres conficere, alius sic et alius sic, sine repugnancia cum summo Medico, opus proprium bonum de genere secundum donaria ad hoc data. Thesaurus ergo qui est sapiencia increata, et consequenter eius carismata, ut omnia dona gracie ac dona nature vel fortune, quantum ad eorum dominium, conservantur in homine per amorem ordinatum potencie volitive, etc.
+
+[ENGLISH]
+
+## Notes
+
+## Transcription notes
+
+- **Omitted per §3.5 / kept in the English** (margin matter): reference 5. 1 Cor. xiii. S. (93.34).

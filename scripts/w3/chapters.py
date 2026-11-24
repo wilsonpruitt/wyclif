@@ -48,6 +48,18 @@ META = {  # per volume: what the scaffold cannot derive
                         parts=[(327, 'pen', 'De eucharistia et penitencia')],
                         # the Questio ad fratres after the Explicit of De penitencia (pp. 347-348; p. 345 is its title)
                         extra_heads=[(347, 'Questio ad fratres de sacramento altaris', 'quest', 'Questio ad fratres')]),
+    'civ-dom-1': dict(work_la='Tractatus de civili dominio, liber primus', work_en='On Civil Lordship, Book I',
+                      short='De civ. dom. I', editor='Reginald Lane Poole', year=1885, label='De civili dominio I',
+                      pilot='pilots/wyc-ecclesia-01a.md',
+                      # p. 1: the incipit and the two principles (Ius divinum…, Dominium naturale…) before Cap. I
+                      prologue=True,
+                      # Poole heads chapters with the bare numeral (I., XXIII.), not 'Capitulum' (B+ '# ' lines)
+                      roman_heads=True,
+                      # the medieval registrum (summary of the 44 chapters) after the Explicit, pp. 443-460
+                      extra_heads=[(443, 'Registrum', 'reg', 'Registrum')],
+                      # Poole's margin is a running English abstract (~24,700 words): NOT reproduced (as De incarn.;
+                      # Wilson's 'Go' 2026-11-24 took the recommendation, reversible)
+                      sidenotes=False),
 }
 TO_SUP = str.maketrans('0123456789', '⁰¹²³⁴⁵⁶⁷⁸⁹')
 MS_MARK = re.compile(r'^[A-D][¹1l]?\s*\.?\s*\d{1,3}\s*[a-d]\s*\.?$|^\d{2,3}\s*[a-d]?\s*\.$')
@@ -111,7 +123,9 @@ def main(slug, force=False):
                          # compendium's running 'Capitulum primum premittens' (2026-10-07)
                          or (t['t'] == 'CAPITULUM' and re.fullmatch(r'(UN|DUO)?(PRIMUM|SECUNDUM|TERCIUM|QUARTUM|QUINTUM|SEXTUM|'
                                                                     r'SEPTIMUM|OCTAVUM|NONUM|DECIMUM)\.?', toks[i + 1]['t']))))
-        if (t['head'] and t['t'].upper().startswith(('CAPITUL', 'CAP.'))) or numbered:
+        # (B+ heading tokens all carry ln 0, so no line test: a heading word that is ONLY a numeral is the chapter's)
+        roman = meta.get('roman_heads') and t['head'] and re.fullmatch(r'[IVXL]+\.?', t['t'])
+        if (t['head'] and t['t'].upper().startswith(('CAPITUL', 'CAP.'))) or numbered or roman:
             j = i + 1
             while j < len(toks) and (toks[j]['head'] or (numbered and j == i + 1)):
                 j += 1

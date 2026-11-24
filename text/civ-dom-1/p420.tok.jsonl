@@ -43,7 +43,7 @@
 {"t": "in", "leaf": 459, "row": 4, "ln": 5, "para": false, "head": false, "arg": false, "foot": false, "wi": 42, "pos": 42}
 {"t": "tota", "leaf": 459, "row": 4, "ln": 5, "para": false, "head": false, "arg": false, "foot": false, "wi": 43, "pos": 43}
 {"t": "ecclesia", "leaf": 459, "row": 4, "ln": 5, "para": false, "head": false, "arg": false, "foot": false, "wi": 44, "pos": 44}
-{"t": "mili‘tante.’", "leaf": 459, "row": 4, "ln": 5, "para": false, "head": false, "arg": false, "foot": false, "wi": 45, "pos": 45}
+{"t": "mili‘tante.’", "leaf": 459, "row": 4, "ln": 5, "para": false, "head": false, "arg": false, "foot": false, "wi": 44, "pos": 45}
 {"t": "Sic", "leaf": 459, "row": 5, "ln": 1, "para": false, "head": false, "arg": false, "foot": false, "wi": 46, "pos": 46}
 {"t": "enim", "leaf": 459, "row": 5, "ln": 1, "para": false, "head": false, "arg": false, "foot": false, "wi": 47, "pos": 47}
 {"t": "narrat", "leaf": 459, "row": 5, "ln": 1, "para": false, "head": false, "arg": false, "foot": false, "wi": 48, "pos": 48}
@@ -62,8 +62,8 @@
 {"t": "conqueritur", "leaf": 459, "row": 6, "ln": 2, "para": false, "head": false, "arg": false, "foot": false, "wi": 61, "pos": 61}
 {"t": "quomodo", "leaf": 459, "row": 6, "ln": 2, "para": false, "head": false, "arg": false, "foot": false, "wi": 62, "pos": 62}
 {"t": "ipse", "leaf": 459, "row": 6, "ln": 2, "para": false, "head": false, "arg": false, "foot": false, "wi": 63, "pos": 63}
-{"t": "solus", "leaf": 459, "row": 7, "ln": 3, "para": false, "head": false, "arg": false, "foot": false, "wi": 64, "pos": 64}
-{"t": "relictus", "leaf": 459, "row": 7, "ln": 3, "para": false, "head": false, "arg": false, "foot": false, "wi": 65, "pos": 65}
+{"t": "solus", "leaf": 459, "row": 6, "ln": 2, "para": false, "head": false, "arg": false, "foot": false, "wi": 63, "pos": 64}
+{"t": "relictus", "leaf": 459, "row": 6, "ln": 2, "para": false, "head": false, "arg": false, "foot": false, "wi": 63, "pos": 65}
 {"t": "est", "leaf": 459, "row": 7, "ln": 3, "para": false, "head": false, "arg": false, "foot": false, "wi": 66, "pos": 66}
 {"t": "in", "leaf": 459, "row": 7, "ln": 3, "para": false, "head": false, "arg": false, "foot": false, "wi": 67, "pos": 67}
 {"t": "fide", "leaf": 459, "row": 7, "ln": 3, "para": false, "head": false, "arg": false, "foot": false, "wi": 68, "pos": 68}
