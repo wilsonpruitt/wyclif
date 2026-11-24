@@ -25,7 +25,7 @@ status: draft
 
 ## ¶2 · 197.3–197.15
 
-> [p. 197] Secundo videtur ‘ius regis, ut ex eodem 1 Reg. viii. 11-17, ‘innuitur, non esse ius verum, sed solum pretensum, cum ‘sapit tiranidem: Hoc, inquit, est ius regis qui imperaturus est ‘in vobis: filios vestros tollet et ponet in curribus; et sic prolem utriusque sexus familiarem, terre nascencia, ac bestias, ‘cum cunctis que possident, ad votum accipiet tamquam sua, ‘ut ibi diffuse narratur quoad multos usus illicitos: quod nemo ‘dubitat non esse iustum simpliciter, cum Deut. xvii. 16, 17, ‘ubi tangitur regis constitucio, regi precipitur quod non multiplicet sibi equos, nec argenti et auri immensa pondera. Cum ‘ergo omnis lex legi Dei contraria sit iniqua, videtur quod ius ‘ibi recitatum sit solum ius nomine tenus; ut dictum est superius, capitulo xix., de rege, de dominio, et sibi similibus.’
+> [p. 197] Secundo videtur ‘ius regis, ut ex eodem 1 Reg. viii. 11-17, innuitur, non esse ius verum, sed solum pretensum, cum sapit tiranidem: Hoc, inquit, est ius regis qui imperaturus est in vobis: filios vestros tollet et ponet in curribus; et sic prolem utriusque sexus familiarem, terre nascencia, ac bestias, ‘cum cunctis que possident, ad votum accipiet tamquam sua, ut ibi diffuse narratur quoad multos usus illicitos: quod nemo dubitat non esse iustum simpliciter, cum Deut. xvii. 16, 17, ubi tangitur regis constitucio, regi precipitur quod non multiplicet sibi equos, nec argenti et auri immensa pondera. Cum ‘ergo omnis lex legi Dei contraria sit iniqua, videtur quod ius ibi recitatum sit solum ius nomine tenus; ut dictum est superius, capitulo xix., de rege, de dominio, et sibi similibus.’
 
 [ENGLISH]
 

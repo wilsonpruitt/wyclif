@@ -73,7 +73,7 @@ status: draft
 
 ## ¶10 · 450.25–451.5
 
-> [p. 450] Capitulum vicesimum secundum ostendit onustatem et periculositatem civilis dominii: onustatem, ex dificultate racionis reddende, quantum inferunt. Et elicit triplicem veritatem: prima, quod nemo iuste dominatur nisi ex lege perfecte libertatis sua possideat; secunda, quod lex ewangelica est necessaria cuicunque parti ecclesie; et tercia, quod non potest esse pax homini sine illa. Secundo declarat [p. 451] periculum civiliter dominandi, ex parte corporis et anime, sextuplici racione: et confirmando per apostolum, excludit hoc principium sophisticum, ‘Multi sancti erant divites, ergo ‘licet quolibet habundare diviciis’: et declarat quomodo debemus imitare divites Veteris Testamenti.
+> [p. 450] Capitulum vicesimum secundum ostendit onustatem et periculositatem civilis dominii: onustatem, ex dificultate racionis reddende, quantum inferunt. Et elicit triplicem veritatem: prima, quod nemo iuste dominatur nisi ex lege perfecte libertatis sua possideat; secunda, quod lex ewangelica est necessaria cuicunque parti ecclesie; et tercia, quod non potest esse pax homini sine illa. Secundo declarat [p. 451] periculum civiliter dominandi, ex parte corporis et anime, sextuplici racione: et confirmando per apostolum, excludit hoc principium sophisticum, ‘Multi sancti erant divites, ergo licet quolibet habundare diviciis’: et declarat quomodo debemus imitare divites Veteris Testamenti.
 
 [ENGLISH]
 

@@ -49,7 +49,7 @@ status: draft
 
 ## ¶6 · 281.3–281.15
 
-> [p. 281] Quod si obicitur, primo, Math. xvi. 19, Quodcunque ligaveris super terram erit ligatum in celis, et quodcunque solveris super terram erit solutum et in celis, quod ‘dictum est ‘Petro et omnibus successoribus suis;’ precipue dicitur quod istud verbum ex defectu intelligencie terret serviliter multos simplices Christianos, et alios decipit presumentes de plenitudine potestatis. Ideo supponendum est primo quod dictum Salvatoris sit necessarium de virtute sermonis, eo quod non est possibile sacerdotem vel laicum quidquam solvere vel ligare, nisi illa solucio vel ligacio sit in celis, nedum in celesti corpore quod continet orbem sublunarium et omnia que in illo sunt, sed in approbacione divina et nature angelice que sunt celi.
+> [p. 281] Quod si obicitur, primo, Math. xvi. 19, Quodcunque ligaveris super terram erit ligatum in celis, et quodcunque solveris super terram erit solutum et in celis, quod ‘dictum est Petro et omnibus successoribus suis;’ precipue dicitur quod istud verbum ex defectu intelligencie terret serviliter multos simplices Christianos, et alios decipit presumentes de plenitudine potestatis. Ideo supponendum est primo quod dictum Salvatoris sit necessarium de virtute sermonis, eo quod non est possibile sacerdotem vel laicum quidquam solvere vel ligare, nisi illa solucio vel ligacio sit in celis, nedum in celesti corpore quod continet orbem sublunarium et omnia que in illo sunt, sed in approbacione divina et nature angelice que sunt celi.
 
 [ENGLISH]
 
