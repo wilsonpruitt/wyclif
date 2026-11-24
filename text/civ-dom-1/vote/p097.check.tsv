@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks04wycl=3lcet		1	plate
+26	R2	latinworks04wycl=com2 | fordham=communiter | iohanniswycliffe0002wycl=communiter		3	accept
+27	DEL	latinworks04wycl=muniter | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+34	R5	latinworks04wycl=pollicie | fordham=pollicie | iohanniswycliffe0002wycl=pollicie		3	plate
+65	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=∅		3	accept
+66	R2	latinworks04wycl=infirmat | fordham=infirmat | iohanniswycliffe0002wycl=∅		3	accept
+99	DEL	latinworks04wycl=r | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+100	DEL	latinworks04wycl=00 | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+101	DEL	latinworks04wycl=rr | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+187	R5	latinworks04wycl=falsigrapho | fordham=falsigrapho | iohanniswycliffe0002wycl=falsigrapho		3	plate
+255	EDGE	latinworks04wycl=communibus | iohanniswycliffe0002wycl=communibus		2	accept

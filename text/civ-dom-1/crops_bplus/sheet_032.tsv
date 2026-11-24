@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+32.1	370	66	SUB	bt=et dampnari, | fordham= | vote=abuti sua in excommunicando
+32.2	370	71	BT-ONLY	bt=abuti | fordham= | vote=
+32.3	370	73	SUB	bt=sua in excommunicando | fordham= | vote=uel bonorum fortune
+32.4	370	126	BT-ONLY	bt=non agendo | fordham= | vote=
+32.5	370	135	SUB	bt=meritorium, | fordham= | vote=meriagendo torium
+32.6	370	194	BT-ONLY	bt=et | fordham= | vote=
+32.7	370	250	SUB	bt=Absit | fordham= | vote=alsit
+32.8	370	253	SUB	bt=te, | fordham= | vote=le

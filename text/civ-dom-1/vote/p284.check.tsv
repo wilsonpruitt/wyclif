@@ -1,0 +1,26 @@
+pos	rule	forms	support	voters	resolution
+40	R5	latinworks04wycl=paliet | fordham=paliet | iohanniswycliffe0002wycl=paliet		3	plate
+56	R3	latinworks04wycl=erit | fordham=exit | iohanniswycliffe0002wycl=erit		3	plate
+68	R5	latinworks04wycl=peccu | fordham=peccu | iohanniswycliffe0002wycl=peccu		3	plate
+69	R5	latinworks04wycl=niam | fordham=niam | iohanniswycliffe0002wycl=niam		3	plate
+89	DEL	latinworks04wycl=1 | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+90	DEL	latinworks04wycl=f | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+91	DEL	latinworks04wycl=f | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+92	DEL	latinworks04wycl=o | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+100	R2	latinworks04wycl=inb | fordham=inpertinens | iohanniswycliffe0002wycl=inpertinens		3	accept
+101	DEL	latinworks04wycl=pertinens | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+120	R5	latinworks04wycl=sophisticantibus | fordham=sophisticantibus | iohanniswycliffe0002wycl=sophisticantibus		3	plate
+130	DEL	latinworks04wycl=be | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+143	R3	latinworks04wycl=liat | fordham=ligat | iohanniswycliffe0002wycl=ligat		3	plate
+150	R2	latinworks04wycl=ciuo | fordham=quod | iohanniswycliffe0002wycl=quod		3	accept
+159	R3	latinworks04wycl=nat | fordham=ligat | iohanniswycliffe0002wycl=ligat		3	plate
+160	R3	latinworks04wycl=ue | fordham=uel | iohanniswycliffe0002wycl=uel		3	plate
+161	R2	latinworks04wycl=so1 | fordham=soluit | iohanniswycliffe0002wycl=soluit		3	accept
+191	R2	latinworks04wycl=retn | fordham=petri | iohanniswycliffe0002wycl=petri		3	accept
+196	R5	latinworks04wycl=acces | fordham=acces | iohanniswycliffe0002wycl=acces		3	plate
+242	EDGE	latinworks04wycl=quilibet | fordham=quilibet		2	accept
+243	EDGE	latinworks04wycl=sacerdos | fordham=sacerdos		2	accept
+244	THIN	latinworks04wycl=nte		1	plate
+245	EDGE	latinworks04wycl=ordinatus		1	accept
+246	THIN	latinworks04wycl=habetpotestatem		1	plate
+247	THIN	latinworks04wycl=sufficien93btem		1	plate

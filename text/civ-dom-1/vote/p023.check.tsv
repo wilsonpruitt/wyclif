@@ -1,0 +1,26 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=deficit | fordham=deficit		2	accept
+11	R2	latinworks04wycl=exercet | fordham=exercet | iohanniswycliffe0002wycl=∅		3	accept
+56	R5	latinworks04wycl=nabugodonosore | fordham=nabugodonosore | iohanniswycliffe0002wycl=nabugodonosore		3	plate
+66	R5	latinworks04wycl=uandorum | fordham=uandorum | iohanniswycliffe0002wycl=uandorum		3	plate
+137	R5	latinworks04wycl=ioicam | fordham=loicam | iohanniswycliffe0002wycl=loicam		3	plate
+181	DEL	latinworks04wycl=of | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+239	DEL	latinworks04wycl=e | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+246	R5	latinworks04wycl=prophe | fordham=prophe | iohanniswycliffe0002wycl=prophe		3	plate
+247	R5	latinworks04wycl=tandi | fordham=tandi | iohanniswycliffe0002wycl=tandi		3	plate
+259	R5	latinworks04wycl=hiis | fordham=hiis | iohanniswycliffe0002wycl=hiis		3	plate
+285	EDGE	latinworks04wycl=8 | iohanniswycliffe0002wycl=8		2	accept
+286	THIN	latinworks04wycl=nalugodonosore | iohanniswycliffe0002wycl=nabugodonosore		2	plate
+287	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+288	THIN	latinworks04wycl=nabug | iohanniswycliffe0002wycl=nabug		2	plate
+289	THIN	latinworks04wycl=11 | iohanniswycliffe0002wycl=ir		2	plate
+290	THIN	latinworks04wycl=septem | iohanniswycliffe0002wycl=sefiemi		2	plate
+291	EDGE	latinworks04wycl=dictorum | iohanniswycliffe0002wycl=dictorum		2	accept
+292	EDGE	latinworks04wycl=modorum | iohanniswycliffe0002wycl=modorum		2	accept
+293	THIN	latinworks04wycl=see | iohanniswycliffe0002wycl=see		2	plate
+294	THIN	latinworks04wycl=the | iohanniswycliffe0002wycl=the		2	plate
+295	THIN	latinworks04wycl=extract | iohanniswycliffe0002wycl=extract		2	plate
+296	THIN	latinworks04wycl=from | iohanniswycliffe0002wycl=from		2	plate
+297	THIN	latinworks04wycl=igrosseteste		1	plate
+298	EDGE	latinworks04wycl=supra		1	accept
+299	THIN	latinworks04wycl=p		1	plate

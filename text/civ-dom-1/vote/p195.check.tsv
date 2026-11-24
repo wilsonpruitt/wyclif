@@ -1,0 +1,30 @@
+pos	rule	forms	support	voters	resolution
+30	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+34	R4a	latinworks04wycl=iesus | fordham=iesus | iohanniswycliffe0002wycl=lesus		3	accept
+35	R2	latinworks04wycl=ciuitatem | fordham=ciuitatem | iohanniswycliffe0002wycl=ciwtafem		3	accept
+46	R5	latinworks04wycl=quirina | fordham=quirina | iohanniswycliffe0002wycl=quirina		3	plate
+69	R5	latinworks04wycl=bede | fordham=bede | iohanniswycliffe0002wycl=bede		3	plate
+72	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+73	R5	latinworks04wycl=iii | fordham=iii | iohanniswycliffe0002wycl=iii		3	plate
+80	R5	latinworks04wycl=caipha | fordham=caipha | iohanniswycliffe0002wycl=caypha		3	plate
+89	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=n		3	accept
+101	R5	latinworks04wycl=eleazar | fordham=eleazar | iohanniswycliffe0002wycl=eleazar		3	plate
+105	R5	latinworks04wycl=simeon | fordham=simeon | iohanniswycliffe0002wycl=simeon		3	plate
+107	R5	latinworks04wycl=solippus | fordham=solippus | iohanniswycliffe0002wycl=solippus		3	plate
+110	R5	latinworks04wycl=caiphas | fordham=caiphas | iohanniswycliffe0002wycl=caiphas		3	plate
+120	R5	latinworks04wycl=hii | fordham=hii | iohanniswycliffe0002wycl=hii		3	plate
+151	R5	latinworks04wycl=inmixtionem | fordham=inmixtionem | iohanniswycliffe0002wycl=inmixtionem		3	plate
+199	R2	latinworks04wycl=it | fordham=∅ | iohanniswycliffe0002wycl=it		3	accept
+206	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=∅		3	accept
+207	R2	latinworks04wycl=auaros | fordham=auaros | iohanniswycliffe0002wycl=∅		3	accept
+208	R4	latinworks04wycl=aposto | fordham=apostolorum | iohanniswycliffe0002wycl=aposto		3	plate
+209	THIN	latinworks04wycl=ty | fordham=∅		2	plate
+210	THIN	latinworks04wycl=rum | fordham=∅		2	plate
+215	R3	latinworks04wycl=minus | fordham=minus | iohanniswycliffe0002wycl=i		3	plate
+216	R2	latinworks04wycl=bonum | fordham=bonum | iohanniswycliffe0002wycl=inia		3	accept
+242	R5	latinworks04wycl=solicitudinibus | fordham=solicitudinibus | iohanniswycliffe0002wycl=solicitudinibus		3	plate
+254	R2	latinworks04wycl=primo | fordham=primo | iohanniswycliffe0002wycl=∅		3	accept
+259	THIN	latinworks04wycl=illicita | fordham=illicita		2	plate
+260	THIN	latinworks04wycl=cum | fordham=cum		2	plate
+261	THIN	latinworks04wycl=deus | fordham=deus		2	plate
+271	THIN	latinworks04wycl=god		1	plate

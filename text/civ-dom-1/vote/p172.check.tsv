@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=penitus		1	accept
+1	THIN	latinworks04wycl=opcracionis		1	plate
+2	EDGE	latinworks04wycl=nimietate		1	accept
+3	THIN	latinworks04wycl=contempnanl		1	plate
+4	EDGE	latinworks04wycl=sed		1	accept
+5	THIN	latinworks04wycl=quieli		1	plate
+6	THIN	latinworks04wycl=conlemplantes		1	plate
+7	EDGE	latinworks04wycl=sorbeant | iohanniswycliffe0002wycl=sorbeant		2	accept
+8	EDGE	latinworks04wycl=quod | iohanniswycliffe0002wycl=quod		2	accept
+13	R3	latinworks04wycl=refundant | fordham=refundant | iohanniswycliffe0002wycl=resed		3	plate
+14	R2	latinworks04wycl=sed | fordham=sed | iohanniswycliffe0002wycl=∅		3	accept
+22	R3	latinworks04wycl=esi | fordham=est | iohanniswycliffe0002wycl=est		3	plate
+37	THIN	latinworks04wycl=conf		1	plate
+38	THIN	latinworks04wycl=tempauua		1	plate
+39	THIN	latinworks04wycl=s		1	plate
+40	THIN	latinworks04wycl=uua		1	plate
+41	THIN	latinworks04wycl=acuua		1	plate
+275	DEL	latinworks04wycl=the | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+283	THIN	latinworks04wycl=nociuior | iohanniswycliffe0002wycl=nociuior		2	plate

@@ -1,0 +1,25 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=et | fordham=et		2	accept
+7	R5	latinworks04wycl=israheliticus | fordham=israheliticus | iohanniswycliffe0002wycl=israheliticus		3	plate
+32	R5	latinworks04wycl=achar | fordham=achar | iohanniswycliffe0002wycl=achar		3	plate
+33	R5	latinworks04wycl=iudeo | fordham=iudeo | iohanniswycliffe0002wycl=iudeo		3	plate
+38	R5	latinworks04wycl=palium | fordham=palium | iohanniswycliffe0002wycl=palium		3	plate
+41	R5	latinworks04wycl=ciclos | fordham=ciclos | iohanniswycliffe0002wycl=ciclos		3	plate
+47	R5	latinworks04wycl=iosue | fordham=iosue | iohanniswycliffe0002wycl=iosue		3	plate
+48	R5	latinworks04wycl=uii | fordham=uii | iohanniswycliffe0002wycl=uii		3	plate
+49	R3	latinworks04wycl=i | fordham=1 | iohanniswycliffe0002wycl=r		3	plate
+86	R5	latinworks04wycl=moabite | fordham=moabite | iohanniswycliffe0002wycl=moabite		3	plate
+91	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=zuoz		3	accept
+92	R3	latinworks04wycl=est | fordham=est | iohanniswycliffe0002wycl=es		3	plate
+94	R2	latinworks04wycl=idolum | fordham=idolum | iohanniswycliffe0002wycl=zdozum		3	accept
+95	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=zn		3	accept
+97	R2	latinworks04wycl=nec | fordham=nec | iohanniswycliffe0002wycl=mec		3	accept
+106	R3	latinworks04wycl=est | fordham=est | iohanniswycliffe0002wycl=es		3	plate
+115	R5	latinworks04wycl=saule | fordham=saule | iohanniswycliffe0002wycl=saule		3	plate
+116	R2	latinworks04wycl=1 | fordham=1 | iohanniswycliffe0002wycl=∅		3	accept
+138	R5	latinworks04wycl=achior | fordham=achior | iohanniswycliffe0002wycl=achior		3	plate
+141	R5	latinworks04wycl=oloferni | fordham=oloferni | iohanniswycliffe0002wycl=oloferni		3	plate
+142	R5	latinworks04wycl=iudith | fordham=iudith | iohanniswycliffe0002wycl=iudith		3	plate
+143	R5	latinworks04wycl=u | fordham=u | iohanniswycliffe0002wycl=u		3	plate
+169	R5	latinworks04wycl=hiis | fordham=hiis | iohanniswycliffe0002wycl=hiis		3	plate
+287	EDGE	latinworks04wycl=procedere | iohanniswycliffe0002wycl=procedere		2	accept

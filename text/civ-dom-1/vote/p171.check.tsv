@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=uolo | fordham=uolo		2	accept
+1	EDGE	latinworks04wycl=inquit | fordham=inquit		2	accept
+2	EDGE	latinworks04wycl=quinque | fordham=quinque		2	accept
+4	R3	latinworks04wycl=sensu | fordham=sense | iohanniswycliffe0002wycl=sensu		3	plate
+7	R3	latinworks04wycl=ui | fordham=ut | iohanniswycliffe0002wycl=ut		3	plate
+38	R5	latinworks04wycl=eligibilius | fordham=eligibilius | iohanniswycliffe0002wycl=eligibilius		3	plate
+43	R4	latinworks04wycl=aere | fordham=are | iohanniswycliffe0002wycl=are		3	plate
+173	R5	latinworks04wycl=accessorie | fordham=accessorie | iohanniswycliffe0002wycl=accessorie		3	plate
+228	R3	latinworks04wycl=hinc | fordham=hinc | iohanniswycliffe0002wycl=me		3	plate
+231	R5	latinworks04wycl=redemtor | fordham=redemtor | iohanniswycliffe0002wycl=redemtor		3	plate
+241	R3	latinworks04wycl=studium | fordham=stadium | iohanniswycliffe0002wycl=sfudium		3	plate
+242	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=im		3	accept
+246	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+249	R2	latinworks04wycl=ut | fordham=ut | iohanniswycliffe0002wycl=wf		3	accept
+254	R2	latinworks04wycl=nec | fordham=nec | iohanniswycliffe0002wycl=mec		3	accept

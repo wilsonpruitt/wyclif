@@ -1,0 +1,9 @@
+pos	rule	forms	support	voters	resolution
+33	R3	latinworks04wycl=necessariis | fordham=necessariis | iohanniswycliffe0002wycl=necessaris		3	plate
+62	R5	latinworks04wycl=uendicacio | fordham=uendicacio | iohanniswycliffe0002wycl=uendicacio		3	plate
+106	R5	latinworks04wycl=acomodem | fordham=acomodem | iohanniswycliffe0002wycl=acomodem		3	plate
+117	R5	latinworks04wycl=illicenciatus | fordham=illicenciatus | iohanniswycliffe0002wycl=illicenciatus		3	plate
+177	R5	latinworks04wycl=autorizet | fordham=autorizet | iohanniswycliffe0002wycl=autorizet		3	plate
+200	R5	latinworks04wycl=acomodansaway | fordham=acomodans | iohanniswycliffe0002wycl=acomodans		3	plate
+240	R2	latinworks04wycl=mfreewiii | fordham=inurbane | iohanniswycliffe0002wycl=inurbane		3	accept
+241	DEL	latinworks04wycl=urbane | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept

@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+33	R5	latinworks04wycl=hiis | fordham=hiis | iohanniswycliffe0002wycl=hiis		3	plate
+44	R3	latinworks04wycl=sapiunt | fordham=sapient | iohanniswycliffe0002wycl=sapiunt		3	plate
+64	R3	latinworks04wycl=natu | fordham=naturale | iohanniswycliffe0002wycl=naturale		3	plate
+65	DEL	latinworks04wycl=ale | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+74	R5	latinworks04wycl=inpugnabile | fordham=inpugnabile | iohanniswycliffe0002wycl=inpugnabile		3	plate
+82	R5	latinworks04wycl=communicabile | fordham=communicabile | iohanniswycliffe0002wycl=communicabile		3	plate
+84	DEL	latinworks04wycl=7 | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+87	R5	latinworks04wycl=originans | fordham=originans | iohanniswycliffe0002wycl=originans		3	plate
+121	R2	latinworks04wycl=fatn | fordham=patri | iohanniswycliffe0002wycl=patri		3	accept
+141	R5	latinworks04wycl=ministraliter | fordham=ministraliter | iohanniswycliffe0002wycl=ministraliter		3	plate
+245	R5	latinworks04wycl=talliata | fordham=talliata | iohanniswycliffe0002wycl=talliata		3	plate

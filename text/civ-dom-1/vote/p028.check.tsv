@@ -1,0 +1,27 @@
+pos	rule	forms	support	voters	resolution
+65	R5	latinworks04wycl=iii | fordham=iii | iohanniswycliffe0002wycl=iii		3	plate
+136	R5	latinworks04wycl=rom | fordham=rom | iohanniswycliffe0002wycl=rom		3	plate
+138	R3	latinworks04wycl=1 | fordham=i | iohanniswycliffe0002wycl=1		3	plate
+141	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=zuoz		3	accept
+142	R3	latinworks04wycl=est | fordham=est | iohanniswycliffe0002wycl=es		3	plate
+144	R2	latinworks04wycl=polestas | fordham=potestas | iohanniswycliffe0002wycl=fofeszas		3	accept
+155	R6	latinworks04wycl=t | fordham=∅ | iohanniswycliffe0002wycl=t		3	plate
+194	R5	latinworks04wycl=uohcione | fordham=uolicione | iohanniswycliffe0002wycl=uolicione		3	plate
+203	R5	latinworks04wycl=emibile | fordham=emibile | iohanniswycliffe0002wycl=emibile		3	plate
+215	R5	latinworks04wycl=aput | fordham=aput | iohanniswycliffe0002wycl=aput		3	plate
+260	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+262	R3	latinworks04wycl=3 | fordham=31 | iohanniswycliffe0002wycl=31		3	plate
+283	EDGE	latinworks04wycl=tribuitur | iohanniswycliffe0002wycl=tribuitur		2	accept
+284	THIN	latinworks04wycl=6 | iohanniswycliffe0002wycl=∅		2	plate
+285	EDGE	latinworks04wycl=quoniam | iohanniswycliffe0002wycl=quoniam		2	accept
+286	EDGE	latinworks04wycl=in | iohanniswycliffe0002wycl=in		2	accept
+287	EDGE	latinworks04wycl=margine | iohanniswycliffe0002wycl=margine		2	accept
+288	EDGE	latinworks04wycl=stat | iohanniswycliffe0002wycl=stat		2	accept
+289	THIN	latinworks04wycl=unde | iohanniswycliffe0002wycl=zzde		2	plate
+290	EDGE	latinworks04wycl=quod | iohanniswycliffe0002wycl=quod		2	accept
+291	EDGE	latinworks04wycl=fortasse | iohanniswycliffe0002wycl=fortasse		2	accept
+292	EDGE	latinworks04wycl=non | iohanniswycliffe0002wycl=non		2	accept
+293	THIN	latinworks04wycl=reiiciendum | iohanniswycliffe0002wycl=reiiciendum		2	plate
+294	EDGE	latinworks04wycl=est | iohanniswycliffe0002wycl=est		2	accept
+295	EDGE	latinworks04wycl=10 | iohanniswycliffe0002wycl=10		2	accept
+296	THIN	latinworks04wycl=poet		1	plate

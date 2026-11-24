@@ -1,0 +1,14 @@
+pos	rule	forms	support	voters	resolution
+6	R4	latinworks04wycl=de80d | fordham=de | iohanniswycliffe0002wycl=de80d		3	plate
+54	R2	latinworks04wycl=cordoti | fordham=corpori | iohanniswycliffe0002wycl=corpori		3	accept
+93	R5	latinworks04wycl=uenumdatum | fordham=uenumdatum | iohanniswycliffe0002wycl=uenumdatum		3	plate
+96	R5	latinworks04wycl=rom | fordham=rom | iohanniswycliffe0002wycl=rom		3	plate
+97	R5	latinworks04wycl=uii | fordham=uii | iohanniswycliffe0002wycl=uii		3	plate
+98	R2	latinworks04wycl=14 | fordham=14 | iohanniswycliffe0002wycl=r		3	accept
+127	R2	latinworks04wycl=ims | fordham=in | iohanniswycliffe0002wycl=in		3	accept
+167	R5	latinworks04wycl=datore | fordham=datore | iohanniswycliffe0002wycl=datore		3	plate
+171	R5	latinworks04wycl=ysa | fordham=ysa | iohanniswycliffe0002wycl=ysa		3	plate
+173	R2	latinworks04wycl=1 | fordham=1 | iohanniswycliffe0002wycl=r		3	accept
+201	DEL	latinworks04wycl=dis | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+211	GAP	et ab eis ipsum privare,	2	3	plate
+257	R2	latinworks04wycl=eciam | fordham=eciam | iohanniswycliffe0002wycl=∅		3	accept

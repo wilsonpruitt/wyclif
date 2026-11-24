@@ -1,0 +1,43 @@
+pos	rule	forms	support	voters	resolution
+17	R3	latinworks04wycl=cata | fordham=peccata | iohanniswycliffe0002wycl=peccata		3	plate
+21	R5	latinworks04wycl=rom | fordham=rom | iohanniswycliffe0002wycl=rom		3	plate
+22	R5	latinworks04wycl=uiii | fordham=uiii | iohanniswycliffe0002wycl=uiii		3	plate
+26	INS	spiritus	2	3	accept
+31	R3	latinworks04wycl=spiritus | fordham=pulcherrime | iohanniswycliffe0002wycl=pulcherrime		3	plate
+32	DEL	latinworks04wycl=cherrime | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+35	R2	latinworks04wycl=si | fordham=si | iohanniswycliffe0002wycl=sz		3	accept
+38	R3	latinworks04wycl=nolis | fordham=nobis | iohanniswycliffe0002wycl=nobis		3	plate
+41	R3	latinworks04wycl=nos | fordham=nos | iohanniswycliffe0002wycl=70		3	plate
+48	R5	latinworks04wycl=dominabili | fordham=dominabili | iohanniswycliffe0002wycl=dominabili		3	plate
+58	R3	latinworks04wycl=pugnandum | fordham=inpugnandum | iohanniswycliffe0002wycl=inpugnandum		3	plate
+65	INS	et acquirere	2	3	accept
+72	DEL	latinworks04wycl=acquirere | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+79	INS	quod	2	3	accept
+82	R5	latinworks04wycl=dominabilibus | fordham=dominabilibus | iohanniswycliffe0002wycl=dominabilibus		3	plate
+85	R5	latinworks04wycl=summefructiferum | fordham=summefructiferum | iohanniswycliffe0002wycl=summefructiferum		3	plate
+87	DEL	latinworks04wycl=ahegrantof | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+104	R2	latinworks04wycl=alsrtquidquam | fordham=donat | iohanniswycliffe0002wycl=donat		3	accept
+105	INS	quidquam	2	3	accept
+112	INS	patet	2	3	accept
+112	R5	latinworks04wycl=rom | fordham=rom | iohanniswycliffe0002wycl=rom		3	plate
+113	R5	latinworks04wycl=uiii | fordham=uiii | iohanniswycliffe0002wycl=uiii		3	plate
+129	R2	latinworks04wycl=sorium | fordham=accessorium | iohanniswycliffe0002wycl=accessorium		3	accept
+138	INS	quod	2	3	accept
+138	R5	latinworks04wycl=ridiculosa | fordham=ridiculosa | iohanniswycliffe0002wycl=ridiculosa		3	plate
+153	INS	ex	2	3	accept
+160	R2	latinworks04wycl=iscomainedthe | fordham=esse | iohanniswycliffe0002wycl=esse		3	accept
+161	INS	intelligibile	2	3	accept
+164	THIN	latinworks04wycl=necessano		1	plate
+165	THIN	latinworks04wycl=mest		1	plate
+174	R2	latinworks04wycl=andtherefore | fordham=cuiuslibet | iohanniswycliffe0002wycl=cuiuslibet		3	accept
+175	DEL	latinworks04wycl=libet | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+183	R2	latinworks04wycl=asttacsfper | fordham=et | iohanniswycliffe0002wycl=et		3	accept
+184	INS	per	2	3	accept
+191	DEL	latinworks04wycl=cs5eeanueefhls | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+200	INS	potest	2	3	accept
+208	INS	plenam	2	3	accept
+219	R5	latinworks04wycl=rom | fordham=rom | iohanniswycliffe0002wycl=rom		3	plate
+220	R5	latinworks04wycl=uiii | fordham=uiii | iohanniswycliffe0002wycl=uiii		3	plate
+222	R2	latinworks04wycl=si | fordham=si | iohanniswycliffe0002wycl=s7		3	accept
+226	THIN	latinworks04wycl=fiho		1	plate
+227	THIN	latinworks04wycl=pepercii		1	plate

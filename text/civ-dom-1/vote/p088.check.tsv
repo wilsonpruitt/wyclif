@@ -1,0 +1,33 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks04wycl=exercenlur		1	plate
+1	THIN	latinworks04wycl=peruenicnl		1	plate
+2	EDGE	latinworks04wycl=ad		1	accept
+3	EDGE	latinworks04wycl=illam		1	accept
+4	THIN	latinworks04wycl=ciuilatem		1	plate
+5	EDGE	latinworks04wycl=ubi		1	accept
+6	THIN	latinworks04wycl=kereditas		1	plate
+7	THIN	latinworks04wycl=elernitas		1	plate
+8	THIN	latinworks04wycl=esl		1	plate
+9	EDGE	latinworks04wycl=ubi | fordham=ubi		2	accept
+10	EDGE	latinworks04wycl=non | fordham=non		2	accept
+11	EDGE	latinworks04wycl=habet | fordham=habet		2	accept
+12	EDGE	latinworks04wycl=nisi | fordham=nisi		2	accept
+13	THIN	latinworks04wycl=iusius | fordham=iustus		2	plate
+14	EDGE	latinworks04wycl=locum | fordham=locum		2	accept
+15	EDGE	latinworks04wycl=nisi | fordham=nisi		2	accept
+16	EDGE	latinworks04wycl=sapiens | fordham=sapiens		2	accept
+17	EDGE	latinworks04wycl=principatum | fordham=principatum		2	accept
+18	EDGE	latinworks04wycl=ibi | fordham=ibi		2	accept
+19	THIN	latinworks04wycl=possidebunl | fordham=possidebunt		2	plate
+41	R3	latinworks04wycl=7 | fordham=7 | iohanniswycliffe0002wycl=2		3	plate
+72	DEL	latinworks04wycl=i0 | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+85	R2	latinworks04wycl=distimnrit | fordham=distinguit | iohanniswycliffe0002wycl=z		3	accept
+96	R2	latinworks04wycl=bcmum | fordham=bonum | iohanniswycliffe0002wycl=bonum		3	accept
+148	R2	latinworks04wycl=deum | fordham=deum | iohanniswycliffe0002wycl=∅		3	accept
+173	R2	latinworks04wycl=us | fordham=eius | iohanniswycliffe0002wycl=eius		3	accept
+177	R3	latinworks04wycl=dupiciter | fordham=dupliciter | iohanniswycliffe0002wycl=85		3	plate
+178	R2	latinworks04wycl=intelligd | fordham=intelligi | iohanniswycliffe0002wycl=∅		3	accept
+179	R2	latinworks04wycl=uel | fordham=uel | iohanniswycliffe0002wycl=∅		3	accept
+181	R2	latinworks04wycl=sit | fordham=sit | iohanniswycliffe0002wycl=∅		3	accept
+183	R5	latinworks04wycl=equiparancie | fordham=equiparancie | iohanniswycliffe0002wycl=equiparancie		3	plate
+184	R2	latinworks04wycl=uirtuosorum | fordham=uirtuosorum | iohanniswycliffe0002wycl=uirtuo		3	accept

@@ -1,0 +1,21 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=de | fordham=de		2	accept
+26	R5	latinworks04wycl=equiparancie | fordham=equiparancie | iohanniswycliffe0002wycl=equiparancie		3	plate
+59	R3	latinworks04wycl=1 | fordham=i | iohanniswycliffe0002wycl=1		3	plate
+61	R5	latinworks04wycl=iii | fordham=iii | iohanniswycliffe0002wycl=iii		3	plate
+63	R3	latinworks04wycl=dei | fordham=dei | iohanniswycliffe0002wycl=ier		3	plate
+83	R5	latinworks04wycl=iudam | fordham=iudam | iohanniswycliffe0002wycl=iudam		3	plate
+85	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+96	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+101	R3	latinworks04wycl=mocio | fordham=modo | iohanniswycliffe0002wycl=modo		3	plate
+109	R3	latinworks04wycl=mimicus | fordham=inimicus | iohanniswycliffe0002wycl=inimicus		3	plate
+112	R5	latinworks04wycl=x | fordham=x | iohanniswycliffe0002wycl=x		3	plate
+115	R2	latinworks04wycl=dihgii | fordham=diligit | iohanniswycliffe0002wycl=diligit		3	accept
+116	R2	latinworks04wycl=iniquilalcm | fordham=iniquitatem | iohanniswycliffe0002wycl=iniquitatem		3	accept
+135	R5	latinworks04wycl=uiii | fordham=uiii | iohanniswycliffe0002wycl=uiii		3	plate
+177	R3	latinworks04wycl=amici | fordham=amici | iohanniswycliffe0002wycl=amiti		3	plate
+186	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=mom		3	accept
+194	R3	latinworks04wycl=faciat | fordham=faciat | iohanniswycliffe0002wycl=facia		3	plate
+266	R5	latinworks04wycl=maliuolenciam | fordham=maliuolenciam | iohanniswycliffe0002wycl=maliuolenciam		3	plate
+268	R5	latinworks04wycl=impeditiuam | fordham=impeditiuam | iohanniswycliffe0002wycl=impeditiuam		3	plate
+278	THIN	latinworks04wycl=equiparancie | fordham=equiparancie		2	plate

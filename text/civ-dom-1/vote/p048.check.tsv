@@ -1,0 +1,32 @@
+pos	rule	forms	support	voters	resolution
+2	R5	latinworks04wycl=regnaciones | fordham=regnaciones | iohanniswycliffe0002wycl=regnaciones		3	plate
+26	R5	latinworks04wycl=grossiciem | fordham=grossiciem | iohanniswycliffe0002wycl=grossiciem		3	plate
+34	R5	latinworks04wycl=rom | fordham=rom | iohanniswycliffe0002wycl=rom		3	plate
+35	R5	latinworks04wycl=uiii | fordham=uiii | iohanniswycliffe0002wycl=uiii		3	plate
+36	THIN	latinworks04wycl=15 | iohanniswycliffe0002wycl=15		2	plate
+37	THIN	latinworks04wycl=accei | iohanniswycliffe0002wycl=accefistis		2	plate
+38	THIN	latinworks04wycl=pislis | iohanniswycliffe0002wycl=∅		2	plate
+41	R2	latinworks04wycl=adopcioiis | fordham=adopcionis | iohanniswycliffe0002wycl=adoperonts		3	accept
+42	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=zn		3	accept
+45	GLUE2	Abba,Paler;		3	keep Paler;
+46	INS	pater	2	3	accept
+58	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+59	R5	latinworks04wycl=u | fordham=u | iohanniswycliffe0002wycl=u		3	plate
+62	R2	latinworks04wycl=beati | fordham=beati | iohanniswycliffe0002wycl=zeai		3	accept
+92	R5	latinworks04wycl=uolibile | fordham=uolibile | iohanniswycliffe0002wycl=uolibile		3	plate
+111	R2	latinworks04wycl=thmgs | fordham=utitur | iohanniswycliffe0002wycl=utitur		3	accept
+112	GAP	cuius non habet	2	3	plate
+146	R5	latinworks04wycl=dominatiuo | fordham=dominatiuo | iohanniswycliffe0002wycl=dominatiuo		3	plate
+184	R3	latinworks04wycl=1 | fordham=i | iohanniswycliffe0002wycl=1		3	plate
+185	R5	latinworks04wycl=thimoth | fordham=thimoth | iohanniswycliffe0002wycl=thimoth		3	plate
+190	R3	latinworks04wycl=presiat | fordham=prestat | iohanniswycliffe0002wycl=fresa		3	plate
+193	R5	latinworks04wycl=habunde | fordham=habunde | iohanniswycliffe0002wycl=habunde		3	plate
+194	R5	latinworks04wycl=adfruendum | fordham=adfruendum | iohanniswycliffe0002wycl=adfruendum		3	plate
+228	R5	latinworks04wycl=rom | fordham=rom | iohanniswycliffe0002wycl=rom		3	plate
+229	R5	latinworks04wycl=uiii | fordham=uiii | iohanniswycliffe0002wycl=uiii		3	plate
+231	R2	latinworks04wycl=scimus | fordham=scimus | iohanniswycliffe0002wycl=sezmus		3	accept
+240	R5	latinworks04wycl=hiis | fordham=hiis | iohanniswycliffe0002wycl=his		3	plate
+244	R3	latinworks04wycl=uocati | fordham=uocati | iohanniswycliffe0002wycl=uocali		3	plate
+246	R4a	latinworks04wycl=sancii | fordham=sancti | iohanniswycliffe0002wycl=sancii		3	accept
+267	R5	latinworks04wycl=usumfructus | fordham=usumfructus | iohanniswycliffe0002wycl=usumfructus		3	plate
+273	R3	latinworks04wycl=illis | fordham=illis | iohanniswycliffe0002wycl=ilis		3	plate

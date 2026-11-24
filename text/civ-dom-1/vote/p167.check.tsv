@@ -1,0 +1,14 @@
+pos	rule	forms	support	voters	resolution
+51	R5	latinworks04wycl=coagit | fordham=coagit | iohanniswycliffe0002wycl=coagit		3	plate
+137	R3	latinworks04wycl=statui | fordham=status | iohanniswycliffe0002wycl=statui		3	plate
+151	R2	latinworks04wycl=nubenl | fordham=nubent | iohanniswycliffe0002wycl=nulentur		3	accept
+152	R2	latinworks04wycl=nec | fordham=nec | iohanniswycliffe0002wycl=∅		3	accept
+153	R2	latinworks04wycl=nubentur | fordham=nubentur | iohanniswycliffe0002wycl=∅		3	accept
+159	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+184	R5	latinworks04wycl=ewangelista | fordham=ewangelista | iohanniswycliffe0002wycl=ewangelista		3	plate
+208	R5	latinworks04wycl=uii | fordham=uii | iohanniswycliffe0002wycl=uii		3	plate
+210	R2	latinworks04wycl=qui | fordham=qui | iohanniswycliffe0002wycl=qwi		3	accept
+215	R3	latinworks04wycl=bene | fordham=bene | iohanniswycliffe0002wycl=lene		3	plate
+216	R3	latinworks04wycl=facit | fordham=facit | iohanniswycliffe0002wycl=facil		3	plate
+220	R3	latinworks04wycl=iunxit | fordham=iunxit | iohanniswycliffe0002wycl=unxit		3	plate
+223	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=n		3	accept

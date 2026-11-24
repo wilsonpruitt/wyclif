@@ -1,0 +1,25 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=cuicunque | fordham=cuicunque		2	accept
+15	R5	latinworks04wycl=affectores | fordham=affectores | iohanniswycliffe0002wycl=affectores		3	plate
+16	R2	latinworks04wycl=dei | fordham=dei | iohanniswycliffe0002wycl=iiei		3	accept
+106	THIN	latinworks04wycl=leritime | fordham=legitime		2	plate
+107	THIN	latinworks04wycl=ac | fordham=ac		2	plate
+108	THIN	latinworks04wycl=meritorie | fordham=meritorie		2	plate
+115	R2	latinworks04wycl=item | fordham=item | iohanniswycliffe0002wycl=of		3	accept
+123	R4a	latinworks04wycl=hns | fordham=hiis | iohanniswycliffe0002wycl=hiis		3	accept
+128	THIN	latinworks04wycl=pubhcum | fordham=publicum		2	plate
+129	THIN	latinworks04wycl=adiuuare | fordham=adiuuare		2	plate
+130	THIN	latinworks04wycl=so | fordham=∅		2	plate
+177	R3	latinworks04wycl=declarato | fordham=declarato | iohanniswycliffe0002wycl=de		3	plate
+184	R2	latinworks04wycl=publicum | fordham=publicum | iohanniswycliffe0002wycl=publ		3	accept
+187	R5	latinworks04wycl=deoneracione | fordham=deoneracione | iohanniswycliffe0002wycl=deoneracione		3	plate
+202	R2	latinworks04wycl=lntiuendum | fordham=influendum | iohanniswycliffe0002wycl=influendum		3	accept
+220	THIN	latinworks04wycl=seculan | fordham=seculari		2	plate
+221	THIN	latinworks04wycl=exigere | fordham=exigere		2	plate
+222	THIN	latinworks04wycl=iuxta | fordham=iuxta		2	plate
+223	THIN	latinworks04wycl=legem | fordham=legem		2	plate
+224	THIN	latinworks04wycl=christi | fordham=christi		2	plate
+235	R2	latinworks04wycl=diuiciis | fordham=diuiciis | iohanniswycliffe0002wycl=∅		3	accept
+236	R2	latinworks04wycl=debet | fordham=debet | iohanniswycliffe0002wycl=∅		3	accept
+254	EDGE	latinworks04wycl=christi | fordham=christi		2	accept
+255	EDGE	latinworks04wycl=subire | fordham=subire		2	accept

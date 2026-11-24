@@ -1,0 +1,28 @@
+pos	rule	forms	support	voters	resolution
+117	R3	latinworks04wycl=dominatur | fordham=dominator | iohanniswycliffe0002wycl=dominatur		3	plate
+118	R5	latinworks04wycl=tyranisando | fordham=tyranisando | iohanniswycliffe0002wycl=tyranisando		3	plate
+125	R5	latinworks04wycl=tyranniset | fordham=tyranniset | iohanniswycliffe0002wycl=tyranniset		3	plate
+141	R5	latinworks04wycl=uiii | fordham=uiii | iohanniswycliffe0002wycl=uiii		3	plate
+148	R2	latinworks04wycl=ipsi | fordham=ipsi | iohanniswycliffe0002wycl=zsz		3	accept
+158	R5	latinworks04wycl=regnaciones | fordham=regnaciones | iohanniswycliffe0002wycl=regnaciones		3	plate
+167	R3	latinworks04wycl=lure | fordham=iure | iohanniswycliffe0002wycl=iure		3	plate
+206	R3	latinworks04wycl=ideo | fordham=idea | iohanniswycliffe0002wycl=ideo		3	plate
+269	EDGE	latinworks04wycl=21 | iohanniswycliffe0002wycl=21		2	accept
+270	EDGE	latinworks04wycl=deo | iohanniswycliffe0002wycl=deo		2	accept
+271	EDGE	latinworks04wycl=conieci | iohanniswycliffe0002wycl=conieci		2	accept
+272	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+273	THIN	latinworks04wycl=dicto | iohanniswycliffe0002wycl=dzco		2	plate
+274	EDGE	latinworks04wycl=28 | iohanniswycliffe0002wycl=28		2	accept
+275	THIN	latinworks04wycl=adiciam | iohanniswycliffe0002wycl=adicium		2	plate
+276	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+277	THIN	latinworks04wycl=addiciam | iohanniswycliffe0002wycl=addiczan		2	plate
+278	THIN	latinworks04wycl=20 | iohanniswycliffe0002wycl=∅		2	plate
+279	EDGE	latinworks04wycl=superius | iohanniswycliffe0002wycl=superius		2	accept
+280	THIN	latinworks04wycl=presumably | iohanniswycliffe0002wycl=presumably		2	plate
+281	THIN	latinworks04wycl=tractatu | iohanniswycliffe0002wycl=ractatu		2	plate
+282	EDGE	latinworks04wycl=primo | iohanniswycliffe0002wycl=primo		2	accept
+283	EDGE	latinworks04wycl=cf | iohanniswycliffe0002wycl=cf		2	accept
+284	EDGE	latinworks04wycl=supra | iohanniswycliffe0002wycl=supra		2	accept
+285	THIN	latinworks04wycl=p | iohanniswycliffe0002wycl=p		2	plate
+286	EDGE	latinworks04wycl=2 | iohanniswycliffe0002wycl=2		2	accept
+287	THIN	latinworks04wycl=n | iohanniswycliffe0002wycl=n		2	plate

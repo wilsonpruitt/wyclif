@@ -1,0 +1,22 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=solum | fordham=solum		2	accept
+1	EDGE	latinworks04wycl=fortis | fordham=fortis		2	accept
+2	EDGE	latinworks04wycl=ut | fordham=ut		2	accept
+8	R5	latinworks04wycl=uiii | fordham=uiii | iohanniswycliffe0002wycl=uiii		3	plate
+21	R2	latinworks04wycl=14 | fordham=∅ | iohanniswycliffe0002wycl=14		3	accept
+36	R3	latinworks04wycl=cantas | fordham=caritas | iohanniswycliffe0002wycl=caritas		3	plate
+39	R3	latinworks04wycl=fructus | fordham=fructus | iohanniswycliffe0002wycl=ructus		3	plate
+51	R5	latinworks04wycl=superinduicio | fordham=superinduicio | iohanniswycliffe0002wycl=superinduicio		3	plate
+83	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=∅		3	accept
+98	DEL	latinworks04wycl=37a | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+109	R5	latinworks04wycl=comentariis | fordham=comentariis | iohanniswycliffe0002wycl=comentaris		3	plate
+117	R2	latinworks04wycl=ultima | fordham=ultima | iohanniswycliffe0002wycl=ztma		3	accept
+131	R3	latinworks04wycl=dei | fordham=dei | iohanniswycliffe0002wycl=det		3	plate
+139	R2	latinworks04wycl=sicut | fordham=sicut | iohanniswycliffe0002wycl=szcul		3	accept
+178	R2	latinworks04wycl=uirlus | fordham=uirtus | iohanniswycliffe0002wycl=uz7us		3	accept
+184	R5	latinworks04wycl=mediauit | fordham=mediauit | iohanniswycliffe0002wycl=mediauit		3	plate
+212	R5	latinworks04wycl=solicitudinibus | fordham=solicitudinibus | iohanniswycliffe0002wycl=solicitudinibus		3	plate
+229	R2	latinworks04wycl=temporalibus | fordham=temporalibus | iohanniswycliffe0002wycl=∅		3	accept
+232	R2	latinworks04wycl=quanto | fordham=quanto | iohanniswycliffe0002wycl=∅		3	accept
+237	R2	latinworks04wycl=dileccionem | fordham=dileccionem | iohanniswycliffe0002wycl=dilectemporalibus		3	accept
+246	THIN	latinworks04wycl=conbeing		1	plate

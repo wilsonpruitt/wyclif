@@ -1,0 +1,10 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=ad | fordham=ad		2	accept
+55	R2	latinworks04wycl=administratorie | fordham=administratorie | iohanniswycliffe0002wycl=admzmzsiraforie		3	accept
+108	R4	latinworks04wycl=c0ii | fordham=coll | iohanniswycliffe0002wycl=coll		3	plate
+109	R4	latinworks04wycl=iii | fordham=iii | iohanniswycliffe0002wycl=ii		3	plate
+113	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=zz		3	accept
+114	R2	latinworks04wycl=nomine | fordham=nomine | iohanniswycliffe0002wycl=zomzne		3	accept
+115	R3	latinworks04wycl=domini | fordham=domini | iohanniswycliffe0002wycl=domni		3	plate
+148	R5	latinworks04wycl=caritatiuum | fordham=caritatiuum | iohanniswycliffe0002wycl=caritatiuum		3	plate
+159	R5	latinworks04wycl=gramatico | fordham=gramatico | iohanniswycliffe0002wycl=gramatico		3	plate

@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=sibi | fordham=sibi		2	accept
+8	R5	latinworks04wycl=inobediencior | fordham=inobediencior | iohanniswycliffe0002wycl=inobediencior		3	plate
+14	R6	latinworks04wycl=t | fordham=∅ | iohanniswycliffe0002wycl=t		3	plate
+32	R5	latinworks04wycl=bassum | fordham=bassum | iohanniswycliffe0002wycl=bassum		3	plate
+78	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=rot		3	accept
+80	R5	latinworks04wycl=uenialitas | fordham=uenialitas | iohanniswycliffe0002wycl=uenialitas		3	plate
+82	R5	latinworks04wycl=excusabilitas | fordham=excusabilitas | iohanniswycliffe0002wycl=excusabilitas		3	plate
+89	R5	latinworks04wycl=corespondent | fordham=corespondent | iohanniswycliffe0002wycl=corespondent		3	plate
+155	R4	latinworks04wycl=20grauius | fordham=grauius | iohanniswycliffe0002wycl=20grauius		3	plate
+198	R2	latinworks04wycl=ad | fordham=ad | iohanniswycliffe0002wycl=25ad		3	accept
+231	R5	latinworks04wycl=sensibilitatem | fordham=sensibilitatem | iohanniswycliffe0002wycl=sensibilitatem		3	plate
+252	R3	latinworks04wycl=uel | fordham=uel | iohanniswycliffe0002wycl=uelis		3	plate
+260	EDGE	latinworks04wycl=ioseph | fordham=ioseph		2	accept
+261	THIN	latinworks04wycl=acremreamply		1	plate

@@ -1,0 +1,11 @@
+pos	rule	forms	support	voters	resolution
+22	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+115	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=etis		3	plate
+153	R3	latinworks04wycl=ista | fordham=ista | iohanniswycliffe0002wycl=sta		3	plate
+158	R3	latinworks04wycl=aliis | fordham=aliis | iohanniswycliffe0002wycl=alis		3	plate
+216	R5	latinworks04wycl=rom | fordham=rom | iohanniswycliffe0002wycl=rom		3	plate
+219	R3	latinworks04wycl=alius | fordham=alius | iohanniswycliffe0002wycl=aus		3	plate
+221	R2	latinworks04wycl=inter | fordham=inter | iohanniswycliffe0002wycl=znfer		3	accept
+223	R4	latinworks04wycl=el | fordham=et | iohanniswycliffe0002wycl=el		3	plate
+240	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=quinto		3	plate
+241	R2	latinworks04wycl=quinto3l | fordham=quinto | iohanniswycliffe0002wycl=∅		3	accept

@@ -1,0 +1,41 @@
+pos	rule	forms	support	voters	resolution
+1	R5	latinworks04wycl=beniamyn | fordham=beniamyn | iohanniswycliffe0002wycl=beniamyn		3	plate
+3	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+4	R3	latinworks04wycl=xlii | fordham=xlii | iohanniswycliffe0002wycl=xli		3	plate
+7	R3	latinworks04wycl=filii | fordham=filii | iohanniswycliffe0002wycl=fili		3	plate
+8	R5	latinworks04wycl=rachelis | fordham=rachelis | iohanniswycliffe0002wycl=rachelis		3	plate
+17	R2	latinworks04wycl=equiualent | fordham=equiualent | iohanniswycliffe0002wycl=∅		3	accept
+21	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+22	R3	latinworks04wycl=xluiii | fordham=xluiii | iohanniswycliffe0002wycl=xluii		3	plate
+27	R2	latinworks04wycl=sismat | fordham=signat | iohanniswycliffe0002wycl=signat		3	accept
+88	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+105	R5	latinworks04wycl=corespondenter | fordham=corespondenter | iohanniswycliffe0002wycl=corespondenter		3	plate
+209	R5	latinworks04wycl=x | fordham=x | iohanniswycliffe0002wycl=x		3	plate
+233	R2	latinworks04wycl=minus | fordham=minus | iohanniswycliffe0002wycl=zzzus		3	accept
+234	R3	latinworks04wycl=uidet | fordham=uidet | iohanniswycliffe0002wycl=uide		3	plate
+236	R3	latinworks04wycl=plus | fordham=plus | iohanniswycliffe0002wycl=alus		3	plate
+252	EDGE	latinworks04wycl=3		1	accept
+253	EDGE	latinworks04wycl=xluiii		1	accept
+254	EDGE	latinworks04wycl=cod		1	accept
+255	EDGE	latinworks04wycl=47		1	accept
+256	EDGE	latinworks04wycl=sicut		1	accept
+257	EDGE	latinworks04wycl=cod		1	accept
+258	EDGE	latinworks04wycl=sic		1	accept
+259	EDGE	latinworks04wycl=4		1	accept
+260	EDGE	latinworks04wycl=ecclesie		1	accept
+261	EDGE	latinworks04wycl=cod		1	accept
+262	EDGE	latinworks04wycl=ecclesia		1	accept
+263	EDGE	latinworks04wycl=28		1	accept
+264	EDGE	latinworks04wycl=aggregatum		1	accept
+265	EDGE	latinworks04wycl=cod		1	accept
+266	EDGE	latinworks04wycl=agregatum		1	accept
+267	EDGE	latinworks04wycl=10		1	accept
+268	THIN	latinworks04wycl=greg		1	plate
+269	THIN	latinworks04wycl=moral		1	plate
+270	EDGE	latinworks04wycl=ui		1	accept
+271	EDGE	latinworks04wycl=37		1	accept
+272	EDGE	latinworks04wycl=61		1	accept
+273	THIN	latinworks04wycl=uol		1	plate
+274	EDGE	latinworks04wycl=i		1	accept
+275	EDGE	latinworks04wycl=210		1	accept
+276	THIN	latinworks04wycl=b		1	plate

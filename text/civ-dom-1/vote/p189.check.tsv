@@ -1,0 +1,24 @@
+pos	rule	forms	support	voters	resolution
+7	R3	latinworks04wycl=officii | fordham=offici | iohanniswycliffe0002wycl=officii		3	plate
+20	R3	latinworks04wycl=premiandos | fordham=premiandos | iohanniswycliffe0002wycl=premiando		3	plate
+54	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=mom		3	accept
+55	R2	latinworks04wycl=tirnere | fordham=timere | iohanniswycliffe0002wycl=lwmere		3	accept
+59	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=el		3	accept
+63	R2	latinworks04wycl=ipsa | fordham=ipsa | iohanniswycliffe0002wycl=wwpsa		3	accept
+68	R3	latinworks04wycl=tibi | fordham=tibi | iohanniswycliffe0002wycl=libi		3	plate
+69	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=zn		3	accept
+82	R2	latinworks04wycl=si | fordham=si | iohanniswycliffe0002wycl=s7		3	accept
+86	R3	latinworks04wycl=time | fordham=time | iohanniswycliffe0002wycl=lime		3	plate
+87	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=mon		3	accept
+103	R2	latinworks04wycl=fecit | fordham=fait | iohanniswycliffe0002wycl=fecit		3	accept
+168	R5	latinworks04wycl=ellicit | fordham=ellicit | iohanniswycliffe0002wycl=ellicit		3	plate
+175	R2	latinworks04wycl=recris | fordham=regis | iohanniswycliffe0002wycl=regis		3	accept
+180	DEL	latinworks04wycl=s | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+194	R2	latinworks04wycl=lesres | fordham=leges | iohanniswycliffe0002wycl=leges		3	accept
+197	R3	latinworks04wycl=dei | fordham=dei | iohanniswycliffe0002wycl=de		3	plate
+199	R5	latinworks04wycl=sanxiendo | fordham=sanxiendo | iohanniswycliffe0002wycl=sanxiendo		3	plate
+203	R2	latinworks04wycl=lesres | fordham=leges | iohanniswycliffe0002wycl=leges		3	accept
+212	DEL	latinworks04wycl=c | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+245	R3	latinworks04wycl=terre | fordham=yerre | iohanniswycliffe0002wycl=ferre		3	plate
+246	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=el		3	accept
+256	R3	latinworks04wycl=eius | fordham=eius | iohanniswycliffe0002wycl=erus		3	plate

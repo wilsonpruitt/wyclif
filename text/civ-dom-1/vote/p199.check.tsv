@@ -1,0 +1,83 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=simpliciter		1	accept
+1	EDGE	latinworks04wycl=totam | iohanniswycliffe0002wycl=totam		2	accept
+2	EDGE	latinworks04wycl=ecclesiam | iohanniswycliffe0002wycl=ecclesiam		2	accept
+3	EDGE	latinworks04wycl=pure | iohanniswycliffe0002wycl=pure		2	accept
+4	EDGE	latinworks04wycl=secundum | iohanniswycliffe0002wycl=secundum		2	accept
+5	EDGE	latinworks04wycl=legem | iohanniswycliffe0002wycl=legem		2	accept
+6	EDGE	latinworks04wycl=ewangelicam | iohanniswycliffe0002wycl=ewangelicam		2	accept
+7	EDGE	latinworks04wycl=regulare | iohanniswycliffe0002wycl=regulare		2	accept
+8	EDGE	latinworks04wycl=cum | iohanniswycliffe0002wycl=cum		2	accept
+9	EDGE	latinworks04wycl=melius | iohanniswycliffe0002wycl=melius		2	accept
+10	EDGE	latinworks04wycl=foret | iohanniswycliffe0002wycl=foret		2	accept
+11	EDGE	latinworks04wycl=quod | iohanniswycliffe0002wycl=quod		2	accept
+12	EDGE	latinworks04wycl=peccatum | iohanniswycliffe0002wycl=peccatum		2	accept
+13	EDGE	latinworks04wycl=populi | iohanniswycliffe0002wycl=populi		2	accept
+14	THIN	latinworks04wycl=illud | iohanniswycliffe0002wycl=billd		2	plate
+15	EDGE	latinworks04wycl=officium | iohanniswycliffe0002wycl=officium		2	accept
+16	EDGE	latinworks04wycl=non | iohanniswycliffe0002wycl=non		2	accept
+17	EDGE	latinworks04wycl=exigat | iohanniswycliffe0002wycl=exigat		2	accept
+18	EDGE	latinworks04wycl=sed | iohanniswycliffe0002wycl=sed		2	accept
+19	EDGE	latinworks04wycl=seruaret | iohanniswycliffe0002wycl=seruaret		2	accept
+20	EDGE	latinworks04wycl=ex | iohanniswycliffe0002wycl=ex		2	accept
+21	EDGE	latinworks04wycl=integro | iohanniswycliffe0002wycl=integro		2	accept
+22	EDGE	latinworks04wycl=regulam | iohanniswycliffe0002wycl=regulam		2	accept
+23	EDGE	latinworks04wycl=caritatis | iohanniswycliffe0002wycl=caritatis		2	accept
+24	EDGE	latinworks04wycl=ut | iohanniswycliffe0002wycl=ut		2	accept
+25	EDGE	latinworks04wycl=melius | iohanniswycliffe0002wycl=melius		2	accept
+26	EDGE	latinworks04wycl=simpliciter | iohanniswycliffe0002wycl=simpliciter		2	accept
+27	EDGE	latinworks04wycl=foret | iohanniswycliffe0002wycl=foret		2	accept
+28	EDGE	latinworks04wycl=quod | iohanniswycliffe0002wycl=quod		2	accept
+29	EDGE	latinworks04wycl=nemo | iohanniswycliffe0002wycl=nemo		2	accept
+30	EDGE	latinworks04wycl=sentencia | iohanniswycliffe0002wycl=sentencia		2	accept
+31	EDGE	latinworks04wycl=mortis | iohanniswycliffe0002wycl=mortis		2	accept
+32	EDGE	latinworks04wycl=plecteretur | iohanniswycliffe0002wycl=plecteretur		2	accept
+33	EDGE	latinworks04wycl=et | iohanniswycliffe0002wycl=et		2	accept
+34	EDGE	latinworks04wycl=tamen | iohanniswycliffe0002wycl=tamen		2	accept
+35	EDGE	latinworks04wycl=multiplicato | iohanniswycliffe0002wycl=multiplicato		2	accept
+36	EDGE	latinworks04wycl=reatu | iohanniswycliffe0002wycl=reatu		2	accept
+37	THIN	latinworks04wycl=ultimati | iohanniswycliffe0002wycl=ultimati		2	plate
+38	EDGE	latinworks04wycl=supplicii | iohanniswycliffe0002wycl=supplicii		2	accept
+39	EDGE	latinworks04wycl=est | iohanniswycliffe0002wycl=est		2	accept
+40	EDGE	latinworks04wycl=expedicius | iohanniswycliffe0002wycl=expedicius		2	accept
+41	EDGE	latinworks04wycl=esse | iohanniswycliffe0002wycl=esse		2	accept
+42	EDGE	latinworks04wycl=reges | iohanniswycliffe0002wycl=reges		2	accept
+43	EDGE	latinworks04wycl=ergo | iohanniswycliffe0002wycl=ergo		2	accept
+44	EDGE	latinworks04wycl=a | iohanniswycliffe0002wycl=a		2	accept
+45	EDGE	latinworks04wycl=malo | iohanniswycliffe0002wycl=malo		2	accept
+46	EDGE	latinworks04wycl=est | iohanniswycliffe0002wycl=est		2	accept
+47	EDGE	latinworks04wycl=quod | iohanniswycliffe0002wycl=quod		2	accept
+48	EDGE	latinworks04wycl=reges | iohanniswycliffe0002wycl=reges		2	accept
+49	EDGE	latinworks04wycl=terre | iohanniswycliffe0002wycl=terre		2	accept
+50	EDGE	latinworks04wycl=uel | iohanniswycliffe0002wycl=uel		2	accept
+51	EDGE	latinworks04wycl=sue | iohanniswycliffe0002wycl=sue		2	accept
+52	EDGE	latinworks04wycl=leges | iohanniswycliffe0002wycl=leges		2	accept
+53	EDGE	latinworks04wycl=sunt | iohanniswycliffe0002wycl=sunt		2	accept
+54	EDGE	latinworks04wycl=utiles | iohanniswycliffe0002wycl=utiles		2	accept
+55	EDGE	latinworks04wycl=etc | iohanniswycliffe0002wycl=etc		2	accept
+56	HEAD	XXVIII.			plate
+65	R5	latinworks04wycl=tyranmzantibus | fordham=tyrannizantibus | iohanniswycliffe0002wycl=tyrannizantibus		3	plate
+71	R2	latinworks04wycl=nam | fordham=nam | iohanniswycliffe0002wycl=mam		3	accept
+79	R3	latinworks04wycl=etecause | fordham=et | iohanniswycliffe0002wycl=es		3	plate
+84	R5	latinworks04wycl=facilime | fordham=facilime | iohanniswycliffe0002wycl=facilime		3	plate
+98	R5	latinworks04wycl=tyrannizantibus | fordham=tyrannizantibus | iohanniswycliffe0002wycl=tyrannizantibus		3	plate
+109	R5	latinworks04wycl=petr | fordham=petr | iohanniswycliffe0002wycl=petr		3	plate
+112	R3	latinworks04wycl=serui | fordham=serui | iohanniswycliffe0002wycl=serue		3	plate
+113	R3	latinworks04wycl=subditi | fordham=subditi | iohanniswycliffe0002wycl=subdit		3	plate
+115	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=n		3	accept
+119	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=mon		3	accept
+120	R2	latinworks04wycl=iantum | fordham=tantum | iohanniswycliffe0002wycl=fanium		3	accept
+122	R3	latinworks04wycl=el | fordham=et | iohanniswycliffe0002wycl=ei		3	plate
+123	R3	latinworks04wycl=modeslis | fordham=modestis | iohanniswycliffe0002wycl=modestus		3	plate
+151	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=eto		3	plate
+157	R3	latinworks04wycl=potest | fordham=potent | iohanniswycliffe0002wycl=potest		3	plate
+160	R2	latinworks04wycl=sequitur | fordham=sequitur | iohanniswycliffe0002wycl=s		3	accept
+175	R2	latinworks04wycl=1 | fordham=1 | iohanniswycliffe0002wycl=r		3	accept
+178	R3	latinworks04wycl=iugo | fordham=iugo | iohanniswycliffe0002wycl=zugo		3	plate
+180	R2	latinworks04wycl=serui | fordham=serui | iohanniswycliffe0002wycl=seroz		3	accept
+193	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=∅		3	accept
+196	R3	latinworks04wycl=ne | fordham=ne | iohanniswycliffe0002wycl=ine		3	plate
+213	R4	latinworks04wycl=cciuilia | fordham=ciuilia | iohanniswycliffe0002wycl=cciuilia		3	plate
+220	R2	latinworks04wycl=item | fordham=item | iohanniswycliffe0002wycl=∅		3	accept
+222	R2	latinworks04wycl=ipso | fordham=ipso | iohanniswycliffe0002wycl=∅		3	accept
+223	R2	latinworks04wycl=quod | fordham=quod | iohanniswycliffe0002wycl=∅		3	accept

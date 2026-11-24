@@ -1,0 +1,21 @@
+pos	rule	forms	support	voters	resolution
+46	DEL	latinworks04wycl=to | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+47	R5	latinworks04wycl=rom | fordham=rom | iohanniswycliffe0002wycl=rom		3	plate
+54	R5	latinworks04wycl=damp | fordham=damp | iohanniswycliffe0002wycl=dam		3	plate
+56	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=zuoz		3	accept
+59	INS~	faciunt | factunt	2	3	accept faciunt
+72	R5	latinworks04wycl=tirannis | fordham=tirannis | iohanniswycliffe0002wycl=tirannis		3	plate
+93	R5	latinworks04wycl=tyrannizandi | fordham=tyrannizandi | iohanniswycliffe0002wycl=tyrannizandi		3	plate
+110	DEL	latinworks04wycl=if | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+172	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+177	R6	latinworks04wycl=rom | fordham=rom | iohanniswycliffe0002wycl=∅		3	plate
+184	R4	latinworks04wycl=t | fordham=∅ | iohanniswycliffe0002wycl=tt		3	plate
+186	R2	latinworks04wycl=m | fordham=in | iohanniswycliffe0002wycl=rom		3	accept
+188	R2	latinworks04wycl=occasionahter | fordham=occasionaliter | iohanniswycliffe0002wycl=∅		3	accept
+189	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=∅		3	accept
+199	R2	latinworks04wycl=alteri | fordham=alteri | iohanniswycliffe0002wycl=∅		3	accept
+209	R3	latinworks04wycl=peccandum | fordham=peccandum | iohanniswycliffe0002wycl=dum		3	plate
+223	R5	latinworks04wycl=tyrannizent | fordham=tyrannizent | iohanniswycliffe0002wycl=tyrannizent		3	plate
+234	R2	latinworks04wycl=operi | fordham=operi | iohanniswycliffe0002wycl=∅		3	accept
+241	R2	latinworks04wycl=subtracbciones | fordham=subtracciones | iohanniswycliffe0002wycl=subtracoperi		3	accept
+253	DEL	latinworks04wycl=we | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept

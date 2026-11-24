@@ -1,0 +1,39 @@
+pos	rule	forms	support	voters	resolution
+4	R5	latinworks04wycl=cesaris | fordham=cesaris | iohanniswycliffe0002wycl=cesaris		3	plate
+5	R5	latinworks04wycl=nummisma | fordham=nummisma | iohanniswycliffe0002wycl=nummisma		3	plate
+9	DEL	latinworks04wycl=61b | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+10	R5	latinworks04wycl=cesari | fordham=cesari | iohanniswycliffe0002wycl=cesari		3	plate
+15	R3	latinworks04wycl=hine | fordham=hinc | iohanniswycliffe0002wycl=hinc		3	plate
+17	R3	latinworks04wycl=i | fordham=1 | iohanniswycliffe0002wycl=1		3	plate
+19	R3	latinworks04wycl=i | fordham=ii | iohanniswycliffe0002wycl=ll		3	plate
+20	INS	1	2	3	accept
+36	R2	latinworks04wycl=pro | fordham=pro | iohanniswycliffe0002wycl=bro		3	accept
+41	R3	latinworks04wycl=constitui | fordham=constituti | iohanniswycliffe0002wycl=constituti		3	plate
+46	R3	latinworks04wycl=1 | fordham=11 | iohanniswycliffe0002wycl=11		3	plate
+50	R3	latinworks04wycl=uila | fordham=uita | iohanniswycliffe0002wycl=uia		3	plate
+51	R5	latinworks04wycl=nabochodonozor | fordham=nabochodonozor | iohanniswycliffe0002wycl=iuabochodonozor		3	plate
+58	R5	latinworks04wycl=christianissimorum | fordham=christianissimorum | iohanniswycliffe0002wycl=christianissimorum		3	plate
+77	INS	approbatum	2	3	accept
+86	INS	regis in	2	3	accept
+174	R5	latinworks04wycl=ministraliter | fordham=ministraliter | iohanniswycliffe0002wycl=ministraliter		3	plate
+178	R5	latinworks04wycl=regulacio | fordham=regulacio | iohanniswycliffe0002wycl=regulacio		3	plate
+212	R5	latinworks04wycl=rom | fordham=rom | iohanniswycliffe0002wycl=rom		3	plate
+214	R2	latinworks04wycl=12 | fordham=12 | iohanniswycliffe0002wycl=r		3	accept
+223	THIN	latinworks04wycl=sublimioribus | fordham=sublimioribus		2	plate
+224	THIN	latinworks04wycl=subdita | fordham=subdita		2	plate
+225	THIN	latinworks04wycl=sit | fordham=sit		2	plate
+234	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=uoz		3	accept
+235	R3	latinworks04wycl=cst | fordham=est | iohanniswycliffe0002wycl=es		3	plate
+237	R2	latinworks04wycl=potestas | fordham=potestas | iohanniswycliffe0002wycl=ozesas		3	accept
+248	R3	latinworks04wycl=itaque | fordham=itaque | iohanniswycliffe0002wycl=iaque		3	plate
+254	R3	latinworks04wycl=resistiizo | fordham=resistit | iohanniswycliffe0002wycl=resisti		3	plate
+275	THIN	latinworks04wycl=attcstatus		1	plate
+276	EDGE	latinworks04wycl=cod		1	accept
+277	THIN	latinworks04wycl=atcstatus		1	plate
+278	EDGE	latinworks04wycl=9		1	accept
+279	THIN	latinworks04wycl=huiusnodi		1	plate
+280	EDGE	latinworks04wycl=cod		1	accept
+281	EDGE	latinworks04wycl=huius		1	accept
+282	EDGE	latinworks04wycl=18		1	accept
+283	THIN	latinworks04wycl=debct		1	plate
+284	THIN	latinworks04wycl=adddl		1	plate

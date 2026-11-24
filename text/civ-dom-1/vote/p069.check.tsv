@@ -1,0 +1,65 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks04wycl=22dgenus		1	plate
+22	R3	latinworks04wycl=i | fordham=1 | iohanniswycliffe0002wycl=x		3	plate
+24	R5	latinworks04wycl=u | fordham=u | iohanniswycliffe0002wycl=u		3	plate
+27	R3	latinworks04wycl=dei | fordham=dei | iohanniswycliffe0002wycl=det		3	plate
+28	R2	latinworks04wycl=cofiserual | fordham=conseruat | iohanniswycliffe0002wycl=conseruat		3	accept
+32	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+34	R2	latinworks04wycl=4 | fordham=4 | iohanniswycliffe0002wycl=∅		3	accept
+37	R4	latinworks04wycl=el | fordham=et | iohanniswycliffe0002wycl=el		3	plate
+40	R3	latinworks04wycl=querit | fordham=querit | iohanniswycliffe0002wycl=queri		3	plate
+45	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+46	R3	latinworks04wycl=xxiii | fordham=xxiii | iohanniswycliffe0002wycl=xxii		3	plate
+60	R5	latinworks04wycl=sangwis | fordham=sangwis | iohanniswycliffe0002wycl=sangwis		3	plate
+61	R3	latinworks04wycl=iusius | fordham=iustus | iohanniswycliffe0002wycl=ustus		3	plate
+79	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+83	R2	latinworks04wycl=amen | fordham=amen | iohanniswycliffe0002wycl=azien		3	accept
+98	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+109	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=el		3	accept
+110	R3	latinworks04wycl=si | fordham=si | iohanniswycliffe0002wycl=st		3	plate
+119	R3	latinworks04wycl=filii | fordham=filii | iohanniswycliffe0002wycl=fili		3	plate
+120	R2	latinworks04wycl=persecutorunl | fordham=persecutorum | iohanniswycliffe0002wycl=∅		3	accept
+128	R2	latinworks04wycl=generacionis | fordham=generacionis | iohanniswycliffe0002wycl=∅		3	accept
+136	R2	latinworks04wycl=it | fordham=∅ | iohanniswycliffe0002wycl=it		3	accept
+153	R3	latinworks04wycl=domi | fordham=dominium | iohanniswycliffe0002wycl=dominium		3	plate
+154	DEL	latinworks04wycl=in | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+155	DEL	latinworks04wycl=nium | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+242	R5	latinworks04wycl=illegaliter | fordham=illegaliter | iohanniswycliffe0002wycl=illegaliter		3	plate
+254	R4	latinworks04wycl=of | fordham=∅ | iohanniswycliffe0002wycl=doer		3	plate
+257	R3	latinworks04wycl=presciti | fordham=presciti | iohanniswycliffe0002wycl=presci		3	plate
+261	R2	latinworks04wycl=carismata | fordham=carismata | iohanniswycliffe0002wycl=∅		3	accept
+262	R3	latinworks04wycl=cari | fordham=caritatis | iohanniswycliffe0002wycl=∅		3	plate
+263	DEL	latinworks04wycl=are | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+264	R2	latinworks04wycl=tatis | fordham=∅ | iohanniswycliffe0002wycl=tatis		3	accept
+273	THIN	latinworks04wycl=gloriamsomefaiiaway		1	plate
+274	EDGE	latinworks04wycl=13		1	accept
+275	EDGE	latinworks04wycl=uno		1	accept
+276	THIN	latinworks04wycl=oinnes		1	plate
+277	EDGE	latinworks04wycl=cod		1	accept
+278	EDGE	latinworks04wycl=omnes		1	accept
+279	EDGE	latinworks04wycl=uno		1	accept
+280	EDGE	latinworks04wycl=11		1	accept
+281	EDGE	latinworks04wycl=io		1	accept
+282	THIN	latinworks04wycl=chrys		1	plate
+283	EDGE	latinworks04wycl=in		1	accept
+284	EDGE	latinworks04wycl=matth		1	accept
+285	THIN	latinworks04wycl=hom		1	plate
+286	THIN	latinworks04wycl=lxxiu		1	plate
+287	THIN	latinworks04wycl=uol		1	plate
+288	THIN	latinworks04wycl=uii		1	plate
+289	EDGE	latinworks04wycl=715		1	accept
+290	THIN	latinworks04wycl=seq		1	plate
+291	THIN	latinworks04wycl=who		1	plate
+292	THIN	latinworks04wycl=howeuer		1	plate
+293	THIN	latinworks04wycl=furnishes		1	plate
+294	EDGE	latinworks04wycl=only		1	accept
+295	THIN	latinworks04wycl=the		1	plate
+296	THIN	latinworks04wycl=general		1	plate
+297	EDGE	latinworks04wycl=sense		1	accept
+298	THIN	latinworks04wycl=of		1	plate
+299	THIN	latinworks04wycl=what		1	plate
+300	THIN	latinworks04wycl=wycliffe		1	plate
+301	THIN	latinworks04wycl=giues		1	plate
+302	EDGE	latinworks04wycl=as		1	accept
+303	EDGE	latinworks04wycl=a		1	accept
+304	THIN	latinworks04wycl=quotation		1	plate

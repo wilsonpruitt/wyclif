@@ -1,0 +1,23 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks04wycl=tohannes		1	plate
+1	EDGE	latinworks04wycl=inquit		1	accept
+2	THIN	latinworks04wycl=rusicus		1	plate
+3	EDGE	latinworks04wycl=e		1	accept
+4	THIN	latinworks04wycl=piscaor		1	plate
+5	THIN	latinworks04wycl=indocus		1	plate
+6	THIN	latinworks04wycl=c		1	plate
+7	EDGE	latinworks04wycl=unde		1	accept
+8	THIN	latinworks04wycl=iua		1	plate
+9	EDGE	latinworks04wycl=uox | fordham=uox		2	accept
+10	EDGE	latinworks04wycl=obsecro | fordham=obsecro		2	accept
+11	EDGE	latinworks04wycl=in | fordham=in		2	accept
+12	EDGE	latinworks04wycl=principio | fordham=principio		2	accept
+13	THIN	latinworks04wycl=eral | fordham=erat		2	plate
+43	GAP	principium, propter nobis possibile et non propter illud quod	2	3	plate
+58	R5	latinworks04wycl=patrisantibus | fordham=patrisantibus | iohanniswycliffe0002wycl=patrisantibus		3	plate
+95	R3	latinworks04wycl=indubie | fordham=dubie | iohanniswycliffe0002wycl=indubie		3	plate
+119	R3	latinworks04wycl=libertas | fordham=libertas | iohanniswycliffe0002wycl=liberas		3	plate
+147	R5	latinworks04wycl=adam | fordham=adam | iohanniswycliffe0002wycl=adam		3	plate
+195	R5	latinworks04wycl=adam | fordham=adam | iohanniswycliffe0002wycl=adam		3	plate
+209	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+210	R5	latinworks04wycl=iii | fordham=iii | iohanniswycliffe0002wycl=iii		3	plate

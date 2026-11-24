@@ -1,0 +1,24 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=loquimini | fordham=loquimini		2	accept
+5	R2	latinworks04wycl=ckrislo | fordham=christo | iohanniswycliffe0002wycl=christo		3	accept
+11	R3	latinworks04wycl=aui | fordham=aut | iohanniswycliffe0002wycl=aut		3	plate
+12	R5	latinworks04wycl=azinum | fordham=azinum | iohanniswycliffe0002wycl=azinum		3	plate
+13	R2	latinworks04wycl=si | fordham=si | iohanniswycliffe0002wycl=sd		3	accept
+15	R5	latinworks04wycl=caufipniatus | fordham=calumpniatus | iohanniswycliffe0002wycl=calumpniatus		3	plate
+17	R2	latinworks04wycl=si | fordham=si | iohanniswycliffe0002wycl=sz		3	accept
+18	R4	latinworks04wycl=opressi | fordham=opressi | iohanniswycliffe0002wycl=ofresst		3	plate
+24	R3	latinworks04wycl=accepi | fordham=accepi | iohanniswycliffe0002wycl=accept		3	plate
+27	R2	latinworks04wycl=illud | fordham=∅ | iohanniswycliffe0002wycl=illud		3	accept
+35	R5	latinworks04wycl=calumpni | fordham=calumpni | iohanniswycliffe0002wycl=calumpni		3	plate
+36	R5	latinworks04wycl=atus | fordham=atus | iohanniswycliffe0002wycl=atus		3	plate
+58	R5	latinworks04wycl=hii | fordham=hii | iohanniswycliffe0002wycl=hii		3	plate
+123	R2	latinworks04wycl=l | fordham=alio | iohanniswycliffe0002wycl=alio		3	accept
+124	R2	latinworks04wycl=q110 | fordham=quod | iohanniswycliffe0002wycl=quod		3	accept
+125	R2	latinworks04wycl=sd | fordham=sibi | iohanniswycliffe0002wycl=sibi		3	accept
+127	R5	latinworks04wycl=comutare | fordham=comutare | iohanniswycliffe0002wycl=comutare		3	plate
+188	R5	latinworks04wycl=preciare | fordham=preciare | iohanniswycliffe0002wycl=preciare		3	plate
+189	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=andtercio		3	accept
+190	R2	latinworks04wycl=tercio | fordham=tercio | iohanniswycliffe0002wycl=∅		3	accept
+216	R5	latinworks04wycl=petrum | fordham=petrum | iohanniswycliffe0002wycl=petrum		3	plate
+248	R5	latinworks04wycl=iocale | fordham=iocale | iohanniswycliffe0002wycl=iocale		3	plate
+254	R5	latinworks04wycl=thezauri | fordham=thezauri | iohanniswycliffe0002wycl=thezauri		3	plate

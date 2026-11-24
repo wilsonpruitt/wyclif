@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=utrumque | fordham=utrumque		2	accept
+83	INS	a	2	3	accept
+139	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+141	R2	latinworks04wycl=10 | fordham=10 | iohanniswycliffe0002wycl=ro		3	accept
+143	R5	latinworks04wycl=sodomiticum | fordham=sodomiticum | iohanniswycliffe0002wycl=sodomiticum		3	plate
+144	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+154	R5	latinworks04wycl=u | fordham=u | iohanniswycliffe0002wycl=u		3	plate
+211	R5	latinworks04wycl=generatiua | fordham=generatiua | iohanniswycliffe0002wycl=generatiua		3	plate
+219	R5	latinworks04wycl=augmentatiua | fordham=augmentatiua | iohanniswycliffe0002wycl=augmentatiua		3	plate
+251	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+258	R2	latinworks04wycl=ubi | fordham=ubi | iohanniswycliffe0002wycl=uu		3	accept
+259	R3	latinworks04wycl=esi | fordham=est | iohanniswycliffe0002wycl=es		3	plate
+264	R3	latinworks04wycl=ille | fordham=ille | iohanniswycliffe0002wycl=ile		3	plate
+271	DEL	latinworks04wycl=p | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept

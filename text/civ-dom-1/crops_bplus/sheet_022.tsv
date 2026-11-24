@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+22.1	321	0	BT-ONLY	bt=da | fordham= | vote=
+22.2	321	58	SUB	bt=divitium, | fordham= | vote=diuitum
+22.3	321	140	SUB	bt=ceteris | fordham= | vote=celeris
+22.4	322	0	SUB	bt=clerici | fordham= | vote=nt attithesarecerici
+22.5	322	49	SUB	bt=ex Veteri Testamento; quia nedum | fordham= | vote=sks dum
+22.6	322	57	SUB	bt=non debent, secundum doctrinam | fordham= | vote=nam
+22.7	322	63	BT-ONLY	bt=negociis inplicari, sed multi laici | fordham= | vote=
+22.8	322	72	BT-ONLY	bt=corda, ultra tribum Levitarum | fordham= | vote=

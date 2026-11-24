@@ -1,0 +1,13 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=est | fordham=est		2	accept
+35	R5	latinworks04wycl=delectabilitatis | fordham=delectabilitatis | iohanniswycliffe0002wycl=delectabilitatis		3	plate
+47	R3	latinworks04wycl=racio | fordham=facio | iohanniswycliffe0002wycl=racio		3	plate
+71	R3	latinworks04wycl=esl | fordham=est | iohanniswycliffe0002wycl=es		3	plate
+74	R3	latinworks04wycl=est | fordham=est | iohanniswycliffe0002wycl=esi		3	plate
+100	R3	latinworks04wycl=illis | fordham=illis | iohanniswycliffe0002wycl=iliis		3	plate
+112	R5	latinworks04wycl=prestarius | fordham=prestarius | iohanniswycliffe0002wycl=prestarius		3	plate
+146	R5	latinworks04wycl=uii | fordham=uii | iohanniswycliffe0002wycl=uii		3	plate
+171	R3	latinworks04wycl=bene | fordham=bene | iohanniswycliffe0002wycl=zeme		3	plate
+204	R2	latinworks04wycl=10 | fordham=10 | iohanniswycliffe0002wycl=ro		3	accept
+205	R2	latinworks04wycl=dum | fordham=dum | iohanniswycliffe0002wycl=idwm		3	accept
+215	R2	latinworks04wycl=bonis | fordham=bonis | iohanniswycliffe0002wycl=donts		3	accept

@@ -1,0 +1,22 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks04wycl=14cabutens		1	plate
+24	R3	latinworks04wycl=articu | fordham=articulo | iohanniswycliffe0002wycl=articulo		3	plate
+26	R3	latinworks04wycl=illa | fordham=ilia | iohanniswycliffe0002wycl=ill		3	plate
+133	R3	latinworks04wycl=30 | fordham=3 | iohanniswycliffe0002wycl=30		3	plate
+135	THIN	latinworks04wycl=regnarefacil | fordham=regnare		2	plate
+136	THIN	latinworks04wycl=ippocritam | fordham=ippocritam		2	plate
+137	THIN	latinworks04wycl=propier | fordham=propter		2	plate
+145	R5	latinworks04wycl=dauidi | fordham=dauidi | iohanniswycliffe0002wycl=dauidi		3	plate
+156	R5	latinworks04wycl=pestilencialiter | fordham=pestilencialiter | iohanniswycliffe0002wycl=pestilencialiter		3	plate
+165	R3	latinworks04wycl=aerem | fordham=arem | iohanniswycliffe0002wycl=arem		3	plate
+183	R3	latinworks04wycl=aeris | fordham=aris | iohanniswycliffe0002wycl=aris		3	plate
+208	R5	latinworks04wycl=exer | fordham=exer | iohanniswycliffe0002wycl=exer		3	plate
+209	R5	latinworks04wycl=cendum | fordham=cendum | iohanniswycliffe0002wycl=cendum		3	plate
+275	EDGE	latinworks04wycl=5 | iohanniswycliffe0002wycl=5		2	accept
+276	THIN	latinworks04wycl=oconieci		1	plate
+277	EDGE	latinworks04wycl=cod		1	accept
+278	THIN	latinworks04wycl=uw		1	plate
+279	EDGE	latinworks04wycl=25		1	accept
+280	THIN	latinworks04wycl=ungtte		1	plate
+281	EDGE	latinworks04wycl=cod		1	accept
+282	EDGE	latinworks04wycl=ligne		1	accept

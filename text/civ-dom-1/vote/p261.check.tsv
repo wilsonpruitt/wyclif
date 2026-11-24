@@ -1,0 +1,21 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=propria | fordham=propria		2	accept
+37	R3	latinworks04wycl=86asicut | fordham=sicut | iohanniswycliffe0002wycl=i		3	plate
+50	R5	latinworks04wycl=adam | fordham=adam | iohanniswycliffe0002wycl=adam		3	plate
+63	R5	latinworks04wycl=manuducens | fordham=manuducens | iohanniswycliffe0002wycl=manuducens		3	plate
+83	R5	latinworks04wycl=generancie | fordham=generancie | iohanniswycliffe0002wycl=generancie		3	plate
+109	R5	latinworks04wycl=generanciam | fordham=generanciam | iohanniswycliffe0002wycl=generanciam		3	plate
+190	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+196	R5	latinworks04wycl=yoram | fordham=yoram | iohanniswycliffe0002wycl=yoram		3	plate
+198	R5	latinworks04wycl=oziam | fordham=oziam | iohanniswycliffe0002wycl=oziam		3	plate
+205	R5	latinworks04wycl=obmissi | fordham=obmissi | iohanniswycliffe0002wycl=obmissi		3	plate
+207	R5	latinworks04wycl=occosias | fordham=occosias | iohanniswycliffe0002wycl=occosias		3	plate
+208	R5	latinworks04wycl=yosias | fordham=yosias | iohanniswycliffe0002wycl=uyosias		3	plate
+210	R5	latinworks04wycl=amasias | fordham=amasias | iohanniswycliffe0002wycl=amasias		3	plate
+216	R2	latinworks04wycl=50 | fordham=50 | iohanniswycliffe0002wycl=go		3	accept
+219	R5	latinworks04wycl=yoram | fordham=yoram | iohanniswycliffe0002wycl=yoram		3	plate
+222	R5	latinworks04wycl=ozie | fordham=ozie | iohanniswycliffe0002wycl=oziesset		3	plate
+223	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=∅		3	accept
+237	R2	latinworks04wycl=queratur | fordham=queratur | iohanniswycliffe0002wycl=∅		3	accept
+239	R5	latinworks04wycl=adam | fordham=adam | iohanniswycliffe0002wycl=adam		3	plate
+264	R5	latinworks04wycl=ewam | fordham=ewam | iohanniswycliffe0002wycl=ewam		3	plate

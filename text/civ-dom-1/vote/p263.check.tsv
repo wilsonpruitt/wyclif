@@ -1,0 +1,27 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=elemosina | fordham=elemosina		2	accept
+5	R5	latinworks04wycl=preciantui | fordham=preciantur | iohanniswycliffe0002wycl=preciantur		3	plate
+24	R5	latinworks04wycl=integralis | fordham=integralis | iohanniswycliffe0002wycl=integralis		3	plate
+53	R3	latinworks04wycl=nec | fordham=nee | iohanniswycliffe0002wycl=nec		3	plate
+57	R5	latinworks04wycl=legittima | fordham=legittima | iohanniswycliffe0002wycl=legittima		3	plate
+71	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=∅		3	accept
+74	R2	latinworks04wycl=omne | fordham=omne | iohanniswycliffe0002wycl=∅		3	accept
+150	R3	latinworks04wycl=regulam | fordham=regula | iohanniswycliffe0002wycl=regula		3	plate
+165	R3	latinworks04wycl=que | fordham=quo | iohanniswycliffe0002wycl=que		3	plate
+202	R5	latinworks04wycl=ordinancias | fordham=ordinancias | iohanniswycliffe0002wycl=ordinancias		3	plate
+205	R2	latinworks04wycl=quod | fordham=quod | iohanniswycliffe0002wycl=∅		3	accept
+208	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+212	THIN	latinworks04wycl=iesus | fordham=iesus		2	plate
+213	THIN	latinworks04wycl=cepit | fordham=cepit		2	plate
+219	R3	latinworks04wycl=cum | fordham=eum | iohanniswycliffe0002wycl=eum		3	plate
+221	R5	latinworks04wycl=iherosolimam | fordham=iherosolimam | iohanniswycliffe0002wycl=iherosolimam		3	plate
+223	R3	latinworks04wycl=mulla | fordham=multa | iohanniswycliffe0002wycl=mulla		3	plate
+224	R3	latinworks04wycl=paii | fordham=pati | iohanniswycliffe0002wycl=pat		3	plate
+229	R3	latinworks04wycl=ei | fordham=et | iohanniswycliffe0002wycl=el		3	plate
+232	R2	latinworks04wycl=tt | fordham=et | iohanniswycliffe0002wycl=et		3	accept
+234	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=el		3	accept
+242	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+248	R2	latinworks04wycl=ie | fordham=te | iohanniswycliffe0002wycl=fe		3	accept
+252	R2	latinworks04wycl=tibi | fordham=tibi | iohanniswycliffe0002wycl=abr		3	accept
+261	R5	latinworks04wycl=sathana | fordham=sathana | iohanniswycliffe0002wycl=sathana		3	plate
+270	R2	latinworks04wycl=iiei | fordham=dei | iohanniswycliffe0002wycl=dei		3	accept

@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=eo | fordham=eo		2	accept
+10	R2	latinworks04wycl=seruitute | fordham=seruitute | iohanniswycliffe0002wycl=ser		3	accept
+11	R5	latinworks04wycl=egiptica | fordham=egiptica | iohanniswycliffe0002wycl=egiptica		3	plate
+13	R5	latinworks04wycl=moisi | fordham=moisi | iohanniswycliffe0002wycl=moisi		3	plate
+16	R5	latinworks04wycl=exod | fordham=exod | iohanniswycliffe0002wycl=exod		3	plate
+23	R5	latinworks04wycl=egipciis | fordham=egipciis | iohanniswycliffe0002wycl=mgipciis		3	plate
+37	R2	latinworks04wycl=a | fordham=∅ | iohanniswycliffe0002wycl=a		3	accept
+46	R2	latinworks04wycl=seruitutem | fordham=seruitutem | iohanniswycliffe0002wycl=ser		3	accept
+67	R5	latinworks04wycl=robustionis | fordham=robustionis | iohanniswycliffe0002wycl=robustionis		3	plate
+75	R3	latinworks04wycl=filium | fordham=filium | iohanniswycliffe0002wycl=filum		3	plate
+123	R2	latinworks04wycl=a | fordham=a | iohanniswycliffe0002wycl=∅		3	accept
+164	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+165	R3	latinworks04wycl=xxii | fordham=xxii | iohanniswycliffe0002wycl=nox		3	plate
+166	R2	latinworks04wycl=25 | fordham=25 | iohanniswycliffe0002wycl=eise		3	accept
+194	R5	latinworks04wycl=correspondenciam | fordham=correspondenciam | iohanniswycliffe0002wycl=correspondenciam		3	plate
+244	R5	latinworks04wycl=tyrannisaret | fordham=tyrannisaret | iohanniswycliffe0002wycl=tyrannisaret		3	plate
+263	R2	latinworks04wycl=a | fordham=a | iohanniswycliffe0002wycl=∅		3	accept
+265	R3	latinworks04wycl=prerogatiuo | fordham=prerogatiue | iohanniswycliffe0002wycl=prerogatiuo		3	plate

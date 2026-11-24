@@ -1,0 +1,21 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=est | fordham=est		2	accept
+13	R5	latinworks04wycl=marci | fordham=marci | iohanniswycliffe0002wycl=marci		3	plate
+14	R2	latinworks04wycl=cum | fordham=cum | iohanniswycliffe0002wycl=cuz		3	accept
+18	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=zz		3	accept
+19	R4	latinworks04wycl=iribulacionem | fordham=tribulacionem | iohanniswycliffe0002wycl=iribulacionem		3	plate
+21	THIN	latinworks04wycl=in | fordham=in		2	plate
+22	THIN	latinworks04wycl=perfectam | fordham=perfectam		2	plate
+23	THIN	latinworks04wycl=sequelam | fordham=sequelam		2	plate
+54	R2	latinworks04wycl=perfecta | fordham=perfecta | iohanniswycliffe0002wycl=7ezeca		3	accept
+87	HEAD	VIII.			plate
+147	R5	latinworks04wycl=existenciam | fordham=existenciam | iohanniswycliffe0002wycl=existenciam		3	plate
+174	R5	latinworks04wycl=x | fordham=x | iohanniswycliffe0002wycl=x		3	plate
+177	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=zuoz		3	accept
+203	R3	latinworks04wycl=sciencia | fordham=scientia | iohanniswycliffe0002wycl=sciencia		3	plate
+220	R5	latinworks04wycl=lppocrita | fordham=ippocrita | iohanniswycliffe0002wycl=ippocrita		3	plate
+237	R3	latinworks04wycl=unde | fordham=under | iohanniswycliffe0002wycl=unde		3	plate
+248	R3	latinworks04wycl=facil | fordham=facit | iohanniswycliffe0002wycl=facit		3	plate
+249	R4	latinworks04wycl=ippocritam | fordham=ippocrita | iohanniswycliffe0002wycl=zppocrifam		3	plate
+260	R5	latinworks04wycl=lppocnta | fordham=ippocrita | iohanniswycliffe0002wycl=ippocrita		3	plate
+265	R3	latinworks04wycl=iniustus | fordham=iniustis | iohanniswycliffe0002wycl=iniustus		3	plate

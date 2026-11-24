@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+3.1	59	12	AGREE	bt=1 | fordham=i | vote=i
+3.2	62	286	SUB	bt=baptismatis, | fordham=baptis | vote=xx e corr marg locow4 restitut m cod 6 u5upra rfi3di4a rom uii
+3.3	63	109	AGREE	bt=apud | fordham=aput | vote=aput
+3.4	66	24	AGREE	bt=1 | fordham=i | vote=i
+3.5	66	131	BT-ONLY	bt=X. | fordham= | vote=
+3.6	73	199	AGREE	bt=erant | fordham=errant | vote=errant
+3.7	75	43	AGREE	bt=(1 | fordham=i | vote=i
+3.8	76	295	SUB	bt=constituti | fordham=consti | vote=consti15 post in quantum inquit iegitur id quod utpote glossam pro iu quautum omittere non dubitaui 29 ciuiutas cod ciuitis

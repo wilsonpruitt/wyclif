@@ -1,0 +1,21 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks04wycl=38a		1	plate
+12	R3	latinworks04wycl=cantatis | fordham=caritatis | iohanniswycliffe0002wycl=caritatis		3	plate
+23	R2	latinworks04wycl=multi | fordham=multi | iohanniswycliffe0002wycl=ntulti		3	accept
+81	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+83	R2	latinworks04wycl=1113 | fordham=1113 | iohanniswycliffe0002wycl=rr713		3	accept
+92	R3	latinworks04wycl=nisi | fordham=nisi | iohanniswycliffe0002wycl=misi		3	plate
+95	R5	latinworks04wycl=indefectiuam | fordham=indefectiuam | iohanniswycliffe0002wycl=indefectiuam		3	plate
+119	R3	latinworks04wycl=ut | fordham=at | iohanniswycliffe0002wycl=ut		3	plate
+154	R5	latinworks04wycl=iii | fordham=iii | iohanniswycliffe0002wycl=iii		3	plate
+190	R2	latinworks04wycl=preponat | fordham=preponat | iohanniswycliffe0002wycl=prein		3	accept
+191	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=∅		3	accept
+199	R3	latinworks04wycl=integro | fordham=integro | iohanniswycliffe0002wycl=ponat		3	plate
+206	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+209	R2	latinworks04wycl=si | fordham=si | iohanniswycliffe0002wycl=s7		3	accept
+214	R3	latinworks04wycl=paler | fordham=pater | iohanniswycliffe0002wycl=pater		3	plate
+218	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=fhiawinunes		3	accept
+220	R2	latinworks04wycl=dimiitet | fordham=dimittet | iohanniswycliffe0002wycl=dimiliel		3	accept
+239	R3	latinworks04wycl=sohcitudine | fordham=solicitudine | iohanniswycliffe0002wycl=solicitudine		3	plate
+251	R5	latinworks04wycl=circumferencialis | fordham=circumferencialis | iohanniswycliffe0002wycl=circumferencialis		3	plate
+260	R3	latinworks04wycl=alii | fordham=alii | iohanniswycliffe0002wycl=ali		3	plate

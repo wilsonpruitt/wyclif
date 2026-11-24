@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=argumento | fordham=argumento		2	accept
+39	R5	latinworks04wycl=x | fordham=x | iohanniswycliffe0002wycl=x		3	plate
+60	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+61	R5	latinworks04wycl=u | fordham=u | iohanniswycliffe0002wycl=u		3	plate
+63	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=uom		3	accept
+187	R2	latinworks04wycl=caifthebody | fordham=capiendo | iohanniswycliffe0002wycl=capiendo		3	accept
+188	DEL	latinworks04wycl=piendo | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+190	R5	latinworks04wycl=falsigrapho | fordham=falsigrapho | iohanniswycliffe0002wycl=falsigrapho		3	plate
+231	DEL	latinworks04wycl=it | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+232	R2	latinworks04wycl=quod | fordham=quod | iohanniswycliffe0002wycl=∅		3	accept
+271	R5	latinworks04wycl=pollicia | fordham=pollicia | iohanniswycliffe0002wycl=pollicia		3	plate

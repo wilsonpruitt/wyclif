@@ -1,0 +1,21 @@
+pos	rule	forms	support	voters	resolution
+15	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+16	R3	latinworks04wycl=xxiii | fordham=xxiii | iohanniswycliffe0002wycl=xxii		3	plate
+19	R5	latinworks04wycl=abraham | fordham=abraham | iohanniswycliffe0002wycl=abraham		3	plate
+24	R3	latinworks04wycl=filiis | fordham=filiis | iohanniswycliffe0002wycl=filis		3	plate
+25	R5	latinworks04wycl=heth | fordham=heth | iohanniswycliffe0002wycl=heth		3	plate
+27	R5	latinworks04wycl=abrahe | fordham=abrahe | iohanniswycliffe0002wycl=abrahe		3	plate
+37	R2	latinworks04wycl=10 | fordham=10 | iohanniswycliffe0002wycl=∅		3	accept
+38	DEL	latinworks04wycl=5 | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+47	R5	latinworks04wycl=sigillacionem | fordham=sigillacionem | iohanniswycliffe0002wycl=sigillacionem		3	plate
+89	R3	latinworks04wycl=nemo | fordham=demo | iohanniswycliffe0002wycl=nemo		3	plate
+114	R2	latinworks04wycl=urufi | fordham=illud | iohanniswycliffe0002wycl=illud		3	accept
+159	DEL	latinworks04wycl=of | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+167	R2	latinworks04wycl=de | fordham=de | iohanniswycliffe0002wycl=∅		3	accept
+220	R5	latinworks04wycl=beneficiatr | fordham=beneficiatos | iohanniswycliffe0002wycl=beneficiatos		3	plate
+223	INS	peccarent	2	3	accept
+231	DEL	latinworks04wycl=peccarent | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+238	R2	latinworks04wycl=mortem | fordham=mortem | iohanniswycliffe0002wycl=∅		3	accept
+240	R2	latinworks04wycl=ns | fordham=nisi | iohanniswycliffe0002wycl=nisi		3	accept
+275	R3	latinworks04wycl=mediatos | fordham=mediator | iohanniswycliffe0002wycl=mediatos		3	plate
+284	R3	latinworks04wycl=daret | fordham=claret | iohanniswycliffe0002wycl=daret		3	plate

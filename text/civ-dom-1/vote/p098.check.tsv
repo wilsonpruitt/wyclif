@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+50	R5	latinworks04wycl=usibile | fordham=usibili | iohanniswycliffe0002wycl=usibile		3	plate
+84	THIN	latinworks04wycl=usibiiis | fordham=usibilis		2	plate
+85	THIN	latinworks04wycl=e | fordham=et		2	plate
+86	THIN	latinworks04wycl=soi | fordham=solo		2	plate
+91	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+111	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+119	R5	latinworks04wycl=usibile | fordham=usibile | iohanniswycliffe0002wycl=usibile		3	plate
+140	R5	latinworks04wycl=usibili | fordham=usibili | iohanniswycliffe0002wycl=usibili		3	plate
+170	R2	latinworks04wycl=ex | fordham=ex | iohanniswycliffe0002wycl=x		3	accept
+195	R5	latinworks04wycl=usidilis | fordham=usibilis | iohanniswycliffe0002wycl=usibilis		3	plate
+200	R2	latinworks04wycl=cuiuscunque | fordham=cuiuscunque | iohanniswycliffe0002wycl=∅		3	accept
+201	R5	latinworks04wycl=usibilis | fordham=usibilis | iohanniswycliffe0002wycl=usibilis		3	plate
+249	R5	latinworks04wycl=usibilis | fordham=usibilis | iohanniswycliffe0002wycl=usibilis		3	plate
+257	EDGE	latinworks04wycl=et | fordham=et		2	accept
+258	EDGE	latinworks04wycl=confirmacio | fordham=confirmacio		2	accept

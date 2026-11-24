@@ -1,0 +1,28 @@
+pos	rule	forms	support	voters	resolution
+32	R5	latinworks04wycl=sem | fordham=sem | iohanniswycliffe0002wycl=sem		3	plate
+34	R5	latinworks04wycl=abraham | fordham=abraham | iohanniswycliffe0002wycl=abraham		3	plate
+38	R5	latinworks04wycl=secundogenitis | fordham=secundogenitis | iohanniswycliffe0002wycl=secundogenitis		3	plate
+46	R2	latinworks04wycl=ms | fordham=nisi | iohanniswycliffe0002wycl=nisi		3	accept
+47	R2	latinworks04wycl=1uoc | fordham=quod | iohanniswycliffe0002wycl=quod		3	accept
+48	R3	latinworks04wycl=tuus | fordham=titulus | iohanniswycliffe0002wycl=titulus		3	plate
+50	R5	latinworks04wycl=preficiens | fordham=preficiens | iohanniswycliffe0002wycl=preficiens		3	plate
+61	R3	latinworks04wycl=hereditarii | fordham=hereditari | iohanniswycliffe0002wycl=hereditarii		3	plate
+69	R2	latinworks04wycl=i1108 | fordham=quos | iohanniswycliffe0002wycl=quos		3	accept
+104	THIN	latinworks04wycl=s		1	plate
+105	THIN	latinworks04wycl=ec		1	plate
+106	THIN	latinworks04wycl=notancmm		1	plate
+147	R5	latinworks04wycl=uii | fordham=uii | iohanniswycliffe0002wycl=uii		3	plate
+149	R2	latinworks04wycl=filius | fordham=filius | iohanniswycliffe0002wycl=fus		3	accept
+151	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=zn		3	accept
+162	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+180	R5	latinworks04wycl=abraham | fordham=abraham | iohanniswycliffe0002wycl=abraham		3	plate
+181	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+183	R2	latinworks04wycl=liber | fordham=liber | iohanniswycliffe0002wycl=zifer		3	accept
+185	R4	latinworks04wycl=iesu | fordham=iesu | iohanniswycliffe0002wycl=esu		3	plate
+186	R2	latinworks04wycl=ckrisli | fordham=christi | iohanniswycliffe0002wycl=cristt		3	accept
+187	R2	latinworks04wycl=filii | fordham=filii | iohanniswycliffe0002wycl=f		3	accept
+189	R3	latinworks04wycl=filii | fordham=filii | iohanniswycliffe0002wycl=fi		3	plate
+190	R5	latinworks04wycl=abraham | fordham=abraham | iohanniswycliffe0002wycl=abraham		3	plate
+218	R5	latinworks04wycl=deut | fordham=deut | iohanniswycliffe0002wycl=deut		3	plate
+225	EDGE	latinworks04wycl=xxiii | fordham=xxiii		2	accept
+226	EDGE	latinworks04wycl=de | fordham=de		2	accept

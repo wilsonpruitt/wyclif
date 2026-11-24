@@ -1,0 +1,23 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=stulticia | fordham=stulticia		2	accept
+1	R5	latinworks04wycl=aput | fordham=aput | iohanniswycliffe0002wycl=aput		3	plate
+50	INS	insequitur	2	3	accept
+77	R3	latinworks04wycl=postponentem | fordham=ponentem | iohanniswycliffe0002wycl=postponentem		3	plate
+106	R5	latinworks04wycl=u | fordham=u | iohanniswycliffe0002wycl=u		3	plate
+118	R2	latinworks04wycl=aul | fordham=aut | iohanniswycliffe0002wycl=aut		3	accept
+140	R3	latinworks04wycl=orlum | fordham=ortum | iohanniswycliffe0002wycl=orum		3	plate
+142	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=um		3	accept
+149	R4	latinworks04wycl=sumitale | fordham=sumitate | iohanniswycliffe0002wycl=sumilafe		3	plate
+169	R4	latinworks04wycl=el | fordham=et | iohanniswycliffe0002wycl=el		3	plate
+173	R2	latinworks04wycl=nititur | fordham=nititur | iohanniswycliffe0002wycl=mifitur		3	accept
+182	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=un		3	accept
+186	R5	latinworks04wycl=morsione | fordham=morsione | iohanniswycliffe0002wycl=morsione		3	plate
+188	R3	latinworks04wycl=el | fordham=et | iohanniswycliffe0002wycl=e		3	plate
+202	R2	latinworks04wycl=ista | fordham=ista | iohanniswycliffe0002wycl=tsfa		3	accept
+213	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=un		3	accept
+215	R2	latinworks04wycl=diuiciis | fordham=diuiciis | iohanniswycliffe0002wycl=diouetis		3	accept
+230	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+231	R4	latinworks04wycl=uiii | fordham=uiii | iohanniswycliffe0002wycl=uit		3	plate
+232	R2	latinworks04wycl=14 | fordham=14 | iohanniswycliffe0002wycl=x		3	accept
+236	R3	latinworks04wycl=cecidit | fordham=cecidit | iohanniswycliffe0002wycl=cecidi		3	plate
+243	R5	latinworks04wycl=hiis | fordham=his | iohanniswycliffe0002wycl=hiis		3	plate

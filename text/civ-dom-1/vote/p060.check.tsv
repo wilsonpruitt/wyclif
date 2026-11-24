@@ -1,0 +1,28 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=deficerent | fordham=deficerent		2	accept
+12	R5	latinworks04wycl=iii | fordham=iii | iohanniswycliffe0002wycl=iii		3	plate
+85	R5	latinworks04wycl=existenciam | fordham=existenciam | iohanniswycliffe0002wycl=existenciam		3	plate
+108	R3	latinworks04wycl=cumulata | fordham=cumulate | iohanniswycliffe0002wycl=cumulata		3	plate
+164	R3	latinworks04wycl=illi | fordham=illi | iohanniswycliffe0002wycl=ili		3	plate
+195	R5	latinworks04wycl=x | fordham=x | iohanniswycliffe0002wycl=x		3	plate
+217	R3	latinworks04wycl=illa | fordham=ilia | iohanniswycliffe0002wycl=illa		3	plate
+241	R5	latinworks04wycl=assit | fordham=assit | iohanniswycliffe0002wycl=assit		3	plate
+249	EDGE	latinworks04wycl=2		1	accept
+250	EDGE	latinworks04wycl=primo		1	accept
+251	EDGE	latinworks04wycl=capitulo		1	accept
+252	THIN	latinworks04wycl=iii | iohanniswycliffe0002wycl=iii		2	plate
+253	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+254	THIN	latinworks04wycl=1 | iohanniswycliffe0002wycl=19		2	plate
+255	THIN	latinworks04wycl=capitulo | iohanniswycliffe0002wycl=cagitulo		2	plate
+256	THIN	latinworks04wycl=30 | iohanniswycliffe0002wycl=39		2	plate
+257	EDGE	latinworks04wycl=18 | iohanniswycliffe0002wycl=18		2	accept
+258	EDGE	latinworks04wycl=xxxuii		1	accept
+259	EDGE	latinworks04wycl=cod		1	accept
+260	EDGE	latinworks04wycl=3		1	accept
+261	EDGE	latinworks04wycl=cf		1	accept
+262	EDGE	latinworks04wycl=supra		1	accept
+263	EDGE	latinworks04wycl=e		1	accept
+264	EDGE	latinworks04wycl=corr | iohanniswycliffe0002wycl=corr		2	accept
+265	EDGE	latinworks04wycl=marginis | iohanniswycliffe0002wycl=marginis		2	accept
+266	EDGE	latinworks04wycl=pro | iohanniswycliffe0002wycl=pro		2	accept
+267	THIN	latinworks04wycl=iniuriani		1	plate

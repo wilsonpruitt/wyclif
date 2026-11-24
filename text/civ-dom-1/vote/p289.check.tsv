@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=est | fordham=est		2	accept
+1	EDGE	latinworks04wycl=fundamentum | fordham=fundamentum		2	accept
+2	EDGE	latinworks04wycl=quo | fordham=quo		2	accept
+3	EDGE	latinworks04wycl=aliud | fordham=aliud		2	accept
+4	EDGE	latinworks04wycl=nemo | fordham=nemo		2	accept
+18	R3	latinworks04wycl=preterita | fordham=preterita | iohanniswycliffe0002wycl=preterit		3	plate
+53	R5	latinworks04wycl=consumans | fordham=consumans | iohanniswycliffe0002wycl=consumans		3	plate
+54	R5	latinworks04wycl=edificium | fordham=edificium | iohanniswycliffe0002wycl=edificium		3	plate
+98	R5	latinworks04wycl=habundarunt | fordham=habundarunt | iohanniswycliffe0002wycl=habundarunt		3	plate
+121	R2	latinworks04wycl=hic | fordham=hic | iohanniswycliffe0002wycl=4c		3	accept
+129	R5	latinworks04wycl=superhabundaret | fordham=superhabundaret | iohanniswycliffe0002wycl=superhabundaret		3	plate
+134	R2	latinworks04wycl=sunt | fordham=stint | iohanniswycliffe0002wycl=sunt		3	accept
+170	R4	latinworks04wycl=ecclesieet | fordham=ecclesieet | iohanniswycliffe0002wycl=ecclesie		3	plate
+177	R5	latinworks04wycl=agonisauit | fordham=agonisauit | iohanniswycliffe0002wycl=agonisauit		3	plate
+200	R3	latinworks04wycl=narrati | fordham=narrati | iohanniswycliffe0002wycl=na		3	plate

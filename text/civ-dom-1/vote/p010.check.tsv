@@ -1,0 +1,22 @@
+pos	rule	forms	support	voters	resolution
+8	R2	latinworks04wycl=si | fordham=si | iohanniswycliffe0002wycl=si3b		3	accept
+26	R3	latinworks04wycl=nec | fordham=nee | iohanniswycliffe0002wycl=nec		3	plate
+53	DEL	latinworks04wycl=1 | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+78	R2	latinworks04wycl=pluit | fordham=pluit | iohanniswycliffe0002wycl=2zz		3	accept
+80	R3	latinworks04wycl=usos | fordham=iustos | iohanniswycliffe0002wycl=zusfos		3	plate
+83	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+84	R5	latinworks04wycl=u | fordham=u | iohanniswycliffe0002wycl=u		3	plate
+89	DEL	latinworks04wycl=1 | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+106	R2	latinworks04wycl=domim | fordham=donum | iohanniswycliffe0002wycl=donum		3	accept
+108	R2	latinworks04wycl=esl | fordham=est | iohanniswycliffe0002wycl=est		3	accept
+111	R2	latinworks04wycl=palrc | fordham=patre | iohanniswycliffe0002wycl=patre		3	accept
+113	R4a	latinworks04wycl=iac | fordham=iac | iohanniswycliffe0002wycl=lac		3	accept
+131	R2	latinworks04wycl=de | fordham=de | iohanniswycliffe0002wycl=∅		3	accept
+151	R5	latinworks04wycl=presupponunt | fordham=presupponunt | iohanniswycliffe0002wycl=presupponunt		3	plate
+152	R5	latinworks04wycl=existenciam | fordham=existenciam | iohanniswycliffe0002wycl=existenciam		3	plate
+153	R5	latinworks04wycl=prestarii | fordham=prestarii | iohanniswycliffe0002wycl=prestarii		3	plate
+161	R2	latinworks04wycl=substanciam | fordham=substanciam | iohanniswycliffe0002wycl=∅		3	accept
+168	R3	latinworks04wycl=per | fordham=per | iohanniswycliffe0002wycl=pero		3	plate
+200	R2	latinworks04wycl=tum | fordham=tuna | iohanniswycliffe0002wycl=tum		3	accept
+220	R2	latinworks04wycl=nps | fordham=nos | iohanniswycliffe0002wycl=nos		3	accept
+252	EDGE	latinworks04wycl=correpcione		1	accept

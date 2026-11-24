@@ -1,0 +1,22 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=xii | fordham=xii		2	accept
+1	EDGE	latinworks04wycl=20 | fordham=20		2	accept
+2	EDGE	latinworks04wycl=si | fordham=si		2	accept
+3	EDGE	latinworks04wycl=esurierit | fordham=esurierit		2	accept
+4	EDGE	latinworks04wycl=inimicus | fordham=inimicus		2	accept
+5	EDGE	latinworks04wycl=tuus | fordham=tuus		2	accept
+6	EDGE	latinworks04wycl=ciba | fordham=ciba		2	accept
+7	EDGE	latinworks04wycl=illum | fordham=illum		2	accept
+50	R5	latinworks04wycl=odiendi | fordham=odiendi | iohanniswycliffe0002wycl=odiendi		3	plate
+68	DEL	latinworks04wycl=two | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+108	R3	latinworks04wycl=racione | fordham=faciane | iohanniswycliffe0002wycl=racione		3	plate
+133	R3	latinworks04wycl=secundo | fordham=secunda | iohanniswycliffe0002wycl=secundo		3	plate
+152	R3	latinworks04wycl=pro | fordham=pro | iohanniswycliffe0002wycl=pio		3	plate
+153	R2	latinworks04wycl=ciua | fordham=qua | iohanniswycliffe0002wycl=qua		3	accept
+154	R2	latinworks04wycl=uuncatur | fordham=iudicatur | iohanniswycliffe0002wycl=iudicatur		3	accept
+155	R5	latinworks04wycl=inydoneitate | fordham=inydoneitate | iohanniswycliffe0002wycl=inydoneitate		3	plate
+229	INS	et	2	3	accept
+235	R2	latinworks04wycl=ennr | fordham=enim | iohanniswycliffe0002wycl=enim		3	accept
+236	R3	latinworks04wycl=st | fordham=si | iohanniswycliffe0002wycl=si		3	plate
+237	R2	latinworks04wycl=uuuus | fordham=titulus | iohanniswycliffe0002wycl=titulus		3	accept
+254	R5	latinworks04wycl=assint | fordham=assint | iohanniswycliffe0002wycl=assint		3	plate

@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+37.1	391	157	SUB	bt=Secundum | fordham= | vote=se p cundum
+37.2	391	165	SUB	bt=derelinquentes | fordham= | vote=dere of linquentes
+37.3	392	157	SUB	bt=quamcunque | fordham= | vote=quamthe cunque
+37.4	392	213	SUB	bt=ut | fordham= | vote=ui
+37.5	393	141	BT-ONLY	bt=a | fordham= | vote=
+37.6	394	75	SUB	bt=hoc foret | fordham= | vote=noc oret
+37.7	394	115	SUB	bt=servitus, | fordham= | vote=sen itus
+37.8	396	25	SUB	bt=sufficit | fordham= | vote=suffecit

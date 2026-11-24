@@ -1,0 +1,35 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=certissimam | fordham=certissimam		2	accept
+15	R3	latinworks04wycl=reddendo | fordham=reddenda | iohanniswycliffe0002wycl=reddendo		3	plate
+20	R6	latinworks04wycl=of | fordham=∅ | iohanniswycliffe0002wycl=of		3	plate
+25	R3	latinworks04wycl=necessario | fordham=necessaria | iohanniswycliffe0002wycl=necessario		3	plate
+26	R5	latinworks04wycl=comittatur | fordham=comittatur | iohanniswycliffe0002wycl=comittatur		3	plate
+27	R2	latinworks04wycl=xxxii | fordham=xxxii | iohanniswycliffe0002wycl=eom		3	accept
+46	R5	latinworks04wycl=exhigant | fordham=exhigant | iohanniswycliffe0002wycl=exhigant		3	plate
+53	R2	latinworks04wycl=proposito | fordham=proposito | iohanniswycliffe0002wycl=∅		3	accept
+60	R2	latinworks04wycl=qui | fordham=qui | iohanniswycliffe0002wycl=quul		3	accept
+78	R3	latinworks04wycl=habet | fordham=habet | iohanniswycliffe0002wycl=corporis		3	plate
+79	R4	latinworks04wycl=or | fordham=corporis | iohanniswycliffe0002wycl=∅		3	plate
+80	DEL	latinworks04wycl=corpons | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+85	R3	latinworks04wycl=uocatur | fordham=uacatur | iohanniswycliffe0002wycl=uocatur		3	plate
+86	R4	latinworks04wycl=aput | fordham=arlit | iohanniswycliffe0002wycl=aput		3	plate
+91	R5	latinworks04wycl=iii | fordham=iii | iohanniswycliffe0002wycl=iii		3	plate
+106	R2	latinworks04wycl=pnorum | fordham=priorum | iohanniswycliffe0002wycl=∅		3	accept
+112	THIN	latinworks04wycl=constnngere		1	plate
+113	THIN	latinworks04wycl=ser		1	plate
+114	THIN	latinworks04wycl=z		1	plate
+115	THIN	latinworks04wycl=uituti		1	plate
+126	R2	latinworks04wycl=plectere | fordham=plectere | iohanniswycliffe0002wycl=∅		3	accept
+131	THIN	latinworks04wycl=perpetuutn | fordham=perpetuum		2	plate
+132	THIN	latinworks04wycl=delinquentem | fordham=delinquentem		2	plate
+134	R2	latinworks04wycl=lonore | fordham=longe | iohanniswycliffe0002wycl=longe		3	accept
+148	R2	latinworks04wycl=pena | fordham=pena | iohanniswycliffe0002wycl=∅		3	accept
+156	R4	latinworks04wycl=so | fordham=∅ | iohanniswycliffe0002wycl=pena		3	plate
+165	R3	latinworks04wycl=m | fordham=in | iohanniswycliffe0002wycl=ina		3	plate
+190	R3	latinworks04wycl=facere | fordham=facere | iohanniswycliffe0002wycl=tacere		3	plate
+220	DEL	latinworks04wycl=11 | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+221	DEL	latinworks04wycl=be | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+224	R5	latinworks04wycl=deut | fordham=deut | iohanniswycliffe0002wycl=deut		3	plate
+225	R2	latinworks04wycl=xxuiu | fordham=xxuiii | iohanniswycliffe0002wycl=xxuiii		3	accept
+242	R2	latinworks04wycl=per | fordham=per | iohanniswycliffe0002wycl=∅		3	accept
+249	THIN	latinworks04wycl=u		1	plate

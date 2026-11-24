@@ -1,0 +1,29 @@
+pos	rule	forms	support	voters	resolution
+12	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+17	R5	latinworks04wycl=marc | fordham=marc | iohanniswycliffe0002wycl=marc		3	plate
+18	R5	latinworks04wycl=x | fordham=x | iohanniswycliffe0002wycl=x		3	plate
+20	R2	latinworks04wycl=2k | fordham=25 | iohanniswycliffe0002wycl=25		3	accept
+22	THIN	latinworks04wycl=uc | fordham=luc		2	plate
+23	THIN	latinworks04wycl=xun | fordham=xuiii		2	plate
+24	THIN	latinworks04wycl=2i | fordham=24		2	plate
+25	THIN	latinworks04wycl=2 | fordham=25		2	plate
+26	THIN	latinworks04wycl=fffirmauit | fordham=affirmauit		2	plate
+33	R2	latinworks04wycl=inp0ssibile | fordham=inpossibile | iohanniswycliffe0002wycl=zuposstbile		3	accept
+34	R5	latinworks04wycl=aput | fordham=aput | iohanniswycliffe0002wycl=aput		3	plate
+47	R2	latinworks04wycl=facilius | fordham=facilius | iohanniswycliffe0002wycl=aczius		3	accept
+48	R3	latinworks04wycl=sil | fordham=sit | iohanniswycliffe0002wycl=szf		3	plate
+55	R2	latinworks04wycl=diuilcm | fordham=diuitem | iohanniswycliffe0002wycl=diutlem		3	accept
+72	R5	latinworks04wycl=poplicem | fordham=poplicem | iohanniswycliffe0002wycl=poplicem		3	plate
+97	R2	latinworks04wycl=a | fordham=a | iohanniswycliffe0002wycl=∅		3	accept
+112	R5	latinworks04wycl=iherusalem | fordham=lherusalem | iohanniswycliffe0002wycl=iherusalem		3	plate
+116	R5	latinworks04wycl=deonusti | fordham=deonusti | iohanniswycliffe0002wycl=deonusti		3	plate
+145	R5	latinworks04wycl=gracilata | fordham=gracilata | iohanniswycliffe0002wycl=gracilata		3	plate
+155	R3	latinworks04wycl=contrita | fordham=contrite | iohanniswycliffe0002wycl=contrita		3	plate
+159	R5	latinworks04wycl=subtiliata | fordham=subtiliata | iohanniswycliffe0002wycl=subtiliata		3	plate
+191	R5	latinworks04wycl=sextodecimo | fordham=sextodecimo | iohanniswycliffe0002wycl=sextodecimo		3	plate
+224	R2	latinworks04wycl=diuites | fordham=diuites | iohanniswycliffe0002wycl=does		3	accept
+229	R4	latinworks04wycl=el | fordham=et | iohanniswycliffe0002wycl=el		3	plate
+231	R2	latinworks04wycl=trahunl | fordham=trahunt | iohanniswycliffe0002wycl=irahuni		3	accept
+264	EDGE	latinworks04wycl=22		1	accept
+265	THIN	latinworks04wycl=sextodecimo		1	plate
+266	EDGE	latinworks04wycl=cod		1	accept

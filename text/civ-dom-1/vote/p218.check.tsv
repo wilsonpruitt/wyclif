@@ -1,0 +1,35 @@
+pos	rule	forms	support	voters	resolution
+3	R5	latinworks04wycl=rom | fordham=rom | iohanniswycliffe0002wycl=rom		3	plate
+9	R3	latinworks04wycl=o | fordham=0 | iohanniswycliffe0002wycl=o		3	plate
+10	R3	latinworks04wycl=aliitudo | fordham=alitudo | iohanniswycliffe0002wycl=altitudo		3	plate
+13	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=el		3	accept
+21	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=el		3	accept
+23	R2	latinworks04wycl=uie | fordham=uie | iohanniswycliffe0002wycl=oie		3	accept
+24	R3	latinworks04wycl=eius | fordham=eius | iohanniswycliffe0002wycl=erus		3	plate
+28	R2	latinworks04wycl=sensian | fordham=sensum | iohanniswycliffe0002wycl=sensum		3	accept
+30	R2	latinworks04wycl=aut | fordham=aut | iohanniswycliffe0002wycl=aul		3	accept
+32	THIN	latinworks04wycl=consiliarius | fordham=consiliarus		2	plate
+33	THIN	latinworks04wycl=eius | fordham=euis		2	plate
+34	THIN	latinworks04wycl=fuit | fordham=fuit		2	plate
+35	THIN	latinworks04wycl=r | fordham=∅		2	plate
+45	R5	latinworks04wycl=hiis | fordham=hiis | iohanniswycliffe0002wycl=hiis		3	plate
+77	R5	latinworks04wycl=inaduertencias | fordham=inaduertencias | iohanniswycliffe0002wycl=inaduertencias		3	plate
+124	R5	latinworks04wycl=dissipatiuam | fordham=dissipatiuam | iohanniswycliffe0002wycl=dissipatiuam		3	plate
+141	R5	latinworks04wycl=aput | fordham=aput | iohanniswycliffe0002wycl=aput		3	plate
+144	R3	latinworks04wycl=xxxi | fordham=xxxi | iohanniswycliffe0002wycl=axi		3	plate
+152	R2	latinworks04wycl=generaliter | fordham=generaliter | iohanniswycliffe0002wycl=geneargumentatur		3	accept
+153	R2	latinworks04wycl=argumentatur | fordham=argumentatur | iohanniswycliffe0002wycl=∅		3	accept
+171	R3	latinworks04wycl=1 | fordham=ergo | iohanniswycliffe0002wycl=ergo		3	plate
+172	DEL	latinworks04wycl=ero0 | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+179	R3	latinworks04wycl=uentatis | fordham=ueritatis | iohanniswycliffe0002wycl=ueritatis		3	plate
+189	R5	latinworks04wycl=abraham | fordham=abraham | iohanniswycliffe0002wycl=abraham		3	plate
+190	R5	latinworks04wycl=moises | fordham=moises | iohanniswycliffe0002wycl=moises		3	plate
+201	R3	latinworks04wycl=eu | fordham=ewangelicam | iohanniswycliffe0002wycl=ewangelicam		3	plate
+202	DEL	latinworks04wycl=angelicam | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+208	THIN	latinworks04wycl=m		1	plate
+209	THIN	latinworks04wycl=huingintheflesh		1	plate
+210	THIN	latinworks04wycl=ii		1	plate
+211	THIN	latinworks04wycl=um		1	plate
+235	R2	latinworks04wycl=corpo3 | fordham=corporaliter | iohanniswycliffe0002wycl=corporaliter		3	accept
+236	DEL	latinworks04wycl=raliter | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+262	THIN	latinworks04wycl=patrisantes		1	plate

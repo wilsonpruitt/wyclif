@@ -1,0 +1,267 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=deitatis		1	accept
+1	THIN	latinworks04wycl=supcressencialiter		1	plate
+2	EDGE	latinworks04wycl=et		1	accept
+3	THIN	latinworks04wycl=supcrnaturaliter		1	plate
+4	EDGE	latinworks04wycl=alterum		1	accept
+5	EDGE	latinworks04wycl=uero		1	accept
+6	THIN	latinworks04wycl=deiformitatis		1	plate
+7	THIN	latinworks04wycl=ct		1	plate
+8	THIN	latinworks04wycl=dcificacionis		1	plate
+9	EDGE	latinworks04wycl=ex		1	accept
+10	EDGE	latinworks04wycl=diuini		1	accept
+11	EDGE	latinworks04wycl=radii		1	accept
+12	EDGE	latinworks04wycl=gratifica		1	accept
+13	EDGE	latinworks04wycl=participacione		1	accept
+14	EDGE	latinworks04wycl=essencialiter		1	accept
+15	EDGE	latinworks04wycl=et		1	accept
+16	EDGE	latinworks04wycl=naturaliter		1	accept
+17	THIN	latinworks04wycl=opiime		1	plate
+18	EDGE	latinworks04wycl=interempcio		1	accept
+19	EDGE	latinworks04wycl=et		1	accept
+20	EDGE	latinworks04wycl=quia		1	accept
+21	EDGE	latinworks04wycl=igitur		1	accept
+22	EDGE	latinworks04wycl=in		1	accept
+23	THIN	latinworks04wycl=bonis | iohanniswycliffe0002wycl=bonis		2	plate
+24	THIN	latinworks04wycl=causa | iohanniswycliffe0002wycl=causa		2	plate
+25	THIN	latinworks04wycl=boni | iohanniswycliffe0002wycl=boni		2	plate
+26	THIN	latinworks04wycl=melior | iohanniswycliffe0002wycl=melior		2	plate
+27	THIN	latinworks04wycl=est | iohanniswycliffe0002wycl=est		2	plate
+28	THIN	latinworks04wycl=causato | iohanniswycliffe0002wycl=causato		2	plate
+29	THIN	latinworks04wycl=et | iohanniswycliffe0002wycl=ef		2	plate
+30	THIN	latinworks04wycl=sic | iohanniswycliffe0002wycl=sic		2	plate
+31	THIN	latinworks04wycl=in | iohanniswycliffe0002wycl=in		2	plate
+32	THIN	latinworks04wycl=malis | iohanniswycliffe0002wycl=malis		2	plate
+33	THIN	latinworks04wycl=bcausa | iohanniswycliffe0002wycl=causa		2	plate
+34	THIN	latinworks04wycl=mali | iohanniswycliffe0002wycl=mali		2	plate
+35	THIN	latinworks04wycl=peior | iohanniswycliffe0002wycl=feror		2	plate
+36	THIN	latinworks04wycl=est | iohanniswycliffe0002wycl=est		2	plate
+37	THIN	latinworks04wycl=causato | iohanniswycliffe0002wycl=quonzam		2	plate
+38	THIN	latinworks04wycl=manifesium | iohanniswycliffe0002wycl=∅		2	plate
+39	THIN	latinworks04wycl=est | iohanniswycliffe0002wycl=∅		2	plate
+40	THIN	latinworks04wycl=quoniam | iohanniswycliffe0002wycl=∅		2	plate
+41	THIN	latinworks04wycl=talium | iohanniswycliffe0002wycl=talium		2	plate
+42	THIN	latinworks04wycl=c		1	plate
+43	THIN	latinworks04wycl=pessimorum		1	plate
+44	THIN	latinworks04wycl=interemptorum		1	plate
+45	THIN	latinworks04wycl=deiformitatis		1	plate
+46	THIN	latinworks04wycl=et | iohanniswycliffe0002wycl=et		2	plate
+47	THIN	latinworks04wycl=deificacionis | iohanniswycliffe0002wycl=deuficacionis		2	plate
+48	THIN	latinworks04wycl=in | iohanniswycliffe0002wycl=in		2	plate
+49	THIN	latinworks04wycl=ouibus | iohanniswycliffe0002wycl=ouibus		2	plate
+50	THIN	latinworks04wycl=christi | iohanniswycliffe0002wycl=christi		2	plate
+51	THIN	latinworks04wycl=in		1	plate
+52	THIN	latinworks04wycl=ccclesiam		1	plate
+53	THIN	latinworks04wycl=christi		1	plate
+54	THIN	latinworks04wycl=introductorcs		1	plate
+55	THIN	latinworks04wycl=ipsis		1	plate
+56	THIN	latinworks04wycl=pessimis | iohanniswycliffe0002wycl=pessimis		2	plate
+57	THIN	latinworks04wycl=intercmptoribus | iohanniswycliffe0002wycl=enteremploribus		2	plate
+58	THIN	latinworks04wycl=sunt | iohanniswycliffe0002wycl=sunt		2	plate
+59	THIN	latinworks04wycl=peiores | iohanniswycliffe0002wycl=perores		2	plate
+60	THIN	latinworks04wycl=et | iohanniswycliffe0002wycl=et		2	plate
+61	THIN	latinworks04wycl=lucifero | iohanniswycliffe0002wycl=lucifero		2	plate
+62	THIN	latinworks04wycl=ct | iohanniswycliffe0002wycl=et		2	plate
+63	THIN	latinworks04wycl=antichristo | iohanniswycliffe0002wycl=antichristo		2	plate
+64	THIN	latinworks04wycl=proximiores | iohanniswycliffe0002wycl=proximiores		2	plate
+65	THIN	latinworks04wycl=ei | iohanniswycliffe0002wycl=ef		2	plate
+66	THIN	latinworks04wycl=in | iohanniswycliffe0002wycl=zn		2	plate
+67	THIN	latinworks04wycl=hac | iohanniswycliffe0002wycl=hac		2	plate
+68	THIN	latinworks04wycl=peioritate | iohanniswycliffe0002wycl=perorifate		2	plate
+69	THIN	latinworks04wycl=gradatim | iohanniswycliffe0002wycl=gradatim		2	plate
+70	THIN	latinworks04wycl=magis | iohanniswycliffe0002wycl=magis		2	plate
+71	THIN	latinworks04wycl=superexcellentes | iohanniswycliffe0002wycl=superexcellentes		2	plate
+72	THIN	latinworks04wycl=qui | iohanniswycliffe0002wycl=qu2		2	plate
+73	THIN	latinworks04wycl=ex | iohanniswycliffe0002wycl=ex		2	plate
+74	THIN	latinworks04wycl=maiore | iohanniswycliffe0002wycl=matore		2	plate
+75	THIN	latinworks04wycl=et | iohanniswycliffe0002wycl=et		2	plate
+76	THIN	latinworks04wycl=diuiniore | iohanniswycliffe0002wycl=diurntore		2	plate
+77	THIN	latinworks04wycl=poiestate | iohanniswycliffe0002wycl=potestate		2	plate
+78	THIN	latinworks04wycl=sibi | iohanniswycliffe0002wycl=sibi		2	plate
+79	THIN	latinworks04wycl=data | iohanniswycliffe0002wycl=data		2	plate
+80	THIN	latinworks04wycl=in | iohanniswycliffe0002wycl=un		2	plate
+81	THIN	latinworks04wycl=edificacionem | iohanniswycliffe0002wycl=edrzficactonem		2	plate
+82	THIN	latinworks04wycl=et | iohanniswycliffe0002wycl=et		2	plate
+83	THIN	latinworks04wycl=non | iohanniswycliffe0002wycl=non		2	plate
+84	THIN	latinworks04wycl=in | iohanniswycliffe0002wycl=in		2	plate
+85	THIN	latinworks04wycl=destruccionem | iohanniswycliffe0002wycl=desrucctonem		2	plate
+86	THIN	latinworks04wycl=magis | iohanniswycliffe0002wycl=magis		2	plate
+87	THIN	latinworks04wycl=tencntur | iohanniswycliffe0002wycl=lenentur		2	plate
+88	THIN	latinworks04wycl=ab | iohanniswycliffe0002wycl=ab		2	plate
+89	THIN	latinworks04wycl=ecclesia | iohanniswycliffe0002wycl=ecclesia		2	plate
+90	THIN	latinworks04wycl=dei | iohanniswycliffe0002wycl=dei		2	plate
+91	THIN	latinworks04wycl=tales | iohanniswycliffe0002wycl=ales		2	plate
+92	THIN	latinworks04wycl=interemptores | iohanniswycliffe0002wycl=enderemplores		2	plate
+93	THIN	latinworks04wycl=pessimos | iohanniswycliffe0002wycl=dessimos		2	plate
+94	THIN	latinworks04wycl=excludere | iohanniswycliffe0002wycl=excludere		2	plate
+95	THIN	latinworks04wycl=el | iohanniswycliffe0002wycl=et		2	plate
+96	THIN	latinworks04wycl=extirpare | iohanniswycliffe0002wycl=extirpare		2	plate
+97	THIN	latinworks04wycl=ex | iohanniswycliffe0002wycl=ex		2	plate
+98	THIN	latinworks04wycl=istis | iohanniswycliffe0002wycl=istis		2	plate
+99	THIN	latinworks04wycl=concludit | iohanniswycliffe0002wycl=concludit		2	plate
+100	THIN	latinworks04wycl=lincolniensis | iohanniswycliffe0002wycl=lincolniensis		2	plate
+101	THIN	latinworks04wycl=simpliciter | iohanniswycliffe0002wycl=simpliciter		2	plate
+102	THIN	latinworks04wycl=et | iohanniswycliffe0002wycl=et		2	plate
+103	THIN	latinworks04wycl=abstractiue | iohanniswycliffe0002wycl=abstractiue		2	plate
+104	THIN	latinworks04wycl=intelligendo | iohanniswycliffe0002wycl=intelligendo		2	plate
+105	THIN	latinworks04wycl=conclusionem | iohanniswycliffe0002wycl=conclusionem		2	plate
+106	THIN	latinworks04wycl=quam | iohanniswycliffe0002wycl=quam		2	plate
+107	THIN	latinworks04wycl=uult | iohanniswycliffe0002wycl=uult		2	plate
+108	THIN	latinworks04wycl=defendere | iohanniswycliffe0002wycl=defendere		2	plate
+109	THIN	latinworks04wycl=in | iohanniswycliffe0002wycl=in		2	plate
+110	THIN	latinworks04wycl=hec | iohanniswycliffe0002wycl=hec		2	plate
+111	THIN	latinworks04wycl=uerba | iohanniswycliffe0002wycl=uerba		2	plate
+112	THIN	latinworks04wycl=ihnon | iohanniswycliffe0002wycl=uon		2	plate
+113	THIN	latinworks04wycl=inquit | iohanniswycliffe0002wycl=inquit		2	plate
+114	THIN	latinworks04wycl=polest | iohanniswycliffe0002wycl=pofes		2	plate
+115	THIN	latinworks04wycl=sanctissima | iohanniswycliffe0002wycl=samczsszgma		2	plate
+116	THIN	latinworks04wycl=sedes | iohanniswycliffe0002wycl=sedes		2	plate
+117	THIN	latinworks04wycl=apostolica | iohanniswycliffe0002wycl=apostolica		2	plate
+118	THIN	latinworks04wycl=cui | iohanniswycliffe0002wycl=cut		2	plate
+119	THIN	latinworks04wycl=a | iohanniswycliffe0002wycl=a		2	plate
+120	THIN	latinworks04wycl=sancto | iohanniswycliffe0002wycl=sanco		2	plate
+121	THIN	latinworks04wycl=sanctoruin | iohanniswycliffe0002wycl=sanctorum		2	plate
+122	THIN	latinworks04wycl=domino | iohanniswycliffe0002wycl=domino		2	plate
+123	THIN	latinworks04wycl=iesu | iohanniswycliffe0002wycl=lesu		2	plate
+124	THIN	latinworks04wycl=christo | iohanniswycliffe0002wycl=christo		2	plate
+125	THIN	latinworks04wycl=tradita | iohanniswycliffe0002wycl=tradia		2	plate
+126	THIN	latinworks04wycl=est | iohanniswycliffe0002wycl=est		2	plate
+127	THIN	latinworks04wycl=potestas | iohanniswycliffe0002wycl=potestas		2	plate
+128	THIN	latinworks04wycl=omnimoda | iohanniswycliffe0002wycl=omnimoda		2	plate
+129	THIN	latinworks04wycl=tesiante | iohanniswycliffe0002wycl=testante		2	plate
+130	THIN	latinworks04wycl=apostolo | iohanniswycliffe0002wycl=apostolo		2	plate
+131	THIN	latinworks04wycl=in | iohanniswycliffe0002wycl=in		2	plate
+132	THIN	latinworks04wycl=cdificacioiiem | iohanniswycliffe0002wycl=edrficactonem		2	plate
+133	THIN	latinworks04wycl=et | iohanniswycliffe0002wycl=et		2	plate
+134	THIN	latinworks04wycl=non | iohanniswycliffe0002wycl=non		2	plate
+135	THIN	latinworks04wycl=in | iohanniswycliffe0002wycl=zn		2	plate
+136	THIN	latinworks04wycl=destruccionem | iohanniswycliffe0002wycl=desfruccionem		2	plate
+137	THIN	latinworks04wycl=aliquod | iohanniswycliffe0002wycl=aliquod		2	plate
+138	THIN	latinworks04wycl=uersens | iohanniswycliffe0002wycl=uergens		2	plate
+139	THIN	latinworks04wycl=in | iohanniswycliffe0002wycl=im		2	plate
+140	THIN	latinworks04wycl=huiusmodi | iohanniswycliffe0002wycl=hurusmodz		2	plate
+141	THIN	latinworks04wycl=pcccatum | iohanniswycliffe0002wycl=peccatum		2	plate
+142	THIN	latinworks04wycl=domino | iohanniswycliffe0002wycl=domino		2	plate
+143	THIN	latinworks04wycl=lesu | iohanniswycliffe0002wycl=esu		2	plate
+144	THIN	latinworks04wycl=christo | iohanniswycliffe0002wycl=chriso		2	plate
+145	THIN	latinworks04wycl=tam | iohanniswycliffe0002wycl=tam		2	plate
+146	THIN	latinworks04wycl=odibile | iohanniswycliffe0002wycl=odibile		2	plate
+147	THIN	latinworks04wycl=detesiabile | iohanniswycliffe0002wycl=detestabile		2	plate
+148	THIN	latinworks04wycl=et | iohanniswycliffe0002wycl=et		2	plate
+149	THIN	latinworks04wycl=abhominabile | iohanniswycliffe0002wycl=abhominabile		2	plate
+150	THIN	latinworks04wycl=et | iohanniswycliffe0002wycl=et		2	plate
+151	THIN	latinworks04wycl=humano | iohanniswycliffe0002wycl=humano		2	plate
+152	THIN	latinworks04wycl=generi | iohanniswycliffe0002wycl=generi		2	plate
+153	THIN	latinworks04wycl=summexa		1	plate
+154	THIN	latinworks04wycl=pernecabile		1	plate
+155	THIN	latinworks04wycl=uel | iohanniswycliffe0002wycl=uel		2	plate
+156	THIN	latinworks04wycl=mandare | iohanniswycliffe0002wycl=mandare		2	plate
+157	THIN	latinworks04wycl=uel | iohanniswycliffe0002wycl=uel		2	plate
+158	THIN	latinworks04wycl=precipere | iohanniswycliffe0002wycl=prectpere		2	plate
+159	THIN	latinworks04wycl=uel | iohanniswycliffe0002wycl=uel		2	plate
+160	THIN	latinworks04wycl=quoquo | iohanniswycliffe0002wycl=quoquo		2	plate
+161	THIN	latinworks04wycl=tnodo | iohanniswycliffe0002wycl=modo		2	plate
+162	THIN	latinworks04wycl=aliquod | iohanniswycliffe0002wycl=aliquod		2	plate
+163	THIN	latinworks04wycl=iale | iohanniswycliffe0002wycl=lale		2	plate
+164	THIN	latinworks04wycl=conari | iohanniswycliffe0002wycl=conari		2	plate
+165	THIN	latinworks04wycl=hoc | iohanniswycliffe0002wycl=hoc		2	plate
+166	THIN	latinworks04wycl=enim | iohanniswycliffe0002wycl=enim		2	plate
+167	THIN	latinworks04wycl=euidenter | iohanniswycliffe0002wycl=euidenter		2	plate
+168	THIN	latinworks04wycl=esset | iohanniswycliffe0002wycl=esset		2	plate
+169	THIN	latinworks04wycl=sue | iohanniswycliffe0002wycl=sue		2	plate
+170	THIN	latinworks04wycl=potesali | iohanniswycliffe0002wycl=potestati		2	plate
+171	THIN	latinworks04wycl=sanctissime | iohanniswycliffe0002wycl=sanctissime		2	plate
+172	THIN	latinworks04wycl=atque | iohanniswycliffe0002wycl=aique		2	plate
+173	THIN	latinworks04wycl=plenissime | iohanniswycliffe0002wycl=plenissime		2	plate
+174	THIN	latinworks04wycl=uei | iohanniswycliffe0002wycl=uel		2	plate
+175	THIN	latinworks04wycl=defensio | iohanniswycliffe0002wycl=defensio		2	plate
+176	THIN	latinworks04wycl=ue | iohanniswycliffe0002wycl=uel		2	plate
+177	THIN	latinworks04wycl=corrupcio | iohanniswycliffe0002wycl=corrupcro		2	plate
+178	THIN	latinworks04wycl=uei | iohanniswycliffe0002wycl=uel		2	plate
+179	THIN	latinworks04wycl=abusio | iohanniswycliffe0002wycl=abuso		2	plate
+180	THIN	latinworks04wycl=e | iohanniswycliffe0002wycl=el		2	plate
+181	THIN	latinworks04wycl=a | iohanniswycliffe0002wycl=a		2	plate
+182	THIN	latinworks04wycl=rono | iohanniswycliffe0002wycl=trono		2	plate
+183	THIN	latinworks04wycl=gorie | iohanniswycliffe0002wycl=glorie		2	plate
+184	THIN	latinworks04wycl=domini | iohanniswycliffe0002wycl=domini		2	plate
+185	THIN	latinworks04wycl=iesu | iohanniswycliffe0002wycl=festi		2	plate
+186	THIN	latinworks04wycl=christi | iohanniswycliffe0002wycl=christi		2	plate
+187	THIN	latinworks04wycl=summa | iohanniswycliffe0002wycl=summa		2	plate
+188	THIN	latinworks04wycl=elongacio | iohanniswycliffe0002wycl=elongacto		2	plate
+189	THIN	latinworks04wycl=el | iohanniswycliffe0002wycl=ef		2	plate
+190	THIN	latinworks04wycl=in | iohanniswycliffe0002wycl=in		2	plate
+191	THIN	latinworks04wycl=cathedra | iohanniswycliffe0002wycl=cathedra		2	plate
+192	THIN	latinworks04wycl=pestilcncie | iohanniswycliffe0002wycl=iestilencte		2	plate
+193	THIN	latinworks04wycl=penarum | iohanniswycliffe0002wycl=penarum		2	plate
+194	THIN	latinworks04wycl=ichennarum | iohanniswycliffe0002wycl=ichennarum		2	plate
+195	THIN	latinworks04wycl=duobus | iohanniswycliffe0002wycl=duobus		2	plate
+196	THIN	latinworks04wycl=predictis | iohanniswycliffe0002wycl=predictis		2	plate
+197	THIN	latinworks04wycl=tenebrarum | iohanniswycliffe0002wycl=fenebrarum		2	plate
+198	THIN	latinworks04wycl=2principibus | iohanniswycliffe0002wycl=princupibus		2	plate
+199	THIN	latinworks04wycl=proxima | iohanniswycliffe0002wycl=proxima		2	plate
+200	THIN	latinworks04wycl=coassessio | iohanniswycliffe0002wycl=coassessto		2	plate
+201	THIN	latinworks04wycl=nec | iohanniswycliffe0002wycl=iuec		2	plate
+202	THIN	latinworks04wycl=potest | iohanniswycliffe0002wycl=potest		2	plate
+203	THIN	latinworks04wycl=quis | iohanniswycliffe0002wycl=quis		2	plate
+204	THIN	latinworks04wycl=inmaculata | iohanniswycliffe0002wycl=inmaculafa		2	plate
+205	THIN	latinworks04wycl=et | iohanniswycliffe0002wycl=ef		2	plate
+206	THIN	latinworks04wycl=sincera | iohanniswycliffe0002wycl=szncera		2	plate
+207	THIN	latinworks04wycl=obediencia | iohanniswycliffe0002wycl=obedzencia		2	plate
+208	THIN	latinworks04wycl=eidem | iohanniswycliffe0002wycl=eidem		2	plate
+209	THIN	latinworks04wycl=sedi | iohanniswycliffe0002wycl=sedi		2	plate
+210	THIN	latinworks04wycl=subditus		1	plate
+211	THIN	latinworks04wycl=ct		1	plate
+212	THIN	latinworks04wycl=fidelis | iohanniswycliffe0002wycl=fidelis		2	plate
+213	THIN	latinworks04wycl=et | iohanniswycliffe0002wycl=∅		2	plate
+214	THIN	latinworks04wycl=a | iohanniswycliffe0002wycl=∅		2	plate
+215	THIN	latinworks04wycl=corpore | iohanniswycliffe0002wycl=∅		2	plate
+216	THIN	latinworks04wycl=christi | iohanniswycliffe0002wycl=christi		2	plate
+217	THIN	latinworks04wycl=ac | iohanniswycliffe0002wycl=ac		2	plate
+218	THIN	latinworks04wycl=eadem | iohanniswycliffe0002wycl=eadem		2	plate
+219	THIN	latinworks04wycl=sede | iohanniswycliffe0002wycl=sede		2	plate
+220	THIN	latinworks04wycl=sancta | iohanniswycliffe0002wycl=sanca		2	plate
+221	THIN	latinworks04wycl=per | iohanniswycliffe0002wycl=per		2	plate
+222	THIN	latinworks04wycl=censuram | iohanniswycliffe0002wycl=censuram		2	plate
+223	THIN	latinworks04wycl=non | iohanniswycliffe0002wycl=mon		2	plate
+224	THIN	latinworks04wycl=abscisus | iohanniswycliffe0002wycl=abscisus		2	plate
+225	THIN	latinworks04wycl=huiusmodi | iohanniswycliffe0002wycl=hutusmodi		2	plate
+226	THIN	latinworks04wycl=mandatis | iohanniswycliffe0002wycl=mandatis		2	plate
+227	THIN	latinworks04wycl=uel | iohanniswycliffe0002wycl=uel		2	plate
+228	THIN	latinworks04wycl=prcceptis | iohanniswycliffe0002wycl=preceptis		2	plate
+229	THIN	latinworks04wycl=uel | iohanniswycliffe0002wycl=uel		2	plate
+230	THIN	latinworks04wycl=quibuscunque | iohanniswycliffe0002wycl=quibuscunque		2	plate
+231	THIN	latinworks04wycl=conaminibus | iohanniswycliffe0002wycl=conamrnibus		2	plate
+232	THIN	latinworks04wycl=undecunque | iohanniswycliffe0002wycl=undecunque		2	plate
+233	THIN	latinworks04wycl=emanantibus | iohanniswycliffe0002wycl=emanantibus		2	plate
+234	THIN	latinworks04wycl=eciamsi | iohanniswycliffe0002wycl=ecramsi		2	plate
+235	THIN	latinworks04wycl=a | iohanniswycliffe0002wycl=a		2	plate
+236	THIN	latinworks04wycl=summo | iohanniswycliffe0002wycl=summo		2	plate
+237	THIN	latinworks04wycl=angeloruni | iohanniswycliffe0002wycl=angelorum		2	plate
+238	THIN	latinworks04wycl=ordine | iohanniswycliffe0002wycl=ordine		2	plate
+239	THIN	latinworks04wycl=uenerint | iohanniswycliffe0002wycl=uenerrnt		2	plate
+240	THIN	latinworks04wycl=obtemperare | iohanniswycliffe0002wycl=goobfemperare		2	plate
+241	THIN	latinworks04wycl=sed | iohanniswycliffe0002wycl=sed		2	plate
+242	THIN	latinworks04wycl=habet | iohanniswycliffe0002wycl=habet		2	plate
+243	THIN	latinworks04wycl=tolis | iohanniswycliffe0002wycl=lotis		2	plate
+244	THIN	latinworks04wycl=uiribus | iohanniswycliffe0002wycl=uiribus		2	plate
+245	THIN	latinworks04wycl=contradicere | iohanniswycliffe0002wycl=conradicere		2	plate
+246	THIN	latinworks04wycl=ct | iohanniswycliffe0002wycl=e		2	plate
+247	THIN	latinworks04wycl=rebellarehuibounamth | iohanniswycliffe0002wycl=rebellare		2	plate
+248	THIN	latinworks04wycl=propter | iohanniswycliffe0002wycl=propfer		2	plate
+249	THIN	latinworks04wycl=hoc | iohanniswycliffe0002wycl=hoc		2	plate
+250	THIN	latinworks04wycl=rcuercndi | iohanniswycliffe0002wycl=reuerendi		2	plate
+251	THIN	latinworks04wycl=domini | iohanniswycliffe0002wycl=domini		2	plate
+252	THIN	latinworks04wycl=ex | iohanniswycliffe0002wycl=ex		2	plate
+253	THIN	latinworks04wycl=debito | iohanniswycliffe0002wycl=debito		2	plate
+254	THIN	latinworks04wycl=obediencie | iohanniswycliffe0002wycl=obediencie		2	plate
+255	THIN	latinworks04wycl=et | iohanniswycliffe0002wycl=ef		2	plate
+256	THIN	latinworks04wycl=fidelitatis | iohanniswycliffe0002wycl=fidelitatis		2	plate
+257	THIN	latinworks04wycl=quo | iohanniswycliffe0002wycl=quo		2	plate
+258	THIN	latinworks04wycl=teneor | iohanniswycliffe0002wycl=feneor		2	plate
+259	THIN	latinworks04wycl=ut | iohanniswycliffe0002wycl=uf		2	plate
+260	THIN	latinworks04wycl=utrique | iohanniswycliffe0002wycl=utrique		2	plate
+261	THIN	latinworks04wycl=parenti | iohanniswycliffe0002wycl=garenti		2	plate
+262	THIN	latinworks04wycl=christo | iohanniswycliffe0002wycl=christo		2	plate
+263	THIN	latinworks04wycl=et | iohanniswycliffe0002wycl=et		2	plate
+264	THIN	latinworks04wycl=sanctissime | iohanniswycliffe0002wycl=sanctissime		2	plate
+265	EDGE	latinworks04wycl=apostolice		1	accept

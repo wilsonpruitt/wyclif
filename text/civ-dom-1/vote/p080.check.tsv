@@ -1,0 +1,30 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=homo | fordham=homo		2	accept
+1	EDGE	latinworks04wycl=cum | fordham=cum		2	accept
+2	EDGE	latinworks04wycl=in | fordham=in		2	accept
+3	EDGE	latinworks04wycl=honore | fordham=honore		2	accept
+4	EDGE	latinworks04wycl=esset | fordham=esset		2	accept
+5	EDGE	latinworks04wycl=non | fordham=non		2	accept
+6	THIN	latinworks04wycl=intellexil | fordham=intellexit		2	plate
+30	R6	latinworks04wycl=t | fordham=∅ | iohanniswycliffe0002wycl=t		3	plate
+52	HEAD	XII.			plate
+59	R3	latinworks04wycl=der | fordham=per | iohanniswycliffe0002wycl=per		3	plate
+61	R2	latinworks04wycl=lluod | fordham=quod | iohanniswycliffe0002wycl=quod		3	accept
+84	R3	latinworks04wycl=diues | fordham=diues | iohanniswycliffe0002wycl=dicitur		3	plate
+89	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=im		3	accept
+93	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=fm		3	accept
+121	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+140	R2	latinworks04wycl=stulte | fordham=stulte | iohanniswycliffe0002wycl=sufe		3	accept
+157	R2	latinworks04wycl=sic | fordham=sic | iohanniswycliffe0002wycl=sze		3	accept
+159	R3	latinworks04wycl=est | fordham=est | iohanniswycliffe0002wycl=es		3	plate
+160	R2	latinworks04wycl=qui | fordham=qui | iohanniswycliffe0002wycl=quz		3	accept
+161	R2	latinworks04wycl=sibi | fordham=sibi | iohanniswycliffe0002wycl=szbz		3	accept
+162	R5	latinworks04wycl=thezaurizat | fordham=thezaurizat | iohanniswycliffe0002wycl=aezaurizat		3	plate
+174	R3	latinworks04wycl=xiii | fordham=xiii | iohanniswycliffe0002wycl=xii		3	plate
+177	R2	latinworks04wycl=est | fordham=est | iohanniswycliffe0002wycl=zs		3	accept
+183	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=el		3	accept
+185	R3	latinworks04wycl=quasi | fordham=quasi | iohanniswycliffe0002wycl=quas		3	plate
+191	R3	latinworks04wycl=sil | fordham=sit | iohanniswycliffe0002wycl=su		3	plate
+204	R2	latinworks04wycl=redempcio | fordham=redempcio | iohanniswycliffe0002wycl=iaedempeio		3	accept
+208	R3	latinworks04wycl=sunt | fordham=sunt | iohanniswycliffe0002wycl=sumi		3	plate
+215	R3	latinworks04wycl=suslinet | fordham=sustinet | iohanniswycliffe0002wycl=sustine		3	plate

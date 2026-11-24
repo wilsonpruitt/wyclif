@@ -1,0 +1,10 @@
+pos	rule	forms	support	voters	resolution
+23	R5	latinworks04wycl=paulinus | fordham=paulinus | iohanniswycliffe0002wycl=paulinus		3	plate
+57	R2	latinworks04wycl=err | fordham=ergo | iohanniswycliffe0002wycl=ergo		3	accept
+109	R3	latinworks04wycl=appetit | fordham=appetite | iohanniswycliffe0002wycl=appetit		3	plate
+129	R5	latinworks04wycl=experimentale | fordham=experimentale | iohanniswycliffe0002wycl=experimentale		3	plate
+175	R2	latinworks04wycl=proxi5 | fordham=proximum | iohanniswycliffe0002wycl=proximum		3	accept
+176	DEL	latinworks04wycl=mum | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+183	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+205	R2	latinworks04wycl=diligere | fordham=diligere | iohanniswycliffe0002wycl=∅		3	accept
+206	R2	latinworks04wycl=quemlibet | fordham=quemlibet | iohanniswycliffe0002wycl=∅		3	accept

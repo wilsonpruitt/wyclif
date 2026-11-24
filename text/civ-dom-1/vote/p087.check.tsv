@@ -1,0 +1,36 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks04wycl=quanlo		1	plate
+1	THIN	latinworks04wycl=lenpore		1	plate
+6	R3	latinworks04wycl=differl | fordham=differt | iohanniswycliffe0002wycl=differ		3	plate
+10	R3	latinworks04wycl=sil | fordham=sit | iohanniswycliffe0002wycl=sil		3	plate
+40	R5	latinworks04wycl=proporcionalior | fordham=proporcionalior | iohanniswycliffe0002wycl=proporcionalior		3	plate
+76	R5	latinworks04wycl=aput | fordham=aput | iohanniswycliffe0002wycl=aput		3	plate
+142	R5	latinworks04wycl=affidata | fordham=affidata | iohanniswycliffe0002wycl=affidata		3	plate
+183	R2	latinworks04wycl=cnnsti | fordham=christi | iohanniswycliffe0002wycl=christi		3	accept
+189	R2	latinworks04wycl=lamest | fordham=iam | iohanniswycliffe0002wycl=iam		3	accept
+190	INS	est	2	3	accept
+202	R2	latinworks04wycl=signanter | fordham=signanter | iohanniswycliffe0002wycl=∅		3	accept
+203	R2	latinworks04wycl=promittit | fordham=promittit | iohanniswycliffe0002wycl=∅		3	accept
+205	R6	latinworks04wycl=marc | fordham=marc | iohanniswycliffe0002wycl=∅		3	plate
+206	R5	latinworks04wycl=x | fordham=x | iohanniswycliffe0002wycl=x		3	plate
+207	R2	latinworks04wycl=29 | fordham=29 | iohanniswycliffe0002wycl=∅		3	accept
+210	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+216	R2	latinworks04wycl=ciuihtatem | fordham=ciuilitatem | iohanniswycliffe0002wycl=∅		3	accept
+217	R2	latinworks04wycl=propter | fordham=propter | iohanniswycliffe0002wycl=∅		3	accept
+218	R2	latinworks04wycl=lpsum | fordham=ipsum | iohanniswycliffe0002wycl=∅		3	accept
+219	R2	latinworks04wycl=contentus | fordham=contentus | iohanniswycliffe0002wycl=∅		3	accept
+237	R3	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=infer		3	plate
+252	R3	latinworks04wycl=el | fordham=et | iohanniswycliffe0002wycl=e		3	plate
+253	R2	latinworks04wycl=pii | fordham=pii | iohanniswycliffe0002wycl=ih		3	accept
+261	EDGE	latinworks04wycl=iniustis | fordham=iniustis		2	accept
+262	THIN	latinworks04wycl=fiunl | fordham=fiunt		2	plate
+263	EDGE	latinworks04wycl=sed | fordham=sed		2	accept
+264	THIN	latinworks04wycl=intcr | fordham=inter		2	plate
+265	EDGE	latinworks04wycl=illos | fordham=illos		2	accept
+266	THIN	latinworks04wycl=tanium | fordham=tantum		2	plate
+267	EDGE	latinworks04wycl=uiuentes | fordham=uiuentes		2	accept
+268	EDGE	latinworks04wycl=malis | fordham=malis		2	accept
+269	EDGE	latinworks04wycl=eorum | fordham=eorum		2	accept
+270	EDGE	latinworks04wycl=non | fordham=non		2	accept
+271	THIN	latinworks04wycl=obstringunlur		1	plate
+272	EDGE	latinworks04wycl=sed		1	accept

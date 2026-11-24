@@ -1,0 +1,40 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=iuris | fordham=iuris		2	accept
+32	R2	latinworks04wycl=mergunt | fordham=mergunt | iohanniswycliffe0002wycl=zerguni		3	accept
+34	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=zm		3	accept
+35	R2	latinworks04wycl=interitum | fordham=interitum | iohanniswycliffe0002wycl=fnferifum		3	accept
+37	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=nom		3	accept
+54	THIN	latinworks04wycl=i | fordham=11		2	plate
+55	THIN	latinworks04wycl=r | fordham=∅		2	plate
+56	THIN	latinworks04wycl=diuicie | fordham=diuicie		2	plate
+57	THIN	latinworks04wycl=si | fordham=si		2	plate
+66	R2	latinworks04wycl=si | fordham=si | iohanniswycliffe0002wycl=sz		3	accept
+67	R3	latinworks04wycl=negaui | fordham=negaut | iohanniswycliffe0002wycl=negaue		3	plate
+68	R2	latinworks04wycl=qtiod | fordham=quod | iohanniswycliffe0002wycl=quod		3	accept
+71	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=el		3	accept
+72	R3	latinworks04wycl=oculos | fordham=oculo | iohanniswycliffe0002wycl=oculos		3	plate
+101	R3	latinworks04wycl=adulter | fordham=adultery | iohanniswycliffe0002wycl=adulter		3	plate
+102	R5	latinworks04wycl=nabochodonosor | fordham=nabochodonosor | iohanniswycliffe0002wycl=nabochodonosor		3	plate
+134	R5	latinworks04wycl=condempnatur | fordham=condempnatur | iohanniswycliffe0002wycl=condempnatur		3	plate
+203	R3	latinworks04wycl=iacobi | fordham=iacob | iohanniswycliffe0002wycl=iacobi		3	plate
+204	R4	latinworks04wycl=u | fordham=iu | iohanniswycliffe0002wycl=u		3	plate
+205	THIN	latinworks04wycl=1 | fordham=1		2	plate
+206	THIN	latinworks04wycl=agite | fordham=agite		2	plate
+207	THIN	latinworks04wycl=nunc | fordham=nunc		2	plate
+208	THIN	latinworks04wycl=diuitesplorale | fordham=diuites		2	plate
+210	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=2n		3	accept
+211	R3	latinworks04wycl=miseriis | fordham=miseriis | iohanniswycliffe0002wycl=miserras		3	plate
+220	R3	latinworks04wycl=summo | fordham=summa | iohanniswycliffe0002wycl=summo		3	plate
+222	R5	latinworks04wycl=allocandi | fordham=allocandi | iohanniswycliffe0002wycl=allocandi		3	plate
+224	R2	latinworks04wycl=diuicie | fordham=diuicie | iohanniswycliffe0002wycl=dzuzeze		3	accept
+228	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=el		3	accept
+233	R4	latinworks04wycl=comesla | fordham=comesta | iohanniswycliffe0002wycl=comesia		3	plate
+246	THIN	latinworks04wycl=eril | iohanniswycliffe0002wycl=eril		2	plate
+247	EDGE	latinworks04wycl=et | iohanniswycliffe0002wycl=et		2	accept
+248	EDGE	latinworks04wycl=sequitur | iohanniswycliffe0002wycl=sequitur		2	accept
+249	THIN	latinworks04wycl=thezaurizalis		1	plate
+250	EDGE	latinworks04wycl=uobis		1	accept
+251	EDGE	latinworks04wycl=iram		1	accept
+252	EDGE	latinworks04wycl=ii		1	accept
+253	EDGE	latinworks04wycl=nouissimis		1	accept
+254	EDGE	latinworks04wycl=diebus		1	accept

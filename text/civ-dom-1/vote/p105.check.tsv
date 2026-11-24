@@ -1,0 +1,21 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=implere | fordham=implere		2	accept
+66	R3	latinworks04wycl=mihi | fordham=mihi | iohanniswycliffe0002wycl=mi		3	plate
+71	R2	latinworks04wycl=tibi | fordham=tibi | iohanniswycliffe0002wycl=fibt		3	accept
+93	R5	latinworks04wycl=inpugnabilia | fordham=inpugnabilia | iohanniswycliffe0002wycl=inpugnabilia		3	plate
+132	R5	latinworks04wycl=abrahe | fordham=abrahe | iohanniswycliffe0002wycl=abrahe		3	plate
+160	R2	latinworks04wycl=13 | fordham=13 | iohanniswycliffe0002wycl=r		3	accept
+170	R5	latinworks04wycl=exod | fordham=exod | iohanniswycliffe0002wycl=exod		3	plate
+172	THIN	latinworks04wycl=1 | iohanniswycliffe0002wycl=10		2	plate
+173	THIN	latinworks04wycl=o | iohanniswycliffe0002wycl=as		2	plate
+174	THIN	latinworks04wycl=iitmitte | iohanniswycliffe0002wycl=dimitte		2	plate
+176	R4	latinworks04wycl=ul | fordham=ut | iohanniswycliffe0002wycl=ul		3	plate
+178	R2	latinworks04wycl=ftiror | fordham=furor | iohanniswycliffe0002wycl=furor		3	accept
+182	R2	latinworks04wycl=el | fordham=et | iohanniswycliffe0002wycl=et		3	accept
+197	R5	latinworks04wycl=pompator | fordham=pompator | iohanniswycliffe0002wycl=pompator		3	plate
+207	R5	latinworks04wycl=moisi | fordham=moisi | iohanniswycliffe0002wycl=moisi		3	plate
+222	R2	latinworks04wycl=dimitte | fordham=dimitte | iohanniswycliffe0002wycl=dzzze		3	accept
+223	R3	latinworks04wycl=me | fordham=me | iohanniswycliffe0002wycl=ne		3	plate
+227	R5	latinworks04wycl=moises | fordham=moises | iohanniswycliffe0002wycl=moises		3	plate
+246	R2	latinworks04wycl=ne | fordham=ne | iohanniswycliffe0002wycl=ie		3	accept
+249	R2	latinworks04wycl=egipcii | fordham=egipcii | iohanniswycliffe0002wycl=egipeit		3	accept

@@ -1,0 +1,23 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=in | fordham=in		2	accept
+21	R5	latinworks04wycl=ewangelicas | fordham=ewangelicas | iohanniswycliffe0002wycl=ewangelicas		3	plate
+49	R5	latinworks04wycl=dirrumpere | fordham=dirrumpere | iohanniswycliffe0002wycl=dirrumpere		3	plate
+67	R3	latinworks04wycl=a | fordham=a | iohanniswycliffe0002wycl=2		3	plate
+103	R5	latinworks04wycl=pollitici | fordham=pollitici | iohanniswycliffe0002wycl=pollitici		3	plate
+114	R5	latinworks04wycl=collegialiter | fordham=collegialiter | iohanniswycliffe0002wycl=collegialiter		3	plate
+118	R3	latinworks04wycl=est | fordham=est | iohanniswycliffe0002wycl=es		3	plate
+137	R3	latinworks04wycl=omnia | fordham=omnia | iohanniswycliffe0002wycl=oua		3	plate
+142	R2	latinworks04wycl=noslri | fordham=nostri | iohanniswycliffe0002wycl=nosirz		3	accept
+144	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=e		3	plate
+196	R3	latinworks04wycl=quid | fordham=quid | iohanniswycliffe0002wycl=qui		3	plate
+197	R3	latinworks04wycl=est | fordham=est | iohanniswycliffe0002wycl=es		3	plate
+208	R3	latinworks04wycl=leuis | fordham=leuis | iohanniswycliffe0002wycl=deuis		3	plate
+235	DEL	latinworks04wycl=3 | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+259	THIN	latinworks04wycl=simihbus		1	plate
+260	THIN	latinworks04wycl=consoms		1	plate
+261	THIN	latinworks04wycl=raciom		1	plate
+262	THIN	latinworks04wycl=rotest		1	plate
+263	EDGE	latinworks04wycl=eciam		1	accept
+264	THIN	latinworks04wycl=m		1	plate
+265	EDGE	latinworks04wycl=usus		1	accept
+266	THIN	latinworks04wycl=propnos		1	plate

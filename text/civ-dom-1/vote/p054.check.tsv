@@ -1,0 +1,29 @@
+pos	rule	forms	support	voters	resolution
+23	R5	latinworks04wycl=ippocrisis | fordham=ippocrisis | iohanniswycliffe0002wycl=ippocrisis		3	plate
+26	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+52	R5	latinworks04wycl=aput | fordham=aput | iohanniswycliffe0002wycl=aput		3	plate
+59	R5	latinworks04wycl=x | fordham=x | iohanniswycliffe0002wycl=x		3	plate
+61	R2	latinworks04wycl=nos | fordham=nos | iohanniswycliffe0002wycl=zuos		3	accept
+73	R3	latinworks04wycl=esl | fordham=est | iohanniswycliffe0002wycl=es		3	plate
+101	R3	latinworks04wycl=1 | fordham=i | iohanniswycliffe0002wycl=1		3	plate
+103	R5	latinworks04wycl=u | fordham=u | iohanniswycliffe0002wycl=u		3	plate
+107	R3	latinworks04wycl=1 | fordham=i | iohanniswycliffe0002wycl=1		3	plate
+110	R3	latinworks04wycl=est | fordham=est | iohanniswycliffe0002wycl=es		3	plate
+128	R2	latinworks04wycl=et | fordham=el | iohanniswycliffe0002wycl=et		3	accept
+129	R2	latinworks04wycl=atirum | fordham=aurum | iohanniswycliffe0002wycl=aurum		3	accept
+151	R5	latinworks04wycl=aput | fordham=aput | iohanniswycliffe0002wycl=aput		3	plate
+189	R5	latinworks04wycl=uii | fordham=uii | iohanniswycliffe0002wycl=uii		3	plate
+198	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+199	R5	latinworks04wycl=u | fordham=u | iohanniswycliffe0002wycl=u		3	plate
+200	R3	latinworks04wycl=11 | fordham=ii | iohanniswycliffe0002wycl=rr		3	plate
+209	R4	latinworks04wycl=f | fordham=∅ | iohanniswycliffe0002wycl=t		3	plate
+211	R5	latinworks04wycl=tetragous | fordham=tetragous | iohanniswycliffe0002wycl=tetragous		3	plate
+221	R5	latinworks04wycl=aput | fordham=aput | iohanniswycliffe0002wycl=aput		3	plate
+255	R3	latinworks04wycl=eiectum | fordham=eiectum | iohanniswycliffe0002wycl=electum		3	plate
+265	R5	latinworks04wycl=aput | fordham=aput | iohanniswycliffe0002wycl=aput		3	plate
+271	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+278	THIN	latinworks04wycl=doc27 | iohanniswycliffe0002wycl=doc27		2	plate
+279	EDGE	latinworks04wycl=diffamare | iohanniswycliffe0002wycl=diffamare		2	accept
+280	EDGE	latinworks04wycl=addidi | iohanniswycliffe0002wycl=addidi		2	accept
+281	EDGE	latinworks04wycl=e | iohanniswycliffe0002wycl=e		2	accept
+282	EDGE	latinworks04wycl=coniectura | iohanniswycliffe0002wycl=coniectura		2	accept

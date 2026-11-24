@@ -1,0 +1,68 @@
+pos	rule	forms	support	voters	resolution
+8	INS	per	2	3	accept
+12	R5	latinworks04wycl=donatorio | fordham=donatorio | iohanniswycliffe0002wycl=donatorio		3	plate
+16	INS	et	2	3	accept
+22	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+24	R3	latinworks04wycl=he | fordham=47 | iohanniswycliffe0002wycl=47		3	plate
+25	R2	latinworks04wycl=amen | fordham=amen | iohanniswycliffe0002wycl=aznen		3	accept
+35	DEL	latinworks04wycl=liter | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+40	R5	latinworks04wycl=causanciam | fordham=causanciam | iohanniswycliffe0002wycl=causanciam		3	plate
+42	R2	latinworks04wycl=superioris | fordham=superioris | iohanniswycliffe0002wycl=∅		3	accept
+59	R2	latinworks04wycl=than | fordham=superius | iohanniswycliffe0002wycl=superius		3	accept
+67	R3	latinworks04wycl=superius | fordham=ac | iohanniswycliffe0002wycl=ac		3	plate
+68	DEL	latinworks04wycl=substanciam | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+70	INS	quis	2	3	accept
+75	THIN	latinworks04wycl=undc		1	plate
+76	THIN	latinworks04wycl=quis		1	plate
+77	THIN	latinworks04wycl=ilhus		1	plate
+85	INS	dedit	2	3	accept
+85	R5	latinworks04wycl=achimelek | fordham=achimelek | iohanniswycliffe0002wycl=achimelek		3	plate
+101	INS	hoc	2	3	accept
+110	INS	ex	2	3	accept
+127	INS	deus	2	3	accept
+135	R2	latinworks04wycl=restoring | fordham=fundamenta | iohanniswycliffe0002wycl=fundamenta		3	accept
+136	DEL	latinworks04wycl=damenta | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+144	R2	latinworks04wycl=god | fordham=deus | iohanniswycliffe0002wycl=deus		3	accept
+145	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=por		3	accept
+162	R2	latinworks04wycl=uniuersal | fordham=genus | iohanniswycliffe0002wycl=genus		3	accept
+176	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+184	R2	latinworks04wycl=et | fordham=el | iohanniswycliffe0002wycl=ef		3	accept
+189	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=e		3	plate
+198	R3	latinworks04wycl=terre | fordham=terre | iohanniswycliffe0002wycl=ferre		3	plate
+206	THIN	latinworks04wycl=mouenlur | fordham=mouentur		2	plate
+207	THIN	latinworks04wycl=in | fordham=in		2	plate
+213	THIN	latinworks04wycl=iradite | fordham=tradite		2	plate
+214	THIN	latinworks04wycl=sunt | fordham=sunt		2	plate
+216	THIN	latinworks04wycl=omnequods		1	plate
+217	THIN	latinworks04wycl=moueiur		1	plate
+218	THIN	latinworks04wycl=et | fordham=et		2	plate
+219	THIN	latinworks04wycl=uiuit | fordham=uiuit		2	plate
+220	THIN	latinworks04wycl=erit | fordham=erit		2	plate
+226	THIN	latinworks04wycl=uirencia | fordham=uirencia		2	plate
+227	THIN	latinworks04wycl=ampler | fordham=tradidi		2	plate
+228	THIN	latinworks04wycl=use | fordham=∅		2	plate
+229	THIN	latinworks04wycl=didi | fordham=∅		2	plate
+238	R2	latinworks04wycl=preuiously | fordham=non | iohanniswycliffe0002wycl=non		3	accept
+246	INS	sonant	2	3	accept
+253	R3	latinworks04wycl=menti | fordham=testamenti | iohanniswycliffe0002wycl=testamenti		3	plate
+255	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+260	THIN	latinworks04wycl=factum | fordham=factum		2	plate
+261	THIN	latinworks04wycl=est | fordham=est		2	plate
+262	THIN	latinworks04wycl=multos | fordham=multos		2	plate
+271	THIN	latinworks04wycl=abelquoque		1	plate
+272	THIN	latinworks04wycl=oblulit		1	plate
+275	R2	latinworks04wycl=gregis | fordham=gregis | iohanniswycliffe0002wycl=tgts		3	accept
+276	R2	latinworks04wycl=sui | fordham=sui | iohanniswycliffe0002wycl=suz		3	accept
+279	INS	uerbo	2	3	accept
+296	EDGE	latinworks04wycl=23		1	accept
+297	EDGE	latinworks04wycl=ac		1	accept
+298	EDGE	latinworks04wycl=addidi		1	accept
+299	EDGE	latinworks04wycl=e		1	accept
+300	THIN	latinworks04wycl=bibliis		1	plate
+301	EDGE	latinworks04wycl=25		1	accept
+302	EDGE	latinworks04wycl=tradite		1	accept
+303	EDGE	latinworks04wycl=sic		1	accept
+304	EDGE	latinworks04wycl=27		1	accept
+305	THIN	latinworks04wycl=nnia		1	plate
+306	EDGE	latinworks04wycl=cod		1	accept
+307	EDGE	latinworks04wycl=semina		1	accept

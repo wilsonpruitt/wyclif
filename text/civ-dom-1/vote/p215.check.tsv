@@ -1,0 +1,35 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks04wycl=70cfiio		1	plate
+6	THIN	latinworks04wycl=ut | fordham=ut		2	plate
+7	THIN	latinworks04wycl=adopcionem | fordham=adopcionem		2	plate
+8	THIN	latinworks04wycl=filiornm		1	plate
+9	THIN	latinworks04wycl=re		1	plate
+10	THIN	latinworks04wycl=ciperemus		1	plate
+15	R5	latinworks04wycl=u | fordham=u | iohanniswycliffe0002wycl=u		3	plate
+17	THIN	latinworks04wycl=eslote | fordham=estote		2	plate
+18	THIN	latinworks04wycl=imitalores | fordham=imitatores		2	plate
+52	R2	latinworks04wycl=ut | fordham=ut | iohanniswycliffe0002wycl=u7		3	accept
+53	R3	latinworks04wycl=filii | fordham=filii | iohanniswycliffe0002wycl=fili		3	plate
+55	R3	latinworks04wycl=silis | fordham=sitis | iohanniswycliffe0002wycl=szs		3	plate
+59	R2	latinworks04wycl=1 | fordham=1 | iohanniswycliffe0002wycl=r		3	accept
+65	R2	latinworks04wycl=filius | fordham=filius | iohanniswycliffe0002wycl=fizus		3	accept
+73	R2	latinworks04wycl=fiius | fordham=filius | iohanniswycliffe0002wycl=fitus		3	accept
+77	R2	latinworks04wycl=1 | fordham=1 | iohanniswycliffe0002wycl=r		3	accept
+83	R4	latinworks04wycl=ul | fordham=ut | iohanniswycliffe0002wycl=u7		3	plate
+130	R5	latinworks04wycl=metaphisicam | fordham=metaphisicam | iohanniswycliffe0002wycl=metaphisicam		3	plate
+140	R2	latinworks04wycl=notat | fordham=notat | iohanniswycliffe0002wycl=∅		3	accept
+145	R5	latinworks04wycl=ewangelistarum | fordham=ewangelistarum | iohanniswycliffe0002wycl=ewangelistarum		3	plate
+149	R5	latinworks04wycl=matb | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+152	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=eti		3	plate
+153	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+168	R5	latinworks04wycl=binomie | fordham=binomie | iohanniswycliffe0002wycl=binomie		3	plate
+172	R5	latinworks04wycl=ysay | fordham=ysay | iohanniswycliffe0002wycl=ysay		3	plate
+174	R5	latinworks04wycl=yesse | fordham=yesse | iohanniswycliffe0002wycl=yesse		3	plate
+179	R5	latinworks04wycl=lucas | fordham=lucas | iohanniswycliffe0002wycl=lucas		3	plate
+206	R5	latinworks04wycl=lucas | fordham=lucas | iohanniswycliffe0002wycl=lucas		3	plate
+223	R2	latinworks04wycl=genuit | fordham=genuit | iohanniswycliffe0002wycl=gemuzt		3	accept
+226	R3	latinworks04wycl=illum | fordham=ilium | iohanniswycliffe0002wycl=illum		3	plate
+227	R5	latinworks04wycl=lucas | fordham=lucas | iohanniswycliffe0002wycl=lucas		3	plate
+232	EDGE	latinworks04wycl=filius | fordham=filius		2	accept
+233	EDGE	latinworks04wycl=uel | fordham=uel		2	accept
+234	EDGE	latinworks04wycl=illius | fordham=illius		2	accept

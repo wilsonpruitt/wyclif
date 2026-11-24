@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+19	R3	latinworks04wycl=est | fordham=est | iohanniswycliffe0002wycl=st		3	plate
+52	R2	latinworks04wycl=lesnbus | fordham=legibus | iohanniswycliffe0002wycl=legibus		3	accept
+84	R3	latinworks04wycl=ardeat | fordham=ardent | iohanniswycliffe0002wycl=ardeat		3	plate
+123	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=el		3	accept
+139	R2	latinworks04wycl=hoc | fordham=hoc | iohanniswycliffe0002wycl=zoc		3	accept
+156	DEL	latinworks04wycl=ao | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+162	R2	latinworks04wycl=eiad | fordham=et | iohanniswycliffe0002wycl=et		3	accept
+163	INS	ad	2	3	accept
+171	R3	latinworks04wycl=ierre | fordham=terre | iohanniswycliffe0002wycl=ferre		3	plate
+185	R2	latinworks04wycl=rex | fordham=rex | iohanniswycliffe0002wycl=xaex		3	accept
+187	R2	latinworks04wycl=filios | fordham=filios | iohanniswycliffe0002wycl=frs		3	accept
+188	R5	latinworks04wycl=sedechie | fordham=sedechie | iohanniswycliffe0002wycl=sedechre		3	plate
+189	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=im		3	accept
+190	R5	latinworks04wycl=reblatha | fordham=reblatha | iohanniswycliffe0002wycl=reblatha		3	plate
+194	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=ei		3	plate
+201	R5	latinworks04wycl=sedechie | fordham=sedechie | iohanniswycliffe0002wycl=sedechze		3	plate
+206	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=2n		3	accept
+211	R5	latinworks04wycl=babilonem | fordham=babilonem | iohanniswycliffe0002wycl=babilonem		3	plate

@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+42.1	414	212	SUB	bt=tibi parcat. Vide ergo bonitatem | fordham= | vote=ibi parcal uideergo bonitalem
+42.2	415	46	SUB	bt=locutus | fordham= | vote=loculus
+42.3	415	60	SUB	bt=in | fordham= | vote=iti
+42.4	415	69	SUB	bt=me; | fordham= | vote=ne
+42.5	415	99	BT-ONLY	bt=Si | fordham= | vote=
+42.6	416	116	SUB	bt=Petro | fordham= | vote=retro
+42.7	416	166	SUB	bt=sed | fordham= | vote=sei
+42.8	417	194	BT-ONLY	bt=si | fordham= | vote=

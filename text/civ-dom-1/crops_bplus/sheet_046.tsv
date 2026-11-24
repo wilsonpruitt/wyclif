@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+46.1	432	41	SUB	bt=1 | fordham= | vote=i
+46.2	432	68	SUB	bt=legis | fordham= | vote=leg s
+46.3	432	149	BT-ONLY	bt=omnis | fordham= | vote=
+46.4	433	66	BT-ONLY	bt=et | fordham= | vote=
+46.5	433	96	SUB	bt=21, | fordham= | vote=2i
+46.6	433	100	BT-ONLY	bt=a | fordham= | vote=
+46.7	433	108	BT-ONLY	bt=qua | fordham= | vote=
+46.8	433	147	SUB	bt=ecclesiastica | fordham= | vote=ecclesi pastica

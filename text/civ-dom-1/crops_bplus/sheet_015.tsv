@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+15.1	260	159	BT-ONLY	bt=20 | fordham= | vote=
+15.2	260	197	BT-ONLY	bt=25 | fordham= | vote=
+15.3	260	243	AGREE	bt=pro- 30 sint | fordham=prosint | vote=prosint
+15.4	272	92	AGREE	bt=renuncciat | fordham=renunciat | vote=renunciat
+15.5	273	170	AGREE	bt=i | fordham=1 | vote=1
+15.6	273	241	AGREE	bt=camino | fordham=canino | vote=canino
+15.7	274	6	AGREE	bt=medio | fordham=mcdio | vote=mcdio
+15.8	276	159	AGREE	bt=maledicionem | fordham=malediccionem | vote=malediccionem

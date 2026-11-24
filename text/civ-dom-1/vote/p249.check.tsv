@@ -1,0 +1,21 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks04wycl=81d		1	plate
+6	R2	latinworks04wycl=hereditario | fordham=hereditario | iohanniswycliffe0002wycl=∅		3	accept
+20	DEL	latinworks04wycl=t | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+47	R3	latinworks04wycl=mais | fordham=magis | iohanniswycliffe0002wycl=magis		3	plate
+56	R2	latinworks04wycl=recipient | fordham=recipient | iohanniswycliffe0002wycl=reczpzez		3	accept
+58	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=zm		3	accept
+59	R2	latinworks04wycl=eterna | fordham=eterna | iohanniswycliffe0002wycl=eferma		3	accept
+68	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+76	R5	latinworks04wycl=mnam | fordham=mnam | iohanniswycliffe0002wycl=mnam		3	plate
+82	R5	latinworks04wycl=mnas | fordham=mnas | iohanniswycliffe0002wycl=mnas		3	plate
+83	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+94	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+142	R2	latinworks04wycl=abdicare | fordham=abdicare | iohanniswycliffe0002wycl=abaen		3	accept
+145	R2	latinworks04wycl=ut | fordham=ut | iohanniswycliffe0002wycl=∅		3	accept
+149	R2	latinworks04wycl=aliter | fordham=aliter | iohanniswycliffe0002wycl=∅		3	accept
+201	R2	latinworks04wycl=tantum | fordham=tantum | iohanniswycliffe0002wycl=tananendto		3	accept
+209	R5	latinworks04wycl=forisfacere | fordham=forisfacere | iohanniswycliffe0002wycl=forisfacere		3	plate
+220	R2	latinworks04wycl=consequens | fordham=consequens | iohanniswycliffe0002wycl=consef55		3	accept
+247	R2	latinworks04wycl=nli | fordham=illi | iohanniswycliffe0002wycl=illi		3	accept
+253	EDGE	latinworks04wycl=commutacio | iohanniswycliffe0002wycl=commutacio		2	accept

@@ -1,0 +1,48 @@
+pos	rule	forms	support	voters	resolution
+16	R5	latinworks04wycl=deonustos | fordham=deonustos | iohanniswycliffe0002wycl=deonustos		3	plate
+20	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+29	R5	latinworks04wycl=libertet | fordham=libertet | iohanniswycliffe0002wycl=libertet		3	plate
+35	R3	latinworks04wycl=sut | fordham=sub | iohanniswycliffe0002wycl=sub		3	plate
+47	R3	latinworks04wycl=st | fordham=sit | iohanniswycliffe0002wycl=sitliber		3	plate
+48	R4	latinworks04wycl=iber | fordham=tiber | iohanniswycliffe0002wycl=∅		3	plate
+71	R5	latinworks04wycl=linus | fordham=linus | iohanniswycliffe0002wycl=linus		3	plate
+107	R5	latinworks04wycl=linus | fordham=linus | iohanniswycliffe0002wycl=linus		3	plate
+129	R5	latinworks04wycl=linus | fordham=linus | iohanniswycliffe0002wycl=linus		3	plate
+172	R5	latinworks04wycl=libertat | fordham=libertat | iohanniswycliffe0002wycl=libertat		3	plate
+173	R2	latinworks04wycl=tinde | fordham=unde | iohanniswycliffe0002wycl=unde		3	accept
+198	R5	latinworks04wycl=libertatus | fordham=libertatus | iohanniswycliffe0002wycl=libertatus		3	plate
+299	R3	latinworks04wycl=potest | fordham=potent | iohanniswycliffe0002wycl=potest		3	plate
+302	THIN	latinworks04wycl=hoc | fordham=hoc		2	plate
+303	THIN	latinworks04wycl=triplex | fordham=triplex		2	plate
+307	EDGE	latinworks04wycl=7 | iohanniswycliffe0002wycl=7		2	accept
+308	EDGE	latinworks04wycl=liber | iohanniswycliffe0002wycl=liber		2	accept
+309	EDGE	latinworks04wycl=correxi | iohanniswycliffe0002wycl=correxi		2	accept
+310	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+311	EDGE	latinworks04wycl=seruus | iohanniswycliffe0002wycl=seruus		2	accept
+312	EDGE	latinworks04wycl=21 | iohanniswycliffe0002wycl=21		2	accept
+313	EDGE	latinworks04wycl=et | iohanniswycliffe0002wycl=et		2	accept
+314	EDGE	latinworks04wycl=23 | iohanniswycliffe0002wycl=23		2	accept
+315	EDGE	latinworks04wycl=alter		1	accept
+316	EDGE	latinworks04wycl=cod		1	accept
+317	EDGE	latinworks04wycl=aliter		1	accept
+318	EDGE	latinworks04wycl=25		1	accept
+319	THIN	latinworks04wycl=faddidi		1	plate
+320	EDGE	latinworks04wycl=32		1	accept
+321	EDGE	latinworks04wycl=siue		1	accept
+322	EDGE	latinworks04wycl=cod		1	accept
+323	THIN	latinworks04wycl=snic		1	plate
+324	EDGE	latinworks04wycl=i		1	accept
+325	EDGE	latinworks04wycl=e		1	accept
+326	EDGE	latinworks04wycl=sentencie		1	accept
+327	EDGE	latinworks04wycl=33		1	accept
+328	EDGE	latinworks04wycl=only		1	accept
+329	EDGE	latinworks04wycl=two		1	accept
+330	THIN	latinworks04wycl=ol		1	plate
+331	THIN	latinworks04wycl=the		1	plate
+332	EDGE	latinworks04wycl=three		1	accept
+333	THIN	latinworks04wycl=examples		1	plate
+334	THIN	latinworks04wycl=promised		1	plate
+335	THIN	latinworks04wycl=and		1	plate
+336	THIN	latinworks04wycl=referred		1	plate
+337	THIN	latinworks04wycl=to		1	plate
+338	EDGE	latinworks04wycl=in		1	accept

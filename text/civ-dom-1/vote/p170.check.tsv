@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=xxiu		1	accept
+1	EDGE	latinworks04wycl=tercium		1	accept
+2	EDGE	latinworks04wycl=uero | iohanniswycliffe0002wycl=uero		2	accept
+3	EDGE	latinworks04wycl=argumentum | iohanniswycliffe0002wycl=argumentum		2	accept
+102	R3	latinworks04wycl=necessarii | fordham=necessarii | iohanniswycliffe0002wycl=necessari		3	plate
+149	R5	latinworks04wycl=dignificantem | fordham=dignificantem | iohanniswycliffe0002wycl=dignificantem		3	plate
+181	R2	latinworks04wycl=aofgreeratum | fordham=aggregatum | iohanniswycliffe0002wycl=aggregatum		3	accept
+222	R5	latinworks04wycl=ewangelizans | fordham=ewangelizans | iohanniswycliffe0002wycl=ewangelizans		3	plate
+227	R5	latinworks04wycl=craculus | fordham=craculus | iohanniswycliffe0002wycl=craculus		3	plate
+229	R3	latinworks04wycl=unde | fordham=under | iohanniswycliffe0002wycl=unde		3	plate
+241	EDGE	latinworks04wycl=predicacione		1	accept

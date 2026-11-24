@@ -1,0 +1,30 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=aurum		1	accept
+1	THIN	latinworks04wycl=el		1	plate
+2	THIN	latinworks04wycl=argenlum		1	plate
+8	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=tn		3	accept
+18	THIN	latinworks04wycl=messucrunt | fordham=messuerunt		2	plate
+19	THIN	latinworks04wycl=regiones | fordham=regiones		2	plate
+20	THIN	latinworks04wycl=uestras | fordham=uestras		2	plate
+21	THIN	latinworks04wycl=quefraudaia | fordham=que		2	plate
+25	R2	latinworks04wycl=clanal | fordham=clamat | iohanniswycliffe0002wycl=clamal		3	accept
+26	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=el		3	accept
+33	R5	latinworks04wycl=sabaoth | fordham=sabaoth | iohanniswycliffe0002wycl=sabaoth		3	plate
+54	R2	latinworks04wycl=dictum | fordham=dictum | iohanniswycliffe0002wycl=idzcum		3	accept
+55	R3	latinworks04wycl=est | fordham=est | iohanniswycliffe0002wycl=es		3	plate
+57	R2	latinworks04wycl=ut | fordham=ut | iohanniswycliffe0002wycl=w		3	accept
+66	THIN	latinworks04wycl=qui | fordham=qui		2	plate
+67	THIN	latinworks04wycl=interficiendi | fordham=interficiendi		2	plate
+70	R3	latinworks04wycl=illi | fordham=illi | iohanniswycliffe0002wycl=ilii		3	plate
+92	R3	latinworks04wycl=illa | fordham=ilia | iohanniswycliffe0002wycl=illa		3	plate
+107	R3	latinworks04wycl=teslis | fordham=testis | iohanniswycliffe0002wycl=festis		3	plate
+114	R5	latinworks04wycl=ewangelicus | fordham=ewangelicus | iohanniswycliffe0002wycl=ewange15icus		3	plate
+197	R5	latinworks04wycl=trutanni | fordham=trutanni | iohanniswycliffe0002wycl=trutanni		3	plate
+213	R5	latinworks04wycl=innaturalibus | fordham=innaturalibus | iohanniswycliffe0002wycl=innaturalibus		3	plate
+241	EDGE	latinworks04wycl=1 | iohanniswycliffe0002wycl=1		2	accept
+242	EDGE	latinworks04wycl=eruginauit | iohanniswycliffe0002wycl=eruginauit		2	accept
+243	THIN	latinworks04wycl=coderugaete		1	plate
+244	EDGE	latinworks04wycl=10		1	accept
+245	EDGE	latinworks04wycl=nec		1	accept
+246	EDGE	latinworks04wycl=cod		1	accept
+247	EDGE	latinworks04wycl=nunc		1	accept

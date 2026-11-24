@@ -1,0 +1,23 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=concathenat		1	accept
+1	THIN	latinworks04wycl=ct		1	plate
+9	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=e		3	plate
+10	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=zz		3	accept
+12	R3	latinworks04wycl=multa | fordham=multa | iohanniswycliffe0002wycl=mula		3	plate
+18	R5	latinworks04wycl=uarianciam | fordham=uarianciam | iohanniswycliffe0002wycl=uarianciam		3	plate
+20	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=e		3	plate
+21	R2	latinworks04wycl=inutilia | fordham=inutilia | iohanniswycliffe0002wycl=zzu		3	accept
+26	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=e		3	plate
+58	R5	latinworks04wycl=brige | fordham=brige | iohanniswycliffe0002wycl=brige		3	plate
+61	R5	latinworks04wycl=distrasie | fordham=distrasie | iohanniswycliffe0002wycl=distrasie		3	plate
+88	R3	latinworks04wycl=secundo | fordham=secunda | iohanniswycliffe0002wycl=secundo		3	plate
+92	R2	latinworks04wycl=nonne | fordham=nonne | iohanniswycliffe0002wycl=uozze		3	accept
+98	R3	latinworks04wycl=ei | fordham=et | iohanniswycliffe0002wycl=el		3	plate
+104	R2	latinworks04wycl=nonne | fordham=nonne | iohanniswycliffe0002wycl=iuonne		3	accept
+111	R2	latinworks04wycl=esl | fordham=est | iohanniswycliffe0002wycl=est		3	accept
+126	R5	latinworks04wycl=abraham | fordham=abraham | iohanniswycliffe0002wycl=abraham		3	plate
+138	R5	latinworks04wycl=habundabant | fordham=habundabant | iohanniswycliffe0002wycl=habundabant		3	plate
+158	R2	latinworks04wycl=tinde | fordham=unde | iohanniswycliffe0002wycl=unde		3	accept
+173	DEL	latinworks04wycl=4 | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+199	R2	latinworks04wycl=similiter | fordham=similiter | iohanniswycliffe0002wycl=simuuer		3	accept
+253	R5	latinworks04wycl=possiderunt | fordham=possiderunt | iohanniswycliffe0002wycl=possiderunt		3	plate

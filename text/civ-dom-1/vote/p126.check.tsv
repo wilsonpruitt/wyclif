@@ -1,0 +1,25 @@
+pos	rule	forms	support	voters	resolution
+22	R5	latinworks04wycl=abdicabile | fordham=abdicabile | iohanniswycliffe0002wycl=abdicabile		3	plate
+46	INS	ii	2	3	accept
+63	R5	latinworks04wycl=uii | fordham=uii | iohanniswycliffe0002wycl=uii		3	plate
+72	R3	latinworks04wycl=restitutum | fordham=restitutum | iohanniswycliffe0002wycl=re		3	plate
+94	R5	latinworks04wycl=dominabili | fordham=dominabili | iohanniswycliffe0002wycl=dominabili		3	plate
+112	R2	latinworks04wycl=surncit | fordham=sufficit | iohanniswycliffe0002wycl=sufficit		3	accept
+114	DEL	latinworks04wycl=lnalienable | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+115	DEL	latinworks04wycl=x | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+116	DEL	latinworks04wycl=x | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+117	R5	latinworks04wycl=existenciam | fordham=existenciam | iohanniswycliffe0002wycl=existenciam		3	plate
+122	R5	latinworks04wycl=dominatiui | fordham=dominatiui | iohanniswycliffe0002wycl=dominatiui		3	plate
+124	R5	latinworks04wycl=dominabilis | fordham=dominabilis | iohanniswycliffe0002wycl=dominabilis		3	plate
+213	R5	latinworks04wycl=coexistenciam | fordham=coexistenciam | iohanniswycliffe0002wycl=coexistenciam		3	plate
+215	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=ft		3	plate
+226	R5	latinworks04wycl=inpugnabiliter | fordham=inpugnabiliter | iohanniswycliffe0002wycl=inpugnabiliter		3	plate
+250	R5	latinworks04wycl=consummi | fordham=consummi | iohanniswycliffe0002wycl=consummi		3	plate
+267	EDGE	latinworks04wycl=3 | iohanniswycliffe0002wycl=3		2	accept
+268	THIN	latinworks04wycl=institutum | iohanniswycliffe0002wycl=znstitutum		2	plate
+269	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+270	THIN	latinworks04wycl=instiium | iohanniswycliffe0002wycl=institu		2	plate
+271	EDGE	latinworks04wycl=16 | iohanniswycliffe0002wycl=16		2	accept
+272	THIN	latinworks04wycl=dominatiui | iohanniswycliffe0002wycl=dominatiui		2	plate
+273	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+274	EDGE	latinworks04wycl=dominati | iohanniswycliffe0002wycl=dominati		2	accept

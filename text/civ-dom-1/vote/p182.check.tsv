@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+93	R5	latinworks04wycl=commessacione | fordham=commessacione | iohanniswycliffe0002wycl=commessacione		3	plate
+154	R2	latinworks04wycl=iranseunl | fordham=transeunt | iohanniswycliffe0002wycl=framseum		3	accept
+156	THIN	latinworks04wycl=texenie		1	plate
+157	THIN	latinworks04wycl=iela		1	plate
+158	THIN	latinworks04wycl=succiditur | fordham=succiditur		2	plate
+159	THIN	latinworks04wycl=textor | fordham=textor		2	plate
+171	R5	latinworks04wycl=texio | fordham=texio | iohanniswycliffe0002wycl=texio		3	plate
+196	DEL	latinworks04wycl=take | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+256	R5	latinworks04wycl=solicitudinibus | fordham=solicitudinibus | iohanniswycliffe0002wycl=solicitudinibus		3	plate
+265	EDGE	latinworks04wycl=anni | fordham=anni		2	accept
+266	EDGE	latinworks04wycl=nostri | fordham=nostri		2	accept
+267	EDGE	latinworks04wycl=sicut | fordham=sicut		2	accept
+268	EDGE	latinworks04wycl=aranea | fordham=aranea		2	accept
+269	THIN	latinworks04wycl=meditabmitur		1	plate
+270	EDGE	latinworks04wycl=est		1	accept

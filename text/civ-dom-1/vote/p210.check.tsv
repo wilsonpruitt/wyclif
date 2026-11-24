@@ -1,0 +1,51 @@
+pos	rule	forms	support	voters	resolution
+52	R5	latinworks04wycl=tyrannisauit | fordham=tyrannisauit | iohanniswycliffe0002wycl=tyrannisauit		3	plate
+80	R4a	latinworks04wycl=conquentur | fordham=conqueritur | iohanniswycliffe0002wycl=conquentur		3	accept
+82	R5	latinworks04wycl=hiis | fordham=hiis | iohanniswycliffe0002wycl=hiis		3	plate
+84	R2	latinworks04wycl=detestatus | fordham=detestatus | iohanniswycliffe0002wycl=zeeszafus		3	accept
+100	R3	latinworks04wycl=uirum | fordham=utrum | iohanniswycliffe0002wycl=utrum		3	plate
+105	R3	latinworks04wycl=sit | fordham=sit | iohanniswycliffe0002wycl=sil		3	plate
+106	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=e		3	plate
+115	R2	latinworks04wycl=fui | fordham=fui | iohanniswycliffe0002wycl=fuz		3	accept
+116	R3	latinworks04wycl=est | fordham=est | iohanniswycliffe0002wycl=es		3	plate
+125	R5	latinworks04wycl=solicitudo | fordham=solicitudo | iohanniswycliffe0002wycl=solicitudo		3	plate
+147	DEL	latinworks04wycl=to | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+151	R3	latinworks04wycl=filii | fordham=filii | iohanniswycliffe0002wycl=fili		3	plate
+173	R3	latinworks04wycl=udi | fordham=ubi | iohanniswycliffe0002wycl=ubiefliuscreeis		3	plate
+174	R2	latinworks04wycl=fiius | fordham=filius | iohanniswycliffe0002wycl=∅		3	accept
+175	R4	latinworks04wycl=recns | fordham=regis | iohanniswycliffe0002wycl=∅		3	plate
+183	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=∅		3	accept
+190	R2	latinworks04wycl=mnatur | fordham=inflatur | iohanniswycliffe0002wycl=inflatur		3	accept
+198	R4	latinworks04wycl=contmcere | fordham=contingere | iohanniswycliffe0002wycl=to		3	plate
+206	R3	latinworks04wycl=a | fordham=ad | iohanniswycliffe0002wycl=∅		3	plate
+223	R3	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=moralibus		3	plate
+224	R2	latinworks04wycl=morahbus | fordham=moralibus | iohanniswycliffe0002wycl=∅		3	accept
+228	R3	latinworks04wycl=rxemplum | fordham=exemplum | iohanniswycliffe0002wycl=de		3	plate
+230	DEL	latinworks04wycl=1 | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+231	R2	latinworks04wycl=de | fordham=de | iohanniswycliffe0002wycl=∅		3	accept
+235	R2	latinworks04wycl=post | fordham=post | iohanniswycliffe0002wycl=fos		3	accept
+244	R2	latinworks04wycl=1 | fordham=1 | iohanniswycliffe0002wycl=∅		3	accept
+247	R4	latinworks04wycl=n | fordham=11 | iohanniswycliffe0002wycl=r		3	plate
+250	R5	latinworks04wycl=ysay | fordham=ysay | iohanniswycliffe0002wycl=ysay		3	plate
+254	R5	latinworks04wycl=samuelem | fordham=samuelem | iohanniswycliffe0002wycl=samuelem		3	plate
+256	R3	latinworks04wycl=est | fordham=est | iohanniswycliffe0002wycl=es		3	plate
+268	R5	latinworks04wycl=micol | fordham=micol | iohanniswycliffe0002wycl=micol		3	plate
+281	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=el		3	accept
+286	R3	latinworks04wycl=meis | fordham=meis | iohanniswycliffe0002wycl=mers		3	plate
+292	THIN	latinworks04wycl=ro15 | iohanniswycliffe0002wycl=ro15		2	plate
+293	THIN	latinworks04wycl=siue | iohanniswycliffe0002wycl=szue		2	plate
+294	THIN	latinworks04wycl=solicitus | iohanniswycliffe0002wycl=soficitus		2	plate
+295	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+296	EDGE	latinworks04wycl=solicitus | iohanniswycliffe0002wycl=solicitus		2	accept
+297	EDGE	latinworks04wycl=siue | iohanniswycliffe0002wycl=siue		2	accept
+298	EDGE	latinworks04wycl=33 | iohanniswycliffe0002wycl=33		2	accept
+299	THIN	latinworks04wycl=micol | iohanniswycliffe0002wycl=micol		2	plate
+300	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+301	THIN	latinworks04wycl=nicol | iohanniswycliffe0002wycl=nicol		2	plate
+302	EDGE	latinworks04wycl=30 | iohanniswycliffe0002wycl=30		2	accept
+303	EDGE	latinworks04wycl=psalm | iohanniswycliffe0002wycl=psalm		2	accept
+304	THIN	latinworks04wycl=lxxuiii		1	plate
+305	EDGE	latinworks04wycl=71		1	accept
+306	THIN	latinworks04wycl=uulg		1	plate
+307	EDGE	latinworks04wycl=lxxuii		1	accept
+308	EDGE	latinworks04wycl=70		1	accept

@@ -1,0 +1,59 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=nequam | fordham=nequam		2	accept
+1	EDGE	latinworks04wycl=fuerit | fordham=fuerit		2	accept
+2	EDGE	latinworks04wycl=et | fordham=et		2	accept
+3	THIN	latinworks04wycl=corpns | fordham=corpus		2	plate
+4	EDGE	latinworks04wycl=tuum | fordham=tuum		2	accept
+5	EDGE	latinworks04wycl=tenebrosum | fordham=tenebrosum		2	accept
+6	EDGE	latinworks04wycl=est | fordham=est		2	accept
+66	R5	latinworks04wycl=hesperus | fordham=hesperus | iohanniswycliffe0002wycl=hesperus		3	plate
+136	R2	latinworks04wycl=qui | fordham=qui | iohanniswycliffe0002wycl=quz		3	accept
+146	R2	latinworks04wycl=perdet | fordham=perdet | iohanniswycliffe0002wycl=ferde		3	accept
+222	R3	latinworks04wycl=iuris | fordham=iuris | iohanniswycliffe0002wycl=uris		3	plate
+237	THIN	latinworks04wycl=inmstum		1	plate
+238	THIN	latinworks04wycl=simphciter		1	plate
+239	THIN	latinworks04wycl=mste		1	plate
+240	THIN	latinworks04wycl=temporahbus		1	plate
+241	THIN	latinworks04wycl=dominan		1	plate
+276	EDGE	latinworks04wycl=16 | iohanniswycliffe0002wycl=16		2	accept
+277	EDGE	latinworks04wycl=que | iohanniswycliffe0002wycl=que		2	accept
+278	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+279	THIN	latinworks04wycl=qna | iohanniswycliffe0002wycl=qua		2	plate
+280	EDGE	latinworks04wycl=22 | iohanniswycliffe0002wycl=22		2	accept
+281	THIN	latinworks04wycl=u | iohanniswycliffe0002wycl=nihil		2	plate
+282	EDGE	latinworks04wycl=est | iohanniswycliffe0002wycl=est		2	accept
+283	EDGE	latinworks04wycl=et | iohanniswycliffe0002wycl=et		2	accept
+284	EDGE	latinworks04wycl=nihil | iohanniswycliffe0002wycl=nihil		2	accept
+285	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+286	EDGE	latinworks04wycl=nihil | iohanniswycliffe0002wycl=nihil		2	accept
+287	EDGE	latinworks04wycl=et | iohanniswycliffe0002wycl=et		2	accept
+288	EDGE	latinworks04wycl=nihil		1	accept
+289	EDGE	latinworks04wycl=est		1	accept
+290	EDGE	latinworks04wycl=7		1	accept
+291	THIN	latinworks04wycl=arist		1	plate
+292	EDGE	latinworks04wycl=eth		1	accept
+293	THIN	latinworks04wycl=nic		1	plate
+294	THIN	latinworks04wycl=u		1	plate
+295	EDGE	latinworks04wycl=3		1	accept
+296	EDGE	latinworks04wycl=21		1	accept
+297	EDGE	latinworks04wycl=august		1	accept
+298	EDGE	latinworks04wycl=in		1	accept
+299	EDGE	latinworks04wycl=ioh		1	accept
+300	THIN	latinworks04wycl=euang		1	plate
+301	THIN	latinworks04wycl=tract		1	plate
+302	EDGE	latinworks04wycl=i		1	accept
+303	EDGE	latinworks04wycl=ed		1	accept
+304	THIN	latinworks04wycl=bened		1	plate
+305	THIN	latinworks04wycl=uol		1	plate
+306	THIN	latinworks04wycl=iii		1	plate
+307	THIN	latinworks04wycl=pt		1	plate
+308	EDGE	latinworks04wycl=2		1	accept
+309	EDGE	latinworks04wycl=294		1	accept
+310	THIN	latinworks04wycl=c		1	plate
+311	EDGE	latinworks04wycl=33		1	accept
+312	EDGE	latinworks04wycl=compare		1	accept
+313	THIN	latinworks04wycl=howeuer		1	plate
+314	EDGE	latinworks04wycl=below		1	accept
+315	THIN	latinworks04wycl=p		1	plate
+316	EDGE	latinworks04wycl=25		1	accept
+317	THIN	latinworks04wycl=n		1	plate

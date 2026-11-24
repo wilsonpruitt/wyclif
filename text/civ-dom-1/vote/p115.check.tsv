@@ -1,0 +1,23 @@
+pos	rule	forms	support	voters	resolution
+0	R5	latinworks04wycl=fumositatibus | fordham=fumositatibus | iohanniswycliffe0002wycl=fumositatibus		3	plate
+20	R5	latinworks04wycl=cogitatiua | fordham=cogitatiua | iohanniswycliffe0002wycl=cogitatiua		3	plate
+36	R5	latinworks04wycl=iii | fordham=iii | iohanniswycliffe0002wycl=iii		3	plate
+42	R5	latinworks04wycl=suggendus | fordham=suggendus | iohanniswycliffe0002wycl=suggendus		3	plate
+49	R5	latinworks04wycl=miseraicas | fordham=miseraicas | iohanniswycliffe0002wycl=miseraicas		3	plate
+62	R5	latinworks04wycl=tren | fordham=tren | iohanniswycliffe0002wycl=tren		3	plate
+66	R2	latinworks04wycl=qui | fordham=qui | iohanniswycliffe0002wycl=quz		3	accept
+69	R3	latinworks04wycl=croceis | fordham=croceis | iohanniswycliffe0002wycl=croces		3	plate
+71	R2	latinworks04wycl=amplexati | fordham=amplexati | iohanniswycliffe0002wycl=azuplexatt		3	accept
+111	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+116	R3	latinworks04wycl=mullorum | fordham=multorum | iohanniswycliffe0002wycl=multorum		3	plate
+134	R5	latinworks04wycl=iii | fordham=iii | iohanniswycliffe0002wycl=iii		3	plate
+168	R5	latinworks04wycl=retromissus | fordham=retromissus | iohanniswycliffe0002wycl=retromissus		3	plate
+184	THIN	latinworks04wycl=ii | iohanniswycliffe0002wycl=ur		2	plate
+185	THIN	latinworks04wycl=infimum | iohanniswycliffe0002wycl=zufinmum		2	plate
+186	EDGE	latinworks04wycl=e | iohanniswycliffe0002wycl=e		2	accept
+187	EDGE	latinworks04wycl=corr | iohanniswycliffe0002wycl=corr		2	accept
+188	THIN	latinworks04wycl=2dae | iohanniswycliffe0002wycl=2dae		2	plate
+189	EDGE	latinworks04wycl=manus | iohanniswycliffe0002wycl=manus		2	accept
+190	EDGE	latinworks04wycl=in | iohanniswycliffe0002wycl=in		2	accept
+191	EDGE	latinworks04wycl=margine | iohanniswycliffe0002wycl=margine		2	accept
+192	EDGE	latinworks04wycl=adiectum | iohanniswycliffe0002wycl=adiectum		2	accept

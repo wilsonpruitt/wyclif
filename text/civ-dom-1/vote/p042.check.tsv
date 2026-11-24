@@ -1,0 +1,30 @@
+pos	rule	forms	support	voters	resolution
+89	R5	latinworks04wycl=inobedientissimo | fordham=inobedientissimo | iohanniswycliffe0002wycl=inobedientissimo		3	plate
+125	R5	latinworks04wycl=uiscerose | fordham=uiscerose | iohanniswycliffe0002wycl=uiscerose		3	plate
+140	R5	latinworks04wycl=omniscienti | fordham=omniscienti | iohanniswycliffe0002wycl=omniscienti		3	plate
+154	DEL	latinworks04wycl=of | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+172	R5	latinworks04wycl=ierem | fordham=ierem | iohanniswycliffe0002wycl=ierem		3	plate
+174	R3	latinworks04wycl=1 | fordham=i | iohanniswycliffe0002wycl=r		3	plate
+175	R2	latinworks04wycl=iustus | fordham=iustus | iohanniswycliffe0002wycl=zusus		3	accept
+183	R2	latinworks04wycl=iusla | fordham=iusta | iohanniswycliffe0002wycl=1usa		3	accept
+186	R3	latinworks04wycl=te | fordham=te | iohanniswycliffe0002wycl=le		3	plate
+223	R3	latinworks04wycl=quest | fordham=questio | iohanniswycliffe0002wycl=questio		3	plate
+230	R5	latinworks04wycl=uiii | fordham=uiii | iohanniswycliffe0002wycl=uiii		3	plate
+238	R2	latinworks04wycl=ipsi | fordham=ipsi | iohanniswycliffe0002wycl=zs		3	accept
+240	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=el		3	accept
+243	R3	latinworks04wycl=me | fordham=me | iohanniswycliffe0002wycl=7		3	plate
+245	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=zoz		3	accept
+248	R3	latinworks04wycl=taliter | fordham=taliter | iohanniswycliffe0002wycl=aliter		3	plate
+263	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+268	R2	latinworks04wycl=tolliie | fordham=tollite | iohanniswycliffe0002wycl=zofe		3	accept
+272	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=el		3	accept
+277	THIN	latinworks04wycl=lalenia		1	plate
+278	THIN	latinworks04wycl=habel		1	plate
+279	EDGE	latinworks04wycl=ita		1	accept
+280	EDGE	latinworks04wycl=equiuoce		1	accept
+281	EDGE	latinworks04wycl=10		1	accept
+282	EDGE	latinworks04wycl=et		1	accept
+283	THIN	latinworks04wycl=2da		1	plate
+284	EDGE	latinworks04wycl=manu		1	accept
+285	EDGE	latinworks04wycl=cod		1	accept
+286	THIN	latinworks04wycl=qtte		1	plate

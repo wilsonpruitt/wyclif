@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+51	R5	latinworks04wycl=iii | fordham=iii | iohanniswycliffe0002wycl=iii		3	plate
+83	R5	latinworks04wycl=presupposicione | fordham=presupposicione | iohanniswycliffe0002wycl=presupposicione		3	plate
+92	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+95	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=dn		3	accept
+121	R2	latinworks04wycl=caritas | fordham=caritas | iohanniswycliffe0002wycl=cazzas		3	accept
+122	R3	latinworks04wycl=esi | fordham=est | iohanniswycliffe0002wycl=es		3	plate
+140	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+141	R5	latinworks04wycl=u | fordham=u | iohanniswycliffe0002wycl=u		3	plate
+186	R5	latinworks04wycl=hugo | fordham=hugo | iohanniswycliffe0002wycl=hugo		3	plate
+196	R2	latinworks04wycl=uiirabili | fordham=mirabili | iohanniswycliffe0002wycl=z47radt		3	accept
+197	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=tz		3	accept
+198	R3	latinworks04wycl=sinit | fordham=sinit | iohanniswycliffe0002wycl=sint		3	plate
+204	R2	latinworks04wycl=obligat | fordham=obligat | iohanniswycliffe0002wycl=obtea		3	accept
+205	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=el		3	accept
+229	R5	latinworks04wycl=obmissio | fordham=obmissio | iohanniswycliffe0002wycl=obmissio		3	plate
+269	R5	latinworks04wycl=reamando | fordham=reamando | iohanniswycliffe0002wycl=reamando		3	plate
+271	EDGE	latinworks04wycl=ergo | fordham=ergo		2	accept
+272	EDGE	latinworks04wycl=deus | fordham=deus		2	accept

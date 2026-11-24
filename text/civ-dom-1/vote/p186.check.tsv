@@ -1,0 +1,24 @@
+pos	rule	forms	support	voters	resolution
+34	R5	latinworks04wycl=equeparium | fordham=equeparium | iohanniswycliffe0002wycl=equeparium		3	plate
+39	R3	latinworks04wycl=racio | fordham=ratio | iohanniswycliffe0002wycl=racio		3	plate
+73	INS	ex	2	3	accept
+79	DEL	latinworks04wycl=i | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+102	R5	latinworks04wycl=etrogenum | fordham=etrogenum | iohanniswycliffe0002wycl=etrogenum		3	plate
+124	R4	latinworks04wycl=quasiis | fordham=quasi | iohanniswycliffe0002wycl=quasiis		3	plate
+131	R5	latinworks04wycl=ethromogenia | fordham=ethromogenia | iohanniswycliffe0002wycl=ethromogenia		3	plate
+198	R2	latinworks04wycl=conunand | fordham=ueteri | iohanniswycliffe0002wycl=ueteri		3	accept
+205	R5	latinworks04wycl=iosue | fordham=iosue | iohanniswycliffe0002wycl=iosue		3	plate
+206	R4a	latinworks04wycl=uili | fordham=uiii | iohanniswycliffe0002wycl=uiii		3	accept
+212	R5	latinworks04wycl=iudic | fordham=iudic | iohanniswycliffe0002wycl=iudic		3	plate
+239	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+246	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+257	R2	latinworks04wycl=exi | fordham=exi | iohanniswycliffe0002wycl=zxi		3	accept
+259	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=zm		3	accept
+261	R3	latinworks04wycl=ei | fordham=et | iohanniswycliffe0002wycl=e		3	plate
+268	R5	latinworks04wycl=practisauit | fordham=practisauit | iohanniswycliffe0002wycl=practisauit		3	plate
+282	EDGE	latinworks04wycl=2i		1	accept
+283	EDGE	latinworks04wycl=policia		1	accept
+284	THIN	latinworks04wycl=codo		1	plate
+285	EDGE	latinworks04wycl=25		1	accept
+286	EDGE	latinworks04wycl=xxu		1	accept
+287	EDGE	latinworks04wycl=cod		1	accept

@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=nam | fordham=nam		2	accept
+1	EDGE	latinworks04wycl=filius | fordham=filius		2	accept
+9	R2	latinworks04wycl=propriam | fordham=propriam | iohanniswycliffe0002wycl=r		3	accept
+12	R2	latinworks04wycl=multo | fordham=multo | iohanniswycliffe0002wycl=∅		3	accept
+16	R3	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=nem		3	plate
+17	R2	latinworks04wycl=hominem | fordham=hominem | iohanniswycliffe0002wycl=∅		3	accept
+27	DEL	latinworks04wycl=of | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+119	DEL	latinworks04wycl=at | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+127	R3	latinworks04wycl=sunt | fordham=cum | iohanniswycliffe0002wycl=sunt		3	plate
+179	R5	latinworks04wycl=illesralis | fordham=illegalis | iohanniswycliffe0002wycl=illegalis		3	plate
+200	R5	latinworks04wycl=indispensabili | fordham=indispensabili | iohanniswycliffe0002wycl=indispensabili		3	plate
+270	R5	latinworks04wycl=abiectiua | fordham=abiectiua | iohanniswycliffe0002wycl=abiectiua		3	plate
+272	R2	latinworks04wycl=naarebornslaues | fordham=natiuus | iohanniswycliffe0002wycl=natiuus		3	accept
+273	DEL	latinworks04wycl=tiuus | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept

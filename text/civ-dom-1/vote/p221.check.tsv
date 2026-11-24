@@ -1,0 +1,21 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=consequencia | fordham=consequencia		2	accept
+24	R5	latinworks04wycl=tenciam | fordham=tenciam | iohanniswycliffe0002wycl=tenciam		3	plate
+46	R5	latinworks04wycl=baptismalis | fordham=baptismalis | iohanniswycliffe0002wycl=baptismalis		3	plate
+73	R4	latinworks04wycl=esttres | fordham=esttres | iohanniswycliffe0002wycl=este		3	plate
+74	R5	latinworks04wycl=methaphisicas | fordham=methaphisicas | iohanniswycliffe0002wycl=methaphisicas		3	plate
+127	R4	latinworks04wycl=manetas | fordham=manet | iohanniswycliffe0002wycl=manetas		3	plate
+137	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+138	R2	latinworks04wycl=predestinatus | fordham=predestinatus | iohanniswycliffe0002wycl=∅		3	accept
+142	R5	latinworks04wycl=recidiuat | fordham=recidiuat | iohanniswycliffe0002wycl=recidiuat		3	plate
+177	R3	latinworks04wycl=que | fordham=que | iohanniswycliffe0002wycl=quem		3	plate
+187	R2	latinworks04wycl=perfell | fordham=perpetue | iohanniswycliffe0002wycl=perpetue		3	accept
+188	DEL	latinworks04wycl=petue | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+232	R5	latinworks04wycl=horulam | fordham=horulam | iohanniswycliffe0002wycl=horulam		3	plate
+238	R5	latinworks04wycl=horule | fordham=horule | iohanniswycliffe0002wycl=horule		3	plate
+261	R2	latinworks04wycl=quoad | fordham=quoad | iohanniswycliffe0002wycl=∅		3	accept
+263	R2	latinworks04wycl=quod | fordham=quod | iohanniswycliffe0002wycl=∅		3	accept
+264	R2	latinworks04wycl=patet | fordham=patet | iohanniswycliffe0002wycl=∅		3	accept
+269	R2	latinworks04wycl=pro | fordham=pro | iohanniswycliffe0002wycl=p		3	accept
+276	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+277	EDGE	latinworks04wycl=meretur | fordham=meretur		2	accept

@@ -1,0 +1,41 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=mortalis | fordham=mortalis		2	accept
+4	R3	latinworks04wycl=palet | fordham=patet | iohanniswycliffe0002wycl=patet		3	plate
+7	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+68	R3	latinworks04wycl=i | fordham=i | iohanniswycliffe0002wycl=1		3	plate
+72	R2	latinworks04wycl=si | fordham=si | iohanniswycliffe0002wycl=s7		3	accept
+85	R2	latinworks04wycl=ita | fordham=ita | iohanniswycliffe0002wycl=11a		3	accept
+86	R2	latinworks04wycl=ut | fordham=ut | iohanniswycliffe0002wycl=ul		3	accept
+89	R2	latinworks04wycl=aulcm | fordham=autem | iohanniswycliffe0002wycl=aulem		3	accept
+93	R3	latinworks04wycl=mihi | fordham=mihi | iohanniswycliffe0002wycl=chi		3	plate
+94	R3	latinworks04wycl=prodest | fordham=prodest | iohanniswycliffe0002wycl=prodes		3	plate
+157	R5	latinworks04wycl=tiranniset | fordham=tiranniset | iohanniswycliffe0002wycl=tiranniset		3	plate
+179	R5	latinworks04wycl=tyranis | fordham=tyranis | iohanniswycliffe0002wycl=tyranis		3	plate
+184	EDGE	latinworks04wycl=ideo | fordham=ideo		2	accept
+185	EDGE	latinworks04wycl=inquit | fordham=inquit		2	accept
+186	EDGE	latinworks04wycl=si | fordham=si		2	accept
+187	EDGE	latinworks04wycl=prudenter | fordham=prudenter		2	accept
+188	THIN	latinworks04wycl=inlueamur | fordham=intueamur		2	plate
+189	EDGE	latinworks04wycl=quod | fordham=quod		2	accept
+190	EDGE	latinworks04wycl=scriptum | fordham=scriptum		2	accept
+191	EDGE	latinworks04wycl=est | fordham=est		2	accept
+192	EDGE	latinworks04wycl=fideli | fordham=fideli		2	accept
+193	EDGE	latinworks04wycl=homini | fordham=homini		2	accept
+194	EDGE	latinworks04wycl=totus | fordham=totus		2	accept
+195	EDGE	latinworks04wycl=mundus | fordham=mundus		2	accept
+196	THIN	latinworks04wycl=diuiliarum		1	plate
+197	EDGE	latinworks04wycl=est		1	accept
+198	EDGE	latinworks04wycl=infideli		1	accept
+199	THIN	latinworks04wycl=aulem		1	plate
+200	EDGE	latinworks04wycl=2		1	accept
+201	THIN	latinworks04wycl=primuni		1	plate
+202	EDGE	latinworks04wycl=siue		1	accept
+203	THIN	latinworks04wycl=2da		1	plate
+204	EDGE	latinworks04wycl=manu		1	accept
+205	EDGE	latinworks04wycl=10		1	accept
+206	EDGE	latinworks04wycl=pro		1	accept
+207	EDGE	latinworks04wycl=conuersionis		1	accept
+208	EDGE	latinworks04wycl=suspicor		1	accept
+209	THIN	latinworks04wycl=xonuersi		1	plate
+210	EDGE	latinworks04wycl=legendum		1	accept
+211	EDGE	latinworks04wycl=esse		1	accept

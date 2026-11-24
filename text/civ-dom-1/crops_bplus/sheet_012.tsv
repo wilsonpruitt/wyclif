@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+12.1	252	42	AGREE	bt=inenarra- 5 bilis | fordham=inenarrabilis | vote=inenarrabilis
+12.2	252	83	AGREE	bt=imita- 10 toriis, | fordham=imitatoriis | vote=imitatoriis
+12.3	252	133	BT-ONLY	bt=15 | fordham= | vote=
+12.4	252	175	BT-ONLY	bt=20 | fordham= | vote=
+12.5	252	218	AGREE	bt=in- 25 possibiles. | fordham=inpossibiles | vote=inpossibiles
+12.6	254	39	BT-ONLY	bt=5 | fordham= | vote=
+12.7	254	72	AGREE	bt=argu- 10 mentum | fordham=argumentum | vote=argumentum
+12.8	254	111	BT-ONLY	bt=15 | fordham= | vote=

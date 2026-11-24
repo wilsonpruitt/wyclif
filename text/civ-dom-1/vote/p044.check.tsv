@@ -1,0 +1,11 @@
+pos	rule	forms	support	voters	resolution
+9	DEL	latinworks04wycl=lt | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+29	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=ft		3	plate
+39	R5	latinworks04wycl=plebeorum | fordham=plebeorum | iohanniswycliffe0002wycl=plebeorum		3	plate
+46	R2	latinworks04wycl=prescius | fordham=prescius | iohanniswycliffe0002wycl=pre5		3	accept
+78	INS	causa	2	3	accept
+82	R5	latinworks04wycl=ewangelicis | fordham=ewangelicis | iohanniswycliffe0002wycl=ewangelicis		3	plate
+102	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+113	THIN	latinworks04wycl=inccrlo | fordham=in		2	plate
+114	THIN	latinworks04wycl=diuiciarum | fordham=diuiciarum		2	plate
+165	EDGE	latinworks04wycl=communicarentur		1	accept

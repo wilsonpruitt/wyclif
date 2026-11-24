@@ -1,0 +1,22 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=liberauit | fordham=liberauit		2	accept
+44	R5	latinworks04wycl=confrater | fordham=confrater | iohanniswycliffe0002wycl=confrater		3	plate
+81	R3	latinworks04wycl=humani | fordham=humani | iohanniswycliffe0002wycl=aio		3	plate
+98	R3	latinworks04wycl=do | fordham=quomodo | iohanniswycliffe0002wycl=quomodo		3	plate
+99	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+101	R3	latinworks04wycl=2 | fordham=25 | iohanniswycliffe0002wycl=25		3	plate
+108	R2	latinworks04wycl=sui | fordham=sui | iohanniswycliffe0002wycl=155ui		3	accept
+119	R5	latinworks04wycl=chanaan | fordham=chanaan | iohanniswycliffe0002wycl=chanaan		3	plate
+123	R3	latinworks04wycl=erii | fordham=erit | iohanniswycliffe0002wycl=eri		3	plate
+150	R5	latinworks04wycl=abraham | fordham=abraham | iohanniswycliffe0002wycl=abraham		3	plate
+151	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+159	R5	latinworks04wycl=sare | fordham=sare | iohanniswycliffe0002wycl=sare		3	plate
+161	R3	latinworks04wycl=tria | fordham=tria | iohanniswycliffe0002wycl=fria		3	plate
+162	R3	latinworks04wycl=sata | fordham=sata | iohanniswycliffe0002wycl=sala		3	plate
+169	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=ei		3	plate
+178	R5	latinworks04wycl=tenerrimum | fordham=tenerrimum | iohanniswycliffe0002wycl=tenerrimum		3	plate
+181	R5	latinworks04wycl=butirum | fordham=butirum | iohanniswycliffe0002wycl=butirum		3	plate
+202	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+236	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+237	R5	latinworks04wycl=x | fordham=x | iohanniswycliffe0002wycl=x		3	plate
+262	EDGE	latinworks04wycl=prophetauit | iohanniswycliffe0002wycl=prophetauit		2	accept

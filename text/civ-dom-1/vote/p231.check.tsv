@@ -1,0 +1,31 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=debito | fordham=debito		2	accept
+48	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=z		3	accept
+52	R3	latinworks04wycl=faciie | fordham=facile | iohanniswycliffe0002wycl=facte		3	plate
+70	R5	latinworks04wycl=aput | fordham=aput | iohanniswycliffe0002wycl=aput		3	plate
+78	R3	latinworks04wycl=caritatis | fordham=caritatis | iohanniswycliffe0002wycl=caritas		3	plate
+119	R5	latinworks04wycl=u | fordham=u | iohanniswycliffe0002wycl=u		3	plate
+124	R2	latinworks04wycl=repugnantes | fordham=repugnantes | iohanniswycliffe0002wycl=retamen		3	accept
+125	R2	latinworks04wycl=tamen | fordham=tamen | iohanniswycliffe0002wycl=∅		3	accept
+132	R3	latinworks04wycl=ad | fordham=ad | iohanniswycliffe0002wycl=pugnantes		3	plate
+133	R4	latinworks04wycl=r | fordham=∅ | iohanniswycliffe0002wycl=adialordought		3	plate
+134	R4	latinworks04wycl=0 | fordham=∅ | iohanniswycliffe0002wycl=1c1		3	plate
+135	R4	latinworks04wycl=n | fordham=∅ | iohanniswycliffe0002wycl=debet		3	plate
+136	R4	latinworks04wycl=r | fordham=∅ | iohanniswycliffe0002wycl=facere		3	plate
+137	R4	latinworks04wycl=r | fordham=∅ | iohanniswycliffe0002wycl=seruo		3	plate
+143	R2	latinworks04wycl=debet | fordham=debet | iohanniswycliffe0002wycl=∅		3	accept
+144	R2	latinworks04wycl=facere | fordham=facere | iohanniswycliffe0002wycl=∅		3	accept
+145	R2	latinworks04wycl=seruo | fordham=seruo | iohanniswycliffe0002wycl=∅		3	accept
+176	R2	latinworks04wycl=quilibet | fordham=quilibet | iohanniswycliffe0002wycl=zr		3	accept
+265	EDGE	latinworks04wycl=6 | iohanniswycliffe0002wycl=6		2	accept
+266	THIN	latinworks04wycl=eph | iohanniswycliffe0002wycl=ef		2	plate
+267	EDGE	latinworks04wycl=correxi | iohanniswycliffe0002wycl=correxi		2	accept
+268	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+269	THIN	latinworks04wycl=phil | iohanniswycliffe0002wycl=pzz		2	plate
+270	THIN	latinworks04wycl=15 | iohanniswycliffe0002wycl=1s		2	plate
+271	THIN	latinworks04wycl=priwo | iohanniswycliffe0002wycl=brinto		2	plate
+272	EDGE	latinworks04wycl=in | iohanniswycliffe0002wycl=in		2	accept
+273	EDGE	latinworks04wycl=margine | iohanniswycliffe0002wycl=margine		2	accept
+274	EDGE	latinworks04wycl=suppletum | iohanniswycliffe0002wycl=suppletum		2	accept
+275	THIN	latinworks04wycl=2da | iohanniswycliffe0002wycl=2da		2	plate
+276	EDGE	latinworks04wycl=manu | iohanniswycliffe0002wycl=manu		2	accept

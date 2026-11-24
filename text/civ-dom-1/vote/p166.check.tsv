@@ -1,0 +1,11 @@
+pos	rule	forms	support	voters	resolution
+12	R3	latinworks04wycl=mediam | fordham=medium | iohanniswycliffe0002wycl=mediam		3	plate
+38	R3	latinworks04wycl=articulo | fordham=articulo | iohanniswycliffe0002wycl=articu		3	plate
+44	R5	latinworks04wycl=circumpalpitans | fordham=circumpalpitans | iohanniswycliffe0002wycl=circumpalpitans		3	plate
+59	R5	latinworks04wycl=circumsaltat | fordham=circumsaltat | iohanniswycliffe0002wycl=circumsaltat		3	plate
+186	R2	latinworks04wycl=contemcontemplation | fordham=contemplatiua | iohanniswycliffe0002wycl=contemplatiua		3	accept
+187	DEL	latinworks04wycl=platiua | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+222	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+223	R5	latinworks04wycl=x | fordham=x | iohanniswycliffe0002wycl=x		3	plate
+228	R2	latinworks04wycl=tmum | fordham=unun | iohanniswycliffe0002wycl=unum		3	accept
+229	R3	latinworks04wycl=est | fordham=est | iohanniswycliffe0002wycl=es		3	plate

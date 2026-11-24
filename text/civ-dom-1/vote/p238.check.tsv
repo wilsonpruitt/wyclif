@@ -1,0 +1,26 @@
+pos	rule	forms	support	voters	resolution
+9	DEL	latinworks04wycl=are | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+22	R2	latinworks04wycl=ficraram | fordham=figuram | iohanniswycliffe0002wycl=figuram		3	accept
+32	R5	latinworks04wycl=uitulonis | fordham=uitulonis | iohanniswycliffe0002wycl=uitulonis		3	plate
+34	R5	latinworks04wycl=uii | fordham=uii | iohanniswycliffe0002wycl=uii		3	plate
+60	R5	latinworks04wycl=estdebilior | fordham=estdebilior | iohanniswycliffe0002wycl=estdebilior		3	plate
+78	R5	latinworks04wycl=irradiaconem | fordham=irradiaconem | iohanniswycliffe0002wycl=irradiaconem		3	plate
+81	R5	latinworks04wycl=eclipsat | fordham=eclipsat | iohanniswycliffe0002wycl=eclipsat		3	plate
+112	R5	latinworks04wycl=iacobo | fordham=iacobo | iohanniswycliffe0002wycl=iacobo		3	plate
+115	R3	latinworks04wycl=st | fordham=si | iohanniswycliffe0002wycl=s7		3	plate
+116	R4	latinworks04wycl=qiris | fordham=quis | iohanniswycliffe0002wycl=qguzs		3	plate
+117	R3	latinworks04wycl=est | fordham=est | iohanniswycliffe0002wycl=es		3	plate
+169	R5	latinworks04wycl=influenciam | fordham=influenciam | iohanniswycliffe0002wycl=influenciam		3	plate
+176	R5	latinworks04wycl=adam | fordham=adam | iohanniswycliffe0002wycl=adam		3	plate
+178	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+179	R5	latinworks04wycl=iii | fordham=iii | iohanniswycliffe0002wycl=iii		3	plate
+182	R5	latinworks04wycl=dislocacionem | fordham=dislocacionem | iohanniswycliffe0002wycl=dislocacionem		3	plate
+185	R5	latinworks04wycl=adam | fordham=adam | iohanniswycliffe0002wycl=adam		3	plate
+200	R5	latinworks04wycl=ysa | fordham=ysa | iohanniswycliffe0002wycl=ysa		3	plate
+204	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=z		3	accept
+206	R3	latinworks04wycl=aseendani | fordham=ascendam | iohanniswycliffe0002wycl=15		3	plate
+213	R2	latinworks04wycl=tercia | fordham=tercia | iohanniswycliffe0002wycl=lrcia		3	accept
+219	EDGE	latinworks04wycl=a | iohanniswycliffe0002wycl=a		2	accept
+220	EDGE	latinworks04wycl=qua | iohanniswycliffe0002wycl=qua		2	accept
+221	EDGE	latinworks04wycl=forma | iohanniswycliffe0002wycl=forma		2	accept
+222	THIN	latinworks04wycl=efluit | iohanniswycliffe0002wycl=efluit		2	plate

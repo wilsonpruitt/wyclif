@@ -1,0 +1,22 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=et		1	accept
+1	THIN	latinworks04wycl=rcuera		1	plate
+2	INS	cum audisset hos sermones magis timuit et reuera	2	3	accept
+9	R5	latinworks04wycl=romanas | fordham=romanas | iohanniswycliffe0002wycl=romanas		3	plate
+55	R2	latinworks04wycl=asliterunl | fordham=astiterunt | iohanniswycliffe0002wycl=aszerumt		3	accept
+57	R3	latinworks04wycl=terre | fordham=terre | iohanniswycliffe0002wycl=ferre		3	plate
+61	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=zn		3	accept
+62	R2	latinworks04wycl=ttnum | fordham=unum | iohanniswycliffe0002wycl=unum		3	accept
+65	R5	latinworks04wycl=caiphas | fordham=caiphas | iohanniswycliffe0002wycl=caiphas		3	plate
+93	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+96	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=e		3	plate
+116	R5	latinworks04wycl=ysa | fordham=ysa | iohanniswycliffe0002wycl=ysa		3	plate
+122	R2	latinworks04wycl=telas | fordham=telas | iohanniswycliffe0002wycl=zzas		3	accept
+132	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+138	R2	latinworks04wycl=tollite | fordham=tollite | iohanniswycliffe0002wycl=zofe		3	accept
+150	R2	latinworks04wycl=discite | fordham=discite | iohanniswycliffe0002wycl=dsezfe		3	accept
+154	R3	latinworks04wycl=mitis | fordham=mitis | iohanniswycliffe0002wycl=miis		3	plate
+163	R3	latinworks04wycl=est | fordham=est | iohanniswycliffe0002wycl=es		3	plate
+186	R3	latinworks04wycl=si | fordham=si | iohanniswycliffe0002wycl=sy		3	plate
+188	R3	latinworks04wycl=diligit | fordham=diligit | iohanniswycliffe0002wycl=diligi		3	plate
+231	R5	latinworks04wycl=delectabilitas | fordham=delectabilitas | iohanniswycliffe0002wycl=delectabilitas		3	plate

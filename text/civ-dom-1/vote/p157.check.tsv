@@ -1,0 +1,31 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=patet | fordham=patet		2	accept
+60	R2	latinworks04wycl=si | fordham=si | iohanniswycliffe0002wycl=s7		3	accept
+62	R2	latinworks04wycl=diligit | fordham=diligit | iohanniswycliffe0002wycl=dig		3	accept
+75	R2	latinworks04wycl=10 | fordham=10 | iohanniswycliffe0002wycl=ro		3	accept
+81	R3	latinworks04wycl=pax | fordham=pax | iohanniswycliffe0002wycl=fax		3	plate
+82	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=ei		3	plate
+84	R3	latinworks04wycl=est | fordham=est | iohanniswycliffe0002wycl=es		3	plate
+120	R5	latinworks04wycl=iii | fordham=iii | iohanniswycliffe0002wycl=iii		3	plate
+122	R2	latinworks04wycl=si | fordham=si | iohanniswycliffe0002wycl=s7		3	accept
+123	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=zz		3	accept
+129	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=zn		3	accept
+131	R2	latinworks04wycl=senpilema | fordham=sempiterna | iohanniswycliffe0002wycl=sempiterna		3	accept
+132	R5	latinworks04wycl=quocontra | fordham=quocontra | iohanniswycliffe0002wycl=quocontra		3	plate
+133	R5	latinworks04wycl=ysa | fordham=ysa | iohanniswycliffe0002wycl=ysa		3	plate
+137	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=zuuom		3	accept
+138	R3	latinworks04wycl=est | fordham=est | iohanniswycliffe0002wycl=es		3	plate
+140	R2	latinworks04wycl=impiis | fordham=impiis | iohanniswycliffe0002wycl=impus		3	accept
+141	R3	latinworks04wycl=dicii | fordham=dicit | iohanniswycliffe0002wycl=di		3	plate
+170	R6	latinworks04wycl=t | fordham=∅ | iohanniswycliffe0002wycl=t		3	plate
+197	R5	latinworks04wycl=thezaurario | fordham=thezaurario | iohanniswycliffe0002wycl=thezaurario		3	plate
+217	R4a	latinworks04wycl=scnptura | fordham=scnptura | iohanniswycliffe0002wycl=scriptura		3	accept
+228	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+230	R2	latinworks04wycl=14 | fordham=14 | iohanniswycliffe0002wycl=r		3	accept
+231	R5	latinworks04wycl=isachar | fordham=isachar | iohanniswycliffe0002wycl=zsachar		3	plate
+232	R2	latinworks04wycl=asinus | fordham=asinus | iohanniswycliffe0002wycl=aszmus		3	accept
+233	R3	latinworks04wycl=foriis | fordham=fortis | iohanniswycliffe0002wycl=forlis		3	plate
+235	R3	latinworks04wycl=ii | fordham=in | iohanniswycliffe0002wycl=im		3	plate
+237	R4	latinworks04wycl=uidil | fordham=uidit | iohanniswycliffe0002wycl=uidil		3	plate
+243	R3	latinworks04wycl=lerram | fordham=terram | iohanniswycliffe0002wycl=ferram		3	plate
+252	R3	latinworks04wycl=actusque | fordham=factusque | iohanniswycliffe0002wycl=factusque		3	plate

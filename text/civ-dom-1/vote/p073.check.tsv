@@ -1,0 +1,75 @@
+pos	rule	forms	support	voters	resolution
+6	R5	latinworks04wycl=rom | fordham=rom | iohanniswycliffe0002wycl=rom		3	plate
+7	R5	latinworks04wycl=uii | fordham=uii | iohanniswycliffe0002wycl=uii		3	plate
+21	R5	latinworks04wycl=pronunc | fordham=pronunc | iohanniswycliffe0002wycl=pronunc		3	plate
+83	R3	latinworks04wycl=1 | fordham=i | iohanniswycliffe0002wycl=1		3	plate
+85	R5	latinworks04wycl=u | fordham=u | iohanniswycliffe0002wycl=u		3	plate
+93	R3	latinworks04wycl=esl | fordham=est | iohanniswycliffe0002wycl=es		3	plate
+95	R3	latinworks04wycl=dei | fordham=dei | iohanniswycliffe0002wycl=der		3	plate
+98	R4	latinworks04wycl=wn | fordham=non | iohanniswycliffe0002wycl=mom		3	plate
+100	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=tn		3	accept
+108	R4	latinworks04wycl=15idem | fordham=idem | iohanniswycliffe0002wycl=15idem		3	plate
+113	R2	latinworks04wycl=hic | fordham=hic | iohanniswycliffe0002wycl=zzc		3	accept
+120	R2	latinworks04wycl=donittium | fordham=dominium | iohanniswycliffe0002wycl=dominium		3	accept
+153	R2	latinworks04wycl=de | fordham=de | iohanniswycliffe0002wycl=∅		3	accept
+175	R5	latinworks04wycl=coactiuum | fordham=coactiuum | iohanniswycliffe0002wycl=coactiuum		3	plate
+182	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=ron		3	accept
+199	R4	latinworks04wycl=crant | fordham=errant | iohanniswycliffe0002wycl=erantand		3	plate
+205	R5	latinworks04wycl=preficiebantur | fordham=preficiebantur | iohanniswycliffe0002wycl=preficiebantur		3	plate
+236	EDGE	latinworks04wycl=6		1	accept
+237	EDGE	latinworks04wycl=sentenciam		1	accept
+238	EDGE	latinworks04wycl=conieci		1	accept
+239	EDGE	latinworks04wycl=cod		1	accept
+240	EDGE	latinworks04wycl=2am		1	accept
+241	EDGE	latinworks04wycl=8		1	accept
+242	THIN	latinworks04wycl=subiectoi		1	plate
+243	THIN	latinworks04wycl=cosubiecte		1	plate
+244	EDGE	latinworks04wycl=15		1	accept
+245	THIN	latinworks04wycl=orig		1	plate
+246	EDGE	latinworks04wycl=in		1	accept
+247	THIN	latinworks04wycl=ierem		1	plate
+248	THIN	latinworks04wycl=hom		1	plate
+249	EDGE	latinworks04wycl=i		1	accept
+250	EDGE	latinworks04wycl=7		1	accept
+251	THIN	latinworks04wycl=uol		1	plate
+252	THIN	latinworks04wycl=iii		1	plate
+253	EDGE	latinworks04wycl=128		1	accept
+254	EDGE	latinworks04wycl=et		1	accept
+255	THIN	latinworks04wycl=seq		1	plate
+256	EDGE	latinworks04wycl=ed		1	accept
+257	THIN	latinworks04wycl=c		1	plate
+258	THIN	latinworks04wycl=delarue		1	plate
+259	EDGE	latinworks04wycl=paris		1	accept
+260	EDGE	latinworks04wycl=174		1	accept
+261	EDGE	latinworks04wycl=folio		1	accept
+262	THIN	latinworks04wycl=the		1	plate
+263	THIN	latinworks04wycl=quotation		1	plate
+264	THIN	latinworks04wycl=giues		1	plate
+265	THIN	latinworks04wycl=the		1	plate
+266	EDGE	latinworks04wycl=sense		1	accept
+267	THIN	latinworks04wycl=of		1	plate
+268	THIN	latinworks04wycl=origens		1	plate
+269	THIN	latinworks04wycl=argument		1	plate
+270	THIN	latinworks04wycl=but		1	plate
+271	THIN	latinworks04wycl=does		1	plate
+272	THIN	latinworks04wycl=not		1	plate
+273	THIN	latinworks04wycl=answer		1	plate
+274	THIN	latinworks04wycl=exactly		1	plate
+275	THIN	latinworks04wycl=to		1	plate
+276	EDGE	latinworks04wycl=any		1	accept
+277	THIN	latinworks04wycl=sentence		1	plate
+278	THIN	latinworks04wycl=of		1	plate
+279	EDGE	latinworks04wycl=it		1	accept
+280	EDGE	latinworks04wycl=10		1	accept
+281	EDGE	latinworks04wycl=de		1	accept
+282	THIN	latinworks04wycl=doin		1	plate
+283	EDGE	latinworks04wycl=diu		1	accept
+284	EDGE	latinworks04wycl=i		1	accept
+285	EDGE	latinworks04wycl=3		1	accept
+286	EDGE	latinworks04wycl=cod		1	accept
+287	THIN	latinworks04wycl=uindob		1	plate
+288	EDGE	latinworks04wycl=1339		1	accept
+289	THIN	latinworks04wycl=f		1	plate
+290	EDGE	latinworks04wycl=5		1	accept
+291	EDGE	latinworks04wycl=a		1	accept
+292	THIN	latinworks04wycl=b		1	plate

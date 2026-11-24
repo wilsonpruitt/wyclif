@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+22	R3	latinworks04wycl=patet | fordham=patet | iohanniswycliffe0002wycl=patt		3	plate
+60	DEL	latinworks04wycl=of | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+166	R5	latinworks04wycl=existenciam | fordham=existenciam | iohanniswycliffe0002wycl=existenciam		3	plate
+212	R5	latinworks04wycl=datorio | fordham=datorio | iohanniswycliffe0002wycl=datorio		3	plate
+255	INS	uel	2	3	accept
+306	THIN	latinworks04wycl=11 | iohanniswycliffe0002wycl=1i		2	plate
+307	EDGE	latinworks04wycl=et | iohanniswycliffe0002wycl=et		2	accept
+308	EDGE	latinworks04wycl=13 | iohanniswycliffe0002wycl=13		2	accept
+309	EDGE	latinworks04wycl=acquiritur | iohanniswycliffe0002wycl=acquiritur		2	accept
+310	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+311	THIN	latinworks04wycl=aquiritur		1	plate
+312	EDGE	latinworks04wycl=23		1	accept
+313	EDGE	latinworks04wycl=alteri		1	accept
+314	EDGE	latinworks04wycl=cod		1	accept
+315	THIN	latinworks04wycl=alitcr		1	plate
+316	EDGE	latinworks04wycl=34		1	accept
+317	EDGE	latinworks04wycl=adducti		1	accept

@@ -1,0 +1,26 @@
+pos	rule	forms	support	voters	resolution
+8	GAP	ex facto iudicis summe iusti,	2	3	plate
+16	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+17	R5	latinworks04wycl=iii | fordham=iii | iohanniswycliffe0002wycl=iii		3	plate
+64	R4	latinworks04wycl=inandciuiiiordshipcompossibile | fordham=incompossibile | iohanniswycliffe0002wycl=inandciuillerdshipcompossibile		3	plate
+80	R5	latinworks04wycl=adam | fordham=adam | iohanniswycliffe0002wycl=adam		3	plate
+86	INS~	non | On.	2	3	accept non
+89	R3	latinworks04wycl=tunc | fordham=tune | iohanniswycliffe0002wycl=tunc		3	plate
+107	R2	latinworks04wycl=enim | fordham=claim | iohanniswycliffe0002wycl=enim		3	accept
+128	R5	latinworks04wycl=adam | fordham=adam | iohanniswycliffe0002wycl=adam		3	plate
+137	R5	latinworks04wycl=adam | fordham=adam | iohanniswycliffe0002wycl=adam		3	plate
+148	INS	in ualle	2	3	accept
+154	R3	latinworks04wycl=ueri | fordham=uery | iohanniswycliffe0002wycl=ueri		3	plate
+155	R3	latinworks04wycl=dominii | fordham=domini | iohanniswycliffe0002wycl=dominii		3	plate
+178	R2	latinworks04wycl=rma | fordham=ergo | iohanniswycliffe0002wycl=ergo		3	accept
+179	INS	omnis forma	2	3	accept
+184	R3	latinworks04wycl=ars | fordham=ars | iohanniswycliffe0002wycl=ar		3	plate
+226	R3	latinworks04wycl=ideo | fordham=idea | iohanniswycliffe0002wycl=ideo		3	plate
+253	R5	latinworks04wycl=con | fordham=con | iohanniswycliffe0002wycl=con		3	plate
+254	R2	latinworks04wycl=firmatur | fordham=firmatur | iohanniswycliffe0002wycl=∅		3	accept
+261	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+269	R2	latinworks04wycl=a | fordham=∅ | iohanniswycliffe0002wycl=a		3	accept
+270	R5	latinworks04wycl=usibile | fordham=usibile | iohanniswycliffe0002wycl=usibile		3	plate
+278	INS	in	2	3	accept
+285	EDGE	latinworks04wycl=a | iohanniswycliffe0002wycl=a		2	accept
+286	THIN	latinworks04wycl=usibili | iohanniswycliffe0002wycl=usibili		2	plate

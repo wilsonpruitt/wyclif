@@ -1,0 +1,14 @@
+pos	rule	forms	support	voters	resolution
+18	R5	latinworks04wycl=coactiuum | fordham=coactiuum | iohanniswycliffe0002wycl=coactiuum		3	plate
+26	R5	latinworks04wycl=aput | fordham=aput | iohanniswycliffe0002wycl=aput		3	plate
+38	R2	latinworks04wycl=in | fordham=∅ | iohanniswycliffe0002wycl=in		3	accept
+48	R3	latinworks04wycl=ordinata | fordham=ordinate | iohanniswycliffe0002wycl=ordinata		3	plate
+75	R4	latinworks04wycl=cond | fordham=conformius | iohanniswycliffe0002wycl=cond		3	plate
+76	R6	latinworks04wycl=formius | fordham=∅ | iohanniswycliffe0002wycl=formius		3	plate
+92	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+95	R5	latinworks04wycl=iosue | fordham=iosue | iohanniswycliffe0002wycl=iosue		3	plate
+111	R4	latinworks04wycl=8i | fordham=811 | iohanniswycliffe0002wycl=8rr		3	plate
+112	DEL	latinworks04wycl=i | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+131	R5	latinworks04wycl=iii | fordham=iii | iohanniswycliffe0002wycl=iii		3	plate
+136	R5	latinworks04wycl=iosue | fordham=tosue | iohanniswycliffe0002wycl=iosue		3	plate
+152	R5	latinworks04wycl=salphat | fordham=salphat | iohanniswycliffe0002wycl=salphat		3	plate

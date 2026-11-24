@@ -1,0 +1,65 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=sic		1	accept
+1	EDGE	latinworks04wycl=ligantur		1	accept
+2	THIN	latinworks04wycl=paslores		1	plate
+3	EDGE	latinworks04wycl=quod | fordham=quod		2	accept
+4	EDGE	latinworks04wycl=lupis | fordham=lupis		2	accept
+5	EDGE	latinworks04wycl=in | fordham=in		2	accept
+16	R3	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=i		3	plate
+22	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=n		3	accept
+33	R2	latinworks04wycl=ipsi | fordham=ipsi | iohanniswycliffe0002wycl=2psz		3	accept
+43	R5	latinworks04wycl=priuilegiatores | fordham=priuilegiatores | iohanniswycliffe0002wycl=priuilegiatores		3	plate
+60	R3	latinworks04wycl=martirii | fordham=martirii | iohanniswycliffe0002wycl=martiri		3	plate
+72	R5	latinworks04wycl=diocesi | fordham=diocesi | iohanniswycliffe0002wycl=diocesi		3	plate
+88	R5	latinworks04wycl=inofficiis | fordham=inofficiis | iohanniswycliffe0002wycl=inofficiis		3	plate
+94	R3	latinworks04wycl=discreta | fordham=discrete | iohanniswycliffe0002wycl=discreta		3	plate
+119	R2	latinworks04wycl=1 | fordham=1 | iohanniswycliffe0002wycl=r		3	accept
+124	R5	latinworks04wycl=sadoch | fordham=sadoch | iohanniswycliffe0002wycl=sadoch		3	plate
+158	R3	latinworks04wycl=absthem | fordham=abstrahere | iohanniswycliffe0002wycl=abstrahere		3	plate
+159	DEL	latinworks04wycl=trahere | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+180	R5	latinworks04wycl=catolice | fordham=catolice | iohanniswycliffe0002wycl=catolice		3	plate
+211	R3	latinworks04wycl=etc | fordham=et | iohanniswycliffe0002wycl=et		3	plate
+212	R5	latinworks04wycl=deiendorum | fordham=defendorum | iohanniswycliffe0002wycl=defendorum		3	plate
+222	R2	latinworks04wycl=uei | fordham=dei | iohanniswycliffe0002wycl=dei		3	accept
+229	R2	latinworks04wycl=deuiantibus | fordham=deuiantibus | iohanniswycliffe0002wycl=deuianstances		3	accept
+251	EDGE	latinworks04wycl=3 | iohanniswycliffe0002wycl=3		2	accept
+252	THIN	latinworks04wycl=ouiumi | iohanniswycliffe0002wycl=oumi		2	plate
+253	EDGE	latinworks04wycl=sic | iohanniswycliffe0002wycl=sic		2	accept
+254	THIN	latinworks04wycl=a | iohanniswycliffe0002wycl=recentiori		2	plate
+255	THIN	latinworks04wycl=reccntiori | iohanniswycliffe0002wycl=∅		2	plate
+256	EDGE	latinworks04wycl=manu | iohanniswycliffe0002wycl=manu		2	accept
+257	EDGE	latinworks04wycl=correctum | iohanniswycliffe0002wycl=correctum		2	accept
+258	EDGE	latinworks04wycl=textus | iohanniswycliffe0002wycl=textus		2	accept
+259	EDGE	latinworks04wycl=uero | iohanniswycliffe0002wycl=uero		2	accept
+260	THIN	latinworks04wycl=omnium | iohanniswycliffe0002wycl=ozuw7z		2	plate
+261	EDGE	latinworks04wycl=habet | iohanniswycliffe0002wycl=habet		2	accept
+262	THIN	latinworks04wycl=oculis | iohanniswycliffe0002wycl=ocuzzs		2	plate
+263	EDGE	latinworks04wycl=29 | iohanniswycliffe0002wycl=29		2	accept
+264	EDGE	latinworks04wycl=attendi | iohanniswycliffe0002wycl=attendi		2	accept
+265	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+266	EDGE	latinworks04wycl=attenti		1	accept
+267	EDGE	latinworks04wycl=nunc		1	accept
+268	EDGE	latinworks04wycl=cod		1	accept
+269	EDGE	latinworks04wycl=noti		1	accept
+270	EDGE	latinworks04wycl=33		1	accept
+271	THIN	latinworks04wycl=actoruiu		1	plate
+272	EDGE	latinworks04wycl=cod		1	accept
+273	EDGE	latinworks04wycl=sanctorum		1	accept
+274	EDGE	latinworks04wycl=7		1	accept
+275	THIN	latinworks04wycl=u		1	plate
+276	EDGE	latinworks04wycl=supra		1	accept
+277	THIN	latinworks04wycl=ff		1	plate
+278	EDGE	latinworks04wycl=47		1	accept
+279	THIN	latinworks04wycl=c48		1	plate
+280	EDGE	latinworks04wycl=a		1	accept
+281	EDGE	latinworks04wycl=15		1	accept
+282	THIN	latinworks04wycl=hieron		1	plate
+283	THIN	latinworks04wycl=dial		1	plate
+284	THIN	latinworks04wycl=adu		1	plate
+285	THIN	latinworks04wycl=pclag		1	plate
+286	EDGE	latinworks04wycl=i		1	accept
+287	THIN	latinworks04wycl=uol		1	plate
+288	EDGE	latinworks04wycl=iu		1	accept
+289	EDGE	latinworks04wycl=par		1	accept
+290	EDGE	latinworks04wycl=ii		1	accept
+291	EDGE	latinworks04wycl=498		1	accept

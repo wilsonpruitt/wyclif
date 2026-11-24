@@ -1,0 +1,41 @@
+pos	rule	forms	support	voters	resolution
+7	R3	latinworks04wycl=uel | fordham=uel | iohanniswycliffe0002wycl=ue		3	plate
+37	R5	latinworks04wycl=acmagnatibus | fordham=acmagnatibus | iohanniswycliffe0002wycl=acmagnatibus		3	plate
+40	R2	latinworks04wycl=fouen95a | fordham=fouentibus | iohanniswycliffe0002wycl=fouentibus		3	accept
+41	DEL	latinworks04wycl=tibus | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+68	R5	latinworks04wycl=archiepiscopatus | fordham=archiepiscopatus | iohanniswycliffe0002wycl=archiepiscopatus		3	plate
+74	R5	latinworks04wycl=tollerando | fordham=tollerando | iohanniswycliffe0002wycl=tollerando		3	plate
+90	R3	latinworks04wycl=casu | fordham=case | iohanniswycliffe0002wycl=casu		3	plate
+98	R5	latinworks04wycl=romano | fordham=romano | iohanniswycliffe0002wycl=romano		3	plate
+100	R3	latinworks04wycl=suri | fordham=sub | iohanniswycliffe0002wycl=sub		3	plate
+101	R4	latinworks04wycl=s | fordham=hiis | iohanniswycliffe0002wycl=hiis		3	plate
+102	R2	latinworks04wycl=uerms | fordham=uerbis | iohanniswycliffe0002wycl=uerbis		3	accept
+105	R3	latinworks04wycl=officii | fordham=officii | iohanniswycliffe0002wycl=officit		3	plate
+115	R5	latinworks04wycl=langwores | fordham=langwores | iohanniswycliffe0002wycl=langwores		3	plate
+121	R3	latinworks04wycl=filiis | fordham=filiis | iohanniswycliffe0002wycl=filis		3	plate
+123	R3	latinworks04wycl=pro | fordham=pro | iohanniswycliffe0002wycl=fro		3	plate
+125	THIN	latinworks04wycl=constitutis | fordham=constitutis		2	plate
+126	THIN	latinworks04wycl=principibus | fordham=principibus		2	plate
+127	THIN	latinworks04wycl=super | fordham=super		2	plate
+129	R3	latinworks04wycl=terram | fordham=terram | iohanniswycliffe0002wycl=ferram		3	plate
+140	R5	latinworks04wycl=peccuniarias | fordham=peccuniarias | iohanniswycliffe0002wycl=peccuniarias		3	plate
+144	R2	latinworks04wycl=friuolas | fordham=friuolas | iohanniswycliffe0002wycl=∅		3	accept
+148	R2	latinworks04wycl=inhabilis | fordham=inhabilis | iohanniswycliffe0002wycl=∅		3	accept
+154	R5	latinworks04wycl=presentatus | fordham=presentatus | iohanniswycliffe0002wycl=presentatus		3	plate
+157	R3	latinworks04wycl=pius | fordham=plus | iohanniswycliffe0002wycl=plus		3	plate
+158	R3	latinworks04wycl=est | fordham=erat | iohanniswycliffe0002wycl=est		3	plate
+170	R5	latinworks04wycl=nuncquam | fordham=nuncquam | iohanniswycliffe0002wycl=nuncquam		3	plate
+172	R2	latinworks04wycl=si | fordham=si | iohanniswycliffe0002wycl=∅		3	accept
+174	R2	latinworks04wycl=n0n | fordham=non | iohanniswycliffe0002wycl=non		3	accept
+183	R5	latinworks04wycl=inhabilitatur | fordham=inhabilitatur | iohanniswycliffe0002wycl=inhabilitatur		3	plate
+198	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=1n		3	accept
+209	R2	latinworks04wycl=etsi | fordham=etsi | iohanniswycliffe0002wycl=esz		3	accept
+211	R3	latinworks04wycl=septa | fordham=septa | iohanniswycliffe0002wycl=sepa		3	plate
+215	R5	latinworks04wycl=suorumfornicentur | fordham=suorumfornicentur | iohanniswycliffe0002wycl=suorumfornicentur		3	plate
+217	R3	latinworks04wycl=seut | fordham=seu | iohanniswycliffe0002wycl=seu		3	plate
+249	R3	latinworks04wycl=exemplorum | fordham=exemptorum | iohanniswycliffe0002wycl=exemplorum		3	plate
+250	R2	latinworks04wycl=priuilegia | fordham=priuilegia | iohanniswycliffe0002wycl=prrouega		3	accept
+258	EDGE	latinworks04wycl=uociferacione | fordham=uociferacione		2	accept
+259	EDGE	latinworks04wycl=poterunt | fordham=poterunt		2	accept
+260	EDGE	latinworks04wycl=eos | fordham=eos		2	accept
+261	THIN	latinworks04wycl=abslrahere		1	plate

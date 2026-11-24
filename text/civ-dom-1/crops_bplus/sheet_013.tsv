@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+13.1	254	154	BT-ONLY	bt=20 | fordham= | vote=
+13.2	254	199	BT-ONLY	bt=25 | fordham= | vote=
+13.3	254	239	BT-ONLY	bt=30 | fordham= | vote=
+13.4	256	42	BT-ONLY	bt=5 | fordham= | vote=
+13.5	256	79	BT-ONLY	bt=10 | fordham= | vote=
+13.6	256	120	BT-ONLY	bt=15 | fordham= | vote=
+13.7	256	162	BT-ONLY	bt=20 | fordham= | vote=
+13.8	256	197	AGREE	bt=testimo- 25 nium | fordham=testimonium | vote=testimonium

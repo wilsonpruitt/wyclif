@@ -1,0 +1,22 @@
+pos	rule	forms	support	voters	resolution
+41	R5	latinworks04wycl=solicitudo | fordham=solicitudo | iohanniswycliffe0002wycl=solicitudo		3	plate
+79	R5	latinworks04wycl=anotanda | fordham=anotanda | iohanniswycliffe0002wycl=anotanda		3	plate
+87	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=etro		3	accept
+108	R3	latinworks04wycl=filii | fordham=filii | iohanniswycliffe0002wycl=fili		3	plate
+122	R5	latinworks04wycl=hii | fordham=hii | iohanniswycliffe0002wycl=hii		3	plate
+146	R5	latinworks04wycl=rom | fordham=rom | iohanniswycliffe0002wycl=rom		3	plate
+147	R5	latinworks04wycl=uiii | fordham=uiii | iohanniswycliffe0002wycl=uiii		3	plate
+150	R3	latinworks04wycl=1 | fordham=i | iohanniswycliffe0002wycl=∅		3	plate
+152	R4	latinworks04wycl=iii | fordham=iii | iohanniswycliffe0002wycl=ii		3	plate
+156	R2	latinworks04wycl=filii | fordham=filii | iohanniswycliffe0002wycl=flt		3	accept
+159	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=el		3	accept
+161	R3	latinworks04wycl=apparuit | fordham=apparuit | iohanniswycliffe0002wycl=apparui		3	plate
+187	R2	latinworks04wycl=regnabunt | fordham=regnabunt | iohanniswycliffe0002wycl=aegmabumi		3	accept
+188	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=zn		3	accept
+193	R2	latinworks04wycl=scribe | fordham=scribe | iohanniswycliffe0002wycl=serzbe		3	accept
+194	R2	latinworks04wycl=hec | fordham=hec | iohanniswycliffe0002wycl=aec		3	accept
+211	R5	latinworks04wycl=defficimus | fordham=defficimus | iohanniswycliffe0002wycl=defficimus		3	plate
+225	DEL	latinworks04wycl=is | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+260	R5	latinworks04wycl=pronunc | fordham=pronunc | iohanniswycliffe0002wycl=pronunc		3	plate
+262	R5	latinworks04wycl=dominabilis | fordham=dominabilis | iohanniswycliffe0002wycl=dominabilis		3	plate
+273	EDGE	latinworks04wycl=1		1	accept

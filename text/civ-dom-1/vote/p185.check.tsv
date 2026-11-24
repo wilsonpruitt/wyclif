@@ -1,0 +1,14 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=ista | fordham=ista		2	accept
+4	R5	latinworks04wycl=animabus | fordham=animabus | iohanniswycliffe0002wycl=animabus		3	plate
+16	R4	latinworks04wycl=ccum | fordham=cum | iohanniswycliffe0002wycl=ccum		3	plate
+18	R3	latinworks04wycl=illa | fordham=ilia | iohanniswycliffe0002wycl=illa		3	plate
+45	HEAD	XXVI.			plate
+71	R5	latinworks04wycl=aristocratica | fordham=aristocratica | iohanniswycliffe0002wycl=aristocratica		3	plate
+77	R5	latinworks04wycl=monarchica | fordham=monarchica | iohanniswycliffe0002wycl=monarchica		3	plate
+107	R3	latinworks04wycl=illa | fordham=ilia | iohanniswycliffe0002wycl=illa		3	plate
+137	R5	latinworks04wycl=ezechias | fordham=ezechias | iohanniswycliffe0002wycl=ezechias		3	plate
+138	R5	latinworks04wycl=yosias | fordham=yosias | iohanniswycliffe0002wycl=yosias		3	plate
+168	R2	latinworks04wycl=inueni | fordham=inueni | iohanniswycliffe0002wycl=zzuemz		3	accept
+169	R3	latinworks04wycl=uirum | fordham=uirum | iohanniswycliffe0002wycl=orum		3	plate
+203	R2	latinworks04wycl=infimum | fordham=infirnum | iohanniswycliffe0002wycl=infnnum		3	accept

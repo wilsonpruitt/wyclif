@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+36.1	387	0	SUB	bt=inducioni | fordham= | vote=induccioni
+36.2	387	75	BT-ONLY	bt=de | fordham= | vote=
+36.3	388	174	SUB	bt=in | fordham= | vote=iti
+36.4	389	64	SUB	bt=et | fordham= | vote=ei
+36.5	389	175	SUB	bt=vel | fordham= | vote=ue
+36.6	389	179	SUB	bt=et | fordham= | vote=e
+36.7	389	242	SUB	bt=totis | fordham= | vote=tolis
+36.8	390	15	SUB	bt=continentur | fordham= | vote=conlinentur

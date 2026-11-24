@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+42	R3	latinworks04wycl=xxiii | fordham=xxiii | iohanniswycliffe0002wycl=xxii		3	plate
+43	R2	latinworks04wycl=principes | fordham=principes | iohanniswycliffe0002wycl=iprzzemes		3	accept
+45	R3	latinworks04wycl=secnli | fordham=seculi | iohanniswycliffe0002wycl=secu		3	plate
+47	R2	latinworks04wycl=inira | fordham=intra | iohanniswycliffe0002wycl=znra		3	accept
+52	R3	latinworks04wycl=tenenl | fordham=tenent | iohanniswycliffe0002wycl=lenent		3	plate
+61	R3	latinworks04wycl=inira | fordham=intra | iohanniswycliffe0002wycl=infra		3	plate
+68	R2	latinworks04wycl=ul | fordham=ut | iohanniswycliffe0002wycl=ut		3	accept
+94	R3	latinworks04wycl=propter | fordham=propter | iohanniswycliffe0002wycl=propier		3	plate
+102	R3	latinworks04wycl=siue | fordham=siue | iohanniswycliffe0002wycl=sue		3	plate
+105	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=el		3	accept
+115	R2	latinworks04wycl=eis | fordham=eis | iohanniswycliffe0002wycl=eds		3	accept
+145	R5	latinworks04wycl=corrigibiles | fordham=corrigibiles | iohanniswycliffe0002wycl=corrigibiles		3	plate
+159	R2	latinworks04wycl=dacione | fordham=dacione | iohanniswycliffe0002wycl=daczome		3	accept
+165	R2	latinworks04wycl=sic | fordham=sic | iohanniswycliffe0002wycl=∅		3	accept

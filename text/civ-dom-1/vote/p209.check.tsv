@@ -1,0 +1,45 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=cadit | fordham=cadit		2	accept
+31	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+61	R5	latinworks04wycl=hii | fordham=hii | iohanniswycliffe0002wycl=hii		3	plate
+74	R2	latinworks04wycl=concurrere | fordham=concurrere | iohanniswycliffe0002wycl=concuitte		3	accept
+101	R2	latinworks04wycl=secuntheeiectingbody | fordham=secundum | iohanniswycliffe0002wycl=secundum		3	accept
+102	DEL	latinworks04wycl=dum | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+176	R5	latinworks04wycl=iii | fordham=iii | iohanniswycliffe0002wycl=iii		3	plate
+186	R2	latinworks04wycl=quia | fordham=quia | iohanniswycliffe0002wycl=guza		3	accept
+199	R3	latinworks04wycl=auditorii | fordham=auditorii | iohanniswycliffe0002wycl=auditori		3	plate
+261	R5	latinworks04wycl=incompossibilitas | fordham=incompossibilitas | iohanniswycliffe0002wycl=incompossibilitas		3	plate
+280	THIN	latinworks04wycl=guber21 | iohanniswycliffe0002wycl=guber21		2	plate
+281	THIN	latinworks04wycl=lingua | iohanniswycliffe0002wycl=izgua		2	plate
+282	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+283	THIN	latinworks04wycl=ligna | iohanniswycliffe0002wycl=zigna		2	plate
+284	EDGE	latinworks04wycl=25 | iohanniswycliffe0002wycl=25		2	accept
+285	THIN	latinworks04wycl=iioc | iohanniswycliffe0002wycl=oc		2	plate
+286	EDGE	latinworks04wycl=in | iohanniswycliffe0002wycl=in		2	accept
+287	EDGE	latinworks04wycl=margine | iohanniswycliffe0002wycl=margine		2	accept
+288	EDGE	latinworks04wycl=additum | iohanniswycliffe0002wycl=additum		2	accept
+289	THIN	latinworks04wycl=2da | iohanniswycliffe0002wycl=2da		2	plate
+290	EDGE	latinworks04wycl=manu | iohanniswycliffe0002wycl=manu		2	accept
+291	EDGE	latinworks04wycl=25 | iohanniswycliffe0002wycl=25		2	accept
+292	THIN	latinworks04wycl=greg | iohanniswycliffe0002wycl=greg		2	plate
+293	THIN	latinworks04wycl=moral | iohanniswycliffe0002wycl=moral		2	plate
+294	EDGE	latinworks04wycl=xxx | iohanniswycliffe0002wycl=xxx		2	accept
+295	EDGE	latinworks04wycl=27 | iohanniswycliffe0002wycl=27		2	accept
+296	EDGE	latinworks04wycl=82 | iohanniswycliffe0002wycl=82		2	accept
+297	THIN	latinworks04wycl=uol | iohanniswycliffe0002wycl=uol		2	plate
+298	EDGE	latinworks04wycl=i | iohanniswycliffe0002wycl=i		2	accept
+299	EDGE	latinworks04wycl=993 | iohanniswycliffe0002wycl=993		2	accept
+300	THIN	latinworks04wycl=d994 | iohanniswycliffe0002wycl=d994		2	plate
+301	EDGE	latinworks04wycl=a | iohanniswycliffe0002wycl=a		2	accept
+302	EDGE	latinworks04wycl=cf | iohanniswycliffe0002wycl=cf		2	accept
+303	THIN	latinworks04wycl=hom | iohanniswycliffe0002wycl=hom		2	plate
+304	EDGE	latinworks04wycl=in | iohanniswycliffe0002wycl=in		2	accept
+305	THIN	latinworks04wycl=euang | iohanniswycliffe0002wycl=euang		2	plate
+306	EDGE	latinworks04wycl=i | iohanniswycliffe0002wycl=i		2	accept
+307	EDGE	latinworks04wycl=17 | iohanniswycliffe0002wycl=17		2	accept
+308	EDGE	latinworks04wycl=3 | iohanniswycliffe0002wycl=3		2	accept
+309	THIN	latinworks04wycl=ibid | iohanniswycliffe0002wycl=ibid		2	plate
+310	THIN	latinworks04wycl=p | iohanniswycliffe0002wycl=p		2	plate
+311	EDGE	latinworks04wycl=196		1	accept
+312	THIN	latinworks04wycl=b		1	plate
+313	THIN	latinworks04wycl=c		1	plate

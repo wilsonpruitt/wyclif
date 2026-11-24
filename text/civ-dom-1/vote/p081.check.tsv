@@ -1,0 +1,45 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=intelligendum | fordham=intelligendum		2	accept
+63	R3	latinworks04wycl=denciente | fordham=deficiente | iohanniswycliffe0002wycl=deficiente		3	plate
+71	R2	latinworks04wycl=occupacio | fordham=occupacio | iohanniswycliffe0002wycl=occu		3	accept
+75	R5	latinworks04wycl=iii | fordham=iii | iohanniswycliffe0002wycl=iii		3	plate
+76	R2	latinworks04wycl=17 | fordham=17 | iohanniswycliffe0002wycl=r		3	accept
+77	R2	latinworks04wycl=18 | fordham=18 | iohanniswycliffe0002wycl=r		3	accept
+79	R5	latinworks04wycl=laodicie | fordham=laodicie | iohanniswycliffe0002wycl=laodicie		3	plate
+86	R2	latinworks04wycl=dicis | fordham=dicis | iohanniswycliffe0002wycl=duzs		3	accept
+91	R2	latinworks04wycl=locupleius | fordham=locupletus | iohanniswycliffe0002wycl=∅		3	accept
+92	R2	latinworks04wycl=ct | fordham=et | iohanniswycliffe0002wycl=∅		3	accept
+98	R3	latinworks04wycl=tu | fordham=tu | iohanniswycliffe0002wycl=fu		3	plate
+101	R4	latinworks04wycl=el | fordham=et | iohanniswycliffe0002wycl=el		3	plate
+102	R2	latinworks04wycl=miserabilis | fordham=miserabilis | iohanniswycliffe0002wycl=∅		3	accept
+103	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=∅		3	accept
+104	R2	latinworks04wycl=pauper | fordham=pauper | iohanniswycliffe0002wycl=∅		3	accept
+105	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=∅		3	accept
+107	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=e		3	plate
+109	R5	latinworks04wycl=swadeo | fordham=swadeo | iohanniswycliffe0002wycl=swadeo		3	plate
+113	R3	latinworks04wycl=ignitum | fordham=ignitum | iohanniswycliffe0002wycl=ignium		3	plate
+114	R2	latinworks04wycl=el | fordham=et | iohanniswycliffe0002wycl=et		3	accept
+128	R3	latinworks04wycl=tue | fordham=tue | iohanniswycliffe0002wycl=iue		3	plate
+129	R3	latinworks04wycl=ei | fordham=et | iohanniswycliffe0002wycl=el		3	plate
+130	R5	latinworks04wycl=collirio | fordham=collirio | iohanniswycliffe0002wycl=collirro		3	plate
+131	R2	latinworks04wycl=inunge | fordham=inunge | iohanniswycliffe0002wycl=euunge		3	accept
+133	R3	latinworks04wycl=tuos | fordham=tuos | iohanniswycliffe0002wycl=uos		3	plate
+134	R3	latinworks04wycl=ui | fordham=ut | iohanniswycliffe0002wycl=wi		3	plate
+158	R5	latinworks04wycl=uii | fordham=uii | iohanniswycliffe0002wycl=uii		3	plate
+214	R5	latinworks04wycl=strictitudinem | fordham=strictitudinem | iohanniswycliffe0002wycl=strictitudinem		3	plate
+218	R5	latinworks04wycl=uiii | fordham=uiii | iohanniswycliffe0002wycl=uiii		3	plate
+236	R3	latinworks04wycl=1 | fordham=i | iohanniswycliffe0002wycl=1		3	plate
+240	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=zn		3	accept
+242	R2	latinworks04wycl=diuites | fordham=diuites | iohanniswycliffe0002wycl=droites		3	accept
+260	R5	latinworks04wycl=obulo | fordham=obulo | iohanniswycliffe0002wycl=obulo		3	plate
+281	THIN	latinworks04wycl=quantum10		1	plate
+282	THIN	latinworks04wycl=laodicie		1	plate
+283	EDGE	latinworks04wycl=cod		1	accept
+284	THIN	latinworks04wycl=loadicie		1	plate
+285	EDGE	latinworks04wycl=ii		1	accept
+286	EDGE	latinworks04wycl=quod		1	accept
+287	EDGE	latinworks04wycl=coque		1	accept
+288	EDGE	latinworks04wycl=26		1	accept
+289	EDGE	latinworks04wycl=quod		1	accept
+290	THIN	latinworks04wycl=2da		1	plate
+291	EDGE	latinworks04wycl=manu		1	accept

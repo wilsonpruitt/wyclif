@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+48.1	439	3	SUB	bt=1 | fordham= | vote=i
+48.2	439	19	SUB	bt=1 | fordham= | vote=i
+48.3	440	93	SUB	bt=est | fordham= | vote=esi
+48.4	440	112	SUB	bt=scripta | fordham= | vote=scripia
+48.5	440	210	BT-ONLY	bt=Si | fordham= | vote=
+48.6	442	4	BT-ONLY	bt=moribus sequi Christum. | fordham= | vote=
+48.7	442	11	BT-ONLY	bt=auctorisare hanc logicam | fordham= | vote=
+48.8	442	19	BT-ONLY	bt=quarto de Doctrina | fordham= | vote=

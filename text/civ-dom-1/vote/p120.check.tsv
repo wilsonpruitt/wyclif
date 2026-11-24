@@ -1,0 +1,24 @@
+pos	rule	forms	support	voters	resolution
+18	R3	latinworks04wycl=enem | fordham=legem | iohanniswycliffe0002wycl=legem		3	plate
+25	R3	latinworks04wycl=tais | fordham=talis | iohanniswycliffe0002wycl=talis		3	plate
+65	R2	latinworks04wycl=dictum | fordham=dictum | iohanniswycliffe0002wycl=∅		3	accept
+67	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+68	R5	latinworks04wycl=u | fordham=u | iohanniswycliffe0002wycl=u		3	plate
+95	R5	latinworks04wycl=postillancium | fordham=postillancium | iohanniswycliffe0002wycl=postillancium		3	plate
+112	R5	latinworks04wycl=x | fordham=x | iohanniswycliffe0002wycl=x		3	plate
+113	R3	latinworks04wycl=1 | fordham=i | iohanniswycliffe0002wycl=1		3	plate
+141	R5	latinworks04wycl=consumantes | fordham=consumantes | iohanniswycliffe0002wycl=consumantes		3	plate
+178	R3	latinworks04wycl=supposito | fordham=supposito | iohanniswycliffe0002wycl=uidetur		3	plate
+179	R2	latinworks04wycl=uirietur | fordham=uidetur | iohanniswycliffe0002wycl=∅		3	accept
+241	R2	latinworks04wycl=a | fordham=∅ | iohanniswycliffe0002wycl=a		3	accept
+286	THIN	latinworks04wycl=13 | iohanniswycliffe0002wycl=ugnans		2	plate
+287	THIN	latinworks04wycl=rcpugnans | iohanniswycliffe0002wycl=∅		2	plate
+288	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+289	THIN	latinworks04wycl=repugndns		1	plate
+290	EDGE	latinworks04wycl=16		1	accept
+291	EDGE	latinworks04wycl=appreciantur		1	accept
+292	EDGE	latinworks04wycl=da		1	accept
+293	EDGE	latinworks04wycl=manu | iohanniswycliffe0002wycl=manu		2	accept
+294	EDGE	latinworks04wycl=in | iohanniswycliffe0002wycl=in		2	accept
+295	EDGE	latinworks04wycl=margine | iohanniswycliffe0002wycl=margine		2	accept
+296	EDGE	latinworks04wycl=suppletum | iohanniswycliffe0002wycl=suppletum		2	accept

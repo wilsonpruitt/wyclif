@@ -1,0 +1,22 @@
+pos	rule	forms	support	voters	resolution
+21	R5	latinworks04wycl=blasphe | fordham=blasphe | iohanniswycliffe0002wycl=blasphe		3	plate
+48	R5	latinworks04wycl=martiria | fordham=martiria | iohanniswycliffe0002wycl=martiria		3	plate
+77	R3	latinworks04wycl=martirium | fordham=martirium | iohanniswycliffe0002wycl=mar		3	plate
+100	R3	latinworks04wycl=potest | fordham=potent | iohanniswycliffe0002wycl=potest		3	plate
+131	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+132	R5	latinworks04wycl=u | fordham=u | iohanniswycliffe0002wycl=u		3	plate
+133	R2	latinworks04wycl=10 | fordham=10 | iohanniswycliffe0002wycl=ro		3	accept
+150	R3	latinworks04wycl=xxxiii | fordham=xxxiii | iohanniswycliffe0002wycl=xxxii		3	plate
+160	R5	latinworks04wycl=sara | fordham=sara | iohanniswycliffe0002wycl=sara		3	plate
+165	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+170	R5	latinworks04wycl=saule | fordham=saule | iohanniswycliffe0002wycl=saule		3	plate
+183	R2	latinworks04wycl=1 | fordham=1 | iohanniswycliffe0002wycl=r		3	accept
+184	R2	latinworks04wycl=iudica | fordham=iudica | iohanniswycliffe0002wycl=zudzea		3	accept
+191	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=iuon		3	accept
+194	THIN	latinworks04wycl=penan | fordham=penam		2	plate
+195	THIN	latinworks04wycl=meam | fordham=meam		2	plate
+196	THIN	latinworks04wycl=sed | fordham=sed		2	plate
+204	R3	latinworks04wycl=pena | fordham=pena | iohanniswycliffe0002wycl=fena		3	plate
+207	R2	latinworks04wycl=esl | fordham=est | iohanniswycliffe0002wycl=est		3	accept
+211	EDGE	latinworks04wycl=ipse | fordham=ipse		2	accept
+212	EDGE	latinworks04wycl=dominus | fordham=dominus		2	accept

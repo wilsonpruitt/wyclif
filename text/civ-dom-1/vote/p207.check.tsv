@@ -1,0 +1,27 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=cum | fordham=cum		2	accept
+19	R3	latinworks04wycl=dominus | fordham=dominos | iohanniswycliffe0002wycl=dominus		3	plate
+20	R2	latinworks04wycl=temporalis | fordham=temporalis | iohanniswycliffe0002wycl=tempo		3	accept
+34	R3	latinworks04wycl=est | fordham=est | iohanniswycliffe0002wycl=esto		3	plate
+43	R2	latinworks04wycl=ergo | fordham=ergo | iohanniswycliffe0002wycl=∅		3	accept
+58	R5	latinworks04wycl=experimentale | fordham=experimentale | iohanniswycliffe0002wycl=experimentale		3	plate
+62	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+66	R5	latinworks04wycl=abraham | fordham=abraham | iohanniswycliffe0002wycl=abraham		3	plate
+71	R2	latinworks04wycl=domine | fordham=dornine | iohanniswycliffe0002wycl=zomzne		3	accept
+85	R2	latinworks04wycl=iste | fordham=iste | iohanniswycliffe0002wycl=tsfe		3	accept
+86	R5	latinworks04wycl=damascus | fordham=damascus | iohanniswycliffe0002wycl=damascus		3	plate
+87	R5	latinworks04wycl=eliezer | fordham=eliezer | iohanniswycliffe0002wycl=elezer		3	plate
+101	R2	latinworks04wycl=nec | fordham=nec | iohanniswycliffe0002wycl=zuec		3	accept
+105	R5	latinworks04wycl=thezaurisare | fordham=thezaurisare | iohanniswycliffe0002wycl=hezaurtsare		3	plate
+109	R3	latinworks04wycl=filiis | fordham=filiis | iohanniswycliffe0002wycl=filas		3	plate
+111	R3	latinworks04wycl=filii | fordham=filii | iohanniswycliffe0002wycl=fili		3	plate
+118	R3	latinworks04wycl=etc | fordham=et | iohanniswycliffe0002wycl=∅		3	plate
+212	R5	latinworks04wycl=confratri | fordham=confratri | iohanniswycliffe0002wycl=confratri		3	plate
+250	R3	latinworks04wycl=illos | fordham=illos | iohanniswycliffe0002wycl=os		3	plate
+254	R3	latinworks04wycl=manet | fordham=manet | iohanniswycliffe0002wycl=mane		3	plate
+255	R3	latinworks04wycl=nec | fordham=nee | iohanniswycliffe0002wycl=mec		3	plate
+262	R2	latinworks04wycl=confirmatur | fordham=confirmatur | iohanniswycliffe0002wycl=confirtribuere		3	accept
+270	R3	latinworks04wycl=tribuere | fordham=tribuere | iohanniswycliffe0002wycl=multo		3	plate
+277	R2	latinworks04wycl=multo | fordham=multo | iohanniswycliffe0002wycl=∅		3	accept
+280	R3	latinworks04wycl=perinde | fordham=perinde | iohanniswycliffe0002wycl=filis		3	plate
+281	R2	latinworks04wycl=filiis | fordham=filiis | iohanniswycliffe0002wycl=∅		3	accept

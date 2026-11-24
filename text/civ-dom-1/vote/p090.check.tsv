@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+25	R3	latinworks04wycl=a | fordham=et | iohanniswycliffe0002wycl=et		3	plate
+69	R5	latinworks04wycl=inperficeret | fordham=inperficeret | iohanniswycliffe0002wycl=inperficeret		3	plate
+107	R2	latinworks04wycl=peromne | fordham=perderet | iohanniswycliffe0002wycl=perderet		3	accept
+108	INS	omne	2	3	accept
+118	R5	latinworks04wycl=aufferendam | fordham=aufferendam | iohanniswycliffe0002wycl=aufferendam		3	plate
+122	INS	docet	2	3	accept
+141	R2	latinworks04wycl=natura | fordham=∅ | iohanniswycliffe0002wycl=natura		3	accept
+165	THIN	latinworks04wycl=uod		1	plate
+166	THIN	latinworks04wycl=ciuiitas		1	plate
+258	DEL	latinworks04wycl=goods | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+268	INS	genus	2	3	accept

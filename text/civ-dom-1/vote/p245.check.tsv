@@ -1,0 +1,46 @@
+pos	rule	forms	support	voters	resolution
+1	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+2	R5	latinworks04wycl=libertet | fordham=libertet | iohanniswycliffe0002wycl=libertet		3	plate
+34	R5	latinworks04wycl=libertabitur | fordham=libertabitur | iohanniswycliffe0002wycl=libertabitur		3	plate
+79	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+128	R2	latinworks04wycl=omni | fordham=omni | iohanniswycliffe0002wycl=i50mni		3	accept
+140	R5	latinworks04wycl=libertabitur | fordham=libertabitur | iohanniswycliffe0002wycl=libertabitur		3	plate
+293	THIN	latinworks04wycl=quot34 | iohanniswycliffe0002wycl=quot34		2	plate
+294	THIN	latinworks04wycl=quotlibct | iohanniswycliffe0002wycl=quotlibet		2	plate
+295	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+296	EDGE	latinworks04wycl=quodlibet | iohanniswycliffe0002wycl=quodlibet		2	accept
+297	THIN	latinworks04wycl=the | iohanniswycliffe0002wycl=the		2	plate
+298	THIN	latinworks04wycl=register | iohanniswycliffe0002wycl=register		2	plate
+299	EDGE	latinworks04wycl=infra | iohanniswycliffe0002wycl=infra		2	accept
+300	THIN	latinworks04wycl=f | iohanniswycliffe0002wycl=f		2	plate
+301	EDGE	latinworks04wycl=151 | iohanniswycliffe0002wycl=151		2	accept
+302	THIN	latinworks04wycl=n | iohanniswycliffe0002wycl=b		2	plate
+303	THIN	latinworks04wycl=are | iohanniswycliffe0002wycl=are		2	plate
+304	THIN	latinworks04wycl=giuen | iohanniswycliffe0002wycl=giuen		2	plate
+305	THIN	latinworks04wycl=unless | iohanniswycliffe0002wycl=unless		2	plate
+306	THIN	latinworks04wycl=indeed | iohanniswycliffe0002wycl=indeed		2	plate
+307	EDGE	latinworks04wycl=we | iohanniswycliffe0002wycl=we		2	accept
+308	THIN	latinworks04wycl=are | iohanniswycliffe0002wycl=are		2	plate
+309	THIN	latinworks04wycl=to | iohanniswycliffe0002wycl=to		2	plate
+310	THIN	latinworks04wycl=take | iohanniswycliffe0002wycl=take		2	plate
+311	THIN	latinworks04wycl=that | iohanniswycliffe0002wycl=that		2	plate
+312	EDGE	latinworks04wycl=in | iohanniswycliffe0002wycl=in		2	accept
+313	THIN	latinworks04wycl=the | iohanniswycliffe0002wycl=the		2	plate
+314	THIN	latinworks04wycl=prcccding | iohanniswycliffe0002wycl=preceding		2	plate
+315	THIN	latinworks04wycl=paragraph | iohanniswycliffe0002wycl=paragraph		2	plate
+316	EDGE	latinworks04wycl=as | iohanniswycliffe0002wycl=as		2	accept
+317	THIN	latinworks04wycl=making | iohanniswycliffe0002wycl=making		2	plate
+318	EDGE	latinworks04wycl=up | iohanniswycliffe0002wycl=up		2	accept
+319	THIN	latinworks04wycl=the | iohanniswycliffe0002wycl=the		2	plate
+320	EDGE	latinworks04wycl=number | iohanniswycliffe0002wycl=number		2	accept
+321	EDGE	latinworks04wycl=31 | iohanniswycliffe0002wycl=31		2	accept
+322	THIN	latinworks04wycl=u | iohanniswycliffe0002wycl=u		2	plate
+323	EDGE	latinworks04wycl=infra | iohanniswycliffe0002wycl=infra		2	accept
+324	THIN	latinworks04wycl=f | iohanniswycliffe0002wycl=f		2	plate
+325	EDGE	latinworks04wycl=85 | iohanniswycliffe0002wycl=85		2	accept
+326	EDGE	latinworks04wycl=a | iohanniswycliffe0002wycl=a		2	accept
+327	EDGE	latinworks04wycl=32 | iohanniswycliffe0002wycl=32		2	accept
+328	THIN	latinworks04wycl=referring | iohanniswycliffe0002wycl=referring		2	plate
+329	THIN	latinworks04wycl=back | iohanniswycliffe0002wycl=back		2	plate
+330	THIN	latinworks04wycl=to | iohanniswycliffe0002wycl=to		2	plate
+331	THIN	latinworks04wycl=p | iohanniswycliffe0002wycl=p		2	plate

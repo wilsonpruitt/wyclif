@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=cum | fordham=cum		2	accept
+9	R2	latinworks04wycl=uniuersi | fordham=uniuersi | iohanniswycliffe0002wycl=∅		3	accept
+13	R2	latinworks04wycl=cor | fordham=cor | iohanniswycliffe0002wycl=∅		3	accept
+14	R2	latinworks04wycl=ii | fordham=ii | iohanniswycliffe0002wycl=∅		3	accept
+17	R2	latinworks04wycl=animalis | fordham=animalis | iohanniswycliffe0002wycl=azzmabs		3	accept
+19	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=nom		3	accept
+28	R3	latinworks04wycl=esi | fordham=est | iohanniswycliffe0002wycl=est		3	plate
+29	R3	latinworks04wycl=illi | fordham=illi | iohanniswycliffe0002wycl=uili		3	plate
+30	R3	latinworks04wycl=ei | fordham=et | iohanniswycliffe0002wycl=el		3	plate
+31	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=mon		3	accept
+51	R5	latinworks04wycl=cognitiuam | fordham=cognitiuam | iohanniswycliffe0002wycl=cognitiuam		3	plate
+54	R5	latinworks04wycl=fantasmatibus | fordham=fantasmatibus | iohanniswycliffe0002wycl=fantasmatibus		3	plate
+66	R4	latinworks04wycl=usibihs | fordham=usilibus | iohanniswycliffe0002wycl=usibilis		3	plate
+107	R3	latinworks04wycl=deuota | fordham=deuote | iohanniswycliffe0002wycl=deuota		3	plate
+136	R5	latinworks04wycl=exortantis | fordham=exortantis | iohanniswycliffe0002wycl=exortantis		3	plate
+239	R5	latinworks04wycl=burdacio | fordham=burdacio | iohanniswycliffe0002wycl=burdacio		3	plate

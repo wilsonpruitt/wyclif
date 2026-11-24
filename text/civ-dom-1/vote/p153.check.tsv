@@ -1,0 +1,38 @@
+pos	rule	forms	support	voters	resolution
+58	R5	latinworks04wycl=tyrannisando | fordham=tyrannisando | iohanniswycliffe0002wycl=tyrannisando		3	plate
+70	R2	latinworks04wycl=iusticia | fordham=iusticia | iohanniswycliffe0002wycl=zwsiea		3	accept
+71	R2	latinworks04wycl=iusii | fordham=iusti | iohanniswycliffe0002wycl=usf		3	accept
+77	R2	latinworks04wycl=impii | fordham=impii | iohanniswycliffe0002wycl=impu		3	accept
+91	R5	latinworks04wycl=patrisando | fordham=patrisando | iohanniswycliffe0002wycl=patrisando		3	plate
+128	R5	latinworks04wycl=intrusio | fordham=intrusio | iohanniswycliffe0002wycl=intrusio		3	plate
+181	R4	latinworks04wycl=nomdimittitur | fordham=non | iohanniswycliffe0002wycl=uoz		3	plate
+182	INS~	dimittitur | dimiliitur	2	3	accept dimittitur
+258	R2	latinworks04wycl=si | fordham=si | iohanniswycliffe0002wycl=s7		3	accept
+276	EDGE	latinworks04wycl=7		1	accept
+277	THIN	latinworks04wycl=tyrannisando		1	plate
+278	EDGE	latinworks04wycl=cod		1	accept
+279	THIN	latinworks04wycl=tyrannisaniis		1	plate
+280	EDGE	latinworks04wycl=20		1	accept
+281	THIN	latinworks04wycl=remansissct		1	plate
+282	EDGE	latinworks04wycl=conieci		1	accept
+283	EDGE	latinworks04wycl=cod		1	accept
+284	THIN	latinworks04wycl=remiscit		1	plate
+285	EDGE	latinworks04wycl=tuere		1	accept
+286	EDGE	latinworks04wycl=addidi		1	accept
+287	EDGE	latinworks04wycl=33		1	accept
+288	EDGE	latinworks04wycl=possit		1	accept
+289	EDGE	latinworks04wycl=sic		1	accept
+290	EDGE	latinworks04wycl=aug		1	accept
+291	EDGE	latinworks04wycl=cod		1	accept
+292	EDGE	latinworks04wycl=posset		1	accept
+293	EDGE	latinworks04wycl=22		1	accept
+294	EDGE	latinworks04wycl=august		1	accept
+295	EDGE	latinworks04wycl=ep		1	accept
+296	EDGE	latinworks04wycl=ad		1	accept
+297	EDGE	latinworks04wycl=maceri		1	accept
+298	EDGE	latinworks04wycl=cliii		1	accept
+299	EDGE	latinworks04wycl=20		1	accept
+300	THIN	latinworks04wycl=uol		1	plate
+301	EDGE	latinworks04wycl=ii		1	accept
+302	EDGE	latinworks04wycl=532		1	accept
+303	EDGE	latinworks04wycl=a		1	accept

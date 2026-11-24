@@ -1,0 +1,37 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=910		1	accept
+1	EDGE	latinworks04wycl=scribit | fordham=scribit		2	accept
+2	EDGE	latinworks04wycl=sine | fordham=sine		2	accept
+3	EDGE	latinworks04wycl=consilio | fordham=consilio		2	accept
+4	THIN	latinworks04wycl=iuo | fordham=tuo		2	plate
+5	EDGE	latinworks04wycl=nichil | fordham=nichil		2	accept
+6	EDGE	latinworks04wycl=uolui | fordham=uolui		2	accept
+7	THIN	latinworks04wycl=faccre | fordham=facere		2	plate
+11	R3	latinworks04wycl=necessiiae | fordham=necessitate | iohanniswycliffe0002wycl=ex		3	plate
+32	R4	latinworks04wycl=sexigendi | fordham=exigendi | iohanniswycliffe0002wycl=sexigendi		3	plate
+40	R3	latinworks04wycl=filii | fordham=filii | iohanniswycliffe0002wycl=fili		3	plate
+46	R2	latinworks04wycl=r | fordham=1 | iohanniswycliffe0002wycl=1		3	accept
+49	R2	latinworks04wycl=i2 | fordham=12 | iohanniswycliffe0002wycl=12		3	accept
+50	R2	latinworks04wycl=13 | fordham=13 | iohanniswycliffe0002wycl=r		3	accept
+51	R2	latinworks04wycl=l | fordham=16 | iohanniswycliffe0002wycl=16		3	accept
+63	R2	latinworks04wycl=nunc | fordham=nunc | iohanniswycliffe0002wycl=zuunc		3	accept
+78	R5	latinworks04wycl=debitaewangelisantibus | fordham=debitaewangelisantibus | iohanniswycliffe0002wycl=debitaewangelisantibus		3	plate
+83	INS	ad	2	3	accept
+86	R2	latinworks04wycl=uel | fordham=uet | iohanniswycliffe0002wycl=uel		3	accept
+89	DEL	latinworks04wycl=d | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+94	R5	latinworks04wycl=rom | fordham=rom | iohanniswycliffe0002wycl=rom		3	plate
+121	R3	latinworks04wycl=5 | fordham=ueteris | iohanniswycliffe0002wycl=ueteris		3	plate
+122	DEL	latinworks04wycl=uetens | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+125	R5	latinworks04wycl=exod | fordham=exod | iohanniswycliffe0002wycl=exod		3	plate
+127	R2	latinworks04wycl=1 | fordham=1 | iohanniswycliffe0002wycl=r		3	accept
+130	R2	latinworks04wycl=locutus | fordham=locutus | iohanniswycliffe0002wycl=zoczfus		3	accept
+134	R5	latinworks04wycl=moisen | fordham=moisen | iohanniswycliffe0002wycl=morisen		3	plate
+138	THIN	latinworks04wycl=isracl		1	plate
+139	THIN	latinworks04wycl=toilantmihiprimicias		1	plate
+166	R4	latinworks04wycl=uoluntariusetpronianimiofferateas | fordham=uoluntariusetpronianimiofferateas | iohanniswycliffe0002wycl=uoluntartus		3	plate
+170	R6	latinworks04wycl=t | fordham=∅ | iohanniswycliffe0002wycl=t		3	plate
+184	R5	latinworks04wycl=sensuseius | fordham=sensuseius | iohanniswycliffe0002wycl=sensuseius		3	plate
+197	INS	a	2	3	accept
+213	R5	latinworks04wycl=specificari | fordham=specificari | iohanniswycliffe0002wycl=specificari		3	plate
+221	R3	latinworks04wycl=pacto | fordham=pacto | iohanniswycliffe0002wycl=paco		3	plate
+238	R3	latinworks04wycl=exemplatum | fordham=exemplatum | iohanniswycliffe0002wycl=exem		3	plate

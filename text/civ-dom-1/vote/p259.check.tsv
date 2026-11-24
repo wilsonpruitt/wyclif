@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=et | fordham=et		2	accept
+5	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+45	INS	in	2	3	accept
+63	R3	latinworks04wycl=nus | fordham=nuda | iohanniswycliffe0002wycl=nuda		3	plate
+66	R5	latinworks04wycl=habilitant | fordham=habilitant | iohanniswycliffe0002wycl=habilitant		3	plate
+104	R2	latinworks04wycl=udkt | fordham=uel | iohanniswycliffe0002wycl=uel		3	accept
+165	R5	latinworks04wycl=prestanus | fordham=prestarius | iohanniswycliffe0002wycl=prestarius		3	plate
+166	R5	latinworks04wycl=accomodarius | fordham=accomodarius | iohanniswycliffe0002wycl=accomodarius		3	plate
+168	R5	latinworks04wycl=baliuus | fordham=baliuus | iohanniswycliffe0002wycl=baliuus		3	plate
+174	R3	latinworks04wycl=dominio | fordham=dominio | iohanniswycliffe0002wycl=minio		3	plate
+178	R5	latinworks04wycl=baliuus | fordham=baliuus | iohanniswycliffe0002wycl=baliuus		3	plate
+202	R2	latinworks04wycl=facit | fordham=facit | iohanniswycliffe0002wycl=25acit		3	accept
+244	R3	latinworks04wycl=illa | fordham=ilia | iohanniswycliffe0002wycl=illa		3	plate
+247	R5	latinworks04wycl=ministracionecreaturesufficituidetursuperfluumdonacionemgeminare | fordham=ministracionecreaturesufficituidetursuperfluumdonacionemgeminare | iohanniswycliffe0002wycl=ministracionecreaturesufficituidetursuperfluumdonacionemgeminare		3	plate
+256	R3	latinworks04wycl=it | fordham=scripture | iohanniswycliffe0002wycl=scripture		3	plate
+257	DEL	latinworks04wycl=scnpture | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept

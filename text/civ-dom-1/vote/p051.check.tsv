@@ -1,0 +1,34 @@
+pos	rule	forms	support	voters	resolution
+13	R2	latinworks04wycl=tamquam | fordham=tamquam | iohanniswycliffe0002wycl=∅		3	accept
+18	R5	latinworks04wycl=intellectiuitatem | fordham=intellectiuitatem | iohanniswycliffe0002wycl=intellectiuitatem		3	plate
+24	R5	latinworks04wycl=intelligibilitatem | fordham=intelligibilitatem | iohanniswycliffe0002wycl=intelligibilitatem		3	plate
+43	R5	latinworks04wycl=uii | fordham=uii | iohanniswycliffe0002wycl=uii		3	plate
+49	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=7n		3	accept
+55	R3	latinworks04wycl=illam | fordham=illam | iohanniswycliffe0002wycl=uilam		3	plate
+59	R4	latinworks04wycl=el | fordham=et | iohanniswycliffe0002wycl=el		3	plate
+65	R2	latinworks04wycl=cottiparaciotie | fordham=comparacione | iohanniswycliffe0002wycl=comparacuone		3	accept
+66	R3	latinworks04wycl=illius | fordham=illius | iohanniswycliffe0002wycl=ius		3	plate
+108	R5	latinworks04wycl=amoreprepostero | fordham=amoreprepostero | iohanniswycliffe0002wycl=amoreprepostero		3	plate
+110	R5	latinworks04wycl=marc | fordham=marc | iohanniswycliffe0002wycl=marc		3	plate
+111	R5	latinworks04wycl=x | fordham=x | iohanniswycliffe0002wycl=x		3	plate
+116	THIN	latinworks04wycl=amendico | fordham=amendico		2	plate
+117	THIN	latinworks04wycl=uobis | fordham=uobis		2	plate
+121	R2	latinworks04wycl=dimisit | fordham=dimisit | iohanniswycliffe0002wycl=dimiszl		3	accept
+132	R2	latinworks04wycl=filios | fordham=filios | iohanniswycliffe0002wycl=∅		3	accept
+133	R4	latinworks04wycl=aul | fordham=aut | iohanniswycliffe0002wycl=∅		3	plate
+146	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=1n		3	accept
+152	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=el		3	accept
+162	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=el		3	accept
+199	R5	latinworks04wycl=iocalia | fordham=iocalia | iohanniswycliffe0002wycl=iocalia		3	plate
+210	R5	latinworks04wycl=facilima | fordham=facilima | iohanniswycliffe0002wycl=facilima		3	plate
+225	R2	latinworks04wycl=corresaffinityt | fordham=correspondenter | iohanniswycliffe0002wycl=correspondenter		3	accept
+226	DEL	latinworks04wycl=pondenter | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+242	R4	latinworks04wycl=sigd | fordham=signatis | iohanniswycliffe0002wycl=∅		3	plate
+243	DEL	latinworks04wycl=natis | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+244	R2	latinworks04wycl=per | fordham=per | iohanniswycliffe0002wycl=∅		3	accept
+245	R2	latinworks04wycl=patrem | fordham=patrem | iohanniswycliffe0002wycl=∅		3	accept
+246	R2	latinworks04wycl=m | fordham=in | iohanniswycliffe0002wycl=∅		3	accept
+247	R2	latinworks04wycl=bonis | fordham=bonis | iohanniswycliffe0002wycl=∅		3	accept
+248	R2	latinworks04wycl=corpons | fordham=corporis | iohanniswycliffe0002wycl=∅		3	accept
+251	R3	latinworks04wycl=malrem | fordham=matrem | iohanniswycliffe0002wycl=parem		3	plate
+286	EDGE	latinworks04wycl=nutricione | fordham=nutricione		2	accept

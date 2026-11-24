@@ -1,0 +1,28 @@
+page	line	printed	kept	note
+38	34	A	A	small-cap label; agent had lowercased it (BT-VOLUME rule added)
+39	14	A	A	same
+221	*	every line numbered	printed numbers only (5,10…)	format fix by coordinator; agent rewrite was blocked
+224	*	numbers at line end	N| prefixes	format fix by coordinator
+257	*	26| # XXXVI.	# XXXVI.	invented marker removed (not printed)
+251	1	1| 	(none)	marker 1 not printed (folio siglum in margin); removed
+253	1	1| 	(none)	marker 1 not printed (folio siglum in margin); removed
+255	1	1| 	(none)	marker 1 not printed (folio siglum in margin); removed
+257	1	1| 	(none)	marker 1 not printed (folio siglum in margin); removed
+259	1	1| 	(none)	marker 1 not printed (folio siglum in margin); removed
+114	20	marker on l.21	marker on l.20	plate: 20 level with Unde Lincoliensis (one line late)
+174	10	marker on l.11	marker on l.10	plate: 10 level with Unde Gregorius (one line late)
+320	35	(none)	35|	agent reported its printed 35 missed
+362	12	crediturí	credituri	stray accent typed by agent (Poole prints none)
+237	*	siderantí	sideranti	stray accent (Poole prints none)
+238	*	siderantí	sideranti	stray accent (Poole prints none)
+420	10-25	printed 10/15/20/25 on lines 15/20/25/30	kept as printed	plate: Poole misnumbers this page by 5 (his footnotes follow his numbers); no fix
+451-460	*	# XXIII. … # XLIV. lines	removed	registrum: chapter numerals are margin matter (as pp. 443–450); a # numeral line would split false chapters; the moved numeral had added a line the print lacks
+174	15-30	markers one line late	moved up one	plate: right-margin slip
+426	25,30	markers one line late	moved up one	plate: right-margin slip
+436	5,10,15,25,30	markers one line late	moved up one	plate: right-margin slip (20 was right)
+319	all	printed 5 on line 6 etc.	kept as printed	plate: Poole misnumbers by one
+332	15-25	printed 15 on line 14 etc.	kept as printed	plate: Poole misnumbers by one
+66	30	one line late	moved up one	plate: 30 level with mors et vita
+162	5	one line late	moved up one	plate: 5 level with illa sit utilior
+381	5	componendam	componendum	plate: transcriber "corrected" to agree with ecclesiam (rules audit)
+432	*	legs	legis	plate: broken i in leg·s (rules audit)

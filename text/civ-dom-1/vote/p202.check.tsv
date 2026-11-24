@@ -1,0 +1,23 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=alium		1	accept
+1	EDGE	latinworks04wycl=redditum		1	accept
+2	THIN	latinworks04wycl=pcccuniarum		1	plate
+7	R2	latinworks04wycl=guicuncum | fordham=subeundum | iohanniswycliffe0002wycl=subeundum		3	accept
+10	R5	latinworks04wycl=cambium | fordham=cambium | iohanniswycliffe0002wycl=cambium		3	plate
+19	R3	latinworks04wycl=gracia | fordham=gracia | iohanniswycliffe0002wycl=pro		3	plate
+21	INS	bullis	2	3	accept
+43	R5	latinworks04wycl=salsiamcntum | fordham=salsiamentum | iohanniswycliffe0002wycl=salsiamentum		3	plate
+48	R5	latinworks04wycl=inappreciabile | fordham=inappreciabile | iohanniswycliffe0002wycl=inappreciabile		3	plate
+58	R5	latinworks04wycl=appreciabilis | fordham=appreciabilis | iohanniswycliffe0002wycl=appreciabilis		3	plate
+102	R2	latinworks04wycl=sophislice | fordham=sophistice | iohanniswycliffe0002wycl=sopazszee		3	accept
+104	R3	latinworks04wycl=est | fordham=est | iohanniswycliffe0002wycl=es		3	plate
+106	R2	latinworks04wycl=odibilis | fordham=odibilis | iohanniswycliffe0002wycl=odbirs		3	accept
+129	R3	latinworks04wycl=prelati | fordham=prelate | iohanniswycliffe0002wycl=prelati		3	plate
+159	R2	latinworks04wycl=exacc | fordham=exacciones | iohanniswycliffe0002wycl=exacciones		3	accept
+160	DEL	latinworks04wycl=ciones | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+201	R5	latinworks04wycl=tollerande | fordham=tollerande | iohanniswycliffe0002wycl=tollerande		3	plate
+207	THIN	latinworks04wycl=propter | fordham=propter		2	plate
+208	THIN	latinworks04wycl=superbiam | fordham=superbiam		2	plate
+210	R2	latinworks04wycl=uel | fordham=uel | iohanniswycliffe0002wycl=∅		3	accept
+212	R2	latinworks04wycl=almm | fordham=alium | iohanniswycliffe0002wycl=∅		3	accept
+232	R5	latinworks04wycl=hiis | fordham=hiis | iohanniswycliffe0002wycl=hiis		3	plate

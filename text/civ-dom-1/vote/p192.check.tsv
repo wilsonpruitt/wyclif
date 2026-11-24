@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks04wycl=the		1	plate
+1	EDGE	latinworks04wycl=et | fordham=et		2	accept
+22	R2	latinworks04wycl=primum | fordham=primum | iohanniswycliffe0002wycl=2rzmum		3	accept
+38	R2	latinworks04wycl=toium | fordham=totum | iohanniswycliffe0002wycl=zoum		3	accept
+42	R3	latinworks04wycl=esi | fordham=est | iohanniswycliffe0002wycl=est		3	plate
+44	R5	latinworks04wycl=saul | fordham=saul | iohanniswycliffe0002wycl=saul		3	plate
+56	R5	latinworks04wycl=dampnificandos | fordham=dampnificandos | iohanniswycliffe0002wycl=dampnificandos		3	plate
+117	R5	latinworks04wycl=ommittimus | fordham=ommittimus | iohanniswycliffe0002wycl=ommittimus		3	plate
+153	HEAD	XXVII.			plate
+157	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=∅		3	accept
+170	R2	latinworks04wycl=diuinam | fordham=diuinam | iohanniswycliffe0002wycl=∅		3	accept
+190	R2	latinworks04wycl=sed | fordham=sed | iohanniswycliffe0002wycl=∅		3	accept
+193	R5	latinworks04wycl=aristocratica | fordham=aristocratica | iohanniswycliffe0002wycl=aristocratica		3	plate
+220	R5	latinworks04wycl=monarchica | fordham=monarchica | iohanniswycliffe0002wycl=monarchica		3	plate
+233	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+242	R3	latinworks04wycl=ei | fordham=et | iohanniswycliffe0002wycl=et		3	plate
+248	R2	latinworks04wycl=benefici | fordham=benefici | iohanniswycliffe0002wycl=demefrci		3	accept

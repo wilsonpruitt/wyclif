@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=iusticiam | fordham=iusticiam		2	accept
+13	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+21	R2	latinworks04wycl=2 | fordham=2 | iohanniswycliffe0002wycl=∅		3	accept
+22	R5	latinworks04wycl=mach | fordham=mach | iohanniswycliffe0002wycl=mach		3	plate
+23	R5	latinworks04wycl=uii | fordham=uii | iohanniswycliffe0002wycl=uii		3	plate
+30	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+39	R5	latinworks04wycl=uii | fordham=uii | iohanniswycliffe0002wycl=uii		3	plate
+45	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+79	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+137	R3	latinworks04wycl=martirii | fordham=martirii | iohanniswycliffe0002wycl=martiri		3	plate
+154	R5	latinworks04wycl=inocentibus | fordham=inocentibus | iohanniswycliffe0002wycl=inocentibus		3	plate
+188	R5	latinworks04wycl=ardmachano | fordham=ardmachano | iohanniswycliffe0002wycl=ardmachano		3	plate
+216	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+231	R2	latinworks04wycl=de | fordham=∅ | iohanniswycliffe0002wycl=de		3	accept
+238	R3	latinworks04wycl=ecit | fordham=fecit | iohanniswycliffe0002wycl=feci		3	plate
+251	R5	latinworks04wycl=baptisatos | fordham=baptisatos | iohanniswycliffe0002wycl=baptisatos		3	plate
+270	R5	latinworks04wycl=coagit | fordham=coagit | iohanniswycliffe0002wycl=coagit		3	plate
+274	TAIL	anima a corpore separetur, baptizans eos Flamine et causam	2	3	plate

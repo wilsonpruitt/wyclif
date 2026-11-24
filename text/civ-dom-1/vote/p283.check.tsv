@@ -1,0 +1,10 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=sed | fordham=sed		2	accept
+1	EDGE	latinworks04wycl=quarto | fordham=quarto		2	accept
+89	R2	latinworks04wycl=erero | fordham=ergo | iohanniswycliffe0002wycl=ergo		3	accept
+93	R4	latinworks04wycl=mtdtis | fordham=multis | iohanniswycliffe0002wycl=mullisacting		3	plate
+121	R5	latinworks04wycl=appercione | fordham=appercione | iohanniswycliffe0002wycl=appercione		3	plate
+123	R5	latinworks04wycl=clausione | fordham=clausione | iohanniswycliffe0002wycl=clausione		3	plate
+170	R5	latinworks04wycl=hiis | fordham=hiis | iohanniswycliffe0002wycl=hiis		3	plate
+209	R5	latinworks04wycl=ysa | fordham=ysa | iohanniswycliffe0002wycl=ysa		3	plate
+215	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate

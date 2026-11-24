@@ -1,0 +1,11 @@
+pos	rule	forms	support	voters	resolution
+6	R3	latinworks04wycl=fantasticum | fordham=quoad | iohanniswycliffe0002wycl=quoad		3	plate
+7	R3	latinworks04wycl=dum | fordham=mundum | iohanniswycliffe0002wycl=mundum		3	plate
+15	INS	suum hinc	2	3	accept
+16	R5	latinworks04wycl=lxxu | fordham=lxxu | iohanniswycliffe0002wycl=lxxu		3	plate
+22	R2	latinworks04wycl=inuenerunt | fordham=inuenerunt | iohanniswycliffe0002wycl=ef		3	accept
+29	GAP	Mundiales enim sompnio	2	3	plate
+35	R3	latinworks04wycl=enim | fordham=corporis | iohanniswycliffe0002wycl=corporis		3	plate
+36	R3	latinworks04wycl=sompnio | fordham=expergiscunt | iohanniswycliffe0002wycl=expergiscunt		3	plate
+42	THIN	latinworks04wycl=expergiscunt		1	plate
+43	THIN	latinworks04wycl=bcnorum		1	plate

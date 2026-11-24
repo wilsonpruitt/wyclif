@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+55	R5	latinworks04wycl=baliuus | fordham=baliuus | iohanniswycliffe0002wycl=baliuus		3	plate
+94	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+149	R5	latinworks04wycl=hiis | fordham=hiis | iohanniswycliffe0002wycl=his		3	plate
+151	R2	latinworks04wycl=prcsunl | fordham=presunt | iohanniswycliffe0002wycl=presunt		3	accept
+168	R3	latinworks04wycl=ymmo | fordham=ymmo | iohanniswycliffe0002wycl=ynmo		3	plate
+180	R5	latinworks04wycl=legiste | fordham=legiste | iohanniswycliffe0002wycl=legiste		3	plate
+245	R5	latinworks04wycl=peccora | fordham=peccora | iohanniswycliffe0002wycl=peccora		3	plate
+288	EDGE	latinworks04wycl=26		1	accept
+289	THIN	latinworks04wycl=prceccio		1	plate
+290	EDGE	latinworks04wycl=cod		1	accept
+291	EDGE	latinworks04wycl=perfeccio		1	accept

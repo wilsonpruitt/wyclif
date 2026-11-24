@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+33.1	371	203	SUB	bt=notorie in | fordham= | vote=notone m
+33.2	371	224	SUB	bt=inpeccabilitatem, | fordham= | vote=in h peccabilitatem
+33.3	374	210	SUB	bt=fuisse de | fordham= | vote=fmsse e
+33.4	375	69	SUB	bt=sit | fordham= | vote=sil
+33.5	375	130	SUB	bt=sit, | fordham= | vote=sil
+33.6	376	221	SUB	bt=vel | fordham= | vote=ue
+33.7	376	282	BT-ONLY	bt=I | fordham= | vote=
+33.8	378	24	BT-ONLY	bt=ab | fordham= | vote=

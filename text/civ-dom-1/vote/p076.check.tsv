@@ -1,0 +1,43 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=huius | fordham=huius		2	accept
+1	EDGE	latinworks04wycl=nam | fordham=nam		2	accept
+2	EDGE	latinworks04wycl=filius | fordham=filius		2	accept
+3	EDGE	latinworks04wycl=hominis | fordham=hominis		2	accept
+4	EDGE	latinworks04wycl=non | fordham=non		2	accept
+5	EDGE	latinworks04wycl=uenit | fordham=uenit		2	accept
+6	EDGE	latinworks04wycl=ministrari | fordham=ministrari		2	accept
+7	EDGE	latinworks04wycl=sed | fordham=sed		2	accept
+8	EDGE	latinworks04wycl=ministrare | fordham=ministrare		2	accept
+11	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+62	R5	latinworks04wycl=ewangelicus | fordham=ewangelicus | iohanniswycliffe0002wycl=ewangelicus		3	plate
+78	R2	latinworks04wycl=tem | fordham=temporales | iohanniswycliffe0002wycl=temtporales		3	accept
+79	DEL	latinworks04wycl=poraes | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+88	R2	latinworks04wycl=1uoc | fordham=quod | iohanniswycliffe0002wycl=quod		3	accept
+89	R2	latinworks04wycl=s111 | fordham=fingunt | iohanniswycliffe0002wycl=fingunt		3	accept
+90	R3	latinworks04wycl=110 | fordham=quod | iohanniswycliffe0002wycl=quod		3	plate
+129	R2	latinworks04wycl=perfeccionem | fordham=perfeccionem | iohanniswycliffe0002wycl=per25a		3	accept
+175	R3	latinworks04wycl=filii | fordham=filii | iohanniswycliffe0002wycl=fili		3	plate
+203	R5	latinworks04wycl=propriissime | fordham=propriissime | iohanniswycliffe0002wycl=propriissime		3	plate
+233	R2	latinworks04wycl=sic | fordham=sic | iohanniswycliffe0002wycl=∅		3	accept
+237	R5	latinworks04wycl=penalitas | fordham=penalitas | iohanniswycliffe0002wycl=penalitas		3	plate
+281	R5	latinworks04wycl=inuiscati | fordham=inuiscati | iohanniswycliffe0002wycl=inuiscati		3	plate
+296	THIN	latinworks04wycl=consti15		1	plate
+297	EDGE	latinworks04wycl=post		1	accept
+298	EDGE	latinworks04wycl=in		1	accept
+299	EDGE	latinworks04wycl=quantum		1	accept
+300	EDGE	latinworks04wycl=inquit		1	accept
+301	THIN	latinworks04wycl=iegitur		1	plate
+302	EDGE	latinworks04wycl=id		1	accept
+303	EDGE	latinworks04wycl=quod		1	accept
+304	EDGE	latinworks04wycl=utpote		1	accept
+305	EDGE	latinworks04wycl=glossam		1	accept
+306	EDGE	latinworks04wycl=pro		1	accept
+307	EDGE	latinworks04wycl=iu		1	accept
+308	THIN	latinworks04wycl=quautum		1	plate
+309	EDGE	latinworks04wycl=omittere		1	accept
+310	EDGE	latinworks04wycl=non		1	accept
+311	EDGE	latinworks04wycl=dubitaui		1	accept
+312	EDGE	latinworks04wycl=29		1	accept
+313	THIN	latinworks04wycl=ciuiutas		1	plate
+314	EDGE	latinworks04wycl=cod		1	accept
+315	THIN	latinworks04wycl=ciuitis		1	plate

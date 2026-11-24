@@ -1,0 +1,47 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=regula | fordham=regula		2	accept
+1	EDGE	latinworks04wycl=dicatur | fordham=dicatur		2	accept
+2	EDGE	latinworks04wycl=deum | fordham=deum		2	accept
+3	EDGE	latinworks04wycl=penitere | fordham=penitere		2	accept
+18	R3	latinworks04wycl=ut | fordham=ut | iohanniswycliffe0002wycl=fit		3	plate
+23	R5	latinworks04wycl=uiii | fordham=uiii | iohanniswycliffe0002wycl=uiii		3	plate
+24	R3	latinworks04wycl=i | fordham=1117 | iohanniswycliffe0002wycl=1117		3	plate
+35	R5	latinworks04wycl=tiranidem | fordham=tiranidem | iohanniswycliffe0002wycl=tiranidem		3	plate
+39	R2	latinworks04wycl=ius | fordham=ius | iohanniswycliffe0002wycl=zn		3	accept
+40	R2	latinworks04wycl=regis | fordham=regis | iohanniswycliffe0002wycl=∅		3	accept
+41	R2	latinworks04wycl=qui | fordham=qui | iohanniswycliffe0002wycl=∅		3	accept
+42	R2	latinworks04wycl=imperaturus | fordham=imperaturus | iohanniswycliffe0002wycl=∅		3	accept
+43	R2	latinworks04wycl=estacts | fordham=est | iohanniswycliffe0002wycl=∅		3	accept
+44	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=∅		3	accept
+88	R5	latinworks04wycl=deut | fordham=deut | iohanniswycliffe0002wycl=deut		3	plate
+99	THIN	latinworks04wycl=non | fordham=non		2	plate
+100	THIN	latinworks04wycl=multi | fordham=multi		2	plate
+101	THIN	latinworks04wycl=plicet | fordham=plicet		2	plate
+144	R3	latinworks04wycl=mihi | fordham=mini | iohanniswycliffe0002wycl=mihi		3	plate
+165	R5	latinworks04wycl=cominatorie | fordham=cominatorie | iohanniswycliffe0002wycl=cominatorie		3	plate
+185	R2	latinworks04wycl=posset | fordham=posset | iohanniswycliffe0002wycl=∅		3	accept
+186	R2	latinworks04wycl=exigere | fordham=exigere | iohanniswycliffe0002wycl=∅		3	accept
+187	R2	latinworks04wycl=pro | fordham=pro | iohanniswycliffe0002wycl=∅		3	accept
+196	R2	latinworks04wycl=1 | fordham=1 | iohanniswycliffe0002wycl=r		3	accept
+252	R2	latinworks04wycl=peccatum | fordham=peccatum | iohanniswycliffe0002wycl=∅		3	accept
+253	R2	latinworks04wycl=populi | fordham=populi | iohanniswycliffe0002wycl=∅		3	accept
+271	THIN	latinworks04wycl=cum | fordham=cum		2	plate
+272	THIN	latinworks04wycl=tales | fordham=tales		2	plate
+273	THIN	latinworks04wycl=exacciones | fordham=exacciones		2	plate
+274	THIN	latinworks04wycl=non | fordham=non		2	plate
+275	THIN	latinworks04wycl=sunt | fordham=sunt		2	plate
+281	THIN	latinworks04wycl=uirtuose | fordham=uirtuose		2	plate
+282	THIN	latinworks04wycl=potuerunt | fordham=potuerunt		2	plate
+283	THIN	latinworks04wycl=exerceri | fordham=exerceri		2	plate
+284	THIN	latinworks04wycl=ut | fordham=ut		2	plate
+299	THIN	latinworks04wycl=tempoz		1	plate
+300	THIN	latinworks04wycl=aualogas		1	plate
+301	EDGE	latinworks04wycl=cod		1	accept
+302	THIN	latinworks04wycl=anologas		1	plate
+303	EDGE	latinworks04wycl=7		1	accept
+304	THIN	latinworks04wycl=amiliarem		1	plate
+305	EDGE	latinworks04wycl=cod		1	accept
+306	EDGE	latinworks04wycl=familiam		1	accept
+307	EDGE	latinworks04wycl=22		1	accept
+308	EDGE	latinworks04wycl=xii		1	accept
+309	EDGE	latinworks04wycl=cod		1	accept

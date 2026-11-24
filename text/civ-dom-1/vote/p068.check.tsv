@@ -1,0 +1,27 @@
+pos	rule	forms	support	voters	resolution
+12	R5	latinworks04wycl=ade | fordham=ade | iohanniswycliffe0002wycl=ade		3	plate
+30	R5	latinworks04wycl=remissibilitatis | fordham=remissibilitatis | iohanniswycliffe0002wycl=remissibilitatis		3	plate
+41	R5	latinworks04wycl=rom | fordham=rom | iohanniswycliffe0002wycl=rom		3	plate
+42	R5	latinworks04wycl=u | fordham=u | iohanniswycliffe0002wycl=u		3	plate
+46	R3	latinworks04wycl=ubi | fordham=ubi | iohanniswycliffe0002wycl=ui		3	plate
+47	R4	latinworks04wycl=hahundauil | fordham=habundauit | iohanniswycliffe0002wycl=aaundau		3	plate
+48	R3	latinworks04wycl=delicium | fordham=delictum | iohanniswycliffe0002wycl=delictum		3	plate
+49	R5	latinworks04wycl=superhabundauit | fordham=superhabundauit | iohanniswycliffe0002wycl=superhabundaui		3	plate
+96	R5	latinworks04wycl=uictorialiter | fordham=uictorialiter | iohanniswycliffe0002wycl=uictorialiter		3	plate
+104	R5	latinworks04wycl=yperduliam | fordham=yperduliam | iohanniswycliffe0002wycl=yperduliam		3	plate
+118	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+126	R2	latinworks04wycl=erit | fordham=erit | iohanniswycliffe0002wycl=err		3	accept
+127	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=im		3	accept
+130	R2	latinworks04wycl=uno | fordham=uno | iohanniswycliffe0002wycl=umo		3	accept
+139	R2	latinworks04wycl=qui | fordham=qui | iohanniswycliffe0002wycl=quz		3	accept
+243	R2	latinworks04wycl=fuit | fordham=fuit | iohanniswycliffe0002wycl=1it		3	accept
+249	R2	latinworks04wycl=quod | fordham=quod | iohanniswycliffe0002wycl=∅		3	accept
+257	EDGE	latinworks04wycl=genus | fordham=genus		2	accept
+258	EDGE	latinworks04wycl=cuius | fordham=cuius		2	accept
+259	EDGE	latinworks04wycl=principium | fordham=principium		2	accept
+260	EDGE	latinworks04wycl=sit | fordham=sit		2	accept
+261	EDGE	latinworks04wycl=secundus | fordham=secundus		2	accept
+262	THIN	latinworks04wycl=adam | fordham=adam		2	plate
+263	EDGE	latinworks04wycl=celestis | fordham=celestis		2	accept
+264	EDGE	latinworks04wycl=et | fordham=et		2	accept
+265	EDGE	latinworks04wycl=totum | fordham=totum		2	accept

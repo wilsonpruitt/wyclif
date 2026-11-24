@@ -1,0 +1,14 @@
+pos	rule	forms	support	voters	resolution
+16	THIN	latinworks04wycl=pertineat | iohanniswycliffe0002wycl=pertineat		2	plate
+17	THIN	latinworks04wycl=may | iohanniswycliffe0002wycl=et		2	plate
+18	THIN	latinworks04wycl=t | iohanniswycliffe0002wycl=∅		2	plate
+24	R5	latinworks04wycl=forinseci | fordham=forinseci | iohanniswycliffe0002wycl=forinseci		3	plate
+61	R2	latinworks04wycl=eis | fordham=eis | iohanniswycliffe0002wycl=ls		3	accept
+79	DEL	latinworks04wycl=has | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+87	R3	latinworks04wycl=remi | fordham=regni | iohanniswycliffe0002wycl=regni		3	plate
+100	R2	latinworks04wycl=casgon | fordham=castigari | iohanniswycliffe0002wycl=castigari		3	accept
+119	R3	latinworks04wycl=corporale | fordham=corporate | iohanniswycliffe0002wycl=corporale		3	plate
+122	R5	latinworks04wycl=legii | fordham=legii | iohanniswycliffe0002wycl=legii		3	plate
+133	R2	latinworks04wycl=ers0 | fordham=ergo | iohanniswycliffe0002wycl=ergo		3	accept
+171	R2	latinworks04wycl=dei | fordham=dei | iohanniswycliffe0002wycl=∅		3	accept
+207	R5	latinworks04wycl=rom | fordham=rom | iohanniswycliffe0002wycl=rom		3	plate

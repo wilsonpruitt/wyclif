@@ -1,0 +1,13 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=seruit | fordham=seruit		2	accept
+10	R5	latinworks04wycl=uolitiuam | fordham=uolitiuam | iohanniswycliffe0002wycl=uolitiuam		3	plate
+32	R5	latinworks04wycl=adherenciam | fordham=adherenciam | iohanniswycliffe0002wycl=adherenciam		3	plate
+37	R5	latinworks04wycl=declinanciam | fordham=declinanciam | iohanniswycliffe0002wycl=declinanciam		3	plate
+97	INS	cultum	2	3	accept
+116	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+118	R3	latinworks04wycl=13 | fordham=23 | iohanniswycliffe0002wycl=13		3	plate
+120	R3	latinworks04wycl=potesi | fordham=potest | iohanniswycliffe0002wycl=fores		3	plate
+122	R2	latinworks04wycl=deo | fordham=deo | iohanniswycliffe0002wycl=iieo		3	accept
+130	R5	latinworks04wycl=rom | fordham=rom | iohanniswycliffe0002wycl=rom		3	plate
+144	R4	latinworks04wycl=crealori | fordham=creatori | iohanniswycliffe0002wycl=crealori		3	plate
+236	R5	latinworks04wycl=ewangelista | fordham=ewangelista | iohanniswycliffe0002wycl=ewangelista		3	plate

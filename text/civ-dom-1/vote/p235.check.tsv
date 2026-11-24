@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=resurgant | fordham=resurgant		2	accept
+74	R3	latinworks04wycl=quanto | fordham=quanta | iohanniswycliffe0002wycl=quanto		3	plate
+95	R3	latinworks04wycl=eraciam | fordham=graciam | iohanniswycliffe0002wycl=graciam		3	plate
+96	R5	latinworks04wycl=iesu | fordham=iesu | iohanniswycliffe0002wycl=iesu		3	plate
+97	R2	latinworks04wycl=is | fordham=∅ | iohanniswycliffe0002wycl=is		3	accept
+119	R5	latinworks04wycl=christicole | fordham=christicole | iohanniswycliffe0002wycl=christicole		3	plate
+129	R5	latinworks04wycl=u | fordham=u | iohanniswycliffe0002wycl=u		3	plate
+196	R2	latinworks04wycl=plurimum | fordham=plurimum | iohanniswycliffe0002wycl=∅		3	accept
+198	R2	latinworks04wycl=ergo | fordham=ergo | iohanniswycliffe0002wycl=slerg		3	accept
+202	R2	latinworks04wycl=generacio | fordham=generacio | iohanniswycliffe0002wycl=g		3	accept
+207	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=∅		3	accept
+213	R2	latinworks04wycl=uerbum | fordham=uerbum | iohanniswycliffe0002wycl=∅		3	accept
+214	R2	latinworks04wycl=dei | fordham=dei | iohanniswycliffe0002wycl=∅		3	accept
+216	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=∅		3	accept
+232	R3	latinworks04wycl=freneracio | fordham=generacio | iohanniswycliffe0002wycl=i		3	plate
+233	R2	latinworks04wycl=prescitorum | fordham=prescitorum | iohanniswycliffe0002wycl=esci		3	accept
+236	R2	latinworks04wycl=dyabolum | fordham=dyabolum | iohanniswycliffe0002wycl=∅		3	accept
+239	R2	latinworks04wycl=mundiales | fordham=mundiales | iohanniswycliffe0002wycl=mun		3	accept
+251	R5	latinworks04wycl=uiciua | fordham=uiciua | iohanniswycliffe0002wycl=uiciua		3	plate

@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=sibi | fordham=sibi		2	accept
+18	R3	latinworks04wycl=potestate | fordham=potentate | iohanniswycliffe0002wycl=potestate		3	plate
+25	INS	habent	2	3	accept
+37	R5	latinworks04wycl=ontentatus | fordham=ontentatus | iohanniswycliffe0002wycl=ontentatus		3	plate
+64	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+65	R5	latinworks04wycl=x | fordham=x | iohanniswycliffe0002wycl=x		3	plate
+77	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+78	R5	latinworks04wycl=u | fordham=u | iohanniswycliffe0002wycl=u		3	plate
+80	R2	latinworks04wycl=nisi | fordham=nisi | iohanniswycliffe0002wycl=zuzsz		3	accept
+91	R3	latinworks04wycl=intrabilis | fordham=intrabitis | iohanniswycliffe0002wycl=zntrauiis		3	plate
+106	R2	latinworks04wycl=nichil | fordham=nichil | iohanniswycliffe0002wycl=c		3	accept
+107	R5	latinworks04wycl=habundat | fordham=habundat | iohanniswycliffe0002wycl=habundat		3	plate
+110	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=mon		3	accept
+155	R5	latinworks04wycl=pollitica | fordham=pollitica | iohanniswycliffe0002wycl=pollitica		3	plate

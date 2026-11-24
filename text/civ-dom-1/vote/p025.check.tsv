@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks04wycl=7drepugnat | iohanniswycliffe0002wycl=7drepugnat		2	plate
+3	R5	latinworks04wycl=usibilis | fordham=usibilis | iohanniswycliffe0002wycl=usibilis		3	plate
+34	R5	latinworks04wycl=principiant | fordham=principiant | iohanniswycliffe0002wycl=principiant		3	plate
+109	R5	latinworks04wycl=delitentis | fordham=delitentis | iohanniswycliffe0002wycl=delitentis		3	plate
+131	R5	latinworks04wycl=existenciam | fordham=existenciam | iohanniswycliffe0002wycl=existenciam		3	plate
+160	R5	latinworks04wycl=hiis | fordham=hiis | iohanniswycliffe0002wycl=hiis		3	plate
+162	R2	latinworks04wycl=hec | fordham=hec | iohanniswycliffe0002wycl=zzec		3	accept
+164	R2	latinworks04wycl=iniquilas | fordham=iniquitas | iohanniswycliffe0002wycl=zniguias		3	accept
+167	R4	latinworks04wycl=et | fordham=el | iohanniswycliffe0002wycl=el		3	plate
+169	R3	latinworks04wycl=inter | fordham=inter | iohanniswycliffe0002wycl=infer		3	plate
+171	R3	latinworks04wycl=iura | fordham=iura | iohanniswycliffe0002wycl=tura		3	plate
+176	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=mon		3	accept
+178	R2	latinworks04wycl=hinc | fordham=hinc | iohanniswycliffe0002wycl=arnc		3	accept
+188	R2	latinworks04wycl=minus | fordham=minus | iohanniswycliffe0002wycl=tuinus		3	accept
+205	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=el		3	accept
+207	R3	latinworks04wycl=est | fordham=est | iohanniswycliffe0002wycl=es		3	plate
+216	R5	latinworks04wycl=b | fordham=b | iohanniswycliffe0002wycl=b		3	plate
+217	R5	latinworks04wycl=usibile | fordham=usibile | iohanniswycliffe0002wycl=usibile		3	plate
+225	EDGE	latinworks04wycl=humano | iohanniswycliffe0002wycl=humano		2	accept

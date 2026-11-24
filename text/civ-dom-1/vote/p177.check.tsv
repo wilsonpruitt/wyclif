@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=sibi | fordham=sibi		2	accept
+11	HEAD	XXV.			plate
+18	R5	latinworks04wycl=beghardorum | fordham=beghardorum | iohanniswycliffe0002wycl=beghardorum		3	plate
+30	R2	latinworks04wycl=mairis | fordham=magis | iohanniswycliffe0002wycl=magis		3	accept
+51	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+54	R5	latinworks04wycl=ommittat | fordham=ommittat | iohanniswycliffe0002wycl=ommittat		3	plate
+87	R5	latinworks04wycl=graphum | fordham=graphum | iohanniswycliffe0002wycl=graphum		3	plate
+95	R5	latinworks04wycl=adop | fordham=adop | iohanniswycliffe0002wycl=adopciione		3	plate
+96	R2	latinworks04wycl=cione | fordham=cione | iohanniswycliffe0002wycl=∅		3	accept
+105	R4	latinworks04wycl=15bonum | fordham=bonum | iohanniswycliffe0002wycl=15bonum		3	plate
+129	R5	latinworks04wycl=con | fordham=con | iohanniswycliffe0002wycl=con		3	plate
+130	R5	latinworks04wycl=templatiua | fordham=templatiua | iohanniswycliffe0002wycl=templatiua		3	plate
+142	R5	latinworks04wycl=moise | fordham=moise | iohanniswycliffe0002wycl=moise		3	plate
+143	R5	latinworks04wycl=helia | fordham=helia | iohanniswycliffe0002wycl=helia		3	plate
+149	R5	latinworks04wycl=con | fordham=con | iohanniswycliffe0002wycl=con		3	plate
+150	R5	latinworks04wycl=templatiua | fordham=templatiua | iohanniswycliffe0002wycl=templatiua		3	plate
+162	R5	latinworks04wycl=anxiat | fordham=anxiat | iohanniswycliffe0002wycl=anxiat		3	plate
+192	R5	latinworks04wycl=con | fordham=con | iohanniswycliffe0002wycl=con25tinuacio		3	plate
+193	R6	latinworks04wycl=tinuacio | fordham=tinuacio | iohanniswycliffe0002wycl=∅		3	plate

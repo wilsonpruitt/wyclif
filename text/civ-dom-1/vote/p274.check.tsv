@@ -1,0 +1,62 @@
+pos	rule	forms	support	voters	resolution
+5	GAP	in mcdio regni sui: et si	2	3	plate
+10	GAP	est precipua causa	2	3	plate
+15	R2	latinworks04wycl=nitate | fordham=sensibilium | iohanniswycliffe0002wycl=sensibilium		3	accept
+16	INS	in communitate	2	3	accept
+20	GAP	vite necessaria cuicunque	2	3	plate
+24	THIN	latinworks04wycl=partic		1	plate
+25	THIN	latinworks04wycl=bet		1	plate
+30	HEAD	sentencia.			plate
+32	DEL	latinworks04wycl=of | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+33	DEL	latinworks04wycl=excommf | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+34	DEL	latinworks04wycl=m | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+39	R2	latinworks04wycl=cation | fordham=uidetur | iohanniswycliffe0002wycl=uidetur		3	accept
+40	R2	latinworks04wycl=said | fordham=enim | iohanniswycliffe0002wycl=enim		3	accept
+41	R2	latinworks04wycl=that | fordham=quod | iohanniswycliffe0002wycl=quod		3	accept
+42	R3	latinworks04wycl=lares | fordham=seculares | iohanniswycliffe0002wycl=secuares		3	plate
+46	THIN	latinworks04wycl=our		1	plate
+47	THIN	latinworks04wycl=doctrine		1	plate
+50	R2	latinworks04wycl=would | fordham=ecclesie | iohanniswycliffe0002wycl=ecclesie		3	accept
+51	R3	latinworks04wycl=debeant | fordham=machinantur | iohanniswycliffe0002wycl=machinantur		3	plate
+52	R2	latinworks04wycl=liable | fordham=ymmo | iohanniswycliffe0002wycl=ymmo		3	accept
+53	R2	latinworks04wycl=practising | fordham=quilibet | iohanniswycliffe0002wycl=quilibet		3	accept
+57	THIN	latinworks04wycl=communication		1	plate
+58	THIN	latinworks04wycl=quilibet		1	plate
+62	R3	latinworks04wycl=ensi | fordham=libertatum | iohanniswycliffe0002wycl=libertatum		3	plate
+63	R3	latinworks04wycl=pro | fordham=ecclesie | iohanniswycliffe0002wycl=ecclesie		3	plate
+64	R3	latinworks04wycl=we | fordham=usque | iohanniswycliffe0002wycl=usque		3	plate
+65	R3	latinworks04wycl=reply | fordham=ad | iohanniswycliffe0002wycl=ad		3	plate
+70	THIN	latinworks04wycl=i		1	plate
+71	THIN	latinworks04wycl=that		1	plate
+72	THIN	latinworks04wycl=no		1	plate
+73	THIN	latinworks04wycl=one		1	plate
+74	THIN	latinworks04wycl=excommunicari		1	plate
+75	THIN	latinworks04wycl=can		1	plate
+76	THIN	latinworks04wycl=be		1	plate
+77	THIN	latinworks04wycl=excom		1	plate
+82	THIN	latinworks04wycl=municated | fordham=excommunicari		2	plate
+83	THIN	latinworks04wycl=unless | fordham=nisi		2	plate
+84	THIN	latinworks04wycl=cetur | fordham=excommunicetur		2	plate
+88	EDGE	latinworks04wycl=a | fordham=a		2	accept
+89	THIN	latinworks04wycl=esffsr | fordham=se		2	plate
+90	EDGE	latinworks04wycl=nemo | fordham=nemo		2	accept
+91	EDGE	latinworks04wycl=potest | fordham=potest		2	accept
+92	EDGE	latinworks04wycl=ledi | fordham=ledi		2	accept
+93	EDGE	latinworks04wycl=uel		1	accept
+94	EDGE	latinworks04wycl=peyorari		1	accept
+95	EDGE	latinworks04wycl=nisi		1	accept
+96	THIN	latinworks04wycl=huownproper		1	plate
+97	EDGE	latinworks04wycl=et		1	accept
+98	EDGE	latinworks04wycl=declaratum		1	accept
+99	EDGE	latinworks04wycl=12		1	accept
+100	THIN	latinworks04wycl=cantutiricnsi		1	plate
+101	EDGE	latinworks04wycl=12		1	accept
+102	EDGE	latinworks04wycl=sancto		1	accept
+103	EDGE	latinworks04wycl=thoma		1	accept
+104	THIN	latinworks04wycl=cantuariensi		1	plate
+105	THIN	latinworks04wycl=1s		1	plate
+106	EDGE	latinworks04wycl=ion		1	accept
+107	EDGE	latinworks04wycl=est		1	accept
+108	EDGE	latinworks04wycl=possibile		1	accept
+109	THIN	latinworks04wycl=homincm		1	plate
+110	THIN	latinworks04wycl=excommunican		1	plate

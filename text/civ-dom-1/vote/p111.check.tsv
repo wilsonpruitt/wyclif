@@ -1,0 +1,24 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=ut | fordham=ut		2	accept
+11	R2	latinworks04wycl=etc | fordham=etc | iohanniswycliffe0002wycl=cc		3	accept
+31	R5	latinworks04wycl=infalibiliter | fordham=infalibiliter | iohanniswycliffe0002wycl=infalibiliter		3	plate
+85	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+96	R2	latinworks04wycl=uillam | fordham=uillam | iohanniswycliffe0002wycl=ozlam		3	accept
+102	R3	latinworks04wycl=emerant | fordham=emerant | iohanniswycliffe0002wycl=emeram		3	plate
+103	R3	latinworks04wycl=iuga | fordham=iuga | iohanniswycliffe0002wycl=zuga		3	plate
+110	R3	latinworks04wycl=duxerant | fordham=duxerant | iohanniswycliffe0002wycl=duxeram		3	plate
+165	R5	latinworks04wycl=inaccessibilem | fordham=inaccessibilem | iohanniswycliffe0002wycl=inaccessiblem		3	plate
+177	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=1n		3	accept
+179	R3	latinworks04wycl=clare | fordham=dare | iohanniswycliffe0002wycl=clare		3	plate
+200	R3	latinworks04wycl=clare | fordham=dare | iohanniswycliffe0002wycl=clare		3	plate
+224	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+225	R5	latinworks04wycl=uii | fordham=uii | iohanniswycliffe0002wycl=uii		3	plate
+227	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=iuon		3	accept
+230	THIN	latinworks04wycl=dicit | fordham=dicit		2	plate
+231	THIN	latinworks04wycl=sihi | fordham=sibi		2	plate
+233	THIN	latinworks04wycl=domine | fordham=domine		2	plate
+234	THIN	latinworks04wycl=intrabit | fordham=intrabit		2	plate
+235	THIN	latinworks04wycl=in | fordham=in		2	plate
+236	THIN	latinworks04wycl=resrnum | fordham=regnum		2	plate
+243	R3	latinworks04wycl=domine | fordham=domine | iohanniswycliffe0002wycl=dome		3	plate
+253	EDGE	latinworks04wycl=caritatis		1	accept

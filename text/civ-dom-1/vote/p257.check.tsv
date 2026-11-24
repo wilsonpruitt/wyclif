@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=sine | fordham=sine		2	accept
+12	R5	latinworks04wycl=rom | fordham=rom | iohanniswycliffe0002wycl=rom		3	plate
+28	R2	latinworks04wycl=xxxm | fordham=xxxiii | iohanniswycliffe0002wycl=xxxiii		3	accept
+33	R5	latinworks04wycl=edificiis | fordham=edificiis | iohanniswycliffe0002wycl=edificiis		3	plate
+45	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+53	R5	latinworks04wycl=hester | fordham=hester | iohanniswycliffe0002wycl=hester		3	plate
+57	R5	latinworks04wycl=asueri | fordham=asueri | iohanniswycliffe0002wycl=asueri		3	plate
+89	R5	latinworks04wycl=babilonicam | fordham=babilonicam | iohanniswycliffe0002wycl=babilonicam		3	plate
+90	R5	latinworks04wycl=emitagrum | fordham=emitagrum | iohanniswycliffe0002wycl=emitagrum		3	plate
+119	R5	latinworks04wycl=cubauit | fordham=cubauit | iohanniswycliffe0002wycl=cubauit		3	plate
+152	R5	latinworks04wycl=mathxxi | fordham=mathxxi | iohanniswycliffe0002wycl=mathxxi		3	plate
+157	R5	latinworks04wycl=operales | fordham=operales | iohanniswycliffe0002wycl=operales		3	plate
+163	R5	latinworks04wycl=iudaeorum | fordham=iudaeorum | iohanniswycliffe0002wycl=iudaeorum		3	plate
+192	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+201	R3	latinworks04wycl=queril | fordham=querit | iohanniswycliffe0002wycl=queri		3	plate
+203	HEAD	XXXVI.			plate
+217	R2	latinworks04wycl=continitgrants | fordham=contingit | iohanniswycliffe0002wycl=contingit		3	accept
+221	R5	latinworks04wycl=pingwiorem | fordham=pingwiorem | iohanniswycliffe0002wycl=pingwiorem		3	plate

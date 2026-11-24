@@ -1,0 +1,403 @@
+page	pos	rule	forms	leaf	box
+1	30	SUB	bt=I. | fordham=abdicacione temporalium cum pulsus suus tangitur ferunt molestius et ex inueterato habitu cum fremitu ac stridore dencium | vote=	40	162,1092,1211,1131
+5	153	AGREE	bt=iuste | fordham=iniuste | vote=iniuste	44	122,1555,1294,1595
+9	248	AGREE	bt=improperat. | fordham=inproperat | vote=inproperat	48	93,2109,1268,2153
+9	268	AGREE	bt=improperat | fordham=inproperat | vote=inproperat	48	95,2297,1270,2342
+9	304	AGREE	bt=improperat | fordham=inproperat | vote=inproperat	48	50,2550,1268,2594
+14	135	AGREE	bt=apud | fordham=aput | vote=aput	53	453,1366,1633,1409
+14	217	AGREE	bt=facilitatum | fordham=facilitatem | vote=facilitatem	53	456,1934,1648,1978
+21	38	AGREE	bt=contentatus | fordham=ontentatus | vote=ontentatus	60	109,674,1279,718
+31	235	AGREE	bt=secundum | fordham=secundam | vote=secundam	70	141,2282,1314,2328
+33	243	AGREE	bt=[?dolores] | fordham=do ores | vote=do ores	72	183,2338,1278,2385
+34	33	AGREE	bt=proximi, | fordham=proximo | vote=proximo	73	449,683,1639,728
+41	-1	OMIT	after=^ | fordham=quam de pecunia quam pagauit si uero domus illa a comite uel barone uel aliis fundata sit de tenementis sic alienatis habeat ille a quo uel a cuius antecessore tenementum sic alienatum collatum fuerit breue ad recuperandum illud in dominico et sequitur post forma breuis eodem modo de tenemento dato pro cantoria sustentanda uel luminari in aliqua ecclesia uel capella uel aliis elemosinis sustentandis si tenementum sic datum alienetur et si forte tenementum sic datum pro cantoria uel aliis elemosinis faciendis non fuerit alienatum si subtrahatur talis elemosina per biennium competit accio donatori uel eius heredi ad petendum tenementum sic datum in dominico sicut statutum est in statutis gloucistrie de tenementis sic dimissis unde in statutis gloucistrie capitulo iiio sic habetur si quis dimittit terram suam uel tenementum ad firmam uel ad inueniendum estouerium in uictu et uestitu ad estimacionem quarte partis ueri ualoris illius terre uel tenementi et iste qui terram tenet ipsam sic onerat uel sterilem dimittit ita quod districcio non possit inueniri per duos annos uel tres absque firme solucione uel quicquam faciendo quod in scriptis inter eos confectis continetur de illis prouisum est quod post duos annos transactos habeat sequestracionem ad petendum in dominicum tenementum per breue ad cancellariam regis et si iste conuersus quo terra petitur ante iudicium ueniat et reddat arreragium et dampna eciam inueniat securitatem sufficientem secundum consideracionem curie ad inueniendum post modum quod in scriptis predictis continetur recipiat terram illam et si moretur quousque iudicium sit redditum ipsam in perpetuum amittat ecce quod secundum iura anglie in casibus satis communibus et forte de multis bonis ecclesie appropriatis continentibus licet regibus et dominis temporalibus de regno anglie tam mobilia quam in mobilia legaliter auferre | vote=caritate deponuntur illos et eciam in istis donis dat homini uirtutes in uia et gloriam consumatam in patria et indubie solum ad fruicionem sic quod nemo potest abuti istis bonis nec perdere nisi uelit cum corpora lacerata a tortoribus seruata	80	82,393,1253,439
+42	159	AGREE	bt=tyranni | fordham=tyrranni | vote=tyrranni	81	352,1637,1592,1706
+49	70	SUB	bt=1 | fordham= i | vote=i	88	88,911,1255,955
+54	200	AGREE	bt=11, | fordham=ii | vote=ii	93	443,1865,1597,1909
+54	277	SUB	bt=doctrinam | fordham=doc | vote=doc27 diffamare addidi e coniectura	93	412,2433,1589,2478
+59	12	AGREE	bt=1 | fordham=i | vote=i	98	282,464,1304,506
+62	286	SUB	bt=baptismatis, | fordham=baptis | vote=xx e corr marg locow4 restitut m cod 6 u5upra rfi3di4a rom uii	101	516,2576,1530,2630
+63	109	AGREE	bt=apud | fordham=aput | vote=aput	102	162,1134,1337,1178
+66	24	AGREE	bt=1 | fordham=i | vote=i	105	120,509,1547,576
+66	131	BT-ONLY	bt=X. | fordham= | vote=	105	393,1341,1074,1397
+73	199	AGREE	bt=erant | fordham=errant | vote=errant	112	316,2083,1365,2127
+75	43	AGREE	bt=(1 | fordham=i | vote=i	114	189,707,1362,755
+76	295	SUB	bt=constituti | fordham=consti | vote=consti15 post in quantum inquit iegitur id quod utpote glossam pro iu quautum omittere non dubitaui 29 ciuiutas cod ciuitis	115	365,2555,1552,2599
+77	66	OMIT	after=hoc | fordham=quod | vote=quod	116	180,873,1356,918
+79	126	SUB	bt=tue | fordham=hie | vote=lue	118	168,1324,1348,1370
+80	57	AGREE	bt=sententiam | fordham=sentenciam | vote=sentenciam	119	119,1042,1547,1101
+81	281	SUB	bt=quantumcunque | fordham=quantum | vote=quantum10 laodicie cod loadicie ii quod coque 26 quod 2da manu	120	147,2307,1316,2349
+102	217	SUB	bt=paupertate | fordham=pau | vote=pau7 ostium cod hostium 25 exfensum cod susiiensnm	141	418,1962,1591,2016
+106	203	SUB	bt=huiusmodi | fordham=huius modi | vote=modi	145	381,1884,1569,1946
+114	28	SUB	bt=aut | fordham=autl | vote=es tcrrcna c tilohanues exceuenciam	153	350,870,732,968
+114	-1	OMIT	after=^ | fordham=concordat gramatica sepius in scriptura et sic intelligo quod nemo debet quitquam facere nisi in caritate capitulum undecimum quia maior pars doctorum excluditur per nostros clericos dicentes quod solus papa qui non potest deficere debet ipsos ultimate corrigere et sic antequam ipse nos correxit non debere laici correccioni subiacere ideo restat illud discutere declaratum est quidem superius et hic supponitur quod ipse potest cum petro in heresim cadere et per consequens a laicis corripi et deponi et multo euidencius a correpcione clericorum exterorum eciam de propria curia deficere et per consequens clerici possent cum papa auaro ad destruccionem particularis ecclesie uel regni quod incolunt sic facere cum pecunia partem suam quod minetur perturbacionem reipublice et eneruacionem religionis christiane unde igitur habet se dubitabiliter utrum domini temporales possunt legittime in aliquo casu papam corripere uel punire et uidetur ex dictis xxxuii capitulo plane sequi quod sic nam quacunque persona ecclesiastica habitualiter abutente diuiciis domini temporales possunt auferre ipsas legittime et cum dominus noster papa est una persona ecclesiastica uidetur quod domini temporales possunt in hoc ipsum inpetere consequens impossibile cum tunc ad destruccionem ecclesie membra insurgerent contra caput in illa materia protestor publice quod non intendo personam aliquam diffamare uel in dehonoracionem uel dedecus status papalis quitquam asserere ac aliquem clericum esse nunc pro illo peccato puniendum temere affirmare sed istas ueritates quas leges et cronice referunt recitare et ex illis condicionales uel de possibili ueritates sequentes ex legibus recitare nec uideo quomodo illud offenderet pias aures primo ergo suppono ex dictis xlii capitulo tercii libri papam esse quantumcunque peccabilem et tunc sequens | vote=of three sequens	153	164,411,650,477
+122	122	SUB	bt=defecimus, | fordham=deficimus | vote=uirlule difecimus	161	514,1422,1605,1466
+131	60	AGREE	bt=Dissipabilur | fordham=dissipabitur | vote=dissipabitur	170	306,807,1296,856
+132	273	SUB	bt=dominantis | fordham=do | vote=do35	171	479,2558,1698,2602
+133	229	AGREE	bt=presuposito | fordham=presupposito | vote=presupposito	172	107,2238,1287,2283
+135	96	AGREE	bt=1 | fordham=i | vote=i	174	140,998,1322,1044
+135	99	AGREE	bt=1 | fordham=i | vote=i	174	140,998,1322,1044
+143	94	SUB	bt=muti, | fordham=multi | vote=muli	182	292,1074,1309,1116
+148	160	AGREE	bt=1, | fordham=i | vote=i	187	432,1830,1609,1875
+154	289	SUB	bt=parcam | fordham=par | vote=par 29 psalm xxiu uulg xxiii r	193	435,2568,1624,2614
+161	203	SUB	bt=v. | fordham=iacob iu | vote=iu	200	183,1997,1357,2041
+171	231	AGREE	bt=Redemptor | fordham=redemtor | vote=redemtor	210	197,2082,1379,2127
+173	186	AGREE	bt=decem | fordham=decim | vote=decim	212	198,1722,1367,1768
+178	209	AGREE	bt=ommittit | fordham=omittit | vote=omittit	217	468,2051,1644,2096
+182	60	AGREE	bt=orditur. | fordham=ordiuntur | vote=ordiuntur	221	425,862,1606,906
+184	-1	OMIT	after=^ | fordham=perdant plus quidem ipsis raptoribus debemus metuere quam rebus irracionabilibus defendendo inhiare illa eciam namque non rapta morientes amittimus cum illis uero et nunc condicionis ordine etsi corrigi studeant post percepcionem muneris unum sumus quis autem nesciat quod minus ea quibus utimur et plus debemus amare quod sumus qua in re illud sollerter metuendum est ne per necessitatis metum cupiditas surrepat rerum et zelo succensa prohibicio impetus inmoderacione distensa usque ad odiose contempcionis turpitudinem erumpat dumque pro terrena re pax a corde cum proximo scinditur liquide apparet quia plus res ipsa quam proximus diligitur si enim caritatis uiscera circa raptorem proximum non habemus nosmet ipsos peius ipso raptore persequimur grauiusque nos quam alter poterat deuastamus quia dileccionis bonum sponte deserentes a nobismet ipsis intus est quod amittimus quia ista sola exteriora perdebamus ex istis conclusionibus demonstrabilibus huius sancti patet sentencia quam dixi hic in solucione primi argumenti et patet solucio fuci sophistici quo dicitur quod homo peccat nisi prosequatur ius suum quod est possibile si sciat seruare predictas tres circumstancias prosequendo sed tercio generatur difficultas per hoc quod stat duos actiuos pro utilitate ecclesie caritatiue contendere quis eorum preficiatur in custodem bonorum ecclesie specialiter cum dicat apostolus i tim iii i si quis episcopatum desiderat bonum opus desiderat cum ergo in scriptura sacra docetur explicite talis contencionis sedacio uidetur quod necesse est pro talibus leges nouas condere hic dico quod uerificacio maioris nunquam uel raro contingeret pocius enim contenderemus circa excusacionem a tali officio quam circa eius acquisicionem cum uere dicat gregorius iii moralium capitulo magna inquit est seruitus secularium negociorum quibus mens uehementer atteritur quamuis in eis sponte desudetur cuius seruitus condicione carere est in mundo | vote=et rcuera cum audisset hos sermones magis timuit	223	435,414,1625,468
+194	233	SUB	bt=regem | fordham=regent | vote=	233	451,1944,1633,2003
+197	298	SUB	bt=temporalium | fordham=tempo | vote=tempoz aualogas cod anologas 7 amiliarem cod familiam 22 xii cod	236	266,2482,1437,2527
+201	6	AGREE	bt=religiosus | fordham=religiosius | vote=religiosius	240	149,457,1321,503
+203	91	AGREE	bt=i | fordham=1 | vote=1	242	206,1114,1382,1159
+209	279	SUB	bt=gubernandi. | fordham=guber | vote=guber21 lingua cod ligna 25 iioc in margine additum 2da manu	248	308,2515,1481,2562
+210	241	AGREE	bt=i | fordham=1 | vote=1	249	432,2258,1608,2303
+210	289	SUB	bt=Roboam, | fordham=ro | vote=ro15 siue solicitus cod solicitus siue 33 micol cod nicol 30 psalm lxxuiii 71 uulg lxxuii 70	249	434,2510,1621,2551
+214	7	AGREE	bt=(1 | fordham=i | vote=i	253	415,379,1606,430
+222	80	AGREE	bt=i | fordham=1 | vote=1	261	419,997,1611,1046
+222	115	AGREE	bt=i, | fordham=1 | vote=1	261	417,1251,1177,1296
+228	65	AGREE	bt=i | fordham=1 | vote=1	267	406,955,1587,1002
+228	283	AGREE	bt=(i | fordham=1 | vote=1	267	405,2471,1583,2517
+228	291	AGREE	bt=i | fordham=1 | vote=1	267	406,2535,1554,2580
+230	153	AGREE	bt=i | fordham=1 | vote=1	269	401,1598,1582,1645
+230	202	SUB	bt=(i Petr. | fordham=1 petro ii 19 quia ut dicit paciendo ab iniustissimo propter christum est passio meritoria superans eorum maliciam tercia causa est ut seruitus sit frenum superbie atque inobediencie et occasio tollendi scandalum exactorum et hinc deus dedit filiis israel in furore regem ut tangitur ui et xxuii capitulis istam eciam causam tangit petrus 1 petro | vote=1 petro	269	406,2040,1584,2091
+231	52	AGREE	bt=facite | fordham=facile | vote=facile	270	276,838,1447,885
+234	33	BT-ONLY	bt=5 | fordham= | vote=	273	408,666,1599,718
+234	78	BT-ONLY	bt=10 | fordham= | vote=	273	411,980,1604,1031
+234	118	BT-ONLY	bt=15 | fordham= | vote=	273	414,1296,1604,1349
+234	165	BT-ONLY	bt=20 | fordham= | vote=	273	418,1613,1608,1664
+234	205	BT-ONLY	bt=25 | fordham= | vote=	273	468,1929,1608,1980
+234	249	AGREE	bt=primo- 30 genitura | fordham=primogenitura | vote=primogenitura	273	422,2245,1610,2296
+236	45	BT-ONLY	bt=5 | fordham= | vote=	275	433,665,1621,713
+236	80	BT-ONLY	bt=10 | fordham= | vote=	275	433,985,1624,1030
+236	121	BT-ONLY	bt=15 | fordham= | vote=	275	521,1296,1624,1345
+236	165	BT-ONLY	bt=20 | fordham= | vote=	275	438,1613,1625,1662
+236	203	BT-ONLY	bt=25 | fordham= | vote=	275	590,1930,1623,1980
+238	32	BT-ONLY	bt=5 | fordham= | vote=	277	648,688,1619,737
+238	72	BT-ONLY	bt=10 | fordham= | vote=	277	573,1009,1619,1053
+238	110	BT-ONLY	bt=15 | fordham= | vote=	277	428,1326,1655,1370
+238	154	BT-ONLY	bt=20 | fordham= | vote=	277	480,1642,1619,1681
+240	41	BT-ONLY	bt=5 | fordham= | vote=	279	398,686,1588,730
+240	84	BT-ONLY	bt=10 | fordham= | vote=	279	504,1005,1593,1045
+240	134	BT-ONLY	bt=15 | fordham= | vote=	279	404,1320,1595,1367
+240	174	BT-ONLY	bt=20 | fordham= | vote=	279	407,1636,1596,1682
+240	219	BT-ONLY	bt=25 | fordham= | vote=	279	411,1949,1597,1997
+244	48	SUB	bt=liber; | fordham=tiber | vote=i ber	283	555,751,1638,801
+245	293	SUB	bt=quotlibet | fordham=quot | vote=quot34 quotlibct cod quodlibet the register infra f 151 n are giuen unless indeed we are to take that in the prcccding paragraph as making up the number 31 u infra f 85 a 32 referring back to p	284	279,2517,1352,2563
+246	112	AGREE	bt=sicud | fordham=sicut | vote=sicut	285	456,1252,1632,1304
+247	35	AGREE	bt=homines | fordham=homini | vote=homini	286	202,712,1338,756
+250	218	AGREE	bt=[?beneficiati] | fordham=beneficiatos | vote=beneficiatos	289	465,2014,1638,2061
+252	42	AGREE	bt=inenarra- 5 bilis | fordham=inenarrabilis | vote=inenarrabilis	291	421,683,1607,728
+252	83	AGREE	bt=imita- 10 toriis, | fordham=imitatoriis | vote=imitatoriis	291	421,997,1595,1043
+252	133	BT-ONLY	bt=15 | fordham= | vote=	291	421,1315,1611,1359
+252	175	BT-ONLY	bt=20 | fordham= | vote=	291	420,1630,1610,1674
+252	218	AGREE	bt=in- 25 possibiles. | fordham=inpossibiles | vote=inpossibiles	291	420,1944,1609,1987
+254	39	BT-ONLY	bt=5 | fordham= | vote=	293	422,659,1612,703
+254	72	AGREE	bt=argu- 10 mentum | fordham=argumentum | vote=argumentum	293	472,976,1599,1024
+254	111	BT-ONLY	bt=15 | fordham= | vote=	293	425,1298,1614,1339
+254	154	BT-ONLY	bt=20 | fordham= | vote=	293	424,1611,1613,1656
+254	199	BT-ONLY	bt=25 | fordham= | vote=	293	424,1928,1612,1971
+254	239	BT-ONLY	bt=30 | fordham= | vote=	293	471,2241,1610,2286
+256	42	BT-ONLY	bt=5 | fordham= | vote=	295	564,656,1630,702
+256	79	BT-ONLY	bt=10 | fordham= | vote=	295	447,973,1636,1020
+256	120	BT-ONLY	bt=15 | fordham= | vote=	295	446,1286,1638,1342
+256	162	BT-ONLY	bt=20 | fordham= | vote=	295	454,1606,1643,1651
+256	197	AGREE	bt=testimo- 25 nium | fordham=testimonium | vote=testimonium	295	712,1921,1646,1970
+256	244	BT-ONLY	bt=30 | fordham= | vote=	295	463,2235,1686,2290
+258	40	AGREE	bt=sub- 5 stanciales | fordham=substanciales | vote=substanciales	297	452,660,1658,704
+258	82	BT-ONLY	bt=10 | fordham= | vote=	297	569,975,1648,1021
+258	170	BT-ONLY	bt=20 | fordham= | vote=	297	458,1609,1650,1653
+258	211	BT-ONLY	bt=25 | fordham= | vote=	297	461,1924,1651,1968
+258	259	BT-ONLY	bt=30 | fordham= | vote=	297	574,2240,1651,2285
+260	38	BT-ONLY	bt=5 | fordham= | vote=	299	549,646,1609,687
+260	119	BT-ONLY	bt=15 | fordham= | vote=	299	430,1280,1650,1327
+260	159	BT-ONLY	bt=20 | fordham= | vote=	299	559,1596,1618,1643
+260	197	BT-ONLY	bt=25 | fordham= | vote=	299	431,1912,1582,1959
+260	243	AGREE	bt=pro- 30 sint | fordham=prosint | vote=prosint	299	431,2227,1621,2278
+272	92	AGREE	bt=renuncciat | fordham=renunciat | vote=renunciat	311	421,1056,1595,1095
+273	170	AGREE	bt=i | fordham=1 | vote=1	312	217,1770,1392,1815
+273	241	AGREE	bt=camino | fordham=canino | vote=canino	312	219,2338,1390,2380
+274	6	AGREE	bt=medio | fordham=mcdio | vote=mcdio	313	445,399,1153,463
+276	159	AGREE	bt=maledicionem | fordham=malediccionem | vote=malediccionem	315	456,1689,1636,1733
+277	20	AGREE	bt=i | fordham=1 | vote=1	316	209,520,1396,561
+277	38	AGREE	bt=i | fordham=1 | vote=1	316	211,648,1396,692
+277	216	AGREE	bt=i | fordham=1 | vote=1	316	211,1971,1386,2016
+278	210	AGREE	bt=i | fordham=1 | vote=1	317	454,2118,1630,2164
+279	10	BT-ONLY	bt=ex | fordham= | vote=	318	150,371,1368,431
+279	46	AGREE	bt=i | fordham=1 | vote=1	318	235,684,1405,751
+280	16	SUB	bt=laxanda—mitigando, | fordham=laxandamitiganda | vote=laxanda mitiganda	319	437,542,1615,587
+280	180	AGREE	bt=i | fordham=1 | vote=1	319	435,1871,1612,1915
+280	197	AGREE	bt=scandalizet | fordham=scandaliset | vote=scandaliset	319	434,1932,1626,1978
+281	246	SUB	bt=hominum | fordham=homi | vote=homi1 debft cod debet 4 tcrram cod terra 29 ostium cod hostium	320	183,2311,1352,2357
+299	216	AGREE	bt=casu | fordham=casa | vote=casa	338	232,2346,1409,2389
+300	248	SUB	bt=observare | fordham= | vote=obser1 peccando cod peccatando cf supra p 105 not crit 31 5 passiua cod	339	441,2462,1613,2507
+303	94	SUB	bt=frater tuus, | fordham= | vote=fraier tuns	342	237,1213,1418,1265
+304	252	SUB	bt=Unde | fordham= | vote=is tinde	343	396,2390,1600,2432
+304	260	SUB	bt=Ambrosii, | fordham= | vote=am26 affeccione cod afeccione 27 obseniancie cod obseruancia	343	396,2390,1600,2432
+305	20	SUB	bt=patet | fordham= | vote=natet	344	208,547,1391,587
+305	48	SUB	bt=multiplices | fordham= | vote=multiiniweyi plices	344	210,736,1490,781
+305	117	SUB	bt=maledicionem anathematis | fordham= | vote=malediccionem analhenatis	344	314,1243,1386,1288
+305	120	SUB	bt=Unde | fordham= | vote=uide	344	213,1305,1387,1340
+305	144	SUB	bt=in te | fordham= | vote=ii le	344	280,1432,1387,1477
+307	72	SUB	bt=et | fordham= | vote=ei	346	327,1081,1489,1123
+308	80	SUB	bt=principaliter sibi | fordham= | vote=principaiiter sidi	347	454,993,1645,1038
+309	63	SUB	bt=et | fordham= | vote=ei	348	221,913,1391,960
+310	121	SUB	bt=nolo ego | fordham= | vote=no ee	349	470,1437,1640,1483
+310	141	SUB	bt=Et | fordham= | vote=ei	349	469,1562,1639,1610
+311	245	SUB	bt=sicut | fordham= | vote=sicui	350	385,2238,1656,2290
+311	247	SUB	bt=et | fordham= | vote=e	350	385,2238,1656,2290
+312	135	SUB	bt=et | fordham= | vote=etis	351	427,1305,1650,1350
+313	23	SUB	bt=vergere | fordham= | vote=uererere b	352	281,667,1451,706
+313	174	SUB	bt=ingrueret. | fordham= | vote=inrueret	352	274,1801,1405,1840
+314	25	SUB	bt=vel alteri | fordham= | vote=ue alte	353	451,691,1636,740
+315	17	SUB	bt=modo | fordham= | vote=nodo	354	362,598,1425,641
+315	20	SUB	bt=tam in | fordham= | vote=ian ii	354	362,598,1425,641
+315	111	SUB	bt=quod | fordham= | vote=cquod	354	306,1353,1455,1393
+315	215	SUB	bt=intendimus, | fordham= | vote=intendiancfifwetnpioy mus	354	263,2220,1678,2279
+316	15	SUB	bt=ultra | fordham= | vote=utra	355	425,571,1598,611
+316	21	SUB	bt=profectum ecclesie | fordham= | vote=profcctum ecclcsie	355	425,571,1598,611
+316	61	SUB	bt=speculum | fordham= | vote=specuum	355	424,1015,1597,1053
+316	63	SUB	bt=regulam | fordham= | vote=reo ulam	355	424,1015,1597,1053
+316	148	SUB	bt=ergo | fordham= | vote=er	355	423,1647,1597,1692
+317	53	SUB	bt=or‘gani | fordham= | vote=or1 gani	356	251,1021,1420,1066
+317	130	SUB	bt=Pharisejus | fordham= | vote=phariseus	356	251,1714,1422,1761
+318	65	SUB	bt=reluceat | fordham= | vote=relucet	357	425,970,1600,1007
+318	75	SUB	bt=[?que] | fordham= | vote=qu	357	426,1035,1616,1081
+319	151	SUB	bt=1 | fordham= | vote=i	358	270,1659,1452,1701
+320	44	SUB	bt=decimam | fordham= | vote=dein cimam	359	443,733,1632,782
+320	80	SUB	bt=gracie | fordham= | vote=eracie	359	443,1048,1618,1090
+320	200	SUB	bt=fungi; | fordham= | vote=funari	359	645,2060,1613,2099
+321	0	BT-ONLY	bt=da | fordham= | vote=	360	300,482,1407,529
+321	58	SUB	bt=divitium, | fordham= | vote=diuitum	360	236,924,1410,969
+321	140	SUB	bt=ceteris | fordham= | vote=celeris	360	372,1489,1410,1534
+322	0	SUB	bt=clerici | fordham= | vote=nt attithesarecerici	361	198,458,1000,514
+322	49	SUB	bt=ex Veteri Testamento; quia nedum | fordham= | vote=sks dum	361	209,824,1059,891
+322	57	SUB	bt=non debent, secundum doctrinam | fordham= | vote=nam	361	461,899,988,962
+322	63	BT-ONLY	bt=negociis inplicari, sed multi laici | fordham= | vote=	361	461,899,988,962
+322	72	BT-ONLY	bt=corda, ultra tribum Levitarum | fordham= | vote=	361	463,962,1038,1023
+322	94	BT-ONLY	bt=non debent de civili reditu | fordham= | vote=	361	221,1149,1092,1215
+322	103	BT-ONLY	bt=eorum tenentes decimant de frugibus, pascuis, | fordham= | vote=	361	469,1222,980,1274
+322	112	SUB	bt=domesticis, que vocantur | fordham= | vote=bus pascuis dominis	361	472,1290,1109,1380
+322	125	BT-ONLY	bt=lucrum tenencium decimatum, | fordham= | vote=	361	477,1407,1039,1461
+322	132	BT-ONLY	bt=redecimant semel decimata); | fordham= | vote=	361	479,1465,1097,1526
+322	140	BT-ONLY	bt=cum gleba et mansa dotarunt | fordham= | vote=	361	482,1534,1079,1589
+322	149	BT-ONLY	bt=reditus preter opus nature sunt | fordham= | vote=	361	483,1596,1027,1652
+322	157	BT-ONLY	bt=pensatis hiis omnibus, limitatum | fordham= | vote=	361	485,1657,1003,1713
+322	163	BT-ONLY	bt=prima | fordham= | vote=	361	487,1723,1126,1777
+322	166	SUB	bt=ex quibus et quantis elemosinis | fordham= | vote=prima sinis	361	607,1731,734,1784
+322	180	BT-ONLY	bt=de temporalibus ministrari. | fordham= | vote=	361	493,1847,1134,1906
+322	189	BT-ONLY	bt=parrochiani et omnes mercantes, | fordham= | vote=	361	495,1907,1054,1970
+322	196	SUB	bt=artifices, non habentes unde solverent | fordham= | vote=rent	361	498,2042,975,2095
+322	211	BT-ONLY	bt=vel bonorum licite excrescencium, | fordham= | vote=	361	501,2103,1001,2156
+322	220	BT-ONLY	bt=reministrant. Ille autem vocantur | fordham= | vote=	361	504,2162,1041,2226
+322	227	BT-ONLY	bt=personales. | fordham= | vote=	361	506,2226,975,2289
+322	232	SUB	bt=consuetudinis patrie quod in grata donacione continuata decimancium fundatur nobis ministerium | fordham= | vote=is donacle continuatadecimancium ceofun	361	263,2320,1181,2410
+322	245	BT-ONLY	bt=ius ad decimas vendicandum. Unde | fordham= | vote=	361	266,2418,976,2483
+323	92	BT-ONLY	bt=36 | fordham= | vote=	362	235,1197,1360,1242
+324	156	BT-ONLY	bt=10: | fordham= | vote=	363	476,1630,1588,1670
+325	158	SUB	bt=et latrones | fordham= | vote=ei lairones	364	231,1516,1401,1562
+327	99	SUB	bt=xiii. 46, | fordham= | vote=xiu 40	366	319,1123,1409,1163
+328	163	BT-ONLY	bt=que | fordham= | vote=	367	580,1549,1640,1594
+328	171	SUB	bt=pro qua militat, in vite | fordham= | vote=pr 3 ntilitat inuite	367	469,1675,1641,1720
+328	213	SUB	bt=expugnat | fordham= | vote=expug25 nat	367	468,1928,1688,1972
+330	55	SUB	bt=bos triturans. | fordham= | vote=hos trilurans	369	461,727,1403,775
+330	90	SUB	bt=illa | fordham= | vote=a	369	459,1043,1630,1091
+332	8	SUB	bt=fratres, | fordham= | vote=fratre si	371	434,485,1605,533
+332	283	SUB	bt=peribit qui interficitur. | fordham= | vote=per 1ut intcrficiiur	371	436,2449,1622,2495
+333	255	SUB	bt=amittatur, | fordham= | vote=amit3 octauo cod 13 10 tninatiua e corr 2dae manus in margine apposita	372	237,2350,1407,2396
+334	24	SUB	bt=tibi | fordham= | vote=libi	373	433,633,1607,678
+334	184	SUB	bt=10 | fordham= | vote=1 o	373	435,1840,1607,1883
+334	241	BT-ONLY	bt=mistico | fordham= | vote=	373	559,2218,1606,2258
+336	203	SUB	bt=sed | fordham= | vote=sei	375	452,2047,1623,2087
+338	7	SUB	bt=contendentes, sicut fecit | fordham= | vote=contenentes scut ec	377	445,417,1633,458
+340	46	BT-ONLY	bt=illis | fordham= | vote=	379	420,751,1598,796
+340	87	SUB	bt=laycis vel | fordham= | vote=aucis ue	379	421,1129,1597,1175
+342	28	SUB	bt=1 | fordham= | vote=i	381	357,619,1616,664
+342	33	SUB	bt=Qui manducat | fordham= | vote=qut manduca	381	444,683,1629,730
+342	84	SUB	bt=1 | fordham= | vote=i	381	442,1063,1618,1110
+345	147	SUB	bt=quod | fordham= | vote=qiiod	384	257,1498,1388,1541
+347	101	SUB	bt=10, | fordham= | vote=io	386	192,1089,1367,1132
+349	230	BT-ONLY	bt=430 | fordham= | vote=	388	136,1930,1281,1975
+350	1	SUB	bt=(Math. | fordham= | vote=lath	389	480,431,1682,480
+350	120	SUB	bt=superflue;’ | fordham= | vote=supernue	389	507,1197,1660,1238
+350	142	SUB	bt=concur‘rencia | fordham= | vote=concur15 rencia	389	485,1319,1708,1363
+351	250	SUB	bt=et | fordham= | vote=ei	390	194,2246,1365,2295
+351	278	SUB	bt=desiderabilem. | fordham= | vote=desidera14 xxxuii cod 36 33 nihilo cod nullo	390	195,2435,1366,2479
+352	89	SUB	bt=quia consequitur ad | fordham= | vote=ima consequtur acl	391	470,1112,1645,1163
+354	168	SUB	bt=malum. | fordham= | vote=matum	393	471,1623,1660,1668
+355	96	SUB	bt=1 | fordham= | vote=i	394	208,1225,1511,1273
+355	198	SUB	bt=Item: | fordham= | vote=liem	394	204,1921,1373,1966
+356	28	SUB	bt=parentis, | fordham= | vote=pab rentis	395	443,555,1652,603
+356	38	SUB	bt=monte Ebel | fordham= | vote=mone ebcl	395	445,686,1626,730
+356	41	SUB	bt=ut maledicant hiis | fordham= | vote=nt maledicatil hits	395	445,686,1626,730
+357	4	SUB	bt=(1 | fordham= | vote=i	396	428,384,1398,429
+358	9	SUB	bt=sacerdotes | fordham= | vote=sacerh5d dotes	397	447,407,1728,460
+358	200	SUB	bt=ad explanacionem | fordham= | vote=i exdlanacionem	397	495,2158,1641,2203
+360	37	SUB	bt=1 | fordham= | vote=i	399	479,694,1662,739
+361	16	SUB	bt=multi | fordham= | vote=mulli	400	203,458,1374,498
+361	57	SUB	bt=habet multa, | fordham= | vote=habel mulla	400	205,710,1375,754
+361	82	BT-ONLY	bt=eis | fordham= | vote=	400	210,835,1375,882
+361	162	SUB	bt=semet | fordham= | vote=semel	400	211,1526,1378,1570
+364	25	SUB	bt=Similiter | fordham= | vote=simiits liter	403	490,591,1658,633
+367	64	SUB	bt=similiter, et | fordham= | vote=similiier ei	406	161,891,1328,933
+368	98	BT-ONLY	bt=i. | fordham= | vote=	407	431,1207,1600,1258
+368	100	SUB	bt=ubi dicit quod | fordham= | vote=udi aicit quoa	407	431,1207,1600,1258
+368	168	SUB	bt=sit | fordham= | vote=sito	407	439,1640,1656,1702
+368	207	BT-ONLY	bt=cum | fordham= | vote=	407	446,1957,1627,2007
+369	293	SUB	bt=supradicta | fordham= | vote=supra6 cum addidi 33 supposicionc cod suspdne 4 inanicio cf phil ii 7	408	162,2504,1341,2552
+370	42	BT-ONLY	bt=quod | fordham= | vote=	409	508,793,1628,857
+370	64	BT-ONLY	bt=mortaliter | fordham= | vote=	409	463,987,1397,1036
+370	66	SUB	bt=et dampnari, | fordham= | vote=abuti sua in excommunicando	409	847,1040,1650,1089
+370	71	BT-ONLY	bt=abuti | fordham= | vote=	409	465,1055,1155,1108
+370	73	SUB	bt=sua in excommunicando | fordham= | vote=uel bonorum fortune	409	1244,1105,1636,1146
+370	126	BT-ONLY	bt=non agendo | fordham= | vote=	409	472,1422,1575,1485
+370	135	SUB	bt=meritorium, | fordham= | vote=meriagendo torium	409	635,1481,1647,1543
+370	194	BT-ONLY	bt=et | fordham= | vote=	409	536,1987,1673,2048
+370	250	SUB	bt=Absit | fordham= | vote=alsit	409	499,2433,1666,2491
+370	253	SUB	bt=te, | fordham= | vote=le	409	499,2433,1666,2491
+371	203	SUB	bt=notorie in | fordham= | vote=notone m	410	152,2013,1329,2054
+371	224	SUB	bt=inpeccabilitatem, | fordham= | vote=in h peccabilitatem	410	198,2134,1360,2180
+374	210	SUB	bt=fuisse de | fordham= | vote=fmsse e	413	500,2108,1668,2153
+375	69	SUB	bt=sit | fordham= | vote=sil	414	333,901,1393,942
+375	130	SUB	bt=sit, | fordham= | vote=sil	414	221,1218,1390,1262
+376	221	SUB	bt=vel | fordham= | vote=ue	415	553,1961,1636,2007
+376	282	BT-ONLY	bt=I | fordham= | vote=	415	463,2402,1616,2443
+378	24	BT-ONLY	bt=ab | fordham= | vote=	417	470,506,1638,546
+378	33	SUB	bt=nisi | fordham= | vote=si	417	471,634,1653,678
+378	43	SUB	bt=que | fordham= | vote=ciue	417	472,697,1641,742
+378	61	BT-ONLY	bt=defectivis, | fordham= | vote=	417	473,761,1643,805
+378	124	SUB	bt=nisi | fordham= | vote=n si	417	480,1329,1650,1369
+381	49	SUB	bt=contingens, | fordham= | vote=continens	420	224,834,1386,872
+382	0	BT-ONLY	bt=ecclesia | fordham= | vote=	421	587,406,1606,454
+382	129	SUB	bt=verbis mendacii, | fordham= | vote=uerbts mendacn	421	439,1364,1608,1414
+382	202	SUB	bt=maneries gentis | fordham= | vote=manenes genus	421	443,1933,1627,1979
+383	42	SUB	bt=Non | fordham= | vote=noti	422	229,665,1395,709
+383	255	SUB	bt=Est | fordham= | vote=h st	422	233,2245,1409,2285
+383	302	SUB	bt=naturaliter | fordham= | vote=natu21 sui ecclesie cod ecclesie sui 27 prescindi cod prescidi	422	236,2492,1399,2537
+384	180	SUB	bt=ad | fordham= | vote=ac	423	443,1748,1610,1790
+385	162	SUB	bt=atque | fordham= | vote=alque	424	209,1612,1187,1657
+386	161	SUB	bt=Anglie generaliter | fordham= | vote=a nglie generaliler	425	460,1632,1651,1676
+386	223	SUB	bt=obstante. | fordham= | vote=obstane	425	460,2071,1264,2115
+386	247	SUB	bt=Dominus omnifaciens, | fordham= | vote=dommus ommiaciens	425	462,2265,1650,2306
+387	0	SUB	bt=inducioni | fordham= | vote=induccioni	426	235,401,1402,444
+387	75	BT-ONLY	bt=de | fordham= | vote=	426	237,969,1456,1008
+388	174	SUB	bt=in | fordham= | vote=iti	427	560,1819,1611,1862
+389	64	SUB	bt=et | fordham= | vote=ei	428	362,889,1403,933
+389	175	SUB	bt=vel | fordham= | vote=ue	428	233,1704,1403,1748
+389	179	SUB	bt=et | fordham= | vote=e	428	233,1704,1403,1748
+389	242	SUB	bt=totis | fordham= | vote=tolis	428	190,2206,1647,2250
+390	15	SUB	bt=continentur | fordham= | vote=conlinentur	429	427,465,1596,516
+391	157	SUB	bt=Secundum | fordham= | vote=se p cundum	430	221,1577,1443,1621
+391	165	SUB	bt=derelinquentes | fordham= | vote=dere of linquentes	430	221,1640,1438,1684
+392	157	SUB	bt=quamcunque | fordham= | vote=quamthe cunque	431	449,1476,1620,1521
+392	213	SUB	bt=ut | fordham= | vote=ui	431	435,2045,1614,2091
+393	141	BT-ONLY	bt=a | fordham= | vote=	432	237,1474,1384,1519
+394	75	SUB	bt=hoc foret | fordham= | vote=noc oret	433	447,1053,1620,1098
+394	115	SUB	bt=servitus, | fordham= | vote=sen itus	433	596,1305,1634,1348
+396	25	SUB	bt=sufficit | fordham= | vote=suffecit	435	465,568,1633,612
+396	34	SUB	bt=alios ad | fordham= | vote=anos a	435	464,695,1644,740
+396	215	SUB	bt=Quo supposito, | fordham= | vote=for qu sunposito	435	407,2149,1626,2188
+398	129	SUB	bt=oportet | fordham= | vote=portet	437	445,1400,1619,1445
+400	0	SUB	bt=et epistola tercia, Veritas que in Scriptura non est, nusquam est. | fordham= | vote=e ercia uu u soif episola rf	439	384,416,1240,490
+400	23	BT-ONLY	bt=voco leges humanas simpliciter: | fordham= | vote=	439	390,522,1180,624
+400	49	SUB	bt=autem nunc solicitor que sunt illa, sed universaliter | fordham= | vote=sno dicta suut dla scd uuiuersahtcr	439	408,716,680,808
+400	59	BT-ONLY	bt=quecunque non facilitant ad observanciam caritatis. Quod autem aliqua sunt talia ex fide capio, cum Math. xv. 3 dicit Christus, Quare vos transgredimini mandatum Dei propter tradiciones vestras? Ex quo patet quod tradicio humana retardat ab observancia mandatorum; et cum mandata sint connexa, sequitur quod tradicio humana distrahit ab observancia caritatis. Et hoc idem testatur Psalmus cxviii. 85, Narraverunt michi iniqui fabulaciones, sed non ut lex tua. Ex quo patet quod inpossibile est iustificare simpliciter omnes vocatas leges humanas, cum ex Scriptura sacra necessario sit tales aliquas esse fabulaciones iniquas; ideo quicunque ceperit istud opus pre manibus, opus supra possibilitatem suam suscipit. Nam quamcunque personam citra Christum possibile est peccare (ex capitulo proximo); et omnis persona vel communitas que condendo leges iniquas peccare non poterit est inpeccabilis; ideo necesse est leges humanas posse a iusticia obliquare: sed secus est de lege Dei propter perfeccionem auctoris. In cuius signum, homines nunc condunt leges et nunc revocant, tamquam minus provide latas. Ille ergo qui vult omnem iniusticiam a legibus humanis excludere necesse habet quamlibet allegandam defendere et in Scriptura sacra fundare; quia certum est quod nullum collegium viatorum habet tantam auctoritatem vel confirmacionem ex divina assistencia, quod eo ipso quo quidquid decreverit ipsum est iustum simpliciter. Cum ergo non sit articulus fidei nec demonstrabile quod nulle leges huius collegii sint | fordham= | vote=	439	404,806,1110,870
+402	1	SUB	bt=secularitatis suffecerunt relinquere mundum cum suis legibus, suffecerunt continuasse hanc vitam, cum omnis via virtutum ex sua continuacione facilitatur, roboratur, et (ex testimonio Aristotelis) plus delectat; oportet multiplicare argumenta ad conclusionem istam, cum omnis lex bona est lex Christi (ex conclusione proxima); superfluit igitur sibi superaddere | fordham= | vote=addere	441	423,829,1524,881
+402	60	SUB	bt=legista, | fordham= | vote=ega	441	178,940,1010,1012
+403	69	BT-ONLY	bt=Si | fordham= | vote=	442	209,906,1399,951
+403	120	BT-ONLY	bt=6, | fordham= | vote=	442	258,1282,1399,1324
+404	0	SUB	bt=quaestum, vel voluntatem corporis, illicite discit legem; cum ergo | fordham= | vote=ue un a em qaes m ueritas si ero	443	608,444,912,496
+404	10	SUB	bt=veritas sit ibi, solum illi libro licet intendere. Quamvis autem | fordham= | vote=ui auem	443	402,586,748,632
+404	37	BT-ONLY	bt=per consequens docendo eum omnia; cum adhuc nondum scit quomodo oportet eum credere et intelligere, ideo necesse est legem ewangelicam in particulari studere, quomodo omnia per ipsum facta sunt et peccatum annichilans factum est sine ipso; et tercio de doctrina Spiritus suggerentis intelliget Christianus omnia, quando sciet quomodo omne quod factum est fuit vita in ipso: et sic non superfluit sed expedit iterum ac iterum in particulari addiscere prius cognitum in communi. Inter omnia siquidem sophismata theologie contraria, est illud nephandius quo dicitur Christianum non cognoscere hoc vel illud, nisi in particulari ipsum cognoverit; quia, ut false fingitur, ‘nulla est confusa noticia in communi:’ sic enim nonnulli dicunt verbo et opere quod ‘Deus non mandavit eis ‘proximum diligere vel peccata cavere, sed homini in com‘ muni;’ licet nulli ita mandaverit: contra Veritatis sentenciam, Marc. xiii. 37, Quod uni dico, omnibus dico, Vigilate; a quo didicit Ecclesiasticus xvii. 12, Unicuique mandavit Deus de proximo. Et conformiter erratur in hoc sophismate, ‘Teneor ‘diligere proximum, sed non hunc nec aliquem proximum ‘teneor diligere;’ et sic de similibus ficticiis sophisticis quas Aristoteles, primo Posteriorum, et veritas Scripture adimit. Ex istis quinto sequitur quod omnis veritas est catholica: nam omnem veritatem debet Christianus credere, discere, et studere; ad veritatem catholicam licet Christiano taliter se | fordham= | vote=	443	410,715,760,760
+405	47	SUB	bt=xi. 36), et sic | fordham= | vote=ti s r scripturis ide sicm	444	215,761,1144,848
+405	65	SUB	bt=inplicite in confuso; | fordham= | vote=conf uso	444	211,879,1184,954
+405	75	BT-ONLY	bt=sunt omnia | fordham= | vote=	444	211,879,1184,954
+405	85	BT-ONLY	bt=esse: idem enim est credere Deo et credere ipsum esse. Et de discere patet idem: Nam ex testimonio Veritatis (Ioh. xiv. 26) Spiritus sanctus suos discipulos docebit omnia; et cum nichil eos docebit nisi quod illi discent, sequitur quod illi discent omnia; et per idem sequitur quod omnes Christi discipuli debent sic facere. Tercia pars argumenti patet eo quod Christianus debet meditari quomodo altitudo diviciarum sapiencie Dei disponit omnia in mensura, pondere, et numero (Sap. xi. 21). Illa autem falsa, que philosophi errantes crediderant, non sunt catholica, quia non sunt. De peccato autem est difficultas logica, utrum ipsum sit catholicum; et videtur quod non, quia tunc omnis heresis et omne hereticum foret catholicum et de fide. Sed videtur quod sicut peccatum est veritas quoad esse secundum, et sic necessarium, felix, et bonum; non autem quoad esse primum, quia deficit sibi esse, et habet deesse, quod non est, quoad illud, veritas sive bonum: sic peccatum quoad esse secundum est catholicum sicut bonum est malum, secundum disparem racionem. Nam credere debemus remissionem omnium peccatorum, et per consequens peccata, cum secuntur formaliter ex fide; irracionabile quidem foret hominem debere credere antecedens et discredere consequens: sicut ergo idem est credere peccatum, et credere ipsum esse; sic debemus credere peccata, sicut debemus credere ipsa esse. Sic enim oportet credere quod Lucipher, Adam, Iudas, et | fordham= | vote=	444	210,943,1173,1018
+406	41	SUB	bt=cognosco. Et | fordham= | vote=coget	445	416,684,1607,751
+406	59	SUB	bt=ipsas credere; cum apostolus dicit, 1 Cor. xi. 19, Oportet hereses | fordham= | vote=psas oportd herese	445	530,877,1599,945
+406	232	BT-ONLY	bt=a | fordham= | vote=	445	454,2066,1611,2132
+408	129	SUB	bt=facit | fordham= | vote=facil	447	515,1351,1596,1397
+409	97	BT-ONLY	bt=Si | fordham= | vote=	448	211,1144,1391,1189
+410	109	SUB	bt=caritati tue, | fordham= | vote=carilati lue	449	433,1182,1609,1224
+411	194	SUB	bt=homini | fordham= | vote=nomini	450	229,1788,1416,1829
+412	27	BT-ONLY	bt=ecclesie. | fordham= | vote=	451	402,553,1581,604
+412	88	SUB	bt=traditum, auferre conatur, | fordham= | vote=iradilum auerre conalur	451	406,1058,1590,1110
+412	155	SUB	bt=Dei. | fordham= | vote=de l be	451	416,1631,1612,1667
+412	190	SUB	bt=Audivimus. | fordham= | vote=audh imus	451	423,1939,1611,1991
+414	27	SUB	bt=autem est ipse Salvator: | fordham= | vote=auem es lpse salualor	453	415,570,1595,614
+414	197	SUB	bt=noli altum | fordham= | vote=noi allum	453	409,1770,1589,1815
+414	201	SUB	bt=time. | fordham= | vote=lime	453	409,1770,1589,1815
+414	212	SUB	bt=tibi parcat. Vide ergo bonitatem | fordham= | vote=ibi parcal uideergo bonitalem	453	408,1834,1585,1879
+415	46	SUB	bt=locutus | fordham= | vote=loculus	454	270,679,1453,723
+415	60	SUB	bt=in | fordham= | vote=iti	454	267,741,1454,786
+415	69	SUB	bt=me; | fordham= | vote=ne	454	270,805,1452,849
+415	99	BT-ONLY	bt=Si | fordham= | vote=	454	271,1056,1464,1101
+416	116	SUB	bt=Petro | fordham= | vote=retro	455	449,1190,1626,1219
+416	166	SUB	bt=sed | fordham= | vote=sei	455	449,1561,1638,1601
+417	194	BT-ONLY	bt=si | fordham= | vote=	456	244,1762,1427,1806
+418	16	BT-ONLY	bt=quod | fordham= | vote=	457	475,433,1622,493
+418	43	BT-ONLY	bt=a | fordham= | vote=	457	575,623,1638,682
+418	211	BT-ONLY	bt=quilibet | fordham= | vote=	457	528,1885,1661,1948
+418	267	SUB	bt=ad | fordham= | vote=afi	457	592,2390,1655,2445
+418	289	SUB	bt=paris auctoritatis quantum | fordham= | vote=pans auctontatis quan6 si h cod quam a sit cod suni 26 iurisdiccwnis cod iurisdicionis	457	490,2526,1671,2584
+420	44	SUB	bt=ecclesia mili‘tante.’ | fordham= | vote=eccleaa mih tante	459	584,625,1626,698
+420	51	SUB	bt=xi. | fordham= | vote=xu	459	467,686,1616,766
+420	63	SUB	bt=ipse solus relictus | fordham= | vote=xpse folus refictus	459	446,755,1619,836
+421	11	SUB	bt=tue; | fordham= | vote=lue	460	257,474,1427,522
+421	85	SUB	bt=tu | fordham= | vote=iu	460	211,980,1424,1026
+423	139	SUB	bt=literali | fordham= | vote=literati	462	243,1321,1423,1368
+424	4	SUB	bt=1 | fordham= | vote=i	463	511,374,1727,437
+424	8	SUB	bt=ingressus | fordham= | vote=ingresl38b sus	463	511,374,1727,437
+424	17	SUB	bt=tue, | fordham= | vote=iue	463	434,497,1613,571
+424	48	BT-ONLY	bt=viveret | fordham= | vote=	463	439,633,1627,691
+424	57	BT-ONLY	bt=tacita | fordham= | vote=	463	592,690,1616,752
+424	76	BT-ONLY	bt=quindecim | fordham= | vote=	463	445,814,1623,887
+426	243	SUB	bt=in Veteri Testamento, | fordham= | vote=m ueten i estamento	465	460,2251,1644,2292
+428	54	SUB	bt=Iesu Christi: | fordham= | vote=lesu chrisli	467	601,799,1635,845
+428	120	SUB	bt=elegit | fordham= | vote=elegii	467	457,1308,1679,1352
+428	125	SUB	bt=audire gentes | fordham= | vote=audires gentcs	467	457,1308,1679,1352
+430	5	SUB	bt=multi | fordham= | vote=mulli	469	451,416,1636,465
+432	14	SUB	bt=1 | fordham= | vote=i	471	450,496,1624,558
+432	18	SUB	bt=10? | fordham= | vote=io	471	451,559,1627,620
+432	41	SUB	bt=1 | fordham= | vote=i	471	455,687,1643,745
+432	68	SUB	bt=legis | fordham= | vote=leg s	471	649,877,1633,935
+432	149	BT-ONLY	bt=omnis | fordham= | vote=	471	518,1511,1643,1567
+433	66	BT-ONLY	bt=et | fordham= | vote=	472	267,818,1361,882
+433	96	SUB	bt=21, | fordham= | vote=2i	472	258,1062,1413,1137
+433	100	BT-ONLY	bt=a | fordham= | vote=	472	258,1062,1413,1137
+433	108	BT-ONLY	bt=qua | fordham= | vote=	472	205,1189,1428,1279
+433	147	SUB	bt=ecclesiastica | fordham= | vote=ecclesi pastica	472	441,1510,1416,1573
+433	154	SUB	bt=haberet ministros quoad vitam | fordham= | vote=eret mimstros 1uoad m	472	277,1637,1424,1707
+436	160	BT-ONLY	bt=regnum, | fordham= | vote=	475	499,1674,1632,1729
+436	170	SUB	bt=principaliter | fordham= | vote=principa uter	475	554,1800,1632,1862
+436	187	BT-ONLY	bt=illo habito satis est, | fordham= | vote=	475	457,1862,1634,1927
+436	192	BT-ONLY	bt=alia | fordham= | vote=	475	456,1923,1650,1983
+436	205	BT-ONLY	bt=cum | fordham= | vote=	475	459,1990,1636,2045
+436	245	SUB	bt=duas paces, | fordham= | vote=d aces	475	467,2306,1643,2358
+437	39	BT-ONLY	bt=gubernandum. | fordham= | vote=	476	303,621,1481,667
+439	3	SUB	bt=1 | fordham= | vote=i	478	267,444,1447,489
+439	19	SUB	bt=1 | fordham= | vote=i	478	388,571,1443,616
+440	93	SUB	bt=est | fordham= | vote=esi	479	464,1081,1644,1126
+440	112	SUB	bt=scripta | fordham= | vote=scripia	479	584,1208,1640,1253
+440	210	BT-ONLY	bt=Si | fordham= | vote=	479	463,1961,1558,2007
+442	4	BT-ONLY	bt=moribus sequi Christum. | fordham= | vote=	481	441,483,1108,528
+442	11	BT-ONLY	bt=auctorisare hanc logicam | fordham= | vote=	481	441,546,1105,591
+442	19	BT-ONLY	bt=quarto de Doctrina | fordham= | vote=	481	439,609,1230,654
+442	27	BT-ONLY	bt=capitulo viii.); sed | fordham= | vote=	481	439,670,1232,717
+442	36	BT-ONLY	bt=ad mortem defendere; | fordham= | vote=	481	439,734,1177,780
+442	44	BT-ONLY	bt=caracteres honorare, quia | fordham= | vote=	481	440,798,1118,843
+442	53	BT-ONLY	bt=Qui elucidant me | fordham= | vote=	481	442,859,1295,907
+442	60	BT-ONLY	bt=nobis conferat liber vite. | fordham= | vote=	481	441,924,1102,969
+442	65	BT-ONLY	bt=FINIS TERCII LIBRI. | fordham= | vote=	481	441,989,566,1022
+442	72	BT-ONLY	bt=CIVILI DOMINIO | fordham= | vote=	481	551,1329,1082,1368
+442	76	BT-ONLY	bt=ORDINE | fordham= | vote=	481	753,1418,1113,1456
+442	80	BT-ONLY	bt=THEOLOGIA. | fordham= | vote=	481	660,1506,1095,1545
+443	6	SUB	bt=iniuste | fordham= | vote=inl iuste	482	302,954,1488,1000
+447	172	SUB	bt=processum | fordham= | vote=pro4 cessum	486	349,1811,1459,1856
+450	23	SUB	bt=1 | fordham= | vote=i	489	454,623,1634,681
+452	205	BT-ONLY	bt=i | fordham= | vote=	491	453,2317,1627,2363
+455	32	BT-ONLY	bt=regnorum. | fordham= | vote=	494	245,608,1419,653
+456	104	SUB	bt=declarat | fordham= | vote=declaratis	495	538,1447,1687,1499
+457	230	SUB	bt=sacramentum | fordham= | vote=sacra19 c x s cntencia addidi 32 acquircndi cod aquirtndi	496	437,2548,1423,2591
+458	13	SUB	bt=1 | fordham= | vote=i	497	452,495,1630,542
+458	15	SUB	bt=ix., | fordham= | vote=lix	497	423,559,1629,603

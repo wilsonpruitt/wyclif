@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=terre | fordham=terre		2	accept
+1	EDGE	latinworks04wycl=fructibus | fordham=fructibus		2	accept
+2	EDGE	latinworks04wycl=patenter | fordham=patenter		2	accept
+3	EDGE	latinworks04wycl=i | fordham=i		2	accept
+4	THIN	latinworks04wycl=nnuitur | fordham=nnuitur		2	plate
+11	R2	latinworks04wycl=omnibus | fordham=omnibus | iohanniswycliffe0002wycl=∅		3	accept
+24	R5	latinworks04wycl=armakanus | fordham=armakanus | iohanniswycliffe0002wycl=armakanus		3	plate
+25	R3	latinworks04wycl=libro | fordham=libro | iohanniswycliffe0002wycl=libo		3	plate
+41	R5	latinworks04wycl=hugo | fordham=hugo | iohanniswycliffe0002wycl=hugo		3	plate
+78	R2	latinworks04wycl=hoc | fordham=hoc | iohanniswycliffe0002wycl=aoc		3	accept
+87	R3	latinworks04wycl=subiectum | fordham=subiectum | iohanniswycliffe0002wycl=subtectum		3	plate
+110	R3	latinworks04wycl=iusti | fordham=iusti | iohanniswycliffe0002wycl=lusti		3	plate
+158	R5	latinworks04wycl=hii | fordham=hii | iohanniswycliffe0002wycl=hii		3	plate
+165	R2	latinworks04wycl=perpetuum | fordham=perpetuum | iohanniswycliffe0002wycl=perheisan		3	accept
+212	R5	latinworks04wycl=forisfacture | fordham=forisfacture | iohanniswycliffe0002wycl=forisfacture		3	plate
+221	R3	latinworks04wycl=1 | fordham=i | iohanniswycliffe0002wycl=1		3	plate
+229	R3	latinworks04wycl=subtrahunt | fordham=subtrahunt | iohanniswycliffe0002wycl=suba		3	plate
+230	R2	latinworks04wycl=a | fordham=a | iohanniswycliffe0002wycl=∅		3	accept
+238	R3	latinworks04wycl=ilhs | fordham=illis | iohanniswycliffe0002wycl=trahunt		3	plate

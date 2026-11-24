@@ -1,0 +1,36 @@
+pos	rule	forms	support	voters	resolution
+10	DEL	latinworks04wycl=33a | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+19	R6	latinworks04wycl=t | fordham=∅ | iohanniswycliffe0002wycl=t		3	plate
+39	GAP	intelligenda sunt dicta	2	3	plate
+41	R5	latinworks04wycl=x | fordham=x | iohanniswycliffe0002wycl=x		3	plate
+43	R3	latinworks04wycl=omnes | fordham=omnes | iohanniswycliffe0002wycl=ores		3	plate
+44	R2	latinworks04wycl=quolquot | fordham=quotquot | iohanniswycliffe0002wycl=quotquot		3	accept
+57	R3	latinworks04wycl=sunt | fordham=sunt | iohanniswycliffe0002wycl=sumi		3	plate
+65	R5	latinworks04wycl=publicesub | fordham=publicesub | iohanniswycliffe0002wycl=publicesub		3	plate
+78	R3	latinworks04wycl=aui | fordham=alii | iohanniswycliffe0002wycl=azz		3	plate
+81	R4	latinworks04wycl=el | fordham=et | iohanniswycliffe0002wycl=∅		3	plate
+84	R3	latinworks04wycl=alii | fordham=alii | iohanniswycliffe0002wycl=alit		3	plate
+88	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=e		3	plate
+90	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=1n		3	accept
+120	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=ft		3	plate
+159	THIN	latinworks04wycl=clamantamelici		1	plate
+160	THIN	latinworks04wycl=conquerunlur		1	plate
+161	THIN	latinworks04wycl=el		1	plate
+162	THIN	latinworks04wycl=dicunl		1	plate
+163	THIN	latinworks04wycl=infreno		1	plate
+164	THIN	latinworks04wycl=quid | fordham=quid		2	plate
+172	R3	latinworks04wycl=nolis | fordham=nobis | iohanniswycliffe0002wycl=uobis		3	plate
+177	R2	latinworks04wycl=cruciatis | fordham=crucialis | iohanniswycliffe0002wycl=eructafis		3	accept
+180	R3	latinworks04wycl=lot | fordham=tot | iohanniswycliffe0002wycl=io		3	plate
+185	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=im		3	accept
+199	THIN	latinworks04wycl=iniuste | fordham=iniuste		2	plate
+200	THIN	latinworks04wycl=atque | fordham=atque		2	plate
+202	R2	latinworks04wycl=inaniter | fordham=inaniter | iohanniswycliffe0002wycl=∅		3	accept
+213	THIN	latinworks04wycl=pau7		1	plate
+214	EDGE	latinworks04wycl=ostium		1	accept
+215	EDGE	latinworks04wycl=cod		1	accept
+216	EDGE	latinworks04wycl=hostium		1	accept
+217	EDGE	latinworks04wycl=25		1	accept
+218	THIN	latinworks04wycl=exfensum		1	plate
+219	EDGE	latinworks04wycl=cod		1	accept
+220	THIN	latinworks04wycl=susiiensnm		1	plate

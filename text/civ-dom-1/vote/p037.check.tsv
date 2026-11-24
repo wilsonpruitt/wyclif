@@ -1,0 +1,29 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks04wycl=scruus		1	plate
+1	THIN	latinworks04wycl=el		1	plate
+2	EDGE	latinworks04wycl=non | fordham=non		2	accept
+3	EDGE	latinworks04wycl=dominus | fordham=dominus		2	accept
+25	R5	latinworks04wycl=extrinsecorum | fordham=extrinsecorum | iohanniswycliffe0002wycl=extrinsecorum		3	plate
+49	R5	latinworks04wycl=dominatiui | fordham=dominatiui | iohanniswycliffe0002wycl=dominatiui		3	plate
+60	R3	latinworks04wycl=creata | fordham=create | iohanniswycliffe0002wycl=creata		3	plate
+61	INS	singula	2	3	accept
+107	R5	latinworks04wycl=forisfacit | fordham=forisfacit | iohanniswycliffe0002wycl=forisfacit		3	plate
+203	R5	latinworks04wycl=preexigita | fordham=preexigita | iohanniswycliffe0002wycl=preexigita		3	plate
+291	EDGE	latinworks04wycl=25 | iohanniswycliffe0002wycl=25		2	accept
+292	THIN	latinworks04wycl=forisfactnra | iohanniswycliffe0002wycl=forisfactura		2	plate
+293	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+294	THIN	latinworks04wycl=forisfacture | iohanniswycliffe0002wycl=forisfacture		2	plate
+295	EDGE	latinworks04wycl=4 | iohanniswycliffe0002wycl=4		2	accept
+296	THIN	latinworks04wycl=u | iohanniswycliffe0002wycl=u		2	plate
+297	EDGE	latinworks04wycl=supra | iohanniswycliffe0002wycl=supra		2	accept
+298	THIN	latinworks04wycl=ff | iohanniswycliffe0002wycl=ff		2	plate
+299	EDGE	latinworks04wycl=7 | iohanniswycliffe0002wycl=7		2	accept
+300	THIN	latinworks04wycl=n | iohanniswycliffe0002wycl=d9		2	plate
+301	THIN	latinworks04wycl=9 | iohanniswycliffe0002wycl=∅		2	plate
+302	THIN	latinworks04wycl=b | iohanniswycliffe0002wycl=b		2	plate
+303	EDGE	latinworks04wycl=17 | iohanniswycliffe0002wycl=17		2	accept
+304	THIN	latinworks04wycl=u | iohanniswycliffe0002wycl=u		2	plate
+305	EDGE	latinworks04wycl=supra | iohanniswycliffe0002wycl=supra		2	accept
+306	THIN	latinworks04wycl=f | iohanniswycliffe0002wycl=f		2	plate
+307	EDGE	latinworks04wycl=10		1	accept
+308	THIN	latinworks04wycl=b		1	plate

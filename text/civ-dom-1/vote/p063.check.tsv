@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=matis | fordham=matis		2	accept
+51	R4	latinworks04wycl=habiiudo | fordham=habitudo | iohanniswycliffe0002wycl=habiiudo		3	plate
+88	R3	latinworks04wycl=1 | fordham=i | iohanniswycliffe0002wycl=1		3	plate
+90	R5	latinworks04wycl=iii | fordham=iii | iohanniswycliffe0002wycl=iii		3	plate
+110	R5	latinworks04wycl=aput | fordham=aput | iohanniswycliffe0002wycl=aput		3	plate
+116	R5	latinworks04wycl=corintiis | fordham=corintiis | iohanniswycliffe0002wycl=corintiis		3	plate
+119	R2	latinworks04wycl=omnia | fordham=omnia | iohanniswycliffe0002wycl=ornza		3	accept
+126	R5	latinworks04wycl=apollo | fordham=apollo | iohanniswycliffe0002wycl=apollo		3	plate
+129	R3	latinworks04wycl=siue | fordham=siue | iohanniswycliffe0002wycl=stue		3	plate
+131	R3	latinworks04wycl=siue | fordham=siue | iohanniswycliffe0002wycl=sue		3	plate
+132	R3	latinworks04wycl=uita | fordham=uita | iohanniswycliffe0002wycl=uila		3	plate
+133	R3	latinworks04wycl=siue | fordham=siue | iohanniswycliffe0002wycl=sue		3	plate
+181	R2	latinworks04wycl=uel | fordham=uet | iohanniswycliffe0002wycl=uel		3	accept
+210	R2	latinworks04wycl=potest | fordham=potest | iohanniswycliffe0002wycl=∅		3	accept
+239	R5	latinworks04wycl=rom | fordham=rom | iohanniswycliffe0002wycl=rom		3	plate
+240	R5	latinworks04wycl=uiii | fordham=uiii | iohanniswycliffe0002wycl=uiii		3	plate
+242	R2	latinworks04wycl=si | fordham=si | iohanniswycliffe0002wycl=s7		3	accept
+245	R5	latinworks04wycl=iesu | fordham=iesu | iohanniswycliffe0002wycl=iesu		3	plate

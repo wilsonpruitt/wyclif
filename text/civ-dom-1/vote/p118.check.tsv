@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+52	R5	latinworks04wycl=lincoliensem | fordham=lincoliensem | iohanniswycliffe0002wycl=lincoliensem		3	plate
+70	R5	latinworks04wycl=gelidisuel | fordham=gelidisuel | iohanniswycliffe0002wycl=gelidisuel		3	plate
+73	R5	latinworks04wycl=dislocari | fordham=dislocari | iohanniswycliffe0002wycl=dislocari		3	plate
+78	R5	latinworks04wycl=erroicum | fordham=erroicum | iohanniswycliffe0002wycl=erroicum		3	plate
+82	R5	latinworks04wycl=solicitudinibus | fordham=solicitudinibus | iohanniswycliffe0002wycl=solicitudinibus		3	plate
+95	R5	latinworks04wycl=exigitum | fordham=exigitum | iohanniswycliffe0002wycl=exigitum		3	plate
+115	HEAD	XVII.			plate
+184	R5	latinworks04wycl=architectoriam | fordham=architectoriam | iohanniswycliffe0002wycl=architectoriam		3	plate
+217	R5	latinworks04wycl=uii | fordham=uii | iohanniswycliffe0002wycl=uii		3	plate
+224	EDGE	latinworks04wycl=12		1	accept
+225	EDGE	latinworks04wycl=cognoscere		1	accept
+226	EDGE	latinworks04wycl=cod		1	accept
+227	THIN	latinworks04wycl=cdgnoscere		1	plate
+228	EDGE	latinworks04wycl=30		1	accept
+229	THIN	latinworks04wycl=secnndo		1	plate
+230	EDGE	latinworks04wycl=addidi		1	accept

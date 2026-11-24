@@ -1,0 +1,26 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=et | fordham=et		2	accept
+37	R3	latinworks04wycl=est | fordham=est | iohanniswycliffe0002wycl=es		3	plate
+45	R5	latinworks04wycl=comendacione | fordham=comendacione | iohanniswycliffe0002wycl=comendacione		3	plate
+46	R5	latinworks04wycl=marie | fordham=marie | iohanniswycliffe0002wycl=marie		3	plate
+49	R3	latinworks04wycl=magna | fordham=magna | iohanniswycliffe0002wycl=agna		3	plate
+52	R3	latinworks04wycl=actiue | fordham=actiue | iohanniswycliffe0002wycl=actuue		3	plate
+93	R3	latinworks04wycl=pars | fordham=pars | iohanniswycliffe0002wycl=ars		3	plate
+95	R3	latinworks04wycl=est | fordham=est | iohanniswycliffe0002wycl=es		3	plate
+97	R3	latinworks04wycl=utilis | fordham=utilis | iohanniswycliffe0002wycl=ullis		3	plate
+98	R3	latinworks04wycl=aique | fordham=atque | iohanniswycliffe0002wycl=aique		3	plate
+106	R3	latinworks04wycl=quod | fordham=quod | iohanniswycliffe0002wycl=actiuam		3	plate
+108	R2	latinworks04wycl=actiuam | fordham=actiuam | iohanniswycliffe0002wycl=placione		3	accept
+109	R2	latinworks04wycl=uitam | fordham=uitam | iohanniswycliffe0002wycl=∅		3	accept
+110	R4	latinworks04wycl=intellknt | fordham=intelligit | iohanniswycliffe0002wycl=∅		3	plate
+111	R2	latinworks04wycl=affgregatum | fordham=aggregatum | iohanniswycliffe0002wycl=∅		3	accept
+112	R2	latinworks04wycl=ex | fordham=ex | iohanniswycliffe0002wycl=∅		3	accept
+113	R2	latinworks04wycl=contemisplacione | fordham=contemplacione | iohanniswycliffe0002wycl=∅		3	accept
+122	R5	latinworks04wycl=martirisacio | fordham=martirisacio | iohanniswycliffe0002wycl=martirisacio		3	plate
+134	R2	latinworks04wycl=hac | fordham=hac | iohanniswycliffe0002wycl=aac		3	accept
+137	R3	latinworks04wycl=habet | fordham=habet | iohanniswycliffe0002wycl=latet		3	plate
+223	R3	latinworks04wycl=illa | fordham=ilia | iohanniswycliffe0002wycl=illa		3	plate
+227	R3	latinworks04wycl=actiua | fordham=actiue | iohanniswycliffe0002wycl=actiua		3	plate
+228	R4	latinworks04wycl=cquam | fordham=quam | iohanniswycliffe0002wycl=cquam		3	plate
+254	R2	latinworks04wycl=relinquo | fordham=relinquo | iohanniswycliffe0002wycl=∅		3	accept
+268	EDGE	latinworks04wycl=sanctorum | iohanniswycliffe0002wycl=sanctorum		2	accept

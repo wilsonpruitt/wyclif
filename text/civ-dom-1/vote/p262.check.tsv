@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+8	R5	latinworks04wycl=abrahe | fordham=abrahe | iohanniswycliffe0002wycl=abrahe		3	plate
+11	R5	latinworks04wycl=uii | fordham=uii | iohanniswycliffe0002wycl=uii		3	plate
+40	R5	latinworks04wycl=conascitur | fordham=conascitur | iohanniswycliffe0002wycl=conascitur		3	plate
+44	R5	latinworks04wycl=adam | fordham=adam | iohanniswycliffe0002wycl=adam		3	plate
+63	R5	latinworks04wycl=adam | fordham=adam | iohanniswycliffe0002wycl=adam		3	plate
+71	R5	latinworks04wycl=commescionem | fordham=commescionem | iohanniswycliffe0002wycl=commescionem		3	plate
+72	R4	latinworks04wycl=sessionemuel | fordham=sessionemuel | iohanniswycliffe0002wycl=sessionem		3	plate
+72	GLUE2	sessionem,vel		3	keep vel
+78	R5	latinworks04wycl=commedit | fordham=commedit | iohanniswycliffe0002wycl=commedit		3	plate
+91	R3	latinworks04wycl=multa | fordham=multi | iohanniswycliffe0002wycl=multa		3	plate
+102	R3	latinworks04wycl=ipse | fordham=ipso | iohanniswycliffe0002wycl=ipse		3	plate
+122	R5	latinworks04wycl=adam | fordham=adam | iohanniswycliffe0002wycl=adam		3	plate
+141	R5	latinworks04wycl=deusactus | fordham=deusactus | iohanniswycliffe0002wycl=deusactus		3	plate
+200	R5	latinworks04wycl=iii | fordham=iii | iohanniswycliffe0002wycl=iii		3	plate
+202	R2	latinworks04wycl=maiorem | fordham=maiorem | iohanniswycliffe0002wycl=zazorem		3	accept
+204	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=mom		3	accept
+207	R3	latinworks04wycl=ui | fordham=ut | iohanniswycliffe0002wycl=ul		3	plate

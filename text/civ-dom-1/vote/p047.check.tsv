@@ -1,0 +1,27 @@
+pos	rule	forms	support	voters	resolution
+0	HEAD	VII.			plate
+57	R5	latinworks04wycl=solicitacionem | fordham=solicitacionem | iohanniswycliffe0002wycl=solicitacionem		3	plate
+58	R2	latinworks04wycl=querie | fordham=querite | iohanniswycliffe0002wycl=querzre		3	accept
+60	R2	latinworks04wycl=primo | fordham=primo | iohanniswycliffe0002wycl=irzmo		3	accept
+61	R2	latinworks04wycl=regmtm | fordham=regnum | iohanniswycliffe0002wycl=regnum		3	accept
+63	R3	latinworks04wycl=ei | fordham=et | iohanniswycliffe0002wycl=ef		3	plate
+66	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=e		3	plate
+108	R5	latinworks04wycl=hiis | fordham=hiis | iohanniswycliffe0002wycl=hiis		3	plate
+127	R2	latinworks04wycl=toius | fordham=totus | iohanniswycliffe0002wycl=ofus		3	accept
+133	R5	latinworks04wycl=obulo | fordham=obulo | iohanniswycliffe0002wycl=obulo		3	plate
+195	R5	latinworks04wycl=forisfecerit | fordham=forisfecerit | iohanniswycliffe0002wycl=forisfecerit		3	plate
+222	R5	latinworks04wycl=forisfaciens | fordham=forisfaciens | iohanniswycliffe0002wycl=forisfaciens		3	plate
+225	R5	latinworks04wycl=regnacionem | fordham=regnacionem | iohanniswycliffe0002wycl=regnacionem		3	plate
+240	EDGE	latinworks04wycl=19 | iohanniswycliffe0002wycl=19		2	accept
+241	EDGE	latinworks04wycl=sed | iohanniswycliffe0002wycl=sed		2	accept
+242	EDGE	latinworks04wycl=e | iohanniswycliffe0002wycl=e		2	accept
+243	EDGE	latinworks04wycl=correctione | iohanniswycliffe0002wycl=correctione		2	accept
+244	THIN	latinworks04wycl=2dae | iohanniswycliffe0002wycl=2dae		2	plate
+245	EDGE	latinworks04wycl=manus | iohanniswycliffe0002wycl=manus		2	accept
+246	EDGE	latinworks04wycl=in | iohanniswycliffe0002wycl=in		2	accept
+247	EDGE	latinworks04wycl=margine | iohanniswycliffe0002wycl=margine		2	accept
+248	EDGE	latinworks04wycl=appositum | iohanniswycliffe0002wycl=appositum		2	accept
+249	EDGE	latinworks04wycl=28 | iohanniswycliffe0002wycl=28		2	accept
+250	EDGE	latinworks04wycl=quilibet		1	accept
+251	EDGE	latinworks04wycl=cod		1	accept
+252	THIN	latinworks04wycl=qnelibet		1	plate

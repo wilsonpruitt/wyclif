@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks04wycl=cam | fordham=cam		2	plate
+34	R5	latinworks04wycl=britonibus | fordham=britonibus | iohanniswycliffe0002wycl=britonibus		3	plate
+70	R5	latinworks04wycl=christianissimi | fordham=christianissimi | iohanniswycliffe0002wycl=christianissimi		3	plate
+89	R5	latinworks04wycl=ydolatriorum | fordham=ydolatriorum | iohanniswycliffe0002wycl=ydolatriorum		3	plate
+111	THIN	latinworks04wycl=a | fordham=a		2	plate
+112	THIN	latinworks04wycl=lege | fordham=lege		2	plate
+113	THIN	latinworks04wycl=euuangelica | fordham=ewangelica		2	plate
+127	HEAD	XXII.			plate
+166	R3	latinworks04wycl=summo | fordham=summa | iohanniswycliffe0002wycl=summo		3	plate
+186	R3	latinworks04wycl=si | fordham=si | iohanniswycliffe0002wycl=simo		3	plate
+191	R3	latinworks04wycl=minimo | fordham=minima | iohanniswycliffe0002wycl=minimo		3	plate
+199	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+216	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+219	R3	latinworks04wycl=quanto | fordham=quanta | iohanniswycliffe0002wycl=quanto		3	plate
+227	R2	latinworks04wycl=magis | fordham=magis | iohanniswycliffe0002wycl=∅		3	accept
+234	R3	latinworks04wycl=naturaliter | fordham=naturaliter | iohanniswycliffe0002wycl=magis		3	plate
+236	R5	latinworks04wycl=succesione | fordham=succesione | iohanniswycliffe0002wycl=succesione		3	plate
+248	R3	latinworks04wycl=quanto | fordham=quanta | iohanniswycliffe0002wycl=quanto		3	plate

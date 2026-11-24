@@ -1,0 +1,27 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=est		1	accept
+1	EDGE	latinworks04wycl=in		1	accept
+2	THIN	latinworks04wycl=lerra		1	plate
+12	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=el		3	accept
+13	R4a	latinworks04wycl=lacob | fordham=iacob | iohanniswycliffe0002wycl=lacob		3	accept
+52	R5	latinworks04wycl=abraham | fordham=abraham | iohanniswycliffe0002wycl=araham		3	plate
+56	R2	latinworks04wycl=ciuilatem | fordham=ciuitatem | iohanniswycliffe0002wycl=cyottafem		3	accept
+59	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=el		3	accept
+69	R5	latinworks04wycl=gcn | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+71	R2	latinworks04wycl=iuxta | fordham=iuxta | iohanniswycliffe0002wycl=zuxa		3	accept
+79	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=mon		3	accept
+101	R3	latinworks04wycl=dicunt | fordham=dicunt | iohanniswycliffe0002wycl=dicum		3	plate
+124	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+128	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=zn		3	accept
+135	R2	latinworks04wycl=tuo | fordham=tuo | iohanniswycliffe0002wycl=1uo		3	accept
+140	R5	latinworks04wycl=pharaonem | fordham=pharaonem | iohanniswycliffe0002wycl=pharaonem		3	plate
+151	R2	latinworks04wycl=dies | fordham=dies | iohanniswycliffe0002wycl=idzes		3	accept
+153	R3	latinworks04wycl=uile | fordham=uite | iohanniswycliffe0002wycl=uile		3	plate
+173	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+204	R2	latinworks04wycl=parui | fordham=parui | iohanniswycliffe0002wycl=2az		3	accept
+205	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=e		3	plate
+217	INS	si	2	3	accept
+228	R2	latinworks04wycl=hic | fordham=hit | iohanniswycliffe0002wycl=hic		3	accept
+229	THIN	latinworks04wycl=nianeniem | fordham=manentem		2	plate
+230	THIN	latinworks04wycl=ciuitatem | fordham=ciuitatem		2	plate
+232	R2	latinworks04wycl=hominum | fordham=hominum | iohanniswycliffe0002wycl=∅		3	accept

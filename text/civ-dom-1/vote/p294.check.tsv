@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=cum | iohanniswycliffe0002wycl=cum		2	accept
+1	THIN	latinworks04wycl=laronibus | iohanniswycliffe0002wycl=laronibus		2	plate
+64	R3	latinworks04wycl=nec | fordham=nee | iohanniswycliffe0002wycl=nec		3	plate
+111	THIN	latinworks04wycl=quoadfugam | iohanniswycliffe0002wycl=quoadfugam		2	plate
+112	THIN	latinworks04wycl=uel | iohanniswycliffe0002wycl=uel		2	plate
+115	R5	latinworks04wycl=exortacionem | fordham=exortacionem | iohanniswycliffe0002wycl=exortacionem		3	plate
+120	R3	latinworks04wycl=potest | fordham=potent | iohanniswycliffe0002wycl=potest		3	plate
+216	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+248	R2	latinworks04wycl=iniqui | fordham=iniqui | iohanniswycliffe0002wycl=zzzgui		3	accept
+262	EDGE	latinworks04wycl=6		1	accept
+263	THIN	latinworks04wycl=desirucciotum		1	plate
+264	EDGE	latinworks04wycl=pro		1	accept
+265	THIN	latinworks04wycl=distruccioncni		1	plate
+266	THIN	latinworks04wycl=2da		1	plate
+267	EDGE	latinworks04wycl=manu		1	accept
+268	EDGE	latinworks04wycl=correctum		1	accept

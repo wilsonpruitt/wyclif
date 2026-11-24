@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+67	R3	latinworks04wycl=importuna | fordham=importune | iohanniswycliffe0002wycl=importuna		3	plate
+103	R5	latinworks04wycl=signauera | fordham=signauera | iohanniswycliffe0002wycl=signauera		3	plate
+114	R5	latinworks04wycl=paliancia | fordham=paliancia | iohanniswycliffe0002wycl=paliancia		3	plate
+130	R5	latinworks04wycl=uolicioni | fordham=uolicioni | iohanniswycliffe0002wycl=uolicioni		3	plate
+137	R3	latinworks04wycl=sunt | fordham=sum | iohanniswycliffe0002wycl=sunt		3	plate
+143	R2	latinworks04wycl=ad | fordham=ad | iohanniswycliffe0002wycl=∅		3	accept
+144	R2	latinworks04wycl=duas | fordham=duas | iohanniswycliffe0002wycl=∅		3	accept
+150	R3	latinworks04wycl=datet | fordham=patet | iohanniswycliffe0002wycl=patet		3	plate
+165	R3	latinworks04wycl=specialiter | fordham=specialiter | iohanniswycliffe0002wycl=aliter		3	plate
+171	R2	latinworks04wycl=humanasicut | fordham=humanarum | iohanniswycliffe0002wycl=humanarum		3	accept
+172	INS	sicut	2	3	accept
+182	R5	latinworks04wycl=abraham | fordham=abraham | iohanniswycliffe0002wycl=abraham		3	plate
+184	R2	latinworks04wycl=lecartam | fordham=legitur | iohanniswycliffe0002wycl=legitur		3	accept
+185	INS	cartam	2	3	accept
+193	R5	latinworks04wycl=ephron | fordham=ephron | iohanniswycliffe0002wycl=ephron		3	plate
+202	R5	latinworks04wycl=laban | fordham=laban | iohanniswycliffe0002wycl=laban		3	plate
+212	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+236	R2	latinworks04wycl=sed | fordham=sed | iohanniswycliffe0002wycl=∅		3	accept
+259	R2	latinworks04wycl=gt | fordham=et | iohanniswycliffe0002wycl=et		3	accept

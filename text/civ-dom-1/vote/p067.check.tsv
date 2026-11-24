@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks04wycl=22arecipit | iohanniswycliffe0002wycl=22arecipit		2	plate
+8	R3	latinworks04wycl=consilii | fordham=consilii | iohanniswycliffe0002wycl=const		3	plate
+26	INS	ex	2	3	accept
+33	R2	latinworks04wycl=apos | fordham=apostolum | iohanniswycliffe0002wycl=apostolum		3	accept
+34	DEL	latinworks04wycl=stolum | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+35	R5	latinworks04wycl=rom | fordham=rom | iohanniswycliffe0002wycl=rom		3	plate
+60	INS	si	2	3	accept
+63	R3	latinworks04wycl=e | fordham=ex | iohanniswycliffe0002wycl=ex		3	plate
+118	R5	latinworks04wycl=iesu | fordham=iesu | iohanniswycliffe0002wycl=iesu		3	plate
+206	R5	latinworks04wycl=ministraliter | fordham=ministraliter | iohanniswycliffe0002wycl=ministraliter		3	plate
+248	R3	latinworks04wycl=uide | fordham=uide | iohanniswycliffe0002wycl=ue		3	plate
+250	R3	latinworks04wycl=ne | fordham=ne | iohanniswycliffe0002wycl=we		3	plate
+256	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=el		3	accept
+258	R2	latinworks04wycl=tuonun | fordham=tuorum | iohanniswycliffe0002wycl=fuorum		3	accept

@@ -1,0 +1,22 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=cunque | fordham=cunque		2	accept
+22	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+23	THIN	latinworks04wycl=xul		1	plate
+24	THIN	latinworks04wycl=qum		1	plate
+25	THIN	latinworks04wycl=prodesl		1	plate
+26	THIN	latinworks04wycl=homini | fordham=homini		2	plate
+27	THIN	latinworks04wycl=uniuersum | fordham=uniuersum		2	plate
+146	R2	latinworks04wycl=ers | fordham=ergo | iohanniswycliffe0002wycl=ergo		3	accept
+184	R5	latinworks04wycl=miserimam | fordham=miserimam | iohanniswycliffe0002wycl=miserimam		3	plate
+190	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+202	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=pet		3	plate
+245	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=ft		3	plate
+272	R5	latinworks04wycl=iacobo | fordham=iacobo | iohanniswycliffe0002wycl=iacobo		3	plate
+275	EDGE	latinworks04wycl=29 | iohanniswycliffe0002wycl=29		2	accept
+276	EDGE	latinworks04wycl=stulte		1	accept
+277	EDGE	latinworks04wycl=cod		1	accept
+278	THIN	latinworks04wycl=stulce		1	plate
+279	EDGE	latinworks04wycl=31		1	accept
+280	THIN	latinworks04wycl=relhiquent		1	plate
+281	EDGE	latinworks04wycl=cod		1	accept
+282	THIN	latinworks04wycl=relinquct		1	plate

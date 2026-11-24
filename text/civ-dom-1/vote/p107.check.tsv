@@ -1,0 +1,34 @@
+pos	rule	forms	support	voters	resolution
+26	R2	latinworks04wycl=bona | fordham=bona | iohanniswycliffe0002wycl=ioma		3	accept
+27	R2	latinworks04wycl=igneitas | fordham=igneitas | iohanniswycliffe0002wycl=zgneras		3	accept
+34	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+46	R3	latinworks04wycl=mittere | fordham=mittere | iohanniswycliffe0002wycl=mere		3	plate
+47	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=tm		3	accept
+52	R3	latinworks04wycl=nisi | fordham=nisi | iohanniswycliffe0002wycl=misi		3	plate
+53	R3	latinworks04wycl=ui | fordham=ut | iohanniswycliffe0002wycl=uf		3	plate
+60	R5	latinworks04wycl=gall | fordham=gall | iohanniswycliffe0002wycl=gall		3	plate
+62	R2	latinworks04wycl=12 | fordham=12 | iohanniswycliffe0002wycl=r		3	accept
+68	R2	latinworks04wycl=nichil | fordham=nichil | iohanniswycliffe0002wycl=uzcaz		3	accept
+70	R2	latinworks04wycl=lesisti | fordham=lesisti | iohanniswycliffe0002wycl=iestst		3	accept
+83	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=zoz		3	accept
+84	R2	latinworks04wycl=agit | fordham=agit | iohanniswycliffe0002wycl=ag		3	accept
+86	R5	latinworks04wycl=sicutenim | fordham=sicutenim | iohanniswycliffe0002wycl=sicutenim		3	plate
+94	R2	latinworks04wycl=diligere | fordham=diligere | iohanniswycliffe0002wycl=ducc		3	accept
+104	R5	latinworks04wycl=uindicatiuo | fordham=uindicatiuo | iohanniswycliffe0002wycl=uindicatiuo		3	plate
+137	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+220	R2	latinworks04wycl=intcium | fordham=inicium | iohanniswycliffe0002wycl=zmretum		3	accept
+222	R4	latinworks04wycl=peccali | fordham=peccati | iohanniswycliffe0002wycl=peccali		3	plate
+226	R5	latinworks04wycl=x | fordham=x | iohanniswycliffe0002wycl=x		3	plate
+277	R5	latinworks04wycl=assint | fordham=assint | iohanniswycliffe0002wycl=assint		3	plate
+302	R2	latinworks04wycl=posteriori | fordham=posteriori | iohanniswycliffe0002wycl=∅		3	accept
+310	EDGE	latinworks04wycl=12		1	accept
+311	EDGE	latinworks04wycl=a		1	accept
+312	THIN	latinworks04wycl=uindicatiuo		1	plate
+313	THIN	latinworks04wycl=l		1	plate
+314	EDGE	latinworks04wycl=cod		1	accept
+315	EDGE	latinworks04wycl=ab		1	accept
+316	THIN	latinworks04wycl=iudicatiuo		1	plate
+317	EDGE	latinworks04wycl=35		1	accept
+318	THIN	latinworks04wycl=aposteriori		1	plate
+319	EDGE	latinworks04wycl=cod		1	accept
+320	THIN	latinworks04wycl=apcf		1	plate

@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+21	R2	latinworks04wycl=qui | fordham=qui | iohanniswycliffe0002wycl=qfii		3	accept
+27	R5	latinworks04wycl=textant | fordham=textant | iohanniswycliffe0002wycl=textant		3	plate
+44	R5	latinworks04wycl=ezechie | fordham=ezechie | iohanniswycliffe0002wycl=ezechie		3	plate
+45	R2	latinworks04wycl=precisa | fordham=precisa | iohanniswycliffe0002wycl=zreczsa		3	accept
+46	R3	latinworks04wycl=est | fordham=est | iohanniswycliffe0002wycl=es		3	plate
+49	R3	latinworks04wycl=texente | fordham=texente | iohanniswycliffe0002wycl=texene		3	plate
+52	R5	latinworks04wycl=ysa | fordham=ysa | iohanniswycliffe0002wycl=ysa		3	plate
+61	R5	latinworks04wycl=x | fordham=x | iohanniswycliffe0002wycl=x		3	plate
+65	R5	latinworks04wycl=uii | fordham=uii | iohanniswycliffe0002wycl=uii		3	plate
+74	R3	latinworks04wycl=tela | fordham=tela | iohanniswycliffe0002wycl=fela		3	plate
+84	R5	latinworks04wycl=radicalis | fordham=radicalis | iohanniswycliffe0002wycl=radicalis		3	plate
+104	R5	latinworks04wycl=petr | fordham=petr | iohanniswycliffe0002wycl=petr		3	plate
+118	R5	latinworks04wycl=radicalis | fordham=radicalis | iohanniswycliffe0002wycl=radicalis		3	plate
+125	EDGE	latinworks04wycl=longitudo | iohanniswycliffe0002wycl=longitudo		2	accept

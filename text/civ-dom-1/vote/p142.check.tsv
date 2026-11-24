@@ -1,0 +1,32 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=dis		1	accept
+1	EDGE	latinworks04wycl=quinto		1	accept
+2	EDGE	latinworks04wycl=dita		1	accept
+16	R5	latinworks04wycl=balliui | fordham=balliui | iohanniswycliffe0002wycl=balliui		3	plate
+18	THIN	latinworks04wycl=thezaurariiya7		1	plate
+19	THIN	latinworks04wycl=iribuere		1	plate
+25	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+30	R3	latinworks04wycl=faciie | fordham=facite | iohanniswycliffe0002wycl=face		3	plate
+35	R2	latinworks04wycl=iniquitatis | fordham=iniquitatis | iohanniswycliffe0002wycl=zniquilatts		3	accept
+82	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=zz		3	accept
+122	R2	latinworks04wycl=utis | fordham=ut | iohanniswycliffe0002wycl=ut		3	accept
+137	DEL	latinworks04wycl=in | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+146	R4	latinworks04wycl=tkczaurizare | fordham=thezaurizare | iohanniswycliffe0002wycl=lhezaurizare		3	plate
+147	R3	latinworks04wycl=sibi | fordham=sibi | iohanniswycliffe0002wycl=sit		3	plate
+149	R2	latinworks04wycl=nusfundamentum | fordham=filiis | iohanniswycliffe0002wycl=filiis		3	accept
+150	INS	fundamentum	2	3	accept
+151	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=n		3	accept
+156	R2	latinworks04wycl=ut | fordham=ut | iohanniswycliffe0002wycl=z		3	accept
+159	R3	latinworks04wycl=uilam | fordham=uitam | iohanniswycliffe0002wycl=wilam		3	plate
+162	R5	latinworks04wycl=thezaurizat | fordham=thezaurizat | iohanniswycliffe0002wycl=thezaurizat		3	plate
+182	R5	latinworks04wycl=gazophilacium | fordham=gazophilacium | iohanniswycliffe0002wycl=gazophilacium		3	plate
+184	R5	latinworks04wycl=inspoliabiliter | fordham=inspoliabiliter | iohanniswycliffe0002wycl=inspoliabiliter		3	plate
+215	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+219	R5	latinworks04wycl=thezaurizate | fordham=thezaurizate | iohanniswycliffe0002wycl=zzezaurizate		3	plate
+221	R5	latinworks04wycl=thezaurum | fordham=thezaurum | iohanniswycliffe0002wycl=ihezaurum		3	plate
+228	R3	latinworks04wycl=tynea | fordham=tynea | iohanniswycliffe0002wycl=lynea		3	plate
+233	R2	latinworks04wycl=aut | fordham=aut | iohanniswycliffe0002wycl=aul		3	accept
+238	R5	latinworks04wycl=ewangelicus | fordham=ewangelicus | iohanniswycliffe0002wycl=ewangelicus		3	plate
+252	R3	latinworks04wycl=illis | fordham=illis | iohanniswycliffe0002wycl=ilis		3	plate
+261	R5	latinworks04wycl=preceptoria | fordham=preceptoria | iohanniswycliffe0002wycl=preceptoria		3	plate
+264	R3	latinworks04wycl=directiua | fordham=directiue | iohanniswycliffe0002wycl=directiua		3	plate

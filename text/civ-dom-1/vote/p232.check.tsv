@@ -1,0 +1,21 @@
+pos	rule	forms	support	voters	resolution
+0	HEAD	XXXIII.			plate
+31	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+36	R2	latinworks04wycl=qui | fordham=qui | iohanniswycliffe0002wycl=quz		3	accept
+39	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=el		3	accept
+55	R5	latinworks04wycl=rom | fordham=rom | iohanniswycliffe0002wycl=rom		3	plate
+58	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=uoz		3	accept
+70	R5	latinworks04wycl=methaphysica | fordham=methaphysica | iohanniswycliffe0002wycl=methaphysica		3	plate
+96	R2	latinworks04wycl=1 | fordham=1 | iohanniswycliffe0002wycl=r		3	accept
+98	R5	latinworks04wycl=uii | fordham=uii | iohanniswycliffe0002wycl=uii		3	plate
+116	R3	latinworks04wycl=nostro | fordham=nostro | iohanniswycliffe0002wycl=mostro		3	plate
+135	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+136	R3	latinworks04wycl=xiii | fordham=xiii | iohanniswycliffe0002wycl=xii		3	plate
+138	R2	latinworks04wycl=nonne | fordham=nonne | iohanniswycliffe0002wycl=iuomme		3	accept
+139	R3	latinworks04wycl=est | fordham=est | iohanniswycliffe0002wycl=es		3	plate
+154	R5	latinworks04wycl=peluim | fordham=peluim | iohanniswycliffe0002wycl=peluim		3	plate
+187	R3	latinworks04wycl=secundo | fordham=secunda | iohanniswycliffe0002wycl=secundo		3	plate
+205	R5	latinworks04wycl=contemtibiles | fordham=contemtibiles | iohanniswycliffe0002wycl=contemtibilles		3	plate
+226	R2	latinworks04wycl=rusticum | fordham=rusticum | iohanniswycliffe0002wycl=auscum		3	accept
+227	R5	latinworks04wycl=pelrum | fordham=petrum | iohanniswycliffe0002wycl=petrum		3	plate
+231	THIN	latinworks04wycl=iohamiem		1	plate

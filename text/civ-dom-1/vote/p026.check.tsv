@@ -1,0 +1,28 @@
+pos	rule	forms	support	voters	resolution
+15	R5	latinworks04wycl=b | fordham=b | iohanniswycliffe0002wycl=b		3	plate
+16	R5	latinworks04wycl=usibile | fordham=usibile | iohanniswycliffe0002wycl=usibile		3	plate
+18	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+23	R5	latinworks04wycl=usibile | fordham=usibile | iohanniswycliffe0002wycl=usibile		3	plate
+76	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+94	DEL	latinworks04wycl=1 | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+111	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+124	THIN	latinworks04wycl=non | fordham=non		2	plate
+125	THIN	latinworks04wycl=fuit | fordham=fuit		2	plate
+126	THIN	latinworks04wycl=con | fordham=con		2	plate
+127	THIN	latinworks04wycl=ueniens | fordham=ueniens		2	plate
+130	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=ft		3	plate
+137	R5	latinworks04wycl=dan | fordham=dan | iohanniswycliffe0002wycl=dan		3	plate
+180	R3	latinworks04wycl=quia | fordham=qua | iohanniswycliffe0002wycl=quia		3	plate
+266	THIN	latinworks04wycl=1 | iohanniswycliffe0002wycl=r		2	plate
+267	THIN	latinworks04wycl=sequitur | iohanniswycliffe0002wycl=seguztur		2	plate
+268	EDGE	latinworks04wycl=conieci | iohanniswycliffe0002wycl=conieci		2	accept
+269	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+270	THIN	latinworks04wycl=seguenter | iohanniswycliffe0002wycl=seguenter		2	plate
+271	EDGE	latinworks04wycl=3 | iohanniswycliffe0002wycl=3		2	accept
+272	EDGE	latinworks04wycl=si | iohanniswycliffe0002wycl=si		2	accept
+273	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+274	THIN	latinworks04wycl=sicut | iohanniswycliffe0002wycl=scu		2	plate
+275	EDGE	latinworks04wycl=12 | iohanniswycliffe0002wycl=12		2	accept
+276	EDGE	latinworks04wycl=asserere | iohanniswycliffe0002wycl=asserere		2	accept
+277	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+278	EDGE	latinworks04wycl=assere		1	accept

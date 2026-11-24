@@ -1,0 +1,32 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks04wycl=1a		1	plate
+1	EDGE	latinworks04wycl=primus | iohanniswycliffe0002wycl=primus		2	accept
+2	EDGE	latinworks04wycl=liber | iohanniswycliffe0002wycl=liber		2	accept
+3	EDGE	latinworks04wycl=de | iohanniswycliffe0002wycl=de		2	accept
+4	EDGE	latinworks04wycl=ciuili | iohanniswycliffe0002wycl=ciuili		2	accept
+5	EDGE	latinworks04wycl=dominio | iohanniswycliffe0002wycl=dominio		2	accept
+6	EDGE	latinworks04wycl=de | iohanniswycliffe0002wycl=de		2	accept
+7	EDGE	latinworks04wycl=summa | iohanniswycliffe0002wycl=summa		2	accept
+8	EDGE	latinworks04wycl=sua | iohanniswycliffe0002wycl=sua		2	accept
+9	EDGE	latinworks04wycl=in | iohanniswycliffe0002wycl=in		2	accept
+10	EDGE	latinworks04wycl=theologia | iohanniswycliffe0002wycl=theologia		2	accept
+11	EDGE	latinworks04wycl=tercius | iohanniswycliffe0002wycl=tercius		2	accept
+12	EDGE	latinworks04wycl=in | iohanniswycliffe0002wycl=in		2	accept
+13	EDGE	latinworks04wycl=ordine | iohanniswycliffe0002wycl=ordine		2	accept
+14	HEAD	INCIPIT HIC.			plate
+16	EDGE	latinworks04wycl=ius | iohanniswycliffe0002wycl=ius		2	accept
+17	EDGE	latinworks04wycl=diuinum | iohanniswycliffe0002wycl=diuinum		2	accept
+18	EDGE	latinworks04wycl=presupponitur | iohanniswycliffe0002wycl=presupponitur		2	accept
+19	EDGE	latinworks04wycl=iuri | iohanniswycliffe0002wycl=iuri		2	accept
+20	EDGE	latinworks04wycl=ciuili | iohanniswycliffe0002wycl=ciuili		2	accept
+21	EDGE	latinworks04wycl=dominium | iohanniswycliffe0002wycl=dominium		2	accept
+22	EDGE	latinworks04wycl=naturale | iohanniswycliffe0002wycl=naturale		2	accept
+23	EDGE	latinworks04wycl=presupponitur | iohanniswycliffe0002wycl=presupponitur		2	accept
+24	EDGE	latinworks04wycl=dominio | iohanniswycliffe0002wycl=dominio		2	accept
+25	EDGE	latinworks04wycl=ciuili | iohanniswycliffe0002wycl=ciuili		2	accept
+26	EDGE	latinworks04wycl=de | iohanniswycliffe0002wycl=de		2	accept
+27	EDGE	latinworks04wycl=ciuili | iohanniswycliffe0002wycl=ciuili		2	accept
+28	EDGE	latinworks04wycl=dominio | iohanniswycliffe0002wycl=dominio		2	accept
+29	EDGE	latinworks04wycl=liber | iohanniswycliffe0002wycl=liber		2	accept
+30	EDGE	latinworks04wycl=primus | iohanniswycliffe0002wycl=primus		2	accept
+45	R5	latinworks04wycl=presupponat | fordham=presupponat | iohanniswycliffe0002wycl=presupponat		3	plate

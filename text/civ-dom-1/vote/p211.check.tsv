@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+15	R3	latinworks04wycl=paler | fordham=pater | iohanniswycliffe0002wycl=aer		3	plate
+30	R5	latinworks04wycl=suecione | fordham=suecione | iohanniswycliffe0002wycl=suecione		3	plate
+68	R5	latinworks04wycl=consanguineitatis | fordham=consanguineitatis | iohanniswycliffe0002wycl=consanguineitatis		3	plate
+109	R6	latinworks04wycl=facilime | fordham=facilime | iohanniswycliffe0002wycl=∅		3	plate
+110	R2	latinworks04wycl=populus | fordham=populus | iohanniswycliffe0002wycl=∅		3	accept
+113	R5	latinworks04wycl=odiet | fordham=odiet | iohanniswycliffe0002wycl=odiet		3	plate
+127	R2	latinworks04wycl=propter | fordham=propter | iohanniswycliffe0002wycl=∅		3	accept
+141	R4	latinworks04wycl=cde | fordham=de | iohanniswycliffe0002wycl=cde		3	plate
+146	R2	latinworks04wycl=electores | fordham=electores | iohanniswycliffe0002wycl=∅		3	accept
+184	R2	latinworks04wycl=securius | fordham=securius | iohanniswycliffe0002wycl=∅		3	accept
+185	R2	latinworks04wycl=quam | fordham=quam | iohanniswycliffe0002wycl=∅		3	accept
+192	R2	latinworks04wycl=dissensiones | fordham=dissensiones | iohanniswycliffe0002wycl=disagsecurius		3	accept
+200	DEL	latinworks04wycl=ic | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+217	R2	latinworks04wycl=post | fordham=post | iohanniswycliffe0002wycl=∅		3	accept
+225	R3	latinworks04wycl=cronicas | fordham=cronicas | iohanniswycliffe0002wycl=post		3	plate
+248	R5	latinworks04wycl=expectanciam | fordham=expectanciam | iohanniswycliffe0002wycl=expectanciam		3	plate

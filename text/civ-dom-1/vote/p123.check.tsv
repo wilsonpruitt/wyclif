@@ -1,0 +1,23 @@
+pos	rule	forms	support	voters	resolution
+5	R4	latinworks04wycl=inand | fordham=in | iohanniswycliffe0002wycl=inand		3	plate
+12	R3	latinworks04wycl=declarat | fordham=declarant | iohanniswycliffe0002wycl=declarat		3	plate
+18	R2	latinworks04wycl=multa | fordham=multa | iohanniswycliffe0002wycl=∅		3	accept
+22	THIN	latinworks04wycl=non | fordham=non		2	plate
+23	THIN	latinworks04wycl=recte | fordham=recte		2	plate
+31	R2	latinworks04wycl=per | fordham=per | iohanniswycliffe0002wycl=5er		3	accept
+37	R4	latinworks04wycl=subalternalas | fordham=subalternatas | iohanniswycliffe0002wycl=subalfernatas		3	plate
+42	R4	latinworks04wycl=aul | fordham=aut | iohanniswycliffe0002wycl=aul		3	plate
+47	R2	latinworks04wycl=ut | fordham=ut | iohanniswycliffe0002wycl=ul		3	accept
+49	R4	latinworks04wycl=mililare | fordham=militare | iohanniswycliffe0002wycl=mililare		3	plate
+53	R5	latinworks04wycl=frenefactiuam | fordham=frenefactiuam | iohanniswycliffe0002wycl=frenefactiuam		3	plate
+54	R2	latinworks04wycl=aut | fordham=aut | iohanniswycliffe0002wycl=aul		3	accept
+55	R5	latinworks04wycl=factiuam | fordham=factiuam | iohanniswycliffe0002wycl=factiuam		3	plate
+91	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=eithe		3	accept
+94	R3	latinworks04wycl=sil | fordham=sit | iohanniswycliffe0002wycl=sid		3	plate
+116	R3	latinworks04wycl=lesus | fordham=iesus | iohanniswycliffe0002wycl=esus		3	plate
+130	R4	latinworks04wycl=el | fordham=et | iohanniswycliffe0002wycl=el		3	plate
+136	R4	latinworks04wycl=oporlel | fordham=oportet | iohanniswycliffe0002wycl=oporiel		3	plate
+172	R3	latinworks04wycl=erunl | fordham=erunt | iohanniswycliffe0002wycl=erum		3	plate
+196	R5	latinworks04wycl=frenefacliuam | fordham=frenefactiuam | iohanniswycliffe0002wycl=frenefactiuam		3	plate
+207	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=zn		3	accept
+235	R2	latinworks04wycl=artis | fordham=artis | iohanniswycliffe0002wycl=arrs		3	accept

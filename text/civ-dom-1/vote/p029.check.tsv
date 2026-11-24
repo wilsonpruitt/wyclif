@@ -1,0 +1,10 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=ius | fordham=ius		2	accept
+28	R3	latinworks04wycl=illa | fordham=ilia | iohanniswycliffe0002wycl=illa		3	plate
+53	R5	latinworks04wycl=sentencians | fordham=sentencians | iohanniswycliffe0002wycl=sentencians		3	plate
+88	R5	latinworks04wycl=intrusio | fordham=intrusio | iohanniswycliffe0002wycl=intrusio		3	plate
+140	R5	latinworks04wycl=inpedibile | fordham=inpedibile | iohanniswycliffe0002wycl=inpedibile		3	plate
+158	R2	latinworks04wycl=masris | fordham=magis | iohanniswycliffe0002wycl=magis		3	accept
+189	R5	latinworks04wycl=u | fordham=u | iohanniswycliffe0002wycl=u		3	plate
+201	R5	latinworks04wycl=conspirator | fordham=conspirator | iohanniswycliffe0002wycl=conspirator		3	plate
+212	R3	latinworks04wycl=illum | fordham=ilium | iohanniswycliffe0002wycl=illum		3	plate

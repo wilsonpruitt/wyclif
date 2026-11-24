@@ -1,0 +1,29 @@
+pos	rule	forms	support	voters	resolution
+47	DEL	latinworks04wycl=ecclesiastical | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+71	R3	latinworks04wycl=ministracio | fordham=ministracio | iohanniswycliffe0002wycl=minis		3	plate
+97	R2	latinworks04wycl=per | fordham=per | iohanniswycliffe0002wycl=prconsequens		3	accept
+98	R2	latinworks04wycl=consequens | fordham=consequens | iohanniswycliffe0002wycl=∅		3	accept
+108	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=ft		3	plate
+117	R2	latinworks04wycl=benedicciottem | fordham=benediccionem | iohanniswycliffe0002wycl=zezedcctonem		3	accept
+123	R5	latinworks04wycl=rom | fordham=rom | iohanniswycliffe0002wycl=rom		3	plate
+128	R2	latinworks04wycl=f | fordham=probauerunt | iohanniswycliffe0002wycl=probauerunt		3	accept
+129	DEL	latinworks04wycl=robauerunt | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+130	R5	latinworks04wycl=macedonia | fordham=macedonia | iohanniswycliffe0002wycl=macedonia		3	plate
+131	R3	latinworks04wycl=el | fordham=et | iohanniswycliffe0002wycl=e		3	plate
+132	R5	latinworks04wycl=achaia | fordham=achaia | iohanniswycliffe0002wycl=achaia		3	plate
+135	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=n		3	accept
+145	R3	latinworks04wycl=cis | fordham=eis | iohanniswycliffe0002wycl=eis		3	plate
+146	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=ei		3	plate
+155	R2	latinworks04wycl=si | fordham=si | iohanniswycliffe0002wycl=sz		3	accept
+158	R3	latinworks04wycl=participes | fordham=participes | iohanniswycliffe0002wycl=par		3	plate
+162	R3	latinworks04wycl=debent | fordham=debent | iohanniswycliffe0002wycl=delent		3	plate
+183	R2	latinworks04wycl=quasi | fordham=quasi | iohanniswycliffe0002wycl=guasz		3	accept
+185	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=mom		3	accept
+192	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=n		3	accept
+217	R2	latinworks04wycl=de | fordham=de | iohanniswycliffe0002wycl=iie		3	accept
+224	THIN	latinworks04wycl=utiusquisque | iohanniswycliffe0002wycl=unusquisque		2	plate
+225	THIN	latinworks04wycl=uesirum | iohanniswycliffe0002wycl=uestrum		2	plate
+226	THIN	latinworks04wycl=aput | iohanniswycliffe0002wycl=aput		2	plate
+227	THIN	latinworks04wycl=se		1	plate
+228	THIN	latinworks04wycl=reponat		1	plate
+229	THIN	latinworks04wycl=rccondens		1	plate

@@ -1,0 +1,31 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks04wycl=70alege		1	plate
+7	R2	latinworks04wycl=succedere | fordham=succedere | iohanniswycliffe0002wycl=suc		3	accept
+14	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+21	R3	latinworks04wycl=uero | fordham=uero | iohanniswycliffe0002wycl=yero		3	plate
+51	R5	latinworks04wycl=baptismalis | fordham=baptismalis | iohanniswycliffe0002wycl=baptismalis		3	plate
+79	R3	latinworks04wycl=omne | fordham=affine | iohanniswycliffe0002wycl=omne		3	plate
+102	R2	latinworks04wycl=quomodolibet | fordham=quomodolibit | iohanniswycliffe0002wycl=∅		3	accept
+108	THIN	latinworks04wycl=spirituah | fordham=spirituali		2	plate
+109	THIN	latinworks04wycl=i5qui | fordham=qui		2	plate
+124	R5	latinworks04wycl=regnacione | fordham=regnacione | iohanniswycliffe0002wycl=regnacione		3	plate
+151	R5	latinworks04wycl=iii | fordham=iii | iohanniswycliffe0002wycl=iii		3	plate
+175	R5	latinworks04wycl=secundogenitum | fordham=secundogenitum | iohanniswycliffe0002wycl=secundogenitum		3	plate
+176	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=∅		3	accept
+178	R2	latinworks04wycl=iure | fordham=iure | iohanniswycliffe0002wycl=bdominar		3	accept
+179	R2	latinworks04wycl=hereditario | fordham=hereditario | iohanniswycliffe0002wycl=∅		3	accept
+180	R2	latinworks04wycl=dominari | fordham=dominari | iohanniswycliffe0002wycl=∅		3	accept
+185	R5	latinworks04wycl=adam | fordham=adam | iohanniswycliffe0002wycl=adam		3	plate
+188	R3	latinworks04wycl=postgenitus | fordham=postgenitus | iohanniswycliffe0002wycl=itu		3	plate
+212	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+213	R5	latinworks04wycl=uii | fordham=uii | iohanniswycliffe0002wycl=uii		3	plate
+218	R5	latinworks04wycl=abrahe | fordham=abrahe | iohanniswycliffe0002wycl=abrahe		3	plate
+227	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+229	R3	latinworks04wycl=19 | fordham=19 | iohanniswycliffe0002wycl=192		3	plate
+230	R3	latinworks04wycl=21 | fordham=21 | iohanniswycliffe0002wycl=1		3	plate
+239	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+246	R5	latinworks04wycl=ruben | fordham=ruben | iohanniswycliffe0002wycl=ruben		3	plate
+256	R5	latinworks04wycl=uii | fordham=uii | iohanniswycliffe0002wycl=uii		3	plate
+257	R3	latinworks04wycl=14 | fordham=14 | iohanniswycliffe0002wycl=145		3	plate
+265	R3	latinworks04wycl=sil | fordham=sit | iohanniswycliffe0002wycl=s		3	plate
+269	R3	latinworks04wycl=illa | fordham=ilia | iohanniswycliffe0002wycl=illa		3	plate

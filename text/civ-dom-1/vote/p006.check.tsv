@@ -1,0 +1,49 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=nec		1	accept
+1	THIN	latinworks04wycl=obultts		1	plate
+2	EDGE	latinworks04wycl=nonne		1	accept
+3	THIN	latinworks04wycl=onmes		1	plate
+4	EDGE	latinworks04wycl=qui | fordham=qui		2	accept
+5	EDGE	latinworks04wycl=sibi | fordham=sibi		2	accept
+6	EDGE	latinworks04wycl=uidentur | fordham=uidentur		2	accept
+7	EDGE	latinworks04wycl=gaudere | fordham=gaudere		2	accept
+8	THIN	latinworks04wycl=licile		1	plate
+9	THIN	latinworks04wycl=con		1	plate
+10	THIN	latinworks04wycl=2b		1	plate
+11	EDGE	latinworks04wycl=quesitis		1	accept
+12	EDGE	latinworks04wycl=eisque | fordham=eisque		2	accept
+13	EDGE	latinworks04wycl=uti | fordham=uti		2	accept
+14	THIN	latinworks04wycl=nesciuni | fordham=nesciunt		2	plate
+20	R3	latinworks04wycl=ccrle | fordham=certe | iohanniswycliffe0002wycl=cere		3	plate
+23	R2	latinworks04wycl=esl | fordham=est | iohanniswycliffe0002wycl=est		3	accept
+25	R3	latinworks04wycl=iure | fordham=iure | iohanniswycliffe0002wycl=ture		3	plate
+34	R3	latinworks04wycl=iuste | fordham=iuste | iohanniswycliffe0002wycl=yuste		3	plate
+63	R2	latinworks04wycl=el | fordham=et | iohanniswycliffe0002wycl=et		3	accept
+160	R6	latinworks04wycl=t | fordham=∅ | iohanniswycliffe0002wycl=t		3	plate
+172	R5	latinworks04wycl=consecuntur | fordham=consecuntur | iohanniswycliffe0002wycl=consecuntur		3	plate
+177	R5	latinworks04wycl=methaphysice | fordham=methaphysice | iohanniswycliffe0002wycl=methaphysice		3	plate
+207	R4	latinworks04wycl=t | fordham=domino | iohanniswycliffe0002wycl=t		3	plate
+208	R3	latinworks04wycl=dommo | fordham=∅ | iohanniswycliffe0002wycl=domino		3	plate
+215	THIN	latinworks04wycl=1 | iohanniswycliffe0002wycl=i		2	plate
+216	THIN	latinworks04wycl=licitc | iohanniswycliffe0002wycl=cfe		2	plate
+217	EDGE	latinworks04wycl=ex | iohanniswycliffe0002wycl=ex		2	accept
+218	THIN	latinworks04wycl=augustino | iohanniswycliffe0002wycl=augustino		2	plate
+219	EDGE	latinworks04wycl=sumpsi | iohanniswycliffe0002wycl=sumpsi		2	accept
+220	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+221	THIN	latinworks04wycl=licitis | iohanniswycliffe0002wycl=ziczzis		2	plate
+222	EDGE	latinworks04wycl=eadem | iohanniswycliffe0002wycl=eadem		2	accept
+223	EDGE	latinworks04wycl=ratione | iohanniswycliffe0002wycl=ratione		2	accept
+224	EDGE	latinworks04wycl=3 | iohanniswycliffe0002wycl=3		2	accept
+225	THIN	latinworks04wycl=certeco | iohanniswycliffe0002wycl=certe		2	plate
+226	EDGE	latinworks04wycl=est | iohanniswycliffe0002wycl=est		2	accept
+227	EDGE	latinworks04wycl=uere | iohanniswycliffe0002wycl=uere		2	accept
+228	THIN	latinworks04wycl=retnr | iohanniswycliffe0002wycl=uetur		2	plate
+229	EDGE	latinworks04wycl=conieci | iohanniswycliffe0002wycl=conieci		2	accept
+230	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+231	EDGE	latinworks04wycl=dominatur | iohanniswycliffe0002wycl=dominatur		2	accept
+232	EDGE	latinworks04wycl=24		1	accept
+233	EDGE	latinworks04wycl=domino		1	accept
+234	THIN	latinworks04wycl=mediantemcomeci		1	plate
+235	EDGE	latinworks04wycl=cod		1	accept
+236	EDGE	latinworks04wycl=diuino		1	accept
+237	EDGE	latinworks04wycl=mediante		1	accept

@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+167	R2	latinworks04wycl=redeundo | fordham=redeundo | iohanniswycliffe0002wycl=∅		3	accept
+168	R2	latinworks04wycl=ergo | fordham=ergo | iohanniswycliffe0002wycl=∅		3	accept
+170	R2	latinworks04wycl=propositum | fordham=propositum | iohanniswycliffe0002wycl=∅		3	accept
+174	R3	latinworks04wycl=miustus | fordham=iniustus | iohanniswycliffe0002wycl=redeundo		3	plate
+175	R3	latinworks04wycl=occupans | fordham=occupans | iohanniswycliffe0002wycl=ergo		3	plate
+176	R3	latinworks04wycl=quodcunque | fordham=quodcunque | iohanniswycliffe0002wycl=propositum		3	plate
+198	THIN	latinworks04wycl=faciliter | fordham=faciliter		2	plate
+199	THIN	latinworks04wycl=hominem | fordham=hominem		2	plate
+221	R3	latinworks04wycl=usurpat | fordham=usurpat | iohanniswycliffe0002wycl=usurpa		3	plate
+248	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=im		3	accept
+250	R3	latinworks04wycl=opsuo | fordham=suo | iohanniswycliffe0002wycl=3040		3	plate

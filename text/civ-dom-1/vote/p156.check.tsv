@@ -1,0 +1,25 @@
+pos	rule	forms	support	voters	resolution
+11	R6	latinworks04wycl=50d | fordham=∅ | iohanniswycliffe0002wycl=50d		3	plate
+36	R5	latinworks04wycl=incarceracionis | fordham=incarceracionis | iohanniswycliffe0002wycl=incarceracionis		3	plate
+74	INS	oportet	2	3	accept
+109	INS	solum	2	3	accept
+114	INS	si	2	3	accept
+158	R5	latinworks04wycl=renuncciauerit | fordham=renuncciauerit | iohanniswycliffe0002wycl=renuncciauerit		3	plate
+201	R2	latinworks04wycl=cuius | fordham=ruins | iohanniswycliffe0002wycl=cuius		3	accept
+204	R5	latinworks04wycl=aput | fordham=aput | iohanniswycliffe0002wycl=aput		3	plate
+228	INS~	aliquis | a]iquis	2	3	accept aliquis
+261	R2	latinworks04wycl=legis | fordham=legis | iohanniswycliffe0002wycl=eezs		3	accept
+263	R3	latinworks04wycl=ubertatis | fordham=libertatis | iohanniswycliffe0002wycl=libertatis		3	plate
+278	THIN	latinworks04wycl=6 | iohanniswycliffe0002wycl=16		2	plate
+279	THIN	latinworks04wycl=et | iohanniswycliffe0002wycl=e		2	plate
+280	EDGE	latinworks04wycl=in | iohanniswycliffe0002wycl=in		2	accept
+281	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+282	EDGE	latinworks04wycl=deest | iohanniswycliffe0002wycl=deest		2	accept
+283	EDGE	latinworks04wycl=cf | iohanniswycliffe0002wycl=cf		2	accept
+284	EDGE	latinworks04wycl=autem | iohanniswycliffe0002wycl=autem		2	accept
+285	THIN	latinworks04wycl=p | iohanniswycliffe0002wycl=p		2	plate
+286	EDGE	latinworks04wycl=144 | iohanniswycliffe0002wycl=144		2	accept
+287	THIN	latinworks04wycl=l | iohanniswycliffe0002wycl=l		2	plate
+288	EDGE	latinworks04wycl=adiciendus		1	accept
+289	EDGE	latinworks04wycl=cod		1	accept
+290	THIN	latinworks04wycl=addiciendus		1	plate

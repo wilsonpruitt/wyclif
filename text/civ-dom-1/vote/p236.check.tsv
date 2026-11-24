@@ -1,0 +1,13 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=intelligitur | iohanniswycliffe0002wycl=intelligitur		2	accept
+1	EDGE	latinworks04wycl=ueritas | iohanniswycliffe0002wycl=ueritas		2	accept
+2	EDGE	latinworks04wycl=ioh | iohanniswycliffe0002wycl=ioh		2	accept
+3	THIN	latinworks04wycl=uiii | iohanniswycliffe0002wycl=uiii		2	plate
+10	R2	latinworks04wycl=etho | fordham=et | iohanniswycliffe0002wycl=ef		3	accept
+11	R3	latinworks04wycl=desideria | fordham=desideria | iohanniswycliffe0002wycl=desidera		3	plate
+12	R3	latinworks04wycl=pairis | fordham=patris | iohanniswycliffe0002wycl=paris		3	plate
+14	R4	latinworks04wycl=uullis | fordham=uultis | iohanniswycliffe0002wycl=uullis		3	plate
+43	R2	latinworks04wycl=mundus | fordham=mundus | iohanniswycliffe0002wycl=zzzdus		3	accept
+53	R5	latinworks04wycl=zizaniam | fordham=zizaniam | iohanniswycliffe0002wycl=zizaniam		3	plate
+56	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+123	R3	latinworks04wycl=ion | fordham=non | iohanniswycliffe0002wycl=non		3	plate

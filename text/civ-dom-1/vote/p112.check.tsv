@@ -1,0 +1,57 @@
+pos	rule	forms	support	voters	resolution
+5	THIN	latinworks04wycl=thesaurus | fordham=thesaurus		2	plate
+6	THIN	latinworks04wycl=tn | fordham=in		2	plate
+7	THIN	latinworks04wycl=agro | fordham=agro		2	plate
+8	THIN	latinworks04wycl=36c | fordham=∅		2	plate
+79	R3	latinworks04wycl=si | fordham=si | iohanniswycliffe0002wycl=siro		3	plate
+103	R2	latinworks04wycl=ffla | fordham=illa | iohanniswycliffe0002wycl=illa		3	accept
+111	R2	latinworks04wycl=rhlimitacioxietamquamducis | fordham=imitacione | iohanniswycliffe0002wycl=imitacione		3	accept
+112	INS	tamquam ducis	2	3	accept
+117	R5	latinworks04wycl=eruginamenta | fordham=eruginamenta | iohanniswycliffe0002wycl=eruginamenta		3	plate
+134	INS	ewangelici	2	3	accept
+134	R5	latinworks04wycl=methaphysici | fordham=methaphysici | iohanniswycliffe0002wycl=methaphysici		3	plate
+139	R2	latinworks04wycl=testiewangelici | fordham=testimonio | iohanniswycliffe0002wycl=testimonio		3	accept
+140	DEL	latinworks04wycl=monio | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+143	R5	latinworks04wycl=hugo | fordham=hugo | iohanniswycliffe0002wycl=hugo		3	plate
+146	R3	latinworks04wycl=0 | fordham=o | iohanniswycliffe0002wycl=o		3	plate
+147	R2	latinworks04wycl=insuperabzhs | fordham=insuperabilis | iohanniswycliffe0002wycl=zusuferabrlis		3	accept
+149	R4	latinworks04wycl=caritalis | fordham=caritalis | iohanniswycliffe0002wycl=caritatis		3	plate
+151	R2	latinworks04wycl=ipsum | fordham=ipsum | iohanniswycliffe0002wycl=1bsum		3	accept
+154	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=el		3	accept
+155	R2	latinworks04wycl=cui | fordham=cui | iohanniswycliffe0002wycl=cuz		3	accept
+159	R2	latinworks04wycl=ct | fordham=et | iohanniswycliffe0002wycl=el		3	accept
+164	THIN	latinworks04wycl=intusu		1	plate
+165	THIN	latinworks04wycl=amoredeus		1	plate
+167	R5	latinworks04wycl=humiliauit | fordham=humiliauit | iohanniswycliffe0002wycl=humiliauit		3	plate
+178	R4	latinworks04wycl=el | fordham=et | iohanniswycliffe0002wycl=el		3	plate
+179	THIN	latinworks04wycl=abieccio | fordham=abieccio		2	plate
+180	THIN	latinworks04wycl=plebis | fordham=plebis		2	plate
+181	THIN	latinworks04wycl=nam | fordham=nam		2	plate
+187	THIN	latinworks04wycl=conlinere | fordham=continere		2	plate
+188	THIN	latinworks04wycl=ulira | fordham=ultra		2	plate
+189	THIN	latinworks04wycl=non | fordham=non		2	plate
+190	THIN	latinworks04wycl=propter | fordham=potuit		2	plate
+191	THIN	latinworks04wycl=tnipotuit | fordham=∅		2	plate
+200	R3	latinworks04wycl=micis | fordham=inimicis | iohanniswycliffe0002wycl=inimicis		3	plate
+204	R2	latinworks04wycl=ut | fordham=ut | iohanniswycliffe0002wycl=ul		3	accept
+211	R2	latinworks04wycl=amicis | fordham=amicis | iohanniswycliffe0002wycl=amies		3	accept
+212	R2	latinworks04wycl=si | fordham=si | iohanniswycliffe0002wycl=s		3	accept
+217	R2	latinworks04wycl=fortis | fordham=fortis | iohanniswycliffe0002wycl=ioris		3	accept
+218	R3	latinworks04wycl=fuit | fordham=fuit | iohanniswycliffe0002wycl=fur		3	plate
+232	THIN	latinworks04wycl=medas		1	plate
+233	THIN	latinworks04wycl=cor30		1	plate
+234	THIN	latinworks04wycl=poris		1	plate
+246	R3	latinworks04wycl=1 | fordham=i | iohanniswycliffe0002wycl=r		3	plate
+251	R3	latinworks04wycl=esi | fordham=est | iohanniswycliffe0002wycl=est		3	plate
+254	R2	latinworks04wycl=tua | fordham=tua | iohanniswycliffe0002wycl=iua		3	accept
+255	R2	latinworks04wycl=ubi | fordham=ubi | iohanniswycliffe0002wycl=ubt		3	accept
+259	EDGE	latinworks04wycl=iam | fordham=iam		2	accept
+260	EDGE	latinworks04wycl=non | fordham=non		2	accept
+261	EDGE	latinworks04wycl=6		1	accept
+262	EDGE	latinworks04wycl=imitacione		1	accept
+263	EDGE	latinworks04wycl=cod		1	accept
+264	THIN	latinworks04wycl=imuacimem		1	plate
+265	EDGE	latinworks04wycl=17		1	accept
+266	THIN	latinworks04wycl=erugitameta		1	plate
+267	EDGE	latinworks04wycl=cod		1	accept
+268	THIN	latinworks04wycl=erugl		1	plate

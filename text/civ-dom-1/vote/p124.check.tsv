@@ -1,0 +1,24 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks04wycl=miutante		1	plate
+36	R3	latinworks04wycl=sacras | fordham=sacra | iohanniswycliffe0002wycl=sacra		3	plate
+62	R3	latinworks04wycl=secundo | fordham=secunda | iohanniswycliffe0002wycl=secundo		3	plate
+80	R5	latinworks04wycl=magistraliter | fordham=magistraliter | iohanniswycliffe0002wycl=magistraliter		3	plate
+185	R3	latinworks04wycl=uicanum | fordham=uicarium | iohanniswycliffe0002wycl=uicarium		3	plate
+211	INS	pertinet	2	3	accept
+219	DEL	latinworks04wycl=pertinet | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+227	INS	se	2	3	accept
+258	THIN	latinworks04wycl=ahquod		1	plate
+259	EDGE	latinworks04wycl=io		1	accept
+260	EDGE	latinworks04wycl=auctor		1	accept
+261	EDGE	latinworks04wycl=in | iohanniswycliffe0002wycl=in		2	accept
+262	EDGE	latinworks04wycl=codice | iohanniswycliffe0002wycl=codice		2	accept
+263	THIN	latinworks04wycl=oua | iohanniswycliffe0002wycl=qua		2	plate
+264	EDGE	latinworks04wycl=forma | iohanniswycliffe0002wycl=forma		2	accept
+265	EDGE	latinworks04wycl=uulgo | iohanniswycliffe0002wycl=uulgo		2	accept
+266	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+267	THIN	latinworks04wycl=dominium | iohanniswycliffe0002wycl=domznium		2	plate
+268	EDGE	latinworks04wycl=34 | iohanniswycliffe0002wycl=34		2	accept
+269	THIN	latinworks04wycl=n | iohanniswycliffe0002wycl=est		2	plate
+270	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+271	EDGE	latinworks04wycl=bis | iohanniswycliffe0002wycl=bis		2	accept
+272	EDGE	latinworks04wycl=legitur | iohanniswycliffe0002wycl=legitur		2	accept

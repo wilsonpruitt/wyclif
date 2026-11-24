@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+34.1	378	33	SUB	bt=nisi | fordham= | vote=si
+34.2	378	43	SUB	bt=que | fordham= | vote=ciue
+34.3	378	61	BT-ONLY	bt=defectivis, | fordham= | vote=
+34.4	378	124	SUB	bt=nisi | fordham= | vote=n si
+34.5	381	49	SUB	bt=contingens, | fordham= | vote=continens
+34.6	382	0	BT-ONLY	bt=ecclesia | fordham= | vote=
+34.7	382	129	SUB	bt=verbis mendacii, | fordham= | vote=uerbts mendacn
+34.8	382	202	SUB	bt=maneries gentis | fordham= | vote=manenes genus

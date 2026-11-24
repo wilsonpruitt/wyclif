@@ -1,0 +1,35 @@
+pos	rule	forms	support	voters	resolution
+31	R3	latinworks04wycl=encium | fordham=gencium | iohanniswycliffe0002wycl=gencium		3	plate
+33	R3	latinworks04wycl=sed | fordham=sed | iohanniswycliffe0002wycl=ipse		3	plate
+34	R2	latinworks04wycl=lpse | fordham=ipse | iohanniswycliffe0002wycl=∅		3	accept
+35	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=∅		3	accept
+58	R5	latinworks04wycl=israelitico | fordham=israelitico | iohanniswycliffe0002wycl=israelitico		3	plate
+63	R5	latinworks04wycl=exod | fordham=exod | iohanniswycliffe0002wycl=exod		3	plate
+88	R5	latinworks04wycl=iosue | fordham=iosue | iohanniswycliffe0002wycl=iosue		3	plate
+99	R3	latinworks04wycl=x | fordham=1 | iohanniswycliffe0002wycl=i		3	plate
+100	R2	latinworks04wycl=ret | fordham=reg | iohanniswycliffe0002wycl=reg		3	accept
+101	R5	latinworks04wycl=uiii | fordham=uiii | iohanniswycliffe0002wycl=uiii		3	plate
+102	R3	latinworks04wycl=7 | fordham=57 | iohanniswycliffe0002wycl=57		3	plate
+107	R5	latinworks04wycl=bamuelem | fordham=samuelem | iohanniswycliffe0002wycl=samuelem		3	plate
+108	R4	latinworks04wycl=uonsdue | fordham=constitue | iohanniswycliffe0002wycl=cozshifue		3	plate
+117	R2	latinworks04wycl=nacwncs | fordham=naciones | iohanniswycliffe0002wycl=naciones		3	accept
+129	R3	latinworks04wycl=ui | fordham=ut | iohanniswycliffe0002wycl=ul		3	plate
+131	R3	latinworks04wycl=nos | fordham=nos | iohanniswycliffe0002wycl=mos		3	plate
+139	R5	latinworks04wycl=samuelem | fordham=samuelem | iohanniswycliffe0002wycl=samuelem		3	plate
+157	R2	latinworks04wycl=eos | fordham=eos | iohanniswycliffe0002wycl=∅		3	accept
+200	R2	latinworks04wycl=91 | fordham=91 | iohanniswycliffe0002wycl=o1		3	accept
+201	R2	latinworks04wycl=1 | fordham=1 | iohanniswycliffe0002wycl=r		3	accept
+215	R3	latinworks04wycl=ubi | fordham=ubi | iohanniswycliffe0002wycl=udi		3	plate
+226	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=eta		3	plate
+227	R3	latinworks04wycl=iudices | fordham=indices | iohanniswycliffe0002wycl=gudices		3	plate
+228	R3	latinworks04wycl=iui | fordham=tui | iohanniswycliffe0002wycl=fur		3	plate
+233	R4	latinworks04wycl=michiregem | fordham=michi | iohanniswycliffe0002wycl=michiregem		3	plate
+283	R5	latinworks04wycl=ieconie | fordham=ieconie | iohanniswycliffe0002wycl=ieconie		3	plate
+285	R5	latinworks04wycl=babiloma | fordham=babilonia | iohanniswycliffe0002wycl=babilonia		3	plate
+289	THIN	latinworks04wycl=ler		1	plate
+290	EDGE	latinworks04wycl=ultimo		1	accept
+291	EDGE	latinworks04wycl=27		1	accept
+292	THIN	latinworks04wycl=mco		1	plate
+293	EDGE	latinworks04wycl=correxi		1	accept
+294	EDGE	latinworks04wycl=cod		1	accept
+295	EDGE	latinworks04wycl=tuo		1	accept

@@ -1,0 +1,24 @@
+pos	rule	forms	support	voters	resolution
+45	DEL	latinworks04wycl=1 | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+58	R2	latinworks04wycl=sine | fordham=sine | iohanniswycliffe0002wycl=∅		3	accept
+62	DEL	latinworks04wycl=4 | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+81	R5	latinworks04wycl=placencius | fordham=placencius | iohanniswycliffe0002wycl=placencius		3	plate
+89	R3	latinworks04wycl=senus | fordham=seruus | iohanniswycliffe0002wycl=seruus		3	plate
+99	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+105	R3	latinworks04wycl=uidetur | fordham=uidentur | iohanniswycliffe0002wycl=uidetur		3	plate
+124	R3	latinworks04wycl=officii | fordham=officii | iohanniswycliffe0002wycl=offici		3	plate
+128	R3	latinworks04wycl=offeruntur | fordham=offerentur | iohanniswycliffe0002wycl=offeruntur		3	plate
+152	R2	latinworks04wycl=cum | fordham=cunt | iohanniswycliffe0002wycl=cum		3	accept
+164	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=t		3	accept
+169	R5	latinworks04wycl=ommittit | fordham=ommittit | iohanniswycliffe0002wycl=ommittit		3	plate
+174	GAP	bonum, sed illud	2	3	plate
+191	R5	latinworks04wycl=ommittit | fordham=ommittit | iohanniswycliffe0002wycl=ommittit		3	plate
+205	R3	latinworks04wycl=si | fordham=si | iohanniswycliffe0002wycl=sia		3	plate
+208	R4	latinworks04wycl=ommittit | fordham=omittit | iohanniswycliffe0002wycl=ommittit		3	plate
+222	R5	latinworks04wycl=ommittit | fordham=ommittit | iohanniswycliffe0002wycl=ommiitt		3	plate
+258	R2	latinworks04wycl=ihius | fordham=illius | iohanniswycliffe0002wycl=1i		3	accept
+261	R2	latinworks04wycl=dimissionis | fordham=dimissionis | iohanniswycliffe0002wycl=∅		3	accept
+262	R2	latinworks04wycl=foret | fordham=foret | iohanniswycliffe0002wycl=∅		3	accept
+269	DEL	latinworks04wycl=i | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+282	R5	latinworks04wycl=dimitendo | fordham=dimitendo | iohanniswycliffe0002wycl=dimitendo		3	plate
+291	EDGE	latinworks04wycl=processisset | iohanniswycliffe0002wycl=processisset		2	accept

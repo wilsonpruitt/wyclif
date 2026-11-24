@@ -1,0 +1,29 @@
+pos	rule	forms	support	voters	resolution
+22	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+52	R2	latinworks04wycl=nam | fordham=dam | iohanniswycliffe0002wycl=nam		3	accept
+80	R3	latinworks04wycl=i | fordham=1 | iohanniswycliffe0002wycl=1		3	plate
+81	R5	latinworks04wycl=petr | fordham=petr | iohanniswycliffe0002wycl=petr		3	plate
+85	THIN	latinworks04wycl=cariias | fordham=caritas		2	plate
+86	THIN	latinworks04wycl=operil | fordham=operit		2	plate
+87	THIN	latinworks04wycl=multiiudinem | fordham=multitudinem		2	plate
+115	R3	latinworks04wycl=i | fordham=1 | iohanniswycliffe0002wycl=1		3	plate
+116	R2	latinworks04wycl=beaii | fordham=beati | iohanniswycliffe0002wycl=zeaft		3	accept
+118	R2	latinworks04wycl=tecta | fordham=tecta | iohanniswycliffe0002wycl=feca		3	accept
+145	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+180	R3	latinworks04wycl=ec | fordham=nec | iohanniswycliffe0002wycl=nec		3	plate
+196	R5	latinworks04wycl=tur | fordham=tur | iohanniswycliffe0002wycl=tur		3	plate
+233	R3	latinworks04wycl=ponens | fordham=pollens | iohanniswycliffe0002wycl=ponens		3	plate
+278	THIN	latinworks04wycl=1 | iohanniswycliffe0002wycl=∅		2	plate
+279	EDGE	latinworks04wycl=uerba | iohanniswycliffe0002wycl=uerba		2	accept
+280	EDGE	latinworks04wycl=et | iohanniswycliffe0002wycl=et		2	accept
+281	THIN	latinworks04wycl=interim | iohanniswycliffe0002wycl=znferim		2	plate
+282	EDGE	latinworks04wycl=pro | iohanniswycliffe0002wycl=pro		2	accept
+283	THIN	latinworks04wycl=tempore | iohanniswycliffe0002wycl=lemfore		2	plate
+284	EDGE	latinworks04wycl=casus | iohanniswycliffe0002wycl=casus		2	accept
+285	EDGE	latinworks04wycl=cessauit | iohanniswycliffe0002wycl=cessauit		2	accept
+286	EDGE	latinworks04wycl=in | iohanniswycliffe0002wycl=in		2	accept
+287	EDGE	latinworks04wycl=margine | iohanniswycliffe0002wycl=margine		2	accept
+288	EDGE	latinworks04wycl=superiori | iohanniswycliffe0002wycl=superiori		2	accept
+289	EDGE	latinworks04wycl=sunt | iohanniswycliffe0002wycl=sunt		2	accept
+290	EDGE	latinworks04wycl=addita | iohanniswycliffe0002wycl=addita		2	accept
+291	THIN	latinworks04wycl=2da | iohanniswycliffe0002wycl=2da		2	plate

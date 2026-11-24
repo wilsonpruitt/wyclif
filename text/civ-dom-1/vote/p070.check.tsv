@@ -1,0 +1,23 @@
+pos	rule	forms	support	voters	resolution
+42	R3	latinworks04wycl=sunl | fordham=sunt | iohanniswycliffe0002wycl=sum		3	plate
+43	R3	latinworks04wycl=uocaii | fordham=uocati | iohanniswycliffe0002wycl=uocat		3	plate
+53	R5	latinworks04wycl=uandi | fordham=uandi | iohanniswycliffe0002wycl=uandi		3	plate
+87	R2	latinworks04wycl=ultra | fordham=ultra | iohanniswycliffe0002wycl=∅		3	accept
+95	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=∅		3	accept
+104	R3	latinworks04wycl=egt | fordham=est | iohanniswycliffe0002wycl=est		3	plate
+138	R2	latinworks04wycl=ex | fordham=ex | iohanniswycliffe0002wycl=x		3	accept
+155	R5	latinworks04wycl=rennuerint | fordham=rennuerint | iohanniswycliffe0002wycl=rennuerint		3	plate
+160	R5	latinworks04wycl=adam | fordham=adam | iohanniswycliffe0002wycl=adam		3	plate
+269	THIN	latinworks04wycl=6 | iohanniswycliffe0002wycl=quan		2	plate
+270	THIN	latinworks04wycl=qitam | iohanniswycliffe0002wycl=∅		2	plate
+271	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+272	THIN	latinworks04wycl=quod | iohanniswycliffe0002wycl=guod		2	plate
+273	EDGE	latinworks04wycl=13 | iohanniswycliffe0002wycl=13		2	accept
+274	THIN	latinworks04wycl=dat | iohanniswycliffe0002wycl=za		2	plate
+275	EDGE	latinworks04wycl=addidi | iohanniswycliffe0002wycl=addidi		2	accept
+276	EDGE	latinworks04wycl=e | iohanniswycliffe0002wycl=e		2	accept
+277	EDGE	latinworks04wycl=coniectura | iohanniswycliffe0002wycl=coniectura		2	accept
+278	EDGE	latinworks04wycl=25 | iohanniswycliffe0002wycl=25		2	accept
+279	THIN	latinworks04wycl=redu		1	plate
+280	EDGE	latinworks04wycl=cod		1	accept
+281	EDGE	latinworks04wycl=reddit		1	accept

@@ -1,0 +1,70 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=ei | fordham=ei		2	accept
+1	EDGE	latinworks04wycl=deus | fordham=deus		2	accept
+2	EDGE	latinworks04wycl=plagas | fordham=plagas		2	accept
+3	THIN	latinworks04wycl=scripias | fordham=scriplas		2	plate
+4	EDGE	latinworks04wycl=in | fordham=in		2	accept
+5	EDGE	latinworks04wycl=libro | fordham=libro		2	accept
+6	THIN	latinworks04wycl=uile | fordham=uite		2	plate
+45	R2	latinworks04wycl=salellites | fordham=satellites | iohanniswycliffe0002wycl=sazeiires		3	accept
+53	R3	latinworks04wycl=uoluit | fordham=uoluit | iohanniswycliffe0002wycl=uolut		3	plate
+55	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=ei		3	plate
+76	R3	latinworks04wycl=suslinuit | fordham=sustinuit | iohanniswycliffe0002wycl=sustinui		3	plate
+78	R4	latinworks04wycl=inlollerabiles | fordham=intollerabiles | iohanniswycliffe0002wycl=intollerabtles		3	plate
+92	R3	latinworks04wycl=aique | fordham=atque | iohanniswycliffe0002wycl=atque		3	plate
+93	R3	latinworks04wycl=cruciatus | fordham=cruciatus | iohanniswycliffe0002wycl=eructatus		3	plate
+94	R2	latinworks04wycl=esl | fordham=est | iohanniswycliffe0002wycl=est		3	accept
+99	R2	latinworks04wycl=esl | fordham=est | iohanniswycliffe0002wycl=est		3	accept
+100	R2	latinworks04wycl=ignominiosissimum | fordham=ignominiosissimum | iohanniswycliffe0002wycl=1enomznzosssstmum		3	accept
+102	R3	latinworks04wycl=moriis | fordham=mortis | iohanniswycliffe0002wycl=moris		3	plate
+104	R2	latinworks04wycl=puiabanl | fordham=putabant | iohanniswycliffe0002wycl=puliabani		3	accept
+106	R3	latinworks04wycl=esi | fordham=est | iohanniswycliffe0002wycl=estig		3	plate
+112	R3	latinworks04wycl=recie | fordham=recte | iohanniswycliffe0002wycl=recte		3	plate
+121	THIN	latinworks04wycl=uirlule | fordham=uirtute		2	plate
+122	THIN	latinworks04wycl=difecimus | fordham=deficimus		2	plate
+123	THIN	latinworks04wycl=perpeciendo | fordham=perpeciendo		2	plate
+124	THIN	latinworks04wycl=deiecit | fordham=deiecit		2	plate
+127	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=uoam		3	accept
+133	R3	latinworks04wycl=nisi | fordham=nisi | iohanniswycliffe0002wycl=mis		3	plate
+145	R2	latinworks04wycl=sustinuit | fordham=sustinuit | iohanniswycliffe0002wycl=sustrmui		3	accept
+150	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=n		3	accept
+151	R3	latinworks04wycl=lerris | fordham=terris | iohanniswycliffe0002wycl=ferris		3	plate
+224	R5	latinworks04wycl=christicola | fordham=christicola | iohanniswycliffe0002wycl=christicola		3	plate
+254	R5	latinworks04wycl=iesum | fordham=iesum | iohanniswycliffe0002wycl=iesum		3	plate
+256	THIN	latinworks04wycl=8 | iohanniswycliffe0002wycl=∅		2	plate
+257	EDGE	latinworks04wycl=ante | iohanniswycliffe0002wycl=ante		2	accept
+258	THIN	latinworks04wycl=uoluit | iohanniswycliffe0002wycl=uouzf		2	plate
+259	EDGE	latinworks04wycl=in | iohanniswycliffe0002wycl=in		2	accept
+260	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+261	EDGE	latinworks04wycl=legitur | iohanniswycliffe0002wycl=legitur		2	accept
+262	THIN	latinworks04wycl=uolebat | iohanniswycliffe0002wycl=uozebaz		2	plate
+263	THIN	latinworks04wycl=siuc | iohanniswycliffe0002wycl=siue		2	plate
+264	EDGE	latinworks04wycl=quae | iohanniswycliffe0002wycl=quae		2	accept
+265	EDGE	latinworks04wycl=uerba | iohanniswycliffe0002wycl=uerba		2	accept
+266	EDGE	latinworks04wycl=ut | iohanniswycliffe0002wycl=ut		2	accept
+267	THIN	latinworks04wycl=glossarn | iohanniswycliffe0002wycl=glossam		2	plate
+268	EDGE	latinworks04wycl=omittenda | iohanniswycliffe0002wycl=omittenda		2	accept
+269	EDGE	latinworks04wycl=17 | iohanniswycliffe0002wycl=17		2	accept
+270	THIN	latinworks04wycl=perpeciendo | iohanniswycliffe0002wycl=ferfeciendo		2	plate
+271	EDGE	latinworks04wycl=correxi | iohanniswycliffe0002wycl=correxi		2	accept
+272	EDGE	latinworks04wycl=ex | iohanniswycliffe0002wycl=ex		2	accept
+273	EDGE	latinworks04wycl=aug | iohanniswycliffe0002wycl=aug		2	accept
+274	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+275	EDGE	latinworks04wycl=propiciando | iohanniswycliffe0002wycl=propiciando		2	accept
+276	EDGE	latinworks04wycl=33 | iohanniswycliffe0002wycl=33		2	accept
+277	EDGE	latinworks04wycl=dominum | iohanniswycliffe0002wycl=dominum		2	accept
+278	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+279	THIN	latinworks04wycl=deum | iohanniswycliffe0002wycl=deus		2	plate
+280	EDGE	latinworks04wycl=3 | iohanniswycliffe0002wycl=3		2	accept
+281	EDGE	latinworks04wycl=august | iohanniswycliffe0002wycl=august		2	accept
+282	EDGE	latinworks04wycl=de | iohanniswycliffe0002wycl=de		2	accept
+283	EDGE	latinworks04wycl=uer | iohanniswycliffe0002wycl=uer		2	accept
+284	THIN	latinworks04wycl=relig | iohanniswycliffe0002wycl=relig		2	plate
+285	EDGE	latinworks04wycl=xui | iohanniswycliffe0002wycl=xui		2	accept
+286	EDGE	latinworks04wycl=31 | iohanniswycliffe0002wycl=31		2	accept
+287	EDGE	latinworks04wycl=32 | iohanniswycliffe0002wycl=32		2	accept
+288	THIN	latinworks04wycl=uol | iohanniswycliffe0002wycl=uol		2	plate
+289	EDGE	latinworks04wycl=i | iohanniswycliffe0002wycl=i		2	accept
+290	EDGE	latinworks04wycl=758		1	accept
+291	EDGE	latinworks04wycl=a		1	accept
+292	THIN	latinworks04wycl=b		1	plate

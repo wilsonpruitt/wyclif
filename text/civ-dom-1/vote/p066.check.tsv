@@ -1,0 +1,27 @@
+pos	rule	forms	support	voters	resolution
+15	R3	latinworks04wycl=futura | fordham=future | iohanniswycliffe0002wycl=futura		3	plate
+23	R2	latinworks04wycl=sigi | fordham=signanter | iohanniswycliffe0002wycl=siganter		3	accept
+24	INS	i	2	3	accept
+25	R5	latinworks04wycl=iii | fordham=iii | iohanniswycliffe0002wycl=iii		3	plate
+33	R2	latinworks04wycl=siue | fordham=siue | iohanniswycliffe0002wycl=sse		3	accept
+44	R5	latinworks04wycl=existenciam | fordham=existenciam | iohanniswycliffe0002wycl=existenciam		3	plate
+52	R5	latinworks04wycl=existenciam | fordham=existenciam | iohanniswycliffe0002wycl=existenciam		3	plate
+118	R5	latinworks04wycl=apokal | fordham=apokal | iohanniswycliffe0002wycl=apokal		3	plate
+120	R2	latinworks04wycl=13 | fordham=13 | iohanniswycliffe0002wycl=r		3	accept
+153	THIN	latinworks04wycl=innofinncencie | fordham=innocencie		2	plate
+154	THIN	latinworks04wycl=conseruante | fordham=conseruante		2	plate
+176	INS	et	2	3	accept
+191	R5	latinworks04wycl=pronunc | fordham=pronunc | iohanniswycliffe0002wycl=pronunc		3	plate
+236	INS	et	2	3	accept
+249	DEL	latinworks04wycl=minis | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+258	THIN	latinworks04wycl=2s | iohanniswycliffe0002wycl=25		2	plate
+259	THIN	latinworks04wycl=tetcato | iohanniswycliffe0002wycl=beccato		2	plate
+260	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+261	THIN	latinworks04wycl=feccati | iohanniswycliffe0002wycl=feccati		2	plate
+262	EDGE	latinworks04wycl=28 | iohanniswycliffe0002wycl=28		2	accept
+263	EDGE	latinworks04wycl=damnati | iohanniswycliffe0002wycl=damnati		2	accept
+264	EDGE	latinworks04wycl=marg | iohanniswycliffe0002wycl=marg		2	accept
+265	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+266	EDGE	latinworks04wycl=ut | iohanniswycliffe0002wycl=ut		2	accept
+267	EDGE	latinworks04wycl=uidetur | iohanniswycliffe0002wycl=uidetur		2	accept
+268	EDGE	latinworks04wycl=dominati		1	accept

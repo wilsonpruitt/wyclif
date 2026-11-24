@@ -1,0 +1,29 @@
+pos	rule	forms	support	voters	resolution
+23	R2	latinworks04wycl=homo | fordham=homo | iohanniswycliffe0002wycl=∅		3	accept
+66	R5	latinworks04wycl=accessorii | fordham=accessorii | iohanniswycliffe0002wycl=accessori		3	plate
+75	R5	latinworks04wycl=matn | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+94	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=ei		3	plate
+97	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+98	R5	latinworks04wycl=x | fordham=x | iohanniswycliffe0002wycl=x		3	plate
+107	R2	latinworks04wycl=hoc | fordham=hoc | iohanniswycliffe0002wycl=zoc		3	accept
+118	R5	latinworks04wycl=rom | fordham=rom | iohanniswycliffe0002wycl=rom		3	plate
+123	R2	latinworks04wycl=plenitudo | fordham=plenitudo | iohanniswycliffe0002wycl=zemztudo		3	accept
+125	R3	latinworks04wycl=iesi | fordham=est | iohanniswycliffe0002wycl=es		3	plate
+132	R2	latinworks04wycl=finis | fordham=finis | iohanniswycliffe0002wycl=zmzs		3	accept
+134	R3	latinworks04wycl=est | fordham=est | iohanniswycliffe0002wycl=esi		3	plate
+172	THIN	latinworks04wycl=quando | fordham=quando		2	plate
+173	THIN	latinworks04wycl=soecclesia | fordham=ecclesia		2	plate
+200	R3	latinworks04wycl=cistas | fordham=istas | iohanniswycliffe0002wycl=cistas		3	plate
+234	THIN	latinworks04wycl=requirit | fordham=requirit		2	plate
+235	THIN	latinworks04wycl=ab | fordham=ab		2	plate
+236	THIN	latinworks04wycl=homine | fordham=homine		2	plate
+246	R3	latinworks04wycl=iudex | fordham=index | iohanniswycliffe0002wycl=iudex		3	plate
+267	R3	latinworks04wycl=nos | fordham=nos | iohanniswycliffe0002wycl=os		3	plate
+272	R5	latinworks04wycl=eiuangelizei | fordham=ewangelizet | iohanniswycliffe0002wycl=ewangelizet		3	plate
+277	R5	latinworks04wycl=ewangelizamus | fordham=ewangelizamus | iohanniswycliffe0002wycl=ewangelizamus		3	plate
+280	R2	latinworks04wycl=sit | fordham=sit | iohanniswycliffe0002wycl=s		3	accept
+291	R3	latinworks04wycl=si | fordham=si | iohanniswycliffe0002wycl=7		3	plate
+297	EDGE	latinworks04wycl=19		1	accept
+298	THIN	latinworks04wycl=scriptitrarum		1	plate
+299	EDGE	latinworks04wycl=cod		1	accept
+300	EDGE	latinworks04wycl=scripturis		1	accept

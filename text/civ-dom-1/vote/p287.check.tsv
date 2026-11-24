@@ -1,0 +1,26 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=in | fordham=in		2	accept
+10	R5	latinworks04wycl=septuplici | fordham=septuplici | iohanniswycliffe0002wycl=septuplici		3	plate
+22	R5	latinworks04wycl=septuplici | fordham=septuplici | iohanniswycliffe0002wycl=septuplici		3	plate
+24	R3	latinworks04wycl=sancti | fordham=sancta | iohanniswycliffe0002wycl=sancti		3	plate
+27	R5	latinworks04wycl=ysa | fordham=ysa | iohanniswycliffe0002wycl=ysa		3	plate
+35	R5	latinworks04wycl=septuplici | fordham=septuplici | iohanniswycliffe0002wycl=septuplici		3	plate
+47	R3	latinworks04wycl=ap | fordham=appropriacione | iohanniswycliffe0002wycl=appropriacione		3	plate
+48	DEL	latinworks04wycl=of | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+49	DEL	latinworks04wycl=propriacione | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+56	R5	latinworks04wycl=ommisisset | fordham=ommisisset | iohanniswycliffe0002wycl=ommisisset		3	plate
+73	R3	latinworks04wycl=conformi | fordham=conformiter | iohanniswycliffe0002wycl=conformiter		3	plate
+74	DEL	latinworks04wycl=t | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+75	DEL	latinworks04wycl=ter | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+85	R5	latinworks04wycl=grecum | fordham=grecum | iohanniswycliffe0002wycl=grecum		3	plate
+90	R2	latinworks04wycl=synagoga | fordham=synagoga | iohanniswycliffe0002wycl=s0		3	accept
+104	R4	latinworks04wycl=sinaposam | fordham=sinagogam | iohanniswycliffe0002wycl=sznagogam		3	plate
+140	R3	latinworks04wycl=a | fordham=a | iohanniswycliffe0002wycl=2		3	plate
+168	R4a	latinworks04wycl=iesu | fordham=iesu | iohanniswycliffe0002wycl=lesu		3	accept
+197	R2	latinworks04wycl=deum | fordham=deum | iohanniswycliffe0002wycl=∅		3	accept
+217	DEL	latinworks04wycl=f | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+232	R5	latinworks04wycl=parrochialis | fordham=parrochialis | iohanniswycliffe0002wycl=parrochialis		3	plate
+247	THIN	latinworks04wycl=ministn		1	plate
+248	THIN	latinworks04wycl=mibi		1	plate
+249	THIN	latinworks04wycl=spirituahter		1	plate
+250	THIN	latinworks04wycl=ministrantcsqui		1	plate

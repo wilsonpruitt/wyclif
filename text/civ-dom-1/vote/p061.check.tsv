@@ -1,0 +1,34 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=inuincibili		1	accept
+1	EDGE	latinworks04wycl=cooperatur | iohanniswycliffe0002wycl=cooperatur		2	accept
+60	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+80	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+105	R2	latinworks04wycl=declinare | fordham=decli | iohanniswycliffe0002wycl=declinare		3	accept
+119	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+131	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+198	R3	latinworks04wycl=si | fordham=si | iohanniswycliffe0002wycl=e		3	plate
+264	R5	latinworks04wycl=inferibiles | fordham=inferibiles | iohanniswycliffe0002wycl=inferiblles		3	plate
+265	R5	latinworks04wycl=congaudenter | fordham=congaudenter | iohanniswycliffe0002wycl=congaudenter		3	plate
+282	R5	latinworks04wycl=redere | fordham=redere | iohanniswycliffe0002wycl=redere		3	plate
+293	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=20z		3	accept
+298	EDGE	latinworks04wycl=7 | iohanniswycliffe0002wycl=7		2	accept
+299	THIN	latinworks04wycl=thobia | iohanniswycliffe0002wycl=tobia		2	plate
+300	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+301	THIN	latinworks04wycl=hobia | iohanniswycliffe0002wycl=hobia		2	plate
+302	EDGE	latinworks04wycl=27 | iohanniswycliffe0002wycl=27		2	accept
+303	THIN	latinworks04wycl=credoqnam		1	plate
+304	EDGE	latinworks04wycl=cod		1	accept
+305	THIN	latinworks04wycl=qitam		1	plate
+306	EDGE	latinworks04wycl=credo		1	accept
+307	EDGE	latinworks04wycl=28		1	accept
+308	THIN	latinworks04wycl=xil		1	plate
+309	EDGE	latinworks04wycl=7		1	accept
+310	EDGE	latinworks04wycl=iob		1	accept
+311	EDGE	latinworks04wycl=i		1	accept
+312	EDGE	latinworks04wycl=21		1	accept
+313	THIN	latinworks04wycl=tobit		1	plate
+314	EDGE	latinworks04wycl=i		1	accept
+315	EDGE	latinworks04wycl=20		1	accept
+316	EDGE	latinworks04wycl=uer		1	accept
+317	EDGE	latinworks04wycl=22		1	accept
+318	THIN	latinworks04wycl=uulg		1	plate

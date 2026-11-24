@@ -1,0 +1,23 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=xxiii | fordham=xxiii		2	accept
+17	R2	latinworks04wycl=ti | fordham=actiua | iohanniswycliffe0002wycl=actiua		3	accept
+27	THIN	latinworks04wycl=positionisargued		1	plate
+28	THIN	latinworks04wycl=r		1	plate
+29	THIN	latinworks04wycl=r		1	plate
+30	THIN	latinworks04wycl=s		1	plate
+31	THIN	latinworks04wycl=utnor		1	plate
+32	THIN	latinworks04wycl=ue		1	plate
+39	DEL	latinworks04wycl=e | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+60	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+61	R5	latinworks04wycl=x | fordham=x | iohanniswycliffe0002wycl=x		3	plate
+65	R5	latinworks04wycl=mendata | fordham=mendata | iohanniswycliffe0002wycl=mendata		3	plate
+69	R2	latinworks04wycl=elegerit | fordham=elegerit | iohanniswycliffe0002wycl=eegerz		3	accept
+71	R2	latinworks04wycl=partem | fordham=partem | iohanniswycliffe0002wycl=farem		3	accept
+88	R5	latinworks04wycl=conse | fordham=conse | iohanniswycliffe0002wycl=conse		3	plate
+89	R5	latinworks04wycl=quens | fordham=quens | iohanniswycliffe0002wycl=quens		3	plate
+105	DEL	latinworks04wycl=4 | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+134	R5	latinworks04wycl=reli | fordham=reli | iohanniswycliffe0002wycl=reli		3	plate
+145	R5	latinworks04wycl=habun | fordham=habun | iohanniswycliffe0002wycl=habun		3	plate
+148	R3	latinworks04wycl=in | fordham=iterum | iohanniswycliffe0002wycl=iterum		3	plate
+149	DEL	latinworks04wycl=tterum | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+172	DEL	latinworks04wycl=4 | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept

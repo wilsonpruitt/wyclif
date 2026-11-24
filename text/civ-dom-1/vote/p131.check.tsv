@@ -1,0 +1,31 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=in | fordham=in		2	accept
+6	R5	latinworks04wycl=pululantes | fordham=pululantes | iohanniswycliffe0002wycl=pululantes		3	plate
+9	R5	latinworks04wycl=ierem | fordham=ierem | iohanniswycliffe0002wycl=ierem		3	plate
+15	R2	latinworks04wycl=onletn | fordham=fontem | iohanniswycliffe0002wycl=fontem		3	accept
+18	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=el		3	accept
+24	R3	latinworks04wycl=conlinere | fordham=continere | iohanniswycliffe0002wycl=coniinere		3	plate
+26	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=mon		3	accept
+39	R3	latinworks04wycl=quia | fordham=quia | iohanniswycliffe0002wycl=qua		3	plate
+47	R5	latinworks04wycl=ysaia | fordham=ysaia | iohanniswycliffe0002wycl=ysaia		3	plate
+58	R5	latinworks04wycl=hiis | fordham=hiis | iohanniswycliffe0002wycl=hiis		3	plate
+67	R3	latinworks04wycl=ius | fordham=ius | iohanniswycliffe0002wycl=tus		3	plate
+80	R5	latinworks04wycl=uespesianum | fordham=uespesianum | iohanniswycliffe0002wycl=uespesianum		3	plate
+81	R5	latinworks04wycl=superhabundabant | fordham=superhabundabant | iohanniswycliffe0002wycl=superhabundabant		3	plate
+89	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+108	R5	latinworks04wycl=habundat | fordham=habundat | iohanniswycliffe0002wycl=dhabundat		3	plate
+142	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=uoz		3	accept
+143	R3	latinworks04wycl=est | fordham=est | iohanniswycliffe0002wycl=es		3	plate
+146	R3	latinworks04wycl=est | fordham=est | iohanniswycliffe0002wycl=esi		3	plate
+148	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=mon		3	accept
+149	R3	latinworks04wycl=est | fordham=est | iohanniswycliffe0002wycl=esi		3	plate
+162	R3	latinworks04wycl=tuam | fordham=tuam | iohanniswycliffe0002wycl=luam		3	plate
+163	R2	latinworks04wycl=elc | fordham=etc | iohanniswycliffe0002wycl=etc		3	accept
+164	HEAD	XIX.			plate
+175	R3	latinworks04wycl=enim | fordham=enim | iohanniswycliffe0002wycl=i		3	plate
+176	R3	latinworks04wycl=primo | fordham=primo | iohanniswycliffe0002wycl=imo		3	plate
+206	R5	latinworks04wycl=tegu | fordham=tegu | iohanniswycliffe0002wycl=tegu		3	plate
+233	R2	latinworks04wycl=repugnat | fordham=repugnat | iohanniswycliffe0002wycl=∅		3	accept
+241	R3	latinworks04wycl=persone | fordham=persone | iohanniswycliffe0002wycl=repugnat		3	plate
+243	R2	latinworks04wycl=propria | fordham=propria | iohanniswycliffe0002wycl=∅		3	accept
+250	R2	latinworks04wycl=proprium | fordham=proprium | iohanniswycliffe0002wycl=propersone		3	accept

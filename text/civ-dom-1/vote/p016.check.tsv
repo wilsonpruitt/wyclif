@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+5	R5	latinworks04wycl=iudas | fordham=iudas | iohanniswycliffe0002wycl=iudas		3	plate
+31	R4	latinworks04wycl=ob | fordham=iii | iohanniswycliffe0002wycl=∅		3	plate
+48	R3	latinworks04wycl=er | fordham=ergo | iohanniswycliffe0002wycl=ergo		3	plate
+82	R3	latinworks04wycl=ita | fordham=ita | iohanniswycliffe0002wycl=it		3	plate
+115	R3	latinworks04wycl=occupat | fordham=occupant | iohanniswycliffe0002wycl=occupat		3	plate
+116	DEL	latinworks04wycl=1 | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+144	R5	latinworks04wycl=lincolensem | fordham=lincolensem | iohanniswycliffe0002wycl=lincolensem		3	plate
+155	R5	latinworks04wycl=nabugodonosori | fordham=nabugodonosori | iohanniswycliffe0002wycl=nabugodonosori		3	plate
+160	R5	latinworks04wycl=elemo | fordham=elemo | iohanniswycliffe0002wycl=elemo		3	plate
+204	R5	latinworks04wycl=carac | fordham=carac | iohanniswycliffe0002wycl=carac		3	plate
+222	R5	latinworks04wycl=bus | fordham=bus | iohanniswycliffe0002wycl=bus		3	plate

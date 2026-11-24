@@ -1,0 +1,21 @@
+pos	rule	forms	support	voters	resolution
+5	R5	latinworks04wycl=romana | fordham=romana | iohanniswycliffe0002wycl=romana		3	plate
+24	R2	latinworks04wycl=ecclesia | fordham=ecclesia | iohanniswycliffe0002wycl=ecczesz		3	accept
+33	R2	latinworks04wycl=28 | fordham=z8 | iohanniswycliffe0002wycl=28		3	accept
+34	R2	latinworks04wycl=attendite | fordham=attendite | iohanniswycliffe0002wycl=afendile		3	accept
+35	R3	latinworks04wycl=uolis | fordham=uobis | iohanniswycliffe0002wycl=uobis		3	plate
+36	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=el		3	accept
+44	R3	latinworks04wycl=posuil | fordham=posuit | iohanniswycliffe0002wycl=posui		3	plate
+57	R5	latinworks04wycl=propriissime | fordham=propriissime | iohanniswycliffe0002wycl=propriissime		3	plate
+96	R5	latinworks04wycl=utostendit | fordham=utostendit | iohanniswycliffe0002wycl=utostendit		3	plate
+98	R5	latinworks04wycl=terciode | fordham=terciode | iohanniswycliffe0002wycl=terciode		3	plate
+106	R5	latinworks04wycl=u | fordham=u | iohanniswycliffe0002wycl=u		3	plate
+108	R3	latinworks04wycl=uiri | fordham=uiri | iohanniswycliffe0002wycl=ueri		3	plate
+115	R2	latinworks04wycl=el | fordham=et | iohanniswycliffe0002wycl=et		3	accept
+157	R2	latinworks04wycl=qui | fordham=qui | iohanniswycliffe0002wycl=quz		3	accept
+159	R2	latinworks04wycl=ziunc | fordham=hunc | iohanniswycliffe0002wycl=hunc		3	accept
+169	R5	latinworks04wycl=cottidianus | fordham=cottidianus | iohanniswycliffe0002wycl=colfidanus		3	plate
+211	DEL	latinworks04wycl=the | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+220	DEL	latinworks04wycl=of | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+237	EDGE	latinworks04wycl=peram		1	accept
+238	EDGE	latinworks04wycl=que		1	accept

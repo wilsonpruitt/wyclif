@@ -1,0 +1,63 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks04wycl=uidctur		1	plate
+1	EDGE	latinworks04wycl=quod | fordham=quod		2	accept
+2	EDGE	latinworks04wycl=cessante | fordham=cessante		2	accept
+3	EDGE	latinworks04wycl=illa | fordham=illa		2	accept
+17	R2	latinworks04wycl=wi | fordham=legi | iohanniswycliffe0002wycl=legi		3	accept
+26	R3	latinworks04wycl=st | fordham=sit | iohanniswycliffe0002wycl=sit		3	plate
+69	R5	latinworks04wycl=quibuseorum | fordham=quibuseorum | iohanniswycliffe0002wycl=quibuseorum		3	plate
+81	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+86	R2	latinworks04wycl=omnis | fordham=omnis | iohanniswycliffe0002wycl=ozes		3	accept
+87	R4	latinworks04wycl=gui | fordham=qui | iohanniswycliffe0002wycl=quz		3	plate
+91	R4	latinworks04wycl=renuncciat | fordham=renunciat | iohanniswycliffe0002wycl=renuncciat		3	plate
+178	R2	latinworks04wycl=temporalium | fordham=temporalium | iohanniswycliffe0002wycl=∅		3	accept
+203	R5	latinworks04wycl=iniuriator | fordham=iniuriator | iohanniswycliffe0002wycl=iniuriator		3	plate
+234	EDGE	latinworks04wycl=regnum | fordham=regnum		2	accept
+235	EDGE	latinworks04wycl=potest | fordham=potest		2	accept
+236	EDGE	latinworks04wycl=autem | fordham=autem		2	accept
+237	EDGE	latinworks04wycl=ad | fordham=ad		2	accept
+238	EDGE	latinworks04wycl=palpandum | fordham=palpandum		2	accept
+239	EDGE	latinworks04wycl=istam | fordham=istam		2	accept
+240	EDGE	latinworks04wycl=claram | fordham=claram		2	accept
+241	THIN	latinworks04wycl=sentenciamso | fordham=sentenciam		2	plate
+242	EDGE	latinworks04wycl=triplex | fordham=triplex		2	accept
+243	EDGE	latinworks04wycl=exemplum | fordham=exemplum		2	accept
+244	EDGE	latinworks04wycl=adduci | fordham=adduci		2	accept
+245	EDGE	latinworks04wycl=primo | fordham=primo		2	accept
+246	EDGE	latinworks04wycl=posito | fordham=posito		2	accept
+247	EDGE	latinworks04wycl=quod | fordham=quod		2	accept
+248	EDGE	latinworks04wycl=frater | fordham=frater		2	accept
+249	EDGE	latinworks04wycl=ciuilis | fordham=ciuilis		2	accept
+250	EDGE	latinworks04wycl=domini | fordham=domini		2	accept
+251	EDGE	latinworks04wycl=quem | fordham=quem		2	accept
+252	EDGE	latinworks04wycl=care | fordham=care		2	accept
+253	EDGE	latinworks04wycl=in | fordham=in		2	accept
+254	EDGE	latinworks04wycl=christo | fordham=christo		2	accept
+255	THIN	latinworks04wycl=dilisrit | fordham=diligit		2	plate
+256	EDGE	latinworks04wycl=laboret | fordham=laboret		2	accept
+257	EDGE	latinworks04wycl=morbo | fordham=morbo		2	accept
+258	THIN	latinworks04wycl=litargico | fordham=litargico		2	plate
+259	EDGE	latinworks04wycl=debent | fordham=debent		2	accept
+260	EDGE	latinworks04wycl=ex | fordham=ex		2	accept
+261	EDGE	latinworks04wycl=regula | fordham=regula		2	accept
+262	EDGE	latinworks04wycl=caritatis | fordham=caritatis		2	accept
+263	EDGE	latinworks04wycl=impedire | fordham=impedire		2	accept
+264	EDGE	latinworks04wycl=ipsum | fordham=ipsum		2	accept
+265	EDGE	latinworks04wycl=a | fordham=a		2	accept
+266	EDGE	latinworks04wycl=sompno | fordham=sompno		2	accept
+267	EDGE	latinworks04wycl=letifero | fordham=letifero		2	accept
+268	THIN	latinworks04wycl=erg | fordham=cum		2	plate
+269	EDGE	latinworks04wycl=sompnus | fordham=sompnus		2	accept
+270	EDGE	latinworks04wycl=quo | fordham=quo		2	accept
+271	EDGE	latinworks04wycl=ecclesiastici | fordham=ecclesiastici		2	accept
+272	EDGE	latinworks04wycl=diuites | fordham=diuites		2	accept
+273	EDGE	latinworks04wycl=soporantur | fordham=soporantur		2	accept
+274	EDGE	latinworks04wycl=sit | fordham=sit		2	accept
+275	EDGE	latinworks04wycl=infinitum | fordham=infinitum		2	accept
+276	EDGE	latinworks04wycl=grauior | fordham=grauior		2	accept
+277	EDGE	latinworks04wycl=et | fordham=et		2	accept
+278	EDGE	latinworks04wycl=periculosior | fordham=periculosior		2	accept
+279	EDGE	latinworks04wycl=sompno | fordham=sompno		2	accept
+280	EDGE	latinworks04wycl=corporis | fordham=corporis		2	accept
+281	EDGE	latinworks04wycl=ut | fordham=ut		2	accept
+282	EDGE	latinworks04wycl=patet | fordham=patet		2	accept

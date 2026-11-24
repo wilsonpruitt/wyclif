@@ -1,0 +1,23 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=spiritualibus | fordham=spiritualibus		2	accept
+11	R2	latinworks04wycl=consequenter | fordham=consequenter | iohanniswycliffe0002wycl=∅		3	accept
+19	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=zn		3	accept
+20	R2	latinworks04wycl=cternun | fordham=eternum | iohanniswycliffe0002wycl=eternum		3	accept
+35	R5	latinworks04wycl=u | fordham=u | iohanniswycliffe0002wycl=u		3	plate
+42	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+137	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+192	R3	latinworks04wycl=cos | fordham=eos | iohanniswycliffe0002wycl=eos		3	plate
+196	R4	latinworks04wycl=aulem | fordham=autem | iohanniswycliffe0002wycl=aulem		3	plate
+197	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=mom		3	accept
+222	R5	latinworks04wycl=rom | fordham=rom | iohanniswycliffe0002wycl=rom		3	plate
+250	R5	latinworks04wycl=prosemper | fordham=prosemper | iohanniswycliffe0002wycl=prosemper		3	plate
+255	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=mom		3	accept
+264	R5	latinworks04wycl=marc | fordham=marc | iohanniswycliffe0002wycl=marc		3	plate
+265	R5	latinworks04wycl=x | fordham=x | iohanniswycliffe0002wycl=x		3	plate
+272	R3	latinworks04wycl=erit | fordham=era | iohanniswycliffe0002wycl=eril		3	plate
+275	R3	latinworks04wycl=ei | fordham=et | iohanniswycliffe0002wycl=et		3	plate
+280	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=im		3	accept
+288	EDGE	latinworks04wycl=31 | iohanniswycliffe0002wycl=31		2	accept
+289	EDGE	latinworks04wycl=addiscere | iohanniswycliffe0002wycl=addiscere		2	accept
+290	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+291	THIN	latinworks04wycl=adiscer		1	plate

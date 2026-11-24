@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+0	HEAD	XXI.			plate
+38	R5	latinworks04wycl=iosue | fordham=iosue | iohanniswycliffe0002wycl=iosue		3	plate
+78	R5	latinworks04wycl=dan | fordham=dan | iohanniswycliffe0002wycl=dan		3	plate
+90	R3	latinworks04wycl=principio | fordham=principia | iohanniswycliffe0002wycl=principio		3	plate
+100	R5	latinworks04wycl=nium | fordham=nium | iohanniswycliffe0002wycl=nium		3	plate
+109	DEL	latinworks04wycl=1 | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+113	R5	latinworks04wycl=normannos | fordham=normannos | iohanniswycliffe0002wycl=normannos		3	plate
+136	DEL	latinworks04wycl=1 | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+150	R2	latinworks04wycl=fouens | fordham=rauens | iohanniswycliffe0002wycl=fouens		3	accept
+163	R3	latinworks04wycl=i | fordham=i | iohanniswycliffe0002wycl=ri		3	plate
+166	R2	latinworks04wycl=qui | fordham=qui | iohanniswycliffe0002wycl=quz		3	accept
+172	DEL	latinworks04wycl=p | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+177	R3	latinworks04wycl=rapine | fordham=rapine | iohanniswycliffe0002wycl=rapene		3	plate
+182	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+185	R5	latinworks04wycl=exprobando | fordham=exprobando | iohanniswycliffe0002wycl=exprobando		3	plate
+189	R2	latinworks04wycl=pleni | fordham=pleni | iohanniswycliffe0002wycl=zenz		3	accept
+205	R5	latinworks04wycl=facilime | fordham=facilime | iohanniswycliffe0002wycl=facilime		3	plate
+230	R2	latinworks04wycl=conquerunt | fordham=conquerunt | iohanniswycliffe0002wycl=pe		3	accept
+259	EDGE	latinworks04wycl=temporalium		1	accept

@@ -1,0 +1,30 @@
+pos	rule	forms	support	voters	resolution
+7	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+11	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+57	R5	latinworks04wycl=infringibiles | fordham=infringibiles | iohanniswycliffe0002wycl=infringibiles		3	plate
+92	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate
+96	R5	latinworks04wycl=abrahe | fordham=abrahe | iohanniswycliffe0002wycl=abrahe		3	plate
+104	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=e		3	plate
+106	R2	latinworks04wycl=iuo | fordham=tuo | iohanniswycliffe0002wycl=fuo		3	accept
+108	R3	latinworks04wycl=te | fordham=te | iohanniswycliffe0002wycl=le		3	plate
+109	R3	latinworks04wycl=lerram | fordham=terram | iohanniswycliffe0002wycl=ferram		3	plate
+133	R5	latinworks04wycl=supracelestibus | fordham=supracelestibus | iohanniswycliffe0002wycl=supracelestibus		3	plate
+169	R5	latinworks04wycl=langwerent | fordham=langwerent | iohanniswycliffe0002wycl=langwerent		3	plate
+183	R2	latinworks04wycl=ciuoe | fordham=ciuile | iohanniswycliffe0002wycl=ciuile		3	accept
+196	R3	latinworks04wycl=i | fordham=1 | iohanniswycliffe0002wycl=r		3	plate
+202	R5	latinworks04wycl=correlarie | fordham=correlarie | iohanniswycliffe0002wycl=correlarie		3	plate
+212	R3	latinworks04wycl=inpossibiles | fordham=inpossibiles | iohanniswycliffe0002wycl=inpossibile		3	plate
+220	EDGE	latinworks04wycl=8 | iohanniswycliffe0002wycl=8		2	accept
+221	EDGE	latinworks04wycl=post | iohanniswycliffe0002wycl=post		2	accept
+222	THIN	latinworks04wycl=deus | iohanniswycliffe0002wycl=dews		2	plate
+223	EDGE	latinworks04wycl=in | iohanniswycliffe0002wycl=in		2	accept
+224	EDGE	latinworks04wycl=cod		1	accept
+225	EDGE	latinworks04wycl=stat		1	accept
+226	EDGE	latinworks04wycl=non		1	accept
+227	EDGE	latinworks04wycl=quod | iohanniswycliffe0002wycl=quod		2	accept
+228	EDGE	latinworks04wycl=autem | iohanniswycliffe0002wycl=autem		2	accept
+229	EDGE	latinworks04wycl=sensui | iohanniswycliffe0002wycl=sensui		2	accept
+230	EDGE	latinworks04wycl=repugnat | iohanniswycliffe0002wycl=repugnat		2	accept
+231	EDGE	latinworks04wycl=neque | iohanniswycliffe0002wycl=neque		2	accept
+232	EDGE	latinworks04wycl=in | iohanniswycliffe0002wycl=in		2	accept
+233	EDGE	latinworks04wycl=breuiario | iohanniswycliffe0002wycl=breuiario		2	accept

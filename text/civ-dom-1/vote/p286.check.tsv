@@ -1,0 +1,23 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks04wycl=noslra		1	plate
+1	GAP	martiribus qui exhinc ecclesiam consecrarunt; sed longe remociora a profectu ecclesie sunt bona fortune quam bona naturalia corporis; ergo cum bonorum fortune subtraccione stat edificacio profectus ecclesie. Et hoc intelligit apostolus, 2 Cor. v. 1: Si, inquit, terrestris domus nostra	2	3	plate
+1	EDGE	latinworks04wycl=dissoluatur | fordham=dissoluatur		2	accept
+2	EDGE	latinworks04wycl=edificacionem | fordham=edificacionem		2	accept
+90	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+93	R2	latinworks04wycl=lam | fordham=iam | iohanniswycliffe0002wycl=za		3	accept
+95	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=som		3	accept
+96	R3	latinworks04wycl=esiis | fordham=estis | iohanniswycliffe0002wycl=esis		3	plate
+98	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=e		3	plate
+103	R3	latinworks04wycl=sanctorum | fordham=santorum | iohanniswycliffe0002wycl=sanctorum		3	plate
+107	R5	latinworks04wycl=superedificati | fordham=superedificati | iohanniswycliffe0002wycl=superediftcati		3	plate
+118	R5	latinworks04wycl=iesu | fordham=iesu | iohanniswycliffe0002wycl=iesu		3	plate
+119	R2	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=im		3	accept
+137	R2	latinworks04wycl=anrica | fordham=amica | iohanniswycliffe0002wycl=amica		3	accept
+163	R5	latinworks04wycl=crescerit | fordham=crescerit | iohanniswycliffe0002wycl=crescerit		3	plate
+180	R3	latinworks04wycl=illum | fordham=ilium | iohanniswycliffe0002wycl=illum		3	plate
+184	R3	latinworks04wycl=in | fordham=in | iohanniswycliffe0002wycl=27		3	plate
+192	R3	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=e		3	plate
+197	R2	latinworks04wycl=dei | fordham=dei | iohanniswycliffe0002wycl=dez		3	accept
+205	R5	latinworks04wycl=hiis | fordham=hiis | iohanniswycliffe0002wycl=hiis		3	plate
+250	R5	latinworks04wycl=adam | fordham=adam | iohanniswycliffe0002wycl=adam		3	plate
+261	R5	latinworks04wycl=gen | fordham=gen | iohanniswycliffe0002wycl=gen		3	plate

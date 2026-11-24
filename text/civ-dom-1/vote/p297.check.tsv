@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=non | fordham=non		2	accept
+45	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+51	R3	latinworks04wycl=uenit | fordham=uenit | iohanniswycliffe0002wycl=unit		3	plate
+63	R2	latinworks04wycl=adhtic | fordham=adhuc | iohanniswycliffe0002wycl=adauc		3	accept
+110	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+121	R5	latinworks04wycl=iocali | fordham=iocali | iohanniswycliffe0002wycl=iocali		3	plate
+151	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+165	R5	latinworks04wycl=iocale | fordham=iocale | iohanniswycliffe0002wycl=iocale		3	plate
+182	R4	latinworks04wycl=f | fordham=∅ | iohanniswycliffe0002wycl=cmartirio		3	plate
+183	R2	latinworks04wycl=martirio | fordham=martirio | iohanniswycliffe0002wycl=∅		3	accept
+218	R3	latinworks04wycl=martirii | fordham=martirii | iohanniswycliffe0002wycl=martiri		3	plate
+268	R5	latinworks04wycl=iocalis | fordham=iocalis | iohanniswycliffe0002wycl=iocalis		3	plate
+269	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+284	R2	latinworks04wycl=omnia | fordham=omnia | iohanniswycliffe0002wycl=ozea		3	accept
+285	R5	latinworks04wycl=sufirt | fordham=sufert | iohanniswycliffe0002wycl=sufert		3	plate

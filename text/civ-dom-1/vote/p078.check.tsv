@@ -1,0 +1,35 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks04wycl=sbi		1	plate
+88	INS	seruit	2	3	accept
+89	R2	latinworks04wycl=lo | fordham=logica | iohanniswycliffe0002wycl=logica		3	accept
+94	R5	latinworks04wycl=christicole | fordham=christicole | iohanniswycliffe0002wycl=christicole		3	plate
+119	THIN	latinworks04wycl=preunde		1	plate
+120	THIN	latinworks04wycl=mairitas		1	plate
+125	INS	suam	2	3	accept
+135	R5	latinworks04wycl=luc | fordham=luc | iohanniswycliffe0002wycl=luc		3	plate
+140	R2	latinworks04wycl=maior | fordham=maior | iohanniswycliffe0002wycl=zazor		3	accept
+141	R2	latinworks04wycl=esl | fordham=est | iohanniswycliffe0002wycl=esf		3	accept
+143	R3	latinworks04wycl=recumbit | fordham=recumbit | iohanniswycliffe0002wycl=recumbi		3	plate
+160	R5	latinworks04wycl=inferiorauit | fordham=inferiorauit | iohanniswycliffe0002wycl=inferiorauit		3	plate
+176	R5	latinworks04wycl=hiis | fordham=hiis | iohanniswycliffe0002wycl=hiis		3	plate
+178	R2	latinworks04wycl=implete | fordham=implete | iohanniswycliffe0002wycl=zzzere		3	accept
+188	R2	latinworks04wycl=id | fordham=id | iohanniswycliffe0002wycl=72d		3	accept
+204	INS	et	2	3	accept
+219	R5	latinworks04wycl=christicolla | fordham=christicolla | iohanniswycliffe0002wycl=christicolla		3	plate
+229	R2	latinworks04wycl=tu | fordham=tu | iohanniswycliffe0002wycl=z4		3	accept
+263	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+265	R2	latinworks04wycl=10 | fordham=10 | iohanniswycliffe0002wycl=ro		3	accept
+269	R2	latinworks04wycl=magistri | fordham=magistri | iohanniswycliffe0002wycl=7zagzsrz		3	accept
+272	R2	latinworks04wycl=enim | fordham=enim | iohanniswycliffe0002wycl=emu		3	accept
+284	R3	latinworks04wycl=ii | fordham=11 | iohanniswycliffe0002wycl=∅		3	plate
+289	THIN	latinworks04wycl=t		1	plate
+290	EDGE	latinworks04wycl=inuicem		1	accept
+291	EDGE	latinworks04wycl=cod		1	accept
+292	EDGE	latinworks04wycl=idem		1	accept
+293	EDGE	latinworks04wycl=20		1	accept
+294	EDGE	latinworks04wycl=ecclesiasticam		1	accept
+295	EDGE	latinworks04wycl=cod		1	accept
+296	EDGE	latinworks04wycl=ecclesiam		1	accept
+297	EDGE	latinworks04wycl=25		1	accept
+298	THIN	latinworks04wycl=grauit		1	plate
+299	THIN	latinworks04wycl=r		1	plate

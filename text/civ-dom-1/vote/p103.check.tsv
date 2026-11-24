@@ -1,0 +1,34 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks04wycl=pertate | fordham=pertate		2	plate
+13	R2	latinworks04wycl=aifendant | fordham=attendant | iohanniswycliffe0002wycl=azendazt		3	accept
+16	R2	latinworks04wycl=ipsos | fordham=ipsos | iohanniswycliffe0002wycl=z5sos		3	accept
+22	R3	latinworks04wycl=el | fordham=et | iohanniswycliffe0002wycl=ei		3	plate
+36	R3	latinworks04wycl=nostra | fordham=nostra | iohanniswycliffe0002wycl=mostra		3	plate
+41	R3	latinworks04wycl=tamen | fordham=tamen | iohanniswycliffe0002wycl=famen		3	plate
+42	R2	latinworks04wycl=si | fordham=si | iohanniswycliffe0002wycl=sz		3	accept
+46	R2	latinworks04wycl=et | fordham=et | iohanniswycliffe0002wycl=el		3	accept
+60	R3	latinworks04wycl=illa | fordham=ilia | iohanniswycliffe0002wycl=illa		3	plate
+91	R5	latinworks04wycl=iii | fordham=iii | iohanniswycliffe0002wycl=iii		3	plate
+94	THIN	latinworks04wycl=omnia | fordham=omnia		2	plate
+95	THIN	latinworks04wycl=ueslra | fordham=uestra		2	plate
+96	THIN	latinworks04wycl=sutit | fordham=sunt		2	plate
+97	THIN	latinworks04wycl=uos | fordham=uos		2	plate
+98	R4	latinworks04wycl=aulem | fordham=autem | iohanniswycliffe0002wycl=aulem		3	plate
+99	R3	latinworks04wycl=chrisii | fordham=christi | iohanniswycliffe0002wycl=christi		3	plate
+107	R5	latinworks04wycl=x | fordham=x | iohanniswycliffe0002wycl=x		3	plate
+109	R2	latinworks04wycl=iusii | fordham=iusti | iohanniswycliffe0002wycl=zus		3	accept
+120	R4	latinworks04wycl=thezauriitzantur | fordham=thezaurizantur | iohanniswycliffe0002wycl=zezauriisznur		3	plate
+146	R3	latinworks04wycl=necessana | fordham=necessaria | iohanniswycliffe0002wycl=necessaria		3	plate
+150	R3	latinworks04wycl=cantatis | fordham=caritatis | iohanniswycliffe0002wycl=caritatis		3	plate
+178	R3	latinworks04wycl=1 | fordham=i | iohanniswycliffe0002wycl=∅		3	plate
+210	R2	latinworks04wycl=paciens | fordham=paciens | iohanniswycliffe0002wycl=faczens		3	accept
+228	EDGE	latinworks04wycl=3 | iohanniswycliffe0002wycl=3		2	accept
+229	THIN	latinworks04wycl=suosex		1	plate
+230	EDGE	latinworks04wycl=august		1	accept
+231	EDGE	latinworks04wycl=cod		1	accept
+232	EDGE	latinworks04wycl=quod		1	accept
+233	EDGE	latinworks04wycl=suos		1	accept
+234	EDGE	latinworks04wycl=6		1	accept
+235	EDGE	latinworks04wycl=conparticipes		1	accept
+236	EDGE	latinworks04wycl=aug		1	accept
+237	EDGE	latinworks04wycl=compauperes		1	accept

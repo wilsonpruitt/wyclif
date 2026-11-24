@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks04wycl=caritatedeponuntur		1	plate
+1	INS	illos et eciam in istis donis dat homini uirtutes in uia et gloriam consumatam in patria et indubie solum ad fruicionem sic quod nemo potest abuti istis bonis nec perdere nisi uelit cum corpora lacerata a tortoribus seruata caritate deponuntur	2	3	accept
+11	R5	latinworks04wycl=thimoth | fordham=thimoth | iohanniswycliffe0002wycl=thimoth		3	plate
+15	R2	latinworks04wycl=cui | fordham=cui | iohanniswycliffe0002wycl=cuz		3	accept
+16	R2	latinworks04wycl=credidi | fordham=credidi | iohanniswycliffe0002wycl=eredidt		3	accept
+17	R3	latinworks04wycl=ei | fordham=et | iohanniswycliffe0002wycl=et		3	plate
+22	R2	latinworks04wycl=esl | fordham=est | iohanniswycliffe0002wycl=est		3	accept
+35	R5	latinworks04wycl=consumans | fordham=consumans | iohanniswycliffe0002wycl=consumans		3	plate
+55	R5	latinworks04wycl=anichilabili | fordham=anichilabili | iohanniswycliffe0002wycl=anichilabili		3	plate
+120	R5	latinworks04wycl=usibili | fordham=usibili | iohanniswycliffe0002wycl=usibili		3	plate
+188	R5	latinworks04wycl=adam | fordham=adam | iohanniswycliffe0002wycl=adam		3	plate
+224	R2	latinworks04wycl=quod | fordham=quod | iohanniswycliffe0002wycl=∅		3	accept
+232	R2	latinworks04wycl=quod | fordham=quod | iohanniswycliffe0002wycl=∅		3	accept
+238	R5	latinworks04wycl=inconpossibilis | fordham=inconpossibilis | iohanniswycliffe0002wycl=inconpossibilis		3	plate
+265	R5	latinworks04wycl=conparicionis | fordham=conparicionis | iohanniswycliffe0002wycl=conparicionis		3	plate
+272	R5	latinworks04wycl=tenimenta | fordham=tenimenta | iohanniswycliffe0002wycl=tenimenta		3	plate

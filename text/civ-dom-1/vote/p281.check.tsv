@@ -1,0 +1,38 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=dimitti | fordham=dimitti		2	accept
+14	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+16	R2	latinworks04wycl=19 | fordham=19 | iohanniswycliffe0002wycl=r		3	accept
+18	THIN	latinworks04wycl=f		1	plate
+19	THIN	latinworks04wycl=liztaucris		1	plate
+20	THIN	latinworks04wycl=supcr		1	plate
+21	THIN	latinworks04wycl=krram		1	plate
+23	R2	latinworks04wycl=lisralum | fordham=ligatum | iohanniswycliffe0002wycl=ligatum		3	accept
+30	R3	latinworks04wycl=terram | fordham=terram | iohanniswycliffe0002wycl=ferram		3	plate
+38	R2	latinworks04wycl=est | fordham=∅ | iohanniswycliffe0002wycl=est		3	accept
+62	DEL	latinworks04wycl=of | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+109	INS	illo	2	3	accept
+143	R3	latinworks04wycl=sacerdo | fordham=sacerdotibus | iohanniswycliffe0002wycl=sacerdotibus		3	plate
+144	DEL	latinworks04wycl=his | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+145	DEL	latinworks04wycl=tibus | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept
+157	R3	latinworks04wycl=sino | fordham=signo | iohanniswycliffe0002wycl=signo		3	plate
+166	R4	latinworks04wycl=senctenciam | fordham=sentenciam | iohanniswycliffe0002wycl=senctenciam		3	plate
+178	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+204	R5	latinworks04wycl=petrus | fordham=petrus | iohanniswycliffe0002wycl=petrus		3	plate
+215	R5	latinworks04wycl=subdicit | fordham=subdicit | iohanniswycliffe0002wycl=subdicit		3	plate
+218	R2	latinworks04wycl=porle | fordham=porte | iohanniswycliffe0002wycl=20re		3	accept
+219	R2	latinworks04wycl=inferi | fordham=inferi | iohanniswycliffe0002wycl=znferz		3	accept
+239	R5	latinworks04wycl=math | fordham=math | iohanniswycliffe0002wycl=math		3	plate
+240	R5	latinworks04wycl=uii | fordham=uii | iohanniswycliffe0002wycl=uii		3	plate
+245	R5	latinworks04wycl=x | fordham=x | iohanniswycliffe0002wycl=x		3	plate
+249	THIN	latinworks04wycl=homi1 | iohanniswycliffe0002wycl=homi1		2	plate
+250	THIN	latinworks04wycl=debft | iohanniswycliffe0002wycl=debet		2	plate
+251	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+252	EDGE	latinworks04wycl=debet | iohanniswycliffe0002wycl=debet		2	accept
+253	EDGE	latinworks04wycl=4 | iohanniswycliffe0002wycl=4		2	accept
+254	THIN	latinworks04wycl=tcrram | iohanniswycliffe0002wycl=lerram		2	plate
+255	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+256	THIN	latinworks04wycl=terra | iohanniswycliffe0002wycl=erra		2	plate
+257	EDGE	latinworks04wycl=29 | iohanniswycliffe0002wycl=29		2	accept
+258	EDGE	latinworks04wycl=ostium | iohanniswycliffe0002wycl=ostium		2	accept
+259	EDGE	latinworks04wycl=cod | iohanniswycliffe0002wycl=cod		2	accept
+260	EDGE	latinworks04wycl=hostium		1	accept

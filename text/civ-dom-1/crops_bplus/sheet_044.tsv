@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+44.1	421	11	SUB	bt=tue; | fordham= | vote=lue
+44.2	421	85	SUB	bt=tu | fordham= | vote=iu
+44.3	423	139	SUB	bt=literali | fordham= | vote=literati
+44.4	424	4	SUB	bt=1 | fordham= | vote=i
+44.5	424	8	SUB	bt=ingressus | fordham= | vote=ingresl38b sus
+44.6	424	17	SUB	bt=tue, | fordham= | vote=iue
+44.7	424	48	BT-ONLY	bt=viveret | fordham= | vote=
+44.8	424	57	BT-ONLY	bt=tacita | fordham= | vote=

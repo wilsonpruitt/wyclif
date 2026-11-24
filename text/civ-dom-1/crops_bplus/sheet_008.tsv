@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+8.1	222	115	AGREE	bt=i, | fordham=1 | vote=1
+8.2	228	65	AGREE	bt=i | fordham=1 | vote=1
+8.3	228	283	AGREE	bt=(i | fordham=1 | vote=1
+8.4	228	291	AGREE	bt=i | fordham=1 | vote=1
+8.5	230	153	AGREE	bt=i | fordham=1 | vote=1
+8.6	230	202	SUB	bt=(i Petr. | fordham=1 petro ii 19 quia ut dicit paciendo ab iniustissimo propter christum est passio meritoria superans eorum maliciam tercia causa est ut seruitus sit frenum superbie atque inobediencie et occasio tollendi scandalum exactorum et hinc deus dedit filiis israel in furore regem ut tangitur ui et xxuii capitulis istam eciam causam tangit petrus 1 petro | vote=1 petro
+8.7	231	52	AGREE	bt=facite | fordham=facile | vote=facile
+8.8	234	33	BT-ONLY	bt=5 | fordham= | vote=

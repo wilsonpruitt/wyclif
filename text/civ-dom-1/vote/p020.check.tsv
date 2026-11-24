@@ -1,0 +1,10 @@
+pos	rule	forms	support	voters	resolution
+5	R5	latinworks04wycl=existenciam | fordham=existenciam | iohanniswycliffe0002wycl=existenciam		3	plate
+26	R2	latinworks04wycl=perfeccionem | fordham=perfeccionem | iohanniswycliffe0002wycl=∅		3	accept
+27	R2	latinworks04wycl=secundam | fordham=secundam | iohanniswycliffe0002wycl=∅		3	accept
+79	R2	latinworks04wycl=sic | fordham=sic | iohanniswycliffe0002wycl=ssicro		3	accept
+106	R3	latinworks04wycl=deest | fordham=deest | iohanniswycliffe0002wycl=dees		3	plate
+112	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=mon		3	accept
+205	R3	latinworks04wycl=est | fordham=est | iohanniswycliffe0002wycl=es		3	plate
+222	R5	latinworks04wycl=tissimo | fordham=tissimo | iohanniswycliffe0002wycl=tissimo		3	plate
+226	DEL	latinworks04wycl=1 | fordham=∅ | iohanniswycliffe0002wycl=∅		3	accept

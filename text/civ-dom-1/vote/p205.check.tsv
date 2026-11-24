@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks04wycl=rapidissimas | fordham=rapidissimas		2	accept
+70	THIN	latinworks04wycl=rnunus | fordham=munus		2	plate
+71	THIN	latinworks04wycl=a | fordham=a		2	plate
+72	THIN	latinworks04wycl=mann | fordham=manu		2	plate
+75	R5	latinworks04wycl=aligena | fordham=aligena | iohanniswycliffe0002wycl=aligena		3	plate
+109	R2	latinworks04wycl=munera | fordham=munera | iohanniswycliffe0002wycl=z2fuzera		3	accept
+112	R2	latinworks04wycl=impius | fordham=impius | iohanniswycliffe0002wycl=znpius		3	accept
+114	R4	latinworks04wycl=ul | fordham=ut | iohanniswycliffe0002wycl=ul		3	plate
+117	R2	latinworks04wycl=iudicii | fordham=iudicii | iohanniswycliffe0002wycl=tudiciz		3	accept
+119	R5	latinworks04wycl=exod | fordham=exod | iohanniswycliffe0002wycl=exod		3	plate
+121	R2	latinworks04wycl=8 | fordham=8 | iohanniswycliffe0002wycl=∅		3	accept
+125	R2	latinworks04wycl=non | fordham=non | iohanniswycliffe0002wycl=uoz		3	accept
+126	R2	latinworks04wycl=accipies | fordham=accipies | iohanniswycliffe0002wycl=acezpzes		3	accept
+131	R2	latinworks04wycl=eiccecanl | fordham=excecant | iohanniswycliffe0002wycl=cexcecani		3	accept
+138	R2	latinworks04wycl=31 | fordham=3r | iohanniswycliffe0002wycl=31		3	accept
+155	R3	latinworks04wycl=reum | fordham=regum | iohanniswycliffe0002wycl=regum		3	plate
