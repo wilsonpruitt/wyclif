@@ -19,7 +19,7 @@ status: draft
 
 ## ¶1 · 317.2–317.9
 
-> [p. 317] Secundo sic argumentatur: ‘Oblaciones et decime deben‘tur clericis pro Christi ministerio subeundo; ergo et media ‘aptissima, in casu quo ille subtrahantur, aptanda sunt ad ‘illas debite exigendum: huiusmodi sunt excommunicacio‘nes; ergo licet excommunicare pro hiis temporalibus: multi ‘quidem subditi non darent decimas, nisi excommunicacio ‘deterreret; et sic periret divinum dominium ex defectu or‘gani ministrandi.’
+> [p. 317] Secundo sic argumentatur: ‘Oblaciones et decime debentur clericis pro Christi ministerio subeundo; ergo et media ‘aptissima, in casu quo ille subtrahantur, aptanda sunt ad ‘illas debite exigendum: huiusmodi sunt excommunicaciones; ergo licet excommunicare pro hiis temporalibus: multi ‘quidem subditi non darent decimas, nisi excommunicacio ‘deterreret; et sic periret divinum dominium ex defectu organi ministrandi.’
 
 [ENGLISH]
 

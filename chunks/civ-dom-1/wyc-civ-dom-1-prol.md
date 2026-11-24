@@ -21,14 +21,14 @@ status: translated
 
 **Occasion.** *De civili dominio* is the third of the twelve books of Wyclif's *Summa in theologia*
 (*tercius in ordine*, as the incipit and the explicit say), after *De mandatis divinis* and *De statu
-innocencie*, to which it refers as the first and second treatises (2.8, Poole's note). Poole defers the
+innocencie*, which it cites as the first and second treatises (*tractatu primo*, 2.8, with Poole's note; *tractatu secundo*, pp. 41, 62). Poole defers the
 question of date to his second volume. Modern accounts place Book I at Oxford c. 1375–76, after *De
 dominio divino* and before the five bulls of Gregory XI (May 1377), which condemned articles drawn
-chiefly from it `[verify]`.
+chiefly from it `[verify]`. It takes up, and turns, the lordship founded in grace of Richard FitzRalph's *De pauperie Salvatoris* `[verify]`.
 
 **The text.** Poole's edition (Wyclif Society, 1885) prints the book from a single manuscript,
 Vienna, Hofbibliothek cod. 1341 (Books I–II; Book III is in cod. 1340), in an early fifteenth-century
-Bohemian hand, corrected by a second hand before 1410 (Poole, Preface `[verify]`). With one witness
+hand, Bohemian by Poole's judgement; if it was written in Bohemia, it was corrected before 1410, by two or three correctors who, he holds, collated it with its exemplar, and he as a rule prints their readings (*2da manu*), giving the first hand's at the foot (Preface). With one witness
 Poole conjectured "far more freely than would be necessary in regard to most books", always giving the
 manuscript's reading (*cod.*) at the page foot; where he judged a passage corrupt and could not emend
 it he set an obelus (†), and each is noted here. The punctuation, capitals and paragraphing are his.
@@ -36,23 +36,24 @@ The folio-and-column marks of his margin are not reproduced. In the printed scri
 chapter numbers are Wyclif's; the verse numbers are Poole's. Our copy-text is Poole's printed text,
 read from the plates.
 
-**The move.** The book opens with two principles: divine law is presupposed by civil law, and natural
-lordship by civil lordship. Chapter 1 turns them into two truths to be used as principles for all that
-follows: that no one, as he is in mortal sin, has justice without qualification to the gift of God; and
-that anyone finally in grace has not only right to all the goods of God but has them in fact. The case
-is built from the relation itself: lordship just with respect to men presupposes lordship just with
-respect to God, and what is just with respect to God is just without qualification; the sinner is
-unjustly in every mode of his being, and so holds, uses and works unjustly whatever he holds, uses and
-works. Poole's note to p. 1 maps the course: the first truth occupies chs. 1–6, the second chs. 7–14,
-and the rules of charity (chs. 15–16) close the section. On this foundation the book then sets civil
-lordship as something superadded to natural lordship, and argues its limits: the community of goods,
-the endowments of the clergy, tithes and alms, the duty of temporal lords to take away goods a church
-abuses, excommunication, and (ch. 44) the authority of scripture over human law.
+**The move.** Poole reads the first division (chs. 1–16) as a commentary on the saying Augustine
+quotes, *Fidelis hominis totus mundus divitiarum est, infidelis autem nec obolus* (Preface; Wyclif
+quotes it at 5.22). Two principles head the book, divine law before civil law and natural lordship
+before civil lordship. Chapter 1 turns them into two truths, that no one in mortal sin has justice
+without qualification to the gift of God and that whoever is finally in grace has all the goods of
+God, and first fixes its terms: a man has right without qualification to a thing only while he holds
+it purely justly. The case is then built in two steps. From the qualified to the unqualified:
+lordship just with respect to men presupposes lordship just with respect to God, and what is just
+with respect to God is just without qualification. From being to having: the sinner is unjustly, so
+whatever he has, uses or does, he has, uses and does unjustly; and the conclusion is tested on a
+case, Peter, the unjust man who gives alms. The first truth runs through chs. 1–6, the second
+through chs. 7–14, and the rules of charity (chs. 15–16) close the division (Poole's note to p. 1);
+civil lordship, the book's title, is taken up only on that foundation.
 
-**Where it is answered.** In Gregory XI's bulls of 1377, whose condemned articles were drawn largely
-from this book, and in Wyclif's defences of them `[verify]`. Its doctrine of lordship founded in grace
-takes up and turns Richard FitzRalph's *De pauperie Salvatoris* `[verify]`. In English: extracts only
-(Penn 2019, and older selections).
+**Where it is answered.** In the bulls of Gregory XI of 22 May 1377, whose condemned articles were
+drawn largely from this book `[verify]`, and in Wyclif's replies to them `[verify]`; the Council of
+Constance (1415) condemned among his articles that no one is a civil lord while he is in mortal sin
+`[verify]`. In English: extracts only (Penn 2019, and older selections) `[verify]`.
 
 **The registrum and the side-notes.** After the treatise (pp. 443–460) stands a medieval
 *registrum*, a chapter-by-chapter summary that came down with the work; it is translated with its own

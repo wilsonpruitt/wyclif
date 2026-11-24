@@ -19,7 +19,7 @@ status: draft
 
 ## ¶1 · 274.9–275.4
 
-> [p. 274] Contra dicta obicitur tripliciter: videtur enim ‘quod secu‘lares contra ecclesiam hoc temptantes, excommunicari ‘debeant, cum destruccionem ecclesie machinantur; ymmo ‘quilibet ecclesiasticus debet, cum sancto Thoma Cantuari‘ensi, pro defensione iurium et libertatum ecclesie usque ad ‘martirium militare.’ Sed hic dicitur, quoad primum, quod non est possibile hominem excommunicari nisi excommunicetur primo et principaliter a se ipso. Demonstratur sic: Nemo potest ledi, vel peyorari, nisi peyoretur principaliter a se ipso, ut dicit Crisostomus et declaratum est tractatu secundo, [p. 275] capitulo ii.; sed omnis excommunicacio est magna peyoracio, cum secundum illam ponitur excommunicatus extra communionem fidelium; ergo nemo potest excommunicari, nisi primo et principaliter excommunicetur a se ipso.
+> [p. 274] Contra dicta obicitur tripliciter: videtur enim ‘quod seculares contra ecclesiam hoc temptantes, excommunicari ‘debeant, cum destruccionem ecclesie machinantur; ymmo ‘quilibet ecclesiasticus debet, cum sancto Thoma Cantuariensi, pro defensione iurium et libertatum ecclesie usque ad ‘martirium militare.’ Sed hic dicitur, quoad primum, quod non est possibile hominem excommunicari nisi excommunicetur primo et principaliter a se ipso. Demonstratur sic: Nemo potest ledi, vel peyorari, nisi peyoretur principaliter a se ipso, ut dicit Crisostomus et declaratum est tractatu secundo, [p. 275] capitulo ii.; sed omnis excommunicacio est magna peyoracio, cum secundum illam ponitur excommunicatus extra communionem fidelium; ergo nemo potest excommunicari, nisi primo et principaliter excommunicetur a se ipso.
 
 [ENGLISH]
 

@@ -1,8 +1,7 @@
 # TRANSLATOR CARD — one *De civili dominio* I chunk
 
 This card replaces reading CONVENTIONS, the pilot and Thakkar in full: it is their working core.
-Adapted from the *De eucharistia* card (2026-11-24; DRAFT until the first-chunk review in a fresh
-session: `_review/REVIEW-<first chunk>.md`). Read it, then `GLOSSARY.md`,
+Adapted from the *De eucharistia* card (2026-11-24; **reviewed 2026-11-24** on `prol` + `01-a`: `_review/REVIEW-prol-01a.md`). Read it, then `GLOSSARY.md`,
 then your scaffold (or your brief, which carries all three). Consult CONVENTIONS.md only when the card sends
 you there. Work in `~/wyclif`. Wyclif is approached with **daggers drawn**: the most recent English
 versions were "worse than useless" because of four error classes (below). Your English must survive
@@ -26,8 +25,8 @@ incipit and explicit say). English exists only in extracts (Penn 2019, savaged b
 Chunk ids: `prol` (p. 1: the incipit's two principles, *Ius divinum presupponitur iuri civili* / *Dominium
 naturale presupponitur dominio civili*), `01-a … 44-l` the forty-four chapters, `reg-a … reg-d` the registrum.
 
-- **pp. 1–442, the treatise.** Wyclif's case that lordship rests on grace: the unrighteous man has, properly
-  speaking, no lordship, and the righteous man in grace has lordship of all God's goods (chs. 1–14, Poole's
+- **pp. 1–442, the treatise.** Wyclif's case that lordship rests on grace: the unjust man has, properly
+  speaking, no lordship, and the just man in grace has lordship of all God's goods (chs. 1–14, Poole's
   note to p. 1), with the law of charity (chs. 15–16) and the doctrine of the community of goods; then
   civil lordship and its limits, the clergy's endowments, tithes and alms, the duty of temporal lords to take
   away the goods of a church that abuses them, excommunication, and (ch. 44) the authority of Scripture over
@@ -39,7 +38,7 @@ naturale presupponitur dominio civili*), `01-a … 44-l` the forty-four chapters
   chapter numerals and section letters stand in the margin and are not in the Latin.
 
 **One manuscript, no sigla.** Vienna, Hofbibliothek **cod. 1341** (Books I–II; Book III is cod. 1340), an
-early 15th-century Bohemian hand, corrected before 1410 (Poole, Preface `[verify]` the details). Its columns
+early 15th-century hand, Bohemian by Poole's judgement (two scribes; the hand changes at f. 96B); if written in Bohemia, corrected before 1410 by two or three correctors whom Poole holds to have collated it with its exemplar (Preface, read 2026-11-24). Its columns
 are cited **A, B** (recto) and **C, D** (verso): the margin sigla (`[107B`, `57A`) are folio-and-column marks,
 and `*` in the print marks where a column changes; neither is in the Latin. Poole's apparatus says **cod.**
 for the manuscript's reading.
@@ -55,6 +54,9 @@ plainly yields one, marked as ours.
 numbers: the readings (`16. que: cod. qua.`) and his source notes and comments, which are rich (Grosseteste
 quoted at length, cross-references "Cf. supra, p. 58, l. 14"). A reference Poole gives is `editor` in the
 ledger. The OCR of it is rough: read it for sense, and read the plate foot where a reading matters.
+⚠ Pages marked `[tesseract …]` were re-read from the image (the scan's OCR had lost them), rougher still; a page
+whose block looks cut short (it opens mid-note) has lost lines: read that plate foot before you call the variant
+list complete.
 ⚠ **Poole misnumbers his lines on pp. 319, 332 and 420** (off by one, one and five): the Latin's line
 numbers follow his print, so his apparatus still matches.
 
@@ -81,7 +83,10 @@ set `status: translated`; lint; report.
   unless it will not construe; the codex's reading (his *cod.*) is chosen only then, or where the source
   Wyclif quotes, read this session, agrees with it. Every departure gets a T note giving both readings.
   ⚠ Poole conjectures freely: where his conjecture and *cod.* both construe, follow Poole and give *cod.*
-  in a T note when the sense differs.
+  in a T note when the sense differs. ⚠ **2da manu.** Poole prints the correctors' readings as a rule, the first hand
+  going to the foot: `27. exigitur pro exigit emendatum 2da manu` = the print's *exigitur* is the corrector's, the
+  first hand wrote *exigit*; `15. pro distribucioni, distribucio 2da manu` = the print keeps the first hand, the
+  corrector wrote *distribucio*. Every 2da manu reading that touches the English gets a **T** note.
 - **The registrum (`reg-a … reg-d`) summarises chapters whose Latin is already established** in this
   directory. Where its ellipsis leaves a construal open, grep the chapter's `>` blocks, follow them, and cite
   the page in the **C** note: that is construal, not source verification, and one call.
@@ -126,10 +131,16 @@ set `status: translated`; lint; report.
    *decime* tithes, *decimacio, decimantes* · *ius patronatus* · *ecclesia* church (lower-case, tagged at its
    first occurrence in every chunk) · *sentencia* teaching · *concludere* infer · *maneries* kind ·
    *principaliter* · *sancti*.
-   Expected and without rows yet (render sensibly, untagged, propose): *iustus / iniustus* (the righteous /
-   the unrighteous man, as persons), *iuste* (justly / rightly), *occupare / occupacio* (occupy: Wyclif's word
-   for holding without title), *possidere / possessio*, *proprietas* (ownership), *usus / usufructus*,
-   *communicacio bonorum*, *tyrannus*, *bona fortune / nature / gracie*, *servitus*, *excommunicacio*,
+   **Ruled at the first-chunk review (2026-11-24):** *iusticia / iniusticia* **justice / injustice** (⛔ never
+   "righteousness": the virtue, the state of grace and the title are one thing in this book) · *iustus /
+   iniustus* just / unjust, the just man / the unjust man (⛔ not "righteous"; Poole's "unrighteous" is named once,
+   in the G note at 3.28) · *iuste / iniuste* justly / unjustly (not "rightly") · *occupare / occupacio* occupy /
+   occupation (neutral: the adverb says whether justly) · *quoad* with respect to · *ut sic* as such · *ius ad rem
+   / in re* right to / in a thing · *ratificacio* ratification (not *confirmacio*) · *bona fortune / nature /
+   gracie* goods of fortune / of nature / of grace · *opus extrinsecum* outward work · *intelligere per* mean by ·
+   *movere* (an argument) urge, raise · *bonum de genere* good in its kind (*bona de genere* merged into it).
+   Expected and without rows yet (render sensibly, untagged, propose): *possidere / possessio*, *proprietas*
+   (ownership), *usus / usufructus*, *communicacio bonorum*, *tyrannus*, *servitus*, *excommunicacio*,
    *dotacio*. The argument turns on **who holds what *iuste simpliciter* and who *civiliter* or
    *naturaliter***: one word each, never merged.
 2. **Connectives carry the argument.** ⛔ Never omit one, never turn one into filler.
@@ -155,7 +166,9 @@ set `status: translated`; lint; report.
    that only extends the same step is "and". ⚠ The commonest error in *De ecclesia* (close-out, ~50 of
    69 connective fixes): a *sed* that brings the minor premiss of a syllogism closed by *ergo / ideo /
    igitur* rendered "but". Before writing "but" for a *sed*, look ahead for the *ergo*: if one follows,
-   it is "now".
+   it is "now". In this book the syllogisms are often packed into one sentence (*Peccator solum illo modo quo
+   est possidet, sed qualitercunque est iniuste est, ergo …*, 2.21): the rule applies inside a sentence as much
+   as across sentences (the first-chunk review's one connective error was exactly this).
 3. **Ordinary words with a medieval sense:** GLOSSARY §D; look up any word whose classical and
    Wyclifite senses may differ, and propose additions.
 4. **Syntax:** construe before rendering (main verb, subject, what every relative and genitive hangs
@@ -166,7 +179,7 @@ set `status: translated`; lint; report.
    says in what way a man has (*simpliciter, iuste, civiliter, naturaliter, ewangelice, ficte, de facto*)
    is the thesis, and the opponents' answer is usually that it holds in one way and not another. Keep
    each adverb in its place, one rendering each, never dropped as filler; keep *habere* "have" and
-   *occupare* "occupy" apart (holding with and without title). ⛔ Never resolve "has lordship" into "owns"
+   *occupare* "occupy" apart (*habere* claims the thing; *occupare* is holding in fact, just or unjust as its adverb says: *iustam occupacionem civilem*, p. 7). ⛔ Never resolve "has lordship" into "owns"
    or "rules": *dominium* covers both, and the book is about that breadth.
    **Propositions in indirect speech** whose sense is under discussion: render as the quoted proposition
    ("who say 'a man in sin is a lord civilly'"), not "who say that …", which asserts it.
@@ -183,8 +196,7 @@ are Wyclif's, the verse numbers Poole's (he converted every scripture reference 
 
 - `[^n]` from 1, the marker placed in the same edit as its note, each opening with a type letter **with a
   full stop** (`**C.**`; the site strips only that form): **T** text · **C** construal · **G** glossary
-  (passage-specific only; otherwise a tag) · **S** source · **R** reception/context (the codex's
-  corrector or reader where Poole records it; Hus's or the Hussites' reuse where Poole notes it). A note that does two
+  (passage-specific only; otherwise a tag) · **S** source · **R** reception/context (a reader's marginal note where Poole records it, never a corrector's reading, which is **T**; Hus's or the Hussites' reuse where Poole notes it). A note that does two
   jobs takes the combined code (`**S/T.**`, `**C/S.**`; lint accepts it). The first occurrence of a CONTEXTUAL
   row in each chunk (*sentencia*, *inconveniens*) always gets its **C** note.
 - **Density: about one note per 70–100 Latin words**, fewer where the text is plain. Short, factual,
@@ -202,7 +214,7 @@ are Wyclif's, the verse numbers Poole's (he converted every scripture reference 
   Poole prints passages at the foot), **FitzRalph, *De pauperie Salvatoris*** (the source for lordship
   founded in grace; printed in the Society's *De dominio divino* volume, catalog slug `dominio-divino`),
   Gratian (C. 11 q. 3 on excommunication, C. 12 and C. 16 on church goods, C. 23), Bernard *De
-  consideratione*, Aristotle (*Ethics*, *Politics*), Gregory *Moralia*, Chrysostom, and Wyclif's own *De
+  consideratione*, Aristotle (*Ethics*, *Politics*; ⚠ Poole cites the *Ethics* by an older chapter division, *Eth. Nic.* v. 3 for Bekker's V.1: give the Bekker form, say it is ours, keep Poole's in the note), Gregory *Moralia*, Chrysostom, and Wyclif's own *De
   dominio divino* ("tractatu tercio de Dominio divino"). Each of these is `to-verify` until read.
 
 ## Model of register
@@ -212,13 +224,13 @@ it for that only (it predates some GLOSSARY rulings; **GLOSSARY governs**). **Th
 incipit and the two principles), carries the `## Headnote` for the whole volume; `reg-a` carries a short
 headnote for the registrum. The headnote (CONVENTIONS §12 order: occasion, text, the work's move, where it is
 answered; date, editor, the single manuscript, Poole's conjectures and obelus, the registrum, the side-notes
-not reproduced), each unverified claim marked `[verify]`. ⛔ Not the card's summary: "the move" is how Book I
+not reproduced), each unverified claim marked `[verify]`; ~300 words at most. Poole's Preface reads the first division as a commentary on Augustine's *Fidelis hominis totus mundus divitiarum est* (quoted at 5.22). ⛔ Not the card's summary: "the move" is how Book I
 *builds* its case, and the date is the modern dating (Poole defers the question to his second volume), `[verify]`.
 
 ## Transcription notes
 
 The variant list is either complete against the page-foot apparatus or headed "selected"; none that affects the
-English may be left out. Plate readings and fixes to the Latin (stray stops that were ink flecks) are recorded
+English may be left out. A run the front matter says "stood by rule" is identified here (page.line and the printed words), never "not identified": the coordinator lists them in your brief's header or you find it by the Latin. Plate readings and fixes to the Latin (stray stops that were ink flecks) are recorded
 there.
 
 ## Side-notes

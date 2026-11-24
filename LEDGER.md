@@ -2289,9 +2289,10 @@ identification, carried over) · `to-verify` (from memory or secondhand; not yet
 | Lprol-2 | prol / headnote | Gregory XI's bulls (May 1377) condemned articles drawn chiefly from this book | to-verify | check |
 | Lprol-3 | prol / headnote | cod. 1341: early 15th-century Bohemian hand, corrected before 1410 | to-verify | Poole, Preface pp. vii–x (OCR read 2026-11-24 by the coordinator: matches) |
 | Lprol-4 | prol / headnote | the lordship-in-grace doctrine takes up FitzRalph's *De pauperie Salvatoris* | to-verify | check |
-| L01a-1 | 01-a n. 3 | *tractatu primo, cap. iii* = *De mandatis divinis*, ch. 3 | editor | Poole 2.8 |
-| L01a-2 | 01-a n. 5 | Aristotle, *De anima* II.4, *vivere viventibus est esse* | editor | Poole 2.27 |
-| L01a-3 | 01-a n. 8 | *Eth. Nic.* V.1, justice outshines the evening star | to-verify | no editor note |
-| L01a-4 | 01-a n. 10 | Augustine, *In Ioh. tract.* 1 §13, *peccatum nihil est…* | to-verify | check the § number |
-| L01a-5 | 01-a n. 16 | *Eth. Nic.* V, justice is all virtue (Poole "v. 3") | editor | Poole 4.18 |
-| L01a-6 | 01-a n. 16 | Chrysostom, *Hom. in Matth.* 16 §4 | editor | Poole 4.18 (Montfaucon vol. vii, 209 A) |
+| L01a-1 | 01-a n. 4 | *tractatu primo, cap. iii* = *De mandatis divinis*, ch. 3 | editor | Poole 2.8 |
+| L01a-2 | 01-a n. 6 | Aristotle, *De anima* II.4, *vivere viventibus est esse* | editor | Poole 2.27 |
+| L01a-3 | 01-a n. 9 | *Eth. Nic.* V.1, justice outshines the evening star | editor | Poole 3.7 |
+| L01a-4 | 01-a n. 11 | Augustine, *In Ioh. tract.* 1 §13, *peccatum nihil est…* | editor | Poole 3.21 |
+| L01a-5 | 01-a n. 19 | *Eth. Nic.* V, justice is all virtue (Poole "v. 3") | editor | Poole 4.18 |
+| L01a-6 | 01-a n. 19 | Chrysostom, *Hom. in Matth.* 16 §4 | editor | Poole 4.18 (Montfaucon vol. vii, 209 A) |
+| L01a-7 | 01-a n. 1 | *ius ad bonum aliquod vel in illo* = the canonists' *ius ad rem / ius in re* | to-verify | canonists (Hostiensis?); check |

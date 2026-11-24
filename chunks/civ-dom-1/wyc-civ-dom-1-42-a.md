@@ -49,7 +49,7 @@ status: draft
 
 ## ¶6 · 338.27–339.3
 
-> [p. 338] Secunda responsio dicit quod ‘sacerdos tenetur prosequi ‘pro iure ecclesie; et occupacio, ut sic, est plus meritoria ‘quam actus contemplacionis; mediumque acute ac expedite ‘exigendi per excommunicacionem est eo apcius quo resti‘tuit sua iura paracius.’ Hic dicitur quod si communitas cleri abutitur oblacionibus vel decimis quas capit de laicis, [p. 339] est iustum quod non sic prosequantur vel habeant dicta bona. Unde eo ipso quod quis nimis solicite preter legem Christi pro illis prosequitur, perdit ius ad ipsas repetendum vel possidendum.
+> [p. 338] Secunda responsio dicit quod ‘sacerdos tenetur prosequi ‘pro iure ecclesie; et occupacio, ut sic, est plus meritoria ‘quam actus contemplacionis; mediumque acute ac expedite ‘exigendi per excommunicacionem est eo apcius quo restituit sua iura paracius.’ Hic dicitur quod si communitas cleri abutitur oblacionibus vel decimis quas capit de laicis, [p. 339] est iustum quod non sic prosequantur vel habeant dicta bona. Unde eo ipso quod quis nimis solicite preter legem Christi pro illis prosequitur, perdit ius ad ipsas repetendum vel possidendum.
 
 [ENGLISH]
 

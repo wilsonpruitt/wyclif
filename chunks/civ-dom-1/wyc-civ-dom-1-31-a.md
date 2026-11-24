@@ -43,7 +43,7 @@ status: draft
 
 ## ¶5 · 220.31–221.9
 
-> [p. 220] Secundo principaliter obicitur per hoc quod ‘videtur ex ‘dictis idem ius, eadem merita, et eadem peccata in numero ‘redire post sui disicionem; quod videtur impossibile cum ‘instans vel tempus individuans non potest redire: et [p. 221] ‘consequencia sic probatur quod peccans post graciam ‘baptismatis perdit tam ius quam dominium, dum incidit in ‘mortale; et propter revocacionem ad graciam per peni‘ tenciam tam ius quam dominium reviviscit: ymmo, de ‘iure hereditario sopito ante graciam baptismalem, videtur ‘mirabile quomodo generatur defunctis parentibus, quia ‘gracia baptismalis per se non generat nisi pure dominium ‘ewangelicum, non civile; et conformis videtur racio de ‘merito et peccato.’
+> [p. 220] Secundo principaliter obicitur per hoc quod ‘videtur ex ‘dictis idem ius, eadem merita, et eadem peccata in numero ‘redire post sui disicionem; quod videtur impossibile cum ‘instans vel tempus individuans non potest redire: et [p. 221] ‘consequencia sic probatur quod peccans post graciam ‘baptismatis perdit tam ius quam dominium, dum incidit in ‘mortale; et propter revocacionem ad graciam per penitenciam tam ius quam dominium reviviscit: ymmo, de ‘iure hereditario sopito ante graciam baptismalem, videtur ‘mirabile quomodo generatur defunctis parentibus, quia ‘gracia baptismalis per se non generat nisi pure dominium ‘ewangelicum, non civile; et conformis videtur racio de ‘merito et peccato.’
 
 [ENGLISH]
 
