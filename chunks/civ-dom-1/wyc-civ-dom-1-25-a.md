@@ -77,11 +77,11 @@ But further, one must beware of the general little fox which poisons the [bride]
 
 [^17]: **S.** The little fox: Cant. 2:15, "catch us the little foxes that destroy the vines" (our identification). *Sponsa*, ruled "bride".
 
-[^18]: **R/T.** *Venenati*: "poisoned" after the endowment recalls the story of the voice heard at Constantine's donation, "today poison is poured into the church", which Wyclif cites elsewhere (our identification; LEDGER L25a-2, to-verify). *Qui* (180.22) is Poole's; the manuscript reads *quod*. The parenthesis has no verb (*venenati* [*sunt*]). The pastors' claim is given as their words.
+[^18]: **R/T.** *Venenati*: "poisoned" after the endowment recalls the story of the voice heard at Constantine's donation, "today poison is poured into the church", which Wyclif cites elsewhere (as at *De ecclesia* ch. 16, Loserth p. 370, *de voce angeli dicentis quod in die illius dotacionis diffusum est venenum in ecclesia sancta Dei*, a story he takes from Higden, *Cestrensis*; LEDGER L25a-2, verified). *Qui* (180.22) is Poole's; the manuscript reads *quod*. The parenthesis has no verb (*venenati* [*sunt*]). The pastors' claim is given as their words.
 
 [^19]: **C.** *Quam vitam activam vivant*: the relative is attracted to *vitam activam*, "[which is] the active life they are to live"; the subjunctives *vivant … serviant* run on from the pastors' claim. *Parciendo* = *partiendo*, sharing out. *Cum vultu, cultu, et victu*: look, dress (*cultus*, attire, not the *cultus divinus* above) and fare. *Trutannus*, ruled "vagabond"; *discoli*, "froward".
 
-[^20]: **S.** Gregory, *Hom. in Ezech.* II.2.8: "the active life is to give bread to the hungry, to teach the ignorant the word of wisdom, to correct the erring …" (Poole, 181.1; LEDGER L25a-3, editor). *Secularia desideria*: Tit. 2:12, "worldly desires" (our identification). "Meditate … in the law of the Lord": Ps. 1:2. The spiders' webs: Isa. 59:5, taken up in 25-b. *Textant* = *texant*. *Fucus*, ruled "disguise; pretence".
+[^20]: **S.** Gregory, *Hom. in Ezech.* II.2.8: "the active life is to give bread to the hungry, to teach the ignorant the word of wisdom, to correct the erring …" (Poole, 181.1; PL 76, 953; LEDGER L25a-3, verified). *Secularia desideria*: Tit. 2:12, "worldly desires" (our identification). "Meditate … in the law of the Lord": Ps. 1:2. The spiders' webs: Isa. 59:5, taken up in 25-b. *Textant* = *texant*. *Fucus*, ruled "disguise; pretence".
 
 ## Transcription notes
 

@@ -49,7 +49,7 @@ But we [curates]{g:curatus} above all ought to attend to the prophecy of Psalm 2
 
 ## Notes
 
-[^1]: **S/T.** Isa. 38:12 and Job 7:6, Douay. Gregory, *Moralia* VIII.11 (§26 in Poole), on Job 7:6: "the time of the flesh is fitly compared to a web … the web, bound below and above, is fastened to two beams that it may be woven; but the more what is woven is rolled up below, the more what is to be woven is unrolled above" (Poole, 181.8, who prints the passage; LEDGER L25b-1, editor). Wyclif's "chapter 10" differs from Poole's 11; *x.* is Poole's from a correction in the margin of the manuscript, whose text reads *1°* (181.8); *vii.* in the Job reference is Poole's for the manuscript's *8* (181.9). *Quod notabiliter Gregorius … exponens* has no main verb; "[treats]" supplies it.
+[^1]: **S/T.** Isa. 38:12 and Job 7:6, Douay. Gregory, *Moralia* VIII.11 (§26 in Poole), on Job 7:6: "the time of the flesh is fitly compared to a web … the web, bound below and above, is fastened to two beams that it may be woven; but the more what is woven is rolled up below, the more what is to be woven is unrolled above" (Poole, 181.8, who prints the passage; PL 75, 816; LEDGER L25b-1, verified). Wyclif's "chapter 10" differs from Poole's 11; *x.* is Poole's from a correction in the margin of the manuscript, whose text reads *1°* (181.8); *vii.* in the Job reference is Poole's for the manuscript's *8* (181.9). *Quod notabiliter Gregorius … exponens* has no main verb; "[treats]" supplies it.
 
 [^2]: **S/T.** 2 Pet. 1:14: Wyclif reads *Sum certus quod velox est deposicio thabernaculi mei* where the Vulgate has *certus quod velox est depositio tabernaculi mei* (Douay "Being assured that the laying away of this my tabernacle is at hand"); the English follows his *sum*. The chapter *i.* is Poole's for the manuscript's *2°* (181.13). *Complexio radicalis*: the root temperament of the body, on which length of life depends (cf. the ruled *humidum radicale*); Gregory's lower beam.
 
@@ -65,13 +65,13 @@ But we [curates]{g:curatus} above all ought to attend to the prophecy of Psalm 2
 
 [^8]: **T.** *Mortalibus* (182.26) is supplied in the margin by the second hand. *Ex nobis dubio*, "for all we know", the first-person form of the ruled *ex sibi dubio*.
 
-[^9]: **S.** *Tractatu primo, quinto capitulo*: the *De mandatis divinis* by Poole's identification of the *tractatus primus* (2.8); the passage on the devil weaving man's life is not checked, and Wyclif's chapter numbers for that work often differ from Loserth's by one (LEDGER L25b-2, to-verify).
+[^9]: **S.** *Tractatu primo, quinto capitulo*: the *De mandatis divinis* by Poole's identification of the *tractatus primus* (2.8); Loserth's ch. 5 too (pp. 37–38). It treats temptation (Jas. 1:14) and sin as a weave, the eternal law its warp and the sinful act its weft. The devil and the stubble are not there in so many words (LEDGER L25b-2, verified).
 
 [^10]: **S/C.** Ps. 89:9 and Ps. 38:12, Douay. "Troubled about very many things": Luke 10:41, of Martha (our identification). The harts: Ps. 41:2, "As the hart panteth after the fountains of water" (Poole, 183.8, by the Hebrew numbering, Ps. 42:1). The three marks of the spider (putrid begetting, many feet, venom) are matched in sinners. *Tactas* (183.4) is Poole's for the manuscript's *tactus*.
 
-[^11]: **S.** "Above, chapter 18": Poole (183.10) gives f. 40 C of the manuscript, on human tradition arising on occasion of sin (LEDGER L25b-3, editor). Matt. 6:5, Douay, with Wyclif's *in sinagogis et angulis* (the Vulgate has *stantes orare*, Douay "to stand and pray").
+[^11]: **S.** "Above, chapter 18": Poole (183.10) gives f. 40 C of the manuscript, on human tradition arising on occasion of sin (LEDGER L25b-3, verified). Matt. 6:5, Douay, with Wyclif's *in sinagogis et angulis* (the Vulgate has *stantes orare*, Douay "to stand and pray").
 
-[^12]: **S/G.** Wyclif joins the end of Ps. 38:12 (*verumtamen vane conturbatur omnis homo*) to Ps. 38:7 (*thesaurizat, et ignorat cui congregabit ea*); the English is Douay's for both. Douay's "storeth up" stands inside the verse against the ruled *thezaurizare*, "lay up in store". "Made clear above": Poole (183.21) gives as an example f. 45 B, C of the manuscript (LEDGER L25b-4, editor).
+[^12]: **S/G.** Wyclif joins the end of Ps. 38:12 (*verumtamen vane conturbatur omnis homo*) to Ps. 38:7 (*thesaurizat, et ignorat cui congregabit ea*); the English is Douay's for both. Douay's "storeth up" stands inside the verse against the ruled *thezaurizare*, "lay up in store". "Made clear above": Poole (183.21) gives as an example f. 45 B, C of the manuscript (ch. 20, where riches and friends fail a man, friends by death, by want of power or by ingratitude; LEDGER L25b-4, verified).
 
 [^13]: **S/T.** John 18:14 (Poole, 183.25, who compares John 11:48–50); John 19:7, Douay, without its last clause. *Dedit* is Poole's; the manuscript reads *dicit* (abbreviated, 183.25), "Caiphas gives the counsel". The *et* of *scribe et Pharisei* (183.24) is Poole's addition.
 
@@ -89,9 +89,9 @@ But we [curates]{g:curatus} above all ought to attend to the prophecy of Psalm 2
 
 [^20]: **S.** Isa. 59:6, "Their webs shall not be for clothing" (our identification), follows the verse just quoted. The wedding garment: Matt. 22:11–12, here charity.
 
-[^21]: **S.** "Rest for souls": Matt. 11:29. "Above, chapter 15": the law of Christ as man's only salvation (LEDGER L25b-5, to-verify; Poole gives no reference here).
+[^21]: **S.** "Rest for souls": Matt. 11:29. "Above, chapter 15": the close of ch. 15 (f. 35 D), where charity is the wedding garment, without which every use of God's goods is abuse (LEDGER L25b-5, verified; Poole gives no reference here).
 
-[^22]: **C.** *Sistit sanguinem peccatorum*: cobweb was laid on wounds to stanch bleeding (LEDGER L25b-6, to-verify); *peccatorum* may be "of sins" or "of sinners"; "sins" is taken, the human law checking the outflow of offences. *Amicicia*, ruled "friendship".
+[^22]: **C.** *Sistit sanguinem peccatorum*: cobweb was laid on wounds to stanch bleeding (a folk remedy; LEDGER L25b-6, untraced); *peccatorum* may be "of sins" or "of sinners"; "sins" is taken, the human law checking the outflow of offences. *Amicicia*, ruled "friendship".
 
 ## Transcription notes
 

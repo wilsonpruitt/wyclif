@@ -1,0 +1,1513 @@
+# Translation brief: civ-dom-1 27-a–28-b
+
+You translate these 4 chunk(s) of Wyclif's *Tractatus de civili dominio, liber primus* in a single pass. Everything you need is in this file:
+the working card, the glossary rows these chunks use, and for each chunk its scaffold and the editor's
+apparatus for its pages. Work so as to use few tool calls:
+
+1. Read this brief once (it is the only file you need to read, unless the card names one for your chunk).
+2. For each chunk, write the COMPLETE chunk file ONCE with the Write tool to its path (given in the chunk's
+   header below): the scaffold with `status: translated`, the title, the English after every Latin block,
+   headings and side-notes as the card says, Notes, and Transcription notes, in the card's
+   layout. Never alter the Latin. Do not make a series of small edits.
+3. Use the apparatus given here for variants (the card's rule: a variant that gives the sense is translated
+   with a T note citing the siglum; otherwise translate the print and flag it). Open a plate image only if a
+   word cannot be construed at all from the print plus the apparatus; otherwise flag it as a Latin doubt.
+4. Scripture: quote the Douay-Rheims as you know it. At the END, check every reference you quoted in ONE
+   command: `cd /Users/wilsonpruitt/wyclif && .venv/bin/python scripts/w3/bible.py "Ref 1" "Ref 2" ...` and fix any wording
+   that differs, in the same chunk file (this is the one allowed round of edits).
+5. Run `cd /Users/wilsonpruitt/wyclif && .venv/bin/python scripts/w3/lint.py chunks/civ-dom-1/wyc-civ-dom-1-27-a.md chunks/civ-dom-1/wyc-civ-dom-1-27-b.md chunks/civ-dom-1/wyc-civ-dom-1-28-a.md chunks/civ-dom-1/wyc-civ-dom-1-28-b.md` once and fix what it reports.
+6. Final message: per chunk, the ledger rows (table: id | chunk / note | claim | status | how / next step),
+   glossary proposals, Latin doubts, and a one-line note of anything the coordinator must decide.
+
+Standing rules (from the *De ecclesia* briefs, 2026-10-02):
+- Do NOT search the Patrologia or other sources; a separate checker verifies them afterwards. Give the
+  editor's reference, the modern form in the English, and "to be checked" with a fresh LEDGER id per item
+  (never reuse an id).
+- Notes open with their bold class codes, `**S/C.**`, never bare letters mid-note. No process words in
+  the notes ("the report", "the coordinator", "brief").
+- OCR scars (stray English or margin letters, line numbers read as words, glued or broken words,
+  numerals read as letters) stay out of the chunk: translate the print's word and list each scar in your
+  final message only (page.line, token, likely print reading). The coordinator fixes the Latin.
+- Flag every place the established Latin may have LOST a word (it does not construe, especially at a page
+  head or foot) or DOUBLED one: page.line and the suspicion. Translate the print as it stands; supply a
+  missing word only in brackets with a T note. The editor's print governs; list any departure.
+
+
+## The working card
+
+# TRANSLATOR CARD — one *De civili dominio* I chunk
+
+This card replaces reading CONVENTIONS, the pilot and Thakkar in full: it is their working core.
+Adapted from the *De eucharistia* card (2026-11-24; **reviewed 2026-11-24** on `prol` + `01-a`: `_review/REVIEW-prol-01a.md`). Read it, then `GLOSSARY.md`,
+then your scaffold (or your brief, which carries all three). Consult CONVENTIONS.md only when the card sends
+you there. Work in `~/wyclif`. Wyclif is approached with **daggers drawn**: the most recent English
+versions were "worse than useless" because of four error classes (below). Your English must survive
+a hostile reader with the Latin open.
+
+## Work lean (cost is per tool call: each call re-sends your whole context)
+
+1. One call reading what you need (the brief, or CARD + GLOSSARY + scaffold).
+2. **One** `bible.py` call with every scripture reference you need (it takes many refs).
+3. Plates **only** for a Latin doubt the print plus apparatus cannot settle.
+4. Write each finished chunk in **one** Write of the whole file (Latin blocks copied unchanged).
+5. Lint once; fix; done. Draft in your head, not in the file.
+
+## The volume
+
+*Tractatus de civili dominio, liber primus*, ed. Reginald Lane Poole (Wyclif Society, 1885), from the plates
+of archive.org `latinworks04wycl` (**leaf = page + 39**; leaf images in `text/civ-dom-1/raw/leaves/`).
+Book I of three; the third of the twelve books of Wyclif's *Summa in theologia* (*tercius in ordine*, as the
+incipit and explicit say). English exists only in extracts (Penn 2019, savaged by Thakkar; older selections).
+
+Chunk ids: `prol` (p. 1: the incipit's two principles, *Ius divinum presupponitur iuri civili* / *Dominium
+naturale presupponitur dominio civili*), `01-a … 44-l` the forty-four chapters, `reg-a … reg-d` the registrum.
+
+- **pp. 1–442, the treatise.** Wyclif's case that lordship rests on grace: the unjust man has, properly
+  speaking, no lordship, and the just man in grace has lordship of all God's goods (chs. 1–14, Poole's
+  note to p. 1), with the law of charity (chs. 15–16) and the doctrine of the community of goods; then
+  civil lordship and its limits, the clergy's endowments, tithes and alms, the duty of temporal lords to take
+  away the goods of a church that abuses them, excommunication, and (ch. 44) the authority of Scripture over
+  human law. A **treatise**: Wyclif speaks in the first person, states conclusions, raises objections (often
+  in long quoted runs, every line opening with ‘) and answers them. From ch. 22 some chapters carry an italic
+  title under the numeral; it is part of the heading: give its English in the heading.
+- **pp. 443–460, the registrum** (*Explicit registrum suum proprium super primo libro de civili dominio*): a
+  medieval summary, chapter by chapter, that came down with the work. Translate it like the text. Its
+  chapter numerals and section letters stand in the margin and are not in the Latin.
+
+**One manuscript, no sigla.** Vienna, Hofbibliothek **cod. 1341** (Books I–II; Book III is cod. 1340), an
+early 15th-century hand, Bohemian by Poole's judgement (two scribes; the hand changes at f. 96B); if written in Bohemia, corrected before 1410 by two or three correctors whom Poole holds to have collated it with its exemplar (Preface, read 2026-11-24). Its columns
+are cited **A, B** (recto) and **C, D** (verso): the margin sigla (`[107B`, `57A`) are folio-and-column marks,
+and `*` in the print marks where a column changes; neither is in the Latin. Poole's apparatus says **cod.**
+for the manuscript's reading.
+
+**Poole's text.** With a single witness Poole conjectured "far more freely than would be necessary in regard
+to most books", always naming the manuscript's reading at the foot (`16. que: cod. qua.`). Punctuation,
+capitals and paragraphing are his, not the manuscript's. Scripture references are his (roman chapter +
+verse); other references are the manuscript's. **`†` is Poole's obelus**: a passage he judged corrupt and
+could not emend. Translate the print and give a **T** note on every †; propose a sense only if the Latin
+plainly yields one, marked as ours.
+
+**The page foot** (in your brief as "apparatus", by page) has two blocks, both keyed to Poole's **line**
+numbers: the readings (`16. que: cod. qua.`) and his source notes and comments, which are rich (Grosseteste
+quoted at length, cross-references "Cf. supra, p. 58, l. 14"). A reference Poole gives is `editor` in the
+ledger. The OCR of it is rough: read it for sense, and read the plate foot where a reading matters.
+⚠ Pages marked `[tesseract …]` were re-read from the image (the scan's OCR had lost them), rougher still; a page
+whose block looks cut short (it opens mid-note) has lost lines: read that plate foot before you call the variant
+list complete.
+⛔ **The readings block is lost from the OCR on most pages** (found in wave 1, 2026-11-24): the "apparatus" text
+usually keeps only the commentary. Read Poole's readings from the plate strip for every page,
+`text/civ-dom-1/readings_strips/pNNN.jpg`. Your brief's last section says how.
+⚠ **Wyclif's chapter numbers for the *tractatus primus* (*De mand. div.*) often miss Loserth's edition by one**
+(his iii = Loserth ch. 2, his vi = ch. 5; found four times by wave 8): locate the matter, give Loserth's chapter,
+and say in the note that Wyclif's number differs. Never "correct" Wyclif's numeral in the English.
+⚠ **Poole misnumbers his lines on pp. 319, 332 and 420** (off by one, one and five): the Latin's line
+numbers follow his print, so his apparatus still matches.
+
+**Side-notes: not reproduced.** Poole's margin is a running English abstract of the whole book (~24,700
+words). As with Harris's in *De incarn.*, it is not translated or shown; the headnote says so once.
+
+## The job
+
+The Latin in your scaffold is **established and frozen** (blind transcription of the plates, checked word
+by word against Fordham's text to p. ~300 and a two-scan vote throughout; residue read on the plate). Fill `[TITLE]` (short, lower case: "no one in
+mortal sin has lordship"), each `[ENGLISH]`, the notes and the transcription notes;
+set `status: translated`; lint; report.
+
+- **Headings:** keep `## ¶k · range` exactly. **Never change a range; never split a paragraph.**
+- **Never alter the Latin.** A transcription error you find (a stray mark, a broken word, a side-note
+  word in the text) is REPORTED, never repaired in your file: the coordinator repairs the transcription
+  (`text/civ-dom-1/bt/pNNN.txt`) and refreshes the chunk's Latin. A word that looks wrong: read the
+  apparatus for that line first; then, if still doubtful, the plate (`text/civ-dom-1/raw/leaves/nLEAF.jpg`,
+  LEAF = page + 39 padded to four digits: p. 1 = `n0040.jpg`). The manuscript's reading (Poole's *cod.*) that gives
+  the sense → translate it + **T** note; a compelling emendation → translate it + **T** note "(our
+  emendation)"; neither → translate the print and flag it. Never smooth nonsense into sense. Report every
+  such case. **Poole's printed text governs** (as for the Loserth volumes, ruled 2026-10-02; the
+  manuscripts-outrank-the-print rule is Harris's volumes only): translate it, his conjectures included,
+  unless it will not construe; the codex's reading (his *cod.*) is chosen only then, or where the source
+  Wyclif quotes, read this session, agrees with it. Every departure gets a T note giving both readings.
+  ⚠ Poole conjectures freely: where his conjecture and *cod.* both construe, follow Poole and give *cod.*
+  in a T note when the sense differs. ⚠ **2da manu.** Poole prints the correctors' readings as a rule, the first hand
+  going to the foot: `27. exigitur pro exigit emendatum 2da manu` = the print's *exigitur* is the corrector's, the
+  first hand wrote *exigit*; `15. pro distribucioni, distribucio 2da manu` = the print keeps the first hand, the
+  corrector wrote *distribucio*. Every 2da manu reading that touches the English gets a **T** note.
+- **The registrum (`reg-a … reg-d`) summarises chapters whose Latin is already established** in this
+  directory. Where its ellipsis leaves a construal open, grep the chapter's `>` blocks, follow them, and cite
+  the page in the **C** note: that is construal, not source verification, and one call.
+- **English layout:** `[N]` at the same word as `[p. N]` in the Latin (the chunk's first `[p. N]` is
+  implicit). Supplied words in `[brackets]`, sparingly, ⛔ never in italics. **Quotations** (a quotation running on across ¶s or into the next chunk opens each ¶ with a double quote and closes only at its end; quotations inside it take single quotes) in quotation
+  marks. Your brief carries Poole's **italic runs** per page where the scan's OCR gives them (rough;
+  ⚠ page numbers drift: a run not in your page's Latin belongs to a neighbouring page): they are
+  the editor's judgement of where a quotation runs, not the manuscript's: follow them by default, depart
+  where the source shows otherwise (say so in a note). Reviews do not check quotation bounds against the
+  italics. Italicised scripture inside indirect speech is quoted too; where quoting would garble the
+  sentence, leave it unquoted and give the reference in an **S** note.
+- **Ordinals:** a degree-sign ordinal can print or OCR like a two-digit number (*30 et 10* = 3° and 1°).
+  Read both forms the same way, and check the plate when a citation looks impossible.
+- **Formulae of the disputation** (ruled 2026-10-01; fixed renderings, tagged only where GLOSSARY has a
+  row): *instatur* "it is objected" · *obicitur* "it is objected" · *arguitur* "it is argued" (with
+  *per*: GLOSSARY) · *dicitur* "it is said" (in an answer: "the answer is") · *respondetur* "the reply is"
+  · *conclusio* "conclusion" · *antecedens / consequens* "antecedent / consequent" · *consequencia*
+  "inference", ⛔ never "consequence" · *patet* "it is clear" · *supponitur* "it is supposed" ·
+  *probatur* "proof:" or "it is proved" · *confirmatur* "this is confirmed" · *solvit / dissolvit* (an objection) "resolves", both (never "answers", which belongs to *respondetur / dicitur*).
+- **A source note says only what the Latin says about the source** (who narrates, which book, which work)
+  and leaves the rest to the ledger: never supply a story the Latin rules out (*narratum a beato Gregorio*:
+  Gregory narrates).
+- **Citation formulae:** *ubi supra* "in the place cited above" (⛔ never a claim about where a passage
+  stands), *ut supra* "as above", *infra* "below". *Utrobique* "on both sides / in both places".
+
+## The four error classes (Thakkar) — check every sentence
+
+1. **Terms:** GLOSSARY.md governs, one term one rendering. Tag the **first occurrence in the chunk** of
+   every §A–C term: `[accident]{g:accidens}`; a multi-word key is lower case with hyphens, `{g:corpus-christi}`, `{g:a-simili}` (lint rejects spaces); never nest brackets inside a tag (`[form [sounds] with]{g:k}` breaks the site): tag the bare word. The key must exist in GLOSSARY.md. ⛔ A `(LEDGER …)` reference goes only in a note, never in the English running text. A term that looks
+   technical but has no row: render it sensibly, untagged, and propose it in your report.
+   **CONTEXTUAL** rows hold two senses English splits: choose by context and write a **C** note at the
+   first occurrence in the chunk and wherever it leans to the other sense (the dikaiosune rule,
+   CONVENTIONS §6).
+   Rows that already exist and bear on this volume (**the volume's own vocabulary**): *dominium*
+   **lordship** (never "dominion") · *dominus / dominari* lord / exercise lordship (*lord it* where
+   pejorative: note it) · *dominium civile / naturale / evangelicum* civil / natural / evangelical lordship ·
+   *civilitas* civil standing · *ius* right / law (⚠ two senses: the note picks one wherever it matters) ·
+   *ius poli / ius fori* · *lex Dei / lex Christi / lex evangelica* · *lex gracie* · *gracia gratificans*
+   grace that makes pleasing · *caritas* charity (⛔ never "love") · *temporalia* temporal goods · *temporales
+   domini* temporal lords (apart from *mundani domini* worldly lords) · *clerus / clericus*; *clerus cesareus*
+   · *elemosina* alms and its family (*elemosinarius, elemosinans, elemosinatus*, *elemosina perpetua*) ·
+   *decime* tithes, *decimacio, decimantes* · *ius patronatus* · *ecclesia* church (lower-case, tagged at its
+   first occurrence in every chunk) · *sentencia* teaching · *concludere* infer · *maneries* kind ·
+   *principaliter* · *sancti*.
+   **Ruled at the first-chunk review (2026-11-24):** *iusticia / iniusticia* **justice / injustice** (⛔ never
+   "righteousness": the virtue, the state of grace and the title are one thing in this book) · *iustus /
+   iniustus* just / unjust, the just man / the unjust man (⛔ not "righteous"; Poole's "unrighteous" is named once,
+   in the G note at 3.28) · *iuste / iniuste* justly / unjustly (not "rightly") · *occupare / occupacio* occupy /
+   occupation (neutral: the adverb says whether justly) · *quoad* with respect to · *ut sic* as such · *ius ad rem
+   / in re* right to / in a thing · *ratificacio* ratification (not *confirmacio*) · *bona fortune / nature /
+   gracie* goods of fortune / of nature / of grace · *opus extrinsecum* outward work · *intelligere per* mean by ·
+   *movere* (an argument) urge, raise · *bonum de genere* good in its kind (*bona de genere* merged into it).
+   Wave 1 (2026-11-24): *dare / dacio* give / giving · *donare / donacio* bestow / bestowal (*gratuita dacio*;
+   the pair is kept apart: *mundo dat, ecclesie donat*) · *prestare / prestarius* lend / borrower (in the
+   giving argument; of an abstract object, grant / provide by sense) · *gratus* pleasing (to God), the pair of
+   *ingratus* · *tyrannisare* tyrannize · *dotarius* the endowed holder · *pollitici* politic men.
+   Wave 2: *traditor* traitor (not *proditor*) · *iuste moraliter / naturaliter* justly, morally / naturally
+   (never merged) · *possidere / possessio* possess / possession · *pena dampni / sensus* the penalty of loss / of
+   sense · *mundani* worldly men · *pedum posicio* the placing of feet (seisin).
+   Wave 3: *acomodare* loan, lend for use (not *prestare*) · *tyrannus* tyrant · *donatorius* donee ·
+   *simulacrum* idol · *prescius* foreknowing (not *prescitus*) · *vendicacio* claim · *conquestus* conquest.
+   Wave 4: *fama* reputation (*infamis* disreputable, *famatus* reputed) · *diffamare* defame / spread
+   abroad, by sense · *condonacio* joint bestowal (not pardon, here) · *esse existere* existing-being ·
+   *terminative* terminatively · *burdacio* jesting · *ususfructus* usufruct · *scandalizari* be scandalized.
+   Wave 5: *liberi tenentes* free tenants · *donarium* gift (as *donum*) · *rebellio penalis* penal rebellion.
+   Wave 6: *servus* servant (not *servitus* / *servicium*) · *minister / ministrare / ministerium* minister /
+   minister (to) / ministry · *ballivus* bailiff · *regimentum / regimen* governance / rule · *regulus* kinglet ·
+   *virga / baculus* rod / staff · *dives in Deum / in mundum* rich toward God / toward the world.
+   Wave 7 (the community of goods, chs. 13 ff.): *communicacio / communicare* sharing / share (not
+   "communicate") · *proprietas* ownership · *communia* common [things] · *procuracio* stewardship · *amicicia*
+   friendship · *benivolencia* benevolence · *usibile* usable thing · *rapina / furtum / latrocinium* robbery /
+   theft / brigandage · *servitor / ministrator* server / one who ministers · full list in GLOSSARY.
+   Wave 8: *vindicare / vindicta* avenge / vengeance (not *vendicacio*) · *iniuria / iniuriari* wrong / to wrong
+   (not injury) · *condicio (caritatis)* condition · *caritas obiectiva / subiectiva* · *sompnus / sompnium* sleep /
+   dream · *accidia* sloth · *intelleccio* understanding (not *intellectus*) · full list in GLOSSARY.
+   Wave 9: *particula* clause · *abdicare / alienare* abdicate / alienate · *ex equo* on equal terms ·
+   *communicans / incommunicans* sharing / not sharing · *proprietarius* (noun) proprietor · *civiliter / ewangelice*
+   civilly / evangelically · *lex caritatis* the law of charity · *ius divinum / canonicum / civile / humanum* ·
+   *appreciari* value (not appreciate) · full list in GLOSSARY.
+   Wave 10: *villicus* steward (Luke 16) · *custos* custodian / keeper · *vinculum* bond · *interesse* (noun) interest, a stake · *appellacio* appeal · *rectificacio* rectification · 1 Tim 6:17 *prestat* "lends" (not Douay "giveth": Wyclif's *prestarius* argument; G note) · full list in GLOSSARY.
+   Wave 11: *politici* = *pollitici* (politic men; both spellings) · Douay wording kept inside scripture even against a ruled term (Num 23:21 *simulacrum* image god; G note) · *civilitas* civil standing (the civil order itself where so; C note) · full list in GLOSSARY.
+   Wave 12: *vita activa / contemplativa* active / contemplative life · *vita neutra / media* · *speculativi* speculative men (not *contemplativi*) · *bigamia* bigamy (here also two wives at once, Lamech; C note) · full list in GLOSSARY.
+   Wave 13: *radius (textoris)* shuttle · *licium* thread · *iusticia regitiva / punitiva* ruling / punitive justice · *iustificare* (subjects) bring to justice, not justify · *plebs / populus* the commons / the people · *legifer* lawgiver · full list in GLOSSARY.
+   Expected and without rows yet (render sensibly, untagged, propose): *possidere / possessio*, *proprietas*
+   (ownership), *usus / usufructus*, *communicacio bonorum*, *tyrannus*, *servitus*, *excommunicacio*,
+   *dotacio*. The argument turns on **who holds what *iuste simpliciter* and who *civiliter* or
+   *naturaliter***: one word each, never merged.
+2. **Connectives carry the argument.** ⛔ Never omit one, never turn one into filler.
+
+   | Latin | English | Never |
+   |---|---|---|
+   | enim, nam | for | "now", "indeed" |
+   | ergo, igitur, ideo | therefore, so, then | "now", "and", "indeed" |
+   | sed / autem, marking the **minor premiss or next step** | now | (omitted) |
+   | sed / autem, adversative | but | (omitted) |
+   | autem, continuative | and | (omitted), and **not "now"** |
+   | cum (concessive / causal) | although / since | "whenever" |
+   | tamen | yet, nevertheless | "therefore" |
+   | item | again, also | "now" |
+   | vero (continuative) | and; but (adversative) | "now", "truly" |
+   | verumtamen | nevertheless | "but truly" |
+   | unde | hence, so | "whence" (archaic), "where" |
+   | per idem | by the same token | "in the same way" |
+   | ymmo | indeed, rather (correcting upward) | (omitted) |
+   | patet; constat | it is clear; it is evident | |
+
+   "Now" is reserved for the minor premiss, or the step that brings a new premiss to bear. An *autem*
+   that only extends the same step is "and". ⚠ The commonest error in *De ecclesia* (close-out, ~50 of
+   69 connective fixes): a *sed* that brings the minor premiss of a syllogism closed by *ergo / ideo /
+   igitur* rendered "but". Before writing "but" for a *sed*, look ahead for the *ergo*: if one follows,
+   it is "now". In this book the syllogisms are often packed into one sentence (*Peccator solum illo modo quo
+   est possidet, sed qualitercunque est iniuste est, ergo …*, 2.21): the rule applies inside a sentence as much
+   as across sentences (the first-chunk review's one connective error was exactly this).
+3. **Ordinary words with a medieval sense:** GLOSSARY §D; look up any word whose classical and
+   Wyclifite senses may differ, and propose additions.
+4. **Syntax:** construe before rendering (main verb, subject, what every relative and genitive hangs
+   on). Keep quantifier order where it is meaning. Keep Wyclif's long periods where English tolerates
+   them. **A doubtful construal is never chosen silently:** translate the likelier reading and write a
+   **C** note giving the alternative.
+   ⚠ **The qualifiers are the matter here.** *Iniustus non habet dominium simpliciter*: the adverb that
+   says in what way a man has (*simpliciter, iuste, civiliter, naturaliter, ewangelice, ficte, de facto*)
+   is the thesis, and the opponents' answer is usually that it holds in one way and not another. Keep
+   each adverb in its place, one rendering each, never dropped as filler; keep *habere* "have" and
+   *occupare* "occupy" apart (*habere* claims the thing; *occupare* is holding in fact, just or unjust as its adverb says: *iustam occupacionem civilem*, p. 7). ⛔ Never resolve "has lordship" into "owns"
+   or "rules": *dominium* covers both, and the book is about that breadth.
+   **Propositions in indirect speech** whose sense is under discussion: render as the quoted proposition
+   ("who say 'a man in sin is a lord civilly'"), not "who say that …", which asserts it.
+
+## Scripture
+
+`python3 scripts/w3/bible.py "I Cor 10:16"` (Vulgate + Douay–Rheims; psalms in Vulgate numbering) or
+`python3 scripts/w3/bible.py --find "panis quem frangimus"`. Where Wyclif's Latin agrees with the
+Clementine Vulgate, use the **Douay–Rheims wording**. Where he departs, translate *his* Latin and write
+an **S** note giving the Vulgate. Modern references in the English (1 Cor. 10:16). The chapter numbers
+are Wyclif's, the verse numbers Poole's (he converted every scripture reference to chapter + verse) (the headnote says so once).
+
+## Notes
+
+- `[^n]` from 1, the marker placed in the same edit as its note, each opening with a type letter **with a
+  full stop** (`**C.**`; the site strips only that form): **T** text · **C** construal · **G** glossary
+  (passage-specific only; otherwise a tag) · **S** source · **R** reception/context (a reader's marginal note where Poole records it, never a corrector's reading, which is **T**; Hus's or the Hussites' reuse where Poole notes it). A note that does two
+  jobs takes the combined code (`**S/T.**`, `**C/S.**`; lint accepts it). The first occurrence of a CONTEXTUAL
+  row in each chunk (*sentencia*, *inconveniens*) always gets its **C** note.
+- **Density: about one note per 70–100 Latin words**, fewer where the text is plain. Short, factual,
+  says what the Latin does and stops. No modern theology, no evaluation, ⛔ no judgement on whether
+  Wyclif's doctrine of lordship is right.
+- **Every identification** other than scripture checked with bible.py gets a ledger row in your report
+  with a status: `editor` (Poole's source reference at the page foot), `to-verify` (from memory: every
+  patristic, scholastic or canon-law identification you did not read in this session), `verified` (you
+  read the source text this session: say where; local PL at `~/patrologia/sources/pl/tei/`). ⛔ Never
+  pass memory off as verified. Id `L<chunk>-<n>` (`L01a-1`; ⚠ `L`, since `D` is the *Dialogus*, `E` *De
+  ecclesia*, `P` *De potestate pape*, `I` *De incarnacione*, `K` *De eucharistia*), cited in the note:
+  "(LEDGER L01a-1)". Poole's references (page foot) are `editor`; give canon law in modern form (C. 23 q. 7
+  c. 1) and say the form is ours. Expect above all: Augustine (*De civ. Dei*, *In Ioh.* tr. 6 on *ius poli /
+  ius fori*, letters), **Grosseteste** (*Dicta*, sermons, letters: "Lincolniensis", often quoted at length;
+  Poole prints passages at the foot), **FitzRalph, *De pauperie Salvatoris*** (the source for lordship
+  founded in grace; printed in the Society's *De dominio divino* volume, catalog slug `dominio-divino`),
+  Gratian (C. 11 q. 3 on excommunication, C. 12 and C. 16 on church goods, C. 23), Bernard *De
+  consideratione*, Aristotle (*Ethics*, *Politics*; ⚠ Poole cites the *Ethics* by an older chapter division, *Eth. Nic.* v. 3 for Bekker's V.1: give the Bekker form, say it is ours, keep Poole's in the note), Gregory *Moralia*, Chrysostom, and Wyclif's own *De
+  dominio divino* ("tractatu tercio de Dominio divino"). Each of these is `to-verify` until read.
+
+## Model of register
+
+`pilots/wyc-ecclesia-01a.md` (De ecclesia pp. 1–5) is a reviewed model of register and note style: read
+it for that only (it predates some GLOSSARY rulings; **GLOSSARY governs**). **The first chunk, `prol`** (the
+incipit and the two principles), carries the `## Headnote` for the whole volume; `reg-a` carries a short
+headnote for the registrum. The headnote (CONVENTIONS §12 order: occasion, text, the work's move, where it is
+answered; date, editor, the single manuscript, Poole's conjectures and obelus, the registrum, the side-notes
+not reproduced), each unverified claim marked `[verify]`; ~300 words at most. Poole's Preface reads the first division as a commentary on Augustine's *Fidelis hominis totus mundus divitiarum est* (quoted at 5.22). ⛔ Not the card's summary: "the move" is how Book I
+*builds* its case, and the date is the modern dating (Poole defers the question to his second volume), `[verify]`.
+
+## Transcription notes
+
+The variant list is either complete against the page-foot apparatus or headed "selected"; none that affects the
+English may be left out. A run the front matter says "stood by rule" is identified here (page.line and the printed words), never "not identified": the coordinator lists them in your brief's header or you find it by the Latin. Plate readings and fixes to the Latin (stray stops that were ink flecks) are recorded
+there.
+
+## Side-notes
+
+None: Poole's English margin is not reproduced (see The volume).
+
+## Finish
+
+1. `status: translated` in the front matter (nothing else changes there).
+2. `.venv/bin/python scripts/w3/lint.py chunks/civ-dom-1/<your chunk>.md` until clean.
+3. The four-class check above, sentence by sentence.
+4. ⛔ Edit **only your chunk(s)**. No git, no other files. Everything shared goes in your report.
+
+## Report (≤ 200 words per chunk, exactly these heads)
+
+- **Chunk:** id, Latin words, notes.
+- **Ledger rows:** in LEDGER.md's table format `| id | chunk / note | claim | status | how / next step |`.
+- **Glossary proposals:** Latin · proposed English · where · why.
+- **Latin doubts:** page.line · printed · suspicion · settled on the plate?
+
+## Glossary (the 709 rows these chunks use; the full file is GLOSSARY.md)
+
+# GLOSSARY — FROZEN 2026-09-28 (Wilson's pilot review)
+
+*One Latin term, one English rendering, every time, across the whole corpus. A reader must be able
+to recognise the same word coming back, because Wyclif's arguments turn on it. A rendering changes
+only by a dated decision in CONVENTIONS' decision log, never silently in a chunk. Entries may be
+*added* by recorded decision as new terms appear. **Tag keys:** a chunk tags a term as
+`[English]{g:latin-form}` (CONVENTIONS §11), and the key must match a Latin form in one of the rows
+below. These rows are also the source of the site's hover glossary. Where a term has two senses,
+the entry says so and each chunk's note picks one. A term marked **CONTEXTUAL** holds together
+senses English splits: its English is chosen by context, under the dikaiosune rule (CONVENTIONS §6).*
+
+**Sources of the decisions.** "Pilot" = settled in `pilots/` this session. "T. p. N" = Mark
+Thakkar, "Duces caecorum," *Vivarium* 58 (2020), page N (`reference/`), which documents the
+errors of the two most recent translations. His corrections are adopted here unless an entry says
+otherwise.
+
+**Orthography.** Headwords are given in the Society editions' medieval spelling (*eciam*,
+*racio*, *quiditas*, *ymmo*), because that is what the translator will meet on the page.
+
+---
+
+## A. The church
+
+| Latin | English | Note |
+|---|---|---|
+| ecclesia | church | Lower-case in English except in a proper title. |
+| ecclesia militans / triumphans / dormiens | the church militant / triumphant / sleeping | *Dormiens* = the souls in purgatory. Not "dormant". |
+| pars peregrinans; peregrinari | the pilgrim part; to be a pilgrim | Augustine's *peregrinatio* (Ench. 56). Pilot. |
+| predestinatus, -i | the predestinate (sg. "a predestinate [person]") | Never "the elect", which is *electi* and gets "the elect". |
+| prescitus, -i | **the foreknown** | ⭐ Wyclif's technical term for those God foreknows will be damned. It is **not** "the reprobate" (*reprobi* → "the reprobate"). Explain it in a note at its first occurrence in **each work**. The English word misleads on its own and Penn explains it only once (T. p. 361 n. 12). Pilot. |
+| via / patria | the way / the homeland | *Beatitudo patrie* → "the blessedness of the homeland". Pilot. The earthly sense (one's native country) is also "homeland"; a note where it matters (*Dial.* 54.2). |
+| sponsa / sponsus | bride / bridegroom | |
+| fides explicita / implicita | explicit faith / implicit faith | The scholastic pair (*Dial.* 28.16–17). Ruled 2026-09-28. |
+| articulus fidei | article of faith | Ruled 2026-09-28 (4 sites). |
+| infidelis | unbeliever; with a dative, faithless (to) | Two senses by construction. Pairs with *infidelitas*, unbelief. Ruled 2026-09-28 (10 sites). |
+| sacerdotes vulgares | common priests | The adjective; kept apart from *vulgares*, "the common people". Ruled 2026-09-28 (2 sites). |
+| Christicole | worshippers of Christ | Ruled 2026-09-28. |
+| caritas | charity | ⛔ Never "love". *Amor* and *dilectio* → "love". The argument often turns on charity as the Holy Spirit (Lombard, *Sent.* I d.17). |
+| litere fraternitatum | letters of fraternity | Friars' letters admitting a benefactor to the order's suffrages. Ruled 2026-09-28 (4 sites). |
+| capitaneus | captain | Kept apart from *caput* "head": Wyclif grants the pope captaincy and denies him headship. Ruled 2026-10-01 (*Eccl.* 17.13, 19.21–24, 22.8). |
+| universitas fidelium | the whole body of the faithful | Ruled 2026-10-02 (*Eccl.* 37.13). |
+| obedienciarius | one who obeys | Non-classical agent noun: the subject bound to obey (not the monastic officer). Ruled 2026-10-02 (*Eccl.* 39.3). |
+| speculator | watchman | The bishop as watchman (Ezek. 3:17). Ruled 2026-10-02 (*Eccl.* 55.16). |
+| ecclesiastici | CONTEXTUAL: clergy / those who belong to the church | Usually the clergy; where Wyclif means every member of the church (*Eccl.* 81.4) render "those who belong to the church" and write a **C** note. Ruled 2026-10-02. |
+| placitare | plead at law | Ruled 2026-10-02 (85.8). |
+| adolescentula | young maiden | Song 1:2, 6:7 (DR "young maidens"). Ruled 2026-10-02. |
+| prepositura | office of superior | The abstract beside *prepositi*. Ruled 2026-10-02 (95.3). |
+| filii imitacionis | sons of imitation | Children of Abraham by imitating him, not by flesh. Ruled 2026-10-02 (89.27, 90.7). |
+| regalia | regality | The king's royal right. Ruled 2026-10-02 (*Eccl.* 148.3, 151.12, 152.12). |
+| ecclesia laycalis / secularis | the lay church / the secular church | Ruled 2026-10-02 (154.15, 156.3). |
+| exempcio | exemption | Ruled 2026-10-02 (*Eccl.* 9). |
+| panis / vinum | bread / wine | Ruled 2026-11-06 (coordinator, delegated; *Euch.* prol-a 2.8). |
+| missantes | mass-priests | Priests hired to say masses; pejorative. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 01-a 15.25). |
+| pontifex (a Christian bishop, unqualified) | pontiff | As the Old Testament row; where the referent (a bishop) matters, an R note. *pontifices ydolorum* "pontiffs of idols". Ruled 2026-11-07 (coordinator, delegated; *Euch.* 01-a 14.29, 15.17). |
+| species (of bread and wine) | species | The sacramental species; kept as the term, not "appearance". Distinct from the logical *species*. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 01-a 13.15; 23.8). |
+| sacer; sacrare | sacred; hallow | Kept apart from *sanctus / sanctificare* "holy / sanctify" and from *consecrare*; *consecrare* is "to hallow together" in the grammarians' etymology. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 27–28). |
+| peregrinacio | pilgrimage | The church's way to the *patria*. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 36.9). |
+| conversio (eucharistic) | conversion | Of bread into the body; kept apart from *conversio* of a proposition. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 48.15). |
+| principaliter; principalitas (of the body's presence) | principally; principality | Of the body of Christ alone being in the sacrament as its principal; not the compendium's *principaliter* "as a main head". Ruled 2026-11-07 (coordinator, delegated; *Euch.* 75.5–26). |
+| divinitus | divinely | The pair of *humanitus* "humanly". Ruled 2026-11-07 (coordinator, delegated; *Euch.* 84.19). |
+| accepcio personarum | respect of persons | The Douay phrase. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 92.15). |
+| consecracio | consecration | The noun of *consecrare*; see *confeccio*. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 99–100). |
+| katholicacio | declaration as catholic | The noun of *catholicare*. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 156.31). |
+| pena talionis | penalty of retaliation | The accuser's penalty in canon law. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 156.4). |
+| in circulo (of the host) | in a round | The round form of the host. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 161.17). |
+| nominacio (baptismatis) | naming (of our baptism) | Wyclif's figure for the name the faithful bear. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 172.21). |
+| usus (ecclesie) | use | A church's customary practice or way of speaking, and by play its liturgical Use. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 183.25 ff.). |
+| proditorius seductor | traitorous seducer | Ruled 2026-11-07 (coordinator, delegated; *Euch.* 223.25). |
+| glossa; glossator | gloss; glossator | The ordinary gloss on the canon law and its authors. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 07-j passim). |
+
+## B. Lordship, law, office
+
+| Latin | English | Note |
+|---|---|---|
+| dominium | **lordship** | Not "dominion". Titles: *De civili dominio* → *On Civil Lordship*; *De dominio divino* → *On Divine Lordship*. |
+| dominus; dominari | lord; to exercise lordship / to lord it | Pick by context (neutral vs. pejorative) and note the pejorative. |
+| dominium civile / naturale / evangelicum | civil / natural / evangelical lordship | |
+| regnum | kingdom | Every sense: the political state as well as the kingdom of God and scripture's kingdoms. Not "realm". Wilson, Ruled 2026-09-28 (27 sites). |
+| dominacio | exercise of lordship | Kept apart from *dominium*. Ruled 2026-09-28 (6 sites). |
+| ordinacio; ordinancia | ordinance; of the sacrament, ordination | Two senses by referent (not CONTEXTUAL): the sacrament (*clericorum ordinacio*, *Dial.* 50.21) is "ordination"; everywhere else "ordinance". Ruled 2026-09-28 (22 sites). Third referent, the logician's arrangement of terms in a proposition (*Incarn.* 49.10): "ordering", with a **C** note; ruled 2026-10-22 (coordinator, delegated). |
+| consuetudo | custom | Ruled 2026-09-28 (28 sites). |
+| familia | household | A great man's retinue. Ruled 2026-09-28. |
+| capitalis dominus; tenere de | chief lord; to hold of | Feudal tenure language, kept literal: the lords "hold of Christ as chief lord". Pilot (Dialogus 2.19). |
+| servicium | service | Pair with *dominium* (T. p. 363 n. 19 on the definitions). Liturgical *servicia ecclesie*, "services of the church", is untagged. Ruled 2026-09-29 (coordinator, delegated, close-out). |
+| ius | right / law | ⚠ Two senses (subjective right vs. body of law). The chunk's note picks one wherever it matters. |
+| lex dei / lex Christi / lex evangelica | God's law / the law of Christ / the gospel law | |
+| deitas / divinitas | the Godhead / divinity | Kept distinct; B reads *divinitatis* at *Dial.* 2.13. |
+| potencia regulata racione | power regulated by reason | Pilot. |
+| decime; pars decima | tithes; the tenth part | |
+| temporalia | temporal goods | |
+| prelatus | prelate | |
+| sacerdos / presbiter | priest / presbyter | ⚠ Kept distinct: Wyclif's argument on orders needs the difference visible. |
+| temporales domini | temporal lords | Kept apart from *mundani domini*, worldly lords. Ruled 2026-09-28 (coordinator, delegated) (22 sites). |
+| milicia; milites | knighthood; knights | The second estate; Pollard's word. Ruled 2026-09-28 (coordinator, delegated). *Milites Christi / antichristi* (the Pauline figure, 2 Tim. 2:3 DR "good soldier of Christ Jesus") → "soldiers"; the estate stays "knights". Ruled 2026-09-29 (coordinator, delegated, close-out). |
+| coactivus; cohercere, cohersitivus | coactive; coerce, coercive | Kept apart: *potencia coactiva* "coactive power" (the ruler's), *cohercere* "coerce". Ruled 2026-09-29 (coordinator, delegated, close-out). |
+| tercia pars ecclesie | the third part of the church | The commons (*Dial.* 85.15, 85.22). Ruled 2026-09-28 (coordinator, delegated). |
+| prepositi | superiors | Heads of houses; kept apart from *prelatus*. Ruled 2026-09-28 (coordinator, delegated). |
+| ius patronatus | right of patronage | Ruled 2026-09-28 (coordinator, delegated). |
+| secularitas | worldliness | Kept apart from *secularis*, a secular. Ruled 2026-09-28 (coordinator, delegated). |
+| beneficium ecclesiasticum | ecclesiastical benefice | Ruled 2026-09-28 (coordinator, delegated). |
+| procurator; procuratrix | proctor | Pollard's word. Ruled 2026-09-28 (coordinator, delegated). |
+| mortificacio | amortization | Land put into mortmain; with *manus mortua*. Ruled 2026-09-28 (coordinator, delegated) (2 sites). Of a privilege that dies by abuse (*mortificacio privilegii*, *Eccl.* 200.17): "mortification", with a G note (2026-10-02). |
+| commutacio; commutare | exchange; to exchange | The argument on true and false trade turns on it (*Dial.* cap. 33). Ruled 2026-09-28 (coordinator, delegated) (8 sites). |
+| secularis (noun) | a secular | English keeps Latin's range (secular cleric or layman); a C note where the referent matters. Ruled 2026-09-28 (coordinator, delegated) (80 sites, *secular-*). |
+| censura | censure | Ruled 2026-09-28 (coordinator, delegated) (4 sites). |
+| citare; citacio | to cite; citation | Summons to a church court. Ruled 2026-09-28 (coordinator, delegated) (12 sites). |
+| graduacio; graduati | CONTEXTUAL: graduation / gradation; graduates | Academic "graduation" (Dialogus, 4 sites); of rank or lordship (*graduacio dominii*, *Pot. pape* 293.33, 297) "gradation". Ruled 2026-09-28; CONTEXTUAL 2026-10-12 (coordinator, delegated). |
+| prelatus / sacerdos cesarius | caesarean prelate / priest | Extends *clerus cesareus*. Ruled 2026-09-28 (22 sites, *cesar-*). |
+| episcopus; dominus episcopus | bishop; the lord bishop | *Dominis episcopis* → "the lord bishops". The courtesy is his, possibly barbed; don't sharpen it. Pilot. |
+| religio privata; secta | private religion; sect | His name for the religious orders. Keep "sect". |
+| religiosi | the religious | Members of the orders. Ruled 2026-09-28 (8 sites). |
+| doctrina | doctrine | Kept apart from *sentencia*, teaching. Ruled 2026-09-28 (12 sites). |
+| thema | theme | The scripture text of a sermon. Ruled 2026-09-28 (2 sites). |
+| frater | friar (of the mendicants) / brother | By context. |
+| possessionati | the possessioners | Endowed religious. |
+| protestacio; protestari | declaration; to declare solemnly | ⭐ The submission formula ("if anyone can teach me this is contrary to scripture or reason, I will humbly retract"). Penn and Lahey both inverted it (T. pp. 369, 378). Render it as a retraction offer, never as defiance. Also of Berengar's sworn confession (*Euch.* 197.4, coordinator 2026-11-07). |
+| lex gracie | the law of grace | The new law, opposed to *lex vetus*. Ruled 2026-09-28 (*Dial.* 10.3; 7 sites). |
+| heretica pravitas | heretical depravity | The heresy courts' formula; keep it recognisable. Ruled 2026-09-28 (*Dial.* 7.5, 7.8). |
+| habitudo | CONTEXTUAL: condition / respect | "Condition": a person's present state, set against predestination (Richard of St Victor). *Habitudo ad*: "condition toward", a relation (180). Ruled 2026-10-02 (*Eccl.* 72.24). "Respect": the logical relation under which a predicate holds (*posiciones secundum habitudinem*), with a **C** note; ruled 2026-10-22 (Wilson; *Incarn.* 4.16). |
+| de virtute sermonis | in the proper sense of the words | Wyclif's recurring formula for the literal force of an expression. Ruled 2026-10-02 (*Eccl.* 115.6, 115.8). |
+| distrahens | diminishing qualifier | The logicians' *determinacio distrahens*, which takes away from what it qualifies ("a dead man"). Ruled 2026-10-02 (*Eccl.* 128.3). |
+| gracia preveniens / comitans / concomitans / consumans | prevenient / accompanying / concomitant / consummating grace | Ruled 2026-10-02 (06-g). |
+| insolubilia | insolubles | The logicians' paradoxes of self-reference. Ruled 2026-10-02 (*Eccl.* 175.11). |
+| perquisitum | acquisition | Property acquired, not inherited (the legal term). Ruled 2026-10-02 (*Eccl.* 215.4). |
+| contribules | countrymen | Lev. 25:17 (DR). Ruled 2026-10-02 (208.2, 214.20, 214.27). |
+| leges ecclesie | the laws of the church | Ruled 2026-11-06 (coordinator, delegated; *Euch.* prol-a 1.20, 1.23). |
+| iusticia / iniusticia | justice / injustice | ⛔ Never "righteousness". One word for what Wyclif holds as one: the virtue, the state of grace, and the title to a thing (*iusticiam simpliciter ad donum Dei*, 1.15). A **C** note where the sense leans to title (*iusticia ad* + object) or to the judicial order. DR's "justice" in scripture agrees. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I first-chunk review, `chunks/civ-dom-1/_review/REVIEW-prol-01a.md` (b)). |
+| iustus / iniustus | just / unjust; (as persons) the just man / the unjust man | ⛔ Not "righteous / unrighteous" (Poole's word, given once in a G note at the volume's first occurrence). Keeps *iniustus / iniuste / iniusticia* one family in English. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I first-chunk review, `chunks/civ-dom-1/_review/REVIEW-prol-01a.md` (b)). |
+| iuste / iniuste | justly / unjustly | ⛔ Not "rightly" (keep "rightly" for *recte*). Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I first-chunk review, `chunks/civ-dom-1/_review/REVIEW-prol-01a.md` (b)). |
+| dare / dacio | give / giving | The plain verb, the other half of the *dare / donare* pair. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 1, proposed by the translator). |
+| prestare / prestarius | lend / borrower | In the *dare / donare / prestare* argument (ch. 2) God lends to the unjust as to a borrower who must give account. Elsewhere, of an abstract object (*prestat assumptum*, *prestare substanciam*), by sense: grant, provide, afford. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 1, proposed by the translator). |
+| tyrannisare | tyrannize; play the tyrant | Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 1, proposed by the translator). |
+| politici | politic men | The spelling variant of *pollitici*; same row, same key. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 11). |
+| traditor | traitor | One who betrays his lord (*Civ. dom.* I ch. 4). Kept apart from *proditor* (the betrayer, Judas). Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 2, proposed by the translator). |
+| iuste moraliter / iuste naturaliter | justly, morally / justly, naturally | The two adverbs are never merged; nor with *iuste simpliciter* (justly, simply) or *civiliter* (civilly). Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 2, proposed by the translator). |
+| possidere / possessio | possess / possession | Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 2, proposed by the translator). |
+| pena dampni / pena sensus | the penalty of loss / the penalty of sense | The schoolmen's pair (loss of the vision of God / pain felt). Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 2, proposed by the translator). |
+| tyrannus | tyrant | Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 3, proposed by the translator). |
+| vendicacio | claim | Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 3, proposed by the translator). |
+| condonacio (*Civ. dom.*) | joint bestowal | The Spirit given together with all things (Rom 8:32), not "pardon". A sense split from the general row. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 4, proposed by the translator). |
+| esse existere | existing-being | Kept apart from *esse intelligibile* (intelligible being) and *esse possibile*. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 4, proposed by the translator). |
+| terminative | terminatively | Paired with *reputative / subiective*. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 4, proposed by the translator). |
+| scandalizari | be scandalized | The passive; the active row stands. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 4, proposed by the translator). |
+| liberi tenentes | free tenants | The feudal tenure figure; pairs with *forisfactura* (forfeiture). Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 5, proposed by the translator). |
+| rebellio penalis | penal rebellion | The flesh's rebellion as the penalty of sin (Rom 7); a C note at first use. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 5, proposed by the translator). |
+| minister / ministrare / ministerium | minister / minister (to) / ministry | Mark 10:43, Matt 20:28 (Douay). Kept apart from *servire* (serve). Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 6, proposed by the translator). |
+| regimentum / regimen | governance / rule | *ewangelice regimentum* against *regimen corporale*. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 6, proposed by the translator). |
+| regulus | kinglet | Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 6, proposed by the translator). |
+| virga / baculus | rod / staff | Wyclif contrasts them; where a Douay verse gives "staff" for *virga*, a note. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 6, proposed by the translator). |
+| amicicia / inimicicia | friendship / enmity | One word each; never "love" or "amity". Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 7, proposed by the translator). |
+| communicacio / communicare / communicabile (*Civ. dom.*) | sharing / share / shareable | The community of goods. Not "communicate" (the *communicacio ydiomatum* row keeps that). Set against *proprietas*. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 7, proposed by the translator). |
+| communia / bona communia | common [things] / common goods | The thesis *omnia debent esse communia*. Kept apart from *res communes* (the realist universal). Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 7, proposed by the translator). |
+| proprietas (*Civ. dom.*) | ownership | Set against *communicacio* and *communia*. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 7, proposed by the translator). |
+| felicitas vie | the happiness of the way | Paired with *via / patria*. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 7, proposed by the translator). |
+| bonum inconmutabile / conmutabile | the unchangeable / changeable good | Augustine's pair. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 7, proposed by the translator). |
+| contemplativi / activi | contemplatives / actives | Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 7, proposed by the translator). |
+| superlucrari | gain over and above | Matt 25:20. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 7, proposed by the translator). |
+| servitor / ministrator | server / one who ministers | Kept apart from *servus* and *minister*. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 7, proposed by the translator). |
+| nomina transcendencia | transcendent names | Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 7, proposed by the translator). |
+| rapina / furtum / latrocinium; predo / fur / latro | robbery / theft / brigandage; robber / thief / robber | The three kinds of taking, kept apart. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 7, proposed by the translator). |
+| procuracio | stewardship | The clergy's holding of goods for the poor, against *proprietas*. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 7, proposed by the translator). |
+| vindicare / vindicta / vindicativus | avenge / vengeance / of vengeance | Kept apart from *vendicacio* (claim). Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 8, proposed by the translator). |
+| iniuria / iniuriari / iniurians | wrong / to wrong / the wrongdoer | A wrong to God and creature by sin; not "injury" or "insult". Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 8, proposed by the translator). |
+| caritas obiectiva / subiectiva | objective / subjective charity | Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 8, proposed by the translator). |
+| esse essenciale | essential being | Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 8, proposed by the translator). |
+| superinduicio / superindui | over-garment / put on over | 2 Cor 5:4. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 8, proposed by the translator). |
+| accidia | sloth | Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 8, proposed by the translator). |
+| ewangelici methaphysici | the gospel metaphysicians | Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 8, proposed by the translator). |
+| particula (of a descripcio) | clause | the parts of a definition examined one by one; "particle" misleads. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 9, proposed by the translator). |
+| dominativus (as noun) | the one holding lordship | as in earlier chunks (virtus dominativi); the pair of dominabile. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 9, proposed by the translator). |
+| ex equo | on equal terms | Wyclif defines the qualifier at 127.31 ff.; one rendering needed. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 9, proposed by the translator). |
+| incommunicabilis / incommunicabiliter / communicabilitas / incommunicabilitas | unshareable / unshareably / shareability / unshareability | the wave-7 share family (communicare share). Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 9, proposed by the translator). |
+| communicans / incommunicans (iuri ewangelico) | sharing / not sharing with | the Incarn. row gives incommunicans "that do not communicate"; this volume needs the share sense ruled. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 9, proposed by the translator). |
+| proprietarie | proprietarily, as proprietor | adverb of the proprietarius row. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 9, proposed by the translator). |
+| ius divinum / canonicum / civile / humanum | divine / canon / civil / human law | the division of ch. 18; only ius has a row. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 9, proposed by the translator). |
+| ius divinum creatum | created divine law | against the law eternal in God. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 9, proposed by the translator). |
+| lex caritatis | the law of charity | recurring; no row yet. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 9, proposed by the translator). |
+| appreciari / appreciacio | value / valuing | setting a price on laws; not "appreciate". Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 9, proposed by the translator). |
+| architectorius (potestas) | architectonic (power) | Poole suspects autocraticam. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 9, proposed by the translator). |
+| artes subalternate / subministrare | subalternate arts / subminister | Grosseteste's hierarchy of arts. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 9, proposed by the translator). |
+| civiliter / ewangelice | civilly / evangelically | mode adverbs of the thesis without rows; naturaliter has one. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 9, proposed by the translator). |
+| signanter | pointedly | as earlier chunks; no row. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 9, proposed by the translator). |
+| proprietarius (noun, *Civ. dom.*) | proprietor | The adjective row (proprietary) stands; as a noun, "proprietor". Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 9, proposed by the translator). |
+| occupare; occupacio | occupy; occupation | Holding in fact, title not implied: *iuste / iniuste occupat* says which. Kept apart from *habere* "have" and *possidere* "possess". Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I first-chunk review, `chunks/civ-dom-1/_review/REVIEW-prol-01a.md` (b)). |
+| ius ad rem / ius in re | right to a thing / right in a thing | The canonists' pair (*ius ad bonum aliquod vel in illo*, 1.21; *in re habet*, 1.17). Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I first-chunk review, `chunks/civ-dom-1/_review/REVIEW-prol-01a.md` (b)). |
+| bona fortune / nature / gracie | goods of fortune / of nature / of grace | The scholastic triad; singular "a good of fortune". Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I first-chunk review, `chunks/civ-dom-1/_review/REVIEW-prol-01a.md` (b)). |
+
+## C. Logic, disputation, metaphysics
+
+| Latin | English | Note |
+|---|---|---|
+| inconveniencia; inconveniens | CONTEXTUAL: an absurdity (in argument) · troubles, ill consequences (in affairs) | One word for what does not fit: the absurd consequence of a premiss, and the disorder that follows from an act. Dikaiosune rule: English by context, **C** note at first occurrence in each chunk and wherever it leans the other way (*Dial.* 22.16 troubles; 23.2, 23.16 absurdities). Ruled 2026-09-28 (3 sites). |
+| argumentum topicum | topical argument | Merely probable, not demonstrative. Ruled 2026-09-28 (4 sites). |
+| medium inductivum | a middle term that leads on | Ruled 2026-09-28 (*Dial.* 25.5). |
+| ars obligacionis | the art of obligation | The disputation genre *de obligationibus*. Ruled 2026-09-28 (2 sites). |
+| assumptum | the assumption | The premiss taken for the argument. Ruled 2026-09-28 (3 sites). |
+| sentenciare | to pronounce | The verb of *sentencia*. Ruled 2026-09-28 (2 sites). |
+| predicamentum | category | The Aristotelian category; never "predicament" (*Dial.* 92.1: the standard member of a category). Ruled 2026-09-28 (coordinator, delegated). |
+| sequela | CONTEXTUAL: what follows / following | The logical consequence "what follows"; of following Christ (*sequela Christi*) "following" (*Pot. pape* 63.13). Ruled 2026-09-28; second sense 2026-10-07. |
+| sophisticare (transitive) | to counterfeit | Kept apart from *sophisticari*, to play the sophist. Ruled 2026-09-28 (coordinator, delegated). |
+| respectus; respectivus | relation; relational | Ruled 2026-09-28 (coordinator, delegated). |
+| racio (against *substancia*) | aspect | This technical sense only; *racio* elsewhere by context. Ruled 2026-09-28 (coordinator, delegated). |
+| sophisticari | to play the sophist | Ruled 2026-09-28 (6 sites). |
+| insinuativus | implied | Paired with *expressus*, express. Ruled 2026-09-28. |
+| occasionaliter | by occasion | Occasion, not cause. Ruled 2026-09-28. |
+| quid nominis | what the name means | Not "the name" (T. p. 365). Pilot (*Eccl.* 5.11). |
+| differencia | difference (logical *differentia*) | Pilot (*Eccl.* 1.10). |
+| subiectum / passio | subject / attribute | *Passio* in the *Posterior Analytics* sense (a proper attribute), never "passion". Pilot. |
+| dicitur multipliciter | is said in many ways | Aristotle's *pollachōs legetai*. Pilot. |
+| sumitur pro | is taken for | Supposition language. Pilot. |
+| simpliciter / secundum quid | **without qualification / in a certain respect** | ⛔ Always opposable. Never "simply", "wholly", "directly", "naturally" etc. (T. p. 364). |
+| necessitas supposicionis / ex supposicione | necessity of supposition / necessity on supposition | Conditional necessity. Pilot (*Eccl.* 3.21); *ex supposicione* ruled 2026-10-02 (34.12, 38.22). |
+| de congruo / de condigno | by congruity / by condignity | Pilot. |
+| contingens ad utrumlibet | contingent either way | T. p. 364. |
+| consequencia | inference | ⛔ Not "consequence" (T. p. 361 n. 13). |
+| consequens / antecedens | consequent / antecedent | |
+| sequitur | it follows | Introduces a stated inference, often quoted in the next words. Pilot (*Eccl.* 2.21). Not tagged where it is not an inference ("the third law follows", *Dial.* ch. 5). Ruled 2026-09-29 (coordinator, delegated, close-out). |
+| propositio copulativa / disiunctiva | conjunction / disjunction | Not "copulative proposition" (T. p. 365). |
+| claudit contradictionem / contradictorium | it implies a contradiction | Stronger than "is against reason". Keep the escalation visible. Pilot (*Eccl.* 5.4). |
+| instancia; objectum | objection | ⛔ Not "instance" (T. p. 373). Also "urgency" (*ad instanciam*, at someone's urging, *Eccl.* 154.16), with a **C** note (2026-10-02). |
+| tollere (instanciam, argumentum) | to dispose of, demolish | T. p. 373. |
+| proponere | to propose | Against *postponere* (put after), "put forward" may keep the pair visible, with a note (*Dial.* 74.25–26). |
+| concludere | to infer | "Conclude" only when a conclusion is literally drawn (T. p. 365). |
+| instatur; obicitur | it is objected | The disputation's objection formulae (*Eccl.*). Ruled 2026-10-01 (Wilson, with the *De ecclesia* card). |
+| dicitur (opening an answer) | the answer is | Elsewhere "it is said" (*Hic dicitur quod …*, *Eccl.* 26.8: "To this the answer is that …"). Ruled 2026-10-01 (Wilson). |
+| respondetur | the reply is | Ruled 2026-10-01 (Wilson). |
+| sophisma | sophism | A proposition that can apparently be proved and disproved (T. p. 360 n. 10). |
+| successivum / permanens | successive entity / permanent entity | T. p. 368 n. 31. |
+| ens / esse / essencia | a being / being (existence) / essence | ⚠ *Esse* is ambiguous; note when it matters. |
+| universale; ydea | universal; idea | |
+| philosophia sermocinalis / realis | the philosophy of language / the philosophy of reality | T. pp. 364–5. |
+| liberum arbitrium | free choice | The scholastic term, not "free will" (*voluntas*). Ruled 2026-09-28 (*Dial.* 4.15). |
+| ex fide | as faith teaches; with a genitive, from the faith of [scripture] | "It is of faith", on scripture's authority. *Ex fide scripture / duplicis testamenti* → "from the faith of scripture / of the twofold testament". Ruled 2026-09-28 after a census (30 sites in the *Dialogus*). An adjective works like the genitive: *ex fide catholica* → "from the catholic faith". Not the formula when a verb or participle governs *ex* (*racio capta ex fide* → "reason drawn from faith", epil-a). Ruled 2026-09-29 (coordinator, delegated, close-out). |
+| sentencia | CONTEXTUAL: teaching / sentence | The position taught, incl. Falsehood's (*tua sentencia*, "your teaching"). Not "sentence" for a position taught. Ruled 2026-09-28 (51 sites in the *Dialogus*). A judicial sentence (of excommunication) is "sentence", with a **C** note (*Eccl.* 221.33, 2026-10-02). |
+| evidencia | evidence | "Proof" only where it names a demonstration, with a note. Ruled 2026-09-28 (41 sites). |
+| concessio | grant | Of property or privilege. Ruled 2026-09-28 (5 sites). |
+| reditus | revenue(s) | Ruled 2026-09-28 (23 sites). Exception: *Dial.* 18 (ch. 9 n5), *reditus* = the clergy's "return" (to wealth), on *revertatur* 15.9 / *redire* 15.21; the note gives "revenue" as the alternative. Ruled 2026-09-29 (coordinator, delegated, close-out). |
+| formido (*sine / cum formidine*) | misgiving | The scholastic "fear of the opposite" that qualifies assent; "fear" only where it is plainly the emotion. Ruled 2026-10-01 (19 sites in *De ecclesia*; first 5.24). |
+| capitas | headship | Non-classical abstract of *caput* (*officium capitatis*). Ruled 2026-10-01 (*Eccl.* 18.19; B *capitis*). |
+| obicitur per | it is objected, by appeal to | Parallel to *arguitur per*. Ruled 2026-10-01 (*Eccl.* 21.27). |
+| de inesse | as a matter of fact | The assertoric (non-modal) proposition. Ruled 2026-10-02 (31.22). |
+| libertas arbitrii | freedom of choice | Beside *liberum arbitrium*. Ruled 2026-10-02 (60.18). |
+| capitaliter | as head (as chief lord) | Ruled 2026-10-02 (64.33, 76.9). Of a crown worn on the head (Apoc. 12:1, *Pot. pape* 143.20): "at her head", with a C note (2026-10-08). |
+| participium | participation | Not the grammatical participle, except where Wyclif is doing grammar (*Pot. pape* 21.24 *participium neutrum*, G note). Ruled 2026-10-02 (85.6). |
+| dulia / latria | dulia / latria | Kept as the theologians' terms, glossed once per chunk. Ruled 2026-10-02 (95.17). |
+| conclusio | conclusion | The disputation formula (card). Ruled 2026-10-02. |
+| terminus communis | common term | Aristotle's common boundary of a continuum (*Cat.* 6). Ruled 2026-10-02 (*Eccl.* 104.23 ff., 107.23). |
+| capitari / capitatus | to be headed / headed | The verb beside *capitas*. Ruled 2026-10-02 (116.21, 117.2–3). |
+| minoritas | lesser standing | Beside *maioritas* "greatness". Ruled 2026-10-02 (172.22). |
+| mundialitas / secularitas | mundanity / worldliness | Kept apart. Ruled 2026-10-02 (*Eccl.* 9). |
+| distribucio accomoda | accommodated distribution | The logicians' term. Ruled 2026-10-02 (268.19). |
+| satispassio | satispassion | Set against *satisfaccio*. Ruled 2026-10-02 (270.11). |
+| humanitas | the humanity | The nature the Word assumed, body and soul; with the article (*humanitas sit Christus*, "the humanity is Christ"). Not "the human nature", which is *natura humana*. Ruled 2026-10-22 (Wilson; *Incarn.* prol, 1). |
+| dimittere / dimissio (*naturam*) | lay aside / the laying-aside | Letting go the assumed nature, so the union would be dissolved. Ruled 2026-10-22 (Wilson; *Incarn.* prol, 2.23). |
+| assumere / assumpcio (*naturam*) | assume / assumption | Of the nature, as in the fathers. ⚠ Kept apart from the logician's *assumptum* "the assumption" (above): C note where the logical sense occurs. Ruled 2026-10-22 (Wilson; *Incarn.* prol, 1). |
+| Verbum | the Word | Pronoun **"he"** (as Douay–Rheims John 1:3, "by him"), never "it", though the Latin is neuter; so also *Sapiencia* where Wisdom is the Word in person (*Incarn.* 7, coordinator). Ruled 2026-10-22 (Wilson; *Incarn.* prol 2.3–4). |
+| secundum quod (reduplicative) | insofar as | ⛔ Never "in that" (heard as "because", which inverts the logic). Ruled 2026-10-22 (Wilson; *Incarn.* 5.29–6.24). |
+| secundum deitatem / secundum humanitatem | as to the Godhead / as to the humanity | The rule of reduplication; keep it in Wyclif's place in the sentence. ⛔ Never supply "as God / as man" where the Latin has bare apposition (*ipse Deus*) or bare predication. Ruled 2026-10-22 (Wilson; *Incarn.* 1). |
+| natura | nature | Ruled 2026-10-22 (Wilson; *Incarn.* 3.4). |
+| persona | person | Ruled 2026-10-22 (Wilson; *Incarn.* 4.14). |
+| creatura / creator / creatus | creature / creator / created | ⛔ Never "creation" for the created thing. Ruled 2026-10-22 (Wilson; *Incarn.* 1). |
+| posicio / proposicio / predicacio | position / proposition / predication | Kept apart: the apparatus shows the three trading places (*Incarn.* 4.15). Ruled 2026-10-22 (Wilson). |
+| moderni doctores / moderniores doctores | the modern doctors / the more modern doctors | Ockham and the *moderni*, usually unnamed. Ruled 2026-10-22 (Wilson; *Incarn.* prol 2.1). |
+| probabiles doctores | reputable doctors | *Probabilis*: worthy of credence (cf. *probabiliter*). Ruled 2026-10-22 (Wilson; *Incarn.* 7.1) as "approved doctors"; changed the same day (coordinator) to free "approved" for *approbati*. |
+| Sermo (beside *Verbum*) | Speech | The divine title, capitalised; *Verbum* stays "the Word". Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 16–17). |
+| sophistice | sophistically | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 15). |
+| de vi vocis / de vi sermonis | by the force of the words | Kept apart from *de virtute sermonis* "in the proper sense of the words". Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 20, 28). |
+| natura specifica | the nature of the species | After *ydemptitas specifica*. Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 20). |
+| protervus | obstinate | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 21). |
+| gracia unionis | the grace of union | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 25). |
+| minoracio | lowering | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 26). |
+| humiliacio | humbling | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 26–28). |
+| regnacio | reigning | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 30). |
+| humanitus | humanly | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* passim). |
+| suppositum | supposit | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 34.24). |
+| in quantum (reduplicative) | insofar as | As *secundum quod*. Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 37.9). |
+| universitas creaturarum | the totality of creatures | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 37). |
+| pars qualitativa | qualitative part | Body or soul as the parts that make up a man by kind; set against *pars quantitativa*. Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 43.5). |
+| pars discretiva | discrete part | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 46.9). |
+| in effectu | in actual fact | As against in potency or in name; ⛔ not "in effect" (modern "virtually"). Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 47.10). |
+| animare | animate | The argument turns on it (45.30–46.4). Ruled 2026-10-22 (coordinator, delegated). |
+| communicacio ydiomatum | communication of idioms | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 49.1). |
+| predicacio actualis / aptitudinalis / habitudinalis / mixtim | actual / aptitudinal / habitudinal / mixed predication | *Habitudinalis* is its own term (the four MSS at 49.6), not under *habitudo*. Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 49.5–16). |
+| convertibilis / converti | convertible / be convertible | Of terms. Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 52.29). |
+| quantus | quantified | The adjective beside *quantitas*. Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 56.22). |
+| suppositacio | suppositation | Kept apart from *supposicio* "supposition". Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 56.31). |
+| construccio synecdochica | synecdochic construction | Beside *synecdochica locucio*. Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 56.5). |
+| carneus / carnalis | fleshy / carnal | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 56.21). |
+| moderniores loquentes | the more modern speakers | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 59.21). |
+| passio (against *accio*) | being-acted-on | The category; G note at the first occurrence in a chunk. Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 60.13). |
+| supposibilis | that can be supposited | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 64.14). |
+| proditor | the traitor | Judas. Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 64.3). |
+| dampnificare / dampnificacio | damage / damaging | Kept apart from *dampnum* "loss" and *dampnari* "be damned"; the argument of 65–68 turns on it. Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 65). |
+| per se / per accidens | CONTEXTUAL: of itself / by accident; (spatial) apart, by itself | The spatial sense (a thing set apart, *Euch.* 104.16–17) gets a G note. Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 68–72). |
+| locus a sufficienti similitudine / a (sufficienti) divisione | the topic from sufficient likeness / from (sufficient) division | As *locus a simili*. Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 5). |
+| pretericio | being past | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 5). |
+| solvere / solucio (of the union) | loose / loosing | Except inside a Douay quotation (John 10:35 "cannot be broken"). Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 5). |
+| libere contradictorie | freely, as between contradictories | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 76.15). |
+| insolubilitas | inextricability | As *insolubiliter*. Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 5). |
+| peccabilis | able to sin | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 5). |
+| medium (logical) | middle term | Of a syllogism; elsewhere "means" by context. Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 5). |
+| inconsequens | inconsistency | Kept apart from *inconveniens* (an unfitting conclusion). Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 78.23). |
+| Donum | the Gift | The Holy Spirit. Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 78.21). |
+| passionatus | subject to passion | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 83). |
+| capitales doctores | the chief doctors | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 83). |
+| eiusdem / consimilis / alterius racionis | of the same / like / another kind | The species-sense of *racio*; *racio speciei* "the account of the species" (Aristotle's *logos*). Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 85.4, 87.17). |
+| principiari | be constituted from principles | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 85.7). |
+| accidentatus | subject to accidents | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 89.4). |
+| in recto / in obliquo | in the direct case / in an oblique case | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 88.25). |
+| passibilis | passible | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 89.12). |
+| signum / signatum | sign / thing signified | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 91.2–6). |
+| conveniencia / convenire (*in*) | agreement / agree | The argument of 90–91 turns on it; not "fittingness" (that is *congruencia*). Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 90). |
+| predicacio synecdochica | synecdochic predication | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 89.27). |
+| paranymphus | paranymph | The bridegroom's friend (Gabriel). Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 93.3). |
+| humidum infantile / radicale | the moisture of infancy / radical moisture | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 94.9). |
+| conversari | live one's life (among men) | Beside *conversacio*. Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 89.25). |
+| esse intelligibile | intelligible being | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 99.23). |
+| ministerialiter | ministerially | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 100.17). |
+| res racionis | thing of reason | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 106). |
+| universitas creata | the created totality | Beside *universitas creaturarum*. Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 106). |
+| significatum | significate | Kept apart from *signatum* "thing signified". Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 111). |
+| sermo vocalis | the spoken word | Against *Sermo* "Speech", the divine title. Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 113). |
+| predicacio secundum essenciam / formalis | predication by essence / formal predication | Wyclif's modes of predication (cf. *predicacio secundum causam*). Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 115–116). |
+| exclusiva | the exclusive [proposition] | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 116–117). |
+| concepcio (figure) | conception | The grammatical figure. Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 7). |
+| habitus (of the humanity) | habit | The Lombard's third opinion (*Sent.* III d. 6). Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 7). |
+| accidens | accident | The category; *accidit* "befalls". Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 7). |
+| habitacio | habitation | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 120.14). |
+| incepcio | beginning | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 121.16). |
+| conversio (of a proposition) | conversion | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 124.30). |
+| humanitacio | humanation | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 126.12). |
+| racio (individual, personal) | account | *Racio individui / persone* "the account of an individual / a person", as *racio speciei*; not "aspect" (the row against *substancia*). Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 8, 129–132). |
+| vir (against *homo*) | man (*vir*) | Where Wyclif sets *vir* against *homo*, the Latin in parentheses. Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 129.15–26). |
+| analogicari | be said analogically | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 131.27). |
+| exemplaria / exemplata | exemplars / things exemplified | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 132.6). |
+| res secunde intencionis | things of second intention | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 132.25). |
+| personari | be made a person | Ruled 2026-10-22 (coordinator, delegated; *Incarn.* 134.10). |
+| res communis / res communes | the common thing / common things | The realist universal the *moderni* do not conceive (first root of their error). Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 144.27). |
+| distinccio racionis | distinction of reason | Beside *differencia formalis*. Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 145.23). |
+| conversio naturarum / confusio naturarum | conversion of the natures / confusion of the natures | Kept apart from *conversio* of a proposition. Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 143.9). |
+| moderni (bare) | the moderns | Beside *moderni doctores* "the modern doctors". Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 142.10). |
+| principiare (active) | be the principle of | Beside the passive *principiari* "be constituted from principles". Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 147.4). |
+| assumere personale | personal assuming | The infinitive used as a noun; kept apart from *assumpcio personalis* "personal assumption". Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 146.33). |
+| moderniores (bare) | the more modern | Beside *moderniores doctores* "the more modern doctors". Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 151.17). |
+| supposicio simplex / supposicio personalis | simple supposition / personal supposition | Supposition theory. *Simpliciter / personaliter supponere* "stand with simple / personal supposition": NOT the *simpliciter / secundum quid* pair, C note where the two could be confused. Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 152.5–12). |
+| filiacio | sonship | Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 154–155). |
+| personalitas | personality | The scholastic term: what makes a person a person, not character. Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 155). |
+| aliud / alius | another thing / another one | The neuter against the masculine (*aliud et aliud, non alius et alius*): natures against persons. Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 160.1–2). |
+| in quid (predicari in quid) | in quid | Kept in Latin (predication of what a thing is, as against *in quale*), glossed at first use in a chunk. Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 162.22). |
+| suppositari | be supposited | Verb beside *suppositum*, *suppositacio*. Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 161). |
+| dependencia actualis / potencialis / obediencialis | actual dependence / potential dependence / obediential dependence | Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 161.23–162.4). |
+| a simili | by likeness | Bare, as an argument form; beside *locus a simili* "the topic from likeness". Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 166.16). |
+| racio substancialis | substantial account | As *racio individui* "account". Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 170.21). |
+| sensibilis (in the definition of animal) | sentient | *Substancia animata sensibilis*: able to sense. Elsewhere the §D row "perceptible" holds; G note at first use. Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 177). |
+| suppositalis | of a supposit | Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 176). |
+| accidens absolutum | absolute accident | Quantity and quality, against relative accidents. Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 176). |
+| augmentacio | augmentation | Growth in quantity (Aristotle's motion of increase). Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 180). |
+| beatificabilitas | beatifiability | Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 181). |
+| passionaliter | as an attribute | Beside *passio* (the proper attribute). Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 181). |
+| causancia / causacio | causing / causation | Kept apart (both at 187.30–34). Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 185.16). |
+| personare (active) / personacio | make a person / personation | Beside the passive *personari* "be made a person". Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 188.16, 188.32). |
+| vicem supplere / vicis supplecio | supply the place / the supplying of a place | God supplying the place of a second cause. Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 187.26). |
+| perfeccio simpliciter | perfection without qualification | After *simpliciter* "without qualification". Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 186.1). |
+| multiplicative | multiplicatively | Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 193.20). |
+| habitudo relativa | relative respect | The "respect" sense of the CONTEXTUAL *habitudo* row. Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 193.19). |
+| remitti / intendi (of a quality, merit) | be remitted / be intensified | The intension and remission of forms; not *remissio* of sin. Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 197.1–7). |
+| in divinis | among the divine [persons] | Keeps "Godhead" for *deitas*. Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 196.18). |
+| partes proporcionales | proportional parts | The halving division of a continuum. Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 194.24). |
+| universitas creabilis | the creatable totality | Beside *universitas creaturarum* "the totality of creatures". Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 199.5). |
+| multiplicacio dimensionalis | dimensional multiplication | One body in several places by its dimensions. Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 204.6). |
+| habitus (= possession, *habere*) | the having | The category of having, C note; kept apart from *habitus* "habit". Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 204.14). |
+| proporcio racionalis | rational proportion | The mathematical ratio. Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 207.7). |
+| a maiori vel pari | from the greater or from the equal | Arguments *a maiori*; cf. *locus a maiori*. Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 209.5). |
+| sensibile commune | common sensible | Aristotle's common sensibles (number, motion, figure); the term of art, against the §D row "perceptible". Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 209.23). |
+| communioritas | greater commonness | Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 210.15). |
+| multiplicacio concomitancie | multiplication of concomitance | Cf. *gracia concomitancie*. Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 213.21). |
+| nomen appellativum | appellative name | Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 213.29). |
+| superioritas / inferioritas terminorum | superiority / inferiority of terms | Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 215). |
+| exponentes | the exponents | The propositions into which a proposition is resolved (expounded). Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 216.14). |
+| moderni loquentes | the modern speakers | Beside *moderniores loquentes*. Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 221.20). |
+| bonum de genere | good in its kind | Moral goodness by the kind of act. Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 228.16). |
+| mixtim (bare) | in a mixed way | Beside *predicacio mixtim*. Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 230.21). |
+| signum reduplicatum | the reduplicated sign | The reduplicative word (*secundum quod*, *in quantum*). Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 230.23). |
+| supposicio | supposition | Of a term (supposition theory) or of a premiss laid down (cf. *supponitur* "it is supposed"); the English word serves both, C note where it matters. Kept apart from *suppositacio* "suppositation". Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 102.8). |
+| lex proximitatis | the law of neighbourhood | The duty to love one's neighbour (*proximus*). Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 101.29). |
+| Magister | the Master | Peter Lombard. Ruled 2026-10-22 (Wilson; *Incarn.* 3.24). |
+| declarare / ostendere | make clear / show | Kept apart (both in one sentence, prol 2.5–7). Ruled 2026-10-22 (Wilson). |
+| infirmitas (of Christ's flesh) | weakness | Ruled 2026-10-22 (Wilson; *Incarn.* 5.31–6.11). |
+| realiter | really | A mode adverb: one word each, never two merged, kept where Wyclif puts it. ⛔ Never "actually". Ruled 2026-11-06 (Wilson; *Euch.* prol-a, review b3). |
+| vere | truly | A mode adverb: one word each, never two merged, kept where Wyclif puts it. ⛔ Never "really" (that is *realiter*). Ruled 2026-11-06 (Wilson; *Euch.* prol-a, review b3). |
+| spiritualiter | spiritually | A mode adverb: one word each, never two merged, kept where Wyclif puts it. Ruled 2026-11-06 (Wilson; *Euch.* prol-a, review b3). |
+| virtualiter | virtually | A mode adverb: one word each, never two merged, kept where Wyclif puts it. Ruled 2026-11-06 (Wilson; *Euch.* prol-a, review b3). |
+| sensibiliter | perceptibly | A mode adverb: one word each, never two merged, kept where Wyclif puts it. As *sensibilis* "perceptible". Ruled 2026-11-06 (Wilson; *Euch.* prol-a, review b3). |
+| corporaliter | bodily | A mode adverb: one word each, never two merged, kept where Wyclif puts it. Ruled 2026-11-06 (Wilson; *Euch.* prol-a, review b3). |
+| solvere / dissolvere (an argument, an objection); solucio | resolve; resolution | Synonyms in Wyclif, not an opposable pair (both in one sentence for one act, 2.1–5); "answer" is left to *respondetur / dicitur*. Ruled 2026-11-06 (Wilson; *Euch.* prol-a 1.4–2.5, review b1). |
+| sentencia (verborum, scripture) | sense | The meaning of words or a text (*ad sentenciam attendendum*, against the rites, 4.9); kept out of the two-sense row *sentencia*. Ruled 2026-11-06 (Wilson; *Euch.* prol-a 4.9, review b14). |
+| predicacio ydemptica / tropica | identical / tropical predication | The treatise's key pair; *tropica* kept apart from *figurative*. Ruled 2026-11-06 (coordinator, delegated; *Euch.* prol-a 2.21). |
+| accidens sine subiecto | accident without a subject | Ruled 2026-11-06 (coordinator, delegated; *Euch.* prol-a 3.19). |
+| remanencia (panis) | the remaining (of the bread) | Verb *manere* "remain". Ruled 2026-11-06 (coordinator, delegated; *Euch.* prol-a 1.21). |
+| quantitas / qualitas | quantity / quality | Ruled 2026-11-06 (coordinator, delegated; *Euch.* prol-a 2.7–8). |
+| esse; esse sacramentale | being; sacramental being | The bare *esse* of the modes of being. Ruled 2026-11-06 (coordinator, delegated; *Euch.* prol-a 3.28, 3.30). |
+| esus / manducacio (corporalis / spiritualis) | (bodily / spiritual) eating | Ruled 2026-11-06 (coordinator, delegated; *Euch.* prol-a 1.5). |
+| confeccio | consecration (of the eucharist) | The noun of *conficere*, which already shares "consecrate" with *consecrare*. Where set against *consecracio* (as the verbs at 16.10), "confecting", following Wilson's "confect" (2026-11-07). Ruled 2026-11-06 (coordinator, delegated; *Euch.* prol-a 4.4). |
+| multitudo (of one body) | multitude | Of one body's being many (ch. 8); the plain "multitude" of persons needs no row. Ruled 2026-11-07 (coordinator, delegated; *Euch.* prol-b 8.4). |
+| sensus communis | the common sense | The inner faculty; kept apart from *sensibile commune* "common sensible". Ruled 2026-11-07 (coordinator, delegated; *Euch.* 18.31). |
+| laudative; effective | by way of praise; by way of effect | Of blessing God vs. blessing a thing. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 16.24). |
+| supponere pro | stand for | Supposition; with *supposicio*. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 24.27). |
+| sensualiter | sensually | Berengar's oath word (*Ego Berengarius*); kept apart from *sensibiliter* "perceptibly". A mode adverb, one word. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 26.1, 30.24). |
+| sentire (an opinion: sensit quod) | hold | Of a doctor's or church's opinion; the "perceive" row is the sacrament sensed. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 30.30, 31.18). |
+| predicacio figurativa | figurative predication | A synonym of *predicacio tropica*. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 35.18). |
+| mixtum; mixta | mixed body; mixed bodies | The compounds of the elements. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 42.23, 44.10). |
+| elicere | elicit | Of an act of will or judgement. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 44.5). |
+| aliquitas | somethingness | Being a something (*aliquid*). Ruled 2026-11-07 (coordinator, delegated; *Euch.* 60.27). |
+| accidens predicamentale | accident of the categories | Kept apart from the predicable *accidens*. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 64.1). |
+| revera | in truth | Kept apart from *vere* "truly". Ruled 2026-11-07 (coordinator, delegated; *Euch.* 63.4). |
+| contiguacio | contiguity | Beside *continuacio* (of bodies) "continuation". Ruled 2026-11-07 (coordinator, delegated; *Euch.* 68.12). |
+| veritas predicamentalis | truth of the categories | As *accidens predicamentale* "accident of the categories". Ruled 2026-11-07 (coordinator, delegated; *Euch.* 69.2). |
+| esse situale / intencionale / potenciale | situal / intentional / potential being | The modes of the body's being. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 84.8 ff.). |
+| sensus (of words) | meaning | Kept apart from *sentencia (verborum)* "sense" (Wilson's row). The bodily *sensus* and *sensus literalis / misticus* stay "sense". Ruled 2026-11-07 (coordinator, delegated; *Euch.* 89.22, 04-c, 04-d). |
+| interpolatus; interpolacio | interrupted; interruption | Of words spoken with pauses. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 89.4, 89.18). |
+| quintimembris | fivefold | Cf. *trimembris*. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 91.11). |
+| organisare | form (sounds) with the organs | Of speech. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 92.9). |
+| essencialiter | essentially | A mode adverb, one word. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 04-g). |
+| noticia confusa / distincta | indistinct / distinct knowledge | As *confuse / confusus* "indistinct(ly)". Ruled 2026-11-07 (coordinator, delegated; *Euch.* 04-g). |
+| ponderositas; ponderosum | heaviness; heavy | The abstract against the concrete: *hostia est ponderositas sed non est ponderosum*. Ruled 2026-11-07 (coordinator, delegated; *Euch.* prol-a p. 10, 110.24). |
+| bonitas naturalis / moralis | natural / moral goodness | Of the host. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 113.29). |
+| analogum | analogous term | Beside *analogicari*. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 118.25). |
+| questio si est / quid est | the question whether it is / what it is | *Post. An.* II.1. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 119.18). |
+| universitas sua (God's) | his universe | Beside *universitas creaturarum* "the totality of creatures". Ruled 2026-11-07 (coordinator, delegated; *Euch.* 124.31, 129.16). |
+| mistice | mystically | A mode adverb, one word; kept apart from *figurative*, *tropice*, *sacramentaliter*. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 128.24). |
+| naturalitas obediencialis | obediential naturalness | Cf. *dependencia obediencialis*. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 134.15–18). |
+| accidentalitas | accidentality | Beside *substancialitas*. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 134.13). |
+| quantitas successiva | successive quantity | Time and motion, against permanent quantity. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 134.1). |
+| insolidus | unsolid | Of the modern doctors' fantasy. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 143.20). |
+| ubi; ubicans | where; that which gives a where | The category of place and its cause. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 146.23–24). |
+| utrobique | on both sides | In citation formulae and argument. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 148.21). |
+| conversivus | converting | As *verba sacramentalia conversiva*. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 153.6, 153.25). |
+| signum nature | instant of nature | The scholastic priority without time; kept apart from *signa* "signs". Ruled 2026-11-07 (coordinator, delegated; *Euch.* 161.9). |
+| generancia | begetting | Ruled 2026-11-07 (coordinator, delegated; *Euch.* 161.25). |
+| ponderacio | weighing | Beside *ponderositas* "heaviness". Ruled 2026-11-07 (coordinator, delegated; *Euch.* 183.17). |
+| universitas (bare: tota universitas) | the whole universe | Beside *universitas sua* "his universe". Ruled 2026-11-07 (coordinator, delegated; *Euch.* 192.14). |
+| qualitas prima | first quality | Hot, cold, wet, dry. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 197.24). |
+| subiectare | be the subject of | Of a substance underlying accidents. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 199.10). |
+| diffinitive (of presence) | definitively | Of being in a place definitively, not circumscriptively. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 216.4). |
+| sensus tropicus | tropical meaning | As *sensus* (of words) "meaning". Ruled 2026-11-07 (coordinator, delegated; *Euch.* 217.22). |
+| contentive / causaliter / subiective / obiective | by way of containing / causally / subjectively / objectively | The modes of being in the sacrament. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 219.17–22). |
+| multiplicacio corporis | multiplication of a body | The subject of ch. 8. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 232.5). |
+| predicatum infinitum / finitum | infinite / finite predicate | Ruled 2026-11-07 (coordinator, delegated; *Euch.* 235.29). |
+| qualitas secunda | second quality | Beside *qualitas prima*. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 236.11). |
+| infinicies | infinitely many times | Ruled 2026-11-07 (coordinator, delegated; *Euch.* 237.10). |
+| non communicans (of times) | not communicating | Of times with no common part. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 241.25). |
+| simultas adequacionis / inmediacionis | simultaneity of adequacy / of immediacy | Ruled 2026-11-07 (coordinator, delegated; *Euch.* 247.9–10). |
+| principative | principatively | Beside *principaliter*. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 247.21). |
+| evitas | aeveity | Kept apart from *evum* "aeviternity". Ruled 2026-11-07 (coordinator, delegated; *Euch.* 258.20). |
+| argumentum temptativum | tentative argument | Aristotle's *peirastic* argument. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 256.4). |
+| quando (the category) | the when | Beside *ubi* "where". Ruled 2026-11-07 (coordinator, delegated; *Euch.* 260.23). |
+| quandalitas | whenness | The abstract of *quando*. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 268.6). |
+| quoad | with respect to | The qualified side of *simpliciter* (*a quoad simpliciter*, 2.13); ⛔ not "as regards", "towards", "before". *Ad homines* "with regard to", kept distinct. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I first-chunk review, `chunks/civ-dom-1/_review/REVIEW-prol-01a.md` (b)). |
+| ut sic | as such | The reduplicative qualifier (*caret, ut sic*), never dropped. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I first-chunk review, `chunks/civ-dom-1/_review/REVIEW-prol-01a.md` (b)). |
+| opus extrinsecum; ab extrinseco | outward work; from without | Against the interior act (intention). Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I first-chunk review, `chunks/civ-dom-1/_review/REVIEW-prol-01a.md` (b)). |
+
+## D. False friends and ordinary words that mislead
+
+| Latin | English | Note |
+|---|---|---|
+| sensibilis | perceptible | "sensible" (T. p. 362) |
+| apostema | abscess | A recurring medical figure. Ruled 2026-09-28 (3 sites). |
+| sub divo | in the open air | The refrain of cap. 21. Ruled 2026-09-28 (10 sites). |
+| mixtim dominantes | those exercising lordship in a mixed way | the greater part of the church, civil and evangelical at once; the mixtim (bare) row covers the adverb. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 10, proposed by the translator). |
+| racio vitalis / raciones vitales | living reason / living reasons | God's eternal reasons as living, against dead money; kept apart from raciones exemplares / seminales. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 10, proposed by the translator). |
+| interesse (noun) | interest (a stake) | the just man's stake in all temporal goods; not "concern". Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 10, proposed by the translator). |
+| thezaurizare | lay up in store; lay up treasure | Douay–Rheims in 1 Tim. 6:19 and Matt. 6:20. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 10, proposed by the translator). |
+| rectificacio | rectification | the setting right of a title by the gospel law and by the Lord; the ground of a valid title of conquest. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 10, proposed by the translator). |
+| apostoli (dilatorii) | apostoli (dilatory) | canon-law letters given to an appellant; untranslated, with a note. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 10, proposed by the translator). |
+| sequestrare | sequester | the judge's hands sequestered humanly by frivolous appeals. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 10, proposed by the translator). |
+| maxima | maxim | recurring; Poole reads maxime as the noun. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 11, proposed by the translator). |
+| tyrannis | tyranny | the noun beside the ruled tyrannus and tyrannisare. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 11, proposed by the translator). |
+| patrisare | take after one's father | Ezek 18 argument on hereditary guilt. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 11, proposed by the translator). |
+| renuncciacio civilitatis | renunciation of civil standing | recurring remedy beside caritativa administracio. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 11, proposed by the translator). |
+| thezaurarius | treasurer | beside the ruled custos custodian. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 11, proposed by the translator). |
+| seculum | the age | kept apart from mundus the world in the same sentences. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 11, proposed by the translator). |
+| distrasie | distractions | non-classical, from distrahere. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 11, proposed by the translator). |
+| inpertinens | irrelevant | recurring in the argument on succession and dignity. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 11, proposed by the translator). |
+| politici (spelling) | politic men | the ruled row is spelled pollitici; add politici as a key form. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 11, proposed by the translator). |
+| vita activa / vita contemplativa | the active life / the contemplative life | the chapter's pair; beside the ruled contemplativi / activi. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 12, proposed by the translator). |
+| vita neutra / vita media | the neutral life / the middle life | neutra is the infants' third degree; media is the active life between the lowest and the contemplative (also the middle state, status medius). Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 12, proposed by the translator). |
+| speculativi | speculative men | kept apart from contemplativi contemplatives, as Wyclif alternates them. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 12, proposed by the translator). |
+| animacio | animation | the giving of animal life in generation. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 12, proposed by the translator). |
+| licium | thread | the weaver's thread of the loom figure; kept apart from filum (thread, 182.10) only by context. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 13, proposed by the translator). |
+| iusticia regitiva / punitiva | ruling / punitive justice | the king's two justices. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 13, proposed by the translator). |
+| ministraliter | ministerially | the manuscript's form of ministerialiter; rendered with the ruled word. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 13, proposed by the translator). |
+| iustificare (intraneos) | bring to justice | of the king doing justice on subjects; not justify. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 13, proposed by the translator). |
+| monarchia / monarchicus; aristocraticus | monarchy / monarchic; aristocratic | the two polities, natural (by judges) and royal. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 13, proposed by the translator). |
+| plebs / populus | the commons / the people | matter and ordered whole; kept apart. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 13, proposed by the translator). |
+| solvere (oaths, charters) | to dissolve | Not "pay" in this use. Ruled 2026-09-28 (coordinator, delegated). |
+| discoli | froward | Douay–Rheims (1 Pet. 2:18). Ruled 2026-09-28 (coordinator, delegated). |
+| magisterium | rule; of teaching, the teaching office; *quale magisterium* "what a feat of mastery" (*Incarn.* 137.14) | Provisional; by context, C note (*Dial.* 83.15). Ruled 2026-09-28 (coordinator, delegated). |
+| infidelitas | heathenism, unbelief | "infidelity" (T. p. 362) |
+| philocaptus | besotted | "philo-captive" (T. p. 363) |
+| ut plurimum | for the most part | "to the highest degree" (T. p. 366) |
+| inhabilis | unqualified (to hold office) | "unwieldy" (T. p. 366) |
+| ignorare | to be ignorant of | "ignore" (T. p. 366) |
+| in necessitatis articulo | at the point of need | Pilot |
+| processus (of a book) | the course, the argument | Pilot (*Eccl.* 2.28) |
+| limitare; limites | to assign (an office); limits | "to limit" for the verb (i.e. never "to assign" where it means to restrict, as beside *restringere*, *Eccl.* 217.10, 2026-10-02). The noun *limites* stays "limits" (*in limitibus apostoli*). Ruled 2026-09-28 after a census (13 verb, 5 noun). |
+| prevaricator; prevaricancia; prevaricacio | transgressor; transgression; transgression | Ruled 2026-09-28 (*prevaricacio* 2026-10-08, *Pot. pape* 155.10). *Basali prevaricancia* (*Dial.* 9.24) is doubtful: see its C note. |
+| conversacio | manner of life | "conversation". Ruled 2026-09-28 (6 sites). |
+| gratitudo | kindness (received) | "gratitude". Ruled 2026-09-28. |
+| prioritas; majoritas | priority; greatness | Paired with *prior / major* in the argument (*Dial.* 12.4–8). Ruled 2026-09-28. |
+| prevaricari | to transgress | The verb of *prevaricator*. Ruled 2026-09-28. |
+| servitivus | serviceable | Ruled 2026-09-28. |
+| precipui sacerdotes | leading priests | Kept apart from *principes sacerdotum*, "chief priests". Ruled 2026-09-28. |
+| intendere (a thesis) | maintain | Scholastic "hold, argue for": *intendimus quod* → "we maintain that" (epil-a 86.4, 90.19). "Intend" only for purpose. Ruled 2026-09-29 (coordinator, delegated, close-out). |
+| pietas / pie | piety / piously | Kept apart from *misericordia* "mercy". Ruled 2026-10-02 (*Eccl.* 12). |
+| irreligiositas | irreligion | Ruled 2026-10-02. |
+| ecclesia cesarea | the caesarean church | The church as endowed by Caesar; pairs with *clerus cesareus* (§B). Ruled 2026-10-02 (*Eccl.* 13). |
+| ius poli / ius fori | the law of heaven / the law of the court | Augustine's pair. Ruled 2026-10-02 (*Eccl.* 14). |
+| mundialis (noun) | worldly man | Beside *mundialitas*. Ruled 2026-10-02 (*Eccl.* 14). |
+| dispensator | dispenser | As DR 1 Cor. 4:1–2; kept apart from *procurator* "proctor". Ruled 2026-10-02 (*Eccl.* 14). Inside a DR quotation of Titus 1:7, DR's "steward" (2026-10-08). |
+| in capite (tenure) | in chief | Feudal tenure from the king directly. Ruled 2026-10-02 (*Eccl.* 14). |
+| civilitas | civil standing | Kept apart from *dominium civile* "civil lordship". Ruled 2026-10-02 (*Eccl.* 14). |
+| catholicare / hereticare | to declare catholic / to pronounce heretical | Ruled 2026-10-02 (*Eccl.* 14). |
+| dominatus | lordly rule | Bernard's word (*apostolis interdicitur dominatus*); kept apart from *dominium* "lordship". Ruled 2026-10-02 (*Eccl.* 14). |
+| nominetenus clerici | clerics in name only | Recurs (*solum nomine sacerdotes*, 347). Ruled 2026-10-02 (*Eccl.* 15, 340.19). Of a pope (*Pot. pape* 147.31): "pope in name only" (2026-10-08). |
+| cognoscere super | take cognizance of | Legal sense. Ruled 2026-10-02 (*Eccl.* 15, 340.31). |
+| salvacio | salvation | Covers bodily and eternal; Wyclif pairs the senses. Ruled 2026-10-02 (*Eccl.* 15, 345.24–26). |
+| virtus | power (faculty) / virtue (moral habit) | Split by sense. Ruled 2026-10-02 (*Eccl.* 15, 345). |
+| signa (of an argument) | stages | Ruled 2026-10-02 (*Eccl.* 15, 351.19). |
+| dii subterranei | gods beneath the earth | Ruled 2026-10-02 (*Eccl.* 15, 357.30). |
+| calumpnia (ponere / capere) | challenge (to lay a challenge against / to be open to challenge) | The disputant's formal objection to a premiss. Ruled 2026-10-02 (*Eccl.* 16, 363.18, 363.24, 367.11). |
+| Romanus pontifex | Roman pontiff | Kept apart from *papa* "pope". Ruled 2026-10-02 (*Eccl.* 16, 366.29). |
+| dominabilia | the things held in lordship | Singular *dominabilis* "that can be held in lordship" (*Civ. dom.* 2.20). Ruled 2026-10-02 (*Eccl.* 16, 378.6). |
+| potencia absoluta | absolute power | Ruled 2026-10-02 (*Eccl.* 16, 375). |
+| milicia / milites (the clergy as paid spiritual army) | soldiery / soldiers | Under the Pauline-figure clause of the 09-28 *milicia; milites* row, which governs; G note at use. The captive knight (381.1–2) stays "knight". Ruled 2026-10-02 (*Eccl.* 16, 384–385). |
+| amerciare; multacio | amerce; fine | Legal terms. Ruled 2026-10-02 (*Eccl.* 16, 387.19–21). |
+| signabile | signifiable; assignable | CONTEXTUAL. The logical noun (*omne signabile*, what can be signified) is "signifiable" (*Eccl.* 17, 398.29). As an adjective on a degree, instant or step (*in quocumque gradu/profectu signabili*) it is "assignable", any one could name (*Pot. pape* 11-j, 11-k). Ruled 2026-10-02; extended 2026-10-12 (close-out R3). |
+| christianus in figura / in effectu / in fructu | Christian in figure / in effect / in fruit | Ruled 2026-10-02 (*Eccl.* 17, 397–398). |
+| diffinicio | definition | Beside *descripcio* (also "definition", frozen row governs): where the two stand together a C note gives the Latin. Ruled 2026-10-02 (*Eccl.* 17, 403.25). |
+| argumentum ad hominem | argument to the man | Ruled 2026-10-02 (*Eccl.* 17, 405.13). |
+| habitus fidei | habit of faith | Ruled 2026-10-02 (*Eccl.* 17, 407–408). |
+| pars quantitativa | quantitative part | Ruled 2026-10-02 (*Eccl.* 17, 406–407). |
+| ecclesia nuncupativa | the church in name only | Ruled 2026-10-02 (*Eccl.* 17, 408.27). |
+| secundum presentem iusticiam | according to present justice | As against predestination; "present justice" is the established rendering (11 chunks; 18-a conformed). Ruled 2026-10-02 (*Eccl.* 18, 415–416). |
+| species specialissima | most special species | Ruled 2026-10-02 (*Eccl.* 18, 418). |
+| unum per accidens | one by accident | Ruled 2026-10-02 (*Eccl.* 18, 418). |
+| legiste | legists | Civil lawyers. Ruled 2026-10-02 (*Eccl.* 18, 420.20). |
+| persona successiva | successive person | Ruled 2026-10-02 (*Eccl.* 17, 414.1). |
+| capitales (noun) | chiefs | Ruled 2026-10-02 (*Eccl.* 18, 424.30). |
+| proprietarius | proprietary | Ruled 2026-10-02 (*Eccl.* 18, 425.5, 427.15). |
+| possessionatus (adj.) | possessioned | The adjective beside the noun *possessionati* "the possessioners". Ruled 2026-10-02 (*Eccl.* 18, 434–435). |
+| summi pontifices | highest pontiffs (of popes); high priests (of the Jewish priesthood) | Split by referent. Ruled 2026-10-02 (*Eccl.* 18, 424.19, 425.20). |
+| equivoce | equivocally | Ruled 2026-10-02 (*Eccl.* 19, 444; as in 05-a, 06-b, 06-f). |
+| limitacio (ad officium) | assignment | Follows *limitare* "to assign" (row above); where it means restriction, "limitation". Ruled 2026-10-02 (*Eccl.* 19, 445). |
+| gracia gratificans | grace that makes pleasing | Ruled 2026-10-02 (*Eccl.* 18, 441.8). |
+| responsalis | the respondent | Ruled 2026-10-02 (*Eccl.* 19, 445.24). |
+| termini magistrales | masters' terms | Singular *terminus magistralis* "masters' term" (*Euch.* 49.1). Ruled 2026-10-02 (*Eccl.* 19, 445.23). |
+| continuacio | continuity | Ruled 2026-10-02 (*Eccl.* 18, 436.19). |
+| continuacio (of bodies, the act) / discontinuacio; continuare / discontinuare | continuation / discontinuation; make continuous / make discontinuous | The making of several bodies into one continuum (*Incarn.* ch. 12), G note at first use: not "carrying on". Ruled 2026-10-23 (coordinator, delegated; *Incarn.* 204.30, 211.12). |
+| precaria | precarial grant | Wyclif defines it (*Eccl.* 453.21). Ruled 2026-10-02 (*Eccl.* 19). |
+| vir ecclesiasticus | churchman | Ruled 2026-10-02 (*Eccl.* 19, 450.18, 451.10). |
+| ecclesiasticus (sg. noun) | ecclesiastic | Ruled 2026-10-02 (*Eccl.* 19, 453.10). |
+| lex cesarea | caesarean law | Of the *clerus cesareus* family (pejorative), not neutral "imperial/civil law". Ruled 2026-10-02 (*Eccl.* 19, 451.17). |
+| evidencia topica | topical evidence | Pairs with *argumentum topicum*. Ruled 2026-10-02 (*Eccl.* 19). |
+| porisma | porism | A consequence drawn from a principle; kept apart from *corollarium* "corollary". Ruled 2026-10-02 (*Eccl.* 19, 462.22). |
+| rectiloqui | those who speak correctly | Ruled 2026-10-02 (*Eccl.* 19, 468.15). |
+| habilis / habilitas; habilitare | qualified / qualification; to qualify | The positive of *inhabilis* "unqualified". Ruled 2026-10-02 (*Eccl.* 19, 469.4). |
+| raciones exemplares / seminales | exemplary reasons / seminal reasons | Augustine's terms; "seminal reasons" already used at 06-d. Ruled 2026-10-02 (*Eccl.* 20, 473.18). |
+| institor | merchant | After Douay "merchant's ship" (Prov. 31:14); *mercantes* = "traders". Ruled 2026-10-02 (*Eccl.* 20, 478.20). |
+| predicacio secundum causam | predication by cause | One of Wyclif's modes of predication. Ruled 2026-10-02 (*Eccl.* 20, 481.14). |
+| beatitudo essencialis / accidentalis | essential / accidental blessedness | The scholastic pair; follows *beatitudo* "blessedness". Ruled 2026-10-02 (*Eccl.* 20, 490.15). |
+| signacio / significacio | signification | B treats them as one word (492.9–10, 493.1). Ruled 2026-10-02 (*Eccl.* 21, 491). |
+| dampnacio | CONTEXTUAL: damnation / condemnation | Thomas's broad/strict senses turn on it; Douay "condemnation" kept in Luke 23:40. Ruled 2026-10-02 (*Eccl.* 21, 495.24). Of a judgement passed on a teaching (*dampnacio istius sentencie tamquam heretice*, *Pot. pape* 84.10) "condemnation"; ruled 2026-10-07. |
+| sophista | sophist | Kept apart from *sophisma*. Ruled 2026-10-02 (*Eccl.* 21, 495.15). |
+| signaculum | seal | Ruled 2026-10-02 (*Eccl.* 21, 500.21). |
+| partes potestative / subiective / aliquote | potestative / subjective / aliquot parts | The scholastic division of wholes. Ruled 2026-10-02 (*Eccl.* 21, 509.3–5). |
+| pars integralis | integral part | Ruled 2026-10-02 (*Eccl.* 21, 514.15). |
+| res sacramenti | reality of the sacrament | Ruled 2026-10-02 (*Eccl.* 21, 511.8). |
+| gracie gratis date | graces freely given | Kept apart from *gracia gratificans*. Ruled 2026-10-02 (*Eccl.* 21, 512.13). |
+| beatificacio | beatification | Ruled 2026-10-02 (*Eccl.* 22). |
+| sacerdotes annales | annual priests | Priests hired to say masses for a year. Ruled 2026-10-02 (*Eccl.* 22). |
+| perfeccio secunda (mundi) | second perfection | Ruled 2026-10-02 (*Eccl.* 22). |
+| bona de genere | good in their kind | Merged with *bonum de genere* "good in its kind" (one phrase, one rendering; tag `bonum-de-genere`). Ruled 2026-10-02 (*Eccl.* 22); merged 2026-11-24 (*Civ. dom.* review). |
+| bonum honestum / utile / delectabile | honourable / useful / pleasurable good | Ruled 2026-10-02 (*Eccl.* 22). |
+| exequie | exequies | Ruled 2026-10-02 (*Eccl.* 22). |
+| obsequium | CONTEXTUAL: duty / obeisance | "Obeisance" where it is homage paid to a lord (*Incarn.* 35.2, beside *omagium*), with a **C** note; ruled 2026-10-22 (coordinator, delegated). For the dead, "duty": Kept apart from *servicium* "service", *officium* "office". Ruled 2026-10-02 (*Eccl.* 22). |
+| liga | league | Ruled 2026-10-02 (*Eccl.* 22). |
+| affeccio naturalis / deliberativa | natural / deliberative affection | Ruled 2026-10-02 (*Eccl.* 22). |
+| beatitudo circularis | circular blessedness | Hostiensis's term. Ruled 2026-10-02 (*Eccl.* 22). |
+| forum penitencie / penitenciale; forum ecclesie / Dei | court of penance; court of the church / of God | Ruled 2026-10-02 (*Eccl.* 23, 550.15). |
+| condonare; condonacio | to pardon; pardon | Kept apart from *remittere / remissio* "remit / remission". Ruled 2026-10-02 (*Eccl.* 23, 549.27). |
+| cambium | barter | Kept apart from *commutacio* "exchange". Ruled 2026-10-02 (*Eccl.* 23, 551.24). |
+| supererogare; supererogacio | pay out beyond [what is owed]; supererogation | *supererogata merita* "supererogated merits". Ruled 2026-10-02 (*Eccl.* 23, 551). |
+| reatus pene | liability to punishment | Ruled 2026-10-02 (*Eccl.* 23, 552.4). |
+| copia / habundancia | plenty / abundance | Ruled 2026-10-02 (*Eccl.* 23, 553.15, 555.20). |
+| satisfaccio; satisfacere | satisfaction; to make satisfaction | Cf. *satispassio*. Ruled 2026-10-02 (*Eccl.* 23, 556). |
+| participative / iuvative | participatively / helpingly | Ruled 2026-10-02 (*Eccl.* 23, 558.2). |
+| in athomo | in an individual | The logicians' *atomus*. Ruled 2026-10-02 (*Eccl.* 23, 558.4). |
+| Romanus episcopus | the Roman bishop | Kept apart from *Romanus pontifex*. Ruled 2026-10-02 (*Eccl.* 23, 563.10). |
+| palliacio; palliare | cloaking; to cloak | Ruled 2026-10-02 (*Eccl.* 23, 566.27). |
+| potestas iudiciaria | judicial power | Ruled 2026-10-02 (*Eccl.* 23, 565.26). |
+| pars quanta / quota | a part of a quantity / a proportional part | As at 519.1. Ruled 2026-10-02 (*Eccl.* 23, 572.29). |
+| potestas ordinis | power of order | Ruled 2026-10-02 (*Eccl.* 23, 575.15). |
+| remissio; remittere | remission; to remit | Headword row (cf. *condonacio* "pardon", *venia* "forgiveness"). Ruled 2026-10-02 (*Eccl.* 23). |
+| potestas iurisdiccionis | power of jurisdiction | Paired with *potestas ordinis*. Ruled 2026-10-02 (*Eccl.* 23). |
+| potestas | power | Always "power" (*De pot. pape*, Wilson 2026-10-07). Its kin by row: *potestas ordinis*, *iurisdiccionis*, *iudiciaria*. |
+| potencia | CONTEXTUAL: potency / power | "Potency" inside Aristotle's analysis of *dynamis* (active / passive potency, rational potency, the potency terminated); "power" elsewhere (God's power, free choice, might). Wyclif uses *potestas* and *potencia* interchangeably (*potestas vel potencia*, *Pot. pape* 4.7): a pair is "power or potency" with a **C** note. Keeps *potencia absoluta* "absolute power". Ruled by Wilson 2026-10-07 (*Pot. pape* 01-a review). |
+| potentatus | CONTEXTUAL: sovereignty / potentate | The abstract "sovereignty" (*Pot. pape* 4.27); of the person who holds power "potentate" (*Pot. pape* 14.20, 15.13, 16.17, 20.28, 22.20, 23.13, 27.13), no note needed where the person is plain. Ruled 2026-10-07 (coordinator, delegated). |
+| iurisdiccio | jurisdiction | Cf. *potestas iurisdiccionis*. Ruled 2026-10-07 (*Pot. pape* 23.17). |
+| gentilitas | paganism | Kept apart from *infidelitas* "heathenism, unbelief". Ruled 2026-10-07 (*Pot. pape* 29.26). |
+| Ardmacanus; dominus Ardmacanus | Armachanus; the lord of Armagh | Richard FitzRalph. The bare name stays "Armachanus" (as in *De ecclesia*); with *dominus* "the lord of Armagh" (card). Ruled 2026-10-07. |
+| conficere | to consecrate (the Eucharist) | Of the priest at the altar; otherwise "to make up, compose". Ruled 2026-10-07 (*Pot. pape* 11.20). Beside *consecrare* (*consecrat et conficit*) "confect", so the pair stays two. Ruled 2026-11-07 (Wilson, "confect works"; *Euch.* 16.10). |
+| primatus | primacy | Peter's and the pope's; *preeminencia* stays "preeminence". Ruled 2026-10-07 (*Pot. pape* ch. 3). |
+| primitas | firstness | Being first in order, as against *primatus*. Ruled 2026-10-07 (*Pot. pape* ch. 3). |
+| procuratoria potestas | proctorial power | From *procurator* "proctor". Ruled 2026-10-07 (*Pot. pape* 63.9). |
+| archivicarius | archvicar | Ruled 2026-10-07 (*Pot. pape* 62.20). |
+| superintendencia | oversight | The bishop's office as *episcopus* "overseer". Ruled 2026-10-07 (*Pot. pape* 73.20). |
+| repugnare; repugnancia | to be incompatible; incompatibility | The logical sense; not "to fight". Ruled 2026-10-07 (*Pot. pape* 73–75). |
+| officiarii | officers | Ruled 2026-10-07 (*Pot. pape* 86.19). |
+| religiositas | religiousness | Ruled 2026-10-07 (*Pot. pape* 86.21). |
+| negociatores | dealers | Kept apart from *mercantes* "traders" (*Eccl.*); the servants of the talents parable (Matt. 25). Ruled 2026-10-07 (*Pot. pape* 101.7). |
+| trahere in consequenciam | draw into a precedent | The legal idiom; *consequencia* stays "inference". Ruled 2026-10-07 (*Pot. pape* 94.13). |
+| primogenitura | primogeniture | Ruled 2026-10-07 (*Pot. pape* 103.2). |
+| potestas regiminis | power of rule | Paired with *potestas ordinis* "power of order". Ruled 2026-10-07 (*Pot. pape* 115.2). |
+| seculares domini | secular lords | Kept apart from *temporales domini* "temporal lords". Ruled 2026-10-07 (*Pot. pape* 52.16). |
+| potestas dominativa | lordly power | Ruled 2026-10-07 (coordinator, delegated; *Pot. pape* 4.23). |
+| debitum (coniugale), ex debito | the (marriage) debt | Of spouses (1 Cor 7:3–4): "the marriage debt", not "what is owed". Ruled 2026-10-07 (*Pot. pape* 5.8). |
+| status (disposicionis, virtutis, …) | state (of disposition, of virtue, …) | Ch. 6 turns on it (a man's state changed by sin). Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 06-g). |
+| primas (noun) | primate | Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 07-a). |
+| dominari (with a negative, 1 Pet. 5:3) | lord it (over) | DR "lording it over". Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 07-a). |
+| correpcio fraterna | fraternal correction | Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 06-i). |
+| dileccio | love | Kept apart from *caritas* "charity". Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 06-e). |
+| gracia concomitancie | by reason of concomitance | ⚠ Not *gracia concomitans* "concomitant grace": *gracia* + genitive = "for the sake of". Ruled 2026-10-08 (*Pot. pape* 06-h). |
+| generalis attornatus | general attorney | Legal term (a proctor with general powers). Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 140.10). |
+| propriacio | owning | The opposite of *expropriacio*; kept apart from *appropriacio* "appropriation". Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 161.24). |
+| regulariter | as a rule | Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 165.2). |
+| capitalis (civitas, episcopus) | capital (city, bishop) | Rome as capital (ch. 8); *capitalis dominus* stays "chief lord". Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 166.28). |
+| impertinens; impertinencia | irrelevant; irrelevance | Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 179–180). |
+| apostolicus (noun, not the papal title) | an apostolic man | Where it is the pope's title, "the apostolic [lord]" with a G note. Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 175.24). |
+| connexio | conditional (proposition) | Logic: the "if … then" proposition. Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 189.1). |
+| negociacio | dealing | Pairs with *negociatores* "dealers". Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 194.5). |
+| seniores; maiores natu | elders; the ancients | Inside a DR quotation, DR's word ("ancients", Acts 20:17). Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 200). |
+| pompare; pompacio; pompa | boast; boasting; boasting | Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 204.11). |
+| servitus (laboris) | servitude | Kept apart from *servicium* "service". Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 211.33). |
+| capitalitas | capital standing | Rome's standing as capital; cf. *capitalis*. Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 216.1). |
+| media (of an argument) | middle terms | Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 222.20). |
+| policia | polity | Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 174.30). |
+| primicia (virtutum) | being first (in the virtues) | Kept apart from *primatus* "primacy" and *primitas* "firstness". Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 228.33). |
+| potestas vicaria | vicarial power | Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 236.10). |
+| ordo cesareus / divinus | the caesarean / divine order | Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 245.15). |
+| malum culpe / pene | the evil of fault / of penalty | Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 245.19). |
+| eleccio passiva / activa | passive / active election | Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 254.31). |
+| equivocacio | equivocation | Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 248.1). |
+| imperium (vicarium, autoritativum) | command (vicarial, authoritative) | The power to command (*par in parem non habet imperium*); "empire" only of the Empire. Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 263.2). |
+| corripere; correpcio | reprove; reproof | Kept apart from *corrigere; correccio* "correct; correction"; *correpcio fraterna* stays "fraternal correction". Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 264.14). |
+| credulitas explicita / implicita | explicit / implicit credence | Beside *fides explicita / implicita*. Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 10-k). |
+| summus sacerdos | high priest | DR; kept apart from *summus pontifex* "highest pontiff". Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 265.20). |
+| preponderancia; dispensacio | preponderance; dispensation | Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 266.11, 268.4). |
+| sensus compositus / divisus | composite / divided sense | The logicians' pair. Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 269.15). |
+| precellencia | pre-excellence | Kept apart from *preeminencia* "preeminence". Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 274.33). |
+| summum sacerdocium | high priesthood | Cf. *summus sacerdos* "high priest". Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 11-c, 11-d). |
+| preternecessarius | beyond necessity | Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 276.22). |
+| pontifex (Old Testament, unqualified) | pontiff | Kept apart from *sacerdos* "priest"; *summus pontifex* of the Jewish priesthood is "high priest" (see *summi pontifices*). Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* ch. 11). |
+| superhumerale; racionale | superhumeral; rational | The ephod and the breastplate (DR). Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 11-e). |
+| pastor cesareus | caesarean shepherd | The *papa cesareus* family. Ruled 2026-10-08 (coordinator, delegated; *Pot. pape* 290.24). |
+| questores | questors | Kept apart from *perdoniste* "pardoners". Ruled 2026-10-02 (*Eccl.* 23, 584). |
+| precellenter | pre-excellently | Adverb beside *precellencia* "pre-excellence". Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 291.2). |
+| archiprepositus | arch-superior | Formed on *prepositi* "superiors". Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 300.17). |
+| correptibilis | open to reproof | Beside *corripere* "reprove". Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 301.3). |
+| potencia ordinata | ordained power | Pair of *potencia absoluta* "absolute power". Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 308.11). |
+| necessarioritas | greater necessity | Non-classical comparative abstract. Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 308.1). |
+| inhabilitas | lack of qualification | Beside *inhabilis* "unqualified". Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 316.9). |
+| vita suffraganea | the suffragan life | Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 313.21). |
+| calumpniator | challenger | Under *calumpnia* "challenge". Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 323.10). |
+| pallium privilegii | cloak of privilege | Kept apart from *palliacio* "cloaking". Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 12-a). |
+| interludium | interlude | Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 322.25). |
+| remisse (of assent) | with slackened [assent] | Opposed to full assent in the degrees of belief. Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 328.18). |
+| gradus (of belief) | degree | The four degrees of belief (*Pot. pape* 327.18 ff.). Ruled 2026-10-12 (coordinator, delegated). |
+| raciones topice | topical arguments | With *evidencia topica*. Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 329.27). |
+| sophisticacio | sophistry | Noun beside *sophisticare*. Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 337.25). |
+| procuratorium | proctor's mandate | Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 336.11). |
+| prepositus (participle of *preponere*) | the one preferred | CONTEXTUAL beside *prepositi* "superiors" (the noun); untagged. Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 12-h). |
+| capitalis eleccio | the chapter's election | Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 12-h). |
+| gracia (papal provision) | grace | The papal grant of a benefice; untagged. Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 12-h). |
+| persona populi | the person of the people | Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 347.10). |
+| dominativa forma | lordly form | After *potestas dominativa*. Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 349.4). |
+| civilitas cesarea | caesarean civil standing | After *civilitas* "civil standing" and *papa cesareus*. Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 354.31). |
+| decimacio | tithing | Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 359.26). |
+| decimantes | tithe-payers | Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 359.24). |
+| involucrum | wrapping | Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 357.9). |
+| sophisticare quod (with a clause) | argue sophistically that | Takes *sophisticari*'s sense, not "counterfeit" (which needs an object). Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 354.11). |
+| inhabilitare | disqualify | Beside *inhabilis* "unqualified", *inhabilitas*. Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 366.4). |
+| principatus (pl., given to churches) | principalities | I.e. prelacies. Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 366.14). |
+| contracta / contrata | district | Loserth glosses "country". Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 372.33). |
+| papatus; racio papatus | papacy; the nature of the papacy | Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 365.17). |
+| dicere (logical use) | signify | Of a term or name. Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 367.15). |
+| specularis prudencia | the prudence of a watchman | Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 12-t). |
+| ars cesarea | the caesarean art | After *papa cesareus*. Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 12-t). |
+| servitus ydolorum | servitude of idols | Beside *servitus laboris*. Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 12-t). |
+| ingeniacio | wit | Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 394). |
+| principaliter (*secundo/tercio principaliter*) | as a main head | Marks the compendium's main divisions against the counts within them. Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* comp.). |
+| precellere | excel | Verb beside *precellencia* "pre-excellence"; not "pre-excel". Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 399.28). |
+| ditacio | enrichment | Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 401.4). |
+| cesaree (adv.) | in caesarean fashion | After *papa cesareus*. Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 403.25). |
+| est dare | one may posit | Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 405). |
+| insolubiliter | inextricably | Kept apart from *insolubilia* "insolubles". Ruled 2026-10-12 (coordinator, delegated; *Pot. pape* 404). |
+| probabiliter | with probability; by probable argument | Scholastic: argued from probable premisses, as against demonstration; not the modern hedge "probably". Ruled 2026-10-12 (close-out R1; *Pot. pape* 52.3). |
+| nimis | exceedingly | Medieval intensive (= *valde*); "too much" only where excess is the point. Ruled 2026-10-12 (close-out R2; *Pot. pape* 169.2). |
+| sentire (the sacrament, the body) | perceive | "sense". As *sensibilis* "perceptible". Ruled 2026-11-06 (coordinator, delegated; *Euch.* prol-a 1.10, 1.17). |
+| postponere | set aside | "put after". Ruled 2026-11-06 (coordinator, delegated; *Euch.* prol-a 4.8). |
+| recitare | recite | To report, rehearse. Ruled 2026-11-06 (coordinator, delegated; *Euch.* prol-a 1.4, 3.10, 4.18). |
+| narrare | relate | Ruled 2026-11-06 (coordinator, delegated; *Euch.* prol-a 1.9). |
+| pius pater | loving father | *pius* of a father: not "pious". Ruled 2026-11-07 (coordinator, delegated; *Euch.* 42.27). |
+| ex tibi dubio; ex sibi dubio | for all you know; for all he knows | Idiom: not "from doubt". Ruled 2026-11-07 (coordinator, delegated; *Euch.* 66.15, 70.25). |
+| rima | chink | Wyclif's figure for a loophole. Ruled 2026-11-07 (coordinator, delegated; *Euch.* 216.21). |
+| precavicio | precaution | Ruled 2026-11-07 (coordinator, delegated; *Euch.* 249.10). |
+| salubriter | wholesomely | Ruled 2026-11-09 (coordinator, delegated; *Euch.* 285.22). |
+| scandalizare (the saints) | defame | Ruled 2026-11-09 (coordinator, delegated; *Euch.* 293.29). |
+| sensus vicarius | vicarial meaning | Ruled 2026-11-09 (coordinator, delegated; *Euch.* 296.12). |
+| melioracio | betterment | Ruled 2026-11-09 (coordinator, delegated; *Euch.* 293.13). |
+| commultiplicare | co-multiply | Of the accidents multiplied with the body. Ruled 2026-11-09 (coordinator, delegated; *Euch.* 298.13). |
+| signum vicarium | vicarial sign | Beside *sensus vicarius*. Ruled 2026-11-09 (coordinator, delegated; *Euch.* 303.14). |
+| septipedalis; septipedalitas | seven feet long; seven-foot length | Ruled 2026-11-09 (coordinator, delegated; *Euch.* 301.7, 302.1). |
+| quantificacio | quantification | Ruled 2026-11-09 (coordinator, delegated; *Euch.* 303.1). |
+| esse presenciale / virtuale / actuale / propinquum | presential / virtual / actual / proximate being | The modes of one thing's being. Ruled 2026-11-09 (coordinator, delegated; *Euch.* 305.28–306.6). |
+| Magister (in historiis) | the Master [of the *Histories*] | Peter Comestor, *Historia scholastica*; apart from the *Magister* row (Lombard). Ruled 2026-11-09 (coordinator, delegated; *Euch.* 306.6). |
+| potencialiter | potentially | Ruled 2026-11-09 (coordinator, delegated; *Euch.* 305.16). |
+| sentencialiter | by way of teaching | The adverb of *sentencia*. Ruled 2026-11-09 (coordinator, delegated; *Euch.* 311.11). |
+| capere; accipere (the sacrament) | take; receive | Kept apart from *manducare* "eat": the argument turns on it. Ruled 2026-11-09 (coordinator, delegated; *Euch.* 308.22–24). |
+| verbum substandi | the verb of being | Ruled 2026-11-09 (coordinator, delegated; *Euch.* 314.23). |
+| pompaticus | boastful | Beside the *pompare* row. Ruled 2026-11-09 (coordinator, delegated; *Euch.* 09-l). |
+| preponderacio | overweighting | Kept apart from *preponderancia*. Ruled 2026-11-09 (coordinator, delegated; *Euch.* 323.13). |
+| repugnancia (not logical) | demur | Of a person's resistance; the logical sense stays "incompatibility". Ruled 2026-11-09 (coordinator, delegated; *Euch.* 320.25). |
+| penitencia (the sacrament) | penance | Ruled 2026-11-09 (coordinator, delegated; *Pen.* 329). |
+| contricio (penitential) | contrition | Of grain, literal "crushing" (*Euch.* 05-d, Augustine on the bread). Ruled 2026-11-09 (coordinator, delegated; *Pen.* 329–330). |
+| confessio (oris) | (oral) confession | Ruled 2026-11-09 (coordinator, delegated; *Pen.* 330–331). |
+| naturaliter | naturally | A mode adverb: one row, as the others (prol-a ruling). Ruled 2026-11-09 (coordinator, delegated; *Pen.* 329). |
+| illudere | delude | Ruled 2026-11-09 (coordinator, delegated; *Pen.* 329.2). |
+| solvere / ligare (the keys) | loose / bind | DR Matt. 16:19; apart from "resolve" (objections), "dissolve" (oaths), "loose" (the union). Ruled 2026-11-09 (coordinator, delegated; *Pen.* 332.12). |
+| confessio generalis / specialis / privata / publica | general / special / private / public confession | Ruled 2026-11-09 (coordinator, delegated; *Pen.* 335.12). |
+| cupido; cupiditas | cupidity | Synonyms in Wyclif, as *solvere / dissolvere* (Wilson's ruling, prol-a): one rendering. Ruled 2026-11-09 (coordinator, delegated; *Pen.* 340.1–25). |
+| lubricus | prone to slip | Ruled 2026-11-09 (coordinator, delegated; *Pen.* 339.17). |
+| anterioracio | putting before | Ruled 2026-11-09 (coordinator, delegated; *Pen.* 341.27). |
+| reditus (a coming back) | return | Apart from the *reditus* "revenue(s)" row. Ruled 2026-11-09 (coordinator, delegated; *Pen.* 341.29). |
+| salutare (arguments) | greet | Ironic: to touch on in passing. Ruled 2026-11-09 (coordinator, delegated; *Pen.* 341.1). |
+| infideliter | faithlessly | Ruled 2026-11-09 (coordinator, delegated; *Quest.* 347.17). |
+| signum materiale | material sign | Ruled 2026-11-09 (coordinator, delegated; *Euch.* 49.13). |
+| exemplari | be modelled | Beside *exemplaria / exemplata*. Ruled 2026-11-09 (coordinator, delegated; *Euch.* 50.15). |
+| cessio (quoad locum) | giving-way | The noun of *cedere* "give way". Ruled 2026-11-09 (coordinator, delegated; *Euch.* 52.20). |
+| habitus (moral) | habit | The moral habit (*habitus et opera virtuosa*), kept apart from the Lombard's *habitus* and the category of having. Ruled 2026-11-09 (coordinator, delegated; *Euch.* 6.5, close-out review). |
+
+---
+
+## Chunk 27-a: write to `/Users/wilsonpruitt/wyclif/chunks/civ-dom-1/wyc-civ-dom-1-27-a.md`
+
+### Scaffold
+
+````markdown
+---
+chunk_id: wyc-civ-dom-1-27-a
+work_la: Tractatus de civili dominio, liber primus
+work_en: On Civil Lordship, Book I
+volume_slug: civ-dom-1
+editor: Reginald Lane Poole
+year: 1885
+pages: "192.22–195.30"
+divisions: "cap. 27 (heading 'XXVII.' at 192.0); part 1 of 2, split at the editor's ¶ (CONVENTIONS §1)"
+latin_source: B+ (blind transcription, checked against Fordham and the vote)
+witnesses: [fordham, iohanniswycliffe0002wycl, latinworks04wycl]
+check: "903 words; 902 confirmed by Fordham or the vote; 0 runs stood by rule (both witnesses garbled); 1 read on the plate (see Transcription notes)"
+italics: none
+plates: "archive.org latinworks04wycl, leaves n231–n234 (printed p. = leaf − 39)"
+status: draft
+---
+
+# *De civili dominio I*, chapter 27, part 1: [TITLE]
+
+## ¶1 · 192.22–193.5
+
+> [p. 192] Habito ergo supposito in questione proposita, probatur quod optima policia foret, populum regi pure secundum legem divinam per iudices. Nam de quanto policia est, pro statu lapsus, statui innocencie propinquior, de tanto est melior atque perfeccior; sed policia predicta aristocratica foret statui innocencie similior, ergo perfeccior. In statu quidem innocencie forent pure leges naturales, nulle exacciones vel civile dominium, que omnia racione inperfeccionis in policia civili monarchica exiguntur. Et illud patet de lege Christi, in qua interdicitur apostolis monarchia: Luc. xxii. 25, 26, scribitur, Reges gencium dominantur eorum et qui potestatem habent super eos benefici vocantur; vos autem non sic. Et idem tercio patet [p. 193] de regimine ecclesie triumphantis, ubi cessabit omne civile dominium, secundum apostolum, 1 Cor. xv. 24, Cum evacuaverit omnem principatum, etc. Cum ergo quidquid est in genere, sit eo perfeccius quo est perfectissimo generis sui propinquius, sequitur quod aristocratica foret melior monarchia.
+
+[ENGLISH]
+
+## ¶2 · 193.6–193.21
+
+> [p. 193] Item de quanto status capitis, lex que est mistici corporis, et partes eiusdem communitatis, sunt disposita ut Deo plus placeant, est policia Deo accepcior et per consequens simpliciter melior; sed sic aristocratica iudicibus regulata respectu regalie, ergo ipsa est regalia prestancior. Minor quoad primam partem patet tripliciter: Primo ex hoc quod vita contemplativa, quam, ut plurimum, vivunt iudices, est vita activa prestancior (ut patet supra, capitulo xxiv.): vitam activam vivunt communius domini temporales: secundo, reges gencium sunt proniores ad abutendum diviciis, ad libidinosius dominandum, quam iudices, et ad sibi usurpandum honorem Domini capitalis: tercio, potens est eo plus de bonis communibus dominanter consumere, plus servitutis a subiectis exigere, in regimine spirituali populi subditi minus intendere, que omnia remittunt perfeccionem politicam: ergo conclusio.
+
+[ENGLISH]
+
+## ¶3 · 193.22–194.3
+
+> [p. 193] Et quoad legem, patet ex dictis xxv. capitulo quod Dei lex sit humana perfeccior, quia secundum Augustinum (ubi supra) lex civilis plus tendit ad bonum sensibile et bonum apparens corporis quam bonum anime, et tamen est simpliciter utilius communitati. Et hinc leges humane communiter illaqueant subditos et peyorant, ex hoc specialiter quod ipse sunt seminarium litigandi, et per consequens unius de populo suo proximo dolose iniuriandi, et terminos ditacionis presidum proporcionales ad bonum publicum excidendi; quorum omnia opposita faciunt lege Dei: ergo videtur quoad legem, quoad regem, et quantum ad subditos, quod policia iudicialis sit prestancior quam regalis. Et hinc assumit Aristoteles, septimo [p. 194] Politicorum, (et est principium per se notum) quod illa policia est melior, secundum quam maior pars populi est virtuosior sive felicior.
+
+[ENGLISH]
+
+## ¶4 · 194.4–194.28
+
+> [p. 194] Item illam policiam Deus populo peculiari instituit et aliam policiam gencium reprobavit; sed ipse non potest decipi, ymmo ordinacio sua trahenda est a politicis in exemplum; ergo illa policia est gentili policia prestancior. Argumentum patet de populo Israelitico a tempore dacionis legis (Exod. xx.) regulato per iudices secundum leges Domini, usque ad tempora Samuelis, in quo tempore currebat regimen populi Dei in quatuordecim iudicibus, ut patet libro Iosue, Iudicum, Ruth, et primo Regum. Et secunda pars argumenti patet 1 Reg. viii. 5–7, ubi populus sic alloquitur Samuelem: Constitue nobis regem ut iudicet nos, sicut universe habent naciones. Displicuitque sermo in oculis Samuelis, eo quod dixissent, Da nobis regem ut iudicet nos; et oravit ad Dominum. Dixitque Dominus ad Samuelem, Audi vocem populi in omnibus que loquitur tibi. Non enim te abiecerunt, sed me, ne regnem super eos. Ecce plane reprobacio policie regalis. Et causa innuitur ex hoc quod populus recognoscens terrenum dominum, sive regem, est pronior ad ponendum spem in homine, et dimissa latria docta per iudicem, fiant irreligiosi et inpii sicut gentes. Et illud expressius declaratur Osee xiii. 9–11, ubi sic scribitur: Perdicio tua ex te, Israel, tantummodo ex me auxilium tuum. Ubi est rex tuus? maxime salvet te in omnibus urbibus tuis: et iudices tui, de quibus dixisti, Da michi regem et principes? Dabo tibi regem in furore meo, etc. Et patet quod policia quam Deus instituit sit melior policia gencium extorta culpabiliter a Iudeis.
+
+[ENGLISH]
+
+## ¶5 · 194.29–195.30
+
+> [p. 194] In cuius signum Iudei tempore iudicum erant optime regulati; tempore regum minus bene, cum in penam peccati idolatrie et aliorum qui multiplicaverant, septuaginta annis tempore Ieconie in Babilonia captivati (ut patet Ier. ultimo). [p. 195] Sed tercio tempore sacerdotum usque adventum Christi erant pessime regulati. In cuius signum, propter peccata sacerdotum principum in mortem Christi conspirancium, sunt captivitati patule usque hodie mancipati: quod Christus deflevit Luc. xix. 41, Videns Iesus civitatem, etc. Et huius causa fuit indubie tradicio phariseica et adinvencio Quirina, que illo tempore legi Domini sunt permixta. Exhinc enim a Romanis principibus officium summi pontificis fuit venale tempore Salvatoris, ut tangit glossa Bede super illud Luc. iii. 2, Sub principibus sacerdotum Anna et Caipha factum est verbum Domini super Iohannem Zacharie filium in deserto. Nam primo anno predicacionis Iohannis fuit Annas summus pontifex, postea Eleazar filius Anne, postea Simeon; demum Solippus, qui et Caiphas dictus est, cuius socer fuit Anna, Ioh. xviii. 13: hii omnes in triennio sibi successerant in summo sacerdocio; quia emptum fuit, non observato sacro unccionis ordine. Quod si hodie officium prelati in Christi ecclesia sit venale, hoc indubie est propter inmixtionem tradicionis humane super temporalibus, quibus ecclesia est dotata. Multi quidem honorem mundi fundatum in diviciis appetunt, et onus quod foret precipuum Dei servicium, gracia cuius divicie forent medium ordinatum, prepostere separando aufugiunt: quos defectus (ut patet posterius) est regum corripere. Ex istis probabiliter potest colligi quod optimum esset ecclesiam katholicam regi pure per non avaros apostolorum successores secundum regulam Christi; minus bonum esset quod cum illo regimine permixta sint coactiva dominia potentatuum seculi; sed pessimum omnium est quod prelati ecclesie secundum tradiciones suas inmisceant se negociis et solicitudinibus civilis dominii.
+
+[ENGLISH]
+
+## Notes
+
+## Transcription notes
+
+- **Plate readings** (CONVENTIONS §3.4; page · reading · note):
+  - 194: *regem* (print regem) [SUB]
+- **Omitted per §3.5 / kept in the English** (margin matter): reference 3. 1 Tim. ii. 1, 2. (192.33).
+````
+
+### Apparatus (editor's page-foot notes, OCR; line numbers are the printed page's)
+
+```
+p. 192:
+[tesseract, page foot below the text; rough]
+3.03: Dimi, 15625
+x
+
+p. 193:
+[tesseract, page foot below the text; rough]
+1. omme in margine additum 2da manu. 28. unius (i.e. unig): cod. vzoe. In
+margine stat zz: 4, quaeque ubi littera potest aeque z et zc legi; utrimque autem
+sensus aeque deest.
+I3. V. supra, f. 55 C, &c. 22. V. supra, f. 6on.
+299 PATISU Me Olits vil. 2.
+[6]
+
+p. 194:
+11. Quatuordecim ; apparently reckoning Deborah and Barak toge-
+ther, and omitting Samuel ('usque ad tempora Samuelis'). Joshua, not
+being styled a judge, is not included in the enumeration ; and the penod
+of hi&s govemment is presumably counted in the time ' dacionis legis.'
+
+p. 195:
+4. captivitati: cod. captivali. 9. iii.: cod. 2». 19. tradicionis: cod. tradicioiies.
+9. Bed. in Luc. expos. i. 3 : Migne, xcii. 351 B, c.
+1 4. Solippus ; a mistake for Josephus, whose name is given by
+Josephus, Ant. xviii. 2, § 2. The passage is quoted by Bede, ubi supra.
+```
+
+### Italics (the editor's italic runs, OCR, one per |: his quotation bounds, evidence only)
+
+```
+p. 192: primum omnium | pondus prelii versum esi in Saul, | Reges gencium dominantur eorum ei qui potestatem habe^it super | eos benefici vocantur ; vos autem non sic,
+p. 193: Cum evacuaverit omnem principatum,
+p. 194: s d( ue nobis regem ut iudicel nos, sicut umverse habent nacwncs. | j- ■ n Displicuitque sermo in oculis Samuelis, eo quod dixissent, Da | nobis regem ui iudicet nos ; et oravit ad Dominum. Dixitque Dominus ad Samuelem, Audi vocem populi in omnibus que loquitur tibi. Non enim te abiecerunl, sed me, ne regnem super eos. | Perdicio tua ex te, Israel, lantummodo ex me auxilium tuum. Ubi est rex tuus ? maxime salvet te in omnibus urbibus tuis : et | iudices iui, de quibus dixisii, Da michiregem et principes ? Dabo tibi regem in furore meo,
+p. 195: Videns Iesus civitatem, | Sub principibus sacerdolum Anna et Caipha factum est verbum Domini super Iohannem Zacharie filium in deserto.
+```
+
+---
+
+## Chunk 27-b: write to `/Users/wilsonpruitt/wyclif/chunks/civ-dom-1/wyc-civ-dom-1-27-b.md`
+
+### Scaffold
+
+````markdown
+---
+chunk_id: wyc-civ-dom-1-27-b
+work_la: Tractatus de civili dominio, liber primus
+work_en: On Civil Lordship, Book I
+volume_slug: civ-dom-1
+editor: Reginald Lane Poole
+year: 1885
+pages: "195.31–199.8"
+divisions: "cap. 27 (heading 'XXVII.' at 192.0); part 2 of 2, split at the editor's ¶ (CONVENTIONS §1)"
+latin_source: B+ (blind transcription, checked against Fordham and the vote)
+witnesses: [fordham, iohanniswycliffe0002wycl, latinworks04wycl]
+check: "941 words; 940 confirmed by Fordham or the vote; 0 runs stood by rule (both witnesses garbled); 1 read on the plate (see Transcription notes)"
+italics: none
+plates: "archive.org latinworks04wycl, leaves n234–n238 (printed p. = leaf − 39)"
+status: draft
+---
+
+# *De civili dominio I*, chapter 27, part 2: [TITLE]
+
+## ¶1 · 195.31–197.2
+
+> [p. 195] Sed contra dicta, ut magis appareant, instatur tripliciter. Videtur primo ‘quod regalia sit omnino illicita, cum Deus in ‘furore suo ipsam concessit.’ Sed planum est sequi [p. 196] oppositum, cum ex verbis Domini notatur quod regnum sit licitum, eo quod Deus ipsum concesserit. Sed bene sequitur quod occasio vel causa concedendi, cum sit peccatum, sit omnino illicita. Nam in penam peccati, ad puniendum humanitus Domino repugnantes, introducta est in populo Israelitico regalia; ymmo propter peccata populi creverunt regum tyrannides (iuxta illud Iob xxxiv. 30, Deus regnare fecit yppocritam propter peccata populi): pena ergo est racionalis et salubris sed occasio venenosa. Unde post declarabitur quod licet regi temporali, quamvis de difficili, penas civiles infligere, et tributa exigere, cum sint baculi, virge, et moderata flagella Domini ad sibi subditos cohercendum. Unde certum est quod totum genus civilitatis et exercicium coactivum in penam peccati fuerat introductum. Et quantum ad modum loquendi Scripture, de ira et furore Domini utendum est regula Augustini, secundo contra Simplicianum: De ira, inquit, hominis detraho turbulentum anime motum, ut remaneat vigor vindicte; atque ita utcumque assurgo in noticiam illius quod dicitur ira Dei. Item de misericordia si aufferas compassionem, cum eo quem miseraris participate miserie, et remaneat tranquilla bonitas subveniendi, et a miseria liberandi, insinuatur misericordie divine qualiscunque cognicio. Zelum eciam Dei non repudiamus cum scriptum invenimus; sed auferamus de humano zelo pallidam tabem doloris et morbidam perturbacionem animi, remaneatque illud solum iudicium quomodo corrupcio castitatis inpunita esse non sinitur, et assurgimus ut incipiamus aliquomodo capere zelum Dei. Quapropter consideremus cum legimus Deum dicentem, Penitet me; consideremus omne quod solet in hominibus esse opus penitendi: et procul dubio reperitur voluntas mutandi in homine cum dolore; reprehendit enim se quod temere fecerit. Auferamus ergo que de humana infirmitate et ignorancia veniunt, et remaneat solum velle ut aliquod non ita sit quemadmodum prius erat. Et potest intimari menti nostre qua [p. 197] regula dicatur Deum penitere. Sic enim tollerare perfecciones analogas in creaturis philosophorum est proprium.
+
+[ENGLISH]
+
+## ¶2 · 197.3–197.15
+
+> [p. 197] Secundo videtur ‘ius regis, ut ex eodem 1 Reg. viii. 11-17, innuitur, non esse ius verum, sed solum pretensum, cum sapit tiranidem: Hoc, inquit, est ius regis qui imperaturus est in vobis: filios vestros tollet et ponet in curribus; et sic prolem utriusque sexus familiarem, terre nascencia, ac bestias, ‘cum cunctis que possident, ad votum accipiet tamquam sua, ut ibi diffuse narratur quoad multos usus illicitos: quod nemo dubitat non esse iustum simpliciter, cum Deut. xvii. 16, 17, ubi tangitur regis constitucio, regi precipitur quod non multiplicet sibi equos, nec argenti et auri immensa pondera. Cum ‘ergo omnis lex legi Dei contraria sit iniqua, videtur quod ius ibi recitatum sit solum ius nomine tenus; ut dictum est superius, capitulo xix., de rege, de dominio, et sibi similibus.’
+
+[ENGLISH]
+
+## ¶3 · 197.16–198.17
+
+> [p. 197] Hic videtur mihi quod cum Scriptura sit multum gravidata sentencia quod utraque significacio iuris intenditur, scilicet tyrannis (que est ius usurpatum, prophetice ac cominatorie illis dictum ad revocandum eos ab intencione corrupta) et ut ius promulgatum (quod in penam peccati eorum est), rex posset exigere pro necessitatis tempore. Unde in evidencia primi sensus patet 1 Reg. xii. quomodo Samuel ostendit primo sui innocenciam non utendo lege huiusmodi coactiva; et secundo, in contestacionem immanitatis peccati in petendo sibi regem, Deus miraculose et insolite ostendit pluvias atque tonitrua: ideo indubie petendo sibi regem graviter peccaverunt. Et cum unum peccatum inducit reliquum, sicut filii Samuelis peccando erant occasio quare populus sic peccavit, sic peccatum populi fuit occasio quare habituri erant principes punituros, et erant eis regum tyrannides prophetate. Quantum ad secundum sensum, cum tales exacciones non sunt per se male, patet quod virtuose potuerunt exerceri: ut, posito quod princeps consideret vulgus ex habundancia temporalium domino rebellare, sic quod subieccio et temporalium [p. 198] subtraccio foret eis salutifera, tunc posset meritorie secundum omnes penas de iure legis recitatas populum cruciare; illud tamen foret nimis multum, quia oporteret regem, servando humilitatem et sequestrando dominandi libidinem, honorem Dei principaliter intendere, et utilitatem reipublice exaccionis huius finaliter mensurantem, considerando se esse flagellum Domini ad puniendum peccata populi, de quo debet compaciens condolere. Et verisimile est mihi, reges aliquos sic fecisse. Et in ista rebellante superbia cecatus est populus Israeliticus, cum, 1 Reg. viii. 19, 20, respondit exhortacionibus Samuelis, Nequaquam: rex enim erit super nos, et omnes erimus quoque sicut gentes; et iudicabit nos rex noster, et egredietur ante nos et pugnabit bella nostra pro nobis. Ecce quomodo dimiserunt confidenciam in Domino expertam sepius, et carnaliter sapientes pro bono sensibili voluerunt se homini subiugare: unde de quatuor regis officiis officium quartum minimum meminerunt.
+
+[ENGLISH]
+
+## ¶4 · 198.18–199.8
+
+> [p. 198] Ex dictis verisimile est, inquit, sicut in statu vie est pro loco et pro tempore expedicius ecclesie vite active, cum remissa contemplacione, intendere, quam foret cum illis paribus pure speculari (ex vicesimo quinto capitulo); sic est expedicius ecclesie, supposito peccato populi effreni ex rebellione divinis legibus durius cohercendi, quod sint reges civiliter punientes, quam quod cum illis paribus sint soli apostolici, pure secundum legem ewangelicam populum regulantes: verumtamen sicut vita activa non valet ad meritum sine contemplativa vivifice, sic nec lex humana vel regis officium, nisi de quanto ex lege ewangelica est directum; specialiter quod reges et presidentes, postposita cupiditate, non parcant pro munere execucionem iusticie. Exhinc enim Saul cum suis posteris, 1 Reg. xv. 26, de regno Israel est proiectus. Nec minus est avara iustificacio impii pro munere in consiliariis et ministris regum quam in personis propriis precavenda. Scio tamen quod melius foret [p. 199] simpliciter totam ecclesiam pure secundum legem ewangelicam regulare; cum melius foret quod peccatum populi illud officium non exigat, sed servaret ex integro regulam caritatis; ut melius simpliciter foret quod nemo sentencia mortis plecteretur: et tamen, multiplicato reatu ultimati supplicii, est expedicius esse reges; ergo a malo est, quod reges terre vel sue leges sunt utiles, etc.
+
+[ENGLISH]
+
+## Notes
+
+## Transcription notes
+
+- **Plate readings** (CONVENTIONS §3.4; page · reading · note):
+  - 197: *temporalium* (print temporalium) [SUB]
+````
+
+### Apparatus (editor's page-foot notes, OCR; line numbers are the printed page's)
+
+```
+p. 195:
+4. captivitati: cod. captivali. 9. iii.: cod. 2». 19. tradicionis: cod. tradicioiies.
+9. Bed. in Luc. expos. i. 3 : Migne, xcii. 351 B, c.
+1 4. Solippus ; a mistake for Josephus, whose name is given by
+Josephus, Ant. xviii. 2, § 2. The passage is quoted by Bede, ubi supra.
+
+p. 196:
+et 21. bonitas: cod. levitas; et 24. tabem: cod. talem ; et 32. aliquod: cod. ali-
+quando.
+16. Aug. de tlivers. Quaest. ad Simplic. ii. 2, §§ 3, 4 : vol. 6. 114 c F.
+
+p. 197:
+15. V. supra, ff. 43 D, 44 A. 28. 1 Sam. viii. 5.
+
+p. 198:
+[tesseract, page foot below the text; rough]
+6. Auzus in margine 2da manu additum. 22. €ffreni: cod. effreuzs.
+16. Cf. supra, f. 61 D, 62 A. 21. V. supra, f. 58 B-D.
+
+p. 199:
+14, 15. Oberiire in cod. etiam post tyrannizantibus legitur. 18. ix. : cod. 7.
+31. siue ifffideles in margine addita 2da manu.
+```
+
+### Italics (the editor's italic runs, OCR, one per |: his quotation bounds, evidence only)
+
+```
+p. 195: Videns Iesus civitatem, | Sub principibus sacerdolum Anna et Caipha factum est verbum Domini super Iohannem Zacharie filium in deserto.
+p. 196: Dcus regnare | f ec il yppocritam propier peccata populi): | De ira, | hominis detraho iurbulentum anime molum, ul remaneat vigor vindicte; atque ila utcumque assurgo in noticiam illius quod diciiur ira Dei. Item de misericordia si aufferas compassionem, cum eo quem miseraris participate miserie, ei remaneat tranquilla | bonitas subveniendi, et a miseria libcrandi, insinuatur misericordie divine qualiscunque cognicio. Zelum eciam Dei non repudiamus cum scriptum invenimus ; sed auferamus de humano zelo paliidam tabem doloris el morbidam perturbacionem animi, remaneatque illud solum iudicium quomodo corrupcio caslitatis | inpunila esse non sinitur, et assurgimus ut incipiamus aliquomodo capere zelum Dei. Quapropter consideremus cum legimus Deum dicentem, Peniiet me; consideremus omne quod solet in hominibus esse opus penilendi: et procul dubio reperitur voluntas mutandi in homine cum dolore^ reprehendit enim se quod temere | fecerit. Auferamus ergo que de humana infirmitale et ignorancia veniunt, et remaneat solum velle ut aliquod non ita sit quemadmodum prius erat. Et potest intimari menti nostre | ita utcumque: | ira ut curn; | miseraris participate miserie: | miserias participante misere ;
+p. 197: regula dicatur Deum penitere. | est ius regis qui imperaturus est acts | in vobis : filios vestros tollel et ponet in curribus ; | non multi- 'plicet sibi equos, nec argenti et auri immensa pondera.
+p. 198: Nequaqnam.: rex enim erit super nos, et omnes erimus quoque sicut gentes ; et iudicabit nos rex noster, * et egredietur ante nos et pugnabit bella nostra | pro nobis.
+p. 199: Servi subditi esiote in omni timore dominis; non iantum bonis el modeslis, sed eciam discolis. | Quicunque sub iugo sunt servi, dominos suos omni honore dignos arbitrenlur, | Ne nomen Domini blasphemetur;
+```
+
+---
+
+## Chunk 28-a: write to `/Users/wilsonpruitt/wyclif/chunks/civ-dom-1/wyc-civ-dom-1-28-a.md`
+
+### Scaffold
+
+````markdown
+---
+chunk_id: wyc-civ-dom-1-28-a
+work_la: Tractatus de civili dominio, liber primus
+work_en: On Civil Lordship, Book I
+volume_slug: civ-dom-1
+editor: Reginald Lane Poole
+year: 1885
+pages: "199.9–203.19"
+divisions: "cap. 28 (heading 'XXVIII.' at 199.0); part 1 of 2, split at the editor's ¶ (CONVENTIONS §1)"
+latin_source: B+ (blind transcription, checked against Fordham and the vote)
+witnesses: [fordham, iohanniswycliffe0002wycl, latinworks04wycl]
+check: "1143 words; 1141 confirmed by Fordham or the vote; 0 runs stood by rule (both witnesses garbled); 2 read on the plate (see Transcription notes)"
+italics: none
+plates: "archive.org latinworks04wycl, leaves n238–n242 (printed p. = leaf − 39)"
+status: draft
+---
+
+# *De civili dominio I*, chapter 28, part 1: [TITLE]
+
+## ¶1 · 199.9–199.17
+
+> [p. 199] Sed tercio lacius dubitatur, si Christianus debet potentatibus tyrannizantibus obedire, et videtur quod sic: nam Salvator obedivit quoad bona corporis Herodi, Pilato, et principibus sacerdotum, cum tamen facilime potuisset restitisse; sed omnis Christi accio est nostra instruccio; ergo nos debemus eciam tyrannizantibus quoad bona fortune minus valencia obedire. Et hinc dicitur 1 Petr. ii. 18, Servi subditi estote in omni timore dominis; non tantum bonis et modestis, sed eciam discolis.
+
+[ENGLISH]
+
+## ¶2 · 199.18–199.28
+
+> [p. 199] Item, iuxta dicta superius capitulo ix., nulla passio est simpliciter iniusta; omnis obediencia vel subieccio tyrannis consistit in passione; ergo nulla huiusmodi est iniusta: et cum modus vivendi hominis non potest esse neuter, sequitur quod Christianus debet obedire eciam malis prepositis. Et hinc dicit apostolus, 1 Thim. vi. 1, Quicunque sub iugo sunt servi, dominos suos omni honore dignos arbitrentur, scilicet, interius reverendo et exterius exequendo: et subditur causa, Ne nomen Domini blasphemetur; dixerunt enim gentiles domini infideles quod lex Christi iniuste ageret, quia contra iura civilia, si servos suos ab illis subtraheret.
+
+[ENGLISH]
+
+## ¶3 · 199.29–200.10
+
+> [p. 199] Item, eo ipso quod Deus ordinat finem aliquem, ordinat media necessaria ad eundem; sed Deus ordinat potentatus seculi, sive fideles sive infideles, facere multa opera ecclesie utilia et bona de genere; ergo ordinat media necessaria ad [p. 200] eadem: sed necessaria sunt tributa et vectigalia, ergo illa sunt infidelibus dominis exsolvenda. Et hinc dicit apostolus, Rom. xiii. 7, 8, Cui tributum, et cui vectigal. Nemini, inquit, quidquam debeatis nisi ut invicem diligatis; instructus indubie ex verbis et opere Salvatoris, Math. xxii. 21, censum dandum Cesari: et Math. xvii. 26, opere hoc implevit cum staterem de ore piscis fecit Petrum accipere; et postquam ostendit quod racione filiacionis regalis non debuit illud civiliter, precepit ex debito legis sue, que est lex caritatis, obediencie, de suo miraculoso erario eis dare.
+
+[ENGLISH]
+
+## ¶4 · 200.11–201.5
+
+> [p. 200] Et patet quomodo inconsonanter et avare nostri ecclesiastici murmuraverant contra principes seculares colectas vel decimas pro regni tuicionibus exigentes, eo quod incessanter inhyant pro temporalibus perquirentibus, et iuribus humanis se subiciunt, et consulunt civiliter quod defendantur, et cum instant in mediis requisitis. Si ergo Christus, qui nichil possedit civiliter, pro pace continuanda et iusticia exequenda persolvit staterem, quanto magis obligatus ad bona propria civiliter defendendum: 1 Reg. viii. 15, dicitur quod una particula iuris regis segetes vestras et vinearum redditus addecimabit ut det eunuchis suis et famulis. Confirmatur ex hoc quod de lege nature pro defensione patrie sunt bona eiusdem, usibus necessariis incolarum minus occupata, primitus exponenda; huiusmodi sunt temporalia prepositorum ecclesie, ut videtur, ergo conclusio. Confirmatur ex hoc quod contemplativi stricte debent paucissimis contentari, non dare scandalum pro bonis fortune, sed ad augmentum meriti rapinam bonorum cum gaudio sustinere. Debemus ergo non remurmurare contra seculares ius politicum exequentes. Unde inter alia signa occupacionis civilis bonorum fortune et connexionis amoris illiciti, hoc est unum, quod nostri ecclesiastici remurmurando sic dolent pro tributis, specialiter cum dolor perditi et amor habiti correspondent: et Deus novit si nos principaliter condolemus propter tyrannidem [p. 201] rapientis, propter defectum instrumenti communitatis Deo religiosius obsequentis, vel propter destruccionem rei publice occasione principis bonum publicum consumentis; quin pocius propter pompam seculi, propter libidinem dominandi, et propter desiderium ventribus serviendi.
+
+[ENGLISH]
+
+## ¶5 · 201.6–201.33
+
+> [p. 201] Sed obicitur communiter per hoc quod ‘consencientes et facientes sunt conformiter puniendi; iuxta illud apostoli, Rom. i. 32, post recitacionem multorum peccaminum dampnandorum, Non solum qui faciunt ea, sed eciam qui consenciunt ‘facientibus. Cum ergo gratis dare tributum infidelibus vel tirannis sit eis in operibus consequentibus consentire, videtur quod Christianus non debet hoc facere, specialiter cum bonorum fortune (quod sunt organa tyrannizandi) subtraccio foret peccati destruccio.’ Hic dicetur quod dupliciter contingit iuste obedire mundi potentibus: vel pure paciendo, servata caritate, quod non poterit esse malum; vel active ministrando in bonis fortune aut ministerio corporali, quod indubie, servata de possibili caritate, foret bonum. Unde, cum potentatus seculi faciunt multa bona de genere, que (ex secundo capitulo) multipliciter proficiunt ecclesie et per consequens placet Deo; quare ergo non gracia illius obedienter ministrarent Christiani stipendia mundi principibus? et hoc creditur Christum (Math. xvii. 27) et apostolum (Rom. xiii. 7) docuisse. Nec sequitur quod† consencio in quotlibet occasionaliter et contingenter consequens ex eodem, quod tunc nemo bene faceret alteri, cum ex sibi dubio beneficiatus exhinc occasionem accipiet ad peccandum: satis ergo est quod Christianus solvat tributum potentibus ut bonum faciant, non ut tyrannizent; et talis intencio laudabilis non est consentanea tyrannidi sed bono operi. Verumtamen, si esset verisimile homini per subtracciones temporalis iuvaminis destruere potentatus tyrannidem vel abusum, debet ea intencione subtrahere.
+
+[ENGLISH]
+
+## ¶6 · 201.34–202.15
+
+> [p. 201] Unde peccant nostri ecclesiastici, qui ante beneficium exhibitum obligant se ad primos gradus fructus, vel quemvis [p. 202] alium redditum peccuniarum; quod ad onus periculosum subeundum, faciunt symoniacum cambium equivalens empcioni. Quid, rogo, refert dare peccuniam pro gracia vel bullis, seu aliis sine quibus beneficium huiusmodi non habebunt? Revera videtur sophisma consimile ac si philosophus diceret quod peregrinus cibum non emeret, sed salsiamentum, vultum hilarem, vel tale inappreciabile; pro quo tamen solvet precium plenum alimenti vel alterius appreciabilis, quod emitur in effectu. Nec minus calidum sophisma, videtur tale interloquium: ‘Re vel voce, innuicione mediata vel inmediata, nolo vendere beneficium quod ‘exoptas; sed dabis mihi tantum ad coquinam, ad gwerras, vel expensas alias necessarias, aut aliter non habebis:’ indubie, quod sic sophistice loquitur, est adeo odibilis (Ecclesiastici xxxvii. 23).
+
+[ENGLISH]
+
+## ¶7 · 202.16–203.19
+
+> [p. 202] Quando autem quis est in beneficio et credit verisimiliter, ac operam exhibet Deo debite ministrare, et supervenit iniusta exaccio prelati vel alterius tyranni, cui non est verisimiliter sibi negando resistere; licet conferendo temporalia vexacionem iniustam redimere, et specialiter si alias a verisimili contingeret minus bonum. Non enim fiunt tales exacciones ecclesiastice quin per illas serviatur in aliquo ecclesie; et tales utilitates debet multatus intendere, et non de bonis minimis aut mediis contendere, ubi verisimiliter eveniret grave scisma ecclesie. Unde, propter scandalum fraternum et Dei blasphemiam evitandam, sunt multe personales iniurie tollerande. Quod si intencione corrupta, vel propter superbiam, gulam, vel abusum, alium beneficium, quod videtur de iure possessum, redimitur, peccatur graviter utrobique. Et in isto confinio insurgunt multa mala ecclesie; in hiis [p. 203] quidem que possunt bene et male fieri, pretextu boni, subrepunt amarissima: ideo regula Christi in talibus, excludens ista confinia et tenens medium, est securissima, abiciens omnia talia que in negociis secularibus involverent possidentem: unde, si nude secundum regulam apostolorum ecclesiasticis incumberet onus cum parcis vite necessariis, non forent tot contenciones in ecclesia seminate. Ideo verisimile est quod maior pars licium est pro cupiditate temporalium, et non recti intencione propter divinum obsequium sustinendum quoad ministerium corporale. Patet quomodo apostoli precipiunt servis dominis suis subici, et eis ministrare in nomine Domini; ut patet i Cor. vii. 21, Ephes. vi. 5, 6, Colloc. iii. 22, prima Thim. vi. 1, ad Titum ii. 9, 10, prima Petr. ii. 18, et 2 Petr., et ceteris. Et racio huius est quia civilis servitus et libertas perfecta sunt magis confinia quam libertas et civile dominium: lex enim perfecte libertatis est caritas; libertas vero civilis est libertas malicie. Ideo secundum regulam apostolicam, pro tranquilla vita agenda, debent Christiani in casu subici servituti, cum hoc possit meritorie fieri.
+
+[ENGLISH]
+
+## Notes
+
+## Transcription notes
+
+- **Plate readings** (CONVENTIONS §3.4; page · reading · note):
+  - 201: *religiosius* (print religiosius) [AGREE]
+  - 203: *i* (old-style I Cor.; take bt) [AGREE]
+- **Omitted per §3.5 / kept in the English** (margin matter): reference 30 and Samuei. (203.30).
+````
+
+### Apparatus (editor's page-foot notes, OCR; line numbers are the printed page's)
+
+```
+p. 199:
+14, 15. Oberiire in cod. etiam post tyrannizantibus legitur. 18. ix. : cod. 7.
+31. siue ifffideles in margine addita 2da manu.
+
+p. 200:
+3. inquit in margine addituin 2da manu. n. nostri, i. e. nri: cod. ird.
+13. incessatiter : cod. cessanter. 33. Post amor, perditi omisi.
+28. Rapinam, etc. : Ilebr. x. 34.
+
+p. 201:
+20. Apparently a verbal reference to p 14, 11. 5, 6, supra.
+
+p. 202:
+23. debct : cod. debcnt.
+30. The sequence of thought appears to be as follows : We are apt to
+confound the border-line of good and evil, and it is therefore best to
+keep to the rule of Christ, which lies inland, as it were, and far from
+that border. But that law enjoins obedience to the civil power : and
+the reason of this is (p. 203, 11. 14 sq.) that the frontier of Chrisfs
+domain, the point at which the spiritual domain touches the temporal,
+is not in the region of civil lordship but of service.
+
+p. 203:
+18. casu: cod. casum. 19. servituti: cod. potius serv itui. 30. afflixerim;
+cod. aflexerim. 33. ecce : e corr. 2dae manus in margine apposita (pro ecclesie).
+13. Perhajis 2 Pet. ii. 10. 31. 1 Sam. xii. 2-4.
+```
+
+### Italics (the editor's italic runs, OCR, one per |: his quotation bounds, evidence only)
+
+```
+p. 199: Servi subditi esiote in omni timore dominis; non iantum bonis el modeslis, sed eciam discolis. | Quicunque sub iugo sunt servi, dominos suos omni honore dignos arbitrenlur, | Ne nomen Domini blasphemetur;
+p. 200: Cui Iribulum, et cui vcciigal. Nemini, | quidquam delcatis nisi ut invicem diligatis ; | segetes vestras et vinearum reddilus addeci- | mabil ut det eunuchis suis et famulis. | rapinam bonorum cum gaudio
+p. 201: Non solum quifaciuni ea, sed eciam qui consenciunt
+p. 202: sophislice loquitur, est
+p. 203: Tu scis, Domine, quia nec asellum unquam acceperitn ab eis, nec | afflixerim quempiam eorum. | Conversatus sum coram vobis ab adolescencia mea usque ad diem hanc. Ecce, presio sum:
+```
+
+---
+
+## Chunk 28-b: write to `/Users/wilsonpruitt/wyclif/chunks/civ-dom-1/wyc-civ-dom-1-28-b.md`
+
+### Scaffold
+
+````markdown
+---
+chunk_id: wyc-civ-dom-1-28-b
+work_la: Tractatus de civili dominio, liber primus
+work_en: On Civil Lordship, Book I
+volume_slug: civ-dom-1
+editor: Reginald Lane Poole
+year: 1885
+pages: "203.20–206.3"
+divisions: "cap. 28 (heading 'XXVIII.' at 199.0); part 2 of 2, split at the editor's ¶ (CONVENTIONS §1)"
+latin_source: B+ (blind transcription, checked against Fordham and the vote)
+witnesses: [fordham, iohanniswycliffe0002wycl, latinworks04wycl]
+check: "676 words; 676 confirmed by Fordham or the vote; 0 runs stood by rule (both witnesses garbled); 0 read on the plate (see Transcription notes)"
+italics: none
+plates: "archive.org latinworks04wycl, leaves n242–n245 (printed p. = leaf − 39)"
+status: draft
+---
+
+# *De civili dominio I*, chapter 28, part 2: [TITLE]
+
+## ¶1 · 203.20–204.6
+
+> [p. 203] Ex istis colligi potest differencia inter iudicem atque regem: iudex enim ad propositum est contemplativus populi regulator pure secundum exigenciam legis Dei; rex autem est activus capitalis secundum iura humana populi regulator. Unde iudex non debet inniti exaccionibus temporalibus, ut rex facit; quod patet de duobus extremis iudicibus similibus, scilicet, Moise et Samuele. Unde Num. xvi. 15, legitur Moisen sic dixisse Domino, postquam Chore et socii sui voluerant coactive in officio sacerdocii dominari: Tu scis, Domine, quia nec asellum unquam acceperim ab eis, nec afflixerim quempiam eorum. Secundo, postquam filii Israel pecierunt sibi regem, Samuel protestatus est sentenciam consimilem sub hiis verbis: Conversatus sum coram vobis ab adolescencia mea usque ad diem hanc. Ecce, presto sum: [p. 204] loquimini coram Domino et coram Christo eius, utrum bovem tulerim cuiusquam aut azinum, si quemquam calumpniatus sum, si opressi aliquem, de manu cuiusquam munus accepi; et contempnam illud: hodie restituam vobis. Et dixerunt, Non es calumpniatus nos, neque oppressisti nos, neque tulisti de manu alicuius quippiam.
+
+[ENGLISH]
+
+## ¶2 · 204.7–205.8
+
+> [p. 204] Et utinam nunc iudices nostri, ymmo prelati ecclesie, quorum typum gerebant hii iudices, attenderent hanc doctrinam. Si enim isti iudices extremales populi rudis Veteris Testamenti non acceperunt a quoquam munera, nec per exaccionem temporalium oppresserunt, quanto magis nostri iudices et prelati tempore legis gracie, quando spiritualius viventes debent renunciare temporalibus magis stricte. Cum ergo avaricia principum secularium sit abusus plurimum detestandus, quanto magis amor temporalium in prelato, pro quibus usurpat donum Deo proprium pro peccunia vel alio quod sibi equivaleat comutare. Primo usurpat sibi potestatem et per consequens dignitatem Deo propriam et sic (ex quarto capitulo) est proditor Dei sui: solus Deus potest iusticiam, veritatem, aut potestatem talem tribuere; ymmo, cum talis veritas sive iusticia sit essencialiter ipse Deus, quantum in ipso est, vendit Deum suum in contemptum, dum dispensat pro vili precio officium inhabili super rebus quas scit Dominum maxime preciare. Et tercio contraveniendo mandatis districtissimis Domini de eligendo pastorem ydoneum, odit mens realiter Deum et proximum, et per consequens quamlibet creaturam; Christus enim terna monicione diligentissima monuit Petrum, et per consequens omnes eius successores, sub obtentu sue dileccionis pascere gregem suum (Ioh. ultimo capitulo, 15–17). Que ergo maior, periculosior, atque stulcior prevaricacio, quam in statu tali dignissimo positum spergere iocale Dei dignissimum predonibus rapiendum, navem thezauri regni celestis inter piratas et maris procellas sine remige vel gubernaculo fluctuandam, gregem dominicum inter feras [p. 205] rapidissimas sine pastore vel tutore pro vilissimo precio lacerandum? Precium, inquam, est peccunia ab inimico Christi traditum, et commutatum est sponsa Christi pro qua animam suam dedit, quam tu exponis adulteris deturpandam. Si ergo nullus Christianus declinaret a minima iusticia pro infinitis mundis salvandis, quanto magis in negocio tam arduo non flecteret pro vilissimo precio personali.
+
+[ENGLISH]
+
+## ¶3 · 205.9–205.19
+
+> [p. 205] Et hinc prohibentur secundum leges humanas omnia genera munerum in officiis spiritualibus dispensandis; ut munus a manu a ministerio aligena et quodcunque sibi equivalens interdicitur, utrumque sub maximo anathemate: sic quod cuicunque ad honorem Dei et utilitatem ecclesie plus habili debet, sine persone accepcione vel muneris, officium limitari; quia Prov. xvii. 23 dicitur, Munera de sinu impius accipit ut pervertat semitas iudicii: unde Exod. xxiii. 8 de lege precipitur, Non accipies munera, que prudentes eciam excecant; et hinc vere dicit Eccli. xx. 31, quod munera excecant oculos iudicum.
+
+[ENGLISH]
+
+## ¶4 · 205.20–206.3
+
+> [p. 205] Patet ergo quod iudicum est pure lege Dei regulare populum et regum civiliter cohercere. Unde distinguuntur secundum vitas activas et contemplativas, civiliter et ewangelice regulatas (de quibus xix. et xiii. capitulis); et patet quod melius esset ecclesiam pure per iudicem quam per civiles dominos regulari, quia officium regis pronius est ad tyrannidem et officium iudicum pronius ad ewangelicum regimen. Et ista videtur mihi sentencia Aristotelis, tercio Politicorum, capitulo xvi., ubi vult non expedire unum regnare super plurimos pariter virtuosos, sed aristocracia foret prestancior, cum cura multorum virtuose regencium magis proficeret. Sed, posito uno excessive virtuoso, policia regalis foret expediens: sic autem est de Deo quoad mundum, et de Christo quoad ecclesiam militantem; sic quod regalia Dei est optima, dum tamen homines regulantes se senserint [p. 206] ministros prepositos ad serviendum populo secundum regulas huius Regis; licet per accidens, occasione peccati populi, dominium humanum civiliter coactivum sit multum expediens.
+
+[ENGLISH]
+
+## Notes
+
+## Transcription notes
+
+- **Omitted per §3.5 / kept in the English** (margin matter): reference 30 and Samuei. (203.30).
+````
+
+### Apparatus (editor's page-foot notes, OCR; line numbers are the printed page's)
+
+```
+p. 203:
+18. casu: cod. casum. 19. servituti: cod. potius serv itui. 30. afflixerim;
+cod. aflexerim. 33. ecce : e corr. 2dae manus in margine apposita (pro ecclesie).
+13. Perhajis 2 Pet. ii. 10. 31. 1 Sam. xii. 2-4.
+
+p. 204:
+[tesseract, page foot below the text; rough]
+29.- V. supra, p. 29.
+
+p. 205:
+16. accipit correxi e Bibliis : cod. accepit. 18. xx. cod. 20.
+23. V. supra, ff. 43 a, b, 30 D-31 n. 27. Arist. Polit. iii. 15.
+
+p. 206:
+7. Verba vel eleccione et sequentia usque ad hereditario, errore manifesto omissa,
+divinam. 23. restitutum : cod. restitum.
+6. The purpose of this chapter is to place in a clear light the doubts
+which hang over every human arrangement, in order to prepare the way
+for the doctrine laid down in the ensuing chapter, that all these arrange-
+ments, as heredity and election, rest merely on a title ' per accidens,' and
+that we have to seek deeper for a real title, the ' racio per se principandi.'
+This of course is the same with that which Wycliffe has already laid
+down as the essential basis of all lordship, namely, grace. Granted this
+title, he expresses his preference for hereditary succession, below, p. 214.
+15. V. supra, f. 49 A-c. 21. V. supra, cap. x.
+```
+
+### Italics (the editor's italic runs, OCR, one per |: his quotation bounds, evidence only)
+
+```
+p. 203: Tu scis, Domine, quia nec asellum unquam acceperitn ab eis, nec | afflixerim quempiam eorum. | Conversatus sum coram vobis ab adolescencia mea usque ad diem hanc. Ecce, presio sum:
+p. 204: loquimini coram Domino et coram Ckrislo eius, ulrum bovcm | iulerim cuiusquam aui azinum, si quemquam ca/uf/ipniatus sum, si opressi aliquem, de manu cuiusquam munus accepi; et contempnam illud: hodie resliiuam vobis. Et dixerunt, Non es calumpni* atus nos, neque oppressisii nos, neque iulisti de fnanu | alicuius quippiam.
+p. 205: Munera de sinu impius accipit ul pervertat semitas iudicii: | Non accipies munera, que prudentes eciam | excecant oculos iudicum.
+p. 206: Argtiments in | /avour of liered-
+```
+
+
+## Runs that stood by rule (B+), for your transcription notes
+Both OCR witnesses garbled these; the blind transcription stands (card C10). Name each in its chunk's
+transcription notes as page + printed words ("stood by rule"); a run longer than a line was read by the
+transcriber alone: say so.
+- **27-a** (pp. 192–195): none
+- **27-b** (pp. 195–199): none
+- **28-a** (pp. 199–203): none
+- **28-b** (pp. 203–206): none
+
+
+## Poole's textual readings: read them from the plate strips
+The apparatus text given above for each page is the scans' OCR. It keeps Poole's English commentary but has
+LOST most of his small-type Latin readings block (the first lines under the text: "10. pro conversionis
+suspicor conversi", "22. xxxvii.: cod. 3a", "4. non 2da manu additum"), so "(none)" or a commentary-only
+apparatus above does NOT mean there are no readings. For EVERY page of your chunks, read the strip
+`text/civ-dom-1/readings_strips/pNNN.jpg` (NNN = page, three digits; one Read per page): it starts just
+under the page's last line of Latin. The strip decides; apply the card's apparatus rules to what it shows (a
+reading that changes the sense gets a T note; 2da manu per the card). If the block runs off the strip's foot,
+open the full plate `text/civ-dom-1/raw/leaves/nLLLL.jpg` (LLLL = page + 39, four digits).
