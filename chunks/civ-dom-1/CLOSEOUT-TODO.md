@@ -10,3 +10,4 @@
 - 19-b n4 (L19b-1): *Politics* III.5 supports the second construal; say so?
 - 10-b 71.13 *submissionis* (Poole) vs cod. *obmissionis* (supported by *De mand. div.* 5): print translated, note makes the case.
 - Untraced rows: L05b-1, L08a-1, L09b-4, L10b-3, L12a-4, L15a-4 (Sext), L19a-3 — final sweep.
+- L24a-4 (*capitulo iv*, inward sin greater than outward) and L23b-3 (*ut exponitur alibi*): untraced; final sweep.
