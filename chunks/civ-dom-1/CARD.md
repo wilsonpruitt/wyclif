@@ -60,6 +60,9 @@ list complete.
 ⛔ **The readings block is lost from the OCR on most pages** (found in wave 1, 2026-11-24): the "apparatus" text
 usually keeps only the commentary. Read Poole's readings from the plate strip for every page,
 `text/civ-dom-1/readings_strips/pNNN.jpg`. Your brief's last section says how.
+⚠ **Wyclif's chapter numbers for the *tractatus primus* (*De mand. div.*) often miss Loserth's edition by one**
+(his iii = Loserth ch. 2, his vi = ch. 5; found four times by wave 8): locate the matter, give Loserth's chapter,
+and say in the note that Wyclif's number differs. Never "correct" Wyclif's numeral in the English.
 ⚠ **Poole misnumbers his lines on pp. 319, 332 and 420** (off by one, one and five): the Latin's line
 numbers follow his print, so his apparatus still matches.
 
@@ -162,6 +165,9 @@ set `status: translated`; lint; report.
    "communicate") · *proprietas* ownership · *communia* common [things] · *procuracio* stewardship · *amicicia*
    friendship · *benivolencia* benevolence · *usibile* usable thing · *rapina / furtum / latrocinium* robbery /
    theft / brigandage · *servitor / ministrator* server / one who ministers · full list in GLOSSARY.
+   Wave 8: *vindicare / vindicta* avenge / vengeance (not *vendicacio*) · *iniuria / iniuriari* wrong / to wrong
+   (not injury) · *condicio (caritatis)* condition · *caritas obiectiva / subiectiva* · *sompnus / sompnium* sleep /
+   dream · *accidia* sloth · *intelleccio* understanding (not *intellectus*) · full list in GLOSSARY.
    Expected and without rows yet (render sensibly, untagged, propose): *possidere / possessio*, *proprietas*
    (ownership), *usus / usufructus*, *communicacio bonorum*, *tyrannus*, *servitus*, *excommunicacio*,
    *dotacio*. The argument turns on **who holds what *iuste simpliciter* and who *civiliter* or
