@@ -19,7 +19,7 @@ status: draft
 
 ## ¶1 · 315.24–316.4
 
-> [p. 315] Secundus fucus est quod ‘curati in universalioribus negociis ecclesie utilioribus occupantur.’ Hic oportet videre si occupacio et temporalium consumpcio sit consona legi Christi. Ad hoc enim actus et vitas apostolorum legimus post ewangelium Christi, ut videamus si nos curati faciamus eis conformiter: si autem negociis universalibus in toto intendimus, sorciamur nomen correspondens officio; et non usurpemus nomen spiritualis curati, ius ecclesie, subtrahendo temporalia et ministerium quod sibi incumberet, sed vivamus stipendiis ecclesie quam curamus. Non enim bene curat [p. 316] negocium universalis ecclesie qui particulari facit iniuriam. Et indubie tunc iniuriamur quando bona ecclesie excessive, ultra necessitatem officii nostri consumimus vel profectum particulari debitum occasione nostri episcopis subtrahimus.
+> [p. 315] Secundus fucus est quod ‘curati in universalioribus negociis ecclesie utilioribus occupantur.’ Hic oportet videre si occupacio et temporalium consumpcio sit consona legi Christi. Ad hoc enim actus et vitas apostolorum legimus post ewangelium Christi, ut videamus si nos curati faciamus eis conformiter: si autem negociis universalibus in toto intendimus, sorciamur nomen correspondens officio; et non usurpemus nomen spiritualis curati, ius ecclesie, subtrahendo temporalia et ministerium quod sibi incumberet, sed vivamus stipendiis ecclesie quam curamus. Non enim bene curat [p. 316] negocium universalis ecclesie qui particulari facit iniuriam. Et indubie tunc iniuriamur quando bona ecclesie excessive, ultra necessitatem officii nostri consumimus vel profectum ecclesie particulari debitum occasione nostri episcopis subtrahimus.
 
 [ENGLISH]
 

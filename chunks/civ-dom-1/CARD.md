@@ -158,6 +158,10 @@ set `status: translated`; lint; report.
    Wave 6: *servus* servant (not *servitus* / *servicium*) · *minister / ministrare / ministerium* minister /
    minister (to) / ministry · *ballivus* bailiff · *regimentum / regimen* governance / rule · *regulus* kinglet ·
    *virga / baculus* rod / staff · *dives in Deum / in mundum* rich toward God / toward the world.
+   Wave 7 (the community of goods, chs. 13 ff.): *communicacio / communicare* sharing / share (not
+   "communicate") · *proprietas* ownership · *communia* common [things] · *procuracio* stewardship · *amicicia*
+   friendship · *benivolencia* benevolence · *usibile* usable thing · *rapina / furtum / latrocinium* robbery /
+   theft / brigandage · *servitor / ministrator* server / one who ministers · full list in GLOSSARY.
    Expected and without rows yet (render sensibly, untagged, propose): *possidere / possessio*, *proprietas*
    (ownership), *usus / usufructus*, *communicacio bonorum*, *tyrannus*, *servitus*, *excommunicacio*,
    *dotacio*. The argument turns on **who holds what *iuste simpliciter* and who *civiliter* or

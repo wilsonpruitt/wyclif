@@ -25,7 +25,7 @@ status: draft
 
 ## ¶2 · 254.6–254.9
 
-> [p. 254] Istis premissis, patet quod veritatis sapiunt tres prime raciones; nam prima racio vere concludit, iuxta terciam veritatem, quod homo potest dare alteri ministratorie perpetuum dominium [?naturale].
+> [p. 254] Istis premissis, patet quod veritatis sapiunt tres prime raciones; nam prima racio vere concludit, iuxta terciam veritatem, quod homo potest dare alteri ministratorie perpetuum dominium naturale.
 
 [ENGLISH]
 
