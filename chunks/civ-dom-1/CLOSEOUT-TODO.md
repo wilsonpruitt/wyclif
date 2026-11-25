@@ -19,3 +19,4 @@
 - L36a-2 (Bernard on heresiarchs): untraced in PL 182–185; Gregory C. 11 q. 3 c. 3 given as cf.
 - L35b-2: *Statutes of the Realm* i. 71 inferred (p. 70 image read); confirm the page.
 - L38b-1: Lechler *De off. past.* p. 13 (worked out from OCR spacing) vs Poole p. 14 — check the scan.
+- 39-? Poole's foot "22. Cantuariensis: ed. Cantur'" — *ed.* not *cod.*: check the p. 2xx plate and say what Poole means.
