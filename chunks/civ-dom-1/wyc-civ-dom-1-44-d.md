@@ -67,7 +67,7 @@ Hence it is a wonder with what face some magnify their authority and knowledge s
 
 [^6]: **C.** *Per se / per accidens*, CONTEXTUAL: here "by accident", truths not required for salvation but joined to it by God's ordinance. *Confuse*: the faithful believe the past and the future in the whole, not each thing distinctly (cf. 1 Cor. 13:7, charity "believeth all things", 405.2).
 
-[^7]: **S/C.** Augustine, *In Ioh. ev. tract.* 29.6 (Poole, 408.7, citing *Si creditis in eum, creditis ei*) (LEDGER L44d-1, editor). Augustine there distinguishes believing God (*credere Deum*), believing him (*credere Deo*) and believing in him (*credere in Deum*); Wyclif's accusative *credere Deum* is believing that God is. *Super* (408.7, "on John") is added in the margin by the second hand.
+[^7]: **S/C.** Augustine, *In Ioh. ev. tract.* 29.6 (Poole, 408.7, citing *Si creditis in eum, creditis ei*) (PL 35, 1631; LEDGER L44d-1, verified). Augustine there distinguishes only believing him (*credere ei*) from believing in him (*credere in eum*); the identity Wyclif draws, *credere Deum* as believing that God is, is not in that tractate, nor in tract. 31.3, on the John 7:28 he quotes. *Super* (408.7, "on John") is added in the margin by the second hand.
 
 [^8]: **T.** *Infidelis* in *licet ergo infidelis credat* (408.21) is the second hand's correction; the first hand wrote *fidelis*, "although the faithful man believes everything to be believed", which turns the concession to the faithful at large. Poole prints the corrector.
 
@@ -77,12 +77,12 @@ Hence it is a wonder with what face some magnify their authority and knowledge s
 
 [^11]: **C.** *Epistole decretales saltem incorporate*: the decretal letters received into the body of the canon law, as against letters not so received.
 
-[^12]: **S/T.** Augustine, *Ep.* 82.1.3, to Jerome (Poole, 410.12) (LEDGER L44d-2, editor); Wyclif's "letter 9" is his own number. *Errasse* is Poole's for the manuscript's *erassem* (410.16), and *offendero* for *ostendero* (410.16), which Augustine has.
+[^12]: **S/T.** Augustine, *Ep.* 82.1.3, to Jerome (Poole, 410.12) (PL 33, 277; LEDGER L44d-2, verified); Wyclif's "letter 9" is the Decretum's: the passage stands as D. 9 c. 5, *ad Hieronymum epist. XIX* (its pre-Maurist number), and c. 7 of the same distinction is *ad Hieronymum epist. IX*, which is *Ep.* 40. *Errasse* is Poole's for the manuscript's *erassem* (410.16), and *offendero* for *ostendero* (410.16), which Augustine has.
 
 ## Transcription notes
 
 - Variants (complete against the page-foot readings, read on the strips for pp. 406–410): 406.27 *lex*: added in the margin by the second hand (no note: *omnis, eciam iniqua* gives the same sense); 407.7 *suas*: added in the margin by the second hand; *regulari*: cod., as Poole reads it, *regulariter* (n. 2); 407.15 *sed*: cod. *et*, with *sed* written above the line (n. 3); 407.26 *tripliciter*: cod. *dupliciter* (n. 5); 408.7 *super*: added in the margin by the second hand (n. 7); 408.12 above the *in* of the line the manuscript has *de* written (no note); 408.21 *erroris*: cod. *herroris* (no note); *infidelis*: so corrected by the second hand, the first hand *fidelis* (n. 8); 409.4 *aggregata*: cod. *agregata* (no note); 409.5 *inficit*: cod. *infert* (n. 9); 410.4 *quin*: corrected in the margin by the second hand, the first hand *quod* (no note: the sense is the same); 410.16 *errasse*: cod. *erassem*; *offendero*: cod. *ostendero* (n. 12). The readings at 406.8–20 fall in 44-c.
-- Poole's source notes: 408.7 (n. 7); 409.27, "the preceding chapter", "V. supra, f. 121 B" (LEDGER L44d-3, editor; no note); 410.11, "the preceding chapter", "V. supra, f. 120 C" (LEDGER L44d-4, editor; no note); 410.12 (n. 12). His note at 410.31 belongs to 44-e.
+- Poole's source notes: 408.7 (n. 7); 409.27, "the preceding chapter", "V. supra, f. 121 B" (LEDGER L44d-3, verified; no note); 410.11, "the preceding chapter", "V. supra, f. 120 C" (LEDGER L44d-4, verified; no note); 410.12 (n. 12). His note at 410.31 belongs to 44-e.
 - Poole's italic runs are followed as the quotation bounds: Rom. 7:23 (*lex membrorum repugnans legi mentis*); Rom. 13:10; John 7:28; Augustine at 410.13–19. The objection at 406.26–407.7 is one quotation in Poole's print (n. 2).
 - 407.4: Poole's line-head quotation mark before *oportet* (plate n0446), inside the running objection 406.26–407.7, was removed from the Latin 2026-11-24.
 - So printed: 409.22–25 *ergo non oportet, si talis persona quidquid asserit, debet credi* (the indicative *debet* after *oportet*; translated "it ought to be believed").

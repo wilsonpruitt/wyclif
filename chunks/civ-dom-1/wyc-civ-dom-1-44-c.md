@@ -37,21 +37,21 @@ And although every man ought to be a [theologian]{g:theologus}, [namely one] who
 
 ## Notes
 
-[^1]: **S/C.** "The first two conclusions" of the chapter (Poole, 403.1: "V. supra, f. 129 A, D"): every good law is the law of Christ, and human traditions the gospel does not teach are superfluous and wicked (396.28 and 399.10, in 44-a and 44-b) (LEDGER L44c-3, editor). *Sic intendere*: to attend to a law in the three ways the conclusion names, practising, learning, teaching.
+[^1]: **S/C.** "The first two conclusions" of the chapter (Poole, 403.1: "V. supra, f. 129 A, D"): every good law is the law of Christ, and human traditions the gospel does not teach are superfluous and wicked (396.28 and 399.10, in 44-a and 44-b) (LEDGER L44c-3, verified). *Sic intendere*: to attend to a law in the three ways the conclusion names, practising, learning, teaching.
 
-[^2]: **S/C.** "The preceding [conclusion]" is the third, that every man ought to be a theologian (Poole, 403.4: "V. supra, f. 130 C", i.e. 402.8) (LEDGER L44c-4, editor). The minor as printed, *solum lex alia quam lex Christi est huiusmodi*, "only a law other than …", wants the sense "every law other than the law of Christ is of this kind"; translated as printed.
+[^2]: **S/C.** "The preceding [conclusion]" is the third, that every man ought to be a theologian (Poole, 403.4: "V. supra, f. 130 C", i.e. 402.8) (LEDGER L44c-4, verified). The minor as printed, *solum lex alia quam lex Christi est huiusmodi*, "only a law other than …", wants the sense "every law other than the law of Christ is of this kind"; translated as printed.
 
 [^3]: **S.** Deut. 6:6–7, the verses after the commandment of 6:5, "Thou shalt love the Lord thy God". Wyclif reads *Erunt* for the Vulgate's *Eruntque*, *meditaberis ea* for *meditaberis in eis*, and *dormiensque et consurgens* for *dormiens atque consurgens*; none changes the sense, and Douay's wording is kept.
 
 [^4]: **T/C.** *Vel* in *existencia vel substancia* is Poole's addition (403.33). *Ibi* and *illi libro*: the law as written, Scripture, which the sentence does not name; "rested in" (*pausaverit in*) is to stop at a creature as an end short of God.
 
-[^5]: **S.** John 1:9 (Poole, 404.3); John 1:3 (404.8), with *sine ipso factum est nihil* read as Augustine reads it, that the nothing, sin, was made without him: *In Ioh. ev. tract.*, cited by Poole as tract. ii. 13 (LEDGER L44c-1, editor; the same passage is cited as tract. 1 §13 at 3.21, 01-a n. 11, so Poole's number is to be checked); John 1:3–4 in the older punctuation, *quod factum est in ipso vita erat*, "what was made was life in him" (Poole, 404.11: cf. 397 n. 17). "The Spirit who suggests" is the Paraclete of John 14:26, *suggeret vobis omnia*. *Transcendens*: being and the names convertible with it, known first by every mind.
+[^5]: **S.** John 1:9 (Poole, 404.3); John 1:3 (404.8), with *sine ipso factum est nihil* read as Augustine reads it, that the nothing, sin, was made without him: *In Ioh. ev. tract.* 1.13 (PL 35, 1385), cited by Poole as tract. ii. 13, a slip for i (the same passage is cited as tract. 1 §13 at 3.21, 01-a n. 11) (LEDGER L44c-1, verified); John 1:3–4 in the older punctuation, *quod factum est in ipso vita erat*, "what was made was life in him" (Poole, 404.11: cf. 397 n. 17). "The Spirit who suggests" is the Paraclete of John 14:26, *suggeret vobis omnia*. *Transcendens*: being and the names convertible with it, known first by every mind.
 
 [^6]: **G/C.** *Noticia confusa*, indistinct knowledge: the scholastic knowledge of a whole without its parts, never "confused". The sophism denies that a precept or a knowledge given in common reaches the particulars it contains.
 
 [^7]: **S/C.** Mark 13:37: Wyclif reads *Quod uni dico* for the Vulgate's *Quod autem vobis dico* (Douay "And what I say to you"); Ecclus. 17:12: *Unicuique mandavit Deus de proximo*, for *Et mandavit illis unicuique de proximo suo* (Douay "And he gave to every one of them commandment concerning his neighbour"). The English follows his Latin in both. *Sentencia*, CONTEXTUAL (teaching / sentence): here the teaching of the Truth, Christ.
 
-[^8]: **S.** Aristotle, *Posterior Analytics* I.16 ff. (Poole, 404.26), on ignorance and error in demonstration (LEDGER L44c-2, editor).
+[^8]: **S.** Aristotle, *Posterior Analytics* I.1, 71a17–b8, where a thing known universally is distinguished from a thing known simply, against those who would meet the *Meno* puzzle by granting knowledge only of the particulars known (every pair is even, but only of the pairs one knows to be pairs). Poole (404.26) cites I.16 ff., on ignorance and error in demonstration, which does not fit (LEDGER L44c-2, verified).
 
 [^9]: **S.** 1 Cor. 13:7, charity "believeth all things". Rom. 8:28: Wyclif reads *timentibus Deum*, "to them that fear God", for the Vulgate's *diligentibus Deum*, Douay "to them that love God"; the English follows his Latin. Rom. 11:36 is Douay.
 

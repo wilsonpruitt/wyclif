@@ -63,7 +63,7 @@ But if a curious man objects, second, that "blessed Peter and any scribe of Scri
 
 [^4]: **S.** 1 Kings (1 Sam.) 2:30, Douay, except that Wyclif reads *honorificabit … honorificabo* for the Vulgate's *glorificaverit … glorificabo* (Douay "glorify") and *ministret* for *ministraret*; the English follows his "honour". In the Vulgate the words come to Eli through "a man of God" (2:27).
 
-[^5]: **S.** Chapter 42 (Poole, 415.11: "V. supra, ff. 113 D–114 C") (LEDGER L44f-1, editor). *Donare*, bestow: the gift *sub condicione*, which God may withdraw.
+[^5]: **S.** Chapter 42 (Poole, 415.11: "V. supra, ff. 113 D–114 C") (LEDGER L44f-1, verified). *Donare*, bestow: the gift *sub condicione*, which God may withdraw.
 
 [^6]: **S/T.** Exod. 28:43: Wyclif reads *filiis eius* for the Vulgate's *semini eius post eum* (Douay "to his seed after him"); the English follows his Latin. Poole's foot (415.13) reads "xxxviii.: cod. 24", against the *xxviii.* of his text: the manuscript gives chapter 24, and the lemma's numeral appears to be a misprint for the text's. *Sibi succedentibus*: "succeeding one another"; it may be "succeeding him", Peter.
 
@@ -77,7 +77,7 @@ But if a curious man objects, second, that "blessed Peter and any scribe of Scri
 
 [^11]: **T/C.** *Quoad omnia que dicunt sive sentenciant* (417.6) is added in the margin by the second hand; without it the opposites are said of the bishops' writings at large. *Opinio* signifies assent with misgiving, the fear of the opposite; a man should not die for an opinion.
 
-[^12]: **S.** Faith midway between opinion and knowledge: the schools' definition of faith, commonly from Hugh of St Victor, *De sacramentis* I.10.2 (LEDGER L44f-2, to be checked).
+[^12]: **S.** Faith midway between opinion and knowledge: the schools' definition of faith, from Hugh of St Victor, *De sacramentis* I.10.2 (PL 176, 330C), *certitudo quaedam animi de rebus absentibus, supra opinionem et infra scientiam constituta* (LEDGER L44f-2, verified).
 
 [^13]: **C.** *In modo secundo … in luce prima*: as printed, the articles are of two kinds: the historical, believed in the second way, from hearing with the miraculous instinct of faith; the common articles, which apart from faith can be demonstrated in the first (natural) light, from effects or from causes. *Historici* is Poole's for the manuscript's *histaoci* (417.19).
 

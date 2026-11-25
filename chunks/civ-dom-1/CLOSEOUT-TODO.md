@@ -34,3 +34,4 @@
 - L43i-5 (Gregory 'book 2, chs. 29, 33'): untraced in the Maurist numbering. L43i-8: Wyclif's 'ch. 12' is ch. 28 (f. 67 B–C) — C note?
 - 44-? 415.13 Exodus: Poole's foot 'xxxviii.: cod. 24' vs text *xxviii.* — check the plate.
 - 414.2 *Psalmo lvi. i*, 415.5 *i Reg.*: the known 1/i ambiguity.
+- L44e-14 ('in primo huius, capitulo xxiii'): untraced. L44e-4: Aug. 'ep. cxli' proposed as Ep. 148.4.15 (D. 9 c. 10) — ours.
