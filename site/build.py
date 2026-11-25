@@ -53,6 +53,17 @@ transubstantiation has no ground in scripture and that an accident cannot exist 
 friars who taught the “modern” doctrine. The Latin of Johann Loserth’s edition (1892), with a new English translation
 and notes: the medieval compendium that came down with the work, {chapters} chapters in {parts} parts, and, printed
 after them, the short <i>De eucharistia et penitencia</i> and the <i>Questio ad fratres</i>; about {words:,} words of English.'''),
+    'civ-dom-1': dict(n=124, editor='Poole', name='De civili dominio I', year='c. 1375–76', offset=39,
+                     plate='https://archive.org/details/latinworks04wycl/page/n{leaf}/mode/1up',
+                     title_re=r'^\*De civili dominio I\*,\s*(?:chapter \d+,\s*part \d+|prologue|Registrum,\s*part \d+)\s*[:.]\s*',
+                     sub='On Civil Lordship, Book I',
+                     lede='''John Wyclif’s treatise on lordship, the first book of <i>De civili dominio</i> and the third in the order of
+his <i>Summa theologie</i>. Wyclif argues that all just lordship rests on grace: the unjust man, whatever he holds,
+is lord of nothing, and the just man is lord of all; from this he draws the community of goods, the limits of civil
+and church power, and the case for taking back the riches of a church that abuses them. Articles drawn from this book
+were condemned by Gregory XI in 1377. The Latin of Reginald Lane Poole’s edition (1885), with a new English translation
+and notes: a prologue and {chapters} chapters in {parts} parts, and the medieval register of chapters that came down with the
+work, about {words:,} words of English.'''),
 }
 WORK = WOUT = CHUNKS = PLATE = EDITOR = TITLE_RE = None
 LEAF_OFFSET = 0
@@ -262,7 +273,7 @@ def order_key(f):
     n = re.search(rf'wyc-{WORK}-(\w+(?:-\w)?)\.md', f).group(1)
     if WORK != 'dialogus':                                          # prol first; 01-a … 23-l; comp-a, comp-b last
         ch, part = cparts(n)
-        return (-1 if ch == 'prol' else 999 if ch == 'comp' else 1000 if ch == 'pen' else 1001 if ch == 'quest' else int(ch), part)
+        return (-1 if ch == 'prol' else 999 if ch in ('comp', 'reg') else 1000 if ch == 'pen' else 1001 if ch == 'quest' else int(ch), part)
     return (1, n) if n.startswith('epil') else (0, int(n))
 
 
@@ -300,6 +311,8 @@ def slug(cid):
             return f'prologus/{part}' if WORK == 'eucharistia' else 'prologus'
         if ch in ('pen', 'quest'):
             return f'penitencia/{int(part)}' if ch == 'pen' else 'questio'
+        if ch == 'reg':
+            return f'registrum/{part}'
         return f'compendium/{part}' if ch == 'comp' else f'cap/{int(ch)}/{part}'
     return f'epilogus/{n[-1]}' if n.startswith('epil') else f'cap/{int(n)}'
 
@@ -375,6 +388,8 @@ def label(c):
             return f'Prologue, part {ord(part) - 96}' if WORK == 'eucharistia' else 'Prologue'
         if ch in ('pen', 'quest'):
             return f'De penitencia, chapter {int(part)}' if ch == 'pen' else 'Questio ad fratres'
+        if ch == 'reg':
+            return f'Registrum, part {ord(part) - 96}'
         return f'Compendium, part {ord(part) - 96}' if ch == 'comp' else f'Chapter {int(ch)}, part {ord(part) - 96}'
     if 'epil' in c['fm']['chunk_id']:
         return 'Epilogue, part ' + ('one' if n == 'a' else 'two')
@@ -530,7 +545,7 @@ def render_work_ecclesia(chunks):
     chapters = {}
     for c in chunks:
         ch = cparts(c['fm']['chunk_id'])[0]
-        chapters.setdefault('Prologue' if ch == 'prol' else 'Compendium' if ch == 'comp' else 'De eucharistia et penitencia' if ch == 'pen'
+        chapters.setdefault('Prologue' if ch == 'prol' else 'Compendium' if ch == 'comp' else 'Registrum' if ch == 'reg' else 'De eucharistia et penitencia' if ch == 'pen'
                             else 'Questio ad fratres' if ch == 'quest' else int(ch), []).append(c)
     toc, words = [], 0
     for ch, cs in chapters.items():
@@ -568,7 +583,7 @@ SHELF_TITLES = {
     'civ-dom-3b': 'De civili dominio III, part 2', 'misc-phil-2': 'Miscellanea philosophica II', 'veritate': 'De veritate sacrae scripturae I–III',
     'potestate-pape': 'De potestate pape', 'ente-excerpta': 'De ente librorum duorum', 'opera-minora': 'Opera minora', 'mandatis': 'De mandatis divinis',
 }
-READ_NOW = {'dialogus': 'dialogus/', 'ecclesia': 'ecclesia/', 'potestate-pape': 'potestate-pape/', 'incarnacione': 'incarnacione/', 'eucharistia': 'eucharistia/'}
+READ_NOW = {'dialogus': 'dialogus/', 'ecclesia': 'ecclesia/', 'potestate-pape': 'potestate-pape/', 'incarnacione': 'incarnacione/', 'eucharistia': 'eucharistia/', 'civ-dom-1': 'civ-dom-1/'}
 
 
 def render_home(built):
