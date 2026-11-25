@@ -54,3 +54,24 @@ Counts 23-b: class 1 weak 1, class 2 weak 1, class 3 weak 1.
 
 ## Totals
 14 rows: class 1 weak 9 (incl. two note rows), class 2 weak 1, class 3 weak 1, class 4 weak 3 (incl. one title); no errors. Rows 5 + 6 and 9 + 10 are paired (text and note); apply together.
+
+## Verified and applied 2026-11-24
+
+Opus, against the Latin, CARD.md and GLOSSARY.md (tag keys checked against `site/build.py` resolution). Lint 0 problems after applying.
+
+1. 21-a ¶7 *presumeret* "should": **rejected**. The imperfect subjunctive after *patet quod* gives the normative sense here: no community ought to presume, because a special revelation is required (the *cum*-clause is the ground of the "ought"). English "should" carries it; "would" turns it into a prediction.
+2. 21-a *a loco insufficientis similitudinis*: **applied** ("the [topic from insufficient likeness]{g:locus-ab-insufficienti-similitudine}"; key resolves to the wave-11 row).
+3. 21-a *communicacio* (Lev. 18, Deut. 7): **applied-adjusted**: "[communion]{g:communicacio} with them" per the stage-9 CONTEXTUAL ruling; new C note n. 19 written (dealings with the seven nations, not a sharing of goods), anchored at the sentence; old nn. 19–22 renumbered 20–23; LEDGER L21a-10 now cites "21-a n. 21".
+4. 21-b title: **applied-adjusted**: "hereditary succession does not suffice to found lordship" (the reviewer's wording, kept short).
+5. 22-a ¶1 *racionem compoti*: **applied-adjusted**: "the account of the [reckoning]{g:compotus} of this servile office". Not "the reason for": the answer's own *talem reddere racionem* shows *racio* is the account rendered.
+6. 22-a n. 1: **applied-adjusted** to match row 5: "the account (*racio*) to be rendered in the steward's reckoning (*compotus*, ruled 'reckoning'); the answer says what that account must show (*talem reddere racionem*), not a reason for the reckoning."
+7. 22-a *carceri mancipandus*: **applied**, tagged: "[consigned]{g:mancipare} to perpetual prison".
+8. 22-a *secundum adinvenciones humanas*: **rejected**. The phrase pairs with *aput Iudicem* in the second limb (disrepute by human devices against ill repute known to the Judge), so taking it with *infamis* is defensible and arguably the better construal; the English as it stands is no misconstrual.
+9. 22-b *locus ab obliqua similitudine*: **applied** (tagged).
+10. 22-b n. 11 "no row": **applied-adjusted**: "(ruled; cf. the 'topic from sufficient likeness')".
+11. 22-b *compoti*: **applied** ("[reckoning]{g:compotus}", first in chunk).
+12. 23-b second *dicitur*: **applied** ("the answer is").
+13. 23-b *delibatus*: **applied** ("in some measure tasted", as n. 2 already glosses it; n. 2's flagged doubt left alone).
+14. 23-b *Eterno quidem consilio*: **applied** ("By eternal counsel, indeed, it was ordained"; no *enim / nam* in the Latin).
+
+Totals: applied 7, applied-adjusted 5, rejected 2. No error-class rows.

@@ -15,7 +15,7 @@ plates: "archive.org latinworks04wycl, leaves n192–n194 (printed p. = leaf −
 status: translated
 ---
 
-# *De civili dominio I*, chapter 21, part 2: hereditary succession founds no lordship; restitution of what was conquered
+# *De civili dominio I*, chapter 21, part 2: hereditary succession does not suffice to found lordship; restitution of what was conquered
 
 ## ¶1 · 153.1–153.21
 

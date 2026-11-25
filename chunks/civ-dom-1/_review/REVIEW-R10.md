@@ -55,3 +55,19 @@ No rows. Terms (ruled keys checked), connectives (*sed* before *ergo* and the *C
 ## Totals
 
 Error 1 (row 2), weak 8. By class: 1 terms 4 (rows 1, 3, 6, 7), 2 connectives 0, 3 medieval sense 1 (row 8), 4 construal 4 (rows 2, 4, 5, 9).
+
+## Verified and applied 2026-11-24
+
+Opus, against the Latin, CARD.md and GLOSSARY.md (tag keys checked against `site/build.py` resolution). Lint 0 problems after applying.
+
+1. 27-a *captivitati ... mancipati*: **applied-adjusted**: "[consigned]{g:mancipare} to open captivity" (tagged; "as bondmen" not added, since the captivity already says the bondage and the tag carries the ruled sense).
+2. 27-b *utilitatem ... mensurantem* (**error**): **applied-adjusted**: *utilitatem* is the second object of *intendere* (*honorem ... principaliter*, *utilitatem ... finaliter*), so "to aim principally at the honour of God, and finally at the utility of the commonwealth, as that which measures this exaction"; *finaliter* kept as "finally". Note 10 rewritten to say so, with the *regem* construal as the alternative (same sense).
+3. 27-b *nimis multum*: **applied**: "[too]{g:nimis} much" (excess is the point, per the row); n. 10's gloss replaced with "'too much': to use all the penalties would exceed the measure the king must keep."
+4. 28-a *et cum instant in mediis requisitis*: **applied-adjusted**: "and [this] while they press for the means required" (keeps the clause off *consulunt ... quod*, keeps *cum* temporal); n. 7 corrected: "they press for defence and for the means it requires, yet murmur when the princes exact them."
+5. 28-a *minus occupata*: **applied** ("less").
+6. 28-a *pro gracia*: **applied** (tag removed; the papal-provision row is ruled untagged; n. 15 explains).
+7. 28-a *ecclesiasticis*: **applied** ("the clergy").
+8. 28-b *sub obtentu sue dileccionis*: **rejected**. *Sub obtentu* is the medieval formula of condition ("as one would keep / on pain of losing", cf. *sub obtentu gratie nostre*): Peter is charged to feed the flock as the proof and condition of his love ("lovest thou me?"). "Under pledge of" carries that; "on the strength of" drops the condition.
+9. 29-b *super dicta persona*: **rejected**. No person has been named in the expectancy context (the *regnature persone* is the king, not the benefice holder); *dicta* here is "a specified person", which "named" renders. "The person in question" would refer back to a person who is not there. n. 6 unchanged.
+
+Totals: applied 4, applied-adjusted 3, rejected 2. Error-class row applied: row 2 (27-b 198.4–5, adjusted).
