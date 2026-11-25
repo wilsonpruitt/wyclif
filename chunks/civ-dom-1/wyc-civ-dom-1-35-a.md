@@ -12,68 +12,101 @@ witnesses: [fordham, iohanniswycliffe0002wycl, latinworks04wycl]
 check: "994 words; 993 confirmed by Fordham or the vote; 0 runs stood by rule (both witnesses garbled); 1 read on the plate (see Transcription notes)"
 italics: none
 plates: "archive.org latinworks04wycl, leaves n288–n292 (printed p. = leaf − 39)"
-status: draft
+status: translated
 ---
 
-# *De civili dominio I*, chapter 35, part 1: [TITLE]
+# *De civili dominio I*, chapter 35, part 1: whether lordship can be given for oneself and one's heirs in perpetuity; that God can so give the lordship of charity, but not civil lordship
 
 ## ¶1 · 249.2–249.12
 
 > [p. 249] Gracia dictorum de iure hereditario xxx. et xxxi. capitulo, dubitatur si contingit hominem dare et concedere alteri pro se et heredibus in perpetuum quodvis dominium. Et videtur quod sic tripliciter: primo ex hoc quod homo potest manere perpetuo communicando alteri hereditatem celestem, ergo multo magis dominium sublunare. Argumentum patet ex hoc quod elemosinarii recipient divites in eterna thabernacula, et effluentem mensuram dabunt in sinum benefactorum, Luc. vi. 38; ab illo qui habet unam mnam aufferent et dabunt habenti decem mnas, Luc. xix. 24: nec aliter forent iudices Christi assessores, contra ewangelium, Math. xix. 28.
 
-[ENGLISH]
+On account of what was said of hereditary right in chapters 30 and 31, it is doubted whether it may happen that a man [gives]{g:dare} and grants to another, for himself and his heirs in perpetuity, any [lordship]{g:dominium} whatever. And it seems that it may, in three ways: first from this, that a man can abide for ever [sharing]{g:communicare} the heavenly inheritance with another; therefore much more sublunary lordship. The argument is clear from this: that [almsmen]{g:elemosinarius} will receive the rich "into everlasting dwellings", and "running over" measure "shall they give into" the "bosom" of their benefactors (Luke 6:38); from him who has one pound they will take away and give to him who has ten pounds (Luke 19:24); nor otherwise would the judges be Christ's assessors, against the gospel (Matt. 19:28).[^1]
 
 ## ¶2 · 249.13–249.21
 
 > [p. 249] Item quam amplum dominium habet aliquis potest transferre in alium, sed multi habent dominia pro se et heredibus in perpetuum, ergo et tam amplum dominium possunt transferre in alios. Argumentum patet tam de civili dominio quam ewangelico: Nam omne civile dominium potest quis a se abdicare, stante caritate, ut patet capitulo xviii.; aliter non esset plenum civile dominium, nec libere posset vendi: et de dominio caritatis est evidencius, cum quis potest mereri alteri caritatem consumantem, et per consequens dominium perpetuum.
 
-[ENGLISH]
+Again: as ample a lordship as anyone has, he can transfer into another; now many have lordships for themselves and their heirs in perpetuity; therefore they can also transfer so ample a lordship into others. The argument is clear as much of [civil lordship]{g:dominium-civile} as of evangelical: for any civil lordship a man can [abdicate]{g:abdicare} from himself, [charity]{g:caritas} remaining, as is clear in chapter 18; otherwise it would not be full civil lordship, nor could it be freely sold: and of the lordship of charity it is more evident, since a man can merit for another consummating charity, and consequently perpetual lordship.
 
 ## ¶3 · 249.22–250.11
 
 > [p. 249] Item aliter sequeretur inconveniens, scilicet quod nemo posset facere elemosinam perpetuam in fundando collegia; et per consequens non obligare se et heredes suos, sed tantum pro suo tempore; et per idem non forisfacere nisi solummodo pro se ipso, quod destrueret policiam, et per consequens rempublicam: et idem videtur de privilegiis, consuetudinibus, statutis, iuribus, que ordinata sunt totum genus in multa secula obligare; et per consequens contingit hominem tam ampla privilegia illi dare. Aliter enim non foret commutacio, [p. 250] permissio, vel obligacio, nisi solummodo personalis respectu dandi individui, quod nimis infringeret Scripturam sacram; cum Gen. xxiii. asseritur quod Abraham emit speluncam duplicem a filiis Heth, confirmatam Abrahe in possessionem sepulchri; et idem patet Ier. xxxii. 9, 10, ubi propheta emit agrum, scripsit cartam, et post sigillacionem testes adhibuit. Et confirmacio omnium istorum est quod ius hereditarium est ex Scriptura infallibili approbatum, ut patet supra capitulo xxix.: et per consequens contingit hominem illud dare; aliter enim non dominaretur illius, nec posset alienum adoptare in filium.
 
-[ENGLISH]
+Again, otherwise an [absurdity]{g:inconveniens} would follow,[^2] namely that no one could make [perpetual alms]{g:elemosina-perpetua} in founding colleges; and consequently [could] not bind himself and his heirs, but only for his own time;[^3] and by the same token [could] not [commit forfeiture]{g:forisfacere} except solely for himself, which would destroy [polity]{g:policia}, and consequently the commonwealth: and the same seems [to hold] of [privileges]{g:privilegium}, [customs]{g:consuetudo}, statutes, [laws]{g:ius}, which are ordained to bind the whole stock for many ages; and consequently it may happen that a man gives so ample privileges to him. For otherwise there would be no [exchange]{g:commutacio}, [250] permission or obligation except a merely personal one, with respect to the individual [thing] to be given, which would too much infringe holy Scripture; since in Gen. 23 it is asserted that Abraham bought the double cave from the children of Heth, confirmed to Abraham for a possession of a sepulchre; and the same is clear in Jer. 32:9–10, where the prophet bought a field, wrote a charter, and after the sealing called witnesses. And the confirmation of all these is that hereditary right is approved from infallible Scripture, as is clear above in chapter 29: and consequently it may happen that a man gives it; for otherwise he would not [exercise lordship]{g:dominari} of it, nor could he adopt a stranger as a son.
 
 ## ¶4 · 250.12–250.19
 
 > [p. 250] In oppositum sic: Nemo potest dare ius uberius quam ipsemet habet; sed nemo habet in persona propria ius ad civiliter dominandum ultra suam periodum, ergo nec ius ultra illud tempus in alterum potest refundere. Quomodo, queso, darem tibi quod ego in persona mea non possem habere? si enim do tibi hoc vel illud, quod sum in causa quare habes illud, tunc possum dare Spiritum sanctum et omnia eius carismata; quod blasphemum est dicere.
 
-[ENGLISH]
+On the opposite side, thus: No one can give a right more ample than he himself has; now no one has in his own person a right to exercise lordship civilly beyond his own period; therefore neither can he pour back into another a right beyond that time. How, I ask, should I give you what I in my own person could not have? For if I give you this or that in that I am the cause why you have it,[^4] then I can give the Holy Spirit and all his [charisms]{g:carismata}; which it is blasphemous to say.
 
 ## ¶5 · 250.20–250.33
 
 > [p. 250] Item sic: Cuilibet danti generaliter foret incognitum de valore et amplitudine dacionis; cum per idem do quidquid heres meus vel beneficiatus meus dederit, et sic de faccione tam bona quam mala; quod videtur nimis extensum, cum tunc pater faceret omnia mala que faceret genitus suus, quantumlibet mediatus, et sic beati in celo peccarent continue, cum habeant tam carnales filios quam beneficiatos qui sic peccarent. Et consequencia videtur eo quod, cum nemo dat hereditatem pro tempore mille annorum post mortem suam, nisi quia dat inmediate uni, et ille alteri, et sic ad novissimum cui datur per idem,—ergo facit omnia huiusmodi opera mediate,† calefaciente et quolibet agente distanter per organum operante, de patre distanter per filios mediatos generante, vel opus quodlibet faciente.
 
-[ENGLISH]
+Again, thus: To every giver, generally, the value and amplitude of the [giving]{g:dacio} would be unknown; since by the same token I give whatever my heir or my beneficiary[^5] shall have given, and so of doing, good as well as evil; which seems too far extended, since then a father would do all the evils that his offspring would do, however mediate, and so the blessed in heaven would sin continually, since they have both carnal sons and beneficiaries who would so sin. And the inference appears from this: since no one gives an inheritance for the time of a thousand years after his death except because he gives immediately to one, and he to another, and so to the last, to whom it is given by the same token,—therefore he does all works of this kind mediately,† what heats and any agent working at a distance through an instrument, of a father generating at a distance through mediate sons, or doing any work whatever.[^6]
 
 ## ¶6 · 250.34–251.16
 
 > [p. 250] Item, si politicus daret civiliter filio, heredi, vel assignato, [p. 251] tam distanti in tempore, tunc oportet quod ille accipiat a datore; et hoc maxime virtute iuris humani quo sic ordinatum est hereditatem per generacionem aut assignacionem succedere: sed utrumque istorum videtur deficere; ergo et dacio communiter pretensa in populo. Prima ex hoc evidet quod non est possibile Deum dare graciam alicui nisi ipse accipiat; exhinc enim, secundum Anshelmum, Deus non dat lumen gracie obstinato, quod ipse non aperit capacitatem anime, ut lumen recipiat: multo magis ergo creatura non dat quidquam alteri nisi datarius ab ipsa ipsum receperit. Non enim sequitur, ‘Si volo quod Petrus habeat datum dominium, tunc do sibi illud;’ cum tunc voluntas mea foret infrustrabilis sicut Dei: non ergo sequitur, ‘Politicus sic scribit in cartha, Do tibi et omnibus tuis heredibus vel assignatis datum donabile, ergo donat;’ quia sic quilibet posset dare cuilibet facilime totum mundum.
 
-[ENGLISH]
+Again, if a [politic man]{g:politici} gave civilly to a son, heir or assign, [251] so distant in time, then it is necessary that the latter receive from the giver; and this most of all by virtue of human law, by which it is so ordained that an inheritance succeeds by generation or assignment: now each of these seems to fail; therefore also the giving commonly pretended among the people. The first is evident from this, that it is not possible that God give grace to anyone unless he himself receives [it]; for hence, according to Anselm, God does not give the light of grace to the obstinate man, because he himself does not open the capacity of his soul so as to receive the light:[^7] much more, therefore, a creature does not give anything to another unless the one given to has received it from it.[^8] For it does not follow, 'If I will that Peter have the lordship given, then I give it to him'; since then my will would be unfrustrable, as God's is: it does not follow, therefore, 'A politic man writes thus in a charter, "I give to thee and to all thy heirs or assigns the bestowable thing given"; therefore he [bestows]{g:donare}'; for so anyone could most easily give anyone the whole world.
 
 ## ¶7 · 251.17–252.6
 
 > [p. 251] Et quantum ad maximam patet quod nuda est et impossibilis de virtute sermonis; quia totum genus hominum concurrencium, citra Christum, non habet potestatem ordinandi simpliciter quod Petrus et omne genus suum dominetur politice super datum; et per consequens non potest esse lex quod, si heredes et assignati Petri, quantumcunque successerint, habeant ius ad datam hereditatem civiliter possidendam. Patet, sicut non est in potestate hominum ordinare quod sint habiles ad civiliter dominandum, ergo nec civiliter dominentur. Quando enim sunt duo factibilia convertibilia ad essendi consequenciam, et unum non subiacet ordinacioni [p. 252] humane, nec reliquum; cum ergo sunt huiusmodi, Petrus dominatur civiliter, et Petrus est iustus, a Deo ad illud officium approbatus, videtur quod, sicut secundum non subiacet ordinacioni humane, sic nec primum cum sit idem. Et ex ista adversancia divinis legibus contingit error inenarrabilis in ecclesia sancta Dei.
 
-[ENGLISH]
+And as to the maxim, it is clear that it is bare and impossible [in the proper sense of the words]{g:de-virtute-sermonis}; for the whole race of men concurring, short of Christ, has not power to ordain without qualification that Peter and all his stock should exercise lordship politically over the thing given;[^9] and consequently there cannot be a law that, if [they are] the heirs and assigns of Peter, however far they have succeeded, they have a right to possess civilly the inheritance given.[^10] It is clear: as it is not in the power of men to ordain that they be [qualified]{g:habilis} to exercise lordship civilly, therefore neither that they exercise lordship civilly. For when there are two makeable things convertible as to the consequence of being, and one is not subject to human [252] [ordinance]{g:ordinacio}, neither is the other; since, then, these are of this kind, "Peter exercises lordship civilly" and "Peter is just, approved by God for that office", it seems that, as the second is not subject to human ordinance, so neither is the first, since it is the same. And from this adversity to the divine laws there arises an unspeakable error in the holy [church]{g:ecclesia} of God.
 
 ## ¶8 · 252.7–252.16
 
 > [p. 252] Premissis itaque suasionibus thopicis, hinc et inde colligende sunt quedam infringibiles veritates: prima quod Deus potest dare homini pro se et heredibus suis in perpetuum caritatis dominium. Patet de iustis predestinatis cum suis filiis imitatoriis, quos ex fide oportet concedere cum Christo eternaliter regnare: unde Gen. xvii. 8 promittit Abrahe Veritas, que non potest fallere, Dabo tibi et semini tuo post te terram peregrinacionis tue in possessionem eternam. Sed et hoc patet de quolibet beato quem oportet, ex superius capitulo xxxi. dictis, concedere tam subcelestibus quam supracelestibus dominari.
 
-[ENGLISH]
+These topical persuasions, therefore, being premised on both sides, certain unbreakable truths are to be gathered: the first, that God can give to a man, for himself and his heirs in perpetuity, the lordship of charity.[^11] This is clear of the [just]{g:iustus} [predestinate]{g:predestinatus} with their [sons by imitation]{g:filii-imitacionis}, whom [as faith teaches]{g:ex-fide} we must grant to reign with Christ eternally: hence in Gen. 17:8 the Truth, which cannot deceive, promises Abraham, "I will give to thee, and to thy seed after thee, the land of thy sojournment for a perpetual possession."[^12] But this is clear also of any blessed one, whom, from what was said above in chapter 31, we must grant to exercise lordship over things below heaven as well as above heaven.
 
 ## ¶9 · 252.17–253.2
 
 > [p. 252] Secunda veritas est, Deus non potest dare homini, pro se et suis heredibus in perpetuum, civile dominium. Probatur ex hoc quod status imperfectus sponse Christi non potest in infinitum viando continuari; tunc enim perpetuo langwerent anime beate, a coniunccione corporum frustrate, cum non stat cum misericordi Dei iusticia: civile quidem dominium, ex tradicionibus hominum coactum, non potest intrare regnum, ut patet 1 Cor. xv. 50. Et patet correlarie, quod carte humanitus adinvente de hereditate civili perpetuata sunt inpossibiles. Non enim durabit civile dominium nisi usque [p. 253] ad destruccionem Antichristi, vel ultimate usque ad diem iudicii.
 
-[ENGLISH]
+The second truth is: God cannot give to a man, for himself and his heirs in perpetuity, civil lordship.[^13] Proof from this, that the imperfect state of the [bride]{g:sponsa} of Christ cannot be continued without end in [wayfaring]{g:viator}; for then the blessed souls would languish perpetually, frustrated of union with their bodies, which does not stand with the merciful [justice]{g:iusticia} of God: civil lordship indeed, compelled from the traditions of men, cannot enter the [kingdom]{g:regnum}, as is clear from 1 Cor. 15:50. And it is clear as a corollary that charters humanly devised of perpetuated civil inheritance are impossible.[^14] For civil lordship will not endure except until [253] the destruction of Antichrist, or at the last until the day of judgement.
 
 ## Notes
 
+[^1]: **S/C.** *In eterna thabernacula*: Luke 16:9 (Poole, 249.8), Douay "into everlasting dwellings"; Wyclif makes the almsmen the subject and the rich the object (Douay "they may receive you"). Luke 6:38 is given in his own words (Vulgate *supereffluentem dabunt in sinum vestrum*, Douay "running over shall they give into your bosom"), with *benefactorum* for *vestrum*; Luke 19:24 has the imperative *auferte … date*, here turned to a future. The argument: the almsmen and the apostles, Christ's assessors at the judgement (Matt. 19:28), give a share in the heavenly inheritance, so men can give perpetually.
+
+[^2]: **C.** *Inconveniens*, CONTEXTUAL (absurdity / ill consequence): here the absurd consequence of the opposing premiss in an argument.
+
+[^3]: **T.** *Tantum* (249.24) is supplied in the margin by the second hand; the first hand read *sed pro suo tempore*, "but for his own time", with the same sense.
+
+[^4]: **T/C.** After *enim* the manuscript reads *non* (*si enim non do tibi*), which Poole omits; the words *quod sum in causa quare habes illud* are supplied in the margin by the second hand (Poole, 250.17). *Quod* is taken as "in that": giving is reduced to being the cause of another's having, and the argument shows that this proves too much.
+
+[^5]: **T.** The second *meus* (with *beneficiatus*, 250.22) is supplied in the margin by the second hand. *Beneficiatus*: one to whom the giver has granted a benefice or holding.
+
+[^6]: **T.** Poole's obelus (†, p. 250, after *mediate*). The ablatives *calefaciente … operante … generante … faciente* have nothing to construe with; the English keeps them as printed. A sense, ours: "as [is the case] with what heats and with any agent that works at a distance through an instrument, [so] with a father who generates at a distance through mediate sons", i.e. the giver would act at a distance through each later holder as a remote cause.
+
+[^7]: **S.** Anselm on God's withholding the light of grace from the obstinate who do not open the soul to receive it: Wyclif names no work, Poole gives no reference (LEDGER L35a-1, to be checked).
+
+[^8]: **C.** *Datarius* has a row "giver" (Gal. 6:6, wave 10); here it is the one who receives (*nisi datarius ab ipsa ipsum receperit*), so the English gives "the one given to", untagged.
+
+[^9]: **S/T.** *Totum genus … datum* (251.18–21) is the first of the conclusions drawn from Wyclif's writings and condemned by Gregory XI in his bulls of 22 (or 31) May 1377 (Walsingham, *Hist. Anglic.*, ed. Riley, i. 353 ff.); Wyclif defends it in the *Declarationes* (ibid. 357) and in the *Libellus* to the parliament of (probably) October 1377 (*Fasc. Ziz.*, p. 245) (Poole, 251.18; LEDGER L35a-2, editor). Where the print reads *super datum* (251.21), the printed copies of the article read *super mundum*, "over the world".
+
+[^10]: **C.** *Lex quod, si heredes et assignati Petri … habeant ius*: as printed the *si* has no apodosis of its own; it is taken as introducing the content of the supposed law ("if [they are] heirs and assigns, they have a right"), hence "[they are]". It may be a slip for *sic*.
+
+[^11]: **T.** After *Deus* the manuscript reads *non* (252.8), "God cannot give …", which Poole removes as against the sense and as absent from the registrum's summary of this chapter (f. 151 C); the registrum (p. 455) reads *Deus potest dare homini pro se et heredibus suis in perpetuum caritatis dominium*.
+
+[^12]: **S/G.** Gen. 17:8, Douay, except that Wyclif adds *post te* (from 17:7) and omits *omnem terram Chanaan*. *Peregrinacio* is "pilgrimage" in this volume; inside the verse Douay's "sojournment" stands.
+
+[^13]: **S/T.** *Deus non potest … civile dominium*: the second condemned article (Walsingham, i. 354, 358; *Fasc. Ziz.*, p. 246). Poole (252.18) compares Wyclif's defence, that it is said of God's ordained power: of his absolute power "many think it probable that God cannot continue eternally the wayfaring of his bride, since then he would defraud her of the reward, or would unjustly put off giving the body of the devil the penalty it has deserved" (*Fasc. Ziz.*, l. c.) (LEDGER L35a-3, editor). *In perpetuum* (252.18) is the second hand's correction in the margin; the text, as Poole reads it, had *inperium*.
+
+[^14]: **S/T.** *Carte … inpossibiles*: the third condemned article (Walsingham, ll. cc.; *Fasc. Ziz.*, l. c.) (Poole, 252.24; LEDGER L35a-4, editor). For *perpetuata* (252.25) the printed copies of the article read *perpetua*.
+
 ## Transcription notes
 
+- Variants (complete against the page-foot readings, read on the strips for pp. 249–253): 249.24 *tantum*: supplied in the margin by the second hand (n. 3); 250.17 after *enim* the manuscript reads *non*; *quod … illud* supplied in the margin by the second hand (n. 4); 250.20 *foret*: cod. *fuit*; 250.22 the second *meus*: supplied in the margin by the second hand (n. 5); 251.21 *datum*: the printed copies of the article *mundum* (n. 9); 251.22 *et*: Poole's addition; 252.8 after *Deus* the manuscript reads *non* (n. 11); 252.15 *xxxi.*: cod. *32°*; 252.18 *in perpetuum*: the second hand's correction in the margin, the text apparently *inperium* (n. 13); 252.25 *perpetuata*: the printed copies *perpetua* (n. 14). P. 253's readings (ll. 3 ff.) belong to 35-b.
+- Poole's obelus: p. 250, after *mediate* (n. 6).
+- Poole's source notes: 249.1 (this chapter opens the fourth main division of the book: first the extent of human grants, then, by their help, the relation of the state to church property); 249.2 chs. 30–31, ff. 69 D–70 B, 73 B–74 A; 249.8 Luke 16:9 (n. 1); 249.18 ch. 18, f. 41 C; 250.9 ch. 29, f. 67 C, D; 251.18 the first condemned article (n. 9); 252.15 ch. 31, f. 73 D; 252.17–18 the second article and Wyclif's defence (n. 13); 252.24 the third article (n. 14).
+- No runs stood by rule (B+).
+- Poole's italic runs (Luke 16:9 and 6:38 on p. 249, the charter formula on p. 251, Gen. 17:8 on p. 252) are followed as the quotation bounds; Luke 19:24 and Matt. 19:28, in roman, are left unquoted.
 - **Plate readings** (CONVENTIONS §3.4; page · reading · note):
   - 250: *beneficiatos* (last letters hidden by a stain; remains + context = beneficiatos (bt not decisive)) [AGREE]
