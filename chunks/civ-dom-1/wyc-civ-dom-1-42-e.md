@@ -49,9 +49,9 @@ And this too is notably taught in [Causa] 24, question 3, *Certum est*, under th
 
 ## Notes
 
-[^1]: **T/S.** Augustine, *De civitate Dei* XIX. 13 (Poole, 352.29) (LEDGER L42e-1, editor). *Iustissimus* is Poole's correction from Augustine (352.30); the manuscript has *infalsissimus*, "most unfalse".
+[^1]: **T/S.** Augustine, *De civitate Dei* XIX. 13 (Poole, 352.29) (PL 41, 641–642; LEDGER L42e-1, verified). *Iustissimus* is Poole's correction from Augustine (352.30); the manuscript has *infalsissimus*, "most unfalse".
 
-[^2]: **S/T/C.** *De civitate Dei* XIX. 21 (Poole, 353.2) (LEDGER L42e-2, editor). *Ius* is "right" here, Augustine's *iuris consensu*. *Omnino* (353.7) is Poole's conjecture; the manuscript has *omnia*, "loses all things".
+[^2]: **S/T/C.** *De civitate Dei* XIX. 21 (Poole, 353.2) (PL 41, 648; LEDGER L42e-2, verified). *Ius* is "right" here, Augustine's *iuris consensu*. *Omnino* (353.7) is Poole's conjecture; the manuscript has *omnia*, "loses all things".
 
 [^3]: **C.** *Potencia*, CONTEXTUAL: "power", the faculty (the will), not potency. *Diligat* is taken under *deobligetur*: there is no release from the duty of loving God above all.
 
@@ -61,21 +61,21 @@ And this too is notably taught in [Causa] 24, question 3, *Certum est*, under th
 
 [^6]: **C.** *Egere* is taken as *egerere*, "to void", which the laxative requires; as printed (plate n0393) it would be "to be in want".
 
-[^7]: **S.** Augustine, *Ep.* 155. 2 §§7–8, Wyclif's letter 34; the Stoics and Epicureans may come from *Ep.* 118. 3 §§14–15 (Poole, 354.15) (LEDGER L42e-3, editor). Poole (354.13) notes that the Septuagint and Vulgate give the psalm's last four verses (Ps. 144 in the Hebrew) a sense opposite to the English version's.
+[^7]: **S.** Augustine, *Ep.* 155. 2 §§7–8, Wyclif's letter 34; the Stoics and Epicureans may come from *Ep.* 118. 3 §§14–15 (Poole, 354.15) (PL 33, 669–670, and 439–440; LEDGER L42e-3, verified). Poole (354.13) notes that the Septuagint and Vulgate give the psalm's last four verses (Ps. 144 in the Hebrew) a sense opposite to the English version's.
 
 [^8]: **S.** Jer. 12:1 in Wyclif's shortened form; the Vulgate has *bene est omnibus qui praevaricantur et inique agunt* ("why is it well with all them that transgress, and do wickedly?").
 
-[^9]: **T/S.** *Xvii.* (354.29) is Poole's; the manuscript has *isto*, "from this chapter". Poole refers ch. 23 to ff. 52 D ff. (354.28), ch. 17 to ff. 38 C ff. (354.29), and the "four ways" to ff. 107 B–108 B (355.2) (LEDGER L42e-4, editor).
+[^9]: **T/S.** *Xvii.* (354.29) is Poole's; the manuscript has *isto*, "from this chapter". Poole refers ch. 23 to ff. 52 D ff. (354.28), ch. 17 to ff. 38 C ff. (354.29), and the "four ways" to ff. 107 B–108 B (355.2) (LEDGER L42e-4, verified).
 
-[^10]: **S/C.** Book II, ch. 13 (Poole, 355.12: f. 205 A) (LEDGER L42e-5, editor). *Active viventibus* is taken as dative with *licet*: lawful for those who live the active life, not for the superiors of 356.14. 1 Cor. 6:4 is in Wyclif's words at its opening: the Vulgate has *Saecularia igitur iudicia si habueritis* ("If therefore you have judgments of things pertaining to this world").
+[^10]: **S/C.** Book II, ch. 13 (Poole, 355.12: f. 205 A) (LEDGER L42e-5, verified). *Active viventibus* is taken as dative with *licet*: lawful for those who live the active life, not for the superiors of 356.14. 1 Cor. 6:4 is in Wyclif's words at its opening: the Vulgate has *Saecularia igitur iudicia si habueritis* ("If therefore you have judgments of things pertaining to this world").
 
-[^11]: **S/C.** Gratian, *Decretum* C. 24 q. 3 cc. 9–11 (Poole, 355.16: Friedberg i. 992 ff.; the modern form is ours) (LEDGER L42e-6, editor). *Sentencia*, CONTEXTUAL: here the judicial "sentence".
+[^11]: **S/C.** Gratian, *Decretum* C. 24 q. 3 cc. 9–11 (Poole, 355.16: Friedberg i. 992 ff.; the modern form is ours) (PL 187, 1299A–1300B: c. 9 *Certum est*, from the Fifth Synod; Gratian's dictum after it, *Illicita ergo excommunicatio … non laedit eum, qui notatur*, with the objection; c. 10 Jerome; c. 11 Origen; LEDGER L42e-6, verified). *Sentencia*, CONTEXTUAL: here the judicial "sentence".
 
 [^12]: **S/G.** 1 Cor. 6:10 (Poole, 355.25). Douay's "railers" for *maledici* is kept inside scripture, against the volume's "curse".
 
-[^13]: **S/G.** Jerome, *Comm. in ep. ad Titum*, on ch. 3 (Poole, 355.26: vol. iv. 434) (LEDGER L42e-7, editor), with Jude 9 (Poole, 355.29). *Iudicium blasphemie* and *blasphemia* take Douay's "judgment of railing speech" from Jude 9, which Jerome echoes.
+[^13]: **S/G.** Jerome, *Comm. in ep. ad Titum*, on ch. 3 (Poole, 355.26: vol. iv. 434) (PL 26, 591D–592A, on Tit. 3:2; *Decretum* C. 24 q. 3 c. 10; LEDGER L42e-7, verified), with Jude 9 (Poole, 355.29). *Iudicium blasphemie* and *blasphemia* take Douay's "judgment of railing speech" from Jude 9, which Jerome echoes.
 
-[^14]: **S/C.** Poole (356.6): this sentence gives the sense but not the words of Origen, *In librum Iesu Nave* hom. 9. 7, as cited in the *Decretum*; the sequel, from *sed et activos*, is Wyclif's own (LEDGER L42e-8, editor). It therefore stands outside the quotation marks.
+[^14]: **S/C.** Poole (356.6): this sentence gives the sense but not the words of Origen, *In librum Iesu Nave* hom. 9. 7, as cited in the *Decretum*; the sequel, from *sed et activos*, is Wyclif's own (*Decretum* C. 24 q. 3 c. 11, PL 187, 1300A–B: *benedictionum et repromissionum desiderio veniunt ad salutem*; LEDGER L42e-8, verified). It therefore stands outside the quotation marks.
 
 ## Transcription notes
 

@@ -28,3 +28,4 @@
 - 334.32 old-style *11.* (Causa 11) read as *ii.* in the Latin; part of the known 1/i ambiguity (*i Cor.*, *i Thim.* likewise).
 - L41c-2 (Joachim of Fiore): untraced.
 - 42-? 1 Cor 9:27 Douay 'castaway' for *reprobus*, while Wyclif argues next from *reprobam* (reprobate): add a G note (renumbering).
+- L42b-5 (Grosseteste on Ps 49) and L42d-6 (Aug. sermo xix de divite avaro): untraced. L42d-2: Aug. 'epist. v' = Ep. 138 has no such saying; nearest De doctr. chr. II.42.63 (and Ep. 137 §17–18?).

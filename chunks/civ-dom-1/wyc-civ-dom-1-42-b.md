@@ -51,17 +51,17 @@ Again: every lie is a sin; every sinner, whatever he does, lies; therefore whate
 
 [^1]: **T.** *Necessitant* (339.28) is Poole's; the manuscript has the singular *necessitat*, which would make *iste* "this [saint]" its subject: "he does not make it necessary". The plural takes *iste* as "these", the two grounds just named.
 
-[^2]: **S.** Both arguments were made earlier in this book: Poole refers *suasum est* (339.27) to ff. 106 B–107 A, and *ad profitendum* (340.1) to f. 103 A, B (LEDGER L42b-1, editor).
+[^2]: **S.** Both arguments were made earlier in this book: Poole refers *suasum est* (339.27) to ff. 106 B–107 A, and *ad profitendum* (340.1) to f. 103 A, B (LEDGER L42b-1, verified).
 
 [^3]: **T.** Poole sets his obelus before *datum ministerium laycorum* (340.30): the object has no verb. He would read *Deus magis approbat* twice (340.29: *Verba Deus magis approbat bis legere mallem*); the bracketed words translate his proposal.
 
-[^4]: **S.** Ch. 37, f. 88 A (Poole, 340.33) (LEDGER L42b-2, editor).
+[^4]: **S.** Ch. 37, f. 88 A (Poole, 340.33) (LEDGER L42b-2, verified).
 
-[^5]: **T/S.** *Iniuriatur* (341.4) is Poole's; the manuscript has *iniuriantur*, "nor do they wrong the clerics", with the powerful as subject. Chapter 1: Poole (341.6) refers to ff. 1 D–2 A (LEDGER L42b-3, editor).
+[^5]: **T/S.** *Iniuriatur* (341.4) is Poole's; the manuscript has *iniuriantur*, "nor do they wrong the clerics", with the powerful as subject. Chapter 1: Poole (341.6) refers to ff. 1 D–2 A (LEDGER L42b-3, verified).
 
-[^6]: **S.** Book II, ch. 12 (Poole, 341.14: ff. 202 B–203 B) (LEDGER L42b-4, editor).
+[^6]: **S.** Book II, ch. 12 (Poole, 341.14: ff. 202 B–203 B) (LEDGER L42b-4, verified).
 
-[^7]: **S/C.** Poole (341.15) could not find this exposition in the writings of Grosseteste open to him, and points to close parallels in the sixth *Dictum* (Bodl. MS 830, ff. 8 D–9 C) (LEDGER L42b-5, to-verify). He marks no italic run; the quotation marks close after the question, and what follows may still be Lincoln's. *Sentencia*, CONTEXTUAL: "teaching", Lincoln's exposition.
+[^7]: **S/C.** Poole (341.15) could not find this exposition in the writings of Grosseteste open to him, and points to close parallels in the sixth *Dictum* (Bodl. MS 830, ff. 8 D–9 C) (LEDGER L42b-5, untraced: the exposition is not among the 147 *Dicta* of the Westermann–Goering transcript, and *Dictum* 6 is *De mendacio*, not on Ps. 49). He marks no italic run; the quotation marks close after the question, and what follows may still be Lincoln's. *Sentencia*, CONTEXTUAL: "teaching", Lincoln's exposition.
 
 [^8]: **C.** *Est qui scit* is taken as "there is one who knows", the case that the *si*-clause states; *non … sed* is taken with *scandalizari … emendari*, against Poole's comma after *credat*.
 
@@ -69,13 +69,13 @@ Again: every lie is a sin; every sinner, whatever he does, lies; therefore whate
 
 [^10]: **T/C.** "Psalm 5" is Poole's: the manuscript has *4ⁱ*, "the fourth" (342.29). *Per se*, CONTEXTUAL: "of itself", the hatred belonging to the Truth as such.
 
-[^11]: **S.** Grosseteste, *Dicta* 6, the *Dictum* Poole names (341.15) for parallels to the exposition of Ps. 49 above (LEDGER L42b-6, to-verify).
+[^11]: **S.** Grosseteste, *Dicta* 6, *De mendacio*, which proves by seven arguments that every lie is a sin and closes on Ps. 5:7, *Perdes omnes qui loquuntur mendacium*, as Wyclif's text does here (Westermann–Goering transcript of Bodley MS 798, f. 8r); it is the *Dictum* Poole names (341.15) for parallels to the exposition of Ps. 49 above (LEDGER L42b-6, verified).
 
-[^12]: **S/C.** Pseudo-Anselm, *De similitudinibus* 127 ff. (Poole, 343.3: Picard's edition, Cologne 1612, iii. 162 b), where Wyclif gives 16 (LEDGER L42b-7, editor). "The doctor" who infers *omne peccatum est mendacium* is not named; the nearest name is Anselm's.
+[^12]: **S/C.** Pseudo-Anselm, *De similitudinibus* 127 ff. (Poole, 343.3: Picard's edition, Cologne 1612, iii. 162 b), where Wyclif gives 16 (PL 159, 679D–680B, cc. 128–130 in Migne's numbering: *omnis ejus exterior habitus mentitur*, the physician and the herb, and *omne peccatum mendacium esse probatur*; LEDGER L42b-7, verified). "The doctor" who infers *omne peccatum est mendacium* is not named; the nearest name is Anselm's.
 
 [^13]: **C.** *Quidquid responderit* is so printed; "whatever he answers" is kept, though the argument (*quidquid fecerit*, 342.26) leads one to expect a verb of doing.
 
-[^14]: **S.** Augustine on Ps. 26 (Vulgate), the second exposition, §22 (Poole, 343.32: "Enarr. in Psalm. xxvii. 2. § 22", Benedictine vol. iv. 128 D) (LEDGER L42b-8, editor).
+[^14]: **S.** Augustine on Ps. 26 (Vulgate), the second exposition, §21 (PL 36, 210: *sibi semper mentiatur … mentietur iniquitas, non mihi, sed sibi*; Poole, 343.32: "Enarr. in Psalm. xxvii. 2. § 22", Benedictine vol. iv. 128 D) (LEDGER L42b-8, verified; Poole's § 22 is one off, and Wyclif gives the sense, not the words).
 
 ## Transcription notes
 

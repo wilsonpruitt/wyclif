@@ -69,25 +69,25 @@ From these, if we examine [them] diligently, it is clear, fourth, that only the 
 
 [^1]: **C/S.** The sinner who preaches of 341.21–342.3 (42-b), in Lincoln's exposition of Ps. 49:16, who sins in preaching and sins more in keeping silent (LEDGER L42c-1, verified in this volume).
 
-[^2]: **S.** Aristotle, *Eth. Nic.* II (Poole, 344.21: "Eth. Nicom. ii. 2", by the older chapter division): virtues come from acting, and the puzzle how one becomes just by doing just acts is II.4, 1105a17 ff. (the Bekker form is ours) (LEDGER L42c-2, editor; the Bekker locus to-verify).
+[^2]: **S.** Aristotle, *Eth. Nic.* II (Poole, 344.21: "Eth. Nicom. ii. 2", by the older chapter division): virtues come from acting, and the puzzle how one becomes just by doing just acts is II.4, 1105a17 ff. (the Bekker form is ours) (LEDGER L42c-2, verified).
 
 [^3]: **C.** *Cum prius origine sit quam sit contricio*: the act is taken as prior in origin (in nature, not in time) to its being contrition, so that at the instant grace is infused the same act becomes contrition.
 
 [^4]: **C/R.** *Potencia*, CONTEXTUAL: "power", the means in fact, not potency. Poole (344.29) notes that the registrum (f. 152 C) here announces a threefold proof that the English church could lawfully and meritoriously take the goods of the poor from clerics and religious, "of which triple proof there is no trace in the text", and then a sixfold corollary whose third is *nulla lex …* (347.20); the six heads are those of the text, of which the registrum's two preceding conclusions are the first and second, and Poole judges the registrum, not the text, at fault, rather than an omission by homoeoteleuton (LEDGER L42c-3, editor).
 
-[^5]: **S.** Poole takes "chapter 12" as Book II, ch. 12 (345.7: f. 202 A), and "chapter 1", "apparently", as that book's ch. 10 (345.8: ff. 188 B ff.) (LEDGER L42c-4, editor).
+[^5]: **S.** Poole takes "chapter 12" as Book II, ch. 12 (345.7: f. 202 A), and "chapter 1", "apparently", as that book's ch. 10 (345.8: ff. 188 B ff.) (Book II at 202 A has *Non enim repugnat caritati vel gracie quod ab illa procedat huiusmodi opus bonum*; at 188 B laymen may take sacred vessels from slothful clergy and apply them to their first use, *laicus sic faciendo faceret bene*; LEDGER L42c-4, verified).
 
 [^6]: **C.** *Quomodocunque peccaverit* is taken of the king, the sinner whose work is in question (*de opere peccatoris*); it may be taken of the cleric, "however he has sinned". *Per se*, CONTEXTUAL: "of themselves", the laws as such, apart from the man who executes them.
 
-[^7]: **S.** Poole refers "the next chapter" to ff. 107 B–108 B (345.23) and "chapter 12" to Book II, ch. 12, ff. 198 A ff. (345.24); with this reason, he notes (345.25), begins a digression in six heads (*tercio … quarto … quinta … sexto* below) which resumes the leading principles of the earlier book (LEDGER L42c-5, editor).
+[^7]: **S.** Poole refers "the next chapter" to ff. 107 B–108 B (345.23) and "chapter 12" to Book II, ch. 12, ff. 198 A ff. (345.24); with this reason, he notes (345.25), begins a digression in six heads (*tercio … quarto … quinta … sexto* below) which resumes the leading principles of the earlier book (LEDGER L42c-5, verified).
 
 [^8]: **T/S.** "2 Thess." is Poole's: the manuscript has *1ª* (346.13). Wyclif leaves out the Vulgate's *Nam et* and *hoc* (*Nam et cum essemus apud vos, hoc denuntiabamus vobis*).
 
-[^9]: **S.** Poole (346.15) compares *De dominio divino* III. 2 (Vienna, cod. 1339, f. 71 D) and ch. 7 above (f. 16 D) for the same principle (LEDGER L42c-6, editor).
+[^9]: **S.** Poole (346.15) compares *De dominio divino* III. 2 (Vienna, cod. 1339, f. 71 D) and ch. 7 above (f. 16 D) for the same principle (*De dom. div.* III ch. 2 opens at f. 71 D: *Deus non dat suis famulis quodvis donum nisi principaliter det se ipsum*; LEDGER L42c-6, verified).
 
 [^10]: **C.** Poole gives John 14:21 (346.29) and 14:23 (346.32). From "if you love me, you keep" one may not infer "if you do not love me, you do not keep" unless the two convert; that Christ says the second (v. 24) shows, Wyclif argues, that they do.
 
-[^11]: **S.** Matt. 22:38, in Wyclif's order *primum et maximum* (Vulgate *maximum et primum*); Poole (347.9) prints "xxii. 28", a slip for 38 (LEDGER L42c-7, editor).
+[^11]: **S.** Matt. 22:38, in Wyclif's order *primum et maximum* (Vulgate *maximum et primum*); Poole (347.9) prints "xxii. 28", a slip for 38 (LEDGER L42c-7, verified).
 
 [^12]: **S.** "John 15:10, 14": the print has *10, 13*; *Vos amici mei estis* is v. 14. Wyclif departs from the Vulgate in 1 John 2:5 (*vere in hoc caritas Dei perfecta est*, "in him in very deed the charity of God is perfected") and 3:24 (*in illo manet, et ipse in eo*, "abideth in him, and he in him"); his words are translated.
 
@@ -95,9 +95,9 @@ From these, if we examine [them] diligently, it is clear, fourth, that only the 
 
 [^14]: **S.** Averroes, *In Metaph.* XII, comm. 37, quoted by Poole (348.1): *Ex hoc videtur Deum habere curam circa omnia entia*; with comm. 52 (Venice 1552, vol. viii, ff. 150 D, 158 D) (LEDGER L42c-8, editor). The words on human acts are not in the passages Poole quotes.
 
-[^15]: **S.** Poole (348.9) compares f. 10 C, D above (LEDGER L42c-9, editor).
+[^15]: **S.** Poole (348.9) compares f. 10 C, D above (ch. 5, where the first law, *que est prima iusticia*, stands against the sinner in all he does; that every creature is a law of God is not said there; LEDGER L42c-9, verified).
 
-[^16]: **S.** Poole (348.22) compares f. 11 B, C above, for the sinner as idolater (LEDGER L42c-10, editor).
+[^16]: **S.** Poole (348.22) compares f. 11 B, C above, for the sinner as idolater (LEDGER L42c-10, verified).
 
 [^17]: **S.** Isa. 59:2: the Vulgate has *inter vos et Deum vestrum*, "between you and your God"; Wyclif omits *vestrum*.
 

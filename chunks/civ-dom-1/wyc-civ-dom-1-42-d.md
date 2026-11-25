@@ -61,7 +61,7 @@ Hence this condition is very frequently expressed in Scripture; and because it f
 
 ## Notes
 
-[^1]: **S/C.** Ch. 17 (Poole, 348.25) (LEDGER L42d-1, editor). *Per se*, CONTEXTUAL: "of itself", sufficient by its own nature without other laws, the question raised at 350.12.
+[^1]: **S/C.** Ch. 17 (Poole, 348.25) (the synopsis of ch. 17 has *lex ewangelica per se sufficeret … ad completum regimen ecclesie militantis*; LEDGER L42d-1, verified). *Per se*, CONTEXTUAL: "of itself", sufficient by its own nature without other laws, the question raised at 350.12.
 
 [^2]: **T/S.** Poole prints *Ysa. ix. 26* (349.1, plate n0388); the verse is Isa. 9:6.
 
@@ -69,7 +69,7 @@ Hence this condition is very frequently expressed in Scripture; and because it f
 
 [^4]: **T/G.** *Homini* (349.7) is Poole's; the manuscript has *hominem*, "whatever has bound man to abiding in God's love", which would suit the volume's *mancipare*, "consign as a bondman". With Poole's dative *mancipare* is "commit, hand over"; the subject is Christ.
 
-[^5]: **S.** Augustine, letter 5 by Wyclif's numbering; Poole gives no reference (LEDGER L42d-2, to-verify; the thought is that of *De doctrina christiana* II. 42. 63). Wyclif reads John 1:3–4 with the older punctuation, *quod factum est in ipso vita erat*; the Clementine Vulgate closes v. 3 at *quod factum est* (Douay: "without him was made nothing that was made. In him was life").
+[^5]: **S.** Augustine, letter 5 by Wyclif's numbering; Poole gives no reference (LEDGER L42d-2, untraced: Wyclif's letter 5 is *Ep.* 138, to Marcellinus, by Poole's identification at 265.11, and it has no such saying; the thought is that of *De doctrina christiana* II. 42. 63, PL 34, 65, *si utile est, ibi invenitur*). Wyclif reads John 1:3–4 with the older punctuation, *quod factum est in ipso vita erat*; the Clementine Vulgate closes v. 3 at *quod factum est* (Douay: "without him was made nothing that was made. In him was life").
 
 [^6]: **S.** Gal. 3:17; the print has *Gall. ii. 17*, Wyclif's chapter with Poole's verse.
 
@@ -77,21 +77,21 @@ Hence this condition is very frequently expressed in Scripture; and because it f
 
 [^8]: **C/S.** *Superaddendum* is construed with the *cum*-clause, against Poole's comma after *perficiens*: the Old Testament is nothing to be added to Christ's law as if completing it. The last clause echoes Matt. 5:37, *quod autem his abundancius est, a malo est* ("that which is over and above these, is of evil").
 
-[^9]: **S/C.** Augustine, *Ep.* 137 (to Volusian) 5 §17 (Poole, 350.29); ch. 17, f. 39 B (Poole, 350.30) (LEDGER L42d-3, editor). *Sentencia*, CONTEXTUAL: "teaching".
+[^9]: **S/C.** Augustine, *Ep.* 137 (to Volusian) 5 §17 (Poole, 350.29); ch. 17, f. 39 B (Poole, 350.30) (PL 33, 524: all laws are summed in the two commandments, *Hic physica … Hic ethica … Hic logica*; LEDGER L42d-3, verified). *Sentencia*, CONTEXTUAL: "teaching".
 
-[^10]: **S.** Augustine, *Ep.* 185 (to Boniface) 2 §7, "et passim" (Poole, 350.31) (LEDGER L42d-4, editor).
+[^10]: **S.** Augustine, *Ep.* 185 (to Boniface) 2 §7, "et passim" (Poole, 350.31) (PL 33, 795; LEDGER L42d-4, verified).
 
 [^11]: **T.** "[In grace]" is our supplement in the English; the Latin stands as printed. *Si enim opus legis sit* (351.4–5, plate n0390) sets nothing against *si extra graciam est*; words such as *in gracia* may have dropped out, after the pattern of 347.26–28 (*si meritorie … tunc est in gracia; si demeritorie, tunc est extra graciam*).
 
 [^12]: **C.** *Inficiunt* is taken from *inficiari*, "deny, impugn", not from *inficere*, "infect" (342.9 ff.); *execute* is *executae*, "executed".
 
-[^13]: **S.** Augustine, *Ep.* 153 (to Macedonius) 6 §17 (Poole, 351.14) (LEDGER L42d-5, editor).
+[^13]: **S.** Augustine, *Ep.* 153 (to Macedonius) 6 §17 (Poole, 351.14) (PL 33, 660; LEDGER L42d-5, verified).
 
 [^14]: **C.** *Pro tentivo servicio* is so printed (plate n0390). *Tentivus*, from *tenere*, is taken of the service by which a tenant holds of his chief lord (*tenere de … ut capitali domino*).
 
-[^15]: **T/S.** *Quo* (352.14) is Poole's; the manuscript has *quia*, "on the avaricious rich man, because no one is poorer". The sermon is not identified by Poole (LEDGER L42d-6, to-verify).
+[^15]: **T/S.** *Quo* (352.14) is Poole's; the manuscript has *quia*, "on the avaricious rich man, because no one is poorer". The sermon is not identified by Poole (LEDGER L42d-6, untraced in the local PL Augustine, the *Sermones ad fratres in eremo* included).
 
-[^16]: **T/S.** Gregory, *Hom. in Evang.* I. 9 §1 (Poole, 352.17) (LEDGER L42d-7, editor). For *ix.* (352.18) the manuscript has *9ē*, which Poole expands as *commune*, "the common [homily]".
+[^16]: **T/S.** Gregory, *Hom. in Evang.* I. 9 §1 (Poole, 352.17) (PL 76, 1106A–B; LEDGER L42d-7, verified). For *ix.* (352.18) the manuscript has *9ē*, which Poole expands as *commune*, "the common [homily]".
 
 ## Transcription notes
 
