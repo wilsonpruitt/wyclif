@@ -47,3 +47,30 @@ Classes: 1 terms · 2 connectives · 3 medieval sense · 4 construal, or a note/
 - 43-d ¶1 "the sophistical gloss" (*glosa sophistica*): "sophistical" is right for the adjective; "sophistical pretence" is *fucus sophisticus* only.
 - 43-h ¶2 *optime interempcio* ("best superessentially …") is as awkward in the English as in the Latin; note 5 already carries the construal.
 - Several ordinary §A–C words are untagged at their first occurrence (43-d *natura*, *assumere*, *opinio*, *caput* in "short of the Head"; 43-f and 43-h *essencialiter*; 43-i *doctrina*); not pressed as rows, tag only if the verifier is already in the file.
+
+## Verified and applied 2026-11-24
+
+Opus verifier, each row read against the Latin and the English in the chunk, CARD.md and GLOSSARY.md (keys checked: `simonia`, `creatura` (from *creatura / creator / creatus*), `conclusio`, `evidencia`, `revera`, `doctrina`, `deitas` (from *deitas / divinitas*), `peregrinari` (from *pars peregrinans; peregrinari*), all resolving to the intended row). No stage-9 CONTEXTUAL key (*communicare*, *invidia*, *penalis*, *utrobique*, *redarguere*) is touched; 43-i's *fucus sophisticus* and *redarguit* ("rebuked", n. 5) already stand as ruled. No note renumbered (both new notes are last in their chunks), so no LEDGER row changes. Lint: 124 chunks, 0 problems.
+
+- **Row 1 (43-d, *simonia*)**: applied.
+- **Row 2 (43-d, *creatura*)**: applied.
+- **Row 3 (43-d, *conclusio*)**: applied.
+- **Row 4 (43-d, *evidencia*)**: applied.
+- **Row 5 (43-d, *indebite*)**: applied ("unduly").
+- **Row 6 (43-d, *blasphemandi sunt*)**: rejected. *Blasphemare* is a verb of speaking; "blasphemously … to be called" renders the one gerundive, and nothing is supplied that needs brackets.
+- **Row 7 (43-d, *predicare … astringere*)**: applied-adjusted. New **C** note 14 at the sentence, but the alternative it gives is *fragilitatem humanam* as the object of *astringere* ("to preach, to bind human frailty to the keeping of God's commandments"), not Sonnet's accusative-and-infinitive, which the Latin hardly yields.
+- **Row 8 (43-e, *creatura*)**: applied.
+- **Row 9 (43-e, *sinistre conceptis*)**: applied-adjusted. "wrongly conceived", which keeps the Latin's openness (drawn up or understood), and n. 10 becomes **S/C.** with one sentence saying so; "drawn up" alone would choose silently.
+- **Row 10 (43-f, *sed tunc*)**: applied-adjusted. "now in that case he is not part of the church": *tunc* kept as the consequence of the damnation just allowed, without supplying "[when damned]".
+- **Row 11 (43-f, *peregrinatur*)**: applied-adjusted. "she [has been a pilgrim]{g:peregrinari} there": the present with *tempore suo et longe post* runs from Peter's time to now, which the English perfect carries; no note needed.
+- **Row 12 (43-f, *ecclesie necessitatem*)**: applied. New **C** note 15 at the sentence, reworded.
+- **Row 13 (43-g, *cognatum*)**: applied ("[of the pope's]"; Frederick was Innocent IV's nephew, n. 5).
+- **Row 14 (43-g, *resistendo*)**: applied ("by resisting [him]", the pope of the same sentence).
+- **Row 15 (43-g, *valeat*)**: applied ("can provide").
+- **Row 16 (43-h, *affinitatis*)**: applied ("affinity").
+- **Row 17 (43-h, *Revera*)**: applied.
+- **Row 18 (43-h, *doctrine*)**: applied (first *doctrina* in the chunk, tagged).
+- **Row 19 (43-h, *Deitatis*)**: applied-adjusted: also n. 5's "the contempt of the Deity" → "the contempt of the Godhead", so note and text agree.
+- **Row 20 (43-h, *preficiant in ministerio*)**: applied-adjusted. "set the merchants of the world over [others] in the ministry of Christ", matching *non preficiendo indignum* "not setting the unworthy over [others]" earlier in the same ¶ and 43-i's *preficiantur* "set over [others]".
+- **Row 21 (43-i, *nimis*)**: applied ("exceedingly": the adverb intensifies the charge; excess is not the point).
+- **Left alone list**: 43-i *doctrine patenciam* tagged ("the openness of the [doctrine]{g:doctrina}"), as row 18; the other untagged first occurrences (43-d *natura*, *assumere*, *opinio*, *caput*; 43-f, 43-h *essencialiter*) not taken up.
