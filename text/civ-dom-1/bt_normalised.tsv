@@ -349,3 +349,33 @@ page	line	printed	kept	note
 223	10	‘		continuation quote mark (spaced form) removed; missed by the first pass (wave 16 translator), 2026-11-24
 223	12	‘		continuation quote mark (spaced form) removed; missed by the first pass (wave 16 translator), 2026-11-24
 221	16	horum	horum	line-end hyphen removed: two words, horum / trium (plate; wave 16 translator), 2026-11-24
+16	21	‘		line-initial quote mark inside an open quotation removed (third pass, page-level), 2026-11-24 wave 19
+16	26	‘		line-initial quote mark inside an open quotation removed (third pass, page-level), 2026-11-24 wave 19
+16	28	‘		line-initial quote mark inside an open quotation removed (third pass, page-level), 2026-11-24 wave 19
+71	22	‘		line-initial quote mark inside an open quotation removed (third pass, page-level), 2026-11-24 wave 19
+73	13	‘		line-initial quote mark inside an open quotation removed (third pass, page-level), 2026-11-24 wave 19
+99	13	‘		line-initial quote mark inside an open quotation removed (third pass, page-level), 2026-11-24 wave 19
+108	4	‘		line-initial quote mark inside an open quotation removed (third pass, page-level), 2026-11-24 wave 19
+143	28	‘		line-initial quote mark inside an open quotation removed (third pass, page-level), 2026-11-24 wave 19
+143	31	‘		line-initial quote mark inside an open quotation removed (third pass, page-level), 2026-11-24 wave 19
+148	7	‘		line-initial quote mark inside an open quotation removed (third pass, page-level), 2026-11-24 wave 19
+148	15	‘		line-initial quote mark inside an open quotation removed (third pass, page-level), 2026-11-24 wave 19
+150	32	‘		line-initial quote mark inside an open quotation removed (third pass, page-level), 2026-11-24 wave 19
+162	10	‘		line-initial quote mark inside an open quotation removed (third pass, page-level), 2026-11-24 wave 19
+162	13	‘		line-initial quote mark inside an open quotation removed (third pass, page-level), 2026-11-24 wave 19
+162	19	‘		line-initial quote mark inside an open quotation removed (third pass, page-level), 2026-11-24 wave 19
+162	29	‘		line-initial quote mark inside an open quotation removed (third pass, page-level), 2026-11-24 wave 19
+197	8	‘		line-initial quote mark inside an open quotation removed (third pass, page-level), 2026-11-24 wave 19
+197	13	‘		line-initial quote mark inside an open quotation removed (third pass, page-level), 2026-11-24 wave 19
+201	10	‘		line-initial quote mark inside an open quotation removed (third pass, page-level), 2026-11-24 wave 19
+202	12	‘		line-initial quote mark inside an open quotation removed (third pass, page-level), 2026-11-24 wave 19
+274	11	‘		line-initial quote mark inside an open quotation removed (third pass, page-level), 2026-11-24 wave 19
+274	14	‘		line-initial quote mark inside an open quotation removed (third pass, page-level), 2026-11-24 wave 19
+317	4	‘		line-initial quote mark inside an open quotation removed (third pass, page-level), 2026-11-24 wave 19
+317	7	‘		line-initial quote mark inside an open quotation removed (third pass, page-level), 2026-11-24 wave 19
+358	16	‘		line-initial quote mark inside an open quotation removed (third pass, page-level), 2026-11-24 wave 19
+358	21	‘		line-initial quote mark inside an open quotation removed (third pass, page-level), 2026-11-24 wave 19
+358	25	‘		line-initial quote mark inside an open quotation removed (third pass, page-level), 2026-11-24 wave 19
+367	18	‘		line-initial quote mark inside an open quotation removed (third pass, page-level), 2026-11-24 wave 19
+422	22	‘		line-initial quote mark inside an open quotation removed (third pass, page-level), 2026-11-24 wave 19
+426	26	‘		line-initial quote mark inside an open quotation removed (third pass, page-level), 2026-11-24 wave 19
