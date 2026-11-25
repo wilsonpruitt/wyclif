@@ -65,7 +65,7 @@ And I understand that the [attachment]{g:adiacencia} of earthly things then [sca
 
 [^8]: **T.** *Abnuere* (268.5), "renounce", is Poole's correction; the manuscript reads *annuere*, "assent to".
 
-[^9]: **S/T/C.** Matt. 18:8–9, Douay, in Wyclif's compressed form (hand, foot and eye together; "pluck out … or cut off"). *Moveri* (268.10), "be moved", is Poole's correction of the manuscript's *mereri*, "merit". The hand, foot and eye are read as operation, affection and intention, cut off "under the name of the object"; *quomodo* introduces the comparison, rendered "how [much more]".
+[^9]: **S/T/C.** Matt. 18:8–9, Douay, in Wyclif's compressed form (hand, foot and eye together; "pluck out … or cut off"). *Moveri* (268.10), "be moved", is Poole's correction of the manuscript's *mereri*, "merit". The hand, foot and eye are read as operation, affection and intention, cut off "under the name of the object"; *quomodo* introduces the comparison, rendered "how [much more]". *Mediate concurrentis communicative* (268.9; cod. contracted *9itie*): what concurs mediately by sharing in the act, the member as instrument of the operation, affection or intention; the share sense of the CONTEXTUAL *communicare* row, not communion; untagged, the adverb having no row.
 
 [^10]: **T/S/G.** *Neque dominantes in clero vel secundo* (268.19) is supplied in the margin by the second hand. 1 Pet. 5:3, Douay; Wyclif reads *clero* for the Vulgate's *cleris*. *Dominandi … dominantes*: lordship exercised after the pomp of the world, pejorative, which the verse calls "lording it".
 

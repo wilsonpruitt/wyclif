@@ -40,3 +40,18 @@ Counts 38-b: class 1: 1 (weak 1); class 2: 0; class 3: 0; class 4: 0; errors 0, 
 ## Totals
 
 Errors 0; weak 5 (class 1: 4, class 2: 1).
+
+## Verified and applied 2026-11-24
+
+Verifier: Opus. Every row read against the Latin and English in the chunk; CARD.md and GLOSSARY.md (per term) checked; tag keys confirmed against site/build.py resolution (`penalis` resolves to the penal row; `utrobique`, `per-se` single rows). Lint: 124 chunks, 0 problems.
+
+| # | chunk | decision | detail |
+|---|---|---|---|
+| 1 | 36-a 260.27 | applied | "in both places" → "[on both sides]{g:utrobique}" (first occurrence in the chunk, §C term, now tagged): the two sides are the predestinate's merit and the foreknown's demerit; a ruled rendering of the CONTEXTUAL row. |
+| 2 | 36-a 259.9 | applied-adjusted | English "justify" stands (the blasphemy is claiming by bare authority what grace alone does; "bring to justice" would be no blasphemy). Note 5 extended in the verifier's wording: *iustificant* "justify" (make just), not the ruled "bring to justice" (GLOSSARY *iustificare*, of the king's justice on subjects), *exemplificant* perhaps its punitive counterpart. §D row: untagged. |
+| 3 | 37-b 271.8 | rejected | Isidore's *ceterum* is here the restrictive "but" (late Latin *ceterum* = *sed*), narrowing the princes' power in the church to what priests cannot do by teaching; it gives no reason, and "for otherwise" adds a causal connective absent from the Latin. Not a quoted Bible verse; "but" stands. |
+| 4 | 37-b 271.24 | applied-adjusted | "the proper final cause" → "the final cause, [of itself]{g:per-se}," (the ruled CONTEXTUAL rendering, as at "the cause, of itself, of reigning" elsewhere), not the unruled "in itself"; first *per se* in the chunk, tagged. |
+| 5 | 38-b 280.1 | applied | "penal things" → "[penal measures]{g:penalis}" (row *penalis (of a penalty) / penalia (noun)*, ruled for this place; agrees with n. 7); first occurrence in the chunk, tagged. |
+| — | 37-a 268.9 (non-row) | decided: English stands, note added | *mediate concurrentis communicative* "what concurs mediately by way of sharing": the cause that shares in the act (the member as instrument of operation, affection, intention), i.e. the share sense of the stage-9 CONTEXTUAL *communicare* ruling, not church communion. Untagged (the adverb has no row). Note 9 extended with this and the cod. contraction *9itie*. |
+
+Totals: applied 2, applied-adjusted 2, rejected 1; non-row item decided (note added). No error-class rows. No note added or removed, so no renumbering; LEDGER.md not touched.
