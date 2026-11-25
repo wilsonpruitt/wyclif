@@ -27,3 +27,4 @@
 - L40d-2 (Thilo), L41a-7/9 (Peckham MS): editor, unreachable.
 - 334.32 old-style *11.* (Causa 11) read as *ii.* in the Latin; part of the known 1/i ambiguity (*i Cor.*, *i Thim.* likewise).
 - L41c-2 (Joachim of Fiore): untraced.
+- 42-? 1 Cor 9:27 Douay 'castaway' for *reprobus*, while Wyclif argues next from *reprobam* (reprobate): add a G note (renumbering).
