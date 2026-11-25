@@ -23,7 +23,7 @@ status: translated
 the book chapter by chapter, which closes *Explicit registrum suum proprium super primo libro de civili
 dominio*, "Here ends its own registrum on the first book of civil lordship" (460). It came down with the
 work in the single manuscript, Vienna cod. 1341, where it begins on fol. 148 (Poole, 443.25: the
-numbers 145–147 were passed over in error). Who drew it up is not said `[verify]`. Its chapters are the
+numbers 145–147 were passed over in error). The register does not name its compiler. Its chapters are the
 forty-four of the book; the chapter numerals and part numbers in the margin are not translated.
 
 **This translation.** Each summary is rendered in the English the translation gives the chapter it
