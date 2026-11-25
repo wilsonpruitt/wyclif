@@ -60,3 +60,26 @@ No rows. Connectives, the quotation bounds as noted, the *sentencia* C note and 
 14 rows: **1 error** (11) · **13 weak** (1–10, 12–14). By class: 1 terms 3 (3, 13, 14) · 2 connectives 2 (1, 2) · 3 medieval sense 2 (12, 13) · 4 construal 8 (4–11). Row 13 is counted under 1 and 3.
 
 For Opus (not rows): GLOSSARY *invidia (fraterna)* "ill-will, not envy" (wave 21) was set for the fraternal-correction chapter; 15-a ¶6 and 15-b render *invidia / invidere / invidus* "envy / envious" under 1 Cor 13:4 "envieth not", beside *malivolencia* "ill-will" (15-b ¶1). Left alone as consistent within the chapter; rule whether the row reaches it.
+
+## Verified and applied 2026-11-24
+
+Opus, against the Latin in each chunk, CARD.md and GLOSSARY.md (tag keys resolved through `site/build.py`'s key table). Lint: 124 chunks, 0 problems.
+
+1. 15-a 104.5 *Sed et hoc* — **rejected**: *oportet ergo* follows in the same sentence, so the *sed* brings the premiss of that inference: "now" by the card's look-ahead rule.
+2. 15-a 106.25 *Potest autem* — **rejected**: the clause is the premiss of *sic subest oracioni* (so it falls under prayer), the step that brings a new premiss to bear: "now" stands.
+3. 15-a 107.3 *abdicacionem temporalium* — **applied**, tagged: "after the [abdication]{g:abdicacio} of [temporal goods]{g:temporalia}"; n. 16 (now n. 17) quotes "After the abdication of temporal goods".
+4. 15-b 107.20 *cavendo malum in se ipsum* — **applied**, with a C sentence: "in guarding against evil in himself, must not be puffed up with pride"; the alternative (*in se ipsum* with *inflari*) appended to n. 2.
+5. 15-b 107.13 *Nam inde* — **applied**: "For hence it is of the substance of the faith".
+6. 15-b 108.25 *eo ipso quod sic faceret* — **applied-adjusted**: "by the very fact that it would act so" (word order).
+7. 15-b n. 6 *pro iusticia sua* — **rejected**: *sua* in the relative clause *qui … vindicaret* is reflexive to its subject, the Lord; not a doubtful construal.
+8. 15-b 108.31 *deesse peccati* — **applied-adjusted**: "it does not rejoice in the not-being [that is] sin" (keeps the literal *deesse*, which n. 7 discusses with Poole, and removes the misreading "the absence of sin"); the proposed "the defect that sin is" would drop the word n. 7 glosses.
+9. 16-a 110.27 *si assint satis secure* — **applied**, with a C sentence: "if these signs are quite securely present, he can use", by Poole's comma; the other construal appended to n. 1.
+10. 16-a 112.11 *subtracta* — **applied**: "the truth, withdrawn from these words, were to fail"; n. 7 "the truth withdrawn (*subtracta*) from these words".
+11. 16-a 113.5 *qua creatura ipsum induitur* — **applied** (error, class 4): "with which the creature puts him on" (*ipsum* = God, restored).
+12. 16-b 116.30 *excitat ad … sompnum* — **applied**: "incite [him] to spiritual sleep".
+13. 16-b 115.22 *simulacrum* — **rejected**: GLOSSARY "idol" is a standing ruling with no stage-9 split, and n. 5 already says that here it is the phantom of the dream; a CONTEXTUAL split is for the coordinator (flagged, not applied).
+14. 17-a 119.32 *mancipandus / manciparet* — **applied**, tagged: "to be [consigned as a bondman]{g:mancipare} to the [ministry]…", "if the law did not consign every necessary subject as a bondman"; n. 6 "*Mancipare*: to consign as a bondman (GLOSSARY *mancipium / mancipare*), kept apart from *servus* …", code C/T → C/T/G.
+
+For Opus (*invidia*): ruled by stage 9 (chs. 15–16 → envy). 15-a ¶6 keeps "envy / envies / envious"; tagged at its first occurrence, "charity and [envy]{g:invidia} are directly opposed" (key resolves to the CONTEXTUAL *invidia (fraterna)* row), with a new **C/G** note [^15] anchored there; old nn. 15–16 renumbered 16–17 and the transcription note's "(n. 15)" changed to "(n. 16)" (no LEDGER row cites 15-a nn. 15–16). 15-b has no *invidia* (its "ill-will" is *malivolencia*). No *communicare* and no 1 Tim 6:17 in 15-a–17-b.
+
+Totals: 14 rows: applied 8, applied-adjusted 2, rejected 4. Error-class row applied: 11 (16-a 113.5).

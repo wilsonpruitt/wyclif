@@ -71,3 +71,26 @@ Counts: class 1 ×1; weak ×1, error ×0.
 | 14-a | 2 | 0 | 0 | 1 | 0 | 3 |
 | 14-b | 1 | 0 | 0 | 0 | 0 | 1 |
 | total | 6 | 4 | 1 | 3 | 0 | 14 |
+
+## Verified and applied 2026-11-24
+
+Opus, against the Latin in each chunk, CARD.md and GLOSSARY.md (tag keys resolved through `site/build.py`'s key table). Lint: 124 chunks, 0 problems.
+
+1. 12-a 82.29 *repetent* — **applied**, tagged: "will [reclaim]{g:repetere} as their own" (Douay "require" stands in the ¶1 quotation).
+2. 12-a n. 14 *persecucio* — **applied-adjusted**: G sentence appended to n. 14 ("*Persecucio* (83.4) is 'pursuit' here, the pair of *fuga*, not GLOSSARY 'persecution'"), note code S → S/G. English unchanged.
+3. 12-a 84.21 *et odit* — **applied-adjusted**: "and [a man] hates" (the bracket keeps a subject with an antecedent, "[he]" has none; "so" dropped).
+4. 12-b 85.29 *sensus Scripture* — **applied**, tagged: "the [meaning]{g:sensus} of Scripture" (key resolves to *sensus (of words)*).
+5. 12-b 86.8 *cum* — **applied-adjusted**: "although", not "whereas": the card's table gives concessive *cum* "although"; all the just are equally rich (each lord of all), the predestinate none the less richer. N. 8's "since" stands.
+6. 12-b 87.2 *modo patrie sive gaudii* — **applied-adjusted**: English kept (*modo* "now", the genitive on *usum parcum*; the proposed "after the manner of the homeland" clashes with *parcum* and with *proporcionalior*); C sentence giving the alternative appended to n. 12, code T → T/C.
+7. 12-b 87.34 *nichil ex iniustis fiunt* — **rejected**: the bracket is a supplied word doing honest work (*fiunt* without complement is otherwise opaque), and n. 15 already sets Wyclif's words against Augustine's.
+8. 13-a 88.20 *Sed notandum* — **applied**: "But it is to be noted" (a turn to a new point, no syllogism; as 12-a ¶7).
+9. 13-a 91.13 *appropriate* — **applied**: "God never gives, by appropriation, an absolute superadded form" (agrees with n. 16).
+10. 13-b 93.20 *Sed ista consideracio* — **rejected**: *ideo* follows in the same sentence (*ideo ista dimissa … redeundo*), so by the card's look-ahead rule the *sed* bringing that premiss is "now"; the reviewer's "no *ergo* follows" misses the *ideo*.
+11. 14-a 96.17 *iuste ipsa occupat* — **applied**: comma after "goods of God", so "justly" goes with "occupies".
+12. 14-a 98.7 *sensus philosophorum* — **applied**, tagged: "the [meaning]{g:sensus} of the philosophers".
+13. 14-a 99.26 *iustum sensum* — **applied**: "the just meaning" (untagged, second occurrence).
+14. 14-b 101.8 *ad sensum expositum* — **applied**, tagged: "in the [meaning]{g:sensus} set out".
+
+Also, under the stage-9 rulings (not a row): 14-a 100.7 *fucum sophisticum*, "this sophistical [pretence]{g:fucus}" → "this [sophistical pretence]{g:fucus-sophisticus}": the bare key resolved to the CONTEXTUAL *fucus* row (disguise; pretence), the new key to the ruled *fucus sophisticus* row. *Communicare / communicacio* in 13-a–14-b are all of goods: "share / sharing" stands, 14-a n. 8 unchanged. No 1 Tim 6:17 in these chunks.
+
+Totals: 14 rows: applied 8, applied-adjusted 4, rejected 2. No error-class rows.
