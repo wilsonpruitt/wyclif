@@ -165,6 +165,8 @@ set `status: translated`; lint; report.
    "communicate") · *proprietas* ownership · *communia* common [things] · *procuracio* stewardship · *amicicia*
    friendship · *benivolencia* benevolence · *usibile* usable thing · *rapina / furtum / latrocinium* robbery /
    theft / brigandage · *servitor / ministrator* server / one who ministers · full list in GLOSSARY.
+   ⚑ Stage 9: *communicare / communicacio* CONTEXTUAL — of goods → share; of church communion (excommunication,
+   chs. 38–43) → communicate (with) / communion.
    Wave 8: *vindicare / vindicta* avenge / vengeance (not *vendicacio*) · *iniuria / iniuriari* wrong / to wrong
    (not injury) · *condicio (caritatis)* condition · *caritas obiectiva / subiectiva* · *sompnus / sompnium* sleep /
    dream · *accidia* sloth · *intelleccio* understanding (not *intellectus*) · full list in GLOSSARY.
