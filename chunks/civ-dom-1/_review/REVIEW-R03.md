@@ -69,3 +69,36 @@ Counts: class 1-4 = 0; error 0, weak 0.
 - **GLOSSARY conflict for the coordinator:** *fucus sophisticus* is "sophistical pretence" in the Wave 22 row (line 1034) and "disguise" in the Wave 23 row (line 1051). 08-b 59.7 uses "pretence" (consistent with Wave 22); the main *fucus* row is CONTEXTUAL disguise / pretence. One of the two sophistical-fucus rows should be struck.
 - **CARD conflict:** Wave 10 (1 Tim 6:17 *prestat* "lends", not Douay) against Wave 11 (Douay inside scripture even against a ruled term); see 07-a row 1.
 - Nothing flagged in the chunks' Latin beyond what the notes already record.
+
+## Verified and applied 2026-11-24
+
+Opus verifier, § V. Each row read against the Latin and the English in the chunk; CARD (incl. the stage-9 rulings) and GLOSSARY grepped per term. Lint: 124 chunks, 0 problems. No notes added or removed; no renumbering; LEDGER.md untouched.
+
+**06-a**
+- 1 — applied-adjusted: Douay wording kept inside the quotation, but Wyclif's *Filius* kept as the subject outside it: For so the Son "is given to us" (n. 5 already gives Douay "a son" and says Wyclif takes it of the Son).
+
+**06-b**
+- 1 — applied, tagged: "if riches were [shared]{g:communicare} [45] with the just alone"; the stage-9 CONTEXTUAL row needs a C note at first occurrence, folded into n. 8 (now **S/T/C.**: of riches, so "shared").
+- 2 — applied-adjusted: "with respect to the world" untagged; the tag goes to the chunk's true first *quoad* (44.11 *quoad Deum*, already "with respect to God", now [with respect to]{g:quoad}).
+- 3 — applied, tagged: "to [reclaim]{g:repetere} the sword".
+- 4 — applied: "under the [disguise]{g:fucus} of giving alms"; n. 6 now marks *fucus* CONTEXTUAL, here disguise.
+
+**07-a**
+- 1 — rejected: stage-9 ruling, 1 Tim 6:17 "lends" only where Wyclif argues from *prestat* (ch. 20); here the verse is quoted for the just man's lordship over all, so Douay "giveth" and n. 12 stand. The CARD conflict the reviewer flags is resolved by that ruling.
+- 2 — applied, tagged: "his assiduous [server]{g:servitor}".
+- 3 — applied: "true [lord]{g:dominus} of the given kingdom" (first *dominus* in the chunk).
+- 4 — applied-adjusted: the goods-as-subject reading is the likelier one (same subject as *serviunt*), so the English now reads it ("but, lording it over him, do him harm") and n. 14 gives the miser's-lordship reading as the alternative and marks "lord it" as pejorative.
+
+**07-b**
+- 1 — applied, tagged: "every [clause]{g:particula} of Christ's saying".
+- 2 — applied: "to [lordship]{g:dominium}:" (first in the chunk).
+
+**08-a**
+- 1 (error) — applied: "magnificent resources". Plate n0096 read (crop, l. 19): *opibus* clearly printed; the readings strip p057 has no variant at l. 19. A clause added to n. 21: *opibus* "resources" (*ops*), not *operibus*.
+- 2 — applied, tagged: "zealous for our own [vengeance]{g:vindicare}" (n. 13 already speaks of vengeance).
+- 3 — applied-adjusted: the reviewer's wording is clumsy; *quia* restored as "for": "…or praiseworthy reputation, is, for it is only that which is accepted with God and everywhere;".
+- 4 — applied-adjusted: "an instructive example of the disciples called back from vain glory"; n. 21 notes that *revocatum* agrees with *exemplum*.
+
+**08-b** — no rows. The *fucus sophisticus* conflict is settled by the stage-9 ruling (sophistical pretence); 08-b already has "pretence".
+
+Totals R03: 15 rows — applied 9, applied-adjusted 5, rejected 1.

@@ -108,3 +108,52 @@ Counts, 11-b: class 1 ×3 (weak 3); class 4 ×3 (error 1, weak 2). Error 1, weak
 | **all** | 26 | 0 | 1 | 6 | 1 | 32 |
 
 Error row: 11-b row 1 (*ne … moveam*, "lest it move" → "lest I disturb").
+
+## Verified and applied 2026-11-24
+
+Opus verifier, § V. Each row read against the Latin and the English in the chunk; CARD (incl. the stage-9 rulings) and GLOSSARY grepped per term. Lint: 124 chunks, 0 problems. All new C content folded into notes already anchored in the same sentence; no notes added or removed; no renumbering; LEDGER.md untouched.
+
+**09-a**
+- 1 — applied: "the [penal rebellion]{g:rebellio-penalis}"; n. 16 reworded to "penal rebellion … left as the penalty of sin (Rom. 7)" (the row's C note at first use).
+- 2 — applied-adjusted: n. 18's attachment kept (*pro maxima parte* goes with *veritate asserti*), the English made to construe: "Hence, what they assert being true for the most part, the worldly philosophers say that"; n. 18 now says "for the most part" and names the ablative absolute.
+- 3 — applied: "from a [servant]{g:servus} [pleasing]".
+- 4 — applied: "for the [ministry]{g:ministerium} of his God".
+- 5, 6 — applied: *peiorare* tag moved to the first occurrence (61.17).
+- 7, 8 — applied: *dominari* tag moved to the first occurrence (62.17, inside the quoted objection).
+
+**09-b**
+- 1 — applied: "as he [shares]{g:communicare} himself with his donee" (stage-9: God's self-gift and lordship → share); C note added at the head of n. 2 (same sentence).
+- 2 — applied: n. 8 now **S/C.**, opening with the *sentencia* C content.
+- 3 — applied: "his [servants]{g:servus}".
+
+**10-a**
+- 1 — applied: "glory and [ministry]{g:ministerium}".
+- 2 — applied: "where no opposition had stood by".
+- 3 — applied-adjusted: "for what good comes about is not from the occasion" (relative, closer to *quod bonum evenit* than "the good that").
+- 4 — applied: "meaning by 'race'" (the *intelligere* tag already stands at 68.20).
+
+**10-b**
+- 1 — applied: *carismata* C content added to n. 2.
+- 2 — applied: *sentencia* C content added to n. 5.
+- 3 — applied: "[attrition]{g:attricio}".
+- 4 — applied: "[bestowed]{g:donare}".
+
+**11-a**
+- 1 — applied: n. 2 opens with the *sentencia* C content.
+- 2 — applied: "[servants]{g:servus}".
+- 3 — applied: "[governance]{g:regimentum}".
+- 4 — applied: "[kinglets]{g:regulus}".
+- 5 — applied: "[bailiffs]{g:ballivus}", "[ministers]{g:minister}".
+- 6 — applied: "[staff]{g:baculus} … [rod]{g:virga}".
+- 7 — applied: "took the [evidence]{g:evidencia} for calling themselves".
+- 8 — applied (note fixed, English kept): the "but" is the coordinator's deliberate wave-6 change, a rhetorical retort. N. 19 now reads: *Sed quid insanius?* a rhetorical retort, adversative, so "but"; not the minor premiss of a syllogism, the next sentence's *Ideo* drawing its conclusion from the *cum*-clause.
+
+**11-b**
+- 1 (error) — applied: "lest I disturb either you or anyone else" (*moveam*, first person, Augustine the subject).
+- 2 — applied: "lords in their own right" (*ex se*, kept apart from *dominus sui ipsius*, 78.6).
+- 3 — applied: "[servants]{g:servus}".
+- 4 — applied: "[ministering]{g:ministrare}".
+- 5 — applied: "[in truth]{g:revera}".
+- 6 — rejected: the title is ours and names Augustine's real addressee (Ep. 23, to Maximinus); the English beside it follows Wyclif's *Maximianus*, and n. 9 reconciles the two at the first occurrence. A parenthesis in a short lower-case title adds clutter, not clarity.
+
+Totals R04: 33 rows — applied 30, applied-adjusted 2 (09-a 2, 10-a 3), rejected 1 (11-b 6).
