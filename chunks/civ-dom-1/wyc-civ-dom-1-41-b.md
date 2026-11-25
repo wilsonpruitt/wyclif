@@ -65,11 +65,11 @@ And it is clear that the root of the church's failing lies in priests grown torp
 
 [^5]: **G.** *Simpliciter viventes*: "living plainly", folk of small means without land to tithe; not the logical *simpliciter* ("without qualification") of the volume's row, and left untagged.
 
-[^6]: **S.** Poole (322.29) compares Lyndwood, *Provinciale* i. 3, p. 21, note d (Oxford 1679), on personal tithes (LEDGER L41b-1, editor).
+[^6]: **S.** Poole (322.29) compares Lyndwood, *Provinciale* i. 3, p. 21, note d (Oxford 1679), on personal tithes (LEDGER L41b-1, verified).
 
-[^7]: **T/S.** *Vel* (323.4, *istorum vel illis*) is added in the margin by the second hand. For the unlawful crafts Poole (323.6) compares *De officio pastorali* xv (ed. Lechler, p. 26) (LEDGER L41b-2, editor).
+[^7]: **T/S.** *Vel* (323.4, *istorum vel illis*) is added in the margin by the second hand. For the unlawful crafts Poole (323.6) compares *De officio pastorali* xv (ed. Lechler, p. 26) (LEDGER L41b-2, verified).
 
-[^8]: **S/C.** Gregory gives a like account of Lent as the tithe of the year, *Hom. in Evang.* i. 16 § 5 (Poole, 323.9; LEDGER L41b-3, editor). *Carnis quam corporis* is so printed (plate n0362): the pair is odd, flesh and body being one; *temporis*, "of time", may be meant (our suggestion). The English follows the print.
+[^8]: **S/C.** Gregory gives a like account of Lent as the tithe of the year, *Hom. in Evang.* i. 16 § 5 (Poole, 323.9; PL 76, 1137B–C; LEDGER L41b-3, verified). *Carnis quam corporis* is so printed (plate n0362): the pair is odd, flesh and body being one; *temporis*, "of time", may be meant (our suggestion). The English follows the print.
 
 [^9]: **S/G.** Matt. 10:9–10: Wyclif's *ne quid appeterent possidendum* paraphrases the Vulgate's *Nolite possidere*; the list then follows the Vulgate. *Virga*, the volume's "rod", is Douay's "staff" here. The eight, as Poole notes (324.16), count the two coats as two.
 
@@ -77,7 +77,7 @@ And it is clear that the root of the church's failing lies in priests grown torp
 
 [^11]: **C/S.** *Sentencia*, CONTEXTUAL (teaching / sentence): the teaching just drawn from the gospel. "Worse than an infidel" is 1 Tim. 5:8, Douay.
 
-[^12]: **T/S.** *Culmis* (325.3) is so corrected in the margin by the second hand. Poole gives no source for the saying (LEDGER L41b-4, to-verify).
+[^12]: **T/S.** *Culmis* (325.3) is so corrected in the margin by the second hand. Poole gives no source. It paraphrases the pseudo-Chrysostom *Opus imperfectum* on the cleansing of the temple, as cited by Aquinas, *Catena in Mt.* 21 l. 2: *sicut enim cum videris arborem pallentibus foliis, intelligis quia vitium habet in radice; sic cum videris populum indisciplinatum, sine dubio cognosce quia sacerdotium eius non est sanum* (LEDGER L41b-4, verified).
 
 [^13]: **T.** *Vel quod … ad statum ecclesie* (325.10–11) is added in the margin by the second hand.
 

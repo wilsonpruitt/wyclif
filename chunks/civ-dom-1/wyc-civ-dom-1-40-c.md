@@ -83,7 +83,7 @@ Again, every such superior, for the time in which he is so hardened in sin, unju
 
 [^11]: **G.** *Prepositus*, the superior: the noun, here the cleric set over the parish, the rector of ¶4 (Paul); kept apart from the participle "the one preferred".
 
-[^12]: **S.** Hostiensis (Henry of Segusio), commentary on the Decretals, Book III, tit. 30 (*De decimis*), c. 26, n. 17 (Poole, 310.18, Venice 1581, fol. 103); Wyclif calls it the *Summa*, and Poole finds the opening *Et quare* in neither the decretal nor the commentary (LEDGER L40c-9, editor). The allegation "above" is X 3.2.7, *Tua* X 3.2.8 and "the last chapter" X 3.2.10, on the word *notorius* (Poole, 310.22; LEDGER L40c-10, verified; the modern form is ours). *Sed tunc* returns to Hostiensis's argument, fol. 103 b (Poole, 310.23).
+[^12]: **S.** Hostiensis (Henry of Segusio), *Summa aurea* III, *De decimis* (Turin 1579), as Wyclif says; Poole (310.18) gives the *Commentaria* on X 3.30.26, n. 17 (Venice 1581, fol. 103), which is not the place Wyclif names. *Et quare* is probably the *Summa*'s section on why tithes are paid (LEDGER L40c-9, verified). The allegation "above" is X 3.2.7, *Tua* X 3.2.8 and "the last chapter" X 3.2.10, on the word *notorius* (Poole, 310.22; LEDGER L40c-10, verified; the modern form is ours). *Sed tunc* returns to Hostiensis's argument, fol. 103 b (Poole, 310.23).
 
 [^13]: **C.** *Caret iusticia ad recipiendum*: justice here is the just title to receive, the book's sense of justice as the ground of having (cf. 1.21).
 

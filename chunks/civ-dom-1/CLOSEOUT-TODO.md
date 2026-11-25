@@ -23,4 +23,5 @@
 - 39-c n1: Hagar persecuted by Sara is Gen 16:6 (Augustine); Wyclif's Gen. xxi / Poole's Gal 4:29 = the expulsion — add a clause?
 - 39-b 291.7: Poole's foot ff. 47 C–48 A for 'said above in ch. 20' (appeals) — carry it?
 - L40b-11 (Innocent IV, *pro solo crimine*), L40b-12 (Gregory, no crown without perseverance; nearest *Moralia* I.37): untraced.
-- Canonist glosses left editor (Johannes Teutonicus, Guido de Baysio, Hostiensis: L40b-6, L40b-9, L40c-2/4/9): no readable text found online.
+- Canonist glosses left editor (Johannes Teutonicus, Guido de Baysio, Hostiensis: L40b-6, L40b-9, L40c-2/4): no readable text found online.
+- L40d-2 (Thilo), L41a-7/9 (Peckham MS): editor, unreachable.

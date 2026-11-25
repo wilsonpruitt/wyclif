@@ -67,23 +67,23 @@ Hence the venerable doctor Peckham, archbishop of Canterbury, in his book *On Go
 
 ## Notes
 
-[^1]: **S/C.** Poole (317.2): the first objection, which opens chapter 40 (p. 299), concerns the nature of excommunication; this second one concerns its application (LEDGER L41a-1, editor). *Divinum dominium*: God's lordship as the tithe acknowledges it (*Dei dominium devocius confitentes*, p. 320).
+[^1]: **S/C.** Poole (317.2): the first objection, which opens chapter 40 (p. 299), concerns the nature of excommunication; this second one concerns its application (LEDGER L41a-1, verified). *Divinum dominium*: God's lordship as the tithe acknowledges it (*Dei dominium devocius confitentes*, p. 320).
 
 [^2]: **S/T.** Matt. 23:23, in indirect speech: the Vulgate reads *decimatis mentham, et anethum, et cyminum … et illa non omittere* (Douay "you tithe mint and anise and cummin … and not to leave those undone").
 
 [^3]: **T/G.** *Numerus* (318.5) is the second hand's correction; the first hand's text read *iturg.* (Poole). *Denarius* is here the number, "the ten" (the coin, "penny", on p. 314, 40-d); *universitas*, bare, "the whole universe".
 
-[^4]: **S.** Grosseteste, *De luce* (Poole, 318.8, from Bodl. MS Digby 220, f. 107c, which he prints): *Unitas namque forme et binarius materie, ternarius composicionis et quaternarius compositi, cum adinvicem agregantur, denarium constituunt* (LEDGER L41a-2, editor).
+[^4]: **S.** Grosseteste, *De luce* (Poole, 318.8, from Bodl. MS Digby 220, f. 107c, which he prints): *Unitas namque forme et binarius materie, ternarius composicionis et quaternarius compositi, cum adinvicem agregantur, denarium constituunt* (printed by L. Baur, *Die philosophischen Werke des Robert Grosseteste*, 1912, pp. 57 f.; LEDGER L41a-2, verified).
 
 [^5]: **C.** *Universitatem*, as printed, makes form represent the whole universe. Grosseteste's count (n. 4) and Wyclif's own sum that follows (one, two, three, four make ten) want *unitatem*, "unity, which is the first exemplar form of all things"; the page foot has nothing here, and the English follows the print.
 
 [^6]: **T/C.** *Extracti* (318.20) is so corrected in the margin by the second hand. The starless heaven (*celum non stellatum*) is the ninth, outermost sphere, above the eighth sphere of the fixed stars; with the seven planets and the sublunary sphere they make ten.
 
-[^7]: **S/C.** Poole (319.4) compares *De officio pastorali* i. 14 (ed. Lechler, p. 24), where the arithmeticians' three kinds are defined: the digit number, any below ten; the article number, any divisible into ten equal parts; the composite, made of digit and article (LEDGER L41a-3, editor).
+[^7]: **S/C.** Poole (319.4) compares *De officio pastorali* i. 14 (ed. Lechler, p. 24), where the arithmeticians' three kinds are defined: the digit number, any below ten; the article number, any divisible into ten equal parts; the composite, made of digit and article (LEDGER L41a-3, verified).
 
-[^8]: **S.** Aristotle, *De caelo* I.1 (268a13–15; the Bekker form is ours); Poole (319.14) gives *de Cael.* i. 1, where Wyclif says chapter 4 (LEDGER L41a-4, editor).
+[^8]: **S.** Aristotle, *De caelo* I.1 (268a13–15; the Bekker form is ours); Poole (319.14) gives *de Cael.* i. 1, where Wyclif says chapter 4 (LEDGER L41a-4, verified).
 
-[^9]: **S.** Wisd. 11:21. Augustine, *De Genesi ad litteram* iv. 3–4, on measure, number and weight (Poole, 319.23, §§ 8, 9, Benedictine vol. iii. 1. 163 E–G; LEDGER L41a-5, editor). For Christ as wisdom and number, *ut sepe sentenciat*, no place is named (LEDGER L41a-6, to-verify).
+[^9]: **S.** Wisd. 11:21. Augustine, *De Genesi ad litteram* iv. 3–4, on measure, number and weight (Poole, 319.23, §§ 8, 9, Benedictine vol. iii. 1. 163 E–G; PL 34, 299 f.; LEDGER L41a-5, verified). For Christ as wisdom and number, *ut sepe sentenciat*, Wyclif names no place: Augustine makes wisdom and number one thing in *De libero arbitrio* ii. 11. 30 (PL 32, 1257 f.), and Wisdom is Christ by 1 Cor. 1:24 (LEDGER L41a-6, verified for the pairing).
 
 [^10]: **C/S.** Only two kinds are named: the Levites' tithe of the tithe to the priests, and the third-year tithe; the first, the people's tithe to the Levites, is implied in *sicut ipsi receperunt decimas a populo*. Poole prints *Deut. xiv. 18, 19* (plate n0359); the third-year tithe is Deut. 14:28–29, given in the English.
 
@@ -93,7 +93,7 @@ Hence the venerable doctor Peckham, archbishop of Canterbury, in his book *On Go
 
 [^13]: **S.** John Peckham, *Tractatus de perfectione evangelica*, ch. 6 (Poole, 321.5, from Oxford, Corpus Christi College MS 182, f. 14c); Poole could not verify the second quotation, after *Et sequitur* (LEDGER L41a-7, editor).
 
-[^14]: **T/S.** *Sicut* (321.8) is Poole's; the manuscript reads *sunt*, which gives a triad, "are the vows of the faithful, are the prices of sins, are the alms of the rich", like the familiar *vota fidelium, pretia peccatorum, patrimonia pauperum* of Julianus Pomerius, *De vita contemplativa* ii. 9 (LEDGER L41a-8, to-verify).
+[^14]: **T/S.** *Sicut* (321.8) is Poole's; the manuscript reads *sunt*, which gives a triad, "are the vows of the faithful, are the prices of sins, are the alms of the rich", like the familiar *vota fidelium, pretia peccatorum, patrimonia pauperum* of Julianus Pomerius, *De vita contemplativa* ii. 9 (PL 59, 454A), which Gratian has as C. 16 q. 1 c. 59 (Friedberg i. 780; LEDGER L41a-8, verified).
 
 [^15]: **S.** After *possessoribus* Peckham's text goes on *nec donacio excedat intencionem donatoris*, which Wyclif, Poole judges, left out to avoid conflict with his own teaching at f. 84 D (Poole, 321.11; LEDGER L41a-9, editor). *Ius* (321.10) and the *non* of *non habent* (321.11) are Poole's additions.
 

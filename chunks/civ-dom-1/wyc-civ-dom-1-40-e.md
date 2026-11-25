@@ -39,7 +39,7 @@ The third pretence is "that a superior, such as a bishop, metropolitan, or pope,
 
 [^4]: **T/S.** *Sua* (316.19) is added in the margin by the second hand; the first hand read *ex potencia peccat*, "sins from power". *Non est potestas nisi a Deo* is Rom. 13:1 (Douay "there is no power but from God"), unmarked in the print.
 
-[^5]: **T/S.** *Xlii.* is Poole's (316.32); the manuscript appears to read *12°*. Chapter 42 opens at p. 335 (LEDGER L40e-1, editor).
+[^5]: **T/S.** *Xlii.* is Poole's (316.32); the manuscript appears to read *12°*. Chapter 42 opens at p. 335 (LEDGER L40e-1, verified).
 
 ## Transcription notes
 

@@ -49,27 +49,27 @@ But in all these there is a threefold sophistical [pretence]{g:fucus}: first, th
 
 ## Notes
 
-[^1]: **S.** *Secunda veritate*: the second truth of the incipit, that the just man has lordship of all God's goods (1.17), argued from ch. 7 (Poole, 312.8, refers to f. 15 D, &c.; LEDGER L40d-1, editor). The false rectors are the superiors of 40-c ¶7, hardened in sin.
+[^1]: **S.** *Secunda veritate*: the second truth of the incipit, that the just man has lordship of all God's goods (1.17), argued from ch. 7 (Poole, 312.8, refers to f. 15 D, &c.; LEDGER L40d-1, verified). The false rectors are the superiors of 40-c ¶7, hardened in sin.
 
-[^2]: **S.** Thomas: the story is in the Greek *Acts of Thomas*, xvii–xx (Poole, 312.18, ed. Thilo, Leipzig 1823, pp. 30–33; LEDGER L40d-2, editor). Lawrence: Poole (312.22) refers to Ado's *Martyrology* at 10 August (iv Id. Aug.), PL 123. 323 B–C (LEDGER L40d-3, editor).
+[^2]: **S.** Thomas: the story is in the Greek *Acts of Thomas*, xvii–xx (Poole, 312.18, ed. Thilo, Leipzig 1823, pp. 30–33; LEDGER L40d-2, editor). Lawrence: Poole (312.22) refers to Ado's *Martyrology* at 10 August (iv Id. Aug.), PL 123. 323 B–C (there the respite is asked of the prefect Valerian, who reports it to Decius; LEDGER L40d-3, verified).
 
-[^3]: **T/S.** *Xxviii.* is Poole's (312.24); the manuscript reads *18*. Poole refers to ff. 65 C–66 B, ch. 28 (28-a), where subjects are told to serve the froward too, *discolis* (1 Pet. 2:18, Douay "froward") (LEDGER L40d-4, editor). The Latin calls the teaching Christ's (*informacionem Christi*).
+[^3]: **T/S.** *Xxviii.* is Poole's (312.24); the manuscript reads *18*. Poole refers to ff. 65 C–66 B, ch. 28 (28-a), where subjects are told to serve the froward too, *discolis* (1 Pet. 2:18, Douay "froward") (LEDGER L40d-4, verified). The Latin calls the teaching Christ's (*informacionem Christi*).
 
-[^4]: **S/T.** *Sicut ibi dictum est*: Poole (312.28) refers to p. 201, ll. 31–33 (28-a: *si esset verisimile homini per subtracciones temporalis iuvaminis destruere potentatus tyrannidem … debet ea intencione subtrahere*; LEDGER L40d-5, editor). *Deberet* (313.2) is Poole's; the manuscript reads *debet*, "he ought", with the same sense.
+[^4]: **S/T.** *Sicut ibi dictum est*: Poole (312.28) refers to p. 201, ll. 31–33 (28-a: *si esset verisimile homini per subtracciones temporalis iuvaminis destruere potentatus tyrannidem … debet ea intencione subtrahere*; LEDGER L40d-5, verified). *Deberet* (313.2) is Poole's; the manuscript reads *debet*, "he ought", with the same sense.
 
-[^5]: **C/S.** *Sentencia*, CONTEXTUAL (teaching / sentence): the teaching of Hostiensis, whose *Summa* on tithes was cited in 40-c (310.18); Poole gives no note here, and the quoted words are to be checked there (LEDGER L40d-6, to-verify). *Ipsa … dispergerent*: the plural verb takes the bishop and the pope together.
+[^5]: **C/S.** *Sentencia*, CONTEXTUAL (teaching / sentence): the teaching of Hostiensis quoted in 40-c (310.18) from his *Summa* (III, *De decimis*): a tithe withheld from an unworthy cleric is to be given to the next superior, who turns it to the church's use. The words in quotation marks are Wyclif's restatement of it, not Hostiensis's own; Poole gives no note here (LEDGER L40d-6, verified). *Ipsa … dispergerent*: the plural verb takes the bishop and the pope together.
 
 [^6]: **C.** The datives (*particulari ecclesie … appropriata, aut beneficio … collato*) name what the tithes are withdrawn from: a church appropriated to a religious house or another body, or a benefice held by a cardinal or other foreigner. *Curato vel non curato*: with or without cure of souls.
 
-[^7]: **S.** *Constitucionibus Wallussibus*: Poole (314.11) calls the form "manifestly corrupt" and could not find the constitutions; he prints a close parallel from the Exeter synod of 1287, cap. 40 (Wilkins, *Concilia* ii. 150 f.), and compares Oxford 1222, cap. 22, the legate Otto 1237, cap. 20, and Cantilupe of Worcester 1240 (LEDGER L40d-7, editor).
+[^7]: **S.** *Constitucionibus Wallussibus*: Poole (314.11) calls the form "manifestly corrupt" and could not find the constitutions; he prints a close parallel from the Exeter synod of 1287, cap. 40 (Wilkins, *Concilia* ii. 150 f.), and compares Oxford 1222, cap. 22, the legate Otto 1237, cap. 20, and Cantilupe of Worcester 1240 (LEDGER L40d-7, the Exeter parallel verified; the constitutions themselves untraced).
 
 [^8]: **T.** Poole's obelus (314.14): *et sustentacio visitantis* does not construe as it stands. From the Exeter text (n. 7) Poole restores the sense nearly as *Et procuracio aliud non sit nisi sustentacio visitantis*, "and let procuration be nothing else than the sustenance of the one visiting"; the English translates the print. The labourer's hire is Luke 10:7, Douay.
 
-[^9]: **G/S.** *Procuracio* is here the archdeacon's procuration, the charge a visited church pays for his keep (Exeter: *procuratio aliud non sit nisi sustentatio visitantis*), not the clergy's stewardship of the volume's row; left untagged. The number of mounts (*evectiones*) was fixed by the Third Lateran Council, 1179, c. 4, at five or seven for an archdeacon (Poole, 314.11, Mansi xxii. 219 E; LEDGER L40d-8, editor).
+[^9]: **G/S.** *Procuracio* is here the archdeacon's procuration, the charge a visited church pays for his keep (Exeter: *procuratio aliud non sit nisi sustentatio visitantis*), not the clergy's stewardship of the volume's row; left untagged. The number of mounts (*evectiones*) was fixed by the Third Lateran Council, 1179, c. 4, at five or seven for an archdeacon (Poole, 314.11, Mansi xxii. 219 E–220 A; in the Decretals as X 3.39.6, Friedberg ii. 623 f.; LEDGER L40d-8, verified).
 
 [^10]: **C.** *Fucus*, CONTEXTUAL (disguise / pretence): here the pretence of a specious argument; the three objections to withholding tithes are taken in turn, the second and third in 40-e.
 
-[^11]: **S.** *Tractatu —*: the number is blank in the print. Poole (315.17) takes the reference to be to the second book of *De civili dominio*, ff. 165 D–204 C (LEDGER L40d-9, editor).
+[^11]: **S.** *Tractatu —*: the number is blank in the print. Poole (315.17) takes the reference to be to the second book of *De civili dominio*, ff. 165 D–204 C (LEDGER L40d-9, verified).
 
 ## Transcription notes
 
