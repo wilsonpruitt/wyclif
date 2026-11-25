@@ -52,3 +52,16 @@ Counts 43-c: class 1: 1; errors 0, weak 1.
 ## Totals
 
 class 1: 3; class 2: 0; class 3: 1; class 4: 2. Errors 0, weak 6. No Latin doubts, no note contradicting the Latin or the English beside it, no connective error found.
+
+## Verified and applied 2026-11-24
+
+Opus, § V, each row read against the Latin and the English in the chunk, CARD.md and GLOSSARY.md (rows 284, 319, 352, 458, 504, 975). Lint after: 124 chunks, 0 problems.
+
+- **Row 1 (42-d 352.13–15): applied-adjusted.** Right problem (*Augustinus* has no verb, the English left it governing nothing). Fix: "[says] that God granted him" for "since God granted him", *quoniam* taken as "that" introducing the report, rather than "Hence [we have] Augustine". No new note: the C content (verb supplied, *quoniam* as "that", the causal alternative) is added to n. 15, which is anchored in the same sentence (now **T/S/C.**).
+- **Row 2 (42-e 354.20–22): applied, with a new note.** "Which fact is assumed" for "is taken up" ("take up" is GLOSSARY's *suscipere*). The construal is doubtful, so a new **C** note [^9] at "assumed": logician's sense (cf. *assumptum*), not *assumere* of a nature; "taken up" (answered by Isa. 3:10–11) as the alternative. Notes 9–14 renumbered 10–15, the "n. N" references in the transcription notes updated, and LEDGER L42e-4…8 moved to n. 10, 11, 12, 14, 15.
+- **Row 3 (42-e 356.2–3): applied.** "maidservants" for "handmaids". The words are Jerome's paraphrase of Deut. 27 (the Vulgate has no *ancillarum liberi*), not a quoted verse, so the Douay rule does not reach them and the ruled word stands. Untagged: *ancilla* is a §D row.
+- **Row 4 (43-a 359.23–24): applied.** "[unshareable]{g:incommunicabilis}" (GLOSSARY row 319; the key resolves to that row before *incommunicabilis existencia*); n. 7's "not shareable" made "unshareable".
+- **Row 5 (43-b 364.27): applied-adjusted.** Concessive *cum*, but the proposed "although there are all the men to be saved" does not read. Fix: "and not many, although [the many] are all the men to be saved." with a new **C** note [^10] giving the causal alternative (the former English). Notes 10–19 renumbered 11–20, the "n. N" references updated (n. 12, 13 → 13, 14; 15, 17, 19 → 16, 18, 20), LEDGER L43b-4…6 moved to n. 16, 18, 20.
+- **Row 6 (43-c 371.4–5): applied-adjusted.** "refusal of [communion]{g:communicacio}" (stage-9 CONTEXTUAL ruling; Gal. 2:12, table-fellowship). The C note goes into n. 14, anchored in the same sentence (now **S/T/C.**), not a new note. Also: the chunk's first occurrence of the CONTEXTUAL row (368.5 *communicantibus*, "sharing", of parts) had no C note; one sentence added to n. 3, which closes that sentence.
+
+Totals: applied 3, applied-adjusted 3, rejected 0. No error-class rows (all six were weak).
