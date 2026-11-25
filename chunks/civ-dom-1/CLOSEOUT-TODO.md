@@ -1,5 +1,12 @@
 # De civ. dom. I: items deferred to close-out (stage 9), from the per-wave checks
 
+## Decided by the coordinator, 2026-11-24 (stage 9)
+- The explicits (442.10–14; 460.13–14) are now the last paragraph of 44-l and of reg-d, Latin + English.
+- 1/i: Poole's old-style figure *1* is often transcribed as the letter *i* (*i Cor.*, *i Reg.*, *Psalmo lvi. i*). The Latin
+  keeps the transcribed form (B+ rule); the English always gives the right number. Only a misread that changes the number
+  (452.25 *ii* for *11*) was repaired.
+
+
 - prol n0: four `[verify]` claims (condemnation documents, Wyclif's replies, Council, English extracts: Penn 2019).
 - prol n0: "at Oxford" in the dating sentence is unsourced (general knowledge; keep or drop).
 - L01b-3: Wyclif's "ii." after *quinto Metaphysice* unexplained (medieval chapter division?).
@@ -25,7 +32,6 @@
 - L40b-11 (Innocent IV, *pro solo crimine*), L40b-12 (Gregory, no crown without perseverance; nearest *Moralia* I.37): untraced.
 - Canonist glosses left editor (Johannes Teutonicus, Guido de Baysio, Hostiensis: L40b-6, L40b-9, L40c-2/4): no readable text found online.
 - L40d-2 (Thilo), L41a-7/9 (Peckham MS): editor, unreachable.
-- 334.32 old-style *11.* (Causa 11) read as *ii.* in the Latin; part of the known 1/i ambiguity (*i Cor.*, *i Thim.* likewise).
 - L41c-2 (Joachim of Fiore): untraced.
 - 42-? 1 Cor 9:27 Douay 'castaway' for *reprobus*, while Wyclif argues next from *reprobam* (reprobate): add a G note (renumbering).
 - L42b-5 (Grosseteste on Ps 49) and L42d-6 (Aug. sermo xix de divite avaro): untraced. L42d-2: Aug. 'epist. v' = Ep. 138 has no such saying; nearest De doctr. chr. II.42.63 (and Ep. 137 §17–18?).
@@ -33,11 +39,8 @@
 - 43-e 377.21–23 *ementacionis*, *exposterum* and 43-f 381.23–24 (pope as subject): corruptions? Poole gives no obelus.
 - L43i-5 (Gregory 'book 2, chs. 29, 33'): untraced in the Maurist numbering. L43i-8: Wyclif's 'ch. 12' is ch. 28 (f. 67 B–C) — C note?
 - 44-? 415.13 Exodus: Poole's foot 'xxxviii.: cod. 24' vs text *xxviii.* — check the plate.
-- 414.2 *Psalmo lvi. i*, 415.5 *i Reg.*: the known 1/i ambiguity.
 - L44e-14 ('in primo huius, capitulo xxiii'): untraced. L44e-4: Aug. 'ep. cxli' proposed as Ep. 148.4.15 (D. 9 c. 10) — ours.
 - L44i-4 Hostiensis on *lex Cayn*: no locus known.
 - 44-g n8/n14 (optional): Augustine on Ps 33 (s. 2.11) reads *magni consilii Angelus* into Ps 33:8 — may explain Wyclif's Ps 33 for the angels.
-- reg-c 452.25 print *xiii. 11* (transcription *ii*) and 452.28 *i Reg.* (print arabic 1?): fix after wave 30 lands (no relatin under a writer).
-- reg-d: the registrum's explicit (460.13–14) falls outside every chunk — decide whether reg-d carries it.
 - reg-d ch. 40: the chapter's 'eightfold excommunication' not located.
 - L44l-3 (Origen, Hom. in Iesu Nave 20): verified from the English *Philocalia* 12 (Greek), not Rufinus's Latin — read Rufinus (PG 12) to confirm.

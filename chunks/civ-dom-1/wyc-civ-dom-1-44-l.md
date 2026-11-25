@@ -53,6 +53,12 @@ Thirdly, it is clear that the topic from the authority of Scripture is the stron
 
 No one, however, ought to presume to [authorize]{g:auctorisacio} this logic or eloquence (as Augustine teaches, *On Christian Doctrine* 4, chapter 6, and more expressly chapter 8); but we ought to cultivate it widely and defend it even to death; indeed, in its name, to honour the human [characters]{g:caracter}, because, Ecclus. 24:31, the same Scripture promises, "They that explain me shall have life everlasting": which may the book of life confer on us. Amen.[^13]
 
+## ¶7 · 442.10–442.14
+
+> [p. 442] FINIS TERCII LIBRI. EXPLICIT LIBER PRIMUS DE CIVILI DOMINIO TERCIUS IN ORDINE SUE SUMME IN THEOLOGIA.
+
+THE END OF THE THIRD BOOK. HERE ENDS THE FIRST BOOK ON CIVIL LORDSHIP, THE THIRD IN THE ORDER OF HIS *SUMMA* IN THEOLOGY.[^14]
+
 ## Notes
 
 [^1]: **S.** Ps. 1:2, Douay; Wyclif begins at *In lege Domini voluntas*, without the Vulgate's *sed* and *ejus*, and "[His]" supplies the possessive. *Quoad* (439.1): the manuscript has *que ad*.
@@ -79,7 +85,8 @@ No one, however, ought to presume to [authorize]{g:auctorisacio} this logic or e
 
 [^12]: **C/S.** *Locus ab auctoritate*: the dialectical topic from authority, which the schools counted the weakest (*locus ab auctoritate est infirmissimus, secundum Boetium*, Aquinas, *ST* I q. 1 a. 8 arg. 2, who answers that authority grounded on divine revelation is *efficacissimus*; Boethius himself calls it the extrinsic topic, *artis expers*, *De diff. top.* III, PL 64, 1199D; LEDGER L44l-8, verified); Wyclif makes it, for Scripture, *potissimus Deo possibilis*, the strongest that even God could give. John 14:17 (Poole's reference; Douay "the spirit of truth") and John 10:35 (Douay "the scripture cannot be broken"). *Quod* (441.26) is Poole's addition.
 
-[^13]: **S/C.** Poole refers to *De doctr. christ.* IV.20.41 ff. (442.3) (PL 34, 108–109, where no rhythm is to be added to the divine sentences; but Wyclif's chapter 8 also fits, IV.8.22, PL 34, 99, *Non ergo expositores eorum ita loqui debent, tanquam se ipsi exponendos simili auctoritate proponant*; LEDGER L44l-9, verified), not to the chapters Wyclif names (IV.6 and IV.8, cited above at 439.16 and 439.24). *Auctorisare*: to lend it authority, as though Scripture's logic needed a human warrant. *Humanos caracteres*: the human letters in which Scripture stands written in our copies (*caracter sensibilis*, the row). Ecclus. 24:31, Douay. Under the text Poole prints *FINIS TERCII LIBRI* (442.10) and *EXPLICIT LIBER PRIMUS DE CIVILI DOMINIO TERCIUS IN ORDINE SUE SUMME IN THEOLOGIA*, written in red by the second hand (Poole, 442.11): "The end of the third book. Here ends the first book On Civil Lordship, the third in the order of his *Summa* in theology." They stand outside the Latin above.
+[^13]: **S/C.** Poole refers to *De doctr. christ.* IV.20.41 ff. (442.3) (PL 34, 108–109, where no rhythm is to be added to the divine sentences; but Wyclif's chapter 8 also fits, IV.8.22, PL 34, 99, *Non ergo expositores eorum ita loqui debent, tanquam se ipsi exponendos simili auctoritate proponant*; LEDGER L44l-9, verified), not to the chapters Wyclif names (IV.6 and IV.8, cited above at 439.16 and 439.24). *Auctorisare*: to lend it authority, as though Scripture's logic needed a human warrant. *Humanos caracteres*: the human letters in which Scripture stands written in our copies (*caracter sensibilis*, the row). Ecclus. 24:31, Douay.
+[^14]: **T.** The explicit is written in red by the second hand (Poole, 442.11).
 
 ## Transcription notes
 

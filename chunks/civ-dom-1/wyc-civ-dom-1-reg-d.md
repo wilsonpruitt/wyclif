@@ -71,6 +71,12 @@ Chapter 43, objecting that the church is to be believed, premises a three-member
 
 Chapter 44 proves that the law of Christ, without human law superadded, suffices to found and direct the whole Christian religion. From which it infers conclusions: the first, that the law of Christ purely of itself would suffice, for every [state]{g:status}, to direct his [bride]{g:sponsa}; the second, that all human laws which the [gospel law]{g:lex-evangelica} does not teach [men] to do are superfluous and [wicked]{g:iniquus}; the third, Every man ought to be a [theologian]{g:theologus} and a [legist]{g:legista}; the fourth, it is lawful to [put into practice]{g:practizare}, to learn, or to teach only the law of Christ; the fifth, teaching that every truth is [catholic]{g:catholicus}, raises two doubts and resolves [them]; the sixth, teaching that every [being]{g:ens} is created faith,[^18] proves at length, replying [460] to a fivefold objection,[^19] that holy Scripture alone is of such authority that, if it asserts anything, it must be believed; the seventh proves by ten [evidences]{g:evidencia} that it is not lawful for a Christian, after the full publication of the gospel, to make [strange]{g:extraneus} laws. And from these it infers four truths: the first, that no community can be ruled, prosper, or be pacified without Scripture principally regulating [it]; the second, that it is dangerous to [pronounce]{g:hereticare} a scholastic opinion heretical, or to enact anything anew; the third, that Scripture expressed in our [copies]{g:codices} suffices of itself; and the fourth, It is lawful for a man to do nothing except by the authority of Scripture: and it relates its manifold commendation, etc.
 
+## ¶10 · 460.13–460.14
+
+> [p. 460] Explicit registrum suum proprium super primo libro de civili dominio, qui est tercius in ordine.
+
+Here ends his own register on the first book of *On Civil Lordship*, which is third in the order.
+
 ## Notes
 
 [^1]: **C/G.** *Dare* / *donare*, give / bestow, kept apart as in the chapter, where a creature "properly bestows nothing, but … gives, shares or ministers" (259). *In spiritualibus accesoriis ministrare* is taken as "minister in spiritual things as accessories", the creature being only an accessory minister of what God bestows; *accesoriis* may instead agree with *spiritualibus*, "in accessory spiritual things".
