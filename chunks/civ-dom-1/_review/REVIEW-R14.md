@@ -64,3 +64,29 @@ Counts: class 1 = 7; error 6, weak 1.
 R14 = 15 rows: class 1 terms 11 (1 + 0 + 0 + 3 + 0 + 7) · class 2 connectives 0 · class 3 medieval sense 0 · class 4 construal 4 (39-b 3, 39-c 1). Severity: error 6 (all 40-a, one ruling: *communicare / communicacio* of church communion rendered "share"), weak 9.
 
 Notes for the verifier: (1) the six 40-a errors are one ruling applied six times and are safe to apply together; the uniform fix is "communion / communicate" wherever the Latin is *communicacio / communicare* of the faithful's fellowship (no other site in 40-a: ¶2 *communionem* already reads "communion"). (2) 39-c rows 1–2 (*per se* of a person) lean on the *per se / per accidens* row and on 39-d's *per accidens* argument; "directly" is the proposed word, "essentially" would also do. (3) The 39-c *ab eis iniustis* row is a new C note, not a wording fix.
+
+## Verified and applied 2026-11-24
+
+Verifier: Opus. Every row read against the Latin and English in the chunk; CARD.md and GLOSSARY.md (per term) checked; tag keys confirmed against site/build.py resolution: `redarguere` resolves to the "to refute" row, so "rebuke" takes `redarguere-of` (the *redarguere (of persons)* row); `communicare` and `invidia` resolve to their CONTEXTUAL rows. Line numbers checked in `text/civ-dom-1/bt/`. Lint: 124 chunks, 0 problems.
+
+| # | chunk | decision | detail |
+|---|---|---|---|
+| 1 | 38-c 284.2 | applied-adjusted | "[rebuked]{g:redarguere-of}" (the bare key resolves to "refute"). The CONTEXTUAL C note is folded into n. 5 (now **T/C**), which is in the same sentence and already speaks of "the rebuke"; no renumbering. |
+| 2 | 39-b 291.9 | applied | "would not knowingly admit": the *cum*-clause subjunctive states what the bishop would do, not a duty. |
+| 3 | 39-b 291.24 | applied-adjusted | "in a way in which prelates do not suffice": the manner sense of *qualiter*, in plainer English than the proposal. |
+| 4 | 39-b 292.7 | applied | "if things remain equal and conformable to reason": *conformia* agrees with *paria*, a second predicate of *maneant*. |
+| 5 | 39-c 296.30 | applied-adjusted | "he intends justice directly", and n. 2 (the chunk's *per se* C note) extended to cover 296.30 and 296.33: with a man as subject the ruled "of itself" has no antecedent; "directly" = not *per accidens*. |
+| 6 | 39-c 296.33 | applied-adjusted | "died directly for justice"; covered by the same n. 2 extension. |
+| 7 | 39-c 296.22 | applied-adjusted | "[rebuked]{g:redarguere-of}" (first *redarguere* in the chunk; the object is the priests' injustice, a fault, not an argument); the C note folded into n. 11 (now **T/C**), anchored at "injustice" in the same clause. |
+| 8 | 39-c 296.35 | applied-adjusted | English unchanged; the C note on *ab eis iniustis* is added to n. 14 (same sentence, already the note on this argument) rather than as a new note, so no renumbering. The proposal's guess that the print lost *iniuste* is dropped (nothing at the foot supports it). |
+| 9 | 40-a 301.12 | applied | "[communicate]{g:communicare} with the faithful" + new **C** note n. 10 (stage-9 ruling, first *communicare* in the chunk). Notes 10–13 renumbered 11–14; transcription-note cross-references updated; LEDGER L40a-4 → 40-a n. 11, L40a-5 → 40-a n. 12. |
+| 10 | 40-a 301.16 | applied | "from communion with the faithful". |
+| 11 | 40-a 301.23 | applied | "and communion with the faithful ought to be forbidden him". |
+| 12 | 40-a 301.30 | applied | "forbidding him communion with the brethren". |
+| 13 | 40-a 302.14 | applied | "from communion with the faithful". |
+| 14 | 40-a n. 10 (old) | applied-adjusted | The defence of "sharing" is removed: the church-communion gloss now stands in the new C note n. 10, and the old note (now n. 11) is reduced to its source part (**S.**, *ponunt quidam*, D. 96 c. 1, LEDGER L40a-4), unchanged. |
+| 15 | 40-a 300.18 | applied | "the [ill-will]{g:invidia} of the obstinate man" (ch. 40 sense; n. 5 carries the C note). |
+| — | 40-a (sweep) | checked | Every *communicare / communicacio* in 40-a is now church communion → communicate / communion (the five above; there are no others: *communionem* in ¶2–3 already "communion"; *participiendum* "share in the merits" is not *communicare*). |
+| — | 39-c 295.9 (non-row) | applied | First *utrobique* in the chunk untagged: "For [in every case]{g:utrobique} the law of Christ" (the range is eight *sive* clauses; the CONTEXTUAL rendering stands). The second (297.10, "in both cases") left as is. |
+
+Totals: applied 8, applied-adjusted 7, rejected 0; one non-row tag added. Error-class rows applied: the six 40-a *communicare / communicacio* rows (nos. 9–14). One note added (40-a n. 10) and LEDGER.md changed on two lines (L40a-4, L40a-5).
