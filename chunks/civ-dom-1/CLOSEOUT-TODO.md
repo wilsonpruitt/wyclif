@@ -16,3 +16,5 @@
 - L31b-1 (Grosseteste, the same sins returning): untraced; final sweep.
 - 34-a n8 / 34-b n13: Littleton *Tenures* §§187–188 numbered from the usual numbering, read in an unnumbered 1556 print — confirm the section numbers.
 - L33b-2/3/5 (Witelo, Risner's *Opticae Thesaurus*): editor; not found online.
+- L36a-2 (Bernard on heresiarchs): untraced in PL 182–185; Gregory C. 11 q. 3 c. 3 given as cf.
+- L35b-2: *Statutes of the Realm* i. 71 inferred (p. 70 image read); confirm the page.

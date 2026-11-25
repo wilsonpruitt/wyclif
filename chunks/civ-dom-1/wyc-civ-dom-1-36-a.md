@@ -67,11 +67,11 @@ These premised, it is granted that the principle of generation, as also whatever
 
 [^6]: **C/G.** *Elemosinarius* leans here to the other sense: not the almsman who receives but the almoner who hands out his lord's alms (Poole's margin: "he is but the almoner of God"). The row is kept for the receiver; the English gives "almoner", untagged.
 
-[^7]: **S.** Wyclif leaves the chapter blank; Poole (259.21) gives *De dominio divino* III. 6, from cod. Vindob. 1339, especially f. 89 C (LEDGER L36a-1, editor).
+[^7]: **S.** Wyclif leaves the chapter blank; Poole (259.21) gives *De dominio divino* III. 6, from cod. Vindob. 1339, especially f. 89 C (Society ed., p. 255: lords are *ministri vel ballivi Domini* and should do all *in nomine Domini*; LEDGER L36a-1, verified).
 
 [^8]: **C.** The second reason is the second argument of ch. 35 (250.20): the giver cannot know the value of his giving. *Dotarium iniqui operis*, as printed, "the dower" a wicked work brings with it; the registrum (p. 455) has *dampnum perversi operis*, "the harm of a perverse work", which may be the sense.
 
-[^9]: **S.** Bernard and other doctors on the heresiarch's guilt growing with the number he leads astray: Wyclif names no work, Poole gives no reference (LEDGER L36a-2, to be checked).
+[^9]: **S.** Bernard and other doctors on the heresiarch's guilt growing with the number he leads astray: Wyclif names no work, Poole gives no reference, and it is not found in Bernard. Cf. the saying ascribed to Gregory on prelates, *tot mortibus digni sunt, quot ad subditos suos perditionis exempla transmittunt* (Gratian C. 11 q. 3 c. 3) (LEDGER L36a-2, untraced).
 
 [^10]: **T.** *Regnum* (260.19) is supplied in the margin by the second hand; the first hand read *quando Antichristi erit finaliter consumatum*.
 
@@ -79,9 +79,9 @@ These premised, it is granted that the principle of generation, as also whatever
 
 [^12]: **C.** *Generat filium domini* is printed so (plate n0300): "begets a son of a lord", perhaps a son who will be a lord; the point is only that the begetting act is complete before the son exists. *Generancia* is the begetter's act, *generacio* the coming-to-be of the begotten.
 
-[^13]: **S/T.** The definition of voice as sound made by an animal with imagination, the breathed air struck against the windpipe: Aristotle, *De anima* II.8, 420b27–33 (LEDGER L36a-3, to be checked). *Ab aere* is the second hand's correction in the margin; the first hand's text read *ab ore*, "by the mouth" (261.22).
+[^13]: **S/T.** The definition of voice as sound made by an animal with imagination, the breathed air struck against the windpipe: Aristotle, *De anima* II.8, 420b27–33: voice is the impact of breathed air on the windpipe, caused by the soul, with an image (*phantasia*) present (LEDGER L36a-3, verified). *Ab aere* is the second hand's correction in the margin; the first hand's text read *ab ore*, "by the mouth" (261.22).
 
-[^14]: **S/T.** Matt. 1:8, Douay. The print has no stop before *Aliter* (plate n0300); the English follows it. Poole (261.26): Ochozias, 2 Kgs. 8:24; *Yosias* is a mistake for Joas, ch. 11; Amasias, 14:1; 3 Reg. 22:50 (1 Kgs. 22:50) names Joram son of Josaphat. Ch. 30: Poole, f. 70 D (261.29).
+[^14]: **S/T.** Matt. 1:8, Douay. The print has no stop before *Aliter* (plate n0300); the English follows it. Poole (261.26): Ochozias, 2 Kgs. 8:24; *Yosias* is a mistake for Joas, ch. 11; Amasias, 14:1; Wyclif's 3 Reg. 22:50 is in the Vulgate 22:51 (1 Kgs. 22:50), which names Joram son of Josaphat. Ch. 30: Poole, f. 70 D (261.29).
 
 ## Transcription notes
 

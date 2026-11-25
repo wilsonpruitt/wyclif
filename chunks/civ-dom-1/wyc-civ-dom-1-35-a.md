@@ -85,11 +85,11 @@ The second truth is: God cannot give to a man, for himself and his heirs in perp
 
 [^6]: **T.** Poole's obelus (†, p. 250, after *mediate*). The ablatives *calefaciente … operante … generante … faciente* have nothing to construe with; the English keeps them as printed. A sense, ours: "as [is the case] with what heats and with any agent that works at a distance through an instrument, [so] with a father who generates at a distance through mediate sons", i.e. the giver would act at a distance through each later holder as a remote cause.
 
-[^7]: **S.** Anselm on God's withholding the light of grace from the obstinate who do not open the soul to receive it: Wyclif names no work, Poole gives no reference (LEDGER L35a-1, to be checked).
+[^7]: **S.** Anselm on God's withholding the light of grace from the obstinate who do not open the soul to receive it: Wyclif names no work, Poole gives no reference. The doctrine is *De casu diaboli* 3 (PL 158, 328C–329B): God did not give because the creature did not receive, *ideo Deus non dedit, quia ille non accepit*, with the example of a gift held out and not taken. The image of the light and of the soul's capacity is not in Anselm's words (LEDGER L35a-1, verified).
 
 [^8]: **C.** *Datarius* has a row "giver" (Gal. 6:6, wave 10); here it is the one who receives (*nisi datarius ab ipsa ipsum receperit*), so the English gives "the one given to", untagged.
 
-[^9]: **S/T.** *Totum genus … datum* (251.18–21) is the first of the conclusions drawn from Wyclif's writings and condemned by Gregory XI in his bulls of 22 (or 31) May 1377 (Walsingham, *Hist. Anglic.*, ed. Riley, i. 353 ff.); Wyclif defends it in the *Declarationes* (ibid. 357) and in the *Libellus* to the parliament of (probably) October 1377 (*Fasc. Ziz.*, p. 245) (Poole, 251.18; LEDGER L35a-2, editor). Where the print reads *super datum* (251.21), the printed copies of the article read *super mundum*, "over the world".
+[^9]: **S/T.** *Totum genus … datum* (251.18–21) is the first of the conclusions drawn from Wyclif's writings and condemned by Gregory XI in his bulls of 22 (or 31) May 1377 (Walsingham, *Hist. Anglic.*, ed. Riley, i. 353 ff.); Wyclif defends it in the *Declarationes* (ibid. 357) and in the *Libellus* to the parliament of (probably) October 1377 (*Fasc. Ziz.*, p. 245) (Poole, 251.18; LEDGER L35a-2, verified). Where the print reads *super datum* (251.21), the printed copies of the article read *super mundum*, "over the world".
 
 [^10]: **C.** *Lex quod, si heredes et assignati Petri … habeant ius*: as printed the *si* has no apodosis of its own; it is taken as introducing the content of the supposed law ("if [they are] heirs and assigns, they have a right"), hence "[they are]". It may be a slip for *sic*.
 
@@ -97,9 +97,9 @@ The second truth is: God cannot give to a man, for himself and his heirs in perp
 
 [^12]: **S/G.** Gen. 17:8, Douay, except that Wyclif adds *post te* (from 17:7) and omits *omnem terram Chanaan*. *Peregrinacio* is "pilgrimage" in this volume; inside the verse Douay's "sojournment" stands.
 
-[^13]: **S/T.** *Deus non potest … civile dominium*: the second condemned article (Walsingham, i. 354, 358; *Fasc. Ziz.*, p. 246). Poole (252.18) compares Wyclif's defence, that it is said of God's ordained power: of his absolute power "many think it probable that God cannot continue eternally the wayfaring of his bride, since then he would defraud her of the reward, or would unjustly put off giving the body of the devil the penalty it has deserved" (*Fasc. Ziz.*, l. c.) (LEDGER L35a-3, editor). *In perpetuum* (252.18) is the second hand's correction in the margin; the text, as Poole reads it, had *inperium*.
+[^13]: **S/T.** *Deus non potest … civile dominium*: the second condemned article (Walsingham, i. 354, 358; *Fasc. Ziz.*, p. 246). Poole (252.18) compares Wyclif's defence, that it is said of God's ordained power: of his absolute power "many think it probable that God cannot continue eternally the wayfaring of his bride, since then he would defraud her of the reward, or would unjustly put off giving the body of the devil the penalty it has deserved" (*Fasc. Ziz.*, l. c.) (LEDGER L35a-3, verified). *In perpetuum* (252.18) is the second hand's correction in the margin; the text, as Poole reads it, had *inperium*.
 
-[^14]: **S/T.** *Carte … inpossibiles*: the third condemned article (Walsingham, ll. cc.; *Fasc. Ziz.*, l. c.) (Poole, 252.24; LEDGER L35a-4, editor). For *perpetuata* (252.25) the printed copies of the article read *perpetua*.
+[^14]: **S/T.** *Carte … inpossibiles*: the third condemned article (Walsingham, ll. cc.; *Fasc. Ziz.*, l. c.) (Poole, 252.24; LEDGER L35a-4, verified). For *perpetuata* (252.25) the printed copies of the article read *perpetua*.
 
 ## Transcription notes
 

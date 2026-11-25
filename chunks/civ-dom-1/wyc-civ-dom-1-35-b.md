@@ -67,7 +67,7 @@ It is to be noted, however, that Jeremiah, as also the other prophets, bought th
 
 ## Notes
 
-[^1]: **S/T.** *Homo … quam eternum*: the fifth of the articles condemned in 1377 (Walsingham, ll. cc.; *Fasc. Ziz.*, p. 247); the fourth, Poole adds, is the sentence *Quilibet existens in gracia gratificante* of p. 1 (Poole, 253.3; LEDGER L35b-1, editor). *Dare tam naturali filio quam* is Poole's correction from Walsingham's text of the article (p. 354); the manuscript reads *sortem naturali filio*, "a lot to a natural son".
+[^1]: **S/T.** *Homo … quam eternum*: the fifth of the articles condemned in 1377 (Walsingham, ll. cc.; *Fasc. Ziz.*, p. 247); the fourth, Poole adds, is the sentence *Quilibet existens in gracia gratificante* of p. 1 (Poole, 253.3; LEDGER L35b-1, verified). *Dare tam naturali filio quam* is Poole's correction from Walsingham's text of the article (p. 354); the manuscript reads *sortem naturali filio*, "a lot to a natural son".
 
 [^2]: **C/T.** The thesis says *ministratorie*, the gloss *administratorie*: one sense, "by way of ministering". *Vel ex officio, prebitorum muneris* is taken with *prebitor*, one who furnishes ("by the office of those who furnish the gift"); it may instead be the neuter *prebita*, "a dispenser of the gift of things furnished". *Prebitorum* is the second hand's correction in the margin for *presbiterum* (253.10).
 
@@ -81,13 +81,13 @@ It is to be noted, however, that Jeremiah, as also the other prophets, bought th
 
 [^7]: **T.** *Toto* (254.20) is added between the columns by the second hand; the first hand read *pro tempore viacionis*, "for the time of the wayfaring".
 
-[^8]: **R/C.** *Talliata*, entailed: the estate in fee tail of English law, an inheritance limited to a man and the heirs of his body (LEDGER L35b-2, to be checked: the Statute of Westminster II, c. 1, *De donis conditionalibus*, 1285). *Pro titulo peregrinacionis tempore* is taken as "for the title for the time of pilgrimage", the time of this life. *Ius Quirinum*, the Roman (Quiritary) law, as *lex Quirina* in ch. 34; the references are to chs. 29 and 34 (Poole, 255.1–2: ff. 69 D; 79 D, 81 C).
+[^8]: **R/C.** *Talliata*, entailed: the estate in fee tail of English law, an inheritance limited to a man and the heirs of his body (the Statute of Westminster II, c. 1, *De donis conditionalibus*, 1285, *Statutes of the Realm* i. 71, which binds a gift *alicui et heredibus de corpore suo exeuntibus* to the giver's will as the charter expresses it; Littleton, writing a century after Wyclif, dates the estate tail from this statute, *Tenures* §13; LEDGER L35b-2, verified). *Pro titulo peregrinacionis tempore* is taken as "for the title for the time of pilgrimage", the time of this life. *Ius Quirinum*, the Roman (Quiritary) law, as *lex Quirina* in ch. 34; the references are to chs. 29 and 34 (Poole, 255.1–2: ff. 69 D; 79 D, 81 C).
 
 [^9]: **C.** *De heredibus quoad corpus*: the heirs "of the body" of the fee-tail grant, played against *inhabilibus quoad Deum*, unqualified "as to God".
 
 [^10]: **S.** The Jebusite whom David drove out of Jerusalem (2 Sam. 5:6–8; Poole, 255.20). *Milicia*, ruled "knighthood", is here David's armed following.
 
-[^11]: **S.** *Scimus … inhabilitet*: the seventh condemned article (Walsingham, i. 359; *Fasc. Ziz.*, p. 249), the eighth in Walsingham's other copy (p. 355); the sixth stands in the next chapter, p. 267 (Poole, 255.24; LEDGER L35b-3, editor).
+[^11]: **S.** *Scimus … inhabilitet*: the seventh condemned article (Walsingham, i. 359; *Fasc. Ziz.*, p. 249), the eighth in Walsingham's other copy (p. 354; Poole has 355); the sixth stands in the next chapter, p. 267 (Poole, 255.24; LEDGER L35b-3, verified).
 
 [^12]: **T.** Poole's obelus (†, 255.29). The accusatives *bullam … bullas* have no verb to govern them, and *aiterat* is printed so (plate n0294), read as *alterat*. A sense, ours: "since neither a bull nor bulls thereby alter the one bulled", as the English gives it.
 

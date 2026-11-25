@@ -67,9 +67,9 @@ Third, it is clear that there are many laws with which there can be no dispensin
 
 [^6]: **C.** *Correspondent beatissimum*, as printed (plate n0301): the accusative where a dative is wanted; taken as "correspond to the most blessed [state]", i.e. the highest blessedness answers to personal merit and charity, so the apostles' rank is not lowered by the merit the fathers gain in their sons.
 
-[^7]: **S.** *Capitulo —*: the number is blank; Poole (263.4) suggests ch. 10, f. 23 A (LEDGER L36b-1, editor). The aureole (*laureola*) of martyrs, doctors and virgins is the theologians' special crown added to the essential reward.
+[^7]: **S.** *Capitulo —*: the number is blank; Poole (263.4) suggests ch. 10, f. 23 A, but the place is ch. 25, f. 58 C–D (p. 178), where the predestinate merits the whole of blessedness by each work and any part of one, *et non appropriate partem beatitudinis parte operis* (our identification; LEDGER L36b-1, verified). The aureole (*laureola*) of martyrs, doctors and virgins is the theologians' special crown added to the essential reward.
 
-[^8]: **S.** *Quoad tercium*: the third argument of ch. 35 (250.34), that a giving holds by human law. Poole (263.12) refers to ff. 85 A–C (the first part of this chapter) and 80 C, D (ch. 34). *Tractatu primo, capitulo tercio*: *De mandatis divinis* (as at 2.8); Wyclif's chapter numbers for that work often run one ahead of Loserth's edition (LEDGER L36b-2, to be checked: the matter on law in *De mand. div.*, ch. 2 or 3).
+[^8]: **S.** *Quoad tercium*: the third argument of ch. 35 (250.34), that a giving holds by human law. Poole (263.12) refers to ff. 85 A–C (the first part of this chapter) and 80 C, D (ch. 34). *Tractatu primo, capitulo tercio*: *De mandatis divinis* (as at 2.8); here Wyclif's number agrees with Loserth's: ch. 3 (Society ed., p. 17), where a creature's ministerial grant confers right only if it conforms to the eternal right, God's will, and no creature can make God authorize a grant that swerves *a prima regula* (LEDGER L36b-2, verified).
 
 [^9]: **T.** *Nec phas est catholico dubitare cum* (263.13) is added in the lower margin by the second hand; the first hand read *capitulo tercio; omnis ordinacio …*.
 
@@ -83,7 +83,7 @@ Third, it is clear that there are many laws with which there can be no dispensin
 
 [^14]: **C.** *Pactum fortune*: a pact about goods of fortune. *Que possunt utrimque divine ordinacioni regulari*, as printed, "which on both sides can be ruled by the divine ordinance", i.e. each party is subject to God's ordering and can fail of it; the argument would run more easily with a negative, and a word may be lost.
 
-[^15]: **S.** Augustine, *De libero arbitrio* I. 6. 14, and Ep. 138. 2–8, to Marcellinus (Poole, 265.11: vol. i. 574 F–575 C; vol. ii. 411 C–413 C) (LEDGER L36b-3, editor). Wyclif's *xiii.* and *epistola v.* are his own numbering.
+[^15]: **S.** Augustine, *De libero arbitrio* I. 6. 14, and Ep. 138. 2–8, to Marcellinus (Poole, 265.11: vol. i. 574 F–575 C; vol. ii. 411 C–413 C) (PL 32, 1229; PL 33, 526; LEDGER L36b-3, verified). Wyclif's *xiii.* and *epistola v.* are his own numbering.
 
 [^16]: **S/C.** *Summus Pontifex* is Christ: Heb. 3:1, Douay "the apostle and high priest of our confession, Jesus". The legists' clause *nisi papa dispenset* is Wyclif's report of their teaching.
 
