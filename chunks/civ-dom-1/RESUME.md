@@ -71,3 +71,14 @@ stopping at the first-chunk review). Margin: not answered; dropped by the recomm
 - ▶ **NEXT: stage 9 close-out** — `CLOSEOUT-TODO.md` (untraced rows, deferred note questions, the explicits at 442.10 ff.
   and 460.13 that fall outside every chunk's Latin, the 1/i ambiguity), the final reader's pass, then stage 10 site
   build. Push to main and the deploy each need Wilson's per-action OK.
+
+## ✅ Stage 9 (close-out) DONE 2026-11-24 (Wilson: "Go with your plan")
+- CLOSEOUT-TODO swept (37 items: settled or closed-untraced with places named; `_review/TODO-A.md`, `TODO-B.md`).
+- Explicits added as the last paragraph of 44-l (442.10–14) and reg-d (460.13–14). 1/i rule recorded in CLOSEOUT-TODO.
+- Four-class reading of all 124 chunks (Sonnet, 21 batches, `_review/REVIEW-R01..R21.md`), every row verified against
+  the Latin by Opus before applying (each review file ends "Verified and applied"). New stage-9 rulings: *communicare*
+  CONTEXTUAL (goods share / church communion communicate), *invidia* CONTEXTUAL, *fucus sophisticus* one ruling,
+  1 Tim 6:17 "lends" only in ch. 20, *penalis-hard* and *redarguere-of* keys (the site build resolves a shared key
+  to the first row — check the key reaches the sense). Lint 124/0. PLAN cost row re-measured.
+- ▶ **NEXT: stage 10 site** — `site/build.py` (add the volume to READ_NOW), then CLI deploy. ⛔ push to main and the
+  deploy each need Wilson's per-action OK. The *De eucharistia* site also gains 3 *penalis-hard* tag fixes at that deploy.

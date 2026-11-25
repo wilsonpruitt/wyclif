@@ -61,3 +61,21 @@ Counts, 44-l: class 1 ×1; error 0, weak 1.
 | 44-j | 2 | 0 | 0 | 0 | 2 | 0 |
 | 44-k | 0 | 0 | 0 | 0 | 0 | 0 |
 | 44-l | 1 | 0 | 0 | 0 | 0 | 1 |
+
+## Verified and applied 2026-11-24
+
+Opus verification, each row read against the Latin in the chunk, CARD.md and GLOSSARY.md (keys `invidia`, `penalis`, `communicare`, `particula`, `fucus-sophisticus` resolve to the intended rows under site/build.py's first-match rule). Lint after: 124 chunks, 0 problems.
+
+- **1** (44-g 421.2, *invidia*) — applied: "[envy]{g:invidia}". The devil's curse wants envy: paired with *superbia*, the capital vice, the devil's envy of man (not ch. 40's hostility). New **C.** note 9 anchored at the end of the sentence (after "restlessness."), covering 421.2 and 421.5 and *penalis* (row 3). Old notes 9–14 renumbered 10–15; every "n. N" in the chunk shifted (8 references); LEDGER L44g-5 (n. 11 → 12), L44g-6 and L44g-7 (n. 14 → 15) updated.
+- **2** (44-g 421.5, *invide*) — applied: "by his gnawing at earthly men with envy"; covered by the new note 9.
+- **3** (44-g 421.6, *penalis*) — applied: "[penal]{g:penalis}" (key resolves to the penal row; the restlessness is the devil's *pena*); CONTEXTUAL, so its first-occurrence **C** is in the new note 9.
+- **4** (44-g 421.7–8, *quod continuabit … modus*) — applied: *quod* is the conjunction (neuter, *modus* is the subject of *continuabit*); "Third, it is foretold to the devil, as a result of the sin, that the way in which that proud one will be overcome by the same will continue into the church, when it is said,".
+- **5** (44-g 421.12, *quidem*) — applied: "The body of the devil, in all his sons, is indeed set against the church of Christ"; no *enim* in the Latin.
+- **6** (44-h 423.24, *emuli*) — applied: "opponents of Scripture" (detractors, as the *calumpniatores* of 423.7; untagged, no row; proposal for a row left to the coordinator).
+- **7** (44-h 424.19–20, *intelligendum*) — applied (error): "for understanding the distributions and negations of Scripture"; the gerundive was untranslated.
+- **8** (44-h 425.14, *tollendo … ab eo*) — applied-adjusted: "by taking out of the body of any human law whatever that which savours of [charity]{g:caritas}, [separating it] from that which savours of avarice or sin" — the review's "apart from" reads as "except"; the supplied "[separating it]" gives *ab eo* its force and matches n. 11's *colando*.
+- **9** (44-j 433.18, *communicare*) — applied (error): "[communicate]{g:communicare}" (stage-9 CONTEXTUAL: church communion with the heathen-and-publican of Matt. 18:17). The **C** note added to the existing note 13 on the same sentence (code now **S/G/C.**), so no renumbering.
+- **10** (44-j 433.21, *communicandi solacio*) — applied-adjusted (error): "the comfort of communion" rather than "of communicating" (the ruling's noun; reads as English); named in note 13.
+- **11** (44-l 440.28, *particula*) — applied: "every [clause]{g:particula} of it" (first occurrence in the chunk; wave-9 row).
+
+Stage-9 rulings with nothing to apply in R20: 1 Tim 6:17 *prestat* (absent), *utrobique* and *redarguere* (absent from 44-g … 44-l), *fucus sophisticus* (44-j ¶6 already "sophistical pretence", key resolves to the wave-22 row). Totals: applied 9, applied-adjusted 2, rejected 0.

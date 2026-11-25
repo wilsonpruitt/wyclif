@@ -116,6 +116,14 @@ existing entries were made on theology.
 | Close-out: ledger verification (3 batches), tagging, plate pass, targeted review, connective check | 1.29M | ~13k |
 | **Total** | **~4.85M** | **~49k** (~205 per Latin word) |
 
+**Re-measured on *De civili dominio* I (2026-11-24, in session, Claude Code plan):** 460 pp., ~119k Latin words,
+124 chunks. Agent tokens (approximate, from the per-agent reports; coordinator not counted): translation (31 waves,
+Opus, 4 chunks each, readings strips read per page) ≈ 8.4M; per-wave checks (connectives Sonnet ≈ 2.3M from wave 4,
+Opus waves 1–3; ledger Opus ≈ 4.8M) ≈ 7.3M; close-out (TODO sweep 0.4M; Sonnet four-class reading of all 124 chunks
+≈ 3.7M; Opus verify-and-apply ≈ 2.0M) ≈ 6.1M. **Total ≈ 21.8M ≈ 47k per page ≈ 183 per Latin word**, plus the B+ Latin
+(stages 2B–6, ≈ 5M). Per-wave checks found real errors throughout; the full close-out reading found ~25 error rows and
+~250 weak rows across the volume (most of them early-wave renderings that later glossary rulings superseded).
+
 At that rate: **Tier 1 (~4,400 pp.) ≈ 215M; whole corpus (~12,000 pp.) ≈ 590M.** That is ~10× the
 estimate below. Why it is higher:
 - NOT the context files: measured 2026-09-29, card ~2k + glossary ~6k + scaffold 3–9k = ~11–17k tokens per
