@@ -56,3 +56,18 @@ stopping at the first-chunk review). Margin: not answered; dropped by the recomm
   /unrighteous, *iuste* justly, **⚠ *iusticia* "justice" vs "righteousness" (register: Wilson's call?)**, *occupare*
   occupy, *quoad* with respect to, *ratificacio*, *bonum fortune*, *opus extrinsecum*, *habituatus*; Latin doubts
   p. 2 (restated minor), p. 3 top (verbless *Cum ergo … patet*: the print, plate p. 3 read), 4.27 *exigitur obligat*.
+
+## ✅ Stage 7 (translation) DONE 2026-11-24 — all 124 chunks translated, in session (Opus translators; Opus ledger, Sonnet connectives)
+- 31 waves (WAVES.md; rebuilt at wave 20 when 44-g..44-j were found missing from the list). Per wave: translate (§ T2 of
+  WAVE-PROMPTS.md) → connective check (§ B2, Sonnet from wave 4; coordinator verifies every proposed change) → ledger
+  check (§ C2, Opus) → `_verify/apply.py W` → lint → commit. Per-wave bookkeeping: `coord.py` (ledger rows, glossary
+  rulings, card line). ~600K tokens/wave.
+- ⛔ Found in wave 1: the OCR'd apparatus had LOST Poole's Latin readings block on most pages. `readings_strips.py` cuts a
+  strip of each page foot (gitignored output); every brief from wave 2 tells the translator to read them.
+- Latin repaired during stage 7 (all logged in text/civ-dom-1/bt_normalised.tsv or bplus_decisions.tsv; bplus queue 0):
+  Poole's repeated line-initial quote marks (4 passes: 294 + 8 + 30 + 2, incl. cross-page); line-break fragment rulings
+  (huiusmodi, in te, profectum ecclesie, malediccionem anathematis); damaged type (sta u, uod, m tivum, mne, quorum unque,
+  d → ad); abusum; [?] markers; stray ^19; horum trium; consequencium; xiii. 11.
+- ▶ **NEXT: stage 9 close-out** — `CLOSEOUT-TODO.md` (untraced rows, deferred note questions, the explicits at 442.10 ff.
+  and 460.13 that fall outside every chunk's Latin, the 1/i ambiguity), the final reader's pass, then stage 10 site
+  build. Push to main and the deploy each need Wilson's per-action OK.

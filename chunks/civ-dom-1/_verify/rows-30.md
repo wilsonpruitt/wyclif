@@ -2,6 +2,10 @@
 
 | id | chunk / note | claim | status | how |
 |---|---|---|---|---|
+| Lregc-1 | reg-c n. 8 | Poole 453.24: his margin at p. 217 misnumbers the registrum's third part of ch. 30 as the fourth (misreading patet tercio, p. 216) | editor | Poole's page-foot note, read on the strip |
+| Lregc-2 | reg-c n. 14 | Poole 454.27: non for cod. sic, after ch. 34's videtur quod non (240.32) | editor | Poole's page-foot note; 240.32 read in 34-a |
+| Lregd-1 | reg-d n. 11 | Poole 344.29: no trace in the text of the registrum's threefold proof that the English church could take the goods of the poor | editor | Poole's note as recorded in 42-c n. 4 |
+| Lregd-2 | reg-d n. 13 | Poole 458.22: error in the subdivision; the registrum's fourth corollary (Legifer noster) is the text's fifth conclusion (348.25) | editor | Poole's page-foot note; 42-c/42-d Latin read |
 | L44k-1 | 44-k n. 7 | Augustine, De civ. Dei XIX.14, 19, 24 (the threefold peace; prosperity perishing where the love of God's law fails) | editor | Poole 436.29: August. de Civit. Dei xix. 14, 19, 24; vol. vii. 558 seq., 563, 570 F |
 | L44k-2 | 44-k n. 9 | Audivimus = Gratian, C. 24 q. 1 c. 4 (modern form ours) | editor | Poole 437.12: Decret. II. xxiv. 1 cap. 4; vol. i. 967 |
 | L44k-3 | 44-k n. 10 | Jerome, Comm. in Gal. III on Gal. 5 (whoever understands otherwise than the sense of the Holy Spirit requires is a heretic), quoted in Gratian, C. 24 q. 3 c. 27 (modern form ours) | editor | Poole 437.14 prints the passage: vol. iv. par. i. 302; Decret. II. xxiv. 3 cap. 27, p. 998 |
