@@ -43,7 +43,7 @@ And if from this the charge is brought that a Christian must be in doubt when a 
 
 ## Notes
 
-[^1]: **S.** *Non est possibile … solvitur* is the thirteenth of the articles condemned in 1377 (Walsingham, i. 361; *Fasc. Ziz.*, p. 252; the fourteenth in Walsingham's other copy, p. 355), whose words run: *Non est possibile, de Dei potentia absoluta, quod si papa vel alius Christianus praetendat se quovismodo solvere vel ligare, eo ipso sic solvit vel ligat* (Poole, 283.2; LEDGER L38c-1, editor). In Wyclif's own form the subject of *solvitur* is the man claimed to be loosed, unexpressed; hence "[the man]".
+[^1]: **S.** *Non est possibile … solvitur* is the thirteenth of the articles condemned in 1377 (Walsingham, i. 361; *Fasc. Ziz.*, p. 252; the fourteenth in Walsingham's other copy, p. 355), whose words run: *Non est possibile, de Dei potentia absoluta, quod si papa vel alius Christianus praetendat se quovismodo solvere vel ligare, eo ipso sic solvit vel ligat* (Poole, 283.2; LEDGER L38c-1, verified). In Wyclif's own form the subject of *solvitur* is the man claimed to be loosed, unexpressed; hence "[the man]".
 
 [^2]: **T.** *Errare* is the second hand's correction in the margin (283.5); the text had *creare*, "create", which does not construe with *posset … et facere difformiter*.
 
@@ -55,9 +55,9 @@ And if from this the charge is brought that a Christian must be in doubt when a 
 
 [^6]: **T/C.** *Nidum* is Poole's for *cod. nedum* (284.5), which gives no construction. The subject of *debet* is the vicar of Christ; *paliare nidum sophisticum*, to cover over a nest of sophistry, i.e. to hide the fallacy of the syllogism that follows, whose major is Matt. 16:19 in the vicar's person.
 
-[^7]: **S.** *Credere debemus … legis Christi* (284.19) is the fourteenth article (Walsingham, i. 361; *Fasc. Ziz.*, p. 253; the fifteenth in Walsingham's other copy, p. 355) (Poole; LEDGER L38c-2, editor).
+[^7]: **S.** *Credere debemus … legis Christi* (284.19) is the fourteenth article (Walsingham, i. 361; *Fasc. Ziz.*, p. 253; the fifteenth in Walsingham's other copy, p. 355) (Poole; LEDGER L38c-2, verified).
 
-[^8]: **S.** *Hoc ergo catholice … absolvendi* (284.29) is the fifteenth article (Walsingham, i. 361; *Fasc. Ziz.*, l.c.; the sixteenth in Walsingham's other copy, p. 355, which Poole finds closer to Wyclif's text) (LEDGER L38c-3, editor). *Ut patet posterius*: a later place in the work, not identified here.
+[^8]: **S.** *Hoc ergo catholice … absolvendi* (284.29) is the fifteenth article (Walsingham, i. 361; *Fasc. Ziz.*, l.c.; the sixteenth in Walsingham's other copy, p. 355, which Poole finds closer to Wyclif's text) (LEDGER L38c-3, verified). *Ut patet posterius*: a later place in the work, not identified here.
 
 ## Transcription notes
 

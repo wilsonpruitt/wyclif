@@ -55,21 +55,21 @@ It can also be that someone becomes a martyr for the reproof of those who have u
 
 ## Notes
 
-[^1]: **S.** Matt. 5:10, Douay. Augustine, letter 185 (*De correctione Donatistarum*, to Boniface) 2.9: Poole (293.20) gives the passage, which runs as Wyclif's extract (Hagar and Sarah, David and Saul, *Iudica me, Deus*, the thieves crucified with the Lord); Wyclif's number, 33, differs from the Maurist 185 (LEDGER L39c-1, editor). Ps. 42:1 (Douay "Judge me, O God, and distinguish my cause"), cut off before *de gente non sancta*. On Hagar, Poole (293.22) cites Gen. 21 and notes that the persecution comes from Gal. 4:29. *Primo Reg. xx.* (1 Sam. 20) is Poole's for the manuscript's *10* (293.23).
+[^1]: **S.** Matt. 5:10, Douay. Augustine, letter 185 (*De correctione Donatistarum*, to Boniface) 2.9: Poole (293.20) gives the passage, which runs as Wyclif's extract (Hagar and Sarah, David and Saul, *Iudica me, Deus*, the thieves crucified with the Lord); Wyclif's number, 33, differs from the Maurist 185 (PL 33, 796; LEDGER L39c-1, verified). Ps. 42:1 (Douay "Judge me, O God, and distinguish my cause"), cut off before *de gente non sancta*. On Hagar, Poole (293.22) cites Gen. 21 and notes that the persecution comes from Gal. 4:29. *Primo Reg. xx.* (1 Sam. 20) is Poole's for the manuscript's *10* (293.23).
 
 [^2]: **C.** *Per se*, CONTEXTUAL: here "of himself", on his own motion, as again in *per se causa martirii*, the cause of martyrdom of itself (296.17, 297.12): what makes martyrdom by its own nature, not by accident.
 
 [^3]: **C.** *Ne … persequatur*: taken as "lest he press on [to his death]" out of vengeance or pride, the sufferer's own motive; it may be "lest he persecute [in return]", the sufferer turning on his persecutors.
 
-[^4]: **S/T.** Chapter 21: Poole (294.22) refers to f. 48 D, where unjust conquest is discussed (LEDGER L39c-2, editor). The print reads *prosequentis* (294.24) for the *persequentis* of 293.14; translated as the same word.
+[^4]: **S/T.** Chapter 21: Poole (294.22) refers to f. 48 D, where unjust conquest is discussed (LEDGER L39c-2, verified). The print reads *prosequentis* (294.24) for the *persequentis* of 293.14; translated as the same word.
 
-[^5]: **S.** Ps. 118:86: Wyclif reads *Iniqui persecuti sunt me*, "the wicked have persecuted me", where the Vulgate has *inique*, Douay "they have persecuted me unjustly". *Ubi supra*: Augustine's letter, l.c., col. 646 E–G (Poole, 294.30; LEDGER L39c-3, editor).
+[^5]: **S.** Ps. 118:86: Wyclif reads *Iniqui persecuti sunt me*, "the wicked have persecuted me", where the Vulgate has *inique*, Douay "they have persecuted me unjustly". *Ubi supra*: Augustine's letter, l.c., col. 646 E–G (Poole, 294.30), ep. 185.2.9 (PL 33, 796), where Augustine quotes the verse as *Injuste persecuti sunt me* (LEDGER L39c-3, verified).
 
 [^6]: **C.** *Duplex*, "twofold", is printed so (295.16), and three kinds follow: the two are will and deed, which give three combinations; or the numeral is a slip for *triplex* (cf. *iste tres maneries*). The print stands.
 
-[^7]: **S.** The feasts after Christmas: Stephen (26 Dec.), John the Evangelist (27 Dec.), the Holy Innocents (28 Dec.) (Poole, 295.20; LEDGER L39c-4, editor). The threefold distinction, martyrdom in will and deed, in will alone, in deed alone, is the liturgists' account of that order (e.g. Jacobus de Voragine, *Legenda aurea*, on St Stephen) (LEDGER L39c-5, to be checked).
+[^7]: **S.** The feasts after Christmas: Stephen (26 Dec.), John the Evangelist (27 Dec.), the Holy Innocents (28 Dec.) (Poole, 295.20; LEDGER L39c-4, verified). The threefold distinction, martyrdom in will and deed, in will alone, in deed alone, is the liturgists' account of that order (Jacobus de Voragine, *Legenda aurea* c. 8, on St Stephen, ed. Graesse, pp. 55–56: *Est enim triplex martirium, unum voluntate et opere, secundum voluntate et non opere, tertium opere sed non voluntate*, in Stephen, John and the Innocents, ranked by degree of dignity) (LEDGER L39c-5, verified).
 
-[^8]: **S.** Richard FitzRalph, archbishop of Armagh, *Summa in quaestionibus Armenorum* viii. 37 (Poole, 295.22, citing the Paris edition of 1511, f. lxiv B, C) (LEDGER L39c-6, editor). Wyclif's title, *de Conclusionibus Armenorum*, is kept in the English.
+[^8]: **S.** Richard FitzRalph, archbishop of Armagh, *Summa in quaestionibus Armenorum* viii. 37 (Poole, 295.22, citing the Paris edition of 1511, f. lxiv B, C) (LEDGER L39c-6, verified). Wyclif's title, *de Conclusionibus Armenorum*, is kept in the English.
 
 [^9]: **T.** *Videtur* is Poole's (296.2); the manuscript reads *est*, "something like this indeed is [true], to my mind".
 

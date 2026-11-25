@@ -61,9 +61,9 @@ The third example is on the side of the circumstance of the persecuting work. Fo
 
 ## Notes
 
-[^1]: **S.** Wyclif's *in primo libro Vite sue, xxv. capitulo*: Poole (289.26) takes the reference to be probably to William of Canterbury, *Vita s. Thomae* i. 17 (*Materials for the History of Thomas Becket*, ed. J. C. Robertson, i. 18–23), where the articles are misnumbered; Wyclif's copy, he notes, had the right numbering (cf. p. 248, l. 31) (LEDGER L39b-1, editor). Wyclif's book and chapter are kept in the English. The sixteen are the Constitutions of Clarendon (1164) (LEDGER L39b-2, to be checked).
+[^1]: **S.** Wyclif's *in primo libro Vite sue, xxv. capitulo*: Poole (289.26) takes the reference to be probably to William of Canterbury, *Vita s. Thomae* i. 17 (*Materials for the History of Thomas Becket*, ed. J. C. Robertson, i. 18–23), where the articles are misnumbered; Wyclif's copy, he notes, had the right numbering (cf. p. 248, l. 31) (LEDGER L39b-1, verified). Wyclif's book and chapter are kept in the English. The sixteen are the Constitutions of Clarendon (1164) (Gervase, *Chron.*, ed. Stubbs, i. 178–180; *Materials* i. 18–23; LEDGER L39b-2, verified).
 
-[^2]: **S.** Lincoln is Grosseteste (*Lincolniensis*): Poole (290.13) cites his sermon in Brown, *Fasciculus rerum expetendarum et fugiendarum*, ii. 255 (LEDGER L39b-3, editor). Poole's italic runs mark Grosseteste's words; *per insolitas provisiones … dampnandi* (290.19–25) and *perturbant in Anglia …* stand in roman, Wyclif's summary between the quoted pieces. Inside the quotation, Luke 9:1 (Vulgate *dedit illis virtutem et potestatem super omnia daemonia, et ut languores curarent*) and Ps. 44:17, *Pro patribus tuis nati sunt tibi filii; constitues eos principes super omnem terram*, in Douay's words as far as they run.
+[^2]: **S.** Lincoln is Grosseteste (*Lincolniensis*): Poole (290.13) cites his sermon in Brown, *Fasciculus rerum expetendarum et fugiendarum*, ii. 255 (LEDGER L39b-3, verified). Poole's italic runs mark Grosseteste's words; *per insolitas provisiones … dampnandi* (290.19–25) and *perturbant in Anglia …* stand in roman, Wyclif's summary between the quoted pieces. Inside the quotation, Luke 9:1 (Vulgate *dedit illis virtutem et potestatem super omnia daemonia, et ut languores curarent*) and Ps. 44:17, *Pro patribus tuis nati sunt tibi filii; constitues eos principes super omnem terram*, in Douay's words as far as they run.
 
 [^3]: **C.** As printed, *Quantumcunque quidem inhabilis episcopus cum bullis papalibus fuerit presentatus* makes the bishop the one presented; the sense of the period (the bishop who does not obey is excommunicated) requires the unqualified man presented to the bishop, as if *episcopo*. The English gives that sense with "[the man]"; the print may have lost *quis* or read *episcopus* for *episcopo* (290.21). *Ymmo … papa providente*: a further case, the pope's direct provision of a curate whom no patron presented.
 
@@ -73,7 +73,7 @@ The third example is on the side of the circumstance of the persecuting work. Fo
 
 [^6]: **T.** *Oculis* is Poole's (291.3); the manuscript reads *caulis*, "lost thus in the pastors' folds", which also construes. The print stands.
 
-[^7]: **T/S.** *Lenitate* is Poole's (291.14); the manuscript reads *levitate*, "with a father's levity". Jerome: Poole (291.15) cites *Dialogus adversus Pelagianos* i (LEDGER L39b-4, editor).
+[^7]: **T/S.** *Lenitate* is Poole's (291.14); the manuscript reads *levitate*, "with a father's levity". Jerome: Poole (291.15) cites *Dialogus adversus Pelagianos* I.22 (PL 23, 516B–C), where Eli rebuked his sons and was punished because he ought to have cast them out; the words *lenitate patris, non auctoritate pontificis* are Isidore's, *Quaest. in Vet. Test.*, In I Reg. 1.8 (PL 83, 393B) (LEDGER L39b-4, verified).
 
 [^8]: **C.** *Graduati*, CONTEXTUAL: here clergy holding cures by due title, graduates of the schools or men duly advanced, set against *ecclesiastici … desunt notabiliter* above; *ecclesiastici* (291.12, 291.25) here the clergy. *Examen infectivum*: the trial before the lay court, which infects them; such drawing of clerks before the king's justices was the wrong done in St Thomas's time (290.1–5).
 
@@ -83,7 +83,7 @@ The third example is on the side of the circumstance of the persecuting work. Fo
 
 [^11]: **S.** 1 Sam. 2:30, in Wyclif's words: he omits *Loquens* and *domus tua*, "thy house", reads *usque in eternum* for *usque in sempiternum*, and *quicunque honorabit me, gloriabo eum* for *quicumque glorificaverit me, glorificabo eum*, "whosoever shall glorify me, him will I glorify".
 
-[^12]: **T/S.** *Xxxvi.* is Poole's (292.5); the manuscript reads *tercio*, "in the third [chapter]". Poole refers to f. 87 B, in ch. 36 (LEDGER L39b-5, editor).
+[^12]: **T/S.** *Xxxvi.* is Poole's (292.5); the manuscript reads *tercio*, "in the third [chapter]". Poole refers to f. 87 B, in ch. 36 (LEDGER L39b-5, verified).
 
 [^13]: **T.** *Illicitum* is Poole's (292.16); the manuscript reads *licitum*, "whose practice was once lawful, now just", which loses the contrast (eating swine's flesh, once forbidden, now just).
 

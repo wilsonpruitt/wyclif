@@ -67,13 +67,13 @@ From these things it is clear that the spiritual house of the church, when built
 
 ## Notes
 
-[^1]: **C/S.** *Argumenti*: the objection opened at the head of ch. 38, that a Christian must resist even to death the taking away of church goods; Poole (285.6): the argument of this chapter is directed against it (cf. f. 97 B below): since the church's nature is spiritual, martyrdom cannot be reached in defence of temporal possessions (LEDGER L39a-1, editor). The three things are taken up at 285.7, 289.21 (*Secundo principaliter*) and 293.12 (*Ex istis tercio*).
+[^1]: **C/S.** *Argumenti*: the objection opened at the head of ch. 38, that a Christian must resist even to death the taking away of church goods; Poole (285.6): the argument of this chapter is directed against it (cf. f. 97 B below): since the church's nature is spiritual, martyrdom cannot be reached in defence of temporal possessions (LEDGER L39a-1, verified). The three things are taken up at 285.7, 289.21 (*Secundo principaliter*) and 293.12 (*Ex istis tercio*).
 
 [^2]: **T.** *Abiurarunt*, "forswore", is Poole's for *cod. abivierunt* (285.17), which gives no verb; and *conformiter ad conversacionem* is his order for *cod. ad conversacionem conformiter* (285.15), with the same sense. *Ut patet inferius*: a later place, not identified here.
 
-[^3]: **S.** Matt. 16:18, Douay, but Wyclif omits *meam*, "my"; "expounded above": Poole (285.20) refers to f. 92 C, the exposition in ch. 38 (LEDGER L39a-2, editor).
+[^3]: **S.** Matt. 16:18, Douay, but Wyclif omits *meam*, "my"; "expounded above": Poole (285.20) refers to f. 92 C, the exposition in ch. 38 (LEDGER L39a-2, verified).
 
-[^4]: **T/C.** As printed, the conclusion reads *edificacio profectus ecclesie* without the *et* of the premiss (*edificacio et profectus*, 285.22); "[and]" is supplied from it, and a word may have been lost at 285.26. On goods of nature against goods of fortune, Poole (285.24) compares f. 29 B, C (ch. 13) (LEDGER L39a-3, editor).
+[^4]: **T/C.** As printed, the conclusion reads *edificacio profectus ecclesie* without the *et* of the premiss (*edificacio et profectus*, 285.22); "[and]" is supplied from it, and a word may have been lost at 285.26. On goods of nature against goods of fortune, Poole (285.24) compares f. 29 B, C (ch. 13) (LEDGER L39a-3, verified).
 
 [^5]: **S/T.** 2 Cor. 5:1, in Wyclif's short form: he omits *huius habitationis*, "of this habitation", and *domum non manufactam …*, and reads *a Deo* for the Vulgate's *ex Deo*. *Nostra* (286.1) is Poole's, agreeing with the Vulgate; the manuscript reads *vestra*, "your earthly house".
 
@@ -87,11 +87,11 @@ From these things it is clear that the spiritual house of the church, when built
 
 [^10]: **S/T.** 1 Cor. 11:22: Wyclif reads *Numquid non domos habetis ad manducandum* and omits *et bibendum*, "and to drink"; the English follows his Latin within Douay's wording. *Aut* (287.28) is Poole's, as the Vulgate; the manuscript reads *autem*.
 
-[^11]: **T/S.** The words *secundo modo dicte, non tamen sunt pars huius ecclesie* (288.11) were added in the margin by the second hand (Poole: *Verba secundo et sequentia usque ad huius ecclesie 2da manu in margine addita sunt*). Without them the sentence reads "although the foreknown are in faith and grace according to present justice, and so part of the church, as Augustine shows": the distinction between the two churches is the corrector's text. **S.** Augustine, *De doctrina christiana* III.32.45, the second rule of Tyconius, on the Lord's bipartite body (Poole, 288.12; LEDGER L39a-4, editor).
+[^11]: **T/S.** The words *secundo modo dicte, non tamen sunt pars huius ecclesie* (288.11) were added in the margin by the second hand (Poole: *Verba secundo et sequentia usque ad huius ecclesie 2da manu in margine addita sunt*). Without them the sentence reads "although the foreknown are in faith and grace according to present justice, and so part of the church, as Augustine shows": the distinction between the two churches is the corrector's text. **S.** Augustine, *De doctrina christiana* III.32.45, the second rule of Tyconius, on the Lord's bipartite body (Poole, 288.12; PL 34, 82–83; LEDGER L39a-4, verified).
 
 [^12]: **S.** Eph. 5:25, Douay, but Wyclif's *sicut Christus ecclesiam* lacks the Vulgate's *et* and *dilexit* ("as Christ also loved the church"), and he reads *et tradidit semet ipsum* for *et seipsum tradidit*.
 
-[^13]: **S.** John 6:59 (Vulgate numbering; Douay 6:59). "Our daily bread", Luke 11:3 (Poole, 288.21). Poole (288.20) remarks that Augustine's exposition of the Lord's Prayer hardly justifies so precise an identification of the bread with Christ and Scripture: *De sermone Domini in monte* II.7.25–27 (LEDGER L39a-5, editor).
+[^13]: **S.** John 6:59 (Vulgate numbering; Douay 6:59). "Our daily bread", Luke 11:3 (Poole, 288.21). Poole (288.20) remarks that Augustine's exposition of the Lord's Prayer hardly justifies so precise an identification of the bread with Christ and Scripture: *De sermone Domini in monte* II.7.25–27 (PL 34, 1279–1281, where Augustine settles on the divine precepts; LEDGER L39a-5, verified).
 
 [^14]: **S.** *Super hanc petram* echoes Matt. 16:18 (Poole, 288.29) and *fundamentum quo aliud nemo ponere potest* 1 Cor. 3:11 (Poole, 289.1), Douay "other foundation no man can lay"; both are given unquoted in Wyclif's syntax.
 

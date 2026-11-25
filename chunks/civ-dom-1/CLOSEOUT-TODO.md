@@ -20,3 +20,5 @@
 - L35b-2: *Statutes of the Realm* i. 71 inferred (p. 70 image read); confirm the page.
 - L38b-1: Lechler *De off. past.* p. 13 (worked out from OCR spacing) vs Poole p. 14 — check the scan.
 - 39-? Poole's foot "22. Cantuariensis: ed. Cantur'" — *ed.* not *cod.*: check the p. 2xx plate and say what Poole means.
+- 39-c n1: Hagar persecuted by Sara is Gen 16:6 (Augustine); Wyclif's Gen. xxi / Poole's Gal 4:29 = the expulsion — add a clause?
+- 39-b 291.7: Poole's foot ff. 47 C–48 A for 'said above in ch. 20' (appeals) — carry it?
