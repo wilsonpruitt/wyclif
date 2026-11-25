@@ -65,3 +65,28 @@ Classes: 1 terms · 2 connectives · 3 medieval sense · 4 construal, or a note 
 ## Totals R19
 
 Error 0; weak 14 (class 1 ×4, class 2 ×1, class 3 ×5, class 4 ×4). Opus, check rows 5, 11, 12 (new notes: renumber after insertion) and row 13 (low confidence).
+
+## Verified and applied 2026-11-24
+
+Opus, per CLOSEOUT-PROMPTS § V. Every row read against the Latin and the English in the chunk; CARD read; GLOSSARY grepped (*nimis*, *pertinaciter*, *convenire*, *communicare*, *pseudosentencia*, *sentencia (verborum, scripture)*). Lint after: 124 chunks, 0 problems. LEDGER.md not touched (no row cites a renumbered note: 44-c rows cite nn. 1, 2, 5, 8).
+
+| # | chunk | verdict | how / why |
+|---|---|---|---|
+| 1 | 44-a | applied | "from any human law" → "concerning any human law": *de* is not source here (n. 8's reading). |
+| 2 | 44-a | applied-adjusted | "carries full conviction for the sense", the rendering already used for *plenam fidem dare* at 2.30 (REVIEW-prol-01a row 13) and *dent fidem* at 8 (02-a), not the proposed "wins full credence". |
+| 3 | 44-b | applied | *eximitur ad denominacionem*: "singled out … for the naming". |
+| 4 | 44-c | applied | *Illa autem falsa*: adversative, the exception to "every truth is catholic": "But". |
+| 5 | 44-c | applied-adjusted | New C note 12 at "which is [to teach] sin.", shorter than proposed: the relative takes the teaching (the bracket) or the thing taught (that men sin is sin, in its second being, n. 11); the bracket follows 406.14. Old nn. 12–15 renumbered 13–16; transcription-note refs (n. 12), (n. 13) → (n. 13), (n. 14). |
+| 6 | 44-d | applied-adjusted | "that it must be that every man does the law of Christ": *oportet* as necessity, the inserted "[grant]" gone; the proposed "every man must do" reads as obligation, which is no absurdity and loses the objection. |
+| 7 | 44-d | applied | "cannot depart from error". |
+| 8 | 44-e | applied | *preficiendo*: "in appointing". |
+| 9 | 44-e | applied | *conveniat* (transitive, legal): "summons"; the *convenire (in)* "agree" row is another verb. |
+| 10 | 44-e | applied-adjusted | Word order kept: "because he [exceedingly]{g:nimis} [pertinaciously]{g:pertinaciter} defends", the chunk's only *nimis*, now tagged. ("Too" was excess, not "also", but the row's default is "exceedingly".) |
+| 11 | 44-f | applied-adjusted | No new note: *solus ipse* is masculine, so the proposed alternative "it alone" (Scripture) is excluded by grammar and the construal is not doubtful. A sentence added to n. 9 (which already says the rule "holds of God alone"): *solus ipse* takes up *de Deo*; God alone, properly, is Scripture, and an apostle's writing is believed as his teaching. No renumbering. |
+| 12 | 44-f | applied-adjusted | The CONTEXTUAL C note for *communicant* folded into n. 13, which is anchored at the end of the same sentence; no new note, no renumbering. |
+| 13 | 44-f | applied | "writing this sense", in the chain with 418.7, 418.10, 418.17; n. 1 now lists 417.34 with them. |
+| 14 | 44-f | applied | "[false teaching]{g:pseudosentencia}" (first tag of the key in the volume). |
+
+Also fixed in 44-f's transcription notes: a stale "(plate n0457; n. 18" for the *soli illi … illi* note, which is n. 15.
+
+Totals: applied 8, applied-adjusted 6, rejected 0.
