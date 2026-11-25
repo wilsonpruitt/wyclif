@@ -93,11 +93,11 @@ Chapter 44 proves that the law of Christ, without human law superadded, suffices
 
 [^10]: **C/T.** The chapter's fourth means is "prudent fraternal correction" (*prudens fraterna correccio*, 323), which it divides as a twofold reproof, special and general (328, 331); the registrum calls it *prudens hortacio*, which *illam* takes up. *Fraterna* (458.4) was added by the second hand; *specialem* is Poole's for the manuscript's *speciale*.
 
-[^11]: **R.** Poole (344.29, in the chapter) notes that of this threefold proof "there is no trace in the text": the chapter gives the case at 345 without three proofs (LEDGER Lregd-1, editor). *Anglicana* is Poole's for the manuscript's *Angliga*; *auferre* for its *auferri*.
+[^11]: **R.** Poole (344.29, in the chapter) notes that of this threefold proof "there is no trace in the text": the chapter gives the case at 345 without three proofs (LEDGER Lregd-1, verified). *Anglicana* is Poole's for the manuscript's *Angliga*; *auferre* for its *auferri*.
 
 [^12]: **T.** *Donare* is Poole's; the manuscript reads *dotare*, "endow". The chapter: God "cannot impart anything to the church except on condition that it duly serve God" (345–346).
 
-[^13]: **R/C.** At 458.22 Poole marks "an error in the subdivision here", referring to his note at 344.29: the registrum counts the maxim and the convertibility as the first two of the six, so that its third is the chapter's third, *nulla lex …* (347); its fourth, *Legifer noster …*, is the chapter's fifth conclusion (348.25), the chapter's fourth, that only the law of sin is opposed to the law of God (348), being passed over (LEDGER Lregd-2, editor).
+[^13]: **R/C.** At 458.22 Poole marks "an error in the subdivision here", referring to his note at 344.29: the registrum counts the maxim and the convertibility as the first two of the six, so that its third is the chapter's third, *nulla lex …* (347); its fourth, *Legifer noster …*, is the chapter's fifth conclusion (348.25), the chapter's fourth, that only the law of sin is opposed to the law of God (348), being passed over (LEDGER Lregd-2, verified).
 
 [^14]: **C.** The chapter returns "to the second sophistical reply" (*ad secundam responsionem sophisticam*, 353), that a priest is bound to prosecute for the right of the church (338); the registrum calls it the second excuse.
 

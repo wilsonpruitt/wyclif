@@ -31,5 +31,5 @@
 - [x] 27: 43-h 43-i 44-a 44-b
 - [x] 28: 44-c 44-d 44-e 44-f
 - [x] 29: 44-g 44-h 44-i 44-j
-- [ ] 30: 44-k 44-l reg-a reg-b
-- [ ] 31: reg-c reg-d
+- [x] 30: 44-k 44-l reg-a reg-b
+- [x] 31: reg-c reg-d

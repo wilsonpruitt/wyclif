@@ -40,3 +40,4 @@
 - reg-c 452.25 print *xiii. 11* (transcription *ii*) and 452.28 *i Reg.* (print arabic 1?): fix after wave 30 lands (no relatin under a writer).
 - reg-d: the registrum's explicit (460.13–14) falls outside every chunk — decide whether reg-d carries it.
 - reg-d ch. 40: the chapter's 'eightfold excommunication' not located.
+- L44l-3 (Origen, Hom. in Iesu Nave 20): verified from the English *Philocalia* 12 (Greek), not Rufinus's Latin — read Rufinus (PG 12) to confirm.

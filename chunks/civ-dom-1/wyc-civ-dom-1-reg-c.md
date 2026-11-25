@@ -99,7 +99,7 @@ Chapter 35, raising the doubt whether it may happen that a man [gives]{g:dare} t
 
 [^7]: **C.** *Sentencia*, CONTEXTUAL (teaching / sentence): here each teaching, the chapter's two "ways", for election and for hereditary right (209–212). *Et* (453.16) is Poole's addition.
 
-[^8]: **R.** *Tercio vero*: Poole (453.24) notes that his margin at p. 217 numbers this part as the fourth division of the chapter, misreading the *patet tercio* of p. 216, which opens the third subdivision of the preceding part; the registrum's third part is the promise to the imitating sons (Rom. 4:16) and the perplexity of the legists, 217.3–218.19 (LEDGER Lregc-1, editor).
+[^8]: **R.** *Tercio vero*: Poole (453.24) notes that his margin at p. 217 numbers this part as the fourth division of the chapter, misreading the *patet tercio* of p. 216, which opens the third subdivision of the preceding part; the registrum's third part is the promise to the imitating sons (Rom. 4:16) and the perplexity of the legists, 217.3–218.19 (LEDGER Lregc-1, verified).
 
 [^9]: **C.** *Ex defectu principii non dominii*, so printed: taken as "for want of the principle, not of lordship", the principle being the chapter's law of charity, "the cause, of itself, of reigning", to which those who rely on universal human principles do not attend (217.25–30). The phrase may instead be one genitive, "for want of the principle of non-lordship"; the first reading gives the chapter's sense.
 
@@ -111,7 +111,7 @@ Chapter 35, raising the doubt whether it may happen that a man [gives]{g:dare} t
 
 [^13]: **T/C.** *Nobilissimis* is Poole's; the manuscript reads *novissimis*, "the last". The highest servitude is that of the world's rich, servants of the world (236–237).
 
-[^14]: **T.** *Non* is Poole's; the manuscript reads *sic*, "[that they are] so", which reverses the sense. Poole refers to the chapter's opening, *et videtur quod non* (240.32) (LEDGER Lregc-2, editor).
+[^14]: **T.** *Non* is Poole's; the manuscript reads *sic*, "[that they are] so", which reverses the sense. Poole refers to the chapter's opening, *et videtur quod non* (240.32) (LEDGER Lregc-2, verified).
 
 [^15]: **C.** *Causa huius servitutis* is taken as nominative, with *genitus*: the son is a servant by inheritance only if he is like his father and himself a cause of the servitude, as the chapter's first argument asks of the son "his own fault, or a cause" (241). It may instead be dative with *conformis*: "conformable to the father and to the cause of this servitude".
 
