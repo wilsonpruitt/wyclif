@@ -49,33 +49,33 @@ Hence the archdeacon, on the Sext, *On Exceptions*, the chapter *Pia*, on the wo
 
 ## Notes
 
-[^1]: **S.** Matt. 18:15, in Wyclif's short form: the Vulgate has *Si autem peccaverit in te frater tuus, vade, et corripe eum inter te, et ipsum solum*, Douay "But if thy brother shall offend against thee, go, and rebuke him between thee and him alone"; the English gives Douay's words for what Wyclif keeps. *Ut exponitur inferius*: Poole (303.14) refers to ff. 107 B–108 C (LEDGER L40b-1, editor).
+[^1]: **S.** Matt. 18:15, in Wyclif's short form: the Vulgate has *Si autem peccaverit in te frater tuus, vade, et corripe eum inter te, et ipsum solum*, Douay "But if thy brother shall offend against thee, go, and rebuke him between thee and him alone"; the English gives Douay's words for what Wyclif keeps. *Ut exponitur inferius*: Poole (303.14) refers to ff. 107 B–108 C (LEDGER L40b-1, verified).
 
 [^2]: **C.** *Vindicacioni proprie innuere*, printed so, has no construction of its own; taken as an infinitive of purpose, "to point [the lesson] at one's own vengeance", i.e. that the command to forgive bears on wrongs to oneself, against the correction of the preceding clause. *Septuagesies sepcies* is Wyclif's form for Matt. 18:22, *septuagies septies*, Douay "seventy times seven times".
 
-[^3]: **S/T.** Augustine, sermon 83 (Maurist; *Sermo* 15 *de verbis Domini*) chs. 5–6 §§6–7: seventy-seven as eleven taken seven times, the law in ten, sin in eleven, seven for the whole (Poole, 303.18, who prints the passage, vol. v. 450; LEDGER L40b-2, editor). *Septennarius* (303.19) is Poole's; the manuscript reads *septuagesimus*.
+[^3]: **S/T.** Augustine, sermon 83 (Maurist; *Sermo* 15 *de verbis Domini*) chs. 5–6 §§6–7: seventy-seven as eleven taken seven times, the law in ten, sin in eleven, seven for the whole (Poole, 303.18, who prints the passage, vol. v. 450; PL 38, 517–518; LEDGER L40b-2, verified). *Septennarius* (303.19) is Poole's; the manuscript reads *septuagesimus*.
 
 [^4]: **S.** Exod. 32:28, where the sons of Levi kill "about three and twenty thousand men" at Moses' word; Wyclif ascribes the killing to Moses. Num. 12:1, 9–10; 12:3, Douay, without *enim* ("For"); 12:13, where Wyclif reads *ad Deum* for the Vulgate's *ad Dominum* and drops the vocative *Deus*, Douay "O God". Douay's "Mary" is Miriam.
 
-[^5]: **S.** Matt. 4:10, Douay "Begone, Satan". Chrysostom, *Hom. in Matth.* 13.3, on Matt. 4:8–10 (Poole, 304.16, Montfaucon vii. 172 A, B; LEDGER L40b-3, editor). *Verba predicta*, "the words aforesaid", introduces words that follow; the phrase is printed so.
+[^5]: **S.** Matt. 4:10, Douay "Begone, Satan". Chrysostom on Matt. 4:10: Wyclif's words are those of the pseudo-Chrysostom *Opus imperfectum in Matthaeum*, hom. 5, as cited in Aquinas, *Catena in Mt.* 4 l. 4 (*nostras quidem iniurias magnanimiter sustinere, Dei autem iniurias nec usque ad auditum sufferre*); Poole (304.16) gives the genuine *Hom. in Matth.* 13.3 (Montfaucon vii. 172 A, B), which has the matter but not the words (LEDGER L40b-3, verified). *Verba predicta*, "the words aforesaid", introduces words that follow; the phrase is printed so.
 
 [^6]: **S.** Luke 23:34: Wyclif reads *ignosce illis, quia nesciunt quod faciunt* where the Vulgate has *dimitte illis: non enim sciunt quid faciunt*, Douay "Father, forgive them, for they know not what they do"; the English follows his Latin.
 
-[^7]: **S.** Gratian, C. 23 q. 4 c. 26, from Ambrose, *Expositio evangelii secundum Lucam* vii. 27 (Poole, 304.32, Friedberg i. 911, PL 15:1706 A; LEDGER L40b-4, editor; the modern form of the canon is ours). Luke 9:54–55: the disciples' question is 9:54, the rebuke 9:55.
+[^7]: **S.** Gratian, C. 23 q. 4 c. 26, from Ambrose, *Expositio evangelii secundum Lucam* vii. 27 (Poole, 304.32, Friedberg i. 911, PL 15:1706 A; LEDGER L40b-4, verified; the modern form of the canon is ours). Luke 9:54–55: the disciples' question is 9:54, the rebuke 9:55.
 
 [^8]: **T.** *Anathematis* (305.15) runs on at the line break (*malediccionem* / *anathematis invexisti*, plate n0344, Poole's italic run); an early transcription had lost it, restored 2026-11-24.
 
-[^9]: **S.** Gratian, C. 23 q. 4 c. 27, *Pro iniuria propria episcopo aliquem excommunicare non licet* (Friedberg i. 912), from Gregory the Great, *Registrum* ii. 49 (Poole, 305.4, vol. ii. 613 C, D; LEDGER L40b-5, editor; the modern form is ours).
+[^9]: **S.** Gratian, C. 23 q. 4 c. 27, *Pro iniuria propria episcopo aliquem excommunicare non licet* (Friedberg i. 912), from Gregory the Great, *Registrum* ii. 49 (Poole, 305.4, vol. ii. 613 C, D; PL 77, 591A; LEDGER L40b-5, verified; the modern form is ours).
 
-[^10]: **S.** The ordinary gloss of Johannes Teutonicus on the same canon (Poole, 305.21, Paris 1561, pp. 1372 D–1373 A; LEDGER L40b-6, editor). *De occidendis* is C. 23 q. 5 c. 8 (Poole, 305.23, Friedberg i. 932; LEDGER L40b-7, editor). "Causa 4, question 3" is C. 4 q. 4 c. 1 (Friedberg i. 541): Poole (305.24) explains the number by the second and third *quaestiones* standing under one head in the text (LEDGER L40b-8, editor).
+[^10]: **S.** The ordinary gloss of Johannes Teutonicus on the same canon (Poole, 305.21, Paris 1561, pp. 1372 D–1373 A; LEDGER L40b-6, editor). *De occidendis* is C. 23 q. 5 c. 8 (Poole, 305.23, Friedberg i. 932; LEDGER L40b-7, verified). "Causa 4, question 3" is C. 4 q. 4 c. 1 (Friedberg i. 541): Poole (305.24) explains the number by the second and third *quaestiones* standing under one head in the text (LEDGER L40b-8, verified).
 
 [^11]: **S.** *Archidiaconus*: Guido de Baysio, archdeacon of Bologna, gloss on the Sext, *De exceptionibus* (VI 2.12.1, *Pia*), Paris 1561, p. 364 (Poole, 306.14; LEDGER L40b-9, editor; the modern form is ours). Poole notes that the canonists divided on whether excommunication could be pronounced for anything but contumacy; the gloss on C. 11 q. 3 c. 8 *Episcopi* supports Wyclif, those on C. 11 q. 3 c. 41, C. 17 q. 4 c. 23 and X 5.40.23 do not.
 
-[^12]: **S/C.** *Sentencia*, CONTEXTUAL: here and in *sentencia Salvatoris* the teaching held, not a judicial sentence. Huguccio: Poole (306.20) refers to Schulte, *Geschichte der Quellen*, i. 156 ff. (LEDGER L40b-10, editor). Innocent is presumably Innocent IV, the canonist (LEDGER L40b-11, to be checked). The manuscript adds *inquit* after *dicit* (306.19).
+[^12]: **S/C.** *Sentencia*, CONTEXTUAL: here and in *sentencia Salvatoris* the teaching held, not a judicial sentence. Huguccio: Poole (306.20) refers to Schulte, *Geschichte der Quellen*, i. 156 ff., §37 (LEDGER L40b-10, verified). Innocent is presumably Innocent IV, the canonist; the words are not traced in his *Apparatus* (LEDGER L40b-11, untraced). The manuscript adds *inquit* after *dicit* (306.19).
 
-[^13]: **S.** "No one is crowned without perseverance", under Gregory's name; cf. 2 Tim. 2:5 (LEDGER L40b-12, to be checked).
+[^13]: **S.** "No one is crowned without perseverance", under Gregory's name; cf. 2 Tim. 2:5; not found in Gregory, whose nearest is *Moralia* I.37, *incassum quippe bonum agitur si ante terminum vitae deseratur* (LEDGER L40b-12, untraced).
 
-[^14]: **S/T.** Gratian, C. 11 q. 3 c. 41, *Nemo episcoporum* (Poole, 307.10, Friedberg i. 655; LEDGER L40b-13, editor; the modern form is ours). *XI.* is Poole's (307.10); the manuscript reads *2^a*. The stop after *certa* is printed so.
+[^14]: **S/T.** Gratian, C. 11 q. 3 c. 41, *Nemo episcoporum* (Poole, 307.10, Friedberg i. 655; LEDGER L40b-13, verified; the modern form is ours). *XI.* is Poole's (307.10); the manuscript reads *2^a*. The stop after *certa* is printed so.
 
 [^15]: **C.** The last clause has no subject and no connective: *nunquam debet excommunicare* is taken as the rule the unjust excommunicator breaks, "[while one] ought never …". A word (*cum*, *et quilibet*) may have dropped; the print stands.
 

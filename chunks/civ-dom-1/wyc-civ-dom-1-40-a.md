@@ -69,25 +69,25 @@ Again, every Christian, as avenger of [wrong]{g:iniuria}, ought with respect to 
 
 [^1]: **T.** *Primo* (299.16) is added in the margin by the second hand (Poole: *primo in marg. additum 2da manu*).
 
-[^2]: **S.** Augustine, *De diversis quaestionibus LXXXIII*, q. 3: *Nullo sapiente homine auctore fit homo deterior*; Wyclif's short form drops *homine auctore* (Poole, 299.24, vol. vi. 1 C; LEDGER L40a-1, editor).
+[^2]: **S.** Augustine, *De diversis quaestionibus LXXXIII*, q. 3: *Nullo sapiente homine auctore fit homo deterior*; Wyclif's short form drops *homine auctore* (Poole, 299.24, vol. vi. 1 C; PL 40, 11; LEDGER L40a-1, verified).
 
 [^3]: **T/C.** *Casa* is printed so (299.30; plate n0338), Poole's misprint for *casu*; translated as *casu*. *Confirmiter cum se ipso* is taken as *conformiter*: he must will the excommunication done to the other as he would will it done to himself, the neighbour loved as oneself.
 
 [^4]: **T.** *Excommunicacionem* is Poole's conjecture (300.12); the manuscript reads *ecclesiam*, "and this I call the church", which leaves *ad cuius rectitudinem … ex parte excommunicantis* without its subject. Of the three excommunications, the first (active, the sinner's own act) and its passive counterpart (the penalty God inflicts) are set apart from this third, the church's denunciation.
 
-[^5]: **S/C.** The three conditions of martyrdom are those of 39-c (293.12 ff.); Poole (300.15) refers to f. 96 A–C (LEDGER L40a-2, editor). *Invidia*, ill-will (the hatred that is the opposite of charity), is the term set against the martyr's charitable patience: the excommunicated man is the one who persists in it. So *invidiam fraternam* at 301.1, ill-will toward the brethren, against *caritatem fraternam*.
+[^5]: **S/C.** The three conditions of martyrdom are those of 39-c (293.12 ff.); Poole (300.15) refers to f. 96 A–C (LEDGER L40a-2, verified). *Invidia*, ill-will (the hatred that is the opposite of charity), is the term set against the martyr's charitable patience: the excommunicated man is the one who persists in it. So *invidiam fraternam* at 301.1, ill-will toward the brethren, against *caritatem fraternam*.
 
 [^6]: **T.** The words from *finalibus causis* to *pena dampnati* (300.25–26) are written in the lower margin of the manuscript (Poole: *in margine inferiori adscripta sunt*; he does not name the hand).
 
-[^7]: **S/C.** *De quo posterius*: Poole (300.28) refers to ff. 107 B–108 C, the threefold correction of Matt. 18:15–17 (LEDGER L40a-3, editor). *Quia a fidelium communione proscripcio* has no verb; "since [it is]" supplies it.
+[^7]: **S/C.** *De quo posterius*: Poole (300.28) refers to ff. 107 B–108 C, the threefold correction of Matt. 18:15–17 (LEDGER L40a-3, verified). *Quia a fidelium communione proscripcio* has no verb; "since [it is]" supplies it.
 
 [^8]: **C.** The third condition is the justice of the church that executes: one cannot be put outside a communion that is not there, so the sentence presupposes the church, even when he who pronounces it is foreknown (Poole's margin: "even though he who declares its sentence be wicked").
 
 [^9]: **C.** *Mitigatur accipere* is printed so (301.7; plate n0340; no reading at the foot) and is hard to construe: "he is softened [so as] to accept". The verb may have been drawn from *mitigatur* at the end of the sentence, in place of *debet* or *meretur*; the print stands.
 
-[^10]: **S/G.** *Communicacio fidelium*, sharing with the faithful: the fellowship from which the excommunicated man is barred, under the volume's word for sharing. On *ponunt quidam*, Poole (301.18) notes that the canon law raises the question whether a layman may excommunicate and decides it in the negative (D. 96 c. 1, Friedberg i. 337; the modern form is ours), and refers to the gloss on the Extravagantes, *De electione*, tit. 1 c. 2, *vel personis* (Paris, 1561) (LEDGER L40a-4, editor).
+[^10]: **S/G.** *Communicacio fidelium*, sharing with the faithful: the fellowship from which the excommunicated man is barred, under the volume's word for sharing. On *ponunt quidam*, Poole (301.18) notes that the canon law raises the question whether a layman may excommunicate and decides it in the negative (D. 96 c. 1, Friedberg i. 337; the modern form is ours), and refers to the gloss on the Extravagantes, *De electione*, tit. 1 c. 2, *vel personis* (Paris, 1561); D. 96 c. 1 §2 asks *si licuit laico homini anathema … dictare*, and the synod answers *Non licuit* (LEDGER L40a-4, verified).
 
-[^11]: **S.** *Parisiensis*: William of Auvergne, bishop of Paris, *De sacramento ordinis* 12 (Poole, 301.28, *Opera*, Venice 1591, p. 518); Wyclif names the book *de Sacramentis* (LEDGER L40a-5, editor).
+[^11]: **S.** *Parisiensis*: William of Auvergne, bishop of Paris, *De sacramento ordinis* 12 (Poole, 301.28, *Opera*, Venice 1591, p. 518); Wyclif names the book *de Sacramentis* (ch. 12 argues against those who hold *bonos non posse excommunicari*; LEDGER L40a-5, verified).
 
 [^12]: **C.** *Inconveniens*, CONTEXTUAL: here the absurdity in argument. *Per deducens* is elliptical, *per [argumentum] deducens*. The *Contra* that follows begins the deduction from the supposed Peter.
 

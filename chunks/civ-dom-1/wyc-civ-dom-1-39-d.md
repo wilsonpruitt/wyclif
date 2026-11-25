@@ -35,17 +35,17 @@ From these things it is gathered that [martyrdom] would be made not for goods of
 
 [^2]: **T.** The words from *perderet* to *subiret mortem* (*perderet hoc iocale et viveret, ex posicione quod pocius subiret mortem*, 297.19–20) are added in the margin by the second hand (Poole: *in margine addita 2da manu*); without them the first hand's question breaks off at *pocius subiret mortem quam*. The quoted argument that follows is the position of one who answers "death"; Wyclif replies to it with *Sed data hac parte*.
 
-[^3]: **S/C.** 1 Cor. 13:7, *omnia suffert*, Douay "beareth all things". Chapter 15, on the law of charity: Poole (297.33) refers to f. 35 C (LEDGER L39d-1, editor). *Debent* is plural with no expressed subject: Peter and those in his case.
+[^3]: **S/C.** 1 Cor. 13:7, *omnia suffert*, Douay "beareth all things". Chapter 15, on the law of charity: Poole (297.33) refers to f. 35 C (LEDGER L39d-1, verified). *Debent* is plural with no expressed subject: Peter and those in his case.
 
 [^4]: **T/C.** *Invadente* is Poole's conjecture (298.3); the manuscript reads *inuente*. The ablative absolute is taken as the alternative to the killing: if the robber merely takes the jewel and Peter lives, his heirs are likelier to recover it.
 
 [^5]: **T/C.** *Veritas* is Poole's expansion of the manuscript's *v'is* (298.6). The *cum*-clause has no apodosis of its own unless *et per consequens* opens it; so construed here. The renunciation of civil standing "below" is Wyclif's remedy of the later chapters on the clergy's endowments.
 
-[^6]: **S/C.** The hundredfold is Matt. 19:29. Chapter 7: Poole (298.11) refers to f. 17 A–D (LEDGER L39d-2, editor); chapter 22: f. 51 D (298.13; LEDGER L39d-3, editor). *Super domino naturali* is printed so (plate n0337): taken as "in comparison with one who is lord by natural lordship"; *dominio* ("over natural lordship") would give the same sense.
+[^6]: **S/C.** The hundredfold is Matt. 19:29. Chapter 7: Poole (298.11) refers to f. 17 A–D (LEDGER L39d-2, verified); chapter 22: f. 51 D (298.13; LEDGER L39d-3, verified). *Super domino naturali* is printed so (plate n0337): taken as "in comparison with one who is lord by natural lordship"; *dominio* ("over natural lordship") would give the same sense.
 
 [^7]: **T/C.** *Fieret* is Poole's (298.15); the manuscript reads *fiet*, "will be made". The subject is understood from the chapter, martyrdom (so Poole's margin: "Martyrdom has nothing to do with temporal goods"). *Illi dampno*, "that loss", is the loss of life the martyr suffers.
 
-[^8]: **T.** *Nolunt* is Poole's conjecture (299.2); the manuscript reads *volentes*, which leaves *quare* without a finite verb. St Thomas is Becket, as in ch. 39 above (LEDGER L39d-4, to be checked).
+[^8]: **T.** *Nolunt* is Poole's conjecture (299.2); the manuscript reads *volentes*, which leaves *quare* without a finite verb. St Thomas is Becket, as in ch. 39 above (LEDGER L39d-4, verified).
 
 [^9]: **T/C.** *Punirentur* is Poole's (299.7) for the manuscript's *punirent*, which would make the prelates the ones punished by. *Reccius variantur*, "are more rightly varied", is obscure: perhaps that the parties to Becket's quarrel (the punishing lords, the punished clerics, the prelates) now stand otherwise, which the clerics plead as their excuse.
 
