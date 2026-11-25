@@ -65,9 +65,9 @@ Again, only a law teaching the art of loving God and neighbour is lawful, and it
 
 [^2]: **T/C.** *Concipiant populum† quod non sit maior tigurio per secundum quod non sit persona verbi* (423.1–2, so printed, plate n0462): the obelus is Poole's, and his foot has no comment. As printed it does not construe; the English gives it word for word. *Per secundum* seems to call for a lost *per primum*, and *populum* may hide it (our suggestion only, no sense proposed). The comparison is clear: as Christ's humanity does not err though the ignorant misconceive it, so Scripture is not false though the ignorant misread its copies.
 
-[^3]: **S.** Augustine on the inerrancy of the canonical Scriptures, where error lies in a faulty copy, the translator, or the reader: *Ep.* 82.1.3, to Jerome (LEDGER L44h-1, to be checked).
+[^3]: **S.** Augustine on the inerrancy of the canonical Scriptures, where error lies in a faulty copy, the translator, or the reader: *Ep.* 82.1.3, to Jerome (PL 33, 277: *vel mendosum esse codicem, vel interpretem non assecutum esse quod dictum est, vel me minime intellexisse*) (LEDGER L44h-1, verified).
 
-[^4]: **S.** Thomas Aquinas, *Summa theologiae* I q. 1 a. 10 ad 3 (Poole: "Summ. theol. I. i. 10"; vol. i. 618, ed. Migne) (LEDGER L44h-2, editor); the form "ad 3" is ours. "Thus the doctor" (*Hec doctor*) closes the quotation, as Poole's italics do.
+[^4]: **S.** Thomas Aquinas, *Summa theologiae* I q. 1 a. 10 ad 3 (Poole: "Summ. theol. I. i. 10"; vol. i. 618, ed. Migne) (LEDGER L44h-2, verified); the form "ad 3" is ours. "Thus the doctor" (*Hec doctor*) closes the quotation, as Poole's italics do.
 
 [^5]: **C.** The challenger's sophism turns on *est*, which is both "is" (*sum*) and "eats" (*edo*): he reads *Deus est* as "God eats" and so proves it false. *Volo* is Poole's for the manuscript's *nolo* (423.19).
 
@@ -85,7 +85,7 @@ Again, only a law teaching the art of loving God and neighbour is lawful, and it
 
 [^12]: **T.** *Solum* (425.25) is added in the margin by the second hand; without it the major says only that a law teaching the art of loving God and neighbour is lawful.
 
-[^13]: **S.** "From what has often been said": Poole, "V. supra, ff. 130 D, 131 A" (LEDGER L44h-3, editor). "The fourth conclusion": Poole's *quarta* for the manuscript's *qua* (425.32).
+[^13]: **S.** "From what has often been said": Poole, "V. supra, ff. 130 D, 131 A" (LEDGER L44h-3, verified). "The fourth conclusion": Poole's *quarta* for the manuscript's *qua* (425.32).
 
 ## Transcription notes
 
