@@ -69,13 +69,13 @@ This is [confirmed]{g:confirmatur} by that of Deut. 25:4, "Thou shalt not muzzle
 
 [^1]: **C.** *A tumultu indigno preposito* (325.24, so the plate n0364) is taken as "by an unworthy superior", with *a tumultu* of manner, "with uproar", answered by *cum tumultu* at the end of the clause; it may instead run *a tumultu indigno*, "by unworthy uproar", leaving *preposito* without a construction. *Warias* is *varias*. The *enim* takes up the pastors who plunder "in the noonday course" at the end of 41-b.
 
-[^2]: **S/C.** Bernard, *Sermons on the Canticles* 33 (Poole, 325.26: xxxiii. 4) (LEDGER L41c-1, editor). Joachim of Fiore is named with no place, and Poole gives none (LEDGER L41c-2, to-verify). Ps. 90:5–6 (Vulgate numbering): Wyclif joins the Vulgate's *ab incursu, et daemonio meridiano* (Douay "of invasion, or of the noonday devil") into one plague with *-que*, and the English follows him. The subject of *elicit* is taken to be Bernard; that of *est quarta*, the exacting of the first clause.
+[^2]: **S/C.** Bernard, *Sermons on the Canticles* 33.14–16 (PL 183, 958–959), where the four temptations of Ps. 90:5–6 are laid on the church's four ages; Poole (325.26) prints xxxiii. 4, but his column (Mabillon i. 1392 B–C) is § 14 (LEDGER L41c-1, verified). Joachim of Fiore is named with no place, and Poole gives none (LEDGER L41c-2, untraced). Ps. 90:5–6 (Vulgate numbering): Wyclif joins the Vulgate's *ab incursu, et daemonio meridiano* (Douay "of invasion, or of the noonday devil") into one plague with *-que*, and the English follows him. The subject of *elicit* is taken to be Bernard; that of *est quarta*, the exacting of the first clause.
 
 [^3]: **T.** *Suppressi* (326.2) is the second hand's correction in the margin; the first hand read *suspensi*, "hung up" (Poole).
 
 [^4]: **C/T.** *Communicacionibus* are the communions of the faithful (sacramental reception), not the sharing of goods of the volume's row; *purificacionibus*, the churching of women. *A sacramentalibus* is so printed (plate n0366) and has no construction: it is read as *ac* (or *aut*), "or sacramentals"; as printed it might be "apart from the sacramentals".
 
-[^5]: **S.** Poole (327.8) refers to f. 20 A, B of the manuscript; on his own count that folio falls near ch. 8 (f. 19 A, B at 333.3), not ch. 38 (ch. 39 stands at f. 97 D, 335.23), so either Wyclif's numeral or Poole's folio is in doubt (LEDGER L41c-3, editor).
+[^5]: **S.** Wyclif's chapter 38 is right: the apostles' manual labour (Acts 18:3; 20:33–34; 1 Cor. 4:12) and Paul's forgoing his keep at Corinth for its avarice (2 Cor. 11) stand there, f. 91 A–B (277.12–30). Poole (327.8) prints f. 20 A, B, at the turn of chs. 8 and 9, which has none of this matter: his folio is a slip (LEDGER L41c-3, verified).
 
 [^6]: **S.** Acts 13:46–47: Wyclif reads *repellitis verbum* for the Vulgate's *repellitis illud* (Douay "you reject it") and omits *Dominus* in 13:47 (Douay "For so the Lord hath commanded us"); the English follows his Latin. Verse 51 is the Vulgate's.
 
@@ -85,7 +85,7 @@ This is [confirmed]{g:confirmatur} by that of Deut. 25:4, "Thou shalt not muzzle
 
 [^9]: **T.** *Marc.* (328.10) is the second hand's correction of *Math.*: the first hand cited Matthew for the rod as well.
 
-[^10]: **S/C.** Augustine, *De consensu evangelistarum*: Poole (328.10) gives ii. 30, §§ 71–74, where Wyclif's *De Concordancia* has book iii (LEDGER L41c-4, editor). The Vulgate reads *virgam* in all three places (Matt. 10:10 and Luke 9:3 *neque virgam*, Mark 6:8 *nisi virgam tantum*): the *baculus / virga* distinction is Wyclif's, with Augustine's harmony as his warrant. *Potencia*, CONTEXTUAL: here "power", not potency.
+[^10]: **S/C.** Augustine, *De consensu evangelistarum*: Poole (328.10) gives ii. 30, §§ 71–74, where Wyclif's *De Concordancia* has book iii (PL 34, 1113 f., where 1 Cor. 4:21 is also cited; LEDGER L41c-4, verified). The Vulgate reads *virgam* in all three places (Matt. 10:10 and Luke 9:3 *neque virgam*, Mark 6:8 *nisi virgam tantum*): the *baculus / virga* distinction is Wyclif's, with Augustine's harmony as his warrant. *Potencia*, CONTEXTUAL: here "power", not potency.
 
 [^11]: **C.** *Per se notum*, "known of itself", self-evident: the CONTEXTUAL *per se* in its first sense. *Que tempore … debet communitas de patria … subveniri* has no clear construction: it is taken as "he ought … to be relieved by the community", *communitas* standing as agent; the sense, that the country he defends owes the soldier his keep, is not in doubt. The fourth means is the last of the four in 41-b, prudent fraternal correction.
 

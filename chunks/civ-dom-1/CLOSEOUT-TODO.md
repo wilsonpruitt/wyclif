@@ -25,5 +25,5 @@
 - L40b-11 (Innocent IV, *pro solo crimine*), L40b-12 (Gregory, no crown without perseverance; nearest *Moralia* I.37): untraced.
 - Canonist glosses left editor (Johannes Teutonicus, Guido de Baysio, Hostiensis: L40b-6, L40b-9, L40c-2/4): no readable text found online.
 - L40d-2 (Thilo), L41a-7/9 (Peckham MS): editor, unreachable.
-- 42-a 327.8: Wyclif's 'ch. 38' vs Poole f. 20 A–B (≈ ch. 8 by folio); ch. 39 at f. 97 D — settle.
 - 334.32 old-style *11.* (Causa 11) read as *ii.* in the Latin; part of the known 1/i ambiguity (*i Cor.*, *i Thim.* likewise).
+- L41c-2 (Joachim of Fiore): untraced.

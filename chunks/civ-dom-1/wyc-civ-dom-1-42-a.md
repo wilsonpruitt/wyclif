@@ -61,9 +61,9 @@ Hence Saint Thomas, *Secunda secundae*, question 87, article 1, raises the doubt
 
 ## Notes
 
-[^1]: **T/S.** *Xxxix.* (335.23) is Poole's: the manuscript reads *30*, the second hand's correction of *3°*, "the third"; Poole refers to f. 97 D, in ch. 39 (LEDGER L42a-1, editor).
+[^1]: **T/S.** *Xxxix.* (335.23) is Poole's: the manuscript reads *30*, the second hand's correction of *3°*, "the third"; Poole refers to f. 97 D, in ch. 39, where *pro* is said to signify the circumstance of the final cause (LEDGER L42a-1, verified).
 
-[^2]: **S/C.** "The archdeacon" is the canonists' Archidiaconus, Guido de Baysio, commentator on the *Decretum*; Wyclif gives no place (LEDGER L42a-2, to-verify). *Capitulo proximo*: Poole (335.26, f. 100 D) notes that here and at 336.27 "the next chapter" is ch. 40, and suspects that chs. 41 and 42 formed a single chapter in the first draught (LEDGER L42a-3, editor). *Per se*, CONTEXTUAL: "of itself", the cause as such, against the incidental.
+[^2]: **S/C.** "The archdeacon" is the canonists' Archidiaconus, Guido de Baysio, here on the *Liber Sextus* 2.12.1 *Pia*, at the word *contumacie* (Poole, 308.14), whom ch. 40 cites for excommunication for contumacy alone and whose *propter* it weighs, 309.10–22, f. 100 C–D (LEDGER L42a-2, editor). *Capitulo proximo*: Poole (335.26, f. 100 D) notes that here and at 336.27 "the next chapter" is ch. 40, and suspects that chs. 41 and 42 formed a single chapter in the first draught (LEDGER L42a-3, verified). *Per se*, CONTEXTUAL: "of itself", the cause as such, against the incidental.
 
 [^3]: **C.** *Cum sancto, ecclesie* is so printed (plate n0375). *Ecclesie* is taken as dative of agent with *credi potest*, "the church may believe", and *cum sancto* as "with the saint", unnamed (Bernard was cited at 325.26); a word may be lost after *sancto*. It may also be read "it can be believed of the church".
 
@@ -71,21 +71,21 @@ Hence Saint Thomas, *Secunda secundae*, question 87, article 1, raises the doubt
 
 [^5]: **T.** *Paciens* (337.4) is Poole's for cod. *pacientis*, "the remission of the sin of the one who suffers [it]".
 
-[^6]: **S.** "Chapter 13" here and at 337.15 and 337.27 is, by Poole (337.4, 14, 27), Book II, ch. 13 (ff. 204 C ff., 206 C–D, 205 A–C), as "chapter 10" at 330.28 is Book II, ch. 10 (LEDGER L42a-4, editor).
+[^6]: **S.** "Chapter 13" here and at 337.15 and 337.27 is, by Poole (337.4, 14, 27), Book II, ch. 13 (ff. 204 C ff., 206 C–D, 205 A–C), as "chapter 10" at 330.28 is Book II, ch. 10 (Book II ch. 13 asks whether a cleric may reclaim his goods in the contentious court; LEDGER L42a-4, verified).
 
 [^7]: **C/G.** *Ex nobis ambiguo*: taken as "[a matter] doubtful to us", whether the gain was got by means evil in themselves. *Condonacio* here is the pardon (remitting) of the tithes, the general row "to pardon; pardon", not the "joint bestowal" of the volume's other row (Rom. 8:32).
 
 [^8]: **T.** *Pacandum* (338.1) is Poole's for cod. *paciendum*, "for suffering the rebellious".
 
-[^9]: **T/S.** The chapter number is left blank in the print (*capitulo —*, plate n0377); Poole (338.2) points to ch. 43 (ff. 116 A, 119 B, C) (LEDGER L42a-5, editor).
+[^9]: **T/S.** The chapter number is left blank in the print (*capitulo —*, plate n0377); Poole (338.2) points to ch. 43 (ff. 116 A, 119 B, C) (LEDGER L42a-5, verified).
 
 [^10]: **T.** *Credere iuri suo* is so printed (plate n0377) and gives no sense here ("believe his right"); *cedere iuri suo*, "yield his right", is translated (our emendation), as the next clause requires (otherwise no one could remit a wrong).
 
-[^11]: **C/R.** *Occupacio* keeps the volume's "occupation", but here it is the busy pursuit of the church's claims, set against contemplation, not the holding of goods. Poole (338.27) notes that Wyclif returns to this objection at p. 353 (LEDGER L42a-6, editor). *Ius ecclesie*: the church's right (the subjective sense).
+[^11]: **C/R.** *Occupacio* keeps the volume's "occupation", but here it is the busy pursuit of the church's claims, set against contemplation, not the holding of goods. Poole (338.27) notes that Wyclif returns to this objection at p. 353 (LEDGER L42a-6, verified). *Ius ecclesie*: the church's right (the subjective sense).
 
 [^12]: **T.** *Dissuetudinem* (339.19) stands from the second hand's correction in the lower margin (Poole).
 
-[^13]: **S/C.** Aquinas, *Summa theologiae* II-II q. 87 a. 1 (Poole, 339.5, "§ 5"; the reply, 339.11, near its end), with 1 Cor. 9:12 (Poole, 339.13) for the apostle (LEDGER L42a-7, editor). The quotation is bounded by Poole's italics, which end at *obstinanciam*; the regions that pay a twentieth or a thirtieth stand outside it. *Dampnacio*, CONTEXTUAL: damnation, not condemnation.
+[^13]: **S/C.** Aquinas, *Summa theologiae* II-II q. 87 a. 1 (Poole, 339.5, "§ 5"; the reply, 339.11, near its end), with 1 Cor. 9:12 (Poole, 339.13) for the apostle (the reply is ad 5; LEDGER L42a-7, verified). The quotation is bounded by Poole's italics, which end at *obstinanciam*; the regions that pay a twentieth or a thirtieth stand outside it. *Dampnacio*, CONTEXTUAL: damnation, not condemnation.
 
 ## Transcription notes
 

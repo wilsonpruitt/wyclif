@@ -53,7 +53,7 @@ And this teaching of Christ, without more laws, would suffice for the whole [rul
 
 [^5]: **G/S.** Titus 3:10: Douay's "admonition" for *correptionem* is kept inside the verse against the volume's "reproof". In 2 John 10–11 the quotation ends, with Poole's italics, at *dixeritis*; verse 11 follows in Wyclif's own form (*quicunque … dixerit … communicabit*, Vulgate *Qui enim dicit … communicat*), rendered with the volume's "share" (Douay "communicateth").
 
-[^6]: **S/T.** The print has an old-style figure *11.* (plate n0373), which the transcription gives as *ii.*: Gratian, C. 11 q. 3, the canon *Ad mensam*. Poole (334.32) prints "Decret. II. ca. xi. qu. xxiv. 1" (Friedberg i. 651), apparently for C. 11 q. 3 c. 24; the modern form is ours (LEDGER L41e-1, editor; the canon's number to be checked).
+[^6]: **S/T.** The print has an old-style figure *11.* (plate n0373), which the transcription gives as *ii.*: Gratian, C. 11 q. 3, the canon *Ad mensam*. Poole (334.32) prints "Decret. II. ca. xi. qu. xxiv. 1" (Friedberg i. 651), that is C. 11 q. 3 c. 24 (Chrysostom), Friedberg i. 650–651; the distinction Wyclif draws, excommunication from the sacrament against anathema from the fellowship of the faithful, is Gratian's dictum after the canon, i. 651; the modern form is ours (LEDGER L41e-1, verified).
 
 [^7]: **T.** Poole's obelus, here doubled (335.3): after *irremissibiliter* the manuscript has *sic dyater*, which Poole "could in no way understand" and set aside (*hic seponere ausus sum*); nothing in the English answers to it.
 

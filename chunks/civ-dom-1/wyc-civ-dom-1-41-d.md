@@ -55,7 +55,7 @@ But if he is not reproved by that soothing of love, "Take with thee one or two" 
 
 [^3]: **C.** *Ecclesiastici*, CONTEXTUAL: here the clergy, those kept by tithes and oblations, as throughout this paragraph.
 
-[^4]: **S.** *Inferius x. capitulo*: Poole (330.28) refers it to Book II, ch. 10, and quotes it: *res autem dedicatas ecclesie observanti sanctitatem possumus racionabiliter dicere esse sacras*, "things dedicated to a church that keeps holiness we may reasonably call sacred" (LEDGER L41d-1, editor). Wyclif's "chapter 10" thus counts in the next book.
+[^4]: **S.** *Inferius x. capitulo*: Poole (330.28) refers it to Book II, ch. 10, and quotes it: *res autem dedicatas ecclesie observanti sanctitatem possumus racionabiliter dicere esse sacras*, "things dedicated to a church that keeps holiness we may reasonably call sacred" (Loserth's ed. of Book II, p. 104, f. 190 A; LEDGER L41d-1, verified). Wyclif's "chapter 10" thus counts in the next book.
 
 [^5]: **C.** As printed (plate n0370), *egere solum sapiencia vel bonis oportunis* has no term of comparison; the argument wants "to lack wisdom alone [than] opportune goods", *vel* standing for *quam*, as the next clause says (the lack of the greater good is the greater neediness). The English keeps the print.
 
@@ -73,7 +73,7 @@ But if he is not reproved by that soothing of love, "Take with thee one or two" 
 
 [^12]: **S.** Deut. 17:6: Wyclif omits the Vulgate's *testium* and reads *vel* and *interficitur* (Vulgate *aut*, *interficietur*; Douay "By the mouth of two or three witnesses shall he die that is to be slain"); the English follows his Latin. Matt. 18:16 *adhibe tecum … unum vel duos* is the Vulgate without *adhuc* (Douay "one or two more").
 
-[^13]: **T/S.** *Octavo* (333.3) is Poole's for cod. *13°*, "chapter 13"; he refers it to f. 19 A, B, in ch. 8 (LEDGER L41d-3, editor).
+[^13]: **T/S.** *Octavo* (333.3) is Poole's for cod. *13°*, "chapter 13"; he refers it to f. 19 A, B, in ch. 8, where no one is harmed except by himself (LEDGER L41d-3, verified).
 
 [^14]: **T.** *Minativa* (333.10) is the second hand's correction in the margin; the first hand read *miserativa*, "compassionate".
 
