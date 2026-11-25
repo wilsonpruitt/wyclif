@@ -225,8 +225,8 @@ page	pos	rule	forms	reading	note
 382	129	SUB	bt=verbis mendacii, | fordham= | vote=uerbts mendacn	verbis mendacii,	print = bt
 382	202	SUB	bt=maneries gentis | fordham= | vote=manenes genus	maneries gentis	print = bt
 383	42	SUB	bt=Non | fordham= | vote=noti	Non	print = bt
-383	255	SUB	bt=Est | fordham= | vote=h st	Est	print = bt
-383	302	SUB	bt=naturaliter | fordham= | vote=natu21 sui ecclesie cod ecclesie sui 27 prescindi cod prescidi	naturaliter	print = bt
+383	254	SUB	bt=Est | fordham= | vote=h st	Est	print = bt
+383	301	SUB	bt=naturaliter | fordham= | vote=natu21 sui ecclesie cod ecclesie sui 27 prescindi cod prescidi	naturaliter	print = bt
 384	180	SUB	bt=ad | fordham= | vote=ac	ad	print = bt
 385	162	SUB	bt=atque | fordham= | vote=alque	atque	print = bt
 386	161	SUB	bt=Anglie generaliter | fordham= | vote=a nglie generaliler	Anglie generaliter	print = bt
@@ -363,3 +363,5 @@ page	pos	rule	forms	reading	note
 420	44	SUB	bt=ecclesia militante.’ | fordham= | vote=eccleaa mih tante	ecclesia militante.’	print = bt (re-queued after the continuation-quote fix; witness side is OCR garble; p. 313 ingrueret read on the plate)
 309	12	SUB	bt=ibidem | fordham= | vote=ibid i	ibidem	print ibid· with broken e/m (coordinator, plate n0348, 2026-11-24)
 317	160	SUB	bt=statu | fordham= | vote=sta u	statu	print sta·u, the t broken (coordinator, plate n0356, 2026-11-24)
+
+383	243	SUB	bt=quorumcunque | fordham= | vote=quorum unque	quorumcunque	print quorum·unque, the c broken (coordinator, plate n0422, 2026-11-24)
