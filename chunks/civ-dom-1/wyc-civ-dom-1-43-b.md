@@ -65,13 +65,13 @@ And thirdly it must be granted that the same man sleeps and wakes, conquers and 
 
 [^5]: **T/C.** *Nulle* is Poole's; the manuscript reads *mille* (363.20), "corruption belongs first … to a thousand substances". *Per se* here leans to the other sense, "of itself": with *primo*, corruption belongs first and of itself to no substance, only to the accident.
 
-[^6]: **S/T.** Aristotle, *De interpretatione* 4, 16b26 (Poole, 363.33: *de Interpr.* i. 4; the Bekker form is ours) (LEDGER L43b-1, editor). *Periermenias* is Poole's; the manuscript reads *per Ieras* (363.33).
+[^6]: **S/T.** Aristotle, *De interpretatione* 4, 16b26 with 17a1–2, where speech signifies not as an instrument but by convention (Poole, 363.33: *de Interpr.* i. 4; the Bekker form is ours) (LEDGER L43b-1, verified). *Periermenias* is Poole's; the manuscript reads *per Ieras* (363.33).
 
 [^7]: **T.** As printed (*nullum*, plate n0403) the sentence denies what its own example (*Populus est vivens*) shows and what the sentence before asserts, that a singular noun can signify an aggregate as a verb can. *Nomen* for *nullum* (our conjecture, not translated) would give "so a noun under the figure of the singular number can signify its supposits collectively".
 
-[^8]: **S.** Augustine, *In Iohannis evangelium tractatus* 12 §9 (Poole, 364.20); Wyclif's "homily 12" (LEDGER L43b-2, editor). *Unum … unus*: the neuter and then the masculine, "one [thing] … one [man]".
+[^8]: **S.** Augustine, *In Iohannis evangelium tractatus* 12 §9 (Poole, 364.20); Wyclif's "homily 12" (PL 35, 1489: *In uno estote, unum estote, unus estote*; LEDGER L43b-2, verified). *Unum … unus*: the neuter and then the masculine, "one [thing] … one [man]".
 
-[^9]: **S/T.** Augustine, *Enarrationes in Psalmos* 18, second *enarratio* §10 (Poole, 364.21) (LEDGER L43b-3, editor). *Xviii.* is Poole's; the manuscript reads *10m* (364.21). The "great man so dispersed" is Christ with his members, speaking in all tongues.
+[^9]: **S/T.** Augustine, *Enarrationes in Psalmos* 18, second *enarratio* §10 (Poole, 364.21) (PL 36, 161; LEDGER L43b-3, verified). *Xviii.* is Poole's; the manuscript reads *10m* (364.21). The "great man so dispersed" is Christ with his members, speaking in all tongues.
 
 [^10]: **C.** The "example" is the Trinity: if any persons make an aggregate person, the three divine Persons would make four more (three pairs and the whole), seven in all; Wyclif denies the example holds. The place "elsewhere" is not named.
 
@@ -87,11 +87,11 @@ And thirdly it must be granted that the same man sleeps and wakes, conquers and 
 
 [^16]: **C.** *Ut sint: populus Christi unus est, sic est unum* (366.20) is construed as an instance of the tending to unity: "as [the people of Christ] is one [people], so it is one [thing]", the masculine *unus* (with *populus*) and the neuter *unum* (a thing).
 
-[^17]: **S.** Aristotle, *Sophistici elenchi* 5, the conditions of a contradiction (Poole, 367.1: *Soph. Elench.* i. 4) (LEDGER L43b-5, editor; the Bekker locus, 167a23–27, is ours, to be checked).
+[^17]: **S.** Aristotle, *Sophistici elenchi* 5, the conditions of a contradiction (Poole, 367.1: *Soph. Elench.* i. 4) (LEDGER L43b-5, verified for ch. 5; the Bekker locus, 167a23–27, is ours).
 
 [^18]: **C.** *Est sic de aliis membris parcium* (367.12) has no subject or connective; construed "so it is with the other members of the parts", that is, as with heads, the other members are the parts' and not the people's. *Et sic* may be meant.
 
-[^19]: **C.** The antecedent says only that I have the head (*habicio*, holding), the consequent that it is head to me, which adds a relative respect; "a head of mine" and "my head" keep the two apart. Poole (367.13) compares f. 32 D of this book (LEDGER L43b-6, editor).
+[^19]: **C.** The antecedent says only that I have the head (*habicio*, holding), the consequent that it is head to me, which adds a relative respect; "a head of mine" and "my head" keep the two apart. Poole (367.13) compares f. 32 D of this book (at 32 D–33 A, ch. 14, possessives *sapiunt relacionem*, and the Holy Spirit *est meus, sed non est spiritus meus*; LEDGER L43b-6, verified).
 
 ## Transcription notes
 

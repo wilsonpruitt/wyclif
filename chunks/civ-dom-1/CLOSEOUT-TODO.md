@@ -29,3 +29,4 @@
 - L41c-2 (Joachim of Fiore): untraced.
 - 42-? 1 Cor 9:27 Douay 'castaway' for *reprobus*, while Wyclif argues next from *reprobam* (reprobate): add a G note (renumbering).
 - L42b-5 (Grosseteste on Ps 49) and L42d-6 (Aug. sermo xix de divite avaro): untraced. L42d-2: Aug. 'epist. v' = Ep. 138 has no such saying; nearest De doctr. chr. II.42.63 (and Ep. 137 §17–18?).
+- L43c-2 (Wyclif's *De ideis*, unprinted): untraced. L43b-5: Bekker lines unchecked. L43c-1: loose fit (Book I ch. 23, ff. 54 D–55 B).

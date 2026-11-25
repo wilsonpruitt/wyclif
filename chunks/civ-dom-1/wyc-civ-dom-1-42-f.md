@@ -31,17 +31,17 @@ I would wish, therefore, that our [ecclesiastics]{g:ecclesiasticus}, weighing th
 
 ## Notes
 
-[^1]: **S.** "This history" is the history of the tribes on Garizim and Hebal (Deut. 27) quoted at the close of 42-e. From here to *diversitate* (357.17) Wyclif follows Gratian, *Decretum* C. 24 q. 3, the matter after c. 11 (Poole, 356.18: *Decret.*, l. c., cap. 11, pp. 993 seq.; the modern form is ours) (LEDGER L42f-1, editor). The quotation marks follow Poole's italics; Wyclif's *Item* and the references stand outside them.
+[^1]: **S.** "This history" is the history of the tribes on Garizim and Hebal (Deut. 27) quoted at the close of 42-e. From here to *diversitate* (357.17) Wyclif follows Gratian, *Decretum* C. 24 q. 3, the matter after c. 11 (Poole, 356.18: *Decret.*, l. c., cap. 11, pp. 993 seq.; the modern form is ours) (PL 187, 1300B–1301B; LEDGER L42f-1, verified). The quotation marks follow Poole's italics; Wyclif's *Item* and the references stand outside them.
 
 [^2]: **C.** *Sentencia*, CONTEXTUAL (teaching / sentence): here the "sentence" of a curse, as of a judge.
 
 [^3]: **S.** Gal. 1:8 in Wyclif's words; the Vulgate has *Sed licet nos aut angelus de caelo evangelizet vobis praeterquam quod evangelizavimus vobis, anathema sit* ("But though we, or an angel from heaven, preach a gospel to you besides that which we have preached to you, let him be anathema").
 
-[^4]: **S/C.** *Canon* is the *Decretum*: Gratian's solution to the objections, at the same place (Poole, 357.5: § 4, p. 994) (LEDGER L42f-2, editor). *Dissolvit* is "resolves", the formula for answering an objection.
+[^4]: **S/C.** *Canon* is the *Decretum*: Gratian's solution to the objections, at the same place (Poole, 357.5: § 4, p. 994) (PL 187, 1301B; LEDGER L42f-2, verified). *Dissolvit* is "resolves", the formula for answering an objection.
 
-[^5]: **S.** C. 24 q. 3 c. 12, from Gregory, *Moralia* IV. 1 §2 (Poole, 357.13) (LEDGER L42f-3, editor).
+[^5]: **S.** C. 24 q. 3 c. 12, from Gregory, *Moralia* IV. 1 §2 (Poole, 357.13; PL 187, 1301B–C; PL 75, 639A) (LEDGER L42f-3, verified).
 
-[^6]: **S.** C. 24 q. 3 c. 17, from Augustine, *De correptione et gratia* 15 §46 (Poole, 357.15) (LEDGER L42f-4, editor).
+[^6]: **S.** C. 24 q. 3 c. 17, from Augustine, *De correptione et gratia* 15 §46 (Poole, 357.15) (PL 187, 1303A; PL 44, 944; LEDGER L42f-4, verified).
 
 [^7]: **C.** *Sentencia* here leans to the other sense, "teaching": the doctrine of the *Canon* just set out, which the next sentence calls *istam fidelem sentenciam*.
 

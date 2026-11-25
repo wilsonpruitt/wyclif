@@ -67,9 +67,9 @@ Again, a monster doubled from the diaphragm upward, with two hearts and two head
 
 ## Notes
 
-[^1]: **S.** Augustine, *Contra epistulam Manichaei quam vocant fundamenti* 5 §6 (Poole, 358.19) (LEDGER L43a-1, editor). The objection is answered at 369.33–370.5 (43-c).
+[^1]: **S.** Augustine, *Contra epistulam Manichaei quam vocant fundamenti* 5 §6 (Poole, 358.19) (PL 42, 176, where the text has *catholicae Ecclesiae commoveret*; LEDGER L43a-1, verified). The objection is answered at 369.33–370.5 (43-c).
 
-[^2]: **S/C.** *Epistola ix* is taken as Augustine's, *dicente Augustino* still governing; at 371.6 Wyclif cites Augustine's *epistola ix. contra Ieronimum*, which Poole identifies as *Ep.* 82 to Jerome, the letter that argues that one admitted falsehood in Scripture leaves all of it in doubt. That this is the letter meant here is ours (LEDGER L43a-2, to-verify). *De Scriptura* is "concerning Scripture"; the objector applies the argument to the church's definitions.
+[^2]: **S/C.** *Epistola ix* is taken as Augustine's, *dicente Augustino* still governing; at 371.6 Wyclif cites Augustine's *epistola ix. contra Ieronimum*, which Poole identifies as *Ep.* 82 to Jerome, the letter that argues that one admitted falsehood in Scripture leaves all of it in doubt. That this is the letter meant here is ours: *Ep.* 82.1 §3 holds that no canonical author erred, and 2 §5 ends *ipsa divina eloquia mihi sint ubique suspecta* (PL 33, 277–278); the same argument is in *Ep.* 28.3 §3 and 40.3 §3 (PL 33, 112–113, 155) (LEDGER L43a-2, verified). *De Scriptura* is "concerning Scripture"; the objector applies the argument to the church's definitions.
 
 [^3]: **C/T.** *Universitas predestinatorum*, "the totality of the predestinate": the church as one whole made of the predestinate dead, living and unborn, which the chapter argues is one person (359.20 ff.). *Qui* (358.32) is Poole's; the manuscript reads *quam*, which does not construe.
 
@@ -77,15 +77,15 @@ Again, a monster doubled from the diaphragm upward, with two hearts and two head
 
 [^5]: **S/G.** 1 Tim. 6:14–15 in Wyclif's form: *adventum … suis temporibus ostendit beatis*, with the present *ostendit*, "shows", on which the point rests (Scripture speaks of what is to come as present). The Vulgate has *quem suis temporibus ostendet beatus* ("Which in his times he shall shew, who is the Blessed"); Douay's future would break the word the argument uses, so the English follows Wyclif.
 
-[^6]: **S/T/C.** Hugh of St Victor, *In Salomonis Ecclesiasten homiliae*, hom. 2 (Poole, 359.14: Migne, PL 175. 146) (LEDGER L43a-3, editor). *Eat* is Poole's conjecture; the manuscript reads *erat*, "[it] was above the sun" (359.15). *Quam sentenciam*: here *sentencia* leans to "teaching", Wyclif's own, set out "elsewhere" (not named).
+[^6]: **S/T/C.** Hugh of St Victor, *In Salomonis Ecclesiasten homiliae*, hom. 2 (Poole, 359.14: Migne, PL 175. 146B, where Hugh's text reads *eat*) (LEDGER L43a-3, verified). *Eat* is Poole's conjecture; the manuscript reads *erat*, "[it] was above the sun" (359.15). *Quam sentenciam*: here *sentencia* leans to "teaching", Wyclif's own, set out "elsewhere" (not named).
 
-[^7]: **C.** *Quelibet* (stood by rule) is construed with *persona* understood: "every [person] is an individual substance of rational nature" is Boethius' definition of a person, *naturae rationalis individua substantia* (*Contra Eutychen* 3) (LEDGER L43a-4, to-verify). The church, being one rational body, falls under it. *Incommunicabilis singillatim*: not shareable by many supposits taken one by one; *singillatim* is Poole's, the manuscript *sigillatim* (359.25).
+[^7]: **C.** *Quelibet* (stood by rule) is construed with *persona* understood: "every [person] is an individual substance of rational nature" is Boethius' definition of a person, *naturae rationalis individua substantia* (*Contra Eutychen* 3, PL 64, 1343C–D; repeated in ch. 4, 1345C) (LEDGER L43a-4, verified). The church, being one rational body, falls under it. *Incommunicabilis singillatim*: not shareable by many supposits taken one by one; *singillatim* is Poole's, the manuscript *sigillatim* (359.25).
 
-[^8]: **S.** Gregory, *Moralia* IV. 11 §18 (Poole, 359.26); Wyclif gives chapter 9 (LEDGER L43a-5, editor).
+[^8]: **S.** Gregory, *Moralia* IV. 11 §18 (Poole, 359.26); Wyclif gives chapter 9 (PL 75, 647B, where the text has *cum congregatione bonorum*; LEDGER L43a-5, verified).
 
-[^9]: **S.** Gregory, *Moralia* XXXV. 14 §24 (Poole, 359.31); Wyclif again gives chapter 9 (LEDGER L43a-6, editor).
+[^9]: **S.** Gregory, *Moralia* XXXV. 14 §24 (Poole, 359.31); Wyclif again gives chapter 9, the old chapter number, which PL 76, 762C marks (LEDGER L43a-6, verified).
 
-[^10]: **S.** Porphyry, *Isagoge*, the chapter on species, in Boethius' translation (Poole, 360.21: *Isag.* iii; Aristotle, *Opera*, Venice 1553, i. f. 3 C) (LEDGER L43a-7, editor).
+[^10]: **S.** Porphyry, *Isagoge*, the chapter on species, in Boethius' translation (Poole, 360.21: *Isag.* iii; Aristotle, *Opera*, Venice 1553, i. f. 3 C) (PL 64, 111C: *participatione enim speciei, plures homines, sunt unus homo*; LEDGER L43a-7, verified).
 
 [^11]: **C.** The sentence is compressed. It is construed as continuing the last: if the whole added something to its parts beyond the accidental form of union, then dividing prime matter at every point would annihilate it, the form of each part of the matter perishing with it in so far as that part is divided. *Qua pars erit divisa* might instead be "by which the part will be divided".
 
@@ -97,7 +97,7 @@ Again, a monster doubled from the diaphragm upward, with two hearts and two head
 
 [^15]: **C.** *Bigamus*: a man with two wives at once (as *bigamia* in GLOSSARY, of Lamech), which is what the argument needs: the many faithful would be many brides. Cant. 6:8 gives the one dove.
 
-[^16]: **S.** "As Boethius declares": that a thing is called one by the unity that makes it one; the place is not given (LEDGER L43a-8, to-verify).
+[^16]: **S.** "As Boethius declares": that a thing is called one by the unity that makes it one; the definition is the opening of *De unitate et uno*, then ascribed to Boethius and now to Dominicus Gundissalinus (PL 63, 1075A): *Unitas est qua unaquaeque res dicitur esse una* (LEDGER L43a-8, verified).
 
 [^17]: **C.** *Hoc est unum, ergo unum est hoc*: "one", as a transcendent name, is predicable of whatever is one, and the transcendents (thing, something, one) stand above every category, so that whatever is one is also a thing and something. *Expositorie*: by an expository syllogism, from a singular term (this is one; this is the church). *Est dare* "one may posit": if the church is in grace, there is a grace in which it is.
 

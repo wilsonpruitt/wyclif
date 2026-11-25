@@ -71,15 +71,15 @@ Again, not by the very fact that someone becomes pope is he confirmed in grace; 
 
 [^5]: **G.** Inside Eph. 1:21 Douay's "dominion" (for *dominacio*, in this volume "exercise of lordship", and never the *dominium*, lordship, of the book's title) and "world" (for *seculum*, "the age") are kept.
 
-[^6]: **C/S.** *Capitulo xxiii. primi huius*: chapter 23 of this first book (LEDGER L43c-1, to-verify: the place on the particular church is to be located). *Cum singulo particularem ecclesiam* is construed with *integrat*: with each single member he makes up a particular church.
+[^6]: **C/S.** *Capitulo xxiii. primi huius*: chapter 23 of this first book (LEDGER L43c-1, verified: ff. 54 D–55 B, where carnal marriage figures Christ's espousal of the church, and the churches, one spouse to one head, *possunt esse multiplices*). *Cum singulo particularem ecclesiam* is construed with *integrat*: with each single member he makes up a particular church.
 
-[^7]: **S.** *In materia de ydeis*: Wyclif's treatment of the divine ideas; the work is not named (LEDGER L43c-2, to-verify). *Inanicio* is the emptying of Phil. 2:7 (Poole, 369.4).
+[^7]: **S.** *In materia de ydeis*: Wyclif's treatment of the divine ideas; the work is not named; likely the *De ideis* of the *Summa de ente* (Book II, tract 5), which is unprinted (LEDGER L43c-2, untraced). *Inanicio* is the emptying of Phil. 2:7 (Poole, 369.4).
 
 [^8]: **G.** Rom. 8:38–39, in indirect speech: *caritas* stays "charity", where Douay has "the love of God", because it is the charity into whose working Christ flows (370.2). *Ut exponitur superius*: the place is not given.
 
 [^9]: **C.** This answers the objection of 358.14–26: the church whose authority Augustine says moved him to believe the gospel (*Contra ep. Manich.* 5 §6; LEDGER L43a-1) is this church, the predestinate with Christ its head. *Credere* with the dative is "believe": to give credence.
 
-[^10]: **S.** Poole (370.8) compares f. 93 A of this book and Book II, ch. 11 (ff. 193 C ff.) (LEDGER L43c-3, editor).
+[^10]: **S.** Poole (370.8) compares f. 93 A of this book and Book II, ch. 11 (ff. 193 C ff.) (LEDGER L43c-3, verified).
 
 [^11]: **G/T.** 1 Tim. 6:10 names the root of all evils as *cupiditas*, Douay "the desire of money"; it is the sin Wyclif has just named (*cupiditatem*, "cupidity"), and the English keeps "cupidity" so that the link holds. *Ceteris* is Poole's, added by conjecture (370.13).
 
@@ -87,11 +87,11 @@ Again, not by the very fact that someone becomes pope is he confirmed in grace; 
 
 [^13]: **S.** Matt. 16:16–19 (the confession, the name of Peter, the keys) and 16:22–23. Wyclif has *Absit hoc a te, Domine*, where the Vulgate has *Absit a te, Domine* ("Lord, be it far from thee").
 
-[^14]: **S/T.** Augustine, *Ep.* 82 to Jerome, 2 §§4–15, which Poole takes to be Wyclif's "letter 9 against Jerome", comparing *Ep.* 40. 4 §5 (Poole, 371.6) (LEDGER L43c-4, editor). Poole notes that Augustine seems to avoid the word *peccavit*. *Ieronimum* is Poole's; the manuscript reads *Iouiam* (371.7).
+[^14]: **S/T.** Augustine, *Ep.* 82 to Jerome, 2 §§4–15, which Poole takes to be Wyclif's "letter 9 against Jerome", comparing *Ep.* 40. 4 §5 (Poole, 371.6) (PL 33, 277–282; LEDGER L43c-4, verified). Poole notes that Augustine seems to avoid the word *peccavit*. *Ieronimum* is Poole's; the manuscript reads *Iouiam* (371.7).
 
 [^15]: **C.** *Dampnacio*, CONTEXTUAL (damnation / condemnation): here "damnation", the end of the foreknown (*in prescito*, 371.17). *Stat cum* is "is consistent with".
 
-[^16]: **S.** *Inferius xi. capitulo*: Book II, ch. 11 (Poole, 371.27: *Lib.* ii. 11, ff. 193 C–195 D) (LEDGER L43c-5, editor).
+[^16]: **S.** *Inferius xi. capitulo*: Book II, ch. 11 (Poole, 371.27: *Lib.* ii. 11, ff. 193 C–195 D) (LEDGER L43c-5, verified).
 
 ## Transcription notes
 
