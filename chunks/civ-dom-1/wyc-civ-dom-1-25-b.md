@@ -89,7 +89,7 @@ But we [curates]{g:curatus} above all ought to attend to the prophecy of Psalm 2
 
 [^20]: **S.** Isa. 59:6, "Their webs shall not be for clothing" (our identification), follows the verse just quoted. The wedding garment: Matt. 22:11–12, here charity.
 
-[^21]: **S.** "Rest for souls": Matt. 11:29. "Above, chapter 15": the close of ch. 15 (f. 35 D), where charity is the wedding garment, without which every use of God's goods is abuse (LEDGER L25b-5, verified; Poole gives no reference here).
+[^21]: **S.** "Rest for souls": Matt. 11:29. "Above, chapter 15": the close of ch. 15 (f. 35 D), where charity is the wedding garment of Matt. 22:11, without which every use of God's goods is abuse (LEDGER L25b-5, verified; Poole gives no reference here; cf. 19-b n. 18, the same folio).
 
 [^22]: **C.** *Sistit sanguinem peccatorum*: cobweb was laid on wounds to stanch bleeding (a folk remedy; LEDGER L25b-6, untraced); *peccatorum* may be "of sins" or "of sinners"; "sins" is taken, the human law checking the outflow of offences. *Amicicia*, ruled "friendship".
 

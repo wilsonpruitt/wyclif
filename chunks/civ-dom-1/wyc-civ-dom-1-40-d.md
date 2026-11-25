@@ -51,7 +51,7 @@ But in all these there is a threefold sophistical [pretence]{g:fucus}: first, th
 
 [^1]: **S.** *Secunda veritate*: the second truth of the incipit, that the just man has lordship of all God's goods (1.17), argued from ch. 7 (Poole, 312.8, refers to f. 15 D, &c.; LEDGER L40d-1, verified). The false rectors are the superiors of 40-c ¶7, hardened in sin.
 
-[^2]: **S.** Thomas: the story is in the Greek *Acts of Thomas*, xvii–xx (Poole, 312.18, ed. Thilo, Leipzig 1823, pp. 30–33; LEDGER L40d-2, editor). Lawrence: Poole (312.22) refers to Ado's *Martyrology* at 10 August (iv Id. Aug.), PL 123. 323 B–C (there the respite is asked of the prefect Valerian, who reports it to Decius; LEDGER L40d-3, verified).
+[^2]: **S.** Thomas: the story is in the Greek *Acts of Thomas*, xvii–xx (Poole, 312.18, ed. Thilo, Leipzig 1823, pp. 30–33; LEDGER L40d-2, verified): Thomas spends the king's money for the palace on the poor while Gundaphorus is away, §§17–20 in M. R. James's translation. Lawrence: Poole (312.22) refers to Ado's *Martyrology* at 10 August (iv Id. Aug.), PL 123. 323 B–C (there the respite is asked of the prefect Valerian, who reports it to Decius; LEDGER L40d-3, verified).
 
 [^3]: **T/S.** *Xxviii.* is Poole's (312.24); the manuscript reads *18*. Poole refers to ff. 65 C–66 B, ch. 28 (28-a), where subjects are told to serve the froward too, *discolis* (1 Pet. 2:18, Douay "froward") (LEDGER L40d-4, verified). The Latin calls the teaching Christ's (*informacionem Christi*).
 

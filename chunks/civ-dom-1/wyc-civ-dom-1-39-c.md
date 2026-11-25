@@ -55,7 +55,7 @@ It can also be that someone becomes a martyr for the reproof of those who have u
 
 ## Notes
 
-[^1]: **S.** Matt. 5:10, Douay. Augustine, letter 185 (*De correctione Donatistarum*, to Boniface) 2.9: Poole (293.20) gives the passage, which runs as Wyclif's extract (Hagar and Sarah, David and Saul, *Iudica me, Deus*, the thieves crucified with the Lord); Wyclif's number, 33, differs from the Maurist 185 (PL 33, 796; LEDGER L39c-1, verified). Ps. 42:1 (Douay "Judge me, O God, and distinguish my cause"), cut off before *de gente non sancta*. On Hagar, Poole (293.22) cites Gen. 21 and notes that the persecution comes from Gal. 4:29. *Primo Reg. xx.* (1 Sam. 20) is Poole's for the manuscript's *10* (293.23).
+[^1]: **S.** Matt. 5:10, Douay. Augustine, letter 185 (*De correctione Donatistarum*, to Boniface) 2.9: Poole (293.20) gives the passage, which runs as Wyclif's extract (Hagar and Sarah, David and Saul, *Iudica me, Deus*, the thieves crucified with the Lord); Wyclif's number, 33, differs from the Maurist 185 (PL 33, 796; LEDGER L39c-1, verified). Ps. 42:1 (Douay "Judge me, O God, and distinguish my cause"), cut off before *de gente non sancta*. On Hagar, Poole (293.22) cites Gen. 21 and notes that the persecution comes from Gal. 4:29. Augustine's own place is Gen. 16:6, where Sarah afflicts Hagar (*Nam et Agar passa est persecutionem a Sara*, PL 33, 796); Wyclif's *Gen. xxi.* is the later expulsion. *Primo Reg. xx.* (1 Sam. 20) is Poole's for the manuscript's *10* (293.23).
 
 [^2]: **C.** *Per se*, CONTEXTUAL: here "of himself", on his own motion, as again in *per se causa martirii*, the cause of martyrdom of itself (296.17, 297.12): what makes martyrdom by its own nature, not by accident.
 

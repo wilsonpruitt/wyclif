@@ -49,7 +49,7 @@ Nevertheless it does not follow from this that everyone exercising lordship civi
 
 [^3]: **T/G.** *Civilitas* is Poole's correction (136.6); the manuscript reads *civilis*. *Sensibilis*, "perceptible" (GLOSSARY §D): civil standing belongs to the order of things perceived by sense, the order the philosopher treats.
 
-[^4]: **C.** *Unde servos vocant dominos* is translated as printed (so the plate, n0175). Its point is uncertain: either the philosophers, who measure lordship by goods held beyond need, give the name of lord even to servants who hold such goods; or the double accusative is to be read the other way, "they call [such] lords servants", the man who has no more than his living by a craft counting as a servant. "The philosopher" is presumably Aristotle on household lordship, *Politics* III.5, 1278a, where those who live by toil are slaves or mechanics who serve the community, with I.13, 1260a–b, the mechanic's limited slavery (LEDGER L19b-1, verified).
+[^4]: **C.** *Unde servos vocant dominos* is translated as printed (so the plate, n0175). Its point is uncertain: either the philosophers, who measure lordship by goods held beyond need, give the name of lord even to servants who hold such goods; or the double accusative is to be read the other way, "they call [such] lords servants", the man who has no more than his living by a craft counting as a servant. "The philosopher" is presumably Aristotle on household lordship, *Politics* III.5, 1278a, where those who live by toil are slaves or mechanics who serve the community, with I.13, 1260a–b, the mechanic's limited slavery (LEDGER L19b-1, verified). That passage favours the second construal: the man who has only his living by a craft, the third case here, is the philosopher's servant, not a lord; the English keeps the order of the print.
 
 [^5]: **C.** The third objection, in Poole's quotation marks: if the civil lord may not spend as he wills, his custody is fruitless and no one would take up civil lordship. *Racio animans*, the reason that spurs or encourages; Wyclif answers it at 137.27 ff., where the fruit is merit.
 
@@ -77,7 +77,7 @@ Nevertheless it does not follow from this that everyone exercising lordship civi
 
 [^17]: **S/G.** Matt. 7:14, "strait is the way that leadeth to life": Wyclif has "to heaven". *Subtiliare*, CONTEXTUAL in the row: here the bodily sense, made thin, "refined". *Contrita*, "crushed", is also the word for contrition, which the next sentence uses (*interior homo … contritus*).
 
-[^18]: **T/S.** *Sextodecimo* is Poole's; the manuscript has 18 (138.22). Poole refers to f. 38 A, ch. 16, on keeping the rules of charity; charity as the wedding garment of Matt. 22:11 closes ch. 15, f. 35 D (LEDGER L19b-6, verified). *Media* is taken as "the middle [instrument]", charity as the needle that sews the garment.
+[^18]: **T/S.** *Sextodecimo* is Poole's; the manuscript has 18 (138.22). Poole refers to f. 38 A, ch. 16, on keeping the rules of charity. *De qua* can take either feminine antecedent, *caritas* or *vestis nupcialis*, and the English "of which" keeps both open: Poole's ch. 16 reads it as charity; the garment itself is at the close of ch. 15 (f. 35 D), where charity is the wedding garment of Matt. 22:11 (LEDGER L19b-6, verified; cf. 25-b n. 21, the same folio). *Media* is taken as "the middle [instrument]", charity as the needle that sews the garment.
 
 [^19]: **C.** *Potencia*, CONTEXTUAL (potency / power): here power, created against uncreated. *In secundum non potest nisi potencia increata*: *posse in* "to have power over".
 

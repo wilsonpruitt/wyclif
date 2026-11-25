@@ -1,0 +1,26 @@
+# De civ. dom. I: close-out TODO sweep, items 1–20 (TAG A), 2026-11-24
+
+Items are counted from 1 among the `- ` lines below "Decided" in `CLOSEOUT-TODO.md`. The file has 37 items, not 39, so B's range ends at 37.
+
+1. **prol n0, four `[verify]` claims: settled.** Bulls: 22 May 1377, nineteen articles from this book (Lprol-2; SEP). Replies: the *Declarationes* at Lambeth (Walsingham i. 357) and the *Libellus* to the October 1377 parliament (*Fasc. Ziz.* p. 245), both from Poole's foot to ch. 35 (new row Lprol-5). Constance: sess. VIII, 4 May 1415, art. 15 of the 45 (new row Lprol-6). English: "Penn 2019" was copied in error from the *De ecclesia* headnote and is removed. Replaced by *Cambridge Translations of Medieval Philosophical Texts* 2 (2001), chs. 1–10, pp. 587–654 (new row Lprol-7). All four tags are removed.
+2. **prol "at Oxford": settled (kept, reworded).** The headnote now says "while Wyclif was still at Oxford (he left it for Lutterworth only in 1381)" (SEP). It no longer says the book was written there. Lprol-1 appended.
+3. **L01b-3 "ii.": closed untraced.** The plate (n0045) shows lower-case *ii.*, not the figure 11. Bekker Δ.15 and Aquinas's lectio division give no ii. Row appended.
+4. **L03a-6 "vii. 6" / L03a-7 "Enchiridion 9": closed untraced.** No chapter division fits Poole's vii. 6. In the PL 40 capitula, cap. IX opens the section on created goods, but the words stand in cap. XIII. Rows appended.
+5. **General note on Wyclif's chapter numbers for *De mand. div.*: settled.** One sentence added to the prol headnote ("The text"), citing L08a-4, L15a-1, L15b-7, L16a-7 and L20b-1.
+6. **01-a n4 / L01a-1 (2.8 *cap. iii*): settled, verified.** Loserth's ch. 3 has the divine will as *ius dirigens et exemplans* and human right as right only equivocally, so Wyclif's iii agrees with Loserth here. Ch. 1 defines *ius*. L01a-1 changed from editor to verified, and n4 extended.
+7. **19-b n18 *de qua*: settled.** Both antecedents are grammatically possible. The note now says so: Poole's ch. 16 reads charity, and the garment is at the close of ch. 15, f. 35 D.
+8. **19-b n4, *Politics* III.5: settled.** The note now says the passage favours the second construal. The English keeps the order of the print. L19b-1 appended. ⚠ Wilson may want the English itself switched to the second construal; that is a translation call, not made here.
+9. **10-b 71.13 *submissionis*: settled, no edit.** It is already done: the English translates the print, and n6 makes the case for *obmissionis* from *De mand. div.* 5.
+10. **Untraced rows L05b-1, L08a-1, L09b-4, L10b-3, L12a-4, L15a-4, L19a-3.** L15a-4 is now **verified**: VI 1.2.1 read in Friedberg ii (BD1141952), and 15-a n6 quotes it. L12a-4 is closed untraced, with a nearer parallel recorded (Martin of Braga, glory as a shadow, PL 72, 42B). The rest are closed untraced after one more search each (web for Grosseteste; nothing new to try for the others). All rows appended.
+11. **L24a-4, L23b-3: closed untraced.** Chs. 1–23 were grepped again; nothing found. Rows appended.
+12. **L25b-5 / L19b-6, f. 35 D: settled.** 19-b n18 and 25-b n21 now describe f. 35 D in the same words and cross-refer.
+13. **L26a-5 Jerome: settled, no edit.** 26-a n12 already says the putrid member is Jerome's, not Augustine's.
+14. **L31b-1 Grosseteste: closed untraced.** One more web search; nothing. Row appended.
+15. **Littleton §§187–188: settled.** Confirmed in Littleton's *Tenures* (London 1846, archive.org littletonstenur00littgoog), Sect. CLXXXVII–CLXXXVIII. L34a-4 and L34b-4 appended; the notes are unchanged.
+16. **L33b-2/3/5 Witelo: settled, verified.** Risner's *Opticae Thesaurus* was found (archive.org bub_gb_V27nL0HJd78C). V.8, p. 193 is the seven mirrors, so Wyclif's *quinto … viii* is right and Poole's printed "iv. 8" (plate n0276) is a slip. V.7, p. 193; III.17, p. 92; and the book IV passage on the place of the thing seen all match. 33-b n5, n6 and n11 changed; all three rows set to verified.
+17. **L36a-2 Bernard: closed untraced.** The earlier search was already a whole-PL search; the Gregory cf. stands.
+18. **L35b-2 *Statutes of the Realm*: settled.** Read on the scan (n246–n247): c. 1 runs i. 71–72, and the clause after *secundum* is now read. 35-b n8 changed to "i. 71–72"; row appended.
+19. **L38b-1 Lechler p. 13: settled.** Confirmed on the scan (leaf n21, page head 13, *Cap. VI*). The note already says p. 13; row appended.
+20. **Poole's "ed. Cantur'" (289.22): settled as far as possible.** The plate (n0328) confirms *ed.* It is the only *ed.* in the apparatus, and there is no edition to cite, so it is most likely a misprint for *cod.* (the manuscript's abbreviation). 39-b variant entry rewritten to say so.
+
+Edits: prol headnote (items 1, 2, 5); 01-a n4; 10-b none; 15-a n6; 19-b n4, n18; 25-b n21; 33-b n5, n6, n11; 35-b n8; 39-b variant list. LEDGER: rows Lprol-1, L01a-1, L01b-3, L03a-6, L03a-7, L05b-1, L08a-1, L09b-4, L10b-3, L12a-4, L15a-4, L19a-3, L19b-1, L19b-6, L23b-3, L24a-4, L25b-5, L26a-5, L31b-1, L33b-2, L33b-3, L33b-5, L34a-4, L34b-4, L35b-2, L36a-2, L38b-1 appended; new rows Lprol-5, Lprol-6, Lprol-7. No `>` Latin lines touched, and no notes added or removed (no renumbering). Lint: 124 chunks, 0 problems.

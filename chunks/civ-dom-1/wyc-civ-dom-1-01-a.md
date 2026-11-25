@@ -43,7 +43,7 @@ Secondly, [as a main head]{g:principaliter}, it is argued thus: If it may happen
 
 [^3]: **G.** *Ratificacio*, ratification: the proof that backs each reason, as at 2.15–3.27 the minor is proved before the reason concludes; kept apart from *confirmacio*, "confirmation" (*confirmatur*, the card's formula), which Wyclif sets beside it (*ratificet, et confirmet*, p. 7).
 
-[^4]: **S.** *Tractatu primo*: by Poole's note (2.8), the first book of the *Summa*, *De mandatis divinis*, ch. 3, as *tractatus secundus* is *De statu innocencie* (LEDGER L01a-1).
+[^4]: **S.** *Tractatu primo*: by Poole's note (2.8), the first book of the *Summa*, *De mandatis divinis*, ch. 3, as *tractatus secundus* is *De statu innocencie*. Here Wyclif's number agrees with Loserth's: ch. 3 makes the divine will the *ius dirigens et exemplans* without which no human judgment is right, and calls the merely human right a right only equivocally; ch. 1 has defined *ius* as the uncreated truth that is the exemplar of all created justice (LEDGER L01a-1).
 
 [^5]: **C.** As printed, the *quod*-clause restates the minor premiss (*quilibet existens … caret, ut sic, iusto dominio quoad Deum*) with *vero* for *iusto*, and stands in apposition to *Set peccator caret vero dominio quoad Deum*. The alternative: Poole's full stop after *Deum* (so the plate) read as a colon, and the clause is what *argumentatur sic* proves ("that anyone … lacks true lordship with respect to God is argued thus"). The sense is the same either way: the proof that follows is of the minor.
 

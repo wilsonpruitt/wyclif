@@ -65,7 +65,7 @@ But if a curious man objects, second, that "blessed Peter and any scribe of Scri
 
 [^5]: **S.** Chapter 42 (Poole, 415.11: "V. supra, ff. 113 D–114 C") (LEDGER L44f-1, verified). *Donare*, bestow: the gift *sub condicione*, which God may withdraw.
 
-[^6]: **S/T.** Exod. 28:43: Wyclif reads *filiis eius* for the Vulgate's *semini eius post eum* (Douay "to his seed after him"); the English follows his Latin. Poole's foot (415.13) reads "xxxviii.: cod. 24", against the *xxviii.* of his text: the manuscript gives chapter 24, and the lemma's numeral appears to be a misprint for the text's. *Sibi succedentibus*: "succeeding one another"; it may be "succeeding him", Peter.
+[^6]: **S/T.** Exod. 28:43: Wyclif reads *filiis eius* for the Vulgate's *semini eius post eum* (Douay "to his seed after him"); the English follows his Latin. Poole's foot (415.13) reads "xxxviii.: cod. 24" (both the text's *xxviii.* and the foot's *xxxviii.* confirmed on the plate, n0454), against the *xxviii.* of his text: the manuscript gives chapter 24, and the lemma's numeral appears to be a misprint for the text's. *Sibi succedentibus*: "succeeding one another"; it may be "succeeding him", Peter.
 
 [^7]: **C.** *Ordinacione imperatorum*: Wyclif names no emperor and no document. The *ut*-clause is taken with the whole claim: that the Roman see holds its primacy from God by reason of place can scarcely be drawn from Scripture.
 
