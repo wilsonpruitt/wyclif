@@ -69,29 +69,29 @@ And the [deduction]{g:deduccio} of this is clear to one who notes the withdrawal
 
 [^4]: **C.** *Fallaciose consequentis* (384.7) is so printed (plate n0423); taken as *fallacie consequentis*, the fallacy of the consequent: from 'one must believe and obey' to 'one must believe and obey this Roman pontiff'.
 
-[^5]: **S.** Robert Grosseteste, bishop of Lincoln, *Ep.* 128 (ed. Luard, pp. 432 ff.), his letter of 1253 refusing to induct Frederick of Lavagna into a canonry at Lincoln to which the pope had preferred him. Poole (384.26) gives it as written to Innocent IV, noting Lechler's view (*Johann von Wiclif* i. 197 n. 3) that it went rather to the pope's agent, also named Innocent (LEDGER L43g-1, editor).
+[^5]: **S.** Robert Grosseteste, bishop of Lincoln, *Ep.* 128 (ed. Luard, pp. 432 ff.), his letter of 1253 refusing to induct Frederick of Lavagna into a canonry at Lincoln to which the pope had preferred him. Poole (384.26) gives it as written to Innocent IV, noting Lechler's view (*Johann von Wiclif* i. 197 n. 3) that it went rather to the pope's agent, also named Innocent (LEDGER L43g-1, verified).
 
 [^6]: **C/S.** The argument is a syllogism whose major is the pope's 'let it be done'. That will not stand alone, for it would make the pope the One who "spoke and they were made" (Ps. 32:9, Poole 385.13; Wyclif adds *omnia*); so the minor must be supplied, that the pope's command agrees with the teaching of the apostles and of Christ. *Sentencia*, CONTEXTUAL: "sentence" of the pope's decision (*aliam sentenciam*), "teaching" of the apostles' (*sentencia apostolica*).
 
-[^7]: **S.** Grosseteste, *Ep.* 128, p. 434 (Poole, 385.18) (LEDGER L43g-2, editor).
+[^7]: **S.** Grosseteste, *Ep.* 128, p. 434 (Poole, 385.18), where Luard prints *Apostolicae sanctitati*, Wyclif *apostolice sciencie* (LEDGER L43g-2, verified).
 
-[^8]: **S.** The letter of Innocent IV, usually prefixed to Grosseteste's and printed by Luard, p. 432 note (Poole, 385.22) (LEDGER L43g-3, editor).
+[^8]: **S.** The letter of Innocent IV, usually prefixed to Grosseteste's and printed by Luard, p. 432 note (Poole, 385.22) (LEDGER L43g-3, verified).
 
 [^9]: **T.** *Ad recepcionem* is added in the margin by the second hand (386.2).
 
-[^10]: **C/S.** *Citra mare*: on the pope's side of the sea, that is, out of England. The constitution "on the two days' journeys" is taken to be that of the Fourth Lateran Council (c. 37; X 1.3.28), which limits citation by papal letters to two days' journey beyond the diocese (LEDGER L43g-4, to be checked).
+[^10]: **C/S.** *Citra mare*: on the pope's side of the sea, that is, out of England. Luard's text of the letter (p. 433) prints *ultra mare*. The constitution "on the two days' journeys" is taken to be that of the Fourth Lateran Council (c. 37; X 1.3.28), which limits citation by papal letters to two days' journey beyond the diocese (Friedberg ii. 31; LEDGER L43g-4, verified).
 
 [^11]: **C.** *Ut inplicatur … vel aliter mandat* (386.29–31): *ut* is taken as opening the first of two alternatives answered by *vel aliter*, "either … or else".
 
 [^12]: **C.** *Debet esse ex consciencia regulatissima cognoscere* (387.4, so printed, plate n0426): *esse* has no construction beside *cognoscere* and is not translated; a word may be lost after it.
 
-[^13]: **S.** Grosseteste, *Ep.* 128, his first reason; Poole gives no reference here (LEDGER L43g-5, to be checked).
+[^13]: **S.** Grosseteste, *Ep.* 128, his first reason; Luard, p. 434; Poole gives no reference here (LEDGER L43g-5, verified).
 
 [^14]: **T.** The second *non* (387.12) is Poole's, added from the printed text of the letter; without it the manuscript says the clause was brought in "from the necessity of observing natural law".
 
 [^15]: **T.** *Propter* is written in the margin by the second hand; the text has *per* (387.19), "through private carnal affection", with much the same sense.
 
-[^16]: **S.** Juvenal, *Sat.* 6.223 (Poole, 387.30), where the line, as commonly printed, opens *Hoc volo*; Wyclif has *Sic volo* (LEDGER L43g-6, editor).
+[^16]: **S.** Juvenal, *Sat.* 6.223 (Poole, 387.30), where the line, as commonly printed, opens *Hoc volo*; Wyclif has *Sic volo* (LEDGER L43g-6, verified).
 
 ## Transcription notes
 

@@ -79,13 +79,13 @@ But if [it is objected]{g:obicitur} that in the body of the church, as in the hu
 
 [^3]: **C.** *Per se*, CONTEXTUAL (of itself / by accident): here "of itself". *Cuiuscunquam* (380.22) is so printed, for *cuiuscunque*. *Quia ad beatitudinem habilitacio* has no verb; it is construed "since [the infusion of virtue is] the qualifying for blessedness".
 
-[^4]: **S.** Poole (380.30) compares f. 121 B of this book (LEDGER L43f-1, editor).
+[^4]: **S.** Poole (380.30) compares f. 121 B of this book (LEDGER L43f-1, verified).
 
-[^5]: **S.** Poole (381.16) compares *De ecclesia* iv, pp. 86 ff. (LEDGER L43f-2, editor).
+[^5]: **S.** Poole (381.16) compares *De ecclesia* iv, pp. 86 ff. (LEDGER L43f-2, verified).
 
 [^6]: **C.** As printed (plate n0420), *que secundum partem papa inhabitat* and *Papa ergo, ubicunque fuerit, … non potest … deficere* make the pope the subject; but what cannot fall from Christ's love and authority, wherever the pope is, is the bride, who requires no person short of Christ as absolutely necessary (381.4–5). The English takes *Papa … fuerit* as "wherever the pope may be" and supplies the bride as subject. A loose construction, or a word lost; flagged.
 
-[^7]: **S.** Matt. 23:36; Chrysostom, *Hom. in Matth.* 74 [al. 75] 2, on Matt. 23 (Poole, 381.31) (LEDGER L43f-3, editor).
+[^7]: **S.** Matt. 23:36; Chrysostom, *Hom. in Matth.* 74 [al. 75] 2, on Matt. 23 (Poole, 381.31); there Chrysostom takes the verse of the Jews then living, and the generation of the faithful, known by its manner of worship and not by its times, is his reading of Matt. 24:34, *Hom.* 77, 1 (LEDGER L43f-3, verified).
 
 [^8]: **C.** *Deposita sua absoluta*: *potencia* is understood, "his absolute [power] set aside"; the claim is made of the power God has ordained.
 

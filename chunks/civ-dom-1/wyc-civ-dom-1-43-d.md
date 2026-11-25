@@ -47,13 +47,13 @@ This supposed, [I say] that if the Roman church, from ignorance of Scripture, ze
 
 [^2]: **C.** *Primam racionem*: the first proof of the conclusion at 370.9–24, that the pope and the whole residue of the Roman church can sin and be damned, "therefore any church short of Christ could be damned" (LEDGER L43d-1). The minor premiss (*quecunque … citra Christum*) stands without a connective: a particular church, such as the college of cardinals, is itself one person short of Christ.
 
-[^3]: **S.** The Beghards: among their errors condemned at the Council of Vienne (*Ad nostrum*, *Clem.* 5.3.3) is that a man can reach in this life a perfection in which he is unable to sin (LEDGER L43d-2, to be checked).
+[^3]: **S.** The Beghards: among their errors condemned at the Council of Vienne (*Ad nostrum*, *Clem.* 5.3.3, Friedberg ii. 1183, the first of its eight errors) is that a man can reach in this life a perfection in which he is unable to sin (LEDGER L43d-2, verified).
 
 [^4]: **T/C.** Poole (373.5): *Si autem* "returns somewhat awkwardly to the last question (iii) raised in the preceding paragraph. But the whole passage is apparently corrupt." Construed as it stands: the opponents' 'some can be damned, but not all' (372.30–31) implies that, once those who can be damned are taken away, the rest cannot be damned, and so are confirmed, as the Beghards claimed of the perfect. *Non pacatis* (373.9, so printed, plate n0412) is not clear; "not pacified" translates the word.
 
 [^5]: **C/S.** *Sentencia*, CONTEXTUAL (teaching / sentence): here the teaching Hostiensis holds. Henry of Segusio (Hostiensis), *Lectura* on X 5.39.28 (*A nobis*); Poole (373.17) quotes it from f. 111 C: *Ecclesiae, scilicet militantis: intelligas tu specialis vel etiam Romanae generalis; nam simul congregata nunquam errare potest … a recta fide* (LEDGER L43d-3, editor).
 
-[^6]: **S.** The words are Matt. 26:31, not John 18 (Poole, 374.1). On Lucifer Poole (373.26) compares f. 93 A of this book and Grosseteste, *Ep.* 128 (ed. Luard, pp. 434 ff.), cited below at f. 126 A (LEDGER L43d-4, editor).
+[^6]: **S.** The words are Matt. 26:31, not John 18 (Poole, 374.1). On Lucifer Poole (373.26) compares f. 93 A of this book and Grosseteste, *Ep.* 128 (ed. Luard, pp. 434 ff.), cited below at f. 126 A (LEDGER L43d-4, verified).
 
 [^7]: **S.** 2 Tim. 3:1–2 (Poole, 374.2), in Douay's words where Wyclif's agree; he has *instant*, "are pressing", for the Vulgate's *instabunt* ("shall come").
 
@@ -61,13 +61,13 @@ This supposed, [I say] that if the Roman church, from ignorance of Scripture, ze
 
 [^9]: **S.** Eccles. 9:1: "man knoweth not whether he be worthy of love, or hatred."
 
-[^10]: **S.** Robert Grosseteste, bishop of Lincoln. Poole (374.28) compares Higden, *Polychronicon* vii. 36 (vol. viii. 241 ff.), and, on the origin of the story of Grosseteste's excommunication, Luard's preface to the *Epistolae*, p. lxxxi (LEDGER L43d-5, editor).
+[^10]: **S.** Robert Grosseteste, bishop of Lincoln. Poole (374.28) compares Higden, *Polychronicon* vii. 36 (vol. viii. 241 ff.), and, on the origin of the story of Grosseteste's excommunication, Luard's preface to the *Epistolae*, p. lxxxi (LEDGER L43d-5, verified).
 
-[^11]: **C/S.** X 5.39.28, *A nobis* (Friedberg ii. 899; Poole, 375.2; the form is ours) (LEDGER L43d-6, editor). *Ecclesiastica sentencia* is a judicial sentence: here *sentencia* takes its second sense, "sentence".
+[^11]: **C/S.** X 5.39.28, *A nobis* (Friedberg ii. 899; Poole, 375.2; the form is ours) (LEDGER L43d-6, verified). *Ecclesiastica sentencia* is a judicial sentence: here *sentencia* takes its second sense, "sentence".
 
-[^12]: **S/T.** Gratian, C. 24 q. 3 c. 4, *Si quis* (Friedberg i. 990), from Origen, *In Lev. hom.* 14.3, in the Latin translation once ascribed to Jerome; c. 7, *Cum aliquis* (p. 992), is the same passage under Origen's name (Poole, 375.9, 15; the canon-law form is ours) (LEDGER L43d-7, L43d-8, editor). *Illa foris* (375.14) is so printed (plate n0414), where the sense wants *ille*; translated "he".
+[^12]: **S/T.** Gratian, C. 24 q. 3 c. 4, *Si quis* (Friedberg i. 990), from Origen, *In Lev. hom.* 14.3, in the Latin translation once ascribed to Jerome; c. 7, *Cum aliquis* (p. 992), is the same passage under Origen's name (Poole, 375.9, 15; the canon-law form is ours) (LEDGER L43d-7, L43d-8, verified). *Illa foris* (375.14) is so printed (plate n0414), where the sense wants *ille*; translated "he".
 
-[^13]: **T/S.** *Xxxviii.* is Poole's; the manuscript reads *39* (375.17). Poole refers the place to f. 90 B of this book (LEDGER L43d-9, editor).
+[^13]: **T/S.** *Xxxviii.* is Poole's; the manuscript reads *39* (375.17). Poole refers the place to f. 90 B of this book (LEDGER L43d-9, verified).
 
 ## Transcription notes
 
