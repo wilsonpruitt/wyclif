@@ -53,7 +53,7 @@ Second, the same is clear from this, that otherwise the law of Christ would not 
 
 [^2]: **C.** *Singulam sponsam*: each single bride, apparently the bride in every one of her members or particular churches, as *usque ad singulos electorum* just before.
 
-[^3]: **T/S/C.** Chapter 27 is Poole's correction of the manuscript's 26 (395.19); he refers to f. 63B–C of the manuscript (LEDGER L44a-1, editor). *Ius regum* is the "right of the king" of 1 Sam. 8:11, the burdens the king would lay on Israel: *ius* in the sense of right claimed, not body of law.
+[^3]: **T/S/C.** Chapter 27 is Poole's correction of the manuscript's 26 (395.19); he refers to f. 63B–C of the manuscript (LEDGER L44a-1, verified). *Ius regum* is the "right of the king" of 1 Sam. 8:11, the burdens the king would lay on Israel: *ius* in the sense of right claimed, not body of law.
 
 [^4]: **T.** The second *alios* (396.5) is Poole's; the manuscript has *alias*, written in the margin by the second hand: "to consume [them] otherwise".
 
@@ -61,17 +61,17 @@ Second, the same is clear from this, that otherwise the law of Christ would not 
 
 [^6]: **S/T.** Luke 12:49 (Poole, 396.2), "I am come to cast fire on the earth", which Wyclif paraphrases. *Consumare* (consummate) is Poole's for the manuscript's *consumere* (396.4): with it the fire would "consume so great a worldly conversion", as it consumes the others after.
 
-[^7]: **C/S.** *Potest illud dictum* lacks its verb; "[say]" supplies it. Isa. 38:17 is Hezekiah's canticle. The poison poured into the church recalls the story, often told by Wyclif, of the voice heard at Constantine's endowment of the church, "today poison is poured into the church" (LEDGER L44a-2, to be checked).
+[^7]: **C/S.** *Potest illud dictum* lacks its verb; "[say]" supplies it. Isa. 38:17 is Hezekiah's canticle. The poison poured into the church recalls the story, often told by Wyclif, of the voice heard at Constantine's endowment of the church, "today poison is poured into the church" (Higden, *Polychronicon* IV.26, ed. Lumby, v. 130, *Hodie infusum est venenum in ecclesia Dei*, where the voice is the old enemy's; Wyclif elsewhere makes it an angel's; LEDGER L44a-2, verified).
 
 [^8]: **C/S.** Isa. 10:1, Douay. *Legista*, legist, a professor of law (civil law above all), against *theologus*; the word comes back at 402.8. *Signabilis*, as the row: any human law that can be named. The argument: if human laws included only what the law of Christ includes, every lawyer could ground each of his laws in the gospel, and he cannot.
 
-[^9]: **S/T.** Augustine, *De doctrina christiana* II.42.63 (Poole, 397.3) (LEDGER L44a-3, editor). The blank chapter number (*capitulo—*) is so printed. The verb of the last clause is wanting in Wyclif's text; "[are found]" supplies it.
+[^9]: **S/T.** Augustine, *De doctrina christiana* II.42.63 (Poole, 397.3) (PL 34, 65; LEDGER L44a-3, verified). The blank chapter number (*capitulo—*) is so printed. The verb of the last clause is wanting in Wyclif's text; "[are found]" supplies it.
 
-[^10]: **S/T.** Augustine, *Ep.* 137 (to Volusian), 4 §17, which Poole (397.9) quotes: no learning of philosophers and no laws of cities can be compared with the two precepts on which Christ says the whole law hangs (LEDGER L44a-4, editor). *Tercia ad Vollusianum* is Poole's for the manuscript's *38 ad Collusianum* (397.10).
+[^10]: **S/T.** Augustine, *Ep.* 137 (to Volusian), 5 §17 (Poole: 4 §17), which Poole (397.9) quotes: no learning of philosophers and no laws of cities can be compared with the two precepts on which Christ says the whole law hangs (PL 33, 524; LEDGER L44a-4, verified). *Tercia ad Vollusianum* is Poole's for the manuscript's *38 ad Collusianum* (397.10).
 
-[^11]: **S.** John Damascene, *De fide orthodoxa* I.2 (Poole, 397.11, Migne *PG* 94), which the Latin West read, in Burgundio's version divided into books, as Damascene's *Sentences* (LEDGER L44a-5, editor). *Universaliter intelligere*: to understand at all, in any way whatever.
+[^11]: **S.** John Damascene, *De fide orthodoxa* I.2 (Poole, 397.11, Migne *PG* 94), which the Latin West read, in Burgundio's version divided into books, as Damascene's *Sentences* (LEDGER L44a-5, verified). *Universaliter intelligere*: to understand at all, in any way whatever.
 
-[^12]: **S/C.** John 1:3–4 read with the division Poole notes (397.17) as Augustine's, among others (*In Ioh. ev. tract.* 2.16) (LEDGER L44a-6, editor): *Quod factum est, in ipso vita erat*, whatever was made was life in the Word. Douay's division ("without him was made nothing that was made. In him was life") would remove the reading Wyclif argues from, that every truth is included in the Word; the English follows Wyclif, who also puts v. 4 before v. 3. *Cum istis conclusionibus* is taken as "in these sayings", the verse being the place where every truth is included.
+[^12]: **S/C.** John 1:3–4 read with the division Poole notes (397.17) as Augustine's, among others (*In Ioh. ev. tract.* 2.16) (LEDGER L44a-6, verified): *Quod factum est, in ipso vita erat*, whatever was made was life in the Word. Douay's division ("without him was made nothing that was made. In him was life") would remove the reading Wyclif argues from, that every truth is included in the Word; the English follows Wyclif, who also puts v. 4 before v. 3. *Cum istis conclusionibus* is taken as "in these sayings", the verse being the place where every truth is included.
 
 ## Transcription notes
 

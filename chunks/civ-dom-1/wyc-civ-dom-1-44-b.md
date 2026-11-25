@@ -49,7 +49,7 @@ From these it follows, third, that every man ought to be a theologian and a legi
 
 ## Notes
 
-[^1]: **S.** Augustine, *De libero arbitrio* I.5.11 (Poole, 398.17) (LEDGER L44b-1, editor). The third proof of the conclusion stated at 396.28 (44-a, ¶4) is a reduction to the impossible: a superadded law A, if good, only performs the precept of Christ, and so adds nothing.
+[^1]: **S.** Augustine, *De libero arbitrio* I.5.11 (Poole, 398.17) (PL 32, 1227; LEDGER L44b-1, verified). The third proof of the conclusion stated at 396.28 (44-a, ¶4) is a reduction to the impossible: a superadded law A, if good, only performs the precept of Christ, and so adds nothing.
 
 [^2]: **T/C.** *Sicud* is the second hand's marginal correction of *Si* (398.19); Poole prints the corrector. *Sicud … sit … tunc* gives no construction ("as the fulfilling … is thus useful, then …"), so the first hand's *Si* is followed: "if … then". *Tunc cum posito* (398.19–20, *cum* at the line's end, plate n0437) is so printed; a word appears lost (*cum [hoc] posito* or *casu posito*), and "in the case posited" gives the sense.
 
@@ -75,11 +75,11 @@ From these it follows, third, that every man ought to be a theologian and a legi
 
 [^13]: **C.** *Regimine* (401, before *universalis ecclesie*) is so printed, an ablative where the sentence needs the subject *regimen*; taken as the nominative.
 
-[^14]: **S/T.** Aristotle, *Physics* I.6 (Poole, 401.28); the maxim in this form is the schools' wording of it (LEDGER L44b-3, editor). *Assumptum* is Poole's conjecture; the manuscript reads *a* with superscript *m*, that is *argumentum* (401.28).
+[^14]: **S/T.** Aristotle, *Physics* I.6, 189a15–16, it is better to take finite principles (Poole, 401.28; cf. I.4, 188a17–18); the maxim in this form is the schools' wording of it (LEDGER L44b-3, verified). *Assumptum* is Poole's conjecture; the manuscript reads *a* with superscript *m*, that is *argumentum* (401.28).
 
-[^15]: **C/S.** *Oportet multiplicare argumenta* is so printed (402.4, plate n0441). The sense of the clause seems to want "one need not multiply arguments", since the conclusion follows at once; a *non* may be lost. Aristotle on the pleasure that comes with a habit's continuance: Poole gives no reference; *Eth. Nic.* II.3 (1104b3–8), pleasure as the sign of a formed habit, is the likely place (LEDGER L44b-4, to be checked).
+[^15]: **C/S.** *Oportet multiplicare argumenta* is so printed (402.4, plate n0441). The sense of the clause seems to want "one need not multiply arguments", since the conclusion follows at once; a *non* may be lost. Aristotle on the pleasure that comes with a habit's continuance: Poole gives no reference; *Eth. Nic.* II.3 (1104b3–8), pleasure as the sign of a formed habit, is the nearest place, with II.2, 1104a33–b3, the formed habit best able to do its acts (LEDGER L44b-4, verified).
 
-[^16]: **S.** Jerome, *Ep.* 53 (to Paulinus), §7, numbered *ep.* l. in Poole's edition (402.14) (LEDGER L44b-5, editor; the modern number is ours). Wyclif's "sixth chapter" is his own. *Passim* is Poole's for the manuscript's *passiui* (402.17).
+[^16]: **S.** Jerome, *Ep.* 53 (to Paulinus), §7, numbered *ep.* l. in Poole's edition (402.14) (PL 22, 544; LEDGER L44b-5, verified; the modern number is ours). Wyclif's "sixth chapter" is his own. *Passim* is Poole's for the manuscript's *passiui* (402.17).
 
 [^17]: **T.** *Et docendo* (402.28) is added in the margin by the second hand; the first hand has "by learning this one". The order, first to do and then to teach, is that of Acts 1:1, "all things which Jesus began to do and to teach".
 
