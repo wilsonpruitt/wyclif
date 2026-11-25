@@ -37,3 +37,6 @@
 - L44e-14 ('in primo huius, capitulo xxiii'): untraced. L44e-4: Aug. 'ep. cxli' proposed as Ep. 148.4.15 (D. 9 c. 10) — ours.
 - L44i-4 Hostiensis on *lex Cayn*: no locus known.
 - 44-g n8/n14 (optional): Augustine on Ps 33 (s. 2.11) reads *magni consilii Angelus* into Ps 33:8 — may explain Wyclif's Ps 33 for the angels.
+- reg-c 452.25 print *xiii. 11* (transcription *ii*) and 452.28 *i Reg.* (print arabic 1?): fix after wave 30 lands (no relatin under a writer).
+- reg-d: the registrum's explicit (460.13–14) falls outside every chunk — decide whether reg-d carries it.
+- reg-d ch. 40: the chapter's 'eightfold excommunication' not located.
