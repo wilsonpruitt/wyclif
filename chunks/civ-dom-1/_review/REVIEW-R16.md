@@ -59,3 +59,21 @@ No row. Checked in particular: *descriptive* "by [definition]" (row *descriptive
 ## Totals
 
 Rows 14 (error 3: rows 7, 12, 13; weak 11). By class: 1 terms 13 · 4 construal 1 · 2 and 3: none.
+
+## Verified and applied 2026-11-24
+
+Opus verifier, each row read against the Latin and the English in the chunk, CARD.md and GLOSSARY.md (tag keys checked against site/build.py: `communicare` / `communicacio` → the *Civ. dom.* CONTEXTUAL row; `invidia` → the CONTEXTUAL row; `fucus-sophisticus` → sophistical pretence; bare `redarguere` → "to refute", so the rebuke sense takes `redarguere-of`). Lint: 124 chunks, 0 problems.
+
+- **Row 1 (41-d, *invidia*)**: applied. Tagged [envy]{g:invidia}; new **C** note 14 anchored at that sentence; old notes 14 → 15 (and the transcription note's "n. 14" → "n. 15"). No LEDGER row cites 41-d n. 14 or higher.
+- **Row 2 (41-e, *non communicant Iudei*)**: applied ("communicate", agreeing with Douay's John 4:9 beside it).
+- **Rows 3–4 (41-e n. 3)**: applied-adjusted, merged into one rewrite: n. 3 becomes **C/S.**, with the *communicare / communicacio* CONTEXTUAL C note for the chunk (fellowship and church communion → "communicate", "communion", not "share") and the closing clause now "his own *communicant* is rendered the same".
+- **Row 5 (41-e, 2 John 11 in Wyclif's form)**: applied ("will communicate with his wicked works").
+- **Row 6 (41-e n. 5)**: applied-adjusted: the note now reads "rendered "communicate", of fellowship with the heretic (n. 3), as in Douay ("communicateth")".
+- **Row 7 (41-e, *fidelium communicacio*)**: applied ("the [communion]{g:communicacio} of the faithful"). Error class.
+- **Row 8 (41-e, *omnis Christiani communicacio … communicare cum eo*)**: applied, both parts.
+- **Row 9 (41-e, *ipsa est communior*)**: applied: *ipsa* is the feminine *excommunicacio*, the genus of *anathema*, and *communior* is the logician's "more general".
+- **Row 10 (42-a title)**: applied ("pretences").
+- **Row 11 (42-a, *duo fuci sophistici*)**: applied, tagged {g:fucus-sophisticus}.
+- **Row 12 (42-a, *cum excommunicatis communicare*)**: applied, with a new **C** note 8 at that sentence (communion here; the sharing of goods at ¶5 *communicando bona ecclesie*). Old notes 8–13 → 9–14; in-chunk refs renumbered (nn. 9, 10 → 10, 11 etc.); LEDGER L42a-5, L42a-6, L42a-7 now cite 42-a nn. 10, 12, 14; 42-b's transcription note "42-a n. 13" → "n. 14". Error class.
+- **Row 13 (42-b, *peccator redarguitur*)**: applied-adjusted: tag is {g:redarguere-of} (the bare key resolves to "refute"); the **C** note is folded into the existing note 6, anchored in the same sentence (now **C/S.**), rather than a new note, so no renumbering. Error class.
+- **Row 14 (42-b, *redargucio periculosissima*)**: rejected. The *redargucio* is the sinner's contradiction of himself (*contradicit … sibi ipsi*), an argument's confutation, the refute sense; "refutation" stands. Note 6 says so, since the chunk leans to both senses.
