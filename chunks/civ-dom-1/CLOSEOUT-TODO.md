@@ -44,3 +44,4 @@
 - 44-g n8/n14 (optional): Augustine on Ps 33 (s. 2.11) reads *magni consilii Angelus* into Ps 33:8 — may explain Wyclif's Ps 33 for the angels.
 - reg-d ch. 40: the chapter's 'eightfold excommunication' not located.
 - L44l-3 (Origen, Hom. in Iesu Nave 20): verified from the English *Philocalia* 12 (Greek), not Rufinus's Latin — read Rufinus (PG 12) to confirm.
+- 34-a 241.27 *adicere servituti*: Poole's *adicio* may stand for *addicio* (consign) — decide.

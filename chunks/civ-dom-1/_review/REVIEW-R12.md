@@ -91,3 +91,33 @@ Counts: error 1 (row 18); class 1 weak 3; class 4 error 1.
 | 35-b | 4 | 3 | 0 | 0 | 1 | 1 | 3 |
 
 Clean otherwise: connectives (class 2) nowhere; the *communicare* family follows the stage-9 share ruling in all four sites; *sentencia*, *ordinacio*, *potentatus*, *per se* carry their C notes where not listed above. Left alone as taste or already flagged in notes: 35-b 257.4 "artificial kinds of sharing" (*communicacionibus*, note 13 already says the sense is the dealings of common life; the ruling is followed), 35-a *maximam* "maxim", 35-a *dandi individui* "individual [thing]" (bracketed), 33-b *quantumcunque servos civiliter*.
+
+## Verified and applied 2026-11-24
+
+Verifier: Opus. Every row read against the Latin and English in the chunk; CARD.md and GLOSSARY.md checked per term (*sentencia, utrobique, addicere, mancipare, datarius, lis, inpeccabilis, adinvencio Quirina*); tag keys confirmed against site/build.py resolution (`datarius` resolves to the first row, the CONTEXTUAL giver / one-given-to row, as ruled at stage 9; `addicio`, `mancipare`, `lis` single rows). One note added (35-a n. 14); 35-a old n. 14 renumbered 15 and LEDGER L35a-4 changed to "35-a n. 15". Lint: 124 chunks, 0 problems.
+
+| # | chunk · page.line | verdict | how / why |
+|---|---|---|---|
+| 1 | 33-a 234.28 | applied-adjusted | "[in both cases]{g:utrobique}" (a ruled rendering of the CONTEXTUAL row, as R11 row 2), not "in both respects"; n. 10 now opens the *sentencia* C note (teaching, the position Wyclif holds) and glosses *utrobique* "in both cases, morals and riches". |
+| 2 | 33-a n. 13 | applied | stray "*Autem* brings the minor premiss" deleted (the Latin has *Sicut enim*); no replacement needed, the English already gives "For". |
+| 3 | 33-a 236.9 | applied-adjusted | *complectentes* (acc. pl.) taken with *discordias*, not with a supplied *homines*: "sowing discords, which embrace the city of the devil against the city of God with a hard and retarding bond"; n. 16 adds the C: plural, cannot agree with *dyabolus*; understood *homines* the alternative. |
+| 4 | 33-a 233.20 | applied | "from both parents, each of the highest birth". |
+| 5 | 33-b 236.30 | applied | "a sin which [consigns]{g:addicio} [them] to the greatest servitude". |
+| 6 | 33-b 237.19 | applied | *reflexerit* active: "it turns back upon itself". |
+| 7 | 34-a 241.4 | applied | "[consigned as bondmen]{g:mancipare}" (first in chunk, tagged). |
+| 8 | 34-a 241.27 | applied | "consigned as a bondman to [service]". |
+| 9 | 34-a 243.9 | applied | "consign the son as a bondman to servitude". |
+| 10 | 34-a 244.20 | applied-adjusted | "God first consigns [a man] as a bondman to servitude or frees [him]": object supplied so the pair *mancipat / libertat* construes. |
+| 11 | 34-b 246.26 | applied | "[consigned as a bondman]{g:mancipare}" (first in chunk). |
+| 12 | 34-b 248.8 | applied | "consign as bondmen to servitude". |
+| 13 | 34-b 246.12, n. 5 | applied | C added to n. 5 (code now **S/T/C.**): on both sides of the exchange, the devil (or sin) and the man. |
+| 14 | 34-b 248.8 | applied | "in both cases": the range is the two laws, English and Quirine. |
+| 15 | 35-a 250.35 | applied | "unless that person himself receives [it]": *ipse* is the recipient. |
+| 16 | 35-a 251.6, n. 8 | applied-adjusted | tagged "[the one given to]{g:datarius}" (key resolves to the CONTEXTUAL datarius row, which names 251.6); n. 8 rewritten as the CONTEXTUAL C note (giver / the one given to: here the receiver), "untagged" dropped. |
+| 17 | 35-a 252.28 | applied | "put together out of the traditions of men"; new n. 14 (C): *coactum* taken as "compacted" (*cogere*, gather), "compelled, coerced" the alternative; 1 Cor. 15:50. Old n. 14 → 15; LEDGER L35a-4 updated. |
+| 18 | 35-b 256.1 | applied (error) | "and so [that he is] God": *Deum* is the second predicate of *papam esse*; the reductio is kept. |
+| 19 | 35-b 254.15 | applied | "[lawsuits]{g:lis}" (first in chunk). |
+| 20 | 35-b 254.31, n. 8 | applied | "Quirine law"; n. 8 "the Roman law, called Quirine (as *lex Quirina* in ch. 34)". |
+| 21 | 35-b 253.19, n. 5 | applied-adjusted | tagged "[the one given to]{g:datarius}"; n. 5 rewritten as the CONTEXTUAL C note (here the one given to, who receives what the magnificent man ministers), naming the one datarius row rather than a separate receiver row. |
+
+Not a row, left for the coordinator: 34-a 241.27 *adicere servituti* ("add to servitude") may be Poole's *adicio* for *addicio* (GLOSSARY *addicere* row: consign); untouched.
