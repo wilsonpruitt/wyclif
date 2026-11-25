@@ -32,3 +32,5 @@
 - L43c-2 (Wyclif's *De ideis*, unprinted): untraced. L43b-5: Bekker lines unchecked. L43c-1: loose fit (Book I ch. 23, ff. 54 D–55 B).
 - 43-e 377.21–23 *ementacionis*, *exposterum* and 43-f 381.23–24 (pope as subject): corruptions? Poole gives no obelus.
 - L43i-5 (Gregory 'book 2, chs. 29, 33'): untraced in the Maurist numbering. L43i-8: Wyclif's 'ch. 12' is ch. 28 (f. 67 B–C) — C note?
+- 44-? 415.13 Exodus: Poole's foot 'xxxviii.: cod. 24' vs text *xxviii.* — check the plate.
+- 414.2 *Psalmo lvi. i*, 415.5 *i Reg.*: the known 1/i ambiguity.
