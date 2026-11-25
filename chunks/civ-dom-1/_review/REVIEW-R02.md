@@ -40,3 +40,24 @@ Negative finding worth stating: no reversed negation, subject/object inversion o
 **05-b**: class 1: 1; error 0, weak 1 (row 14).
 
 Totals: class 1: 10, class 2: 0, class 3: 1, class 4: 3; error 0, weak 14.
+
+## Verified and applied 2026-11-24
+
+Opus, against the Latin and CARD.md (with the stage-9 rulings). Lint: 124 chunks, 0 problems. No note added or removed in these chunks: every C point went into the note already anchored at the sentence; no renumbering, LEDGER untouched.
+
+1. 03-b 22.6 *utrobique ex beneplacito*: **applied** ("[in both cases]{g:utrobique} from the good pleasure"); C sentence added to n. 10 (anchored at this sentence): in both cases, the hired horse and the damned man's punishment.
+2. 03-b 23.14 *cum stat hominem facere*: **applied-adjusted**: "since it can be that a man does a useful good" (closer to the schools' *stat* than "it is consistent for"); one sentence added to n. 16.
+3. 04-a 26.8 *non variando consequitur*: **applied** ("which does not, by varying, follow upon"; "follow upon" kept).
+4. 04-a 28.27 *utrobique supponitur*: **applied-adjusted**: tagged "[in both cases]{g:utrobique}", but the two cases are the buying of justice and Simon's buying of the Spirit (the *tantum … sicut* comparison), not judges and witnesses; C sentence added to n. 19 (code now **S/T/C.**).
+5. 04-b 30.13 *sine iusta vindicacione*: **applied** ("without just vengeance"; punishment is the sense; untagged, no *vindicacio* row).
+6. 04-b 31.7 *rei publice iniuriacione*: **applied**, and tagged as the chunk's first *iniuria* family occurrence: "[wronging]{g:iniuriari}".
+7. 04-b 31.22 *remittat iniurias*: **applied** ("remit wrongs").
+8. 04-b 31.23 *Revera verum capitur*: **applied-adjusted**: "it is taken as true with respect to the first [part]" (the objection is granted as true in its first part, as n. 11 says), not "something true is grasped".
+9. 04-b 31.29 *condonacionem delicti*: **applied-adjusted**: retagged `{g:condonare}` rather than untagged. Confirmed in site/build.py that a shared key goes to the first row (`setdefault`), so `condonacio` resolves to the *Civ. dom.* "joint bestowal" row; `condonare` exists only in the general "pardon" row.
+10. 05-a 34.1 *iniuriatur Deo*: **applied** ("[wrongs]{g:iniuriari} God and every neighbour").
+11. 05-a 34.8 *furtum … vel latrocinium*: **applied**, tagged: "[theft]{g:furtum} or [brigandage]{g:latrocinium}".
+12. 05-a 34.12 *rapit … vel furatur*: **applied**, tagged with the ruled verb row: "[robs]{g:rapere} or steals".
+13. 05-a 37.27 *quamlibet eius particulam*: **applied** ("any [clause]{g:particula} of it").
+14. 05-b 39.6 *pio servitore*: **applied** ("his pious [server]{g:servitor}").
+
+Stage-9 extras in these chunks (not review rows): 03-b 20.x *ille fucus sophisticus*: retagged to the ruled phrase, "[sophistical pretence]{g:fucus-sophisticus}", and n. 1 reworded to name it (*fucus* alone CONTEXTUAL). 04-a 28.6 *verbo … communicandi* left as "communicating": Wyclif points to Scripture's own word (Gal. 6:6, Douay "communicate"), given in n. 16. No 1 Tim 6:17 in 02-a … 05-b.

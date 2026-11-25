@@ -49,3 +49,14 @@ Counts: class 1: 0 · 2: 0 · 3: 1 (weak 1) · 4: 0. Totals: error 0, weak 1.
 ## Batch totals
 
 error 3 (02-a 1, 02-b 2) · weak 2 (02-a 1, 02-c 1). Both errors are one cause: *communicare* rendered "communicate" against the wave-7 ruling.
+
+## Verified and applied 2026-11-24
+
+Opus, against the Latin and CARD.md (with the stage-9 rulings: *communicare / communicacio* CONTEXTUAL; 1 Tim 6:17 "lends" only where Wyclif argues from *prestat*; *fucus sophisticus* sophistical pretence). Lint: 124 chunks, 0 problems.
+
+- prol, 01-a, 01-b: no rows. Stage-9 grep of these chunks: no *communicare*, *fucus* or 1 Tim 6:17; nothing to bring into line.
+- 02-a row 1 (8.24 *Licet autem*): **applied**. A continuative *autem* opening the six further reasons; no minor premiss. "And although …".
+- 02-a row 2 (10.30 *communicare cum ipso*): **applied**, plus the C note the CONTEXTUAL ruling requires: "[share]{g:communicare} with him"; new n. 13 (goods: fraternal correction *et aliis bonis*, against the refusal to lend or bestow; not communion with the sinner). Old nn. 13–16 renumbered 14–17; the transcription notes' two "(n. 13)" now "(n. 14)". No LEDGER row cites 02-a nn. 13–16 (L02a-1 n. 1, L02a-2/3 n. 10): LEDGER untouched.
+- 02-b row 1 (11.22 *communicatum est reprobis*): **applied** ("[shared]{g:communicare} with the reprobate"); the C point added to n. 2, which is anchored at this sentence (code now **G/C.**), so no renumbering.
+- 02-b row 2 (11.25 *communicando*): **applied** ("God, sharing, gives").
+- 02-c row 1 (15.22 *iam instantem*): **rejected**. "Then present" is relative to *peccaverit* ("however gravely he has sinned"): the injustice present at the time he sinned, which is the Latin's point; n. 4 already ties it to *presentem iusticiam*. "Already" adds nothing the Latin needs.
