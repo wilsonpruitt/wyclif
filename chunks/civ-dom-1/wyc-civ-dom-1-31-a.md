@@ -75,7 +75,7 @@ Meritorious works return, therefore, both with respect to subject and with respe
 
 [^4]: **T/C.** *Potestaria* (219.27–28) is Poole's reading for the manuscript's *pria* with *a* written above, which may stand for *propria*, "with his own transgression", answering to *proprium*. As printed, a transgression "of power": that lies in the agent's power. *Peccatum originale contractum*: original sin as contracted, the defect each causes in himself.
 
-[^5]: **S/C.** Ezek. 18:20, Douay. Wyclif's *capitulo xxi.* is Poole's supplement (219.29, *xxi. supplevi*); Poole refers to ch. 21 (f. 49 D) and Ezekiel (LEDGER L31a-1, editor). *Materialiter communicando*: by sharing in the father's sin materially, in the deed, if in nothing more.
+[^5]: **S/C.** Ezek. 18:20, Douay. Wyclif's *capitulo xxi.* is Poole's supplement (219.29, *xxi. supplevi*); Poole refers to ch. 21 (f. 49 D) and Ezekiel (LEDGER L31a-1, verified). *Materialiter communicando*: by sharing in the father's sin materially, in the deed, if in nothing more.
 
 [^6]: **S/C.** John 1:12–14, quoted in pieces within Wyclif's own sentence (Poole's italics: *non ex sangwinibus*, *potestatem filios Dei fieri*, *plenum gracie et veritatis*), Douay; for 1:13 *neque ex voluntate carnis, neque ex voluntate viri* he gives *ex carnalibus volicionibus maris et femine*, rendered as his. *De cuius plenitudine nos accepimus* is John 1:16, in roman in the print and left unquoted. *A priori*: from one prior, Christ, the second Adam of the sentence before.
 
@@ -89,7 +89,7 @@ Meritorious works return, therefore, both with respect to subject and with respe
 
 [^11]: **C.** *Sui patris*, so printed (plate n0260), and so Poole's margin, "all merits of one's father". The father's merits, dead while the son is in sin, revive when he repents, which answers the objection's hereditary right *defunctis parentibus* (221.6); the schoolmen's question of mortified merits commonly concerns a man's own merits. *Salubriter resipiscat*: repents to his salvation.
 
-[^12]: **S.** *Decimo capitulo*: ch. 10 (Poole, 221.21: f. 23 B) (LEDGER L31a-2, editor).
+[^12]: **S.** *Decimo capitulo*: ch. 10 (Poole, 221.21: f. 23 B) (LEDGER L31a-2, verified).
 
 [^13]: **C.** *Tercio* (221.28), so printed (plate n0260): taken as "a third time", the third turn after triumph and fall. The relative *qui* governs *triumphavit*, *resurgit* and *perseverat*; *semel devicto* is an ablative absolute with the subject understood.
 

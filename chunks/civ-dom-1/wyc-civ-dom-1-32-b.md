@@ -51,7 +51,7 @@ And the answer to the first argument on the opposite side is clear: that it is n
 
 [^1]: **T/C.** *Principii* (229.8) is Poole's conjecture; the manuscript reads *primi*, "a threefold cause of the first [thing]". The *principium* is the one just stated, that servitude may be meritoriously undergone and exacted. *Autem* is continuative, "and".
 
-[^2]: **S.** Augustine, *De Genesi ad litteram*: Poole (229.13) gives XI.37 §50 and observes that "the reference here is solely to the fall of Adam, not to the sin of Ham"; Wyclif's "22" stands as printed (LEDGER L32b-1, editor). That the name of servant first appears in Scripture at Noe's curse is Augustine's observation in *De civitate Dei* XIX.15 (LEDGER L32b-2, to-verify). Gen. 9:25, Douay, with Wyclif's *puer*, "the boy", which the Vulgate lacks.
+[^2]: **S.** Augustine, *De Genesi ad litteram*: Poole (229.13) gives XI.37 §50 and observes that "the reference here is solely to the fall of Adam, not to the sin of Ham"; Wyclif's "22" stands as printed (PL 34, 450; LEDGER L32b-1, verified). That the name of servant first appears in Scripture at Noe's curse is Augustine's observation in *De civitate Dei* XIX.15 (PL 41, 643: *nusquam Scripturarum legimus servum, antequam hoc vocabulo Noe justus peccatum filii vindicaret*; LEDGER L32b-2, verified). Gen. 9:25, Douay, with Wyclif's *puer*, "the boy", which the Vulgate lacks.
 
 [^3]: **S/C.** Gen. 18:6–8 (Poole, 229.23, for v. 8), Douay to "very tender"; the rest is Wyclif's summary. The example is of the Hebrews: Abraham and Sara do the work themselves, against the gentiles' civil lordship. *Facesia* (facetia): courtly refinement. *Civilitas*, civil standing, here the civil order of the gentiles' lordship. Gen. 40:1–3 is given in Wyclif's words; *alter … alter* (229.27) are Poole's for the manuscript's *aliter* twice.
 
@@ -63,15 +63,15 @@ And the answer to the first argument on the opposite side is clear: that it is n
 
 [^7]: **T/S.** 1 Tim. 6:1, Douay, quoted from *ne nomen*. *Et doctrina* (230.20) is added in the margin by the second hand; the first hand read "lest the name of the Lord be blasphemed".
 
-[^8]: **S/T/C.** *Dedit … in furore regem*: Hos. 13:11, Douay "I will give thee a king in my wrath", of Israel's demand for a king (1 Kgs 8). *Vi. et xxvii. capitulis*: chs. 6 and 27 (Poole, 230.25: ff. 14 C, D, 64 A) (LEDGER L32b-3, editor); *et xxvii.* is Poole's for the manuscript's *28*. 1 Pet. 2:19 in sense, Wyclif's words. *Scandalum exactorum*: the offence given by those who exact servitude, which patient service takes away.
+[^8]: **S/T/C.** *Dedit … in furore regem*: Hos. 13:11, Douay "I will give thee a king in my wrath", of Israel's demand for a king (1 Kgs 8). *Vi. et xxvii. capitulis*: chs. 6 and 27 (Poole, 230.25: ff. 14 C, D, 64 A) (LEDGER L32b-3, verified); *et xxvii.* is Poole's for the manuscript's *28*. 1 Pet. 2:19 in sense, Wyclif's words. *Scandalum exactorum*: the offence given by those who exact servitude, which patient service takes away.
 
 [^9]: **S.** Rom. 13:9–10: love of the neighbour the fulfilling of the law. *Aliter non forent domini alicuius*: the book's thesis, that only one in grace has lordship.
 
 [^10]: **C/S/T.** *Sicut conquestus sit civile dominium super fratrem*: taken as "as conquest would be [the ground of] civil lordship over a brother"; the clause is compressed. Eph. 6:9, Douay, except that Wyclif's *Dominus illorum* omits *et vester* (Douay "the Lord both of them and you"); *Eph.* (231.6) is Poole's correction of the manuscript's *Phil.* *Domini* is "masters" inside the verse (Douay), "lords" outside it. *Civiliste*: the civilians, students of the civil law.
 
-[^11]: **S/T.** *Tractatu primo, capitulo v.*: *De mandatis divinis*; Poole gives no reference, and Wyclif's chapter numbers for that treatise often differ from Loserth's (LEDGER L32b-4, to-verify). *Primo* (231.15) is supplied in the margin by the second hand. *Leges alias repugnantes*: the law of the state of innocence and the law after the fall, each good for its time.
+[^11]: **S/T.** *Tractatu primo, capitulo v.*: *De mandatis divinis*; Poole gives no reference; the place is Loserth's ch. 5 (Society ed., pp. 36 and 41), where God ordains his laws eternally to be repugnant, *Deus ordinavit leges suas eternaliter, ut repugnent* (LEDGER L32b-4, verified). *Primo* (231.15) is supplied in the margin by the second hand. *Leges alias repugnantes*: the law of the state of innocence and the law after the fall, each good for its time.
 
-[^12]: **S.** *Superius xxii. capitulo*: ch. 22, civil riches a burden and a reckoning (Poole, 231.26: ff. 50 C–51 C) (LEDGER L32b-5, editor).
+[^12]: **S.** *Superius xxii. capitulo*: ch. 22, civil riches a burden and a reckoning (Poole, 231.26: ff. 50 C–51 C) (LEDGER L32b-5, verified).
 
 ## Transcription notes
 

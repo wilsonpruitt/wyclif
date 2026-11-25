@@ -13,3 +13,4 @@
 - L24a-4 (*capitulo iv*, inward sin greater than outward) and L23b-3 (*ut exponitur alibi*): untraced; final sweep.
 - L25b-5 / L19b-6: both point to f. 35 D (charity as the wedding garment): make the two notes agree.
 - L26a-5: the putrid member is Jerome on Gal 5:9 (Gratian C. 24 q. 3 c. 16), not Augustine; check the note says so.
+- L31b-1 (Grosseteste, the same sins returning): untraced; final sweep.

@@ -53,7 +53,7 @@ And I would that the [potentates]{g:potentatus} attended to this [teaching]{g:se
 
 [^2]: **T/C.** *Fructibus* (222.27) is Poole's reading; the manuscript has *fructus* (*fruct9*), which gives the relative *quem* its antecedent: "remains always in the fruit which he begat before, in his time". As printed, *quem* refers back to *fructus meriti*; the sense is the same.
 
-[^3]: **S.** Lincolniensis (Grosseteste), that the same sins return in the sinner who relapses: Poole gives no reference (LEDGER L31b-1, to-verify). "The other doctors": the schoolmen's question whether forgiven sins return, which Wyclif reconciles by the time that individuates.
+[^3]: **S.** Lincolniensis (Grosseteste), that the same sins return in the sinner who relapses: Poole gives no reference, and none has been found; cf. *De ecclesia* ch. 19 (Society ed., p. 468), where Wyclif cites Lincolniensis again and one manuscript reads *peccata redeunt* (LEDGER L31b-1, untraced). "The other doctors": the schoolmen's question whether forgiven sins return, which Wyclif reconciles by the time that individuates.
 
 [^4]: **S/T.** Num. 18:8, 19, 23 (Poole gives the chapter): Douay "by everlasting ordinances", "by a perpetual ordinance" (Vulgate *legitima sempiterna*, *iure perpetuo*, *legitimum sempiternum*). *Regimine sempiterno* is so printed (plate n0262), "by an everlasting rule"; it may be a slip for *legitimo*. The objection runs in Poole's quotation marks to *mortali*.
 
@@ -61,7 +61,7 @@ And I would that the [potentates]{g:potentatus} attended to this [teaching]{g:se
 
 [^6]: **S.** Heb. 11:8–9 (Poole, 223.36, for v. 9), Douay, except that Wyclif's *Fidelis, inquit, vocatur Abraham, obedivit* stands for the Vulgate's *Fide qui vocatur Abraham obedivit* ("By faith he that is called Abraham obeyed"), rendered as his. *Viarunt*, "journeyed on the way": the verb of *via*.
 
-[^7]: **T/S.** *Longanimitatis* (224.3) is wanting in the manuscript's text; the words *longanimitatis patrum fuit* stand in the upper margin (Poole). *Nono capitulo*: ch. 9 (Poole, 224.6: f. 20 C, &c.) (LEDGER L31b-2, editor).
+[^7]: **T/S.** *Longanimitatis* (224.3) is wanting in the manuscript's text; the words *longanimitatis patrum fuit* stand in the upper margin (Poole). *Nono capitulo*: ch. 9 (Poole, 224.6: f. 20 C, &c.) (LEDGER L31b-2, verified).
 
 [^8]: **S.** Heb. 11:10 (Poole, 224.7), Douay, with Wyclif's *Abraham* for the Vulgate's *enim*; Heb. 11:13–14, cf. 16 (Poole, 224.9), Douay, Wyclif's *Iuxta fidem … defuncti sunt omnes isti* in the Vulgate's order. *Patriam*: inside the verse Douay's "a country"; the heavenly one is v. 16. *Ut patet Gen. xii.* is printed so; Gen. 12 has the call of Abraham, not the heavenly city.
 

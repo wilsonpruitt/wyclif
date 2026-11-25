@@ -61,11 +61,11 @@ Again, in the old law perpetual servitude among the Hebrews was forbidden; the n
 
 ## Notes
 
-[^1]: **S/C.** *Capitulo xxviii.*: ch. 28 (Poole, 225.6: f. 65 B) (LEDGER L32a-1, editor). The three ways (bought, a captive kept alive, born of servants) are those of the Roman law of persons, where *servus* is derived from *servare*, the captive "kept" rather than killed (LEDGER L32a-2, to-verify). *Mancipium*, "bondman", is the civil servant as property; the verb *mancipare* below is rendered "consign as a bondman".
+[^1]: **S/C.** *Capitulo xxviii.*: ch. 28 (Poole, 225.6: f. 65 B) (LEDGER L32a-1, verified). The three ways (bought, a captive kept alive, born of servants) are those of the Roman law of persons, where *servus* is derived from *servare*, the captive "kept" rather than killed (*Inst.* 1.3.3–4; *Dig.* 1.5.4.2–3 and 1.5.5.1; the etymology also in Augustine, *De civ. Dei* XIX.15; LEDGER L32a-2, verified). *Mancipium*, "bondman", is the civil servant as property; the verb *mancipare* below is rendered "consign as a bondman".
 
-[^2]: **S.** Aristotle, *Politics* I.5 (1254b), the natural slave (Poole, 225.13: *Polit.* i. 5; the Bekker form is ours); Wyclif's "chapter 3" differs (LEDGER L32a-3, editor). *Autem* is adversative here: the servant by nature is set apart from the three civil kinds.
+[^2]: **S.** Aristotle, *Politics* I.5 (1254b), the natural slave (Poole, 225.13: *Polit.* i. 5; the Bekker form is ours); Wyclif's "chapter 3" differs (LEDGER L32a-3, verified). *Autem* is adversative here: the servant by nature is set apart from the three civil kinds.
 
-[^3]: **S/T/C.** *Ex xxvi. capitulo*: ch. 26 (Poole, 225.17: ff. 60 D seqq.) (LEDGER L32a-4, editor). *Plectere … in perpetuum*: the perpetual punishment is death, the penalty with which servitude is then compared. The third *tantum* (225.22, *contingit hominem tantum delinquere quod totum genus*) is Poole's addition (*tantum addidi*).
+[^3]: **S/T/C.** *Ex xxvi. capitulo*: ch. 26 (Poole, 225.17: ff. 60 D seqq.) (LEDGER L32a-4, verified). *Plectere … in perpetuum*: the perpetual punishment is death, the penalty with which servitude is then compared. The third *tantum* (225.22, *contingit hominem tantum delinquere quod totum genus*) is Poole's addition (*tantum addidi*).
 
 [^4]: **C/S.** *Per accidens*: the captor's instinct to spare is incidental to the act of capture, not the reason for it; the instinct, being natural, cannot be against reason. Deut. 28:48, Israel made to "serve thy enemy … an iron yoke upon thy neck": *subieccio passiva*, subjection undergone.
 
@@ -75,17 +75,17 @@ Again, in the old law perpetual servitude among the Hebrews was forbidden; the n
 
 [^7]: **S/T.** Philem. 14 (Vulgate *sine consilio autem tuo nihil volui facere*). The print's *Consilio … tuo nichil volui facere* (so the plate, n0265) lacks *sine* and gives no sense ("by thy counsel I would do nothing"); "[Without]" is supplied from the verse. *Domino* (226.30) is Poole's for the manuscript's *divino*. *Ipsum genuit in vinculis*: Philem. 10, Onesimus "whom I have begotten in my bands".
 
-[^8]: **S.** Paulinus of Nola, who gave himself into captivity to a kinsman of the king of the Vandals for a widow's son: Gregory, *Dialogues* III.1 (Poole, 227.3, who notes that it is disputed to which of several Paulini the story refers) (LEDGER L32a-5, editor).
+[^8]: **S.** Paulinus of Nola, who gave himself into captivity to a kinsman of the king of the Vandals for a widow's son: Gregory, *Dialogues* III.1 (Poole, 227.3, who notes that it is disputed to which of several Paulini the story refers) (PL 77, 216–217; LEDGER L32a-5, verified).
 
 [^9]: **T/C.** The square brackets are Poole's (227.8): the sentence "must be misplaced. The minor premise of the preceding syllogism, instead of being proved, is here taken as the major of another argument irrelevant to the present purpose." The first *soli* (227.8) is his for the manuscript's *sibi*, which would ordain every man "to serve God for himself". *Ergo conclusio*: therefore the conclusion [that civil servitude is unjust].
 
-[^10]: **S/C.** Matt. 22:39, Douay. *Tractatu primo, capitulo ii.*: the first book of the *Summa*, *De mandatis divinis*, on the neighbour; Poole gives no reference, and Wyclif's chapter numbers for that treatise often differ from Loserth's (LEDGER L32a-6, to-verify). *Ut patet proximo*: the argument just made, that every man naturally desires liberty.
+[^10]: **S/C.** Matt. 22:39, Douay. *Tractatu primo, capitulo ii.*: the first book of the *Summa*, *De mandatis divinis*, on the neighbour; Poole gives no reference; the place is Loserth's ch. 2 (Society ed., pp. 14–15): *Natura est omnis homo omni homini proximus* (LEDGER L32a-6, verified). *Ut patet proximo*: the argument just made, that every man naturally desires liberty.
 
 [^11]: **S/C.** Matt. 7:12 and 1 Cor. 7:21, 23, Douay; Wyclif gives 7:21 from *Si potes*, and *Noli servus fieri hominum* in the singular for the Vulgate's *nolite fieri servi hominum*, rendered "the bondslave". *Operibus servilibus, eciam secundum vitam activam meritoriis*: taken as the works in which he would serve God, meritorious even by the active life; the words may instead describe the servile works set aside, "which are meritorious even according to the active life". *Nullum* (228.4) is Poole's for the manuscript's *ullum*.
 
 [^12]: **S.** Exod. 21:1–2, Douay, within Poole's italics; Wyclif then gives 21:5–6 in his own words, with *coram iudicibus* where the Vulgate has *offeret eum dominus diis* (Douay "shall bring him to the gods"), and adds his gloss *sed non pro toto genere*: the servitude was for the man's life, not for his posterity.
 
-[^13]: **S/T.** 3 Kgs 9:22, Douay ("of the children of Israel" from the verse's opening words). Matt. 12:50; 1 Pet. 2:9 and 1 Cor. 7:23, Douay. *Tractatu primo, capitulo* —: the chapter numeral is blank in the print (a dash), with nothing at the page foot; the exposition of Matt. 12:50 in *De mandatis divinis* is not located here (LEDGER L32a-7, to-verify).
+[^13]: **S/T.** 3 Kgs 9:22, Douay ("of the children of Israel" from the verse's opening words). Matt. 12:50; 1 Pet. 2:9 and 1 Cor. 7:23, Douay. *Tractatu primo, capitulo* —: the chapter numeral is blank in the print (a dash), with nothing at the page foot; the exposition of Matt. 12:50 is *De mandatis divinis* ch. 21 (Society ed., p. 279), where the doer of the Father's will is Christ's brother, sister and mother, *et per consequens cognacio ac genus Dei efficacissime servatur*; cf. ch. 22, p. 293 (LEDGER L32a-7, verified).
 
 [^14]: **C.** *Conservi*: Christians, fellow servants of Christ, who would be the lords exacting servitude. *Perante*: before, under the old law.
 
