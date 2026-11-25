@@ -82,3 +82,9 @@ stopping at the first-chunk review). Margin: not answered; dropped by the recomm
   to the first row — check the key reaches the sense). Lint 124/0. PLAN cost row re-measured.
 - ▶ **NEXT: stage 10 site** — `site/build.py` (add the volume to READ_NOW), then CLI deploy. ⛔ push to main and the
   deploy each need Wilson's per-action OK. The *De eucharistia* site also gains 3 *penalis-hard* tag fixes at that deploy.
+
+## ✅ Stage 10 (site) DONE 2026-11-25 — LIVE at wyclif.wrootpress.com/civ-dom-1/
+- Built with `site/build.py` (works entry, *registrum* slugs, READ_NOW, scrub() for process wording); 124 chunks, 460 page anchors.
+- Deployed once (Wilson: "Both"): `dpl_HzYuwo2yFB1k59goRiQqacfuwMfr`, READY; index, prologus, cap/1/a, cap/44/l, registrum/d return 200; no process wording in the built volume.
+- Pushed 13a2c315 to origin/main.
+- ⬜ Site-wide: no OG image/tags on any wyclif page (pre-existing). ▶ Next volume recommended: *De officio regis* (queue 6).
