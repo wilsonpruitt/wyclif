@@ -22,3 +22,4 @@
 - 39-? Poole's foot "22. Cantuariensis: ed. Cantur'" — *ed.* not *cod.*: check the p. 2xx plate and say what Poole means.
 - 39-c n1: Hagar persecuted by Sara is Gen 16:6 (Augustine); Wyclif's Gen. xxi / Poole's Gal 4:29 = the expulsion — add a clause?
 - 39-b 291.7: Poole's foot ff. 47 C–48 A for 'said above in ch. 20' (appeals) — carry it?
+- L40c-3: Poole's 'ca. xi. qu. v. 62, p. 660' for *Tunc vera* (308.6): C. 11 has no q. 5; p. 660 falls in q. 3 — misprint?

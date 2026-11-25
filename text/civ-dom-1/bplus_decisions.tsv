@@ -89,7 +89,7 @@ page	pos	rule	forms	reading	note
 304	260	SUB	bt=Ambrosii, | fordham= | vote=am26 affeccione cod afeccione 27 obseniancie cod obseruancia	Ambrosii,	print breaks Am-/brosii at line end [coord: line-end fragment → whole word]
 305	20	SUB	bt=patet | fordham= | vote=natet	patet	print = bt
 305	48	SUB	bt=multiplices | fordham= | vote=multiiniweyi plices	multiplices	print breaks multi-/plices at line end [coord: line-end fragment → whole word]
-305	117	SUB	bt=maledicionem anathematis | fordham= | vote=malediccionem analhenatis	malediccionem	print malediccionem; anathematis begins next line (bt malediciion wrong)
+305	117	SUB	bt=maledicionem anathematis | fordham= | vote=malediccionem analhenatis	malediccionem anathematis	print malediccionem; anathematis begins next line (bt malediciion wrong) — 2026-11-24 fix: the reading is the whole run (anathematis had been dropped; wave 21 translator, plate n0344)
 305	120	SUB	bt=Unde | fordham= | vote=uide	Unde	print = bt
 305	144	SUB	bt=in te | fordham= | vote=ii le	in te	print line ends in; te begins next line — 2026-11-24 fix: the reading is the whole run across the line break (reader had dropped half)
 307	72	SUB	bt=et | fordham= | vote=ei	et	print = bt
