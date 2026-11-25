@@ -61,9 +61,9 @@ The third truth: The highest servitude and the most abject lineage stand with th
 
 [^3]: **T/C.** *Ab exaccione* (232.21) is an emendation added in the margin; the text has *ab execucione*, struck through (Poole). *Exaccio* is the civil exaction of service, the counterpart of the *ministerium* Christ did undertake. *Exacta* is taken with *vita activa*: an active life of servitude exacted from him. *Civilitas*: civil standing, here the civil order of lordship and exacted service as a whole.
 
-[^4]: **S/C.** Jerome to Paulinus: Poole (232.27) gives *ep.* l. (vol. iv. pt. ii. 570 in the older edition) and prints the passage: *Nisi forte rusticum Petrum, rusticum dicimus Iohannem; quorum uterque dicere poterat, Etsi imperitus sermone, non tamen scientia* (LEDGER L33a-1, editor); in the modern numbering Ep. 53, the number ours (LEDGER L33a-2, to-verify). Poole remarks that "Wycliffe … misses the irony of S. Jerome's language": Jerome's *nisi forte* denies that the apostles were rustics, while Wyclif cites him for their humble birth.
+[^4]: **S/C.** Jerome to Paulinus: Poole (232.27) gives *ep.* l. (vol. iv. pt. ii. 570 in the older edition) and prints the passage: *Nisi forte rusticum Petrum, rusticum dicimus Iohannem; quorum uterque dicere poterat, Etsi imperitus sermone, non tamen scientia* (LEDGER L33a-1, editor); in the modern numbering Ep. 53.4 (PL 22, 543), the section Wyclif's *capitulo iv.* names (LEDGER L33a-2, verified). Poole remarks that "Wycliffe … misses the irony of S. Jerome's language": Jerome's *nisi forte* denies that the apostles were rustics, while Wyclif cites him for their humble birth.
 
-[^5]: **S/C.** The philosophers' principle, praise and blame only for what is in our power: Aristotle, *Eth. Nic.* III.5 (LEDGER L33a-3, to-verify). *Cum gracia Christi elicita exhinc est magis laudabilis*: the grace of Christ drawn out of a humble birth is the more praiseworthy; *ex propriis*, from one's own [acts], against what comes from the parents.
+[^5]: **S/C.** The philosophers' principle, praise and blame only for what is in our power: Aristotle, *Eth. Nic.* III.5, 1114a, where no one is blamed for being born ugly or blind, only for defects due to himself (LEDGER L33a-3, verified). *Cum gracia Christi elicita exhinc est magis laudabilis*: the grace of Christ drawn out of a humble birth is the more praiseworthy; *ex propriis*, from one's own [acts], against what comes from the parents.
 
 [^6]: **C.** *Sed in facto* (233.11): so the plate, two words. Taken as "but in fact": the instinct is natural, but in practice birth is preferred to virtue. A reading *infecto*, "by a natural but infected instinct", would suit *quod indubie sapit fastum*; the print stands.
 
@@ -75,7 +75,7 @@ The third truth: The highest servitude and the most abject lineage stand with th
 
 [^10]: **C.** *Iusti sunt omnia*: *iusti* genitive, "all things are the just man's", the book's second principle (cf. Augustine's *Fidelis hominis totus mundus divitiarum est*, quoted at 5.22). *Ficte*: fictitiously, as the unjust man has only *ficticia*. *Utrobique*: on both sides, morals and riches.
 
-[^11]: **S.** *Capitulo xxix.*: Poole (234.32) says "the reference is rather to the tenour of ch. xxx.: see above p. 206, n. 6" (LEDGER L33a-4, editor). *Decimo capitulo*: ch. 10 (Poole, 235.1: ff. 22 C, D, 23 C) (LEDGER L33a-5, editor). *Consequens*: what follows in the line, the descendant.
+[^11]: **S.** *Capitulo xxix.*: Poole (234.32) says "the reference is rather to the tenour of ch. xxx.: see above p. 206, n. 6" (LEDGER L33a-4, verified). *Decimo capitulo*: ch. 10 (Poole, 235.1: ff. 22 C, D, 23 C) (LEDGER L33a-5, verified). *Consequens*: what follows in the line, the descendant.
 
 [^12]: **S.** 1 Cor. 15:47, Douay, with Wyclif's *de celis* (Vulgate *de caelo*); the first half ("the first man … earthly") is his paraphrase and is not quoted. 1 John 3:1, Douay, in the first person (Wyclif *nominamur et sumus*, Vulgate *nominemur et simus*). *Ioh.* v.: 1 John 5:18, where the Vulgate has *generatio Dei conservat eum*, Douay "the generation of God preserveth him"; the English follows Wyclif's *salvat*.
 
@@ -84,7 +84,7 @@ The third truth: The highest servitude and the most abject lineage stand with th
 
 [^15]: **C.** *Producentem* agrees with *ecclesiam*: the church brings forth from the womb. *Callide et dolose* are adverbs; "[sown]" supplies their verb from *semen*. *Coagulatum* (235.27) is Poole's for the manuscript's *coaginatum*, confirmed by *coagulate* at 235.32. *Dampnacio*, CONTEXTUAL (damnation / condemnation): here damnation, the harvest of the foreknown.
 
-[^16]: **S/C.** John 8:44, Douay; John 15:19, 17:14, 16, "not of the world". Augustine: Poole (236.4) gives *In Ioh. ev. tract.* 79.2, *Quotiescumque mundi nomen in mali significatione ponitur, non ostendit nisi mundi istius amatores*, compares tract. 74.4 and 87.2–4, and *Serm.* 121.1, *amando mundum dicimur mundus* (LEDGER L33a-6, editor). *Metaphisice* as printed, "metaphysically"; Augustine's point (the name from what they love) would suit *metaphorice*. Matt. 13:25, 39; *zizania*, cockle (Douay).
+[^16]: **S/C.** John 8:44, Douay; John 15:19, 17:14, 16, "not of the world". Augustine: Poole (236.4) gives *In Ioh. ev. tract.* 79.2, *Quotiescumque mundi nomen in mali significatione ponitur, non ostendit nisi mundi istius amatores*, compares tract. 74.4 and 87.2–4, and *Serm.* 121.1, *amando mundum dicimur mundus* (PL 35, 1838; PL 38, 678; LEDGER L33a-6, verified). *Metaphisice* as printed, "metaphysically"; Augustine's point (the name from what they love) would suit *metaphorice*. Matt. 13:25, 39; *zizania*, cockle (Douay).
 
 ## Transcription notes
 

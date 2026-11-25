@@ -14,3 +14,5 @@
 - L25b-5 / L19b-6: both point to f. 35 D (charity as the wedding garment): make the two notes agree.
 - L26a-5: the putrid member is Jerome on Gal 5:9 (Gratian C. 24 q. 3 c. 16), not Augustine; check the note says so.
 - L31b-1 (Grosseteste, the same sins returning): untraced; final sweep.
+- 34-a n8 / 34-b n13: Littleton *Tenures* §§187–188 numbered from the usual numbering, read in an unnumbered 1556 print — confirm the section numbers.
+- L33b-2/3/5 (Witelo, Risner's *Opticae Thesaurus*): editor; not found online.

@@ -63,11 +63,11 @@ Again, let it be that Peter has Paul and Linus as his civil servants and frees e
 
 [^1]: **S.** Ezek. 18:20 (Poole, 241.1), Douay, "the son shall not bear the iniquity of the father"; *quoad Deum* and *nisi propriam addiderit* are Wyclif's gloss. *Adiciunt* (241.4) is Poole's for the manuscript's *addiciunt*, as *adicere* (241.27) for *addicere*: the same sense.
 
-[^2]: **S.** *Proximo capitulo*: ch. 33, the conclusion at 234.22–24 that a man cannot sell his stock (Poole, 241.7: f. 77 A) (LEDGER L34a-1, editor).
+[^2]: **S.** *Proximo capitulo*: ch. 33, the conclusion at 234.22–24 that a man cannot sell his stock (Poole, 241.7: f. 77 A) (LEDGER L34a-1, verified).
 
 [^3]: **T/C.** *Servilis* (241.11) is the second hand's correction in the margin. *Filios sic distantes*: his descendants, distant from him, whom he never has in his lifetime. *Infinitum* (241.17) is Poole's conjecture; the manuscript has *in filium*. *Munificante* is odd: taken as "what is bestowed [for it]", the price; it may hide *munere* or *numismate*.
 
-[^4]: **S.** The rule of *laesio enormis*, that a sale for less than half the just price may be undone: Roman law, *Cod.* 4.44.2 (LEDGER L34a-2, to-verify; the form is ours). Wyclif calls it a tradition of men. The law not to be dispensed (241.24) is the golden rule, Matt. 7:12, in Wyclif's words; *servicium*, service, beside *servitus*, servitude.
+[^4]: **S.** The rule of *laesio enormis*, that a sale for less than half the just price may be undone: Roman law, *Cod.* 4.44.2, *minus autem pretium esse videtur, si nec dimidia pars veri pretii soluta sit*, whose *veri pretii* Wyclif echoes (LEDGER L34a-2, verified; the form is ours). Wyclif calls it a tradition of men. The law not to be dispensed (241.24) is the golden rule, Matt. 7:12, in Wyclif's words; *servicium*, service, beside *servitus*, servitude.
 
 [^5]: **G.** *Nativus*: in English law the villein by birth (*nativus*, neif); Wyclif turns the term: every civil lord is born a bondman of sin. Rendered "born bondman" throughout.
 
@@ -75,9 +75,9 @@ Again, let it be that Peter has Paul and Linus as his civil servants and frees e
 
 [^7]: **C/T.** *Ergo et adeo potest eum privare* (242.16, so the plate): "to the same extent"; the answer at 246.24 restates the argument as *dare et ab eis ipsum privare*, "give, and deprive him of them", which is the sense. *Pro* before *necessitate propria* (242.18) is added in the margin by the second hand.
 
-[^8]: **S/C.** *Animam suam ponere pro fratre*: 1 John 3:16 in Wyclif's words. *Lex Quirina*: Roman law, under which the child follows the condition of the mother, *partus sequitur ventrem* (LEDGER L34a-3, to-verify). The English rule here, the child following the father (*vir dat formam*), is Wyclif's account of the common law of villeinage (LEDGER L34a-4, to-verify). *Ab Adam … ex radice*: original sin comes from the father, Adam, so the offspring follows the man.
+[^8]: **S/C.** *Animam suam ponere pro fratre*: 1 John 3:16 in Wyclif's words. *Lex Quirina*: Roman law, under which the child follows the condition of the mother, *partus sequitur ventrem*, the maxim for *Inst.* 1.3.4 and *Dig.* 1.5.5.2, 1.5.24 (*qui nascitur sine legitimo matrimonio matrem sequatur*); for the uncertain begetter cf. *Inst.* 1.4 pr., *ex matre libera et incerto patre … vulgo conceptus* (LEDGER L34a-3, verified). The English rule here, the child following the father (*vir dat formam*), is the common law of villeinage as Littleton states it a century later (*Tenures* §187): the issue of a villein and a free woman are villeins, of a nief and a free man free, contrary to the civil law's *partus sequitur ventrem*; Glanvill (V) and Bracton (f. 5) give older rules that turn on marriage and tenure (LEDGER L34a-4, verified). *Ab Adam … ex radice*: original sin comes from the father, Adam, so the offspring follows the man.
 
-[^9]: **S/C.** Exod. 1:13–14, the Egyptian servitude. *Servos suos servorum*: his servants, [sons] of servants. *Posita paritate servitutis in filiis*: where the son is as fit for servitude as the father, in body and in morals. *Capitulo xxi.*: ch. 21 (Poole, 243.10: f. 48 D) (LEDGER L34a-5, editor).
+[^9]: **S/C.** Exod. 1:13–14, the Egyptian servitude. *Servos suos servorum*: his servants, [sons] of servants. *Posita paritate servitutis in filiis*: where the son is as fit for servitude as the father, in body and in morals. *Capitulo xxi.*: ch. 21 (Poole, 243.10: f. 48 D), the three conditions of just conquest: the conqueror's charity, the Creator's authority, the unworthiness of the one dispossessed (LEDGER L34a-5, verified).
 
 [^10]: **C.** *Pretense ordinacionis humane … deficiunt*: the genitive has no governing word; taken as if *pretense ordinaciones humane*, nominative. *Ordinacio*, CONTEXTUAL: here ordinance, not ordination. *Dicuntur ad aliquid*: lord and servant are relatives (the category of relation): when the lord ceases, the servant ceases to be his servant.
 
@@ -87,7 +87,7 @@ Again, let it be that Peter has Paul and Linus as his civil servants and frees e
 
 [^13]: **C.** *Ut supra*: as at 231 (end of ch. 32), civil lordship a burden of which account is rendered. *Adiacencia officii*: what attaches to the office, its rights and returns: lords who know they must answer for it would not seek them. *Potestativam prudenciam*: a prudence that carries power, given for ruling servants in charity.
 
-[^14]: **T/S.** *Liber* in *quod sit liber* (244.7) is Poole's correction; the manuscript has *servus*, which would remove the paradox. Poole (244.3) refers back to p. 39, n. 1 (LEDGER L34a-6, editor). *Obvient sibi primo*: each is the first man the other meets. *Nam Paulus pro instanti obvie fit servus, tunc* (244.11, so the plate): the protasis has no *si*; "[if]" supplies it, from the parallel *si autem Paulus* that follows.
+[^14]: **T/S.** *Liber* in *quod sit liber* (244.7) is Poole's correction; the manuscript has *servus*, which would remove the paradox. Poole (244.3) refers back to p. 39, n. 1 (LEDGER L34a-6, verified). *Obvient sibi primo*: each is the first man the other meets. *Nam Paulus pro instanti obvie fit servus, tunc* (244.11, so the plate): the protasis has no *si*; "[if]" supplies it, from the parallel *si autem Paulus* that follows.
 
 [^15]: **C/T.** *Planum insolubile*: an insoluble for the logicians, plain to the theologian, whose solution follows. *Qui enim scit* is taken as "for he knows" (the theologian); as printed the relative has no main verb. *Qua indubie non ex obvia*: *qua* taken as causal, "since". *Alter* (244.21, 23) is Poole's for the manuscript's *aliter*. *Prime*: first, before any human grant.
 

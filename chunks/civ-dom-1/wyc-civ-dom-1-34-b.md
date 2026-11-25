@@ -61,9 +61,9 @@ The natural servitude of sin, therefore, was contracted from father Adam, so tha
 
 ## Notes
 
-[^1]: **C.** Poole (244.33) observes that only two of the three examples promised (and referred to in the registrum, f. 151 B) are given, "unless indeed we are to take that in the preceding paragraph as making up the number" (LEDGER L34b-1, editor). In the first example the chain is compressed: if Paul is freed, his "I shall not be free" is false, the condition fails, and he is not freed; if he is not freed, he spoke only truth and must be freed. *Ordinacio*, CONTEXTUAL: here ordinance, not ordination. The second example turns on *conformiter racioni*: if freed, Paul's binding himself was reasonable, so he must keep the servitude; if kept a servant, his binding was unreasonable, so the condition of his freeing was met. *Ut dicitur*: the opponents' claim that a man can bind his heirs (answered at 246.24–247.6).
+[^1]: **C.** Poole (244.33) observes that only two of the three examples promised (and referred to in the registrum, f. 151 B) are given, "unless indeed we are to take that in the preceding paragraph as making up the number" (LEDGER L34b-1, verified). In the first example the chain is compressed: if Paul is freed, his "I shall not be free" is false, the condition fails, and he is not freed; if he is not freed, he spoke only truth and must be freed. *Ordinacio*, CONTEXTUAL: here ordinance, not ordination. The second example turns on *conformiter racioni*: if freed, Paul's binding himself was reasonable, so he must keep the servitude; if kept a servant, his binding was unreasonable, so the condition of his freeing was met. *Ut dicitur*: the opponents' claim that a man can bind his heirs (answered at 246.24–247.6).
 
-[^2]: **S/C.** *Inferius xxxvi. capitulo*: ch. 36 (Poole, 245.31: f. 85 A) (LEDGER L34b-2, editor). *Scriba politici*: the clerk of a politic man, who writes what the council has decreed. *Quanto magis … non ordinat*: "how much more does a creature not ordain".
+[^2]: **S/C.** *Inferius xxxvi. capitulo*: ch. 36 (Poole, 245.31: f. 85 A) (LEDGER L34b-2, verified). *Scriba politici*: the clerk of a politic man, who writes what the council has decreed. *Quanto magis … non ordinat*: "how much more does a creature not ordain".
 
 [^3]: **C.** *Ad primum argumentum*: the first argument on the opposite side, that a man may sell his offspring as part of his body (Poole, 245.32: "referring back to p. 242"). *Super quo ordinatur*: as printed, "over which there is ordaining"; the argument answered had *dominatur* ("a man exercises lordship over his whole body"), which may be the word meant. *Quotlibet* (245.34) is Poole's for the manuscript's *quodlibet*.
 
@@ -85,13 +85,13 @@ The natural servitude of sin, therefore, was contracted from father Adam, so tha
 
 [^12]: **C.** *Per accidens causam reputant per se causam*: CONTEXTUAL *per se / per accidens*, here a cause "of itself" and "by accident": birth of a servant is at most an accidental cause of servitude.
 
-[^13]: **S/C.** *Filios populi*: children born out of wedlock, whom English law does not make villeins even of a villein mother (LEDGER L34b-4, to-verify). *Unde racionabile videtur*: drawn as the law's own consequence and its absurdity: the bastard of a bondwoman would be free, the lawful son born a serf.
+[^13]: **S/C.** *Filios populi*: children born out of wedlock, whom English law does not make villeins even of a villein mother: as Littleton states it a century later (*Tenures* §188), no bastard may be villein, for he is in law *quasi nullius filius*; Bracton (f. 5) had held the contrary, that the child of an unmarried neif follows the mother, *quasi vulgo conceptus* (LEDGER L34b-4, verified). *Unde racionabile videtur*: drawn as the law's own consequence and its absurdity: the bastard of a bondwoman would be free, the lawful son born a serf.
 
 [^14]: **C/S.** *Sortis concionatoribus*, as printed, "the declaimers of the lot"; beside the usurers, *sors* may be the principal of a loan, and *concionatoribus* may hide *cocionatoribus*, brokers. *Lex … immaculata*: the words of Ps. 18:8 (Vulgate), *lex Domini immaculata*.
 
 [^15]: **C.** *Numquid est Dominus dominancior quam dominus temporalis?*: as printed, a question expecting "no"; the argument wants the temporal lord not to claim more than God, who lays the servitude of sin on Adam's stock only from Adam. The English keeps the print's order.
 
-[^16]: **S.** The Constitutions of Clarendon (1164), c. 16: *Filii rusticorum non debent ordinari absque assensu domini de cuius terra nati esse dinoscuntur*, which Poole (248.31) prints from Gervase of Canterbury, *Chron.*, ed. Stubbs, i. 180, and compares f. 94 D below (LEDGER L34b-5, editor). That Thomas died for this article is Wyclif's statement.
+[^16]: **S.** The Constitutions of Clarendon (1164), c. 16: *Filii rusticorum non debent ordinari absque assensu domini de cuius terra nati esse dinoscuntur*, which Poole (248.31) prints from Gervase of Canterbury, *Chron.*, ed. Stubbs, i. 180, and compares f. 94 D below (LEDGER L34b-5, verified). That Thomas died for this article is Wyclif's statement.
 
 ## Transcription notes
 

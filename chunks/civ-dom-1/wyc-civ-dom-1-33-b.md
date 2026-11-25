@@ -67,7 +67,7 @@ And therefore James says, in the place cited above, "But he that hath looked int
 
 ## Notes
 
-[^1]: **T/S.** *Capitulo —*: the chapter number is blank in the print; Poole (236.15) compares ff. 71 A, B, 72 C (LEDGER L33b-1, editor). *Que* (236.14) is Poole's for the manuscript's *quo*. Acts 17:29, Douay, from Wyclif's *Genus … cum sumus Dei, non debemus estimare auro et argento* (Vulgate *Genus ergo cum simus Dei … auro, aut argento, aut lapidi*); "[the divinity to be like]" supplies what his *etc.* leaves to the reader.
+[^1]: **T/S.** *Capitulo —*: the chapter number is blank in the print; Poole (236.15) compares ff. 71 A, B, 72 C (LEDGER L33b-1, verified). *Que* (236.14) is Poole's for the manuscript's *quo*. Acts 17:29, Douay, from Wyclif's *Genus … cum sumus Dei, non debemus estimare auro et argento* (Vulgate *Genus ergo cum simus Dei … auro, aut argento, aut lapidi*); "[the divinity to be like]" supplies what his *etc.* leaves to the reader.
 
 [^2]: **C/S.** *Hoc peccatum consequitur … quod addicit*: the relative goes with *peccatum*. *Corpori mundo divitis super eius anima dominantis*: grammatically *dominantis* goes with *divitis* ("the rich man, lording it over his soul"); taken here, with the sense, of the body that rules the rich man's soul. The servant in charity holds lordship of all things (the second principle), so also of that body. The subject of *deturpat … incurrit* is the man who gives to gold and silver what is proper to God. Cham's sin is the mocking of his father (Gen. 9:22); the idolater dishonours the first Father of his stock more than Cham did his.
 
@@ -79,7 +79,7 @@ And therefore James says, in the place cited above, "But he that hath looked int
 
 [^6]: **S.** Witelo, *Optic.* v. 7, which Poole (238.5) prints: sight is deceived in mirrors *propter debilitatem lucis*, *propter diversitatem situs*, *propter remotionem puncti rei visae* (LEDGER L33b-3, editor). Wyclif's first three causes follow it; the fourth is at 239.16.
 
-[^7]: **S/C.** *Xvi. capitulo*: ch. 16 (Poole, 238.14: f. 36 B) (LEDGER L33b-4, editor). James 1:23, Douay, with Wyclif's *Dei* after *verbi* (outside the quotation marks). *Virtus passiva*: the receptive power of the mind, which must also act (*active cum Deo concurrere*).
+[^7]: **S/C.** *Xvi. capitulo*: ch. 16 (Poole, 238.14: f. 36 B) (LEDGER L33b-4, verified). James 1:23, Douay, with Wyclif's *Dei* after *verbi* (outside the quotation marks). *Virtus passiva*: the receptive power of the mind, which must also act (*active cum Deo concurrere*).
 
 [^8]: **S/T.** Gen. 3:9, Douay, with Wyclif's *Adam*. Isa. 14:13, Douay, except that Wyclif reads *ascendam* and *astra celi*, "stars of heaven" (Vulgate *conscendam … astra Dei*). *Prepediende* (238.24) is Poole's; the manuscript seems to read *perpediende*. *Post dislocacionem prepediende superbie* is taken as "after the dislocation of the pride that was to be fettered": Adam displaced by the pride that should have been checked; the phrase is obscure.
 
