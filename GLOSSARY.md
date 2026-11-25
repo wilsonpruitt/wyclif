@@ -1048,7 +1048,7 @@ otherwise.
 | purificaciones | churchings | the purification of women after childbirth; no row. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 23, proposed by the translator). |
 | militare (of the clergy) | serve as a soldier | the verb beside milicia (soldiery), 1 Cor 9:7 Douay; no row. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 23, proposed by the translator). |
 | excussio (pulveris) | shaking-off | the gesture of Matt 10:14 expounded three ways; no row. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 23, proposed by the translator). |
-| fucus (sophisticus) | disguise | the two sophistical disguises (opponents' answers); no row. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 23, proposed by the translator). |
+| fucus (sophisticus) | → *fucus sophisticus*, sophistical pretence | One ruling: the wave-23 "disguise" is superseded (coordinator, stage 9, 2026-11-24); chunks so rendered are brought into line in the stage-9 apply. |
 | repetere / repeticio | reclaim / reclaiming | as earlier chunks (06-b, 12-a), no row. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 23, proposed by the translator). |
 | detencio (decimarum, temporalium) | detention | withholding of tithes due; no row. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 23, proposed by the translator). |
 | persona ecclesie | person of the church | kept literal; may carry the English sense parson (rector), not noted. Ruled 2026-11-24 (coordinator, delegated; *Civ. dom.* I wave 23, proposed by the translator). |
