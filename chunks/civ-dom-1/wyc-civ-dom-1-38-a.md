@@ -61,17 +61,17 @@ And hence the holy apostle calls such a collection, however much owed, a blessin
 
 ## Notes
 
-[^1]: **S.** *Non est possibile … a se ipso* (274.15–16) is the eighth of the articles condemned in 1377 (Walsingham, i. 359, and *Fasc. Ziz.*, p. 250, which add *ad sui damnum* after *excommunicari*; the ninth in Walsingham's other copy, p. 354) (Poole, 274.15; LEDGER L38a-1, editor).
+[^1]: **S.** *Non est possibile … a se ipso* (274.15–16) is the eighth of the articles condemned in 1377 (Walsingham, i. 359, and *Fasc. Ziz.*, p. 250, which add *ad sui damnum* after *excommunicari*; the ninth in Walsingham's other copy, p. 354) (Poole, 274.15; LEDGER L38a-1, verified).
 
-[^2]: **S.** Chrysostom, *Quod nemo laeditur nisi a seipso* (Montfaucon, vol. iii. 444–464), which Poole traced through Bodl. MS 436, f. 1 A, *Liber Iohannis Crisostomi: Quod nemo leditur nisi a semetipso*; the words *In mentem vero nullus ledi potest nisi a semet ipso* stand also in Grosseteste, *Dictum* 21 (Bodl. MS 830, f. 23 B) (Poole, 274.17; LEDGER L38a-2, editor). *Tractatu secundo, capitulo ii.*: the second treatise of the *Summa*, *De statu innocencie* (LEDGER L38a-3, to be checked).
+[^2]: **S.** Chrysostom, *Quod nemo laeditur nisi a seipso* (Montfaucon, vol. iii. 444–464), which Poole traced through Bodl. MS 436, f. 1 A, *Liber Iohannis Crisostomi: Quod nemo leditur nisi a semetipso*; the words *In mentem vero nullus ledi potest nisi a semet ipso* stand also in Grosseteste, *Dictum* 21 (Bodl. MS 830, f. 23 B) (Poole, 274.17; LEDGER L38a-2, verified for Grosseteste). *Tractatu secundo, capitulo ii.*: the second treatise of the *Summa*, *De statu innocencie*, ch. 2 (Society ed., p. 482: *nemo potest sic ledi nisi ledatur principaliter a se ipso*) (LEDGER L38a-3, verified).
 
 [^3]: **C.** *Quantumlibet oportet pati, tantum vel amplius ante mortem*, as printed: taken as "however much [a man] must suffer, so much or more [is suffered] before death", so that the suffering borne here for justice is the better part; it may instead mean that one ought to suffer before death as much as is due, or more.
 
-[^4]: **S.** *Malediccio … Christi legis* (275.22–24) is the tenth article (Walsingham, i. 360; *Fasc. Ziz.*, p. 251; the eleventh in Walsingham's other copy, p. 354) (Poole, 275.22; LEDGER L38a-4, editor).
+[^4]: **S.** *Malediccio … Christi legis* (275.22–24) is the tenth article (Walsingham, i. 360; *Fasc. Ziz.*, p. 251; the eleventh in Walsingham's other copy, p. 354) (Poole, 275.22; LEDGER L38a-4, verified).
 
-[^5]: **S.** Poole (275.24) does not find the saying in the *Breviarium in Psalterium* ascribed to Jerome, who however notes the fact several times in his commentaries on Isaiah (LEDGER L38a-5, editor).
+[^5]: **S.** Poole (275.24) does not find the saying in the *Breviarium in Psalterium* ascribed to Jerome, who however notes the fact several times in his commentaries on Isaiah, as *In Is.* 5:18 (PL 24, 86 A–B), *ter per singulos dies in omnibus synagogis … anathematizent vocabulum Christianum*, and 52:5 (PL 24, 498 B), *ter in die in Christianos congerunt maledicta* (LEDGER L38a-5, verified).
 
-[^6]: **S.** *Nemo … in causa Dei* (276.7–9) is the ninth article (Walsingham, i. 360; *Fasc. Ziz.*, p. 250, where it reads *Nemo debet, nisi in causa Dei, excommunicare, suspendere, interdicere, vel secundum quamcunque censuram ecclesiasticam vindicando procedere*; Walsingham's other copy, p. 354, nr. 10, agrees with the print but for two trivial variants) (Poole, 276.7; LEDGER L38a-6, editor).
+[^6]: **S.** *Nemo … in causa Dei* (276.7–9) is the ninth article (Walsingham, i. 360; *Fasc. Ziz.*, p. 250, where it reads *Nemo debet, nisi in causa Dei, excommunicare, suspendere, interdicere, vel secundum quamcunque censuram ecclesiasticam vindicando procedere*; Walsingham's other copy, p. 354, nr. 10, agrees with the print but for two trivial variants) (Poole, 276.7; LEDGER L38a-6, verified).
 
 [^7]: **T.** The minor premiss, *sed non potest esse excommunicacio nisi propter peccatum* (276.11), is added in the upper margin by the second hand.
 
@@ -83,9 +83,9 @@ And hence the holy apostle calls such a collection, however much owed, a blessin
 
 [^11]: **S/T.** *Patet* (277.17), "as is clear", is added between the columns by the second hand. Poole (277.18) judges that a sentence introducing the citation from Acts 20:29–30, 33–34 has dropped out after *Act. xviii. 3*. Acts 20, Douay, except that Wyclif reads *sicut vos scitis*, "as you know", and *erant*, "were".
 
-[^12]: **S.** Chapter 28 on the profession of Moses and Samuel (Poole, 277.25: ff. 66 D, 67 A) (LEDGER L38a-7, editor). *Quod magis laboret manibus suis* is the wording of Eph. 4:28, "but rather let him labour, working with his hands"; the reference given is 1 Cor. 4:12, "we labour, working with our own hands". 2 Cor. 11:7–9: the apostle was "chargeable to no man".
+[^12]: **S.** Chapter 28 on the profession of Moses and Samuel (Poole, 277.25: ff. 66 D, 67 A) (LEDGER L38a-7, verified). *Quod magis laboret manibus suis* is the wording of Eph. 4:28, "but rather let him labour, working with his hands"; the reference given is 1 Cor. 4:12, "we labour, working with our own hands". 2 Cor. 11:7–9: the apostle was "chargeable to no man".
 
-[^13]: **S.** *Non enim exemplata … sed econtra* (277.29–278.2) is the eleventh article (Walsingham, i. 360; *Fasc. Ziz.*, p. 251; the twelfth in Walsingham's other copy, p. 355) (Poole, 277.29; LEDGER L38a-8, editor).
+[^13]: **S.** *Non enim exemplata … sed econtra* (277.29–278.2) is the eleventh article (Walsingham, i. 360; *Fasc. Ziz.*, p. 251; the twelfth in Walsingham's other copy, p. 355) (Poole, 277.29; LEDGER L38a-8, verified).
 
 [^14]: **C.** *Ewangelicam necessitatem extinguunt, meritum ministrantis*, as printed (plate n0317): two objects without a conjunction. "Evangelical necessity" is not clear: perhaps the gospel's binding of the faithful to give, which coercion turns into an exaction (cf. *non ex necessitate*, 2 Cor. 9:7, below); a word may be lost, or *necessitatem* may stand for *libertatem*. Poole's margin: to enforce such exactions is to deprive the giver of merit.
 

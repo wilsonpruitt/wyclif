@@ -77,7 +77,7 @@ And although the Trinity alone has such authentic, principal power, [and] the hu
 
 [^2]: **C/S.** *Se non fuisse sibi iniuriatum ex sui detencione*: Paul had not wronged Philemon by keeping Onesimus with him, but had profited both (Philem. 11–13). Philem. 14, Douay; Wyclif stops before *sed voluntarium*, "but voluntary".
 
-[^3]: **S.** *Discipuli Christi … per censuras* (279.3–5) is the twelfth of the articles condemned in 1377 (Walsingham, i. 360; *Fasc. Ziz.*, p. 252; the thirteenth in Walsingham's other copy, p. 355); for *coacte*, which Walsingham, i. 355, also reads, the other copies have *coactione civili*, "by civil coercion". It stands in nearly the same words in *De officio pastorali* i. 6: *Curatus non debet decimas a suis subditis per excommunicacionem vel censuras alias extorquere* (ed. Lechler, p. 14) (Poole, 279.4; LEDGER L38b-1, editor). 1 Sam. 2:12–13, 16, in Wyclif's words; the sons' reply in Douay.
+[^3]: **S.** *Discipuli Christi … per censuras* (279.3–5) is the twelfth of the articles condemned in 1377 (Walsingham, i. 360; *Fasc. Ziz.*, p. 252; the thirteenth in Walsingham's other copy, p. 355); for *coacte*, which Walsingham, i. 355, also reads, the other copies have *coactione civili*, "by civil coercion". It stands in nearly the same words in *De officio pastorali* i. 6: *Curatus non debet decimas a suis subditis per excommunicacionem vel censuras alias extorquere* (ed. Lechler, p. 13; Poole has 14) (Poole, 279.4; LEDGER L38b-1, verified). 1 Sam. 2:12–13, 16, in Wyclif's words; the sons' reply in Douay.
 
 [^4]: **S.** Exod. 25:1–2 and 35:5, Douay, except that Wyclif reads *accipies*, "thou shalt take" (Vulgate *accipietis*, Douay "you shall take").
 
@@ -85,7 +85,7 @@ And although the Trinity alone has such authentic, principal power, [and] the hu
 
 [^6]: **T.** *Tempore* (279.22) is written above the line in place of *parte*, and *suo* (279.21) is Poole's for the manuscript's *sua*: the first writing gave "for its part".
 
-[^7]: **C.** *Sentencia*, CONTEXTUAL: here teaching; *ius*, here law. *Penalia sunt stringenda, non laxanda*: penal measures are to be applied narrowly, not widened, and mitigated, not sharpened, which the canonists put as *odia restringi, favores convenit ampliari* (*Liber Sextus*, reg. iur. 15) (LEDGER L38b-2, to be checked).
+[^7]: **C.** *Sentencia*, CONTEXTUAL: here teaching; *ius*, here law. *Penalia sunt stringenda, non laxanda*: penal measures are to be applied narrowly, not widened, and mitigated, not sharpened, which the canonists put as *odia restringi, favores convenit ampliari* (*Liber Sextus* 5.12, reg. iur. 15, Friedberg ii. 1122) (LEDGER L38b-2, verified).
 
 [^8]: **S.** Num. 15:32–36 (Poole, 280.7). Acts 5:1–10; Wyclif's *Zophira* is Douay's Saphira.
 
@@ -93,7 +93,7 @@ And although the Trinity alone has such authentic, principal power, [and] the hu
 
 [^10]: **S/G.** 1 Cor. 8:9, 13: Wyclif omits *forte*, "perhaps", reads *sit* for *fiat* (Douay "become"), and stops before *ne fratrem meum scandalizem*. Douay's "liberty" for *licencia* is kept inside the verse (the glossary's *licencia*, licence).
 
-[^11]: **S/C.** Matt. 16:19, Douay, but Wyclif's first clause lacks *et* (Douay "bound also in heaven"). *Dictum est Petro et omnibus successoribus suis* is the objectors' gloss, quoted in the print. Poole (281.3) compares Marsiglio of Padua, *Defensor pacis* II. 6 (Goldast, *Monarchia*, iii. 204 ff.) (LEDGER L38b-3, editor).
+[^11]: **S/C.** Matt. 16:19, Douay, but Wyclif's first clause lacks *et* (Douay "bound also in heaven"). *Dictum est Petro et omnibus successoribus suis* is the objectors' gloss, quoted in the print. Poole (281.3) compares Marsiglio of Padua, *Defensor pacis* II. 6 (Goldast, *Monarchia*, ii. 204 ff.; Poole has iii.) (LEDGER L38b-3, verified).
 
 [^12]: **C.** *Clavium non errancium*: the keys used without error (the schoolmen's *clave non errante*). *Complendo sentenciam*: *sentencia*, CONTEXTUAL, here the priest's judicial sentence, which Christ fulfils.
 
@@ -101,7 +101,7 @@ And although the Trinity alone has such authentic, principal power, [and] the hu
 
 [^14]: **S/C.** Matt. 16:18, Douay. *Singulariter*, CONTEXTUAL: here "alone". *Sapiencia vincit maliciam*: cf. Wis. 7:30, Douay "no evil can overcome wisdom" (Poole, 282.3).
 
-[^15]: **S/C.** Poole (282.14) compares John of Paris, *De potestate regia et papali* 12 (Goldast, as Poole cites), whose second power, of the keys *in foro conscientiae*, answers to Wyclif's first, and whose fourth, the *iudiciaria potestas … in foro exteriori*, to his second (LEDGER L38b-4, editor). *Arbitrarie cognoscendi … incidentaliter iudicandi*: taking cognizance as arbiter, and judging as the case arises.
+[^15]: **S/C.** Poole (282.14) compares John of Paris, *De potestate regia et papali* 12 (Goldast, *Monarchia*, ii. 124; Poole has iii.), whose second power, of the keys *in foro conscientiae*, answers to Wyclif's first, and whose fourth, the *iudiciaria potestas … in foro exteriori*, to his second (LEDGER L38b-4, verified). *Arbitrarie cognoscendi … incidentaliter iudicandi*: taking cognizance as arbiter, and judging as the case arises.
 
 ## Transcription notes
 

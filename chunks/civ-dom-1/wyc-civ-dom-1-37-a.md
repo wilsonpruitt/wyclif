@@ -49,7 +49,7 @@ And I understand that the [attachment]{g:adiacencia} of earthly things then [sca
 
 ## Notes
 
-[^1]: **S.** Poole (265.29) takes this corollary to be one of the principal objects of the book, to which Wyclif recurs in the sequel (Book II, ch. 12, especially f. 198 A–C), and notes how carefully he guards against any present application of it, which belongs, as he says at f. 88 D, to the statesman and not the theologian (LEDGER L37a-1, editor). *Ecclesiastica*: a community or person of the church.
+[^1]: **S.** Poole (265.29) takes this corollary to be one of the principal objects of the book, to which Wyclif recurs in the sequel (Book II, ch. 12, especially f. 198 A–C), and notes how carefully he guards against any present application of it, which belongs, as he says at f. 88 D, to the statesman and not the theologian (LEDGER L37a-1, verified). *Ecclesiastica*: a community or person of the church.
 
 [^2]: **T/C.** *Obnixius* (266.8) is Poole's correction of the manuscript's *obnoxius*. The period is broken, as Poole remarks ("grammatical coherence is forgotten"): *clericos … rogare* is taken as "to beg the clerics", with *abdicantes* agreeing with them; *curramus* turns to the first person; the parenthesis opened at *cum necesse est* closes only at *fructus ecclesie*. "Unto a perfect man": Eph. 4:13, Douay (Poole, 266.9). The lay people are the "feminine sex" whom the clergy are to build up.
 
@@ -59,9 +59,9 @@ And I understand that the [attachment]{g:adiacencia} of earthly things then [sca
 
 [^5]: **C.** The appeal (*obsecro … inpugnatores*) breaks into the period, and *licet autem* takes up the *Et licet* of 266.1. *Obsecro … benivolos auditores* has its accusatives without a verb to govern them: "I beseech [you, to be]". *Personalitatis affectores*: men swayed by regard for persons, against *sine differencia personali* above. *Ad Deum esse*: from the proposition "God is", as the next paragraph argues.
 
-[^6]: **T/S.** *Punire* (267.11) is Poole's conjecture; the manuscript reads *premiare*, "to reward". *Si Deus est … delinquente* (267.12–14) is the sixth of the articles condemned in 1377 (Walsingham, i. 354, 359; *Fasc. Ziz.*, p. 248; Walsingham quotes it again, i. 324) (Poole, 267.12; LEDGER L37a-2, editor).
+[^6]: **T/S.** *Punire* (267.11) is Poole's conjecture; the manuscript reads *premiare*, "to reward". *Si Deus est … delinquente* (267.12–14) is the sixth of the articles condemned in 1377 (Walsingham, i. 354, 359; *Fasc. Ziz.*, p. 248; Walsingham quotes it again, i. 324) (Poole, 267.12; LEDGER L37a-2, verified).
 
-[^7]: **S/C.** Chapter 26 on the king's office (Poole, 267.21: f. 61 D) and chapter 16 on the goods of fortune as a weight (Poole, 267.24: "apparently f. 37 C") (LEDGER L37a-3, L37a-4, editor). *Ecclesiastici*, CONTEXTUAL: here the clergy. *Excipere* (267.18), "take out", of the goods lifted off the hindered ecclesiastic. *Per cuius subtraccionem*: by withholding the spiritual life they owe the people.
+[^7]: **S/C.** Chapter 26 on the king's office (Poole, 267.21: f. 61 D) and chapter 16 on the goods of fortune as a weight (Poole, 267.24: "apparently f. 37 C") (LEDGER L37a-3, L37a-4, verified). *Ecclesiastici*, CONTEXTUAL: here the clergy. *Excipere* (267.18), "take out", of the goods lifted off the hindered ecclesiastic. *Per cuius subtraccionem*: by withholding the spiritual life they owe the people.
 
 [^8]: **T.** *Abnuere* (268.5), "renounce", is Poole's correction; the manuscript reads *annuere*, "assent to".
 

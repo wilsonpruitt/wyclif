@@ -73,9 +73,9 @@ The third example is [Lincoln]{g:lincolniensis}'s, in a certain *Dictum*: for he
 
 ## Notes
 
-[^1]: **S/G.** *Utrum … statui regnorum* (269.12–13) stands as the seventh article in one of Walsingham's two lists of the conclusions condemned in 1377 (i. 354), and is absent from his other copy (p. 359) and from the *Fasc. Ziz.*; Walsingham's text runs *Nunquid ecclesia est in tali statu vel non, non est meum discutere, sed dominorum temporalium examinare, et posito casu confidenter agere, et in poena damnationis aeternae eius temporalia auferre* (Poole, 269.12; LEDGER L37b-1, editor). *Protestor*: the solemn declaration that what he says is conditional and *de possibili*; the judgement *de inesse*, whether the case obtains, is left to the politic men.
+[^1]: **S/G.** *Utrum … statui regnorum* (269.12–13) stands as the seventh article in one of Walsingham's two lists of the conclusions condemned in 1377 (i. 354), and is absent from his other copy (p. 359) and from the *Fasc. Ziz.*; Walsingham's text runs *Nunquid ecclesia est in tali statu vel non, non est meum discutere, sed dominorum temporalium examinare, et posito casu confidenter agere, et sub poena damnationis aeternae eius temporalia auferre* (Poole, 269.12, who misquotes *sub* as *in*; LEDGER L37b-1, verified). *Protestor*: the solemn declaration that what he says is conditional and *de possibili*; the judgement *de inesse*, whether the case obtains, is left to the politic men.
 
-[^2]: **S.** Augustine, Ep. 185, 5. 20 (Poole, 269.18: Maur. vol. ii. 651 E); *epistola xxxiii* is Wyclif's numbering. Augustine's sentence has negatives that Wyclif's lacks: "it does not pertain to you who wills to be religious or sacrilegious; to whom it cannot be said, It does not pertain to you who in your kingdom wills to be chaste or unchaste"; the English follows the print. Ps. 71:11, Douay. For *consequenter declarat* Poole (270.1) points to the passage of the same letter quoted above at f. 62 A and to its sequel, *ut imperator religiosus … mallet piissimis legibus illius impietatis errorem omnino corrigere* (7. 28, col. 655 D) (LEDGER L37b-2, L37b-3, editor).
+[^2]: **S.** Augustine, Ep. 185, 5. 20 (Poole, 269.18: Maur. vol. ii. 651 E); *epistola xxxiii* is Wyclif's numbering. Augustine's sentence has negatives that Wyclif's lacks: "it does not pertain to you who wills to be religious or sacrilegious; to whom it cannot be said, It does not pertain to you who in your kingdom wills to be chaste or unchaste"; the English follows the print. Ps. 71:11, Douay. For *consequenter declarat* Poole (270.1) points to the passage of the same letter quoted above at f. 62 A and to its sequel, *ut imperator religiosus … mallet piissimis legibus illius impietatis errorem omnino corrigere* (7. 28, col. 655 D) (PL 33, 802 and 806; LEDGER L37b-2, L37b-3, verified).
 
 [^3]: **T.** *Invitam* (270.14), "unwilling", is added in the margin by the second hand.
 
@@ -83,13 +83,13 @@ The third example is [Lincoln]{g:lincolniensis}'s, in a certain *Dictum*: for he
 
 [^5]: **T/C.** *Irremediabiliter* (270.20) is Poole's correction; the manuscript's *remediar'* reads "remediably". *Remedium reductum*, as printed: the remedy by which the erring clergy is brought back, set beside *coactivam potenciam* under *secundum*.
 
-[^6]: **S/T/C.** Chapter 26 on the king's fourfold office (Poole, 270.28: ff. 61 D–62 B) and chapter 28 on obeying tyrants (Poole, 271.4: f. 65 B, C) (LEDGER L37b-4, L37b-5, editor). *Christianis* (271.4) is Poole's correction of the manuscript's *Christianus*. *Ecclesiastici*, CONTEXTUAL: here the clergy.
+[^6]: **S/T/C.** Chapter 26 on the king's fourfold office (Poole, 270.28: ff. 61 D–62 B) and chapter 28 on obeying tyrants (Poole, 271.4: f. 65 B, C) (LEDGER L37b-4, L37b-5, verified). *Christianis* (271.4) is Poole's correction of the manuscript's *Christianus*. *Ecclesiastici*, CONTEXTUAL: here the clergy.
 
-[^7]: **S.** Isidore, *Sententiae* III. 51. 4 and 6 (PL 83. 723 B, C), as quoted in Gratian, C. 23 q. 5 c. 20 (Friedberg i. 936; the form of the reference ours); Poole compares *De ecclesia* i, pp. 13 ff. (Poole, 271.6, 271.12; LEDGER L37b-6, editor).
+[^7]: **S.** Isidore, *Sententiae* III. 51. 4 and 6 (PL 83. 723 B, C), as quoted in Gratian, C. 23 q. 5 c. 20 (Friedberg i. 936; the form of the reference ours); Poole compares *De ecclesia* i, pp. 13 ff. (PL 83, 723 B–C; Gratian in PL 187, 1223 C; Poole, 271.6, 271.12; LEDGER L37b-6, verified).
 
 [^8]: **C/G.** *Sentencia*, CONTEXTUAL: here Isidore's teaching. *Mancipari*: the glossary's "consign as a bondman"; Wyclif takes the word up again at 272.27 (*mancipacio in lege Christi*). *Tardancium*: the goods that hold them back from Christ's laws.
 
-[^9]: **S/C.** Chapter 36 (Poole, 271.21: ff. 85 A, 86 C, D) (LEDGER L37b-7, editor). *Nomine dacione creature*: *dacione*, which Poole italicises with *creature* as a phrase, stands in the ablative where a genitive is wanted; the English reads "under the name 'a creature's giving'". *Iusticia possidendi*: justice as the title to possess.
+[^9]: **S/C.** Chapter 36 (Poole, 271.21: ff. 85 A, 86 C, D) (LEDGER L37b-7, verified). *Nomine dacione creature*: *dacione*, which Poole italicises with *creature* as a phrase, stands in the ablative where a genitive is wanted; the English reads "under the name 'a creature's giving'". *Iusticia possidendi*: justice as the title to possess.
 
 [^10]: **C.** *Sed et hoc habent*: the temporal lords already have this power and office, beyond God's being able to lay it on them (so Poole's margin: "for if it be not their duty, to whom can it belong?"). *Civile dominio* (272.8–9), as printed (plate n0311): the dative stands where the subject *dominium* is wanted; the English reads "civil lordship".
 
@@ -97,15 +97,15 @@ The third example is [Lincoln]{g:lincolniensis}'s, in a certain *Dictum*: for he
 
 [^12]: **C.** *Bono patrie*: the homeland may be the heavenly one, set against the present pilgrimage, or the kingdom's own good, which the next clause names; the English keeps the one word. *Mancipacio*: the noun of *mancipari* (n. 8).
 
-[^13]: **S/C.** Chapter 16 on the sleep of the rich (Poole, 273.1: f. 37 B–D) (LEDGER L37b-8, editor). *Debent* has no expressed subject: those about the sick brother. *Desideria militandi … provoluti*: fallen away, as to their desires, from soldiering under the gospel law.
+[^13]: **S/C.** Chapter 16 on the sleep of the rich (Poole, 273.1: f. 37 B–D) (LEDGER L37b-8, verified). *Debent* has no expressed subject: those about the sick brother. *Desideria militandi … provoluti*: fallen away, as to their desires, from soldiering under the gospel law.
 
 [^14]: **T.** *Vinolenciam* (273.7, 273.10), "drunkenness", stands twice in the print (plate n0312) and does not fit thorns that fester; the English reads *virulenciam*, "virulence" (our emendation).
 
 [^15]: **T.** *Timiditate* (273.8) is Poole's conjecture; the manuscript reads *temeritudine*, "rashness".
 
-[^16]: **S/T.** Grosseteste, a *Dictum* Wyclif does not number; Poole gives no reference (LEDGER L37b-9, to be checked). Rom. 12:5; 1 Cor. 12:27. *De canpio* (273.27), so printed (plate n0312), is no known word; the English reads it as *de campo*, "from the field" (our reading).
+[^16]: **S/T.** Grosseteste, *Dictum* 46, which Wyclif does not number and Poole does not trace: the rich who gather superfluities are like a member whose attractive power errs, drawing to itself the nourishment due to the other members, so that it swells and they waste (Bodl. MS Bodley 798, f. 33rb); the application to the church is Wyclif's (our identification; LEDGER L37b-9, verified). Rom. 12:5; 1 Cor. 12:27. *De canpio* (273.27), so printed (plate n0312), is no known word; the English reads it as *de campo*, "from the field" (our reading).
 
-[^17]: **S/C.** Chapter 26 (Poole, 273.34: f. 60 D) (LEDGER L37b-10, editor). *In communitate regnancium*, as printed: the community of those who reign, i.e. of the kingdoms; the English keeps the participle.
+[^17]: **S/C.** Chapter 26 (Poole, 273.34: f. 60 D) (LEDGER L37b-10, verified). *In communitate regnancium*, as printed: the community of those who reign, i.e. of the kingdoms; the English keeps the participle.
 
 ## Transcription notes
 

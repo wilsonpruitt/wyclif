@@ -18,4 +18,4 @@
 - L33b-2/3/5 (Witelo, Risner's *Opticae Thesaurus*): editor; not found online.
 - L36a-2 (Bernard on heresiarchs): untraced in PL 182–185; Gregory C. 11 q. 3 c. 3 given as cf.
 - L35b-2: *Statutes of the Realm* i. 71 inferred (p. 70 image read); confirm the page.
-- L-row John of Paris (Goldast iii. 124?): check Poole's foot on the p. 282 plate.
+- L38b-1: Lechler *De off. past.* p. 13 (worked out from OCR spacing) vs Poole p. 14 — check the scan.
