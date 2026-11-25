@@ -49,3 +49,14 @@ Counts: class 2 weak 1; no error.
 ## Totals
 
 Four rows, all weak: class 1 x1 (30-b), class 2 x1 (32-b), class 4 x2 (30-a, 31-a). No error rows.
+
+## Verified and applied 2026-11-24
+
+Opus verification, each row read against the Latin and the English in the chunk (CARD.md connective table; GLOSSARY `utrobique`, `dominacio`). No note added or removed, so no renumbering and no LEDGER.md change. Lint: 124 chunks, 0 problems.
+
+1. **30-a · 214.26, *fratris primogeniti*** (class 4, weak): **applied-adjusted.** The construal in the English was already right (natural son of the first-born's brother, Deut. 25:5–6); only the indefinite article was off. Changed "of the brother of a first-born" to "of the brother of the first-born". The C note went into the existing note 12 (which already carries Deut. 25:5–6), now **S/T/C**, rather than a new note, so nothing had to be renumbered: "*filius naturalis fratris primogeniti* taken as the natural son of the first-born's (surviving) brother, raised in the dead brother's name; the same words after *respectu* are the dead first-born himself".
+2. **30-b · 217.26, *utrobique*** (class 1, weak): **applied.** The ruling is CONTEXTUAL (wave 20), and here the range is the two ways of succession, hereditary and elective: "[in both cases]{g:utrobique}". Note 7 ("in either kind of kingdom") agrees and stands.
+3. **31-a · 220.19, *sibi*** (class 4, weak): **applied-adjusted.** "to him [Christ]" applied as proposed. Note 7 got a shorter addition than the one proposed, now **S/C**: "*Sibi* (220.19) is taken of Christ (*sibi* for *ei*), the apostle being the subject of *attribuit*." I left out the proposed clause about whose words Rom. 8:29 and Col. 1:18 are, because it is a source remark and the note already gives the verses.
+4. **32-b · 229.28, *talis autem … non legitur in Hebreis*** (class 2, weak): **applied.** This *autem* is adversative: the Hebrews (Abraham serving the angels himself) against the gentiles' courtly lordship. Note 3 already says so ("against the gentiles' civil lordship"). "and such a manner" became "but such a manner".
+
+Totals: 2 applied, 2 applied-adjusted, 0 rejected. None of the rows was error class.
