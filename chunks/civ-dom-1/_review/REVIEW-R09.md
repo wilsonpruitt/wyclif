@@ -64,3 +64,19 @@ Counts 26-b: class 4 · weak 1; errors 0.
 | 4 construal | 0 | 5 |
 
 Nine rows, no errors. Per chunk: 24-a 1, 24-b 3, 25-a 0, 25-b 3, 26-a 1, 26-b 1.
+
+## Verified and applied 2026-11-24
+
+Opus, against the Latin of each chunk, CARD.md and GLOSSARY.md. Stage-9 rulings checked across 24-a to 26-b: there is no *invidia*, no *fucus sophisticus* and no 1 Tim 6:17. 25-a *fucus* "pretence" stands. Lint: 124 chunks, 0 problems.
+
+1. 24-a *pro ecclesia debite ordinet*: **applied-adjusted**: "or make due ordinance for the church". This ties it to the ruled *ordinacio* "ordinance" (¶2), which "order matters" would not.
+2. 24-b *servato statu innocencie ex integro*: **rejected**. The concessive is the sense: even had the state of innocence been kept whole, no one could contemplate more purely than Christ. The sentence before compares Christ with anyone "in the state of innocence". The absolute "being kept" would lose this.
+3. 24-b *prius tempore … quam*: **applied**: "merits earlier in time according to the active life than", with "[rather]" removed.
+4. 24-b *opera meritoria penalia*: **applied-adjusted**: "meritorious works of hardship" (CONTEXTUAL *penalis*). It is untagged because the key `penalis` resolves first to the wave-19 "penal / penal measures" row, the wrong sense, and no key points at the "hard" row. A new **C** note was added as n. 7, anchored at the end of the clause (*excludenti miseriam*). Old nn. 7–11 became 8–12, the transcription notes' "(n. 8)" became "(n. 9)", and LEDGER rows L24b-5 … L24b-10 now cite 24-b nn. 8–12.
+5. 25-b *subtilitate tactas muscas*: **applied-adjusted**: "catch the flies [that are] touched" (passive, *subtilitate* left with *accipiat* as printed). N. 10 now adds that the codex's *tactus* would give "by subtlety of touch".
+6. 25-b *cum Ioh. xix. 7, dixerunt*: **applied**: "when, in John 19:7, they said to Pilate".
+7. 25-b *nec tegit a frigore interioris hominis*: **applied**: "neither covers [him] against the cold of the inner man". The genitive has to hang on *frigore*.
+8. 26-a *Sed in lege nova*: **applied**: "But". There is no *ergo* and no minor premiss: the sentence meets an implied objection that the kings were Old Testament only.
+9. 26-b *rebelles legibus*: **applied**: "rebels against the laws" (dative, parallel to 188.20).
+
+Applied 5, adjusted 3, rejected 1. No error-class rows.

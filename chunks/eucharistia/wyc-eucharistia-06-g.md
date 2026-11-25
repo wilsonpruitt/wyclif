@@ -51,7 +51,7 @@ But the error in this use is clear from this: that neither is this sacrament var
 
 > [p. 186] Et quantum ad mores attinet, modicum honoramus hoc sacramentum, cum honor ille stat in imitacione Christi in moribus, in vita pauperi et penali et in mundi abieccione pro ritu iusticie; quod licet sit infinitum melius hostia parum attendimus sed mendaciter fingimus indumentum abiectissimum corpori Christi competere et accumulamus mendacium, dicentes Christum signum istius nature ad cultum suum statuere.
 
-And as far as morals are concerned, we honour this sacrament little, since that honour consists in the imitation of Christ in morals, in a poor and [hard]{g:penalis} life, and in the casting-off of the world for the [rite]{g:ritus} of justice; which, though it is infinitely better than the host, we attend to little, but we lyingly feign that a most abject garment belongs to the body of Christ, and we heap up the lie, saying that Christ appointed a sign of this nature for his [worship]{g:cultus}.[^13]
+And as far as morals are concerned, we honour this sacrament little, since that honour consists in the imitation of Christ in morals, in a poor and [hard]{g:penalis-hard} life, and in the casting-off of the world for the [rite]{g:ritus} of justice; which, though it is infinitely better than the host, we attend to little, but we lyingly feign that a most abject garment belongs to the body of Christ, and we heap up the lie, saying that Christ appointed a sign of this nature for his [worship]{g:cultus}.[^13]
 
 ## Loserth's side-notes (PD, verbatim; not our translation)
 

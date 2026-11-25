@@ -49,3 +49,20 @@ Counts 20-a: class 2 weak 1, class 4 error 1.
 | 10 | ¶3 (p. 145) | *ideo deficiente iure civili lex Dei vel iudicium eius non potest deficere* | therefore, though civil law fails, the law of God | 2 | weak | therefore, civil law failing, the law of God | *Ideo* draws a conclusion from the preceding *cum necesse sit* clause; the ablative absolute is temporal-causal. "Though" makes it concessive, which sits ill with "therefore" and adds a contrast the Latin does not state. |
 
 Counts 20-b: class 1 weak 1, class 2 weak 1.
+
+## Verified and applied 2026-11-24
+
+Opus, against the Latin of each chunk, CARD.md and GLOSSARY.md. Lint: 124 chunks, 0 problems.
+
+1. 18-a ¶1 *ad iustificandum rempublicam*: **applied**: "to make the commonwealth just [coactively]". Left untagged: the *iustificare* key resolves to the "bring to justice" (of subjects) row, the wrong sense here; n. 4 already glosses it.
+2. 18-a ¶1 *in toto*: **rejected**. "In all" (altogether) is the sense; "on the whole" means "generally" in English and adds a hedge the Latin lacks.
+3. 18-b ¶1 *in quantum iura vel leges nominant*: **applied**: "insofar as they bear the name of laws or statutes" (agrees with n. 3).
+4. 19-b ¶3 *extra communicacionem fidelium*: **applied** (stage-9 CONTEXTUAL ruling, church communion): "[communion]{g:communicacio}". The key resolves to the *communicacio / communicare* row, which carries the church sense. N. 12 rewritten to match.
+5. 19-b ¶4 *utrobique*: **applied**: "[in both cases]" (it ranges over the two readings of *acus*, as at 03-b, 04-a). The C gloss went into n. 16, now S/C, which is anchored in the same sentence, so no renumbering.
+6. 19-b ¶4 *Primum autem*: **applied**: "But". No *ergo* follows (*et hinc dicit Iacobus*), and the *autem* sets the camel's case against the rich man's.
+7. 20-a ¶2 *redituri*: **applied**: "and will have to render a most strict account". The bailiffs render the account, not the Lord.
+8. 20-a ¶4 *Deus autem est ubique*: **rejected**. *Ipse ergo est ubique et semper securum refugium* follows, so this is a minor premiss. "Now" stands, as decided in wave 10.
+9. 20-b ¶2 tag key: **applied**: `{g:locus-ab-insufficienti-similitudine}`, whose first matching row is the wave-11 negative topic. The rendering is unchanged.
+10. 20-b ¶3 *ideo deficiente iure civili*: **applied-adjusted**: "therefore, when civil law fails, the law of God". This removes the concessive "though" but keeps the contrast *deficiente / deficere* readable. The bare "civil law failing" would be stiff.
+
+Applied 7, adjusted 1, rejected 2. Error-class rows applied: 4 (19-b communion), 7 (20-a *redituri*).
