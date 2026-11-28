@@ -2981,3 +2981,8 @@ identification, carried over) · `to-verify` (from memory or secondhand; not yet
 | O01e-3 | 01-e n. 4 | ut patet capitulo libri primi: unbelievers pay latria to creatures; first book of the Summa | to-verify | presumably De mandatis divinis; locate the chapter |
 | O01e-4 | 01-e n. 7 | Augustine, Boethius and other doctors: one who praises another under an aspect not his praises another | to-verify | locate both |
 | O01e-5 | 01-e n. 7 | Chrysostom, Opus imperfectum, last homily: Mendacium nec habet racionem aliquam nec virtutem | to-verify | Opus imperfectum in Matthaeum, hom. 54 (PG 56) |
+| O01f-1 | 01-f n. 3 | Ps.-Augustine (Ambrosiaster), Quaestiones Veteris et Novi Testamenti, chapter left blank by the editors: every Christian a soldier of Christ and so a king, the king of Luke 14:31 | to-verify | locate in the Quaestiones (PL 35) the soldier-king passage on Luke 14:31 |
+| O01f-2 | 01-f n. 4 | the Brahmans lived without king or property (the Alexander and Dindimus legend) | to-verify | Collatio Alexandri et Dindimi; Wyclif's other uses of bragmanni (De civ. dom.) |
+| O01f-3 | 01-f n. 8 | Augustine and the Decretum reckon Nebuchadnezzar holy | to-verify | Augustine on Nebuchadnezzar's edict (Ep. 93 or 185; De civ. Dei XVIII); Gratian C. 23 q. 4 or q. 5 |
+| O01f-4 | 01-f nn. 12, 14 | Quaestiones Veteris et Novi Testamenti, ch. 11 (editors): Isaac's blessing of Jacob shows God's blessing follows the office, not the merit; Caiaphas prophesied by his office | editor | editors print capitulo xi; check the quaestio number and wording in PL 35 |
+| O01f-5 | 01-f n. 18 | many laws: a priest may excommunicate a subject only for mortal sin | to-verify | Gratian C. 11 q. 3 (e.g. c. 41 Nemo episcoporum); the form is ours |
