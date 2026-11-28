@@ -66,7 +66,14 @@
   glosses), figure-keyed apparatus, editors' brackets and †, B's glosses as R notes, ledger prefix **O**,
   headnote in `01-a`. Intro (pp. xxviii–xxx) read: date 1379.
 
-## ▶ NEXT: the first-chunk review (fresh session), then stage 7 in briefs ⛔ Wilson's model call
-- Translate `01-a` with `brief.py officio-regis 01-a` (Opus), review it against the four classes, land card changes.
-- Remaining whole volume, scaled from *Civ. dom.* (183 tokens per Latin word): ≈ **14.3M** (77.9K words).
-- Open for Wilson: (1) keep the 8 long chunks whole, or split them at sentence ends? (2) margin stays dropped?
+## Stage 7 in progress (Wilson 2026-11-28: "keep whole and keep going"; Opus translators, Sonnet connectives, Opus ledger)
+- Plan and status: `WAVES.md` (23 waves). Tooling copied from *Civ. dom.*: `wave.py` (brief + stood-by-rule runs),
+  `coord.py` (ledger rows + glossary rows + card line; prefix **O**), `_connectives/`, `_verify/apply.py`, `WAVE-PROMPTS.md`.
+- **First-chunk review of 01-a DONE** (coordinator, in session): 4 fixes (garbled *duarum naturarum utraque*, margin-matter
+  OCR junk, wrong stood-by-rule runs, a variant called "garbled" that is A's own reading); card gained B's red marginal
+  rubrics (R notes), the margin-matter rule, the read-the-plate-foot rule.
+- W2 found two bt format faults (folio `*` left in; `[ ]` split): fixed in bt, `[…]` kept as a word by bplus.py, relatin --also.
+- Waves 1–4 done and checked (01-a … 02-b): measured ≈ 1.8M for ≈ 13.6K words (≈ 133/word: translation ≈ 0.79M,
+  connectives ≈ 0.3M [4 changes in 149 occurrences], ledger ≈ 0.73M [loci corrected in ~10 of 49 rows]).
+
+## ▶ NEXT: continue WAVES.md from W5; close-out (stage 9) and site (stage 10, ⛔ deploy OK) after

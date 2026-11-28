@@ -1,0 +1,20 @@
+# Wave 5 ledger rows (De off. reg.)
+
+| id | chunk / note | claim | status | how |
+|---|---|---|---|---|
+| O02c-1 | 02-c n. 3 | libro iii De donacionibus capitulo Fraternitatem (37.30-31) = Decretals X 3.24, a chapter Fraternitatem teaching that bishops are proctors or dispensers of the goods of the poor, not lords | to-verify | Friedberg vol. 2, title X 3.24; find the chapter Fraternitatem and its wording |
+| O02c-2 | 02-c n. 4 | Bernard, De consideratione book 2: Domabis lupos, sed ovibus non dominaberis | to-verify | PL 182, De cons. II (expected near II.6.13); locate the sentence |
+| O02c-3 | 02-c n. 4 | Bernard, De cons. IV.7.23: Consideres ante omnia sanctam Romanam ecclesiam ... matrem esse non dominam; te vero non dominum episcoporum sed unum ex ipsis | editor | editors' margin p. 38: De Consid. Lib. IV c. vii. 23; check wording in PL 182 |
+| O02c-4 | 02-c n. 5 | Bernard, De cons. II.7.15: Monstruosa res gradus summus et animus infimus ...; print has fructus paucus and mutans stabilitas, Bernard (from memory) fructus nullus and nutans stabilitas | editor | editors' margin p. 38: Ibid. Lib. II c. vii. 15; compare the two words in PL 182 |
+| O02c-5 | 02-c n. 6 | Bernard, De cons. III.5.20: Quid sibi vult quod clerici aliud esse aliud videri volunt ... utrumque confundunt; sine ordine peccaverunt; Job 10:22 inside | editor | editors' margin p. 38: Ibid. Lib. III v. 20; check where Bernard's quotation ends against Wyclif's roman frame |
+| O02d-1 | 02-d n. 3 | Bernard, De cons. II expounds 1 Pet. 5:3 (abdication of lordship) of every priest after the apostles, especially the Roman pontiff | to-verify | PL 182, De cons. II.6.10-11 (Planum est: apostolis interdicitur dominatus) |
+| O02d-2 | 02-d n. 11 | Bede, HE book 3 ch. 28 (print; editors' margin iii.28; both MSS vi): in the time of Wilfrid and Chad teachers served God not the age, the heart not the belly; possessions taken only when offered | to-verify | PL 95; the passage (tota cura cordis excolendi, non ventris) seems from memory to be III.26, not III.28; also Bede's verb for superent (acciperent / susciperent) |
+| O02d-3 | 02-d n. 16 | ut alias exposui (43.18): Jeremiah and the OT priests were set over nations to preach God's law, not to rule civilly | to-verify | Wyclif's earlier books: De civ. dom., De ecclesia, De potestate pape |
+| O02d-4 | 02-d n. 17 | Bernard, De cons. II: Quidni erubescas ... impositum senserimus ministerium, non datum dominium (43.20-44.11); check a peccatore (print) against a pectore, Rusticam (print) against rusticani (A) and stemate against schemate, Ad Y. quid | to-verify | PL 182, De cons. II.6.9-11 |
+| O02d-5 | 02-d n. 22 | Gelasius, Duo sunt = D. 96 c. 10, where (Wyclif) the pope exceeds the emperor as gold exceeds lead | editor | editors' margin p. 44: D. xcvi c. x; check whether the gold/lead comparison is in c. 10 or a neighbouring canon (ps.-Ambrose) in Friedberg vol. 1 |
+| O02e-1 | 02-e n. 2 | at the end of the decretal Solitae Innocent says he invited the emperor only to what is good, just and for the church's profit | to-verify | Friedberg vol. 2, X 1.33.6, closing sentences |
+| O03a-1 | 03-a n. 6 | Bernard, De cons. II.7.15: Simia in tecto, rex fatuus sedens in solio | editor | editors' margin p. 47: De Consid. Lib. II c. vii. 15 |
+| O03a-2 | 03-a n. 8 | Augustine: such fear (Ps. 2:11) is a sign not of misery but of joy | to-verify | Enarr. in Ps. 2 (PL 36) on exsultate ei cum tremore |
+| O03a-3 | 03-a n. 12 | ps.-Aristotle, Secretum secretorum ch. vi (A, B x): the highest wisdom is to rule oneself (in lege; B in rege) | to-verify | Secretum secretorum (Latin version of Philip of Tripoli), book on the king's conduct |
+| O03a-4 | 03-a n. 16 | ut patet de Ecclesia Catholica (49.11): Wyclif's account of the catholic church as all the predestinate from the beginning, against doctors who deny a church before Christ's death | to-verify | De ecclesia ch. 1 (Loserth) |
+| O03a-5 | 03-a n. 17 | ut sepe repetii (49.17): feigning a signification of ecclesia against the doctors and the old law | to-verify | De ecclesia; De ver. sacr. script. |
