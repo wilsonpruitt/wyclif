@@ -1,0 +1,38 @@
+---
+chunk_id: wyc-officio-regis-08-a
+work_la: Tractatus de officio regis
+work_en: On the Office of the King
+volume_slug: officio-regis
+editor: Alfred W. Pollard and Charles Sayle
+year: 1887
+pages: "195.24–198.30"
+divisions: "cap. 8 (heading 'CAPITULUM VIII.' at 195.0); part 1 of 5, split at the editor's ¶ (CONVENTIONS §1)"
+latin_source: B+ (blind transcription, checked against Fordham and the vote)
+witnesses: [bwb_T5-ARL-070, fordham, iohanniswyclift02wyclgoog, iohanniswycliftr08wycl, latinworks18wycl, tractatusdeoffi00saylgoog, tractatusdeoffic00wycl]
+check: "862 words; 861 confirmed by Fordham or the vote; 0 runs stood by rule (both witnesses garbled); 1 read on the plate (see Transcription notes)"
+italics: none
+plates: "archive.org latinworks18wycl, leaves n230–n233 (printed p. = leaf − 35)"
+status: draft
+---
+
+# *De officio regis*, chapter 8, part 1: [TITLE]
+
+## ¶1 · 195.24–198.2
+
+> [p. 195] Finaliter restat addere supplementa in declaracionem materie supradicte: et primo dubitatur quomodo potestas ministerii sacerdotis sit maior quam potestas regis que est ordinata ad conducendum, retribuendum et imperandum sacerdoti hec facere. Videtur enim 38° dixisse oppositum. Hic dico quod aliter loquendum est de magnitudine potestatis quam mundus loquitur. Nam potestas ad propositum dicitur eo maior quo superiori statui datur a deo ad plus et [p. 196] perfeccius proficiendum ecclesie. Status autem sacerdotis est militari perfeccior, hoc est ad beatitudinem promerendum habilior, sicut status pauper est quo ad deum superior. Sed oportet perfecciori statui vitam addere sancciorem; aliter enim est status dampnabilior. Sacerdos itaque ordinatur a deo servare humilitatem pacienciam et paupertatem et in istorum actibus congaudere, in mundi vero gloria condolere, sciens quod non in hoc sed in priori posuit magister excellenciam sacerdotis. Et, ut supra dictum est, non circa maioritatem contendere, sed actus humilitatis et servitutis secundum formam apostolorum intendere, seiens quod in hoc expectat vita sua abscondita in Cristo retribucionem maiorem. Ista autem maioritas debet abscondi a seculo, sicut thesaurus preciosus absconditur a prudenti hostibus circumsepto. Maioritatem autem secularem ad maius periculum oportet mundo ostendere, et sic rex, vicarius deitatis,¹ habet racionem eiusdem maioritatis in potestate quam deus sibi distribuit. Simpliciter autem maxima potestas hominis est qua destinatur dei filius, regni heres, ita quod ne fiat contencio ordinavit deus ut sit nobis incognitum. Patet ista sentencia Matth. 18, ubi discipulis querentibus quis foret maior in tota ecclesia diffinivit magister quod humilior, sicut parvulus quem signavit. Et quia congruit quod de maioritate seculari fuit futura contencio statim subiungit Ve mundo a scandalis. Et 3°, ut imprimeret maioritatem simpliciter, dicit quod non nisi humilitate venitur ad regnum; tales autem aput deum sunt² honorabiliores, cum angeli eorum attestantur magnitudinem eorum ecclesie triumphanti. Ex istis autem et aliis condicionibus concernentibus statum regis manifeste concluditur quod quantum ad secularitatem rex sit quocumque sacerdote suo, eciam papa, maior; cum istam maioritatem non extendimus ad Cristum, quia regalia sua excedit omnem aliam regaliam, et propter inperfeccionem status non est capax maioritatis huiusmodi temporalis. Sed notandum, quantum ad imperium regis super presbiterum ad [p. 197] ministrandum ecclesie, quod aliud est sacramentum et aliud est ministerium. Rex autem non habet auctoritatem inmediate super sacramentum, sicut nec Cristi vicarius, sed super sacerdotis sui ministerium. Et ad istum sensum dixi superius quod auctoritate et precepto regis sacerdos eius ministrat ecclesie sacramenta, quod auctoritas et preceptum regis cadat super ministerio sacerdotis. Nec verecundamur vocari sacerdotes regum, cum papa sit servus omnium sue papatui subiectorum. Ministerium autem sacerdotis. sive corporale sive spirituale, est modicum,¹ cum capit maioritatem suam per habitudinem ad Cristi assistenciam consumantis; ut tantum ministerium posset laica persona² impendere, excepto quod Cristus promisit suis sacerdotibus singulariter assistere et cum eis ultra humanam virtutem conficere. Modicum³ itaque est quod sacerdotis servicium subiaceat regie potestati cum corpus illi subiaceat. Verumtamen si rex haberet ex se talem auctoritatem imperii tunc foret potestatis maioris simpliciter sacerdote. Nunc autem non habet illam potestatem nisi ad tempus atque per accidens, tanquam dei vicarius. Ideo hoc sacramentum dei debemus cum moderamine revelare. Sacramentum autem humanitatis Cristi in suis limitibus quo ad eius vicarios debemus abscondere, quia aliter, relicta humilitate sui⁴ sacerdocii, aspirando ad potestatem secularem fieret scandalum toti mundo. Sacerdos autem potest auctoritate dei regi precipere ut compleat legem suam, cum prima Thimo. vi mandat apostolus divitibus huius seculi precipere non sublime sapere. Sed hoc solebat censeri factum communi auctoritate ecclesie quousque proprietas in clero fuit⁵ gentiliter introducta. Nec contendo, sed concedo quod multa fiunt auctoritate episcopi. Sed deus scit quando talis proprietatis declamacio sapit falsum. Non enim fit quidquam propria auctoritate episcopi nisi fiat propria auctoritate Cristi, qui episcopum illum indurat et sibi comunicet potestatem. Et ita videtur quod multis non dat [p. 198] auctoritatem, et a multis propter eorum imprudenciam vel abusionem revocat potestatem.
+
+[ENGLISH]
+
+## ¶2 · 198.3–198.30
+
+> [p. 198] Sed videtur adhuc quod potestas et status regis sit pocior quia execucio iusticie sue est extensior. ‘Et Proverb. 21 dicitur: Iudicium et misericordiam facere¹ magis placet deo quam victime. Et idem patet Isai. 1°; et hinc secundum Crisostomum David preponitur Matth. 1°. Confirmatur ex hoc quod status regis est periculosior, ideo eius perfeccio videtur meritorior, iuxta illud Eccl. 31° Qui potuit transgredi et non est transgressus, et facere mala et non fecit, ideo stabilita sunt bona illius in domino. Hic dicitur quod plus est facere misericordiam et Iusticiam quam ministerium sacramentale pontificis, sic quod non in illo stat cleri preeminencia sed in operibus misericordie, vivendo Cristo conformius in ampliori iusticia, quod debet competere clerico supra regem. Sed ulterius notandum quod, licet rex auctoritative facit execucionem iusticie per totum regnum, extensius tamen quam sic facit filius regni iusticiam absconditam supra regiam potestatem. Et sic pauper mundo incognitus extensius facit iusticiam quam iste papa cuius potestas quo ad mundum quantum libet declametur, ut patet di. xl. Si papa. Conceditur igitur quod rex habet racionem merendi multiplicem episcopo ampliorem, potissime quia habet occasionem meritorie regendi et multiplicius demerendi. Nec ex hoc sequitur quod status sit perfeccior si evadat, quia sic status peccatoribus mundialibus implicati foret perfeccior statu apostolico. Et ex istis² colligitur quod peccant graviter qui gratis difficultant statum suum ad meritum ultra hoc quod deus instituit, quia hoc est quoddam genus temptandi deum, sicut videtur facere clerici negociis secularibus involuti.
+
+[ENGLISH]
+
+## Notes
+
+## Transcription notes
+
+- **Plate readings** (CONVENTIONS §3.4; page · reading · note):
+  - 196: *seiens* (print appears seiens (c looks like e); possible damaged/misprint type, kept as printed; uncertain) [AGREE]
+- **Omitted per §3.5 / kept in the English** (margin matter): reference 1 Sam. xxv. ("1 Thesknghter (195.5); reference 1 Kings (195.8); reference 1 Tim. vi. (197.26); reference Ecclus. (198.9); reference Decret. (198.21).

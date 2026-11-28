@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+11.1	174	20	AGREE	bt=excommunicacionem | fordham=excomunicacionem | vote=excomunicacionem
+11.2	174	170	SUB	bt=iᵃ | fordham=is | vote=i
+11.3	174	172	AGREE	bt=v°. | fordham=uo | vote=uo
+11.4	183	92	AGREE	bt=dividunt | fordham=diuident | vote=diuident
+11.5	192	35	SUB	bt=maledicionem | fordham=case malediccionem | vote=malediccionem
+11.6	194	200	SUB	bt=regem | fordham=regent | vote=reseui
+11.7	194	262	AGREE	bt=in | fordham=iu | vote=iu
+11.8	195	145	AGREE	bt=dividant. | fordham=diuident | vote=diuident

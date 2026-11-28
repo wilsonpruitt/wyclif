@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+13.1	219	7	SUB	bt=ecclesiam, | fordham=ecclesiarn | vote=ecclesiamiurati
+13.2	236	133	SUB	bt=1°, | fordham=io | vote=i
+13.3	240	204	AGREE	bt=iii° | fordham=iiio | vote=iiio
+13.4	241	77	SUB	bt=1°, | fordham=io | vote=i
+13.5	244	98	AGREE	bt=philosophum | fordham=philosophos | vote=philosophos
+13.6	251	213	AGREE	bt=digitos | fordham=digittos | vote=digittos
+13.7	254	254	AGREE	bt=sententiam | fordham=sentenciam | vote=sentenciam
+13.8	256	150	SUB	bt=iv° | fordham=iuo | vote=ai 3 qai u 4 pm0n

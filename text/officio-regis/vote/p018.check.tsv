@@ -1,0 +1,43 @@
+pos	rule	forms	support	voters	resolution
+11	R2	latinworks18wycl=m | bwb_T5-ARL-070=in | fordham=in | iohanniswyclift02wyclgoog=tn | iohanniswycliftr08wycl=m | tractatusdeoffi00saylgoog=in | tractatusdeoffic00wycl=in		7	accept
+24	R3a	latinworks18wycl=sine | bwb_T5-ARL-070=sine | fordham=sine | iohanniswyclift02wyclgoog=sine | iohanniswycliftr08wycl=smc | tractatusdeoffi00saylgoog=smc | tractatusdeoffic00wycl=siue		7	accept
+31	R2	latinworks18wycl=emcaciter | bwb_T5-ARL-070=efficaciter | fordham=efficaciter | iohanniswyclift02wyclgoog=cfficaciter | iohanniswycliftr08wycl=emcaciter | tractatusdeoffi00saylgoog=emcaciter | tractatusdeoffic00wycl=efficaciter		7	accept
+40	R2	latinworks18wycl=tyrrannis | bwb_T5-ARL-070=tyrrannis | fordham=tyrrannis | iohanniswyclift02wyclgoog=tyrrannis | iohanniswycliftr08wycl=turrannis | tractatusdeoffi00saylgoog=turrannis | tractatusdeoffic00wycl=turrannis		7	accept
+48	R2	latinworks18wycl=rex | bwb_T5-ARL-070=rex | fordham=rex | iohanniswyclift02wyclgoog=rex | iohanniswycliftr08wycl=iex | tractatusdeoffi00saylgoog=rex | tractatusdeoffic00wycl=igx		7	accept
+57	R2	latinworks18wycl=saceidos | bwb_T5-ARL-070=sacerdos | fordham=sacerdos | iohanniswyclift02wyclgoog=y | iohanniswycliftr08wycl=saccrdos | tractatusdeoffi00saylgoog=sacerdos | tractatusdeoffic00wycl=gacerdos		7	accept
+83	R3a	latinworks18wycl=nabere | bwb_T5-ARL-070=habere | fordham=habere | iohanniswyclift02wyclgoog=habere | iohanniswycliftr08wycl=habere | tractatusdeoffi00saylgoog=habere | tractatusdeoffic00wycl=habere		7	accept
+88	R2	latinworks18wycl=et | bwb_T5-ARL-070=et | fordham=et | iohanniswyclift02wyclgoog=et | iohanniswycliftr08wycl=ht | tractatusdeoffi00saylgoog=et | tractatusdeoffic00wycl=et		7	accept
+103	R2	latinworks18wycl=cesareo | bwb_T5-ARL-070=cesareo | fordham=cesareo | iohanniswyclift02wyclgoog=cesareo | iohanniswycliftr08wycl=of | tractatusdeoffi00saylgoog=ccsareo | tractatusdeoffic00wycl=ccsareo		7	accept
+108	R3a	latinworks18wycl=ex | bwb_T5-ARL-070=ex | fordham=ex | iohanniswyclift02wyclgoog=es | iohanniswycliftr08wycl=ex | tractatusdeoffi00saylgoog=ex | tractatusdeoffic00wycl=ex		7	accept
+121	R3a	latinworks18wycl=uel | bwb_T5-ARL-070=uelis | fordham=uel | iohanniswyclift02wyclgoog=uel | iohanniswycliftr08wycl=uel | tractatusdeoffi00saylgoog=uel | tractatusdeoffic00wycl=uel		7	accept
+129	R3a	latinworks18wycl=amme | bwb_T5-ARL-070=anime | fordham=anime | iohanniswyclift02wyclgoog=anime | tractatusdeoffi00saylgoog=animc | tractatusdeoffic00wycl=animc		6	accept
+134	R3b	latinworks18wycl=augustinus | bwb_T5-ARL-070=augustinus | fordham=augustinus | iohanniswyclift02wyclgoog=augustinus | iohanniswycliftr08wycl=augustmus | tractatusdeoffi00saylgoog=augustinus | tractatusdeoffic00wycl=augustmus		7	accept
+135	R4a	latinworks18wycl=m | bwb_T5-ARL-070=in | fordham=in | iohanniswyclift02wyclgoog=in | iohanniswycliftr08wycl=m | tractatusdeoffi00saylgoog=m | tractatusdeoffic00wycl=m		7	accept
+138	R2	latinworks18wycl=uetens | bwb_T5-ARL-070=ueteris | fordham=ueteris | iohanniswyclift02wyclgoog=ueteris | iohanniswycliftr08wycl=uctcris | tractatusdeoffi00saylgoog=uetchs | tractatusdeoffic00wycl=ueteos		7	accept
+143	DEL	latinworks18wycl=1 | bwb_T5-ARL-070=sicut | fordham=∅ | iohanniswyclift02wyclgoog=∅ | iohanniswycliftr08wycl=∅ | tractatusdeoffi00saylgoog=1 | tractatusdeoffic00wycl=∅		7	plate
+144	DEL	latinworks18wycl=i | bwb_T5-ARL-070=∅ | fordham=∅ | iohanniswyclift02wyclgoog=∅ | iohanniswycliftr08wycl=∅ | tractatusdeoffi00saylgoog=∅ | tractatusdeoffic00wycl=∅		7	accept
+145	DEL	latinworks18wycl=i | bwb_T5-ARL-070=∅ | fordham=∅ | iohanniswyclift02wyclgoog=∅ | iohanniswycliftr08wycl=∅ | tractatusdeoffi00saylgoog=∅ | tractatusdeoffic00wycl=i		7	plate
+147	R2	latinworks18wycl=sicut | bwb_T5-ARL-070=∅ | fordham=sicut | iohanniswyclift02wyclgoog=sicut | iohanniswycliftr08wycl=sicut | tractatusdeoffi00saylgoog=sicut | tractatusdeoffic00wycl=sicut		7	accept
+149	R2	latinworks18wycl=is | bwb_T5-ARL-070=∅ | fordham=∅ | iohanniswyclift02wyclgoog=∅ | iohanniswycliftr08wycl=is | tractatusdeoffi00saylgoog=homincm | tractatusdeoffic00wycl=is		7	accept
+150	R2	latinworks18wycl=hominem | bwb_T5-ARL-070=hominem | fordham=hominem | iohanniswyclift02wyclgoog=hominem | iohanniswycliftr08wycl=homiuem | tractatusdeoffi00saylgoog=∅ | tractatusdeoffic00wycl=hominem		7	accept
+157	R2	latinworks18wycl=et | bwb_T5-ARL-070=et | fordham=et | iohanniswyclift02wyclgoog=∅ | iohanniswycliftr08wycl=et | tractatusdeoffi00saylgoog=et | tractatusdeoffic00wycl=et		7	accept
+165	R3a	latinworks18wycl=iturus | bwb_T5-ARL-070=iturus | fordham=iturus | iohanniswyclift02wyclgoog=ituros | iohanniswycliftr08wycl=iturus | tractatusdeoffi00saylgoog=iturus | tractatusdeoffic00wycl=iturus		7	accept
+169	R3a	latinworks18wycl=alium | bwb_T5-ARL-070=alium | fordham=alium | iohanniswyclift02wyclgoog=alium | iohanniswycliftr08wycl=alium | tractatusdeoffi00saylgoog=alium | tractatusdeoffic00wycl=auum		7	accept
+175	R4	latinworks18wycl=xiu | bwb_T5-ARL-070=xiuo | fordham=xiuo | iohanniswyclift02wyclgoog=xiu | iohanniswycliftr08wycl=xiuo | tractatusdeoffi00saylgoog=xiuo | tractatusdeoffic00wycl=xiuo		7	plate
+186	R3a	latinworks18wycl=himseif | bwb_T5-ARL-070=alis | fordham=aliis | iohanniswycliftr08wycl=liis | tractatusdeoffi00saylgoog=aliis | tractatusdeoffic00wycl=aliis		6	accept
+187	R3a	latinworks18wycl=ue | bwb_T5-ARL-070=uel | fordham=uel | iohanniswycliftr08wycl=ucl | tractatusdeoffi00saylgoog=uel | tractatusdeoffic00wycl=uel		6	accept
+197	DEL	latinworks18wycl=4 | bwb_T5-ARL-070=∅ | fordham=∅ | iohanniswyclift02wyclgoog=∅ | iohanniswycliftr08wycl=∅ | tractatusdeoffi00saylgoog=∅		6	accept
+205	R2	latinworks18wycl=ciuili | bwb_T5-ARL-070=∅ | fordham=ciuili | iohanniswyclift02wyclgoog=ciuili | tractatusdeoffi00saylgoog=ciuili | tractatusdeoffic00wycl=ciuili		6	accept
+206	R2	latinworks18wycl=ut | bwb_T5-ARL-070=ut | fordham=ut | iohanniswyclift02wyclgoog=ut | tractatusdeoffi00saylgoog=p | tractatusdeoffic00wycl=patct		6	accept
+207	R2	latinworks18wycl=patet | bwb_T5-ARL-070=patet | fordham=patet | iohanniswyclift02wyclgoog=patet | iohanniswycliftr08wycl=patet | tractatusdeoffi00saylgoog=∅ | tractatusdeoffic00wycl=dc		7	accept
+208	INS	de	4	7	accept
+210	R5a	latinworks18wycl=saulem | bwb_T5-ARL-070=saulem | fordham=saulem | iohanniswyclift02wyclgoog=saulem | iohanniswycliftr08wycl=saulem | tractatusdeoffi00saylgoog=saulem | tractatusdeoffic00wycl=saulem		7	accept
+225	R3a	latinworks18wycl=sne | bwb_T5-ARL-070=sine | fordham=sine | iohanniswyclift02wyclgoog=sine | iohanniswycliftr08wycl=andthiskmgdom | tractatusdeoffi00saylgoog=sacerdote | tractatusdeoffic00wycl=giiie		7	accept
+226	R2	latinworks18wycl=saccrdote | bwb_T5-ARL-070=sacerdote | fordham=sacerdote | iohanniswyclift02wyclgoog=sacerdote | iohanniswycliftr08wycl=saccrdotc | tractatusdeoffi00saylgoog=∅ | tractatusdeoffic00wycl=saccrdotc		7	accept
+233	R4a	latinworks18wycl=processcrat | bwb_T5-ARL-070=processerat | fordham=processerat | iohanniswyclift02wyclgoog=processerat | iohanniswycliftr08wycl=processcrat | tractatusdeoffi00saylgoog=processcrat | tractatusdeoffic00wycl=processcrat		7	accept
+234	R4	latinworks18wycl=5 | bwb_T5-ARL-070=∅ | fordham=∅ | iohanniswyclift02wyclgoog=s | iohanniswycliftr08wycl=quaudo | tractatusdeoffi00saylgoog=∅ | tractatusdeoffic00wycl=quaudo		7	plate
+235	R2	latinworks18wycl=quando | bwb_T5-ARL-070=quando | fordham=quando | iohanniswyclift02wyclgoog=quando | iohanniswycliftr08wycl=∅ | tractatusdeoffi00saylgoog=quando | tractatusdeoffic00wycl=∅		7	accept
+252	DEL	latinworks18wycl=6 | fordham=∅ | iohanniswyclift02wyclgoog=∅ | iohanniswycliftr08wycl=∅ | tractatusdeoffi00saylgoog=∅		5	accept
+259	INS?	infideliter	2	7	plate
+266	DEL	latinworks18wycl=7 | fordham=∅ | iohanniswyclift02wyclgoog=∅ | iohanniswycliftr08wycl=∅ | tractatusdeoffi00saylgoog=∅ | tractatusdeoffic00wycl=∅		6	accept
+270	R2	latinworks18wycl=multis | fordham=multis | iohanniswyclift02wyclgoog=mukis | iohanniswycliftr08wycl=multis | tractatusdeoffi00saylgoog=multis | tractatusdeoffic00wycl=multis		6	accept

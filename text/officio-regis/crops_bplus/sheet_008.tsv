@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+8.1	100	238	AGREE	bt=1ᵃ. | fordham=ia | vote=ia
+8.2	101	237	SUB	bt=mandanti eque | fordham=mandantieque | vote=cuilibetpreposito mandantieque
+8.3	103	248	AGREE	bt=obligaciones | fordham=obligaciores | vote=obligaciores
+8.4	107	66	AGREE	bt=1 | fordham=i | vote=i
+8.5	110	275	SUB	bt=111 | fordham=i i i | vote=n 1 oz
+8.6	115	129	SUB	bt=ducuntur; | fordham=ducunter | vote=diicunturmolueitm e aucuntur
+8.7	116	24	AGREE	bt=1ᵃ | fordham=ia | vote=ia
+8.8	117	219	AGREE	bt=17. | fordham=7 | vote=7

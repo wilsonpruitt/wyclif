@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+7.1	81	54	AGREE	bt=michi, | fordham=mihi | vote=mihi
+7.2	81	70	SUB	bt=michi, | fordham= | vote=mihi
+7.3	81	73	AGREE	bt=michi, | fordham=mihi | vote=mihi
+7.4	82	61	AGREE	bt=çorrepcionis | fordham=correpcionis | vote=correpcionis
+7.5	84	79	AGREE	bt=liii°, | fordham=liiio | vote=liiio
+7.6	91	184	AGREE	bt=1 | fordham=i | vote=i
+7.7	93	235	AGREE	bt=iii° | fordham=iiio | vote=iiio
+7.8	100	236	AGREE	bt=1ᵃ. | fordham=ia | vote=ia

@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+3	R2	latinworks18wycl=temptator | bwb_T5-ARL-070=temptator | fordham=temptator | iohanniswycliftr08wycl=teinpialor | tractatusdeoffi00saylgoog=temptator | tractatusdeoffic00wycl=temptator		6	accept
+44	R3	latinworks18wycl=sft | bwb_T5-ARL-070=sit | fordham=sit | iohanniswycliftr08wycl=git | tractatusdeoffi00saylgoog=sit | tractatusdeoffic00wycl=git		6	plate
+54	R3a	latinworks18wycl=uofact | bwb_T5-ARL-070=uocato | fordham=uocato | iohanniswycliftr08wycl=uotact | tractatusdeoffi00saylgoog=uoto | tractatusdeoffic00wycl=uoato		6	accept
+62	R2	latinworks18wycl=xms | bwb_T5-ARL-070=quis | fordham=quis		3	accept
+63	INS?	ille	2	6	plate
+95	R4	latinworks18wycl=hedemonio | bwb_T5-ARL-070=demonio | fordham=demonio | iohanniswycliftr08wycl=hedemonio | tractatusdeoffi00saylgoog=hedemonio | tractatusdeoffic00wycl=demonio		6	plate
+97	R4a	latinworks18wycl=phanseice | bwb_T5-ARL-070=pharissice | fordham=pharisaice | iohanniswycliftr08wycl=phanseice | tractatusdeoffi00saylgoog=phariseice | tractatusdeoffic00wycl=pnanseice		6	accept
+98	R3	latinworks18wycl=iaciendo | bwb_T5-ARL-070=faciendo | fordham=faciendo | iohanniswycliftr08wycl=laciendo | tractatusdeoffi00saylgoog=faciendo | tractatusdeoffic00wycl=laciendo		6	plate
+125	R2	latinworks18wycl=seductus | bwb_T5-ARL-070=seductus | fordham=seductus | iohanniswycliftr08wycl=seductus | tractatusdeoffi00saylgoog=segiq | tractatusdeoffic00wycl=seductus		6	accept
+134	R3	latinworks18wycl=ahgrmm | bwb_T5-ARL-070=a | fordham=lignum | iohanniswycliftr08wycl=hgnum | tractatusdeoffic00wycl=ahgmxm		5	plate
+136	R3	latinworks18wycl=iructum | bwb_T5-ARL-070=fructum | fordham=fructum | iohanniswycliftr08wycl=iructum | tractatusdeoffic00wycl=iructum		5	plate
+138	R2	latinworks18wycl=contmue | bwb_T5-ARL-070=continue | fordham=continue | iohanniswycliftr08wycl=continue | tractatusdeoffic00wycl=conliiiue		5	accept
+151	R4	latinworks18wycl=to | bwb_T5-ARL-070=i | fordham=∅ | iohanniswycliftr08wycl=to | tractatusdeoffi00saylgoog=q | tractatusdeoffic00wycl=giqi		6	plate
+152	R2	latinworks18wycl=sic | bwb_T5-ARL-070=∅ | fordham=sic | iohanniswycliftr08wycl=gi | tractatusdeoffi00saylgoog=∅ | tractatusdeoffic00wycl=∅		6	accept
+153	DEL	latinworks18wycl=1 | bwb_T5-ARL-070=∅ | fordham=∅ | iohanniswycliftr08wycl=∅ | tractatusdeoffi00saylgoog=∅ | tractatusdeoffic00wycl=∅		6	accept
+181	HEAD	CAPITULUM VI.			plate
+183	R6	latinworks18wycl=to | bwb_T5-ARL-070=∅ | fordham=∅ | iohanniswycliftr08wycl=to | tractatusdeoffi00saylgoog=∅ | tractatusdeoffic00wycl=to		6	plate
+193	R3b	latinworks18wycl=lurediccionis | bwb_T5-ARL-070=iurediccionis | fordham=iurediccionis | iohanniswycliftr08wycl=lurediccionis | tractatusdeoffi00saylgoog=mrediccionis | tractatusdeoffic00wycl=lurediccioms		6	accept
+253	R2	latinworks18wycl=a | bwb_T5-ARL-070=∅ | fordham=a | iohanniswycliftr08wycl=a | tractatusdeoffi00saylgoog=∅ | tractatusdeoffic00wycl=a		6	accept

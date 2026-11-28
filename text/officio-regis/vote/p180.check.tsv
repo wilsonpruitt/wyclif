@@ -1,0 +1,26 @@
+pos	rule	forms	support	voters	resolution
+10	R2	latinworks18wycl=3 | bwb_T5-ARL-070=3 | fordham=3 | iohanniswyclift02wyclgoog=3 | iohanniswycliftr08wycl=q | tractatusdeoffic00wycl=3		6	accept
+38	R2	latinworks18wycl=non | bwb_T5-ARL-070=non | fordham=non | iohanniswyclift02wyclgoog=nons | iohanniswycliftr08wycl=non | tractatusdeoffic00wycl=nons		6	accept
+42	R3	latinworks18wycl=nen | bwb_T5-ARL-070=fieri | fordham=fieri | iohanniswyclift02wyclgoog=fieri | iohanniswycliftr08wycl=nen | tractatusdeoffic00wycl=neri		6	plate
+55	R2	latinworks18wycl=uidetur | bwb_T5-ARL-070=uidetur | fordham=uidetur | iohanniswyclift02wyclgoog=uidciur | iohanniswycliftr08wycl=uidetur | tractatusdeoffic00wycl=uidetur		6	accept
+57	DEL	latinworks18wycl=2 | bwb_T5-ARL-070=∅ | fordham=∅ | iohanniswyclift02wyclgoog=∅ | iohanniswycliftr08wycl=∅ | tractatusdeoffic00wycl=∅		6	accept
+98	R2	latinworks18wycl=t | bwb_T5-ARL-070=et | fordham=et | iohanniswyclift02wyclgoog=et | iohanniswycliftr08wycl=t | tractatusdeoffic00wycl=et		6	accept
+106	R2	latinworks18wycl=multahislaity | bwb_T5-ARL-070=multacionibus | fordham=multacionibus | iohanniswyclift02wyclgoog=multacionibus | iohanniswycliftr08wycl=muuaciouibus | tractatusdeoffic00wycl=multacionibus		6	accept
+111	NW	latinworks18wycl=legiorum | bwb_T5-ARL-070=legiorum | fordham=legiorum | iohanniswyclift02wyclgoog=legiorum | iohanniswycliftr08wycl=legiorum | tractatusdeoffic00wycl=legiorum		6	plate
+123	R2	latinworks18wycl=super | bwb_T5-ARL-070=super | fordham=super | iohanniswyclift02wyclgoog=5uier | iohanniswycliftr08wycl=super | tractatusdeoffic00wycl=super		6	accept
+129	R2	latinworks18wycl=ne | bwb_T5-ARL-070=ne | fordham=ne | iohanniswyclift02wyclgoog=tie | iohanniswycliftr08wycl=ne | tractatusdeoffic00wycl=ne		6	accept
+158	R2	latinworks18wycl=sufficiant | bwb_T5-ARL-070=sufficiant | fordham=sufficiant | iohanniswyclift02wyclgoog=sufikiani | iohanniswycliftr08wycl=sufficiant | tractatusdeoffic00wycl=sufficiant		6	accept
+170	R2	latinworks18wycl=pumant | bwb_T5-ARL-070=puniant | fordham=puniant | iohanniswyclift02wyclgoog=puniant | iohanniswycliftr08wycl=kiwsp | tractatusdeoffic00wycl=piit		6	accept
+171	R2	latinworks18wycl=peecata | bwb_T5-ARL-070=peccata | fordham=peccata | iohanniswyclift02wyclgoog=peccata | iohanniswycliftr08wycl=p | tractatusdeoffic00wycl=pcccata		6	accept
+172	R2	latinworks18wycl=per | bwb_T5-ARL-070=per | fordham=per | iohanniswyclift02wyclgoog=per | iohanniswycliftr08wycl=p | tractatusdeoffic00wycl=pcr		6	accept
+177	R2	latinworks18wycl=fmentum | bwb_T5-ARL-070=andfomentum | fordham=fomentum | iohanniswyclift02wyclgoog=fomentum | iohanniswycliftr08wycl=fonntum | tractatusdeoffic00wycl=fo6tum		6	accept
+223	R3a	latinworks18wycl=peccati | bwb_T5-ARL-070=peccati | fordham=peccati | iohanniswyclift02wyclgoog=peccari | iohanniswycliftr08wycl=peccati | tractatusdeoffic00wycl=peccati		6	accept
+238	R3a	latinworks18wycl=clamate | bwb_T5-ARL-070=∅ | fordham=climate | iohanniswyclift02wyclgoog=clamaie | iohanniswycliftr08wycl=clamate | tractatusdeoffic00wycl=clamate		6	accept
+245	R2	latinworks18wycl=expenfietq | bwb_T5-ARL-070=sek | fordham=expendere | iohanniswyclift02wyclgoog=expendere | iohanniswycliftr08wycl=expenigrg | tractatusdeoffic00wycl=expenqiq		6	accept
+246	R3a	latinworks18wycl=bona | bwb_T5-ARL-070=bona | fordham=bona | iohanniswyclift02wyclgoog=bona | iohanniswycliftr08wycl=bona | tractatusdeoffic00wycl=boua		6	accept
+249	R3b	latinworks18wycl=non | bwb_T5-ARL-070=non | fordham=non | iohanniswyclift02wyclgoog=non | iohanniswycliftr08wycl=nou | tractatusdeoffic00wycl=nou		6	accept
+254	R2	latinworks18wycl=enerar | bwb_T5-ARL-070=fenerari | fordham=fenerari | iohanniswyclift02wyclgoog=fenerari | iohanniswycliftr08wycl=itcrum		5	accept
+255	R2	latinworks18wycl=et | bwb_T5-ARL-070=et | fordham=et | iohanniswyclift02wyclgoog=et | iohanniswycliftr08wycl=∅		5	accept
+256	R2	latinworks18wycl=temm | bwb_T5-ARL-070=iterum | fordham=iterum | iohanniswyclift02wyclgoog=iterum | iohanniswycliftr08wycl=∅		5	accept
+258	R2	latinworks18wycl=talia | bwb_T5-ARL-070=talia | fordham=talia | iohanniswyclift02wyclgoog=ulia | iohanniswycliftr08wycl=talia | tractatusdeoffic00wycl=talia		6	accept
+265	R3a	latinworks18wycl=30 | bwb_T5-ARL-070=3 | fordham=3 | iohanniswyclift02wyclgoog=3 | iohanniswycliftr08wycl=3 | tractatusdeoffic00wycl=3		6	accept

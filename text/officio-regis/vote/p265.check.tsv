@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+24	R5a	latinworks18wycl=cristo | bwb_T5-ARL-070=cristo | fordham=cristo | iohanniswyclift02wyclgoog=cristo | iohanniswycliftr08wycl=cristo | tractatusdeoffi00saylgoog=cristo | tractatusdeoffic00wycl=cristo		7	accept
+46	R2	latinworks18wycl=tardaretur | bwb_T5-ARL-070=tardaretur | fordham=tardaretur | iohanniswyclift02wyclgoog=tardaretur | iohanniswycliftr08wycl=tardaretur | tractatusdeoffi00saylgoog=tardarelur | tractatusdeoffic00wycl=tardarelur		7	accept
+48	R3a	latinworks18wycl=3 | bwb_T5-ARL-070=3 | fordham=3 | iohanniswyclift02wyclgoog=3 | iohanniswycliftr08wycl=3 | tractatusdeoffi00saylgoog=30 | tractatusdeoffic00wycl=∅		7	accept
+65	R2	latinworks18wycl=suffragacionem | bwb_T5-ARL-070=suffragacionem | fordham=suffragacionem | iohanniswyclift02wyclgoog=suffragacionem | iohanniswycliftr08wycl=suffragacionem | tractatusdeoffi00saylgoog=suff | tractatusdeoffic00wycl=suffragacionem		7	accept
+104	INS	a	5	7	accept
+124	DEL	latinworks18wycl=1 | bwb_T5-ARL-070=∅ | fordham=∅ | iohanniswyclift02wyclgoog=∅ | iohanniswycliftr08wycl=∅ | tractatusdeoffi00saylgoog=∅ | tractatusdeoffic00wycl=∅		7	accept
+226	R2	latinworks18wycl=in | bwb_T5-ARL-070=∅ | fordham=in | iohanniswyclift02wyclgoog=in | iohanniswycliftr08wycl=in | tractatusdeoffi00saylgoog=in | tractatusdeoffic00wycl=in		7	accept
+227	R2	latinworks18wycl=de | bwb_T5-ARL-070=de | fordham=de | iohanniswyclift02wyclgoog=de | iohanniswycliftr08wycl=de | tractatusdeoffi00saylgoog=∅ | tractatusdeoffic00wycl=de		7	accept
+230	R5a	latinworks18wycl=ca | bwb_T5-ARL-070=ca | fordham=cao | iohanniswyclift02wyclgoog=ca | iohanniswycliftr08wycl=ca | tractatusdeoffi00saylgoog=ca | tractatusdeoffic00wycl=ca		7	accept
+231	R3a	latinworks18wycl=290 | bwb_T5-ARL-070=299 | fordham=29 | iohanniswyclift02wyclgoog=29 | iohanniswycliftr08wycl=29 | tractatusdeoffi00saylgoog=29 | tractatusdeoffic00wycl=29		7	accept
+241	DEL	latinworks18wycl=5 | bwb_T5-ARL-070=∅ | fordham=5 | iohanniswyclift02wyclgoog=∅ | iohanniswycliftr08wycl=∅ | tractatusdeoffi00saylgoog=∅ | tractatusdeoffic00wycl=∅		7	plate

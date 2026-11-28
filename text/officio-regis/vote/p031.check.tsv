@@ -1,0 +1,23 @@
+pos	rule	forms	support	voters	resolution
+27	R2	latinworks18wycl=tf | bwb_T5-ARL-070=szc | fordham=∅ | iohanniswyclift02wyclgoog=sic | iohanniswycliftr08wycl=sic | tractatusdeoffi00saylgoog=sic | tractatusdeoffic00wycl=sic		7	accept
+33	R2	latinworks18wycl=puriores | bwb_T5-ARL-070=puriores | fordham=puriores | iohanniswyclift02wyclgoog=hpuriores | iohanniswycliftr08wycl=ipuriores | tractatusdeoffi00saylgoog=ipurieres | tractatusdeoffic00wycl=hpuriores		7	accept
+39	R2	latinworks18wycl=personam | bwb_T5-ARL-070=personam | fordham=personam | iohanniswyclift02wyclgoog=pcrsonam | iohanniswycliftr08wycl=persofiatn | tractatusdeoffi00saylgoog=personam | tractatusdeoffic00wycl=personam		7	accept
+40	R2	latinworks18wycl=et | bwb_T5-ARL-070=et | fordham=et | iohanniswyclift02wyclgoog=et | iohanniswycliftr08wycl=et | tractatusdeoffi00saylgoog=el | tractatusdeoffic00wycl=et		7	accept
+52	R3a	latinworks18wycl=est | bwb_T5-ARL-070=est | fordham=est | iohanniswyclift02wyclgoog=est | iohanniswycliftr08wycl=est | tractatusdeoffi00saylgoog=esi | tractatusdeoffic00wycl=est		7	accept
+100	R5a	latinworks18wycl=cristus | bwb_T5-ARL-070=cristus | fordham=cristus | iohanniswyclift02wyclgoog=cristus | iohanniswycliftr08wycl=cristus | tractatusdeoffi00saylgoog=cristus | tractatusdeoffic00wycl=cristus		7	accept
+117	R2	latinworks18wycl=iextrinseco | bwb_T5-ARL-070=extrinseco | fordham=extrinseco | iohanniswyclift02wyclgoog=extrinseco | iohanniswycliftr08wycl=isextrinseco | tractatusdeoffi00saylgoog=iseitrinseco | tractatusdeoffic00wycl=iextrinseco		7	accept
+154	R2	latinworks18wycl=et | bwb_T5-ARL-070=et | fordham=et | iohanniswyclift02wyclgoog=t | iohanniswycliftr08wycl=et | tractatusdeoffi00saylgoog=et | tractatusdeoffic00wycl=et		7	accept
+161	INS?	ao	2	7	plate
+192	R3a	latinworks18wycl=sole | bwb_T5-ARL-070=sole | fordham=sole | iohanniswyclift02wyclgoog=sole | iohanniswycliftr08wycl=sole | tractatusdeoffi00saylgoog=bole | tractatusdeoffic00wycl=sole		7	accept
+217	R3a	latinworks18wycl=qui | bwb_T5-ARL-070=qui | fordham=qui | iohanniswyclift02wyclgoog=qui | iohanniswycliftr08wycl=nui | tractatusdeoffi00saylgoog=quiwfnisi | tractatusdeoffic00wycl=qui		7	accept
+225	R2	latinworks18wycl=quam | bwb_T5-ARL-070=quam | fordham=quam | iohanniswyclift02wyclgoog=quam | iohanniswycliftr08wycl=quam | tractatusdeoffi00saylgoog=quaro | tractatusdeoffic00wycl=quam		7	accept
+237	R2	latinworks18wycl=et | bwb_T5-ARL-070=et | fordham=et | iohanniswyclift02wyclgoog=et | iohanniswycliftr08wycl=et | tractatusdeoffi00saylgoog=el | tractatusdeoffic00wycl=et		7	accept
+271	R2	latinworks18wycl=ex | bwb_T5-ARL-070=ex | fordham=ex | iohanniswyclift02wyclgoog=x | iohanniswycliftr08wycl=ex | tractatusdeoffi00saylgoog=ex | tractatusdeoffic00wycl=ex		7	accept
+273	R3a	latinworks18wycl=discretus | bwb_T5-ARL-070=dis | fordham=discretus | iohanniswyclift02wyclgoog=discretus | iohanniswycliftr08wycl=discretus | tractatusdeoffi00saylgoog=discretus | tractatusdeoffic00wycl=discretus		7	accept
+277	R3a	latinworks18wycl=quoa | bwb_T5-ARL-070=quod | iohanniswycliftr08wycl=quod | tractatusdeoffic00wycl=quod		4	accept
+282	EDGE	latinworks18wycl=1		1	accept
+283	INS?	signa corporalia non sunt ueri honores licet in casu sint signa honoris per accidens patet sicut materia honoris est in omni persona eque honorabili uniformis sed ista signa uariantur nedum in diuersis climatibus sed in eadem terra pro diuersis temporibus ymmo et eidem persone honorabili secundum eandem racionem honoris fiunt simul ualde disparia a diuersis quod non foret consonum	2	7	plate
+283	EDGE	latinworks18wycl=si		1	accept
+284	EDGE	latinworks18wycl=a		1	accept
+285	EDGE	latinworks18wycl=ueniente		1	accept
+286	EDGE	latinworks18wycl=a		1	accept

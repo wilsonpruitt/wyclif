@@ -60,6 +60,15 @@ META = {  # per volume: what the scaffold cannot derive
                       # Poole's margin is a running English abstract (~24,700 words): NOT reproduced (as De incarn.;
                       # Wilson's 'Go' 2026-11-24 took the recommendation, reversible)
                       sidenotes=False),
+    'officio-regis': dict(work_la='Tractatus de officio regis', work_en='On the Office of the King',
+                          short='De off. reg.', editor='Alfred W. Pollard and Charles Sayle', year=1887,
+                          label='De officio regis', pilot='pilots/wyc-ecclesia-01a.md',
+                          # p. 1 carries only the work's title: chapter I begins under it, unheaded
+                          # chapter III begins at p. 46.5 (small-capital HABITO) with NO printed heading
+                          unheaded=[(46, 'Habito')],
+                          # the margin is a running English abstract (~8,000 OCR lines): NOT reproduced (as De incarn.,
+                          # De civ. dom.; default taken 2026-11-28, reversible)
+                          sidenotes=False),
 }
 TO_SUP = str.maketrans('0123456789', '⁰¹²³⁴⁵⁶⁷⁸⁹')
 MS_MARK = re.compile(r'^[A-D][¹1l]?\s*\.?\s*\d{1,3}\s*[a-d]\s*\.?$|^\d{2,3}\s*[a-d]?\s*\.$')
@@ -125,7 +134,7 @@ def main(slug, force=False):
                                                                     r'SEPTIMUM|OCTAVUM|NONUM|DECIMUM)\.?', toks[i + 1]['t']))))
         # (B+ heading tokens all carry ln 0, so no line test: a heading word that is ONLY a numeral is the chapter's)
         roman = meta.get('roman_heads') and t['head'] and re.fullmatch(r'[IVXL]+\.?', t['t'])
-        if (t['head'] and t['t'].upper().startswith(('CAPITUL', 'CAP.'))) or numbered or roman:
+        if (t['head'] and t['t'].upper().lstrip('[').startswith(('CAPITUL', 'CAP.'))) or numbered or roman:   # '[CAPITULUM II.]' (De off. reg.)
             j = i + 1
             while j < len(toks) and (toks[j]['head'] or (numbered and j == i + 1)):
                 j += 1
@@ -135,6 +144,11 @@ def main(slug, force=False):
             cur = []
             i = j
             continue
+        # a chapter the print begins with no heading (De off. reg. III: small capitals only), from META 'unheaded'
+        if (not t['head'] and cur and t.get('para')
+                and any(t['page'] == pg and t['t'].startswith(w) for pg, w in meta.get('unheaded', []))):
+            chapters.append((head, cur))
+            head, cur = None, []
         if not t['head']:
             cur.append(t)
         i += 1

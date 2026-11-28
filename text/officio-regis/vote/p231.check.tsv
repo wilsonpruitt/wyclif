@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+0	HEAD	II CAPITULUM DECIMUM.			plate
+5	R2	latinworks18wycl=arguitur | bwb_T5-ARL-070=arguitur | fordham=arguitur | iohanniswyclift02wyclgoog=anmitur | iohanniswycliftr08wycl=arguitur | tractatusdeoffic00wycl=amuitur		6	accept
+9	R3a	latinworks18wycl=30 | bwb_T5-ARL-070=39 | fordham=39 | iohanniswyclift02wyclgoog=∅ | iohanniswycliftr08wycl=39 | tractatusdeoffic00wycl=39		6	accept
+10	R4	latinworks18wycl=ca | bwb_T5-ARL-070=cao | fordham=cao | iohanniswyclift02wyclgoog=ca | iohanniswycliftr08wycl=ca | tractatusdeoffic00wycl=ca		6	plate
+11	R2	latinworks18wycl=libri | bwb_T5-ARL-070=liput | fordham=libri | iohanniswyclift02wyclgoog=libri | iohanniswycliftr08wycl=libri | tractatusdeoffic00wycl=libri		6	accept
+27	R2	latinworks18wycl=inobedienciam | bwb_T5-ARL-070=mowediiciany | fordham=inobedienciam | iohanniswyclift02wyclgoog=inobedienciam | iohanniswycliftr08wycl=inobedienciam | tractatusdeoffi00saylgoog=iiiobedienciamii | tractatusdeoffic00wycl=inobedienciam		7	accept
+34	R2	latinworks18wycl=excomunicacio | bwb_T5-ARL-070=excomunicacio | fordham=excomunicacio | iohanniswyclift02wyclgoog=excomunicacio | iohanniswycliftr08wycl=excomunicacio | tractatusdeoffi00saylgoog=escomunicacio | tractatusdeoffic00wycl=excomfg		7	accept
+47	R3a	latinworks18wycl=iura | bwb_T5-ARL-070=iura | fordham=iura | iohanniswyclift02wyclgoog=iura | iohanniswycliftr08wycl=lura | tractatusdeoffi00saylgoog=iura | tractatusdeoffic00wycl=iura		7	accept
+82	R3a	latinworks18wycl=est | bwb_T5-ARL-070=est | fordham=est | iohanniswyclift02wyclgoog=est | iohanniswycliftr08wycl=est | tractatusdeoffi00saylgoog=es | tractatusdeoffic00wycl=est		7	accept
+84	R3a	latinworks18wycl=sit | bwb_T5-ARL-070=sit | fordham=sit | iohanniswyclift02wyclgoog=sit | iohanniswycliftr08wycl=sit | tractatusdeoffi00saylgoog=sii | tractatusdeoffic00wycl=sit		7	accept
+89	R3a	latinworks18wycl=fructum | bwb_T5-ARL-070=fructum | fordham=fructum | iohanniswyclift02wyclgoog=fructum | iohanniswycliftr08wycl=fructum | tractatusdeoffi00saylgoog=fructuro | tractatusdeoffic00wycl=fructum		7	accept
+99	DEL	latinworks18wycl=3 | bwb_T5-ARL-070=∅ | fordham=∅ | iohanniswyclift02wyclgoog=∅ | iohanniswycliftr08wycl=∅ | tractatusdeoffi00saylgoog=∅ | tractatusdeoffic00wycl=∅		7	accept
+120	R2	latinworks18wycl=igitur | bwb_T5-ARL-070=igitur | fordham=igitur | iohanniswyclift02wyclgoog=igitur | iohanniswycliftr08wycl=igitur | tractatusdeoffi00saylgoog=iptur | tractatusdeoffic00wycl=igitur		7	accept
+135	R2	latinworks18wycl=excomunicacio | bwb_T5-ARL-070=excomunicacio | fordham=excomunicacio | iohanniswyclift02wyclgoog=∅ | iohanniswycliftr08wycl=excomunicacio | tractatusdeoffi00saylgoog=excomunicacio | tractatusdeoffic00wycl=excomunicacio		7	accept
+155	R2	latinworks18wycl=gehennam | bwb_T5-ARL-070=geben | fordham=gehennam | iohanniswyclift02wyclgoog=gehennam | iohanniswycliftr08wycl=gehennam | tractatusdeoffic00wycl=gehennam		6	accept
+167	R2	latinworks18wycl=denunciant | bwb_T5-ARL-070=denunciant | fordham=denunciant | iohanniswyclift02wyclgoog=denunciant | iohanniswycliftr08wycl=dehunciant | tractatusdeoffi00saylgoog=demmciant | tractatusdeoffic00wycl=denunciant		7	accept
+169	R5a	latinworks18wycl=aput | bwb_T5-ARL-070=aput | fordham=aput | iohanniswyclift02wyclgoog=aput | iohanniswycliftr08wycl=aput | tractatusdeoffi00saylgoog=aput | tractatusdeoffic00wycl=aput		7	accept
+211	R2	latinworks18wycl=talem | bwb_T5-ARL-070=talem | fordham=talem | iohanniswyclift02wyclgoog=talem | iohanniswycliftr08wycl=talem | tractatusdeoffi00saylgoog=laleni | tractatusdeoffic00wycl=talem		7	accept

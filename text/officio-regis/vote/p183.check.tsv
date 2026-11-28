@@ -1,0 +1,23 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks18wycl=licet		1	accept
+1	EDGE	latinworks18wycl=1		1	accept
+2	EDGE	latinworks18wycl=seculari		1	accept
+3	EDGE	latinworks18wycl=uel		1	accept
+4	THIN	latinworks18wycl=tansere		1	plate
+32	R3	latinworks18wycl=ecclesiarum | bwb_T5-ARL-070=ecclesiarum | fordham=ecclesiarum | iohanniswyclift02wyclgoog=eccles | iohanniswycliftr08wycl=eccle5 | tractatusdeoffi00saylgoog=ecclesiarum | tractatusdeoffic00wycl=ecclesiarum		7	plate
+33	INS?	siarum	2	7	plate
+58	DEL	latinworks18wycl=3 | bwb_T5-ARL-070=∅ | fordham=∅ | iohanniswyclift02wyclgoog=∅ | iohanniswycliftr08wycl=∅ | tractatusdeoffi00saylgoog=∅ | tractatusdeoffic00wycl=∅		7	accept
+106	R2	latinworks18wycl=continue | bwb_T5-ARL-070=continue | fordham=continue | iohanniswyclift02wyclgoog=∅ | iohanniswycliftr08wycl=continue | tractatusdeoffi00saylgoog=continue | tractatusdeoffic00wycl=continue		7	accept
+121	R2	latinworks18wycl=leges | bwb_T5-ARL-070=leges | fordham=leges | iohanniswyclift02wyclgoog=ilgesihiiihiare | iohanniswycliftr08wycl=leges | tractatusdeoffi00saylgoog=leges | tractatusdeoffic00wycl=leges		7	accept
+164	R3a	latinworks18wycl=racio | bwb_T5-ARL-070=ne | fordham=racio | iohanniswyclift02wyclgoog=racio | iohanniswycliftr08wycl=rac | tractatusdeoffi00saylgoog=racio | tractatusdeoffic00wycl=racio		7	accept
+183	R3a	latinworks18wycl=eciam | bwb_T5-ARL-070=eciam | fordham=eciam | iohanniswyclift02wyclgoog=eciam | iohanniswycliftr08wycl=eciam | tractatusdeoffi00saylgoog=ciam | tractatusdeoffic00wycl=eciam		7	accept
+233	R5a	latinworks18wycl=q | bwb_T5-ARL-070=q | fordham=q | iohanniswyclift02wyclgoog=q | iohanniswycliftr08wycl=q | tractatusdeoffi00saylgoog=q | tractatusdeoffic00wycl=q		7	accept
+234	R4	latinworks18wycl=uiiia | bwb_T5-ARL-070=uiii | fordham=uiiia | iohanniswycliftr08wycl=uiiii | tractatusdeoffi00saylgoog=uiii | tractatusdeoffic00wycl=uiiia		6	plate
+235	R3a	latinworks18wycl=coiuenior | bwb_T5-ARL-070=cozuezzor | fordham=conuenior | iohanniswycliftr08wycl=conuenior | tractatusdeoffi00saylgoog=conuentor | tractatusdeoffic00wycl=conuenior		6	accept
+253	R5a	latinworks18wycl=cesari | bwb_T5-ARL-070=cesari | fordham=cesari | iohanniswyclift02wyclgoog=cesari | iohanniswycliftr08wycl=cesari | tractatusdeoffi00saylgoog=cesari | tractatusdeoffic00wycl=cesari		7	accept
+267	DEL	latinworks18wycl=5 | bwb_T5-ARL-070=5 | fordham=∅ | iohanniswyclift02wyclgoog=tsto | iohanniswycliftr08wycl=∅ | tractatusdeoffi00saylgoog=∅ | tractatusdeoffic00wycl=∅		7	plate
+268	R2	latinworks18wycl=isto | bwb_T5-ARL-070=isto | fordham=isto | iohanniswyclift02wyclgoog=∅ | iohanniswycliftr08wycl=isto | tractatusdeoffi00saylgoog=isto | tractatusdeoffic00wycl=isto		7	accept
+284	THIN	latinworks18wycl=leitimos		1	plate
+285	EDGE	latinworks18wycl=limitare		1	accept
+286	THIN	latinworks18wycl=ttrinnm		1	plate
+287	THIN	latinworks18wycl=nttpnhprpnt		1	plate

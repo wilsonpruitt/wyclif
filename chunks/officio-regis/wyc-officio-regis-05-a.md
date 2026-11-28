@@ -1,0 +1,32 @@
+---
+chunk_id: wyc-officio-regis-05-a
+work_la: Tractatus de officio regis
+work_en: On the Office of the King
+volume_slug: officio-regis
+editor: Alfred W. Pollard and Charles Sayle
+year: 1887
+pages: "90.28–93.20"
+divisions: "cap. 5 (heading 'CAPITULUM Vᵐ.' at 90.0); part 1 of 7, split at the editor's ¶ (CONVENTIONS §1)"
+latin_source: B+ (blind transcription, checked against Fordham and the vote)
+witnesses: [bwb_T5-ARL-070, fordham, iohanniswyclift02wyclgoog, iohanniswycliftr08wycl, latinworks18wycl, tractatusdeoffi00saylgoog, tractatusdeoffic00wycl]
+check: "764 words; 763 confirmed by Fordham or the vote; 0 runs stood by rule (both witnesses garbled); 1 read on the plate (see Transcription notes)"
+italics: none
+plates: "archive.org latinworks18wycl, leaves n125–n128 (printed p. = leaf − 35)"
+status: draft
+---
+
+# *De officio regis*, chapter 5, part 1: [TITLE]
+
+## ¶1 · 90.28–93.20
+
+> [p. 90] Contra dictam sentenciam de rege instatur scolastice. Videtur enim primo quod rex facit quidquid fecerit legius homo suus, ex quo sequitur quod rex sit artifex cuiuscumque genus, mimus nebulo atque prolificus, cum quotlibet similibus [p. 91] inconvenientibus reducendum. Sed primo tollo istam instanciam. Nam rex mundi facit omne positivum quod facit aliqua creatura. Et tamen non sequitur ex hoc quod sit sellarius vel artifex talis mechanicus dicens creatum habitum. Nec sequitur quod Deus comedit omnem cibum, cognoscit omnem mulierem, et sic de similibus, licet faciat quotlibet tale opus. Correspondenter¹ dicitur de rege terreno quod non sequitur si faciat omnes istas operaciones² vel opera quod³ propterea sit tam multiplex artifex, ut non sequitur si timor vel aliud substanciale aut accidentale faciat me currere quod tunc currit. Ideo attendendum est ad denominaciones quas actus tales formaliter et inmediate faciunt, et ad denominaciones quas⁴ mediate causant, et secundum habitudinem extrinsecam, ut dixi in materia de necessario concursu Dei cum qualibet creatura. Sed ulterius pro materia videndum est secundum exemplar scripture quomodo tales actus subditorum sunt superioribus ascribendi. Et patet quod quidquid famulus regis auctoritate vel regimine suo fecerit illud est capitaneo⁵ ascribendum. Sic enim dicitur Genes. 14. quod quinque reges percusserunt totam regionem et quod Abraham percussit eos, et tamen multi subditi⁶ eorum hec fecerunt. Sic eciam 1 Regis 20⁷ precepit dominus Sauli quod percuteret Amalech, et tamen plures quam ducenta milia hec fecerunt. Et sic dicitur quod Allexander, rex macedo, percussit Darium regem persarum et interfecit reges gencium 1 Machabeorum i°. Et sic de multis operibus que tam scriptura quam philosophia, quam eciam locucio wlgata atribuit capitaneo⁵ racione sue familie, et aliter paterentur politici et defensores veritatis scripture nimis magnas angustias. Potest autem racionalitas huius loyce sic suaderi. Totum regnum cum rege est una persona, ut hic supponitur, cuius caput vel cor est rex influens criminis conservacionem sensum et motum. Sed omnem operacionem membri [p. 92] secundarii tantam a membro principaliori facit ipsum membrum principalius. Ergo omnem operacionem quam facit legius regis influencia et auctoritate regis facit et rex ipse. Sic enim vere dicimus, quod cor facit vitam in membris ceteris, caput facit progressum, et sic de aliis. Multo magis ergo concedendum videtur, quod capitaneus populi facit quicquid fecerit suus populus tamquam suus. Si autem fecerit aliquid et non sub racione vel auctoritate quam habet, nec debet habere, de ipso capitaneo, tunc faccio non est ipsi capitaneo tribuenda, ut peccare non atribuitur Deo nec Cristo. Inde prodicio, quia caput ipsum nec auctoravit nec debuit ut sic fiat. Notandum tamen quod¹ sicut prescitus et predestinatus propter divisionem non faciunt unum² corpus moraliter sed naturaliter, sic comunicant in substancia actus et non in merito sive demerito. Si autem temporalis vel spiritualis prepositus habet subditos facientes quicquam inordinate propter negligenciam sui regiminis, tunc faccio subiecti inputari debet preposito suo ad culpam, et ideo periculosus³ est status utriusque prepositi ex consensu. Nec video quin homines sancti cooperantes cum aliquo [ad] bonum moraliter faciunt illud bonum, sicut omnes presciti cooperantes cum peccatore ad malum faciunt illud malum. Sic enim multi homines et eorum singulus trahit navem, et licet sit⁴ in faccione spirituali que non impeditur distancia, tamen rex et alius prepositus vel curatus habet racionem spiritualem⁵ ex singularitate suscepti regiminis. Sic quod pro felicitate comunicata ex suo regimine vel deficiente ex defectu⁶ sui regiminis mercedem proporcionalem recipiet, et sic status prepositi utriusque est alcior sed periculosior quam status sui subditi; quia sicut ex perfeccione sui officii adauget sibi meritum, sic ex defeccione adauget sibi demeritum. Et propter hoc dicunt doctores quod rex ad similitudinem dei habet triplex esse in regno; scilicet esse [p. 93] individuale, esse presenciale, et esse virtuale vel potenciale. Esse individuale habet in situ per quem extenditur,¹ sicut et alie substancie quarum individuacio ex loco et tempore a nobis cognoscitur. Esse presenciale habet extensius per tantum² situm per quantum est presens, et³ hoc est presens presto sensum in sua specie, sicut per locum per quem est sensibilis. Sed esse virtuale habet supra⁴ secundum esse extensius per totum regnum suum ubi virtute eius civiliter dominabile regulatur. Et per hoc potest intelligi illud proverbiorum 20 Rex qui sedet in solio iudicii dissipat omne malum in intuitu suo. Spectant enim ad regem secundum rigorem iusticie uti sua potencia coactiva, et ideo timendus⁵ est dicente sapiente, ubi supra, Sicut rugitus leonis, ita et terror regis; qui provocant eum peccant in animam suam. Et sic intelligo dictum Augustini et aliorum sanctorum, dicencium quod ecclesia sancta per orbem terrarum diffunditur. Cum enim quotlibet membrum illius ecclesie sit⁶ rex spiritualis dominans toti mundo, non mirum si potestative per totum mundum diffunditur longe extensius quam civilis dominus prescitus, quantumcumque potens monarcha fuerit.
+
+[ENGLISH]
+
+## Notes
+
+## Transcription notes
+
+- **Plate readings** (CONVENTIONS §3.4; page · reading · note):
+  - 91: *1* (old-style 1 before Regis; bt right) [AGREE]
+- **Omitted per §3.5 / kept in the English** (margin matter): reference Sam. xv. Wefind in (91.22); reference Prov. xx. 8. by his influence. (93.9); reference Prov. xx. 2. (93.12).

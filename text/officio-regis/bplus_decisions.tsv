@@ -1,0 +1,110 @@
+page	pos	rule	forms	reading	note
+1	0	BT-ONLY	bt=De Officio Regis. | fordham= | vote=	De Officio Regis.	coordinator: the title IS printed above the column (leaf n0036 viewed); the crop box held only the first body line
+1	206	SUB	bt=vindictam | fordham=uindicam | vote=aduindictam	vindictam	print = bt (ad vindictam)
+2	26	SUB	bt=1° | fordham=io | vote=i	1°	print = bt
+3	263	AGREE	bt=2° | fordham=20 | vote=20	2°	print = bt
+4	25	SUB	bt=1°, | fordham=io | vote=i	1°,	print = bt
+5	48	AGREE	bt=iii° | fordham=iiio | vote=iiio	iii°	print = bt
+11	54	AGREE	bt=2ⁱ | fordham=2 | vote=2	2ⁱ	print = bt
+11	56	SUB	bt=1° | fordham=io | vote=i	1°	print = bt
+11	124	SUB	bt=hinc | fordham=hint | vote=aine	hinc	print = bt
+15	49	SUB	bt=Hii | fordham=cultoreshii | vote=i	Hii	print = bt (italic)
+24	157	AGREE	bt=Iudas | fordham=ludas | vote=ludas	Iudas	print = bt
+26	140	SUB	bt=1° | fordham= | vote=loiohni	1°	print = bt
+26	231	SUB	bt=filius | fordham= | vote=nhus	filius	print = bt
+26	240	SUB	bt=1°. | fordham= | vote=i	1°.	print = bt
+27	81	AGREE	bt=vii° | fordham=uiio | vote=uiio	vii°	print = bt
+29	62	AGREE	bt=vi°, | fordham=uio | vote=uio	vi°,	print = bt
+32	229	AGREE	bt=iii°, | fordham=iiio | vote=iiio	iii°,	print = bt
+34	113	AGREE	bt=Imperialis | fordham=imperalis | vote=imperalis	Imperialis	print = bt
+34	119	SUB	bt=in | fordham= | vote=ini	in	print = bt
+40	192	AGREE	bt=xiiii° | fordham=xiiiio | vote=xiiiio	xiiii°	print = bt
+44	32	SUB	bt=Y. | fordham= | vote=ady	Y.	print = bt
+44	123	SUB	bt=I° | fordham=io | vote=1	I°	print = bt
+46	198	AGREE	bt=iii°. | fordham=iiio | vote=iiio	iii°.	print = bt
+52	37	BT-ONLY	bt=5 | fordham= | vote=	∅	margin line number
+52	84	BT-ONLY	bt=10 | fordham= | vote=	∅	margin line number
+52	123	BT-ONLY	bt=15 | fordham= | vote=	∅	margin line number
+52	167	BT-ONLY	bt=20 | fordham= | vote=	∅	margin line number
+52	243	BT-ONLY	bt=30 | fordham= | vote=	∅	margin line number
+54	138	AGREE	bt=iii° | fordham=iiio | vote=iiio	iii°	print = bt
+58	42	BT-ONLY	bt=5 | fordham= | vote=	∅	margin line number
+58	88	BT-ONLY	bt=10 | fordham= | vote=	∅	margin line number
+58	134	BT-ONLY	bt=15 | fordham= | vote=	∅	margin line number
+58	176	BT-ONLY	bt=20 | fordham= | vote=	∅	margin line number 20
+58	214	BT-ONLY	bt=25 | fordham= | vote=	∅	margin line number 25
+58	260	BT-ONLY	bt=30 | fordham= | vote=	∅	margin line number 30
+60	37	BT-ONLY	bt=5 | fordham= | vote=	∅	margin line number 5
+60	177	BT-ONLY	bt=20 | fordham= | vote=	∅	margin line number 20
+60	225	BT-ONLY	bt=25 | fordham= | vote=	∅	margin line number 25
+60	226	SUB	bt=I° | fordham=io | vote=1	I°	roman capital I with degree sign [pos re-keyed by coordinator after bt format fixes]
+62	100	AGREE	bt=primo | fordham=prima | vote=prima	primo	print has primo (Fordham/vote prima are wrong)
+65	242	BT-ONLY	bt=4ᵐ. | fordham= | vote=	4ᵐ.	print CAPITULUM 4ᵐ.; bt right
+66	161	BT-ONLY	bt=eterna, | fordham= | vote=	eterna,	print has eterna, (starts next line); bt right
+71	285	AGREE	bt=tyranni | fordham=tyrranni | vote=tyrranni	tyranni	print = bt
+72	141	AGREE	bt=tyranni | fordham=tyrranni | vote=tyrranni	tyranni	print = bt
+77	179	SUB	bt=Tunc | fordham=tune | vote=tuncenimnonoccuparentur	Tunc	print = bt
+81	38	AGREE	bt=michi, | fordham=mihi | vote=mihi	mihi,	print mihi; bt michi wrong
+81	46	AGREE	bt=michi, | fordham=mihi | vote=mihi	mihi,	print mihi; bt michi wrong
+81	49	AGREE	bt=michi. | fordham=mihi | vote=mihi	mihi.	print mihi; bt michi wrong
+81	54	AGREE	bt=michi, | fordham=mihi | vote=mihi	mihi,	print mihi; bt michi wrong
+81	70	SUB	bt=michi, | fordham= | vote=mihi	mihi,	print mihi; bt michi wrong
+81	73	AGREE	bt=michi, | fordham=mihi | vote=mihi	mihi,	print mihi; bt michi wrong
+82	61	AGREE	bt=çorrepcionis | fordham=correpcionis | vote=correpcionis	çorrepcionis	print has c-cedilla; bt right
+84	79	AGREE	bt=liii°, | fordham=liiio | vote=liiio	liii°,	print = bt
+91	184	AGREE	bt=1 | fordham=i | vote=i	1	old-style 1 before Regis; bt right
+93	235	AGREE	bt=iii° | fordham=iiio | vote=iiio	iii°	print = bt
+100	236	AGREE	bt=1ᵃ. | fordham=ia | vote=ia	1ᵃ.	print = bt
+100	238	AGREE	bt=1ᵃ. | fordham=ia | vote=ia	1ᵃ.	print = bt
+101	237	SUB	bt=mandanti eque | fordham=mandantieque | vote=cuilibetpreposito mandantieque	mandanti eque	print has a word space (narrow); bt right
+103	248	AGREE	bt=obligaciones | fordham=obligaciores | vote=obligaciores	obligaciores	print obligaciores (r); bt obligaciones wrong
+107	66	AGREE	bt=1 | fordham=i | vote=i	1	old-style 1 before Reg.; bt right
+110	275	SUB	bt=111 | fordham=i i i | vote=n 1 oz	111	three old-style 1s; bt right
+115	129	SUB	bt=ducuntur; | fordham=ducunter | vote=diicunturmolueitm e aucuntur	ducuntur;	print ducuntur (space before semicolon is spacing)
+116	24	AGREE	bt=1ᵃ | fordham=ia | vote=ia	1ᵃ	print = bt
+117	219	AGREE	bt=17. | fordham=7 | vote=7	17.	print = bt (old-style 1 then 7)
+120	228	SUB	bt=omnes | fordham=onznes | vote=kcs omncs ecclcsie	omnes	print = bt
+131	269	AGREE	bt=I° | fordham=1 | vote=1	I°	roman I with degree sign; bt right
+142	61	AGREE	bt=vi°. | fordham=uio | vote=uio	vi°.	print = bt
+144	46	SUB	bt=çontrarium) | fordham=contrarium | vote=didecret cendum cntrarium	çontrarium)	print has c-cedilla; bt right
+148	284	AGREE	bt=viv° | fordham=uiuo | vote=uiuo	vivo	print vivo (no degree sign); bt viv° wrong
+151	216	SUB	bt=1° | fordham=io | vote=i	1°	i/1 before degree sign, take bt form
+156	48	AGREE	bt=obligaciones | fordham=obligaciores | vote=obligaciores	obligaciores	print obligaciores (r); bt obligaciones wrong
+157	197	AGREE	bt=iii°. | fordham=iiio | vote=iiio	iii°.	print = bt
+161	21	AGREE	bt=modd | fordham=modo | vote=modo	modo	print modo (speck over o); bt modd wrong
+162	31	SUB	bt=alii | fordham=alit | vote=aliifacinori	alii	print = bt
+165	169	AGREE	bt=[?tabellionem] | fordham=tabeliionem | vote=tabeliionem	tabeliionem	print tabeliionem (no double l); bt wrong
+167	242	SUB	bt=I° | fordham=io | vote=1	I°	roman I; bt right
+168	232	AGREE	bt=maleddiccionem | fordham=malediccionem | vote=malediccionem	malediccionem	single d; bt maleddiccionem wrong
+172	92	SUB	bt=iᵃ | fordham=la | vote=i	iᵃ	old-style i/1 with raised a, take bt form [pos re-keyed by coordinator after bt format fixes]
+172	155	SUB	bt=iᵃ | fordham=is | vote=i	iᵃ	print = bt [pos re-keyed by coordinator after bt format fixes]
+172	160	AGREE	bt=3°, | fordham=30 | vote=30	3°,	print = bt [pos re-keyed by coordinator after bt format fixes]
+174	20	AGREE	bt=excommunicacionem | fordham=excomunicacionem | vote=excomunicacionem	excomunicacionem	single m; bt excommunicacionem wrong (c has a faint tail, read as plain c)
+174	170	SUB	bt=iᵃ | fordham=is | vote=i	iᵃ	print = bt
+174	172	AGREE	bt=v°. | fordham=uo | vote=uo	v°.	print = bt
+183	92	AGREE	bt=dividunt | fordham=diuident | vote=diuident	divident	print divident; bt dividunt wrong
+192	35	SUB	bt=maledicionem | fordham=case malediccionem | vote=malediccionem	malediccionem	print malediccionem (cc); bt maledicionem wrong
+194	200	SUB	bt=regem | fordham=regent | vote=reseui	regem	print = bt
+194	262	AGREE	bt=in | fordham=iu | vote=iu	iu	print iu; bt in wrong
+195	145	AGREE	bt=dividant. | fordham=diuident | vote=diuident	divident.	print divident.; bt dividant. wrong
+196	85	AGREE	bt=seiens | fordham=sciens | vote=sciens	seiens	print appears seiens (c looks like e); possible damaged/misprint type, kept as printed; uncertain
+200	123	AGREE	bt=anunciando | fordham=anuncciando | vote=anuncciando	anuncciando	print anuncciando (cc); bt anunciando wrong
+201	15	SUB	bt=1ᵃ | fordham=ia | vote=i	1ᵃ	print = bt
+206	252	SUB	bt=ymmolari | fordham=ynmmolari | vote=ymmolanleu xxui	ymmolari	print = bt
+207	131	SUB	bt=1° | fordham=io | vote=i	1°	print = bt
+211	63	AGREE	bt=10 | fordham=io | vote=io	10	old-style 1 then 0 (Luce 10); bt right
+215	145	SUB	bt=ut | fordham= | vote=heretics	ut	italic ut at line end; bt right
+217	90	SUB	bt=IXᵐ. | fordham= | vote=ix	IXᵐ.	print = bt
+219	7	SUB	bt=ecclesiam, | fordham=ecclesiarn | vote=ecclesiamiurati	ecclesiam,	word broken eccle-/siam; whole word ecclesiam, ; bt right (Fordham ecclesiarn wrong)
+236	133	SUB	bt=1°, | fordham=io | vote=i	1°,	print = bt
+240	204	AGREE	bt=iii° | fordham=iiio | vote=iiio	iii°	print = bt
+241	77	SUB	bt=1°, | fordham=io | vote=i	1°,	print = bt
+244	98	AGREE	bt=philosophum | fordham=philosophos | vote=philosophos	philosophos	print philosophos; bt philosophum wrong
+251	213	AGREE	bt=digitos | fordham=digittos | vote=digittos	digittos	print digittos; bt digitos wrong
+254	254	AGREE	bt=sententiam | fordham=sentenciam | vote=sentenciam	sentenciam	print sentenciam; bt sententiam wrong
+256	150	SUB	bt=iv° | fordham=iuo | vote=ai 3 qai u 4 pm0n	iv°	print = bt
+257	183	SUB	bt=1° | fordham=io | vote=i	1°	print = bt
+260	57	SUB	bt=directe | fordham=dirrecte | vote=dirrectecontrarium	dirrecte	print dirrecte (rr); bt directe wrong
+271	35	SUB	bt=1°: | fordham=io  | vote=i	1°:	print = bt
+277	303	SUB	bt=extinxit | fordham=extinit | vote=ex olus pro oculus a petiit corr edd pro peccit a b	extinxit	broken ex-/tinxit; whole word extinxit; bt right
+279	90	AGREE	bt=agitatam, | fordham=agittatam | vote=agittatam	agittatam,	print agittatam (tt); bt agitatam wrong

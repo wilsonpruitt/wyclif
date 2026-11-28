@@ -1,0 +1,21 @@
+pos	rule	forms	support	voters	resolution
+4	R2	latinworks18wycl=patenter | fordham=patenter | iohanniswyclift02wyclgoog=patemcr | iohanniswycliftr08wycl=patenter | tractatusdeoffi00saylgoog=patenter | tractatusdeoffic00wycl=patenter		6	accept
+6	DEL	latinworks18wycl=1 | fordham=∅ | iohanniswyclift02wyclgoog=∅ | iohanniswycliftr08wycl=∅ | tractatusdeoffi00saylgoog=∅ | tractatusdeoffic00wycl=∅		6	accept
+8	R3a	latinworks18wycl=cum | fordham=cum | iohanniswyclift02wyclgoog=cura | iohanniswycliftr08wycl=cum | tractatusdeoffi00saylgoog=cum | tractatusdeoffic00wycl=cum		6	accept
+16	R2	latinworks18wycl=sud | fordham=sub | iohanniswyclift02wyclgoog=sub | iohanniswycliftr08wycl=gub | tractatusdeoffi00saylgoog=sub | tractatusdeoffic00wycl=sub		6	accept
+24	R3a	latinworks18wycl=eis | fordham=eis | iohanniswyclift02wyclgoog=eis | iohanniswycliftr08wycl=cis | tractatusdeoffi00saylgoog=eis | tractatusdeoffic00wycl=eis		6	accept
+35	R3a	latinworks18wycl=deus | fordham=deus | iohanniswyclift02wyclgoog=dens | iohanniswycliftr08wycl=deus | tractatusdeoffi00saylgoog=deus | tractatusdeoffic00wycl=deus		6	accept
+43	DEL	latinworks18wycl=3 | fordham=∅ | iohanniswyclift02wyclgoog=∅ | iohanniswycliftr08wycl=∅ | tractatusdeoffi00saylgoog=∅ | tractatusdeoffic00wycl=∅		6	accept
+58	R3a	latinworks18wycl=eos | fordham=eos | iohanniswyclift02wyclgoog=eos | iohanniswycliftr08wycl=eos | tractatusdeoffi00saylgoog=cos | tractatusdeoffic00wycl=eos		6	accept
+79	R2	latinworks18wycl=pernecessaria | fordham=pernecessaria | iohanniswyclift02wyclgoog=pernecessaria | iohanniswycliftr08wycl=pernecessaria | tractatusdeoffi00saylgoog=pernecesg | tractatusdeoffic00wycl=pernecessaria		6	accept
+94	R2	latinworks18wycl=ad | fordham=ad | iohanniswyclift02wyclgoog=ad | iohanniswycliftr08wycl=d | tractatusdeoffi00saylgoog=ad | tractatusdeoffic00wycl=ad		6	accept
+119	R2	latinworks18wycl=mdicium | fordham=iudicium | iohanniswyclift02wyclgoog=iudicium | iohanniswycliftr08wycl=iudicium | tractatusdeoffi00saylgoog=mdicmmfc | tractatusdeoffic00wycl=iudicium		6	accept
+134	R2	latinworks18wycl=lex | fordham=lex | iohanniswyclift02wyclgoog=ics | iohanniswycliftr08wycl=lex | tractatusdeoffi00saylgoog=lex | tractatusdeoffic00wycl=lex		6	accept
+145	R3a	latinworks18wycl=erant | fordham=erant | iohanniswyclift02wyclgoog=erani | iohanniswycliftr08wycl=erant | tractatusdeoffi00saylgoog=erant | tractatusdeoffic00wycl=erant		6	accept
+164	R3a	latinworks18wycl=nec | fordham=nec | iohanniswyclift02wyclgoog=nec | iohanniswycliftr08wycl=nec | tractatusdeoffi00saylgoog=neco | tractatusdeoffic00wycl=nec		6	accept
+176	R3a	latinworks18wycl=in | fordham=in | iohanniswyclift02wyclgoog=in | iohanniswycliftr08wycl=iu | tractatusdeoffi00saylgoog=in | tractatusdeoffic00wycl=in		6	accept
+193	R3a	latinworks18wycl=rex | fordham=rex | iohanniswyclift02wyclgoog=res | iohanniswycliftr08wycl=rcx | tractatusdeoffi00saylgoog=rcx | tractatusdeoffic00wycl=rex		6	accept
+218	NW	latinworks18wycl=legista | fordham=legista | iohanniswyclift02wyclgoog=legista | iohanniswycliftr08wycl=legista | tractatusdeoffi00saylgoog=legista | tractatusdeoffic00wycl=legista		6	plate
+233	R2	latinworks18wycl=igitur | fordham=igitur | iohanniswyclift02wyclgoog=irriiur | iohanniswycliftr08wycl=igitur | tractatusdeoffi00saylgoog=igitur | tractatusdeoffic00wycl=igitur		6	accept
+254	R3a	latinworks18wycl=sint | fordham=sint | iohanniswyclift02wyclgoog=sint | iohanniswycliftr08wycl=siut | tractatusdeoffi00saylgoog=sint | tractatusdeoffic00wycl=sint		6	accept
+264	R3a	latinworks18wycl=nostri | fordham=nostri | iohanniswyclift02wyclgoog=nostri | iohanniswycliftr08wycl=nostri | tractatusdeoffi00saylgoog=uostri | tractatusdeoffic00wycl=nostri		6	accept
