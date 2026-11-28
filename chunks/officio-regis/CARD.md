@@ -1,7 +1,7 @@
 # TRANSLATOR CARD — one *De officio regis* chunk
 
 This card replaces reading CONVENTIONS, the pilot and Thakkar in full: it is their working core.
-Adapted from the *De civili dominio* I card (2026-11-28; **DRAFT** until the first-chunk review of `01-a`). Read it, then `GLOSSARY.md`,
+Adapted from the *De civili dominio* I card (2026-11-28; **reviewed 2026-11-28** on `01-a`). Read it, then `GLOSSARY.md`,
 then your scaffold (or your brief, which carries all three). Consult CONVENTIONS.md only when the card sends
 you there. Work in `~/wyclif`. Wyclif is approached with **daggers drawn**: the most recent English
 versions were "worse than useless" because of four error classes (below). Your English must survive
@@ -40,7 +40,8 @@ long unbroken paragraphs: never split one.
   stand in the margin as `Fol. 105 a.`
 - **B = Vienna 3933**, beginning of the 15th century, owned by Paulus de Slawikowicz (Prague bachelor 1395);
   "probably the earlier … and also the better". Double columns, cited `15 b.` (folio + column a–d) in the
-  margin; red paragraph letters (A, B, C …) in its margin, which the print also shows (`G.`, `E.`, `K.`); a
+  margin; red paragraph letters (A, B, C …) in its margin, which the print also shows (`G.`, `E.`, `K.`); **red marginal
+  rubrics** that the apparatus gives (`in marg. litt. rubr.: Quasi et tanquam …, B`): give each in an **R** note; a
   table of chapters before, an index after; **occasional glosses at its page foot, in the text's hand**, which
   the editors print in small type under the apparatus (pp. 13, 100, 207; p. 135 notes a blank in the MS).
 - `*` in the print marks where a folio or column changes. None of these marks is in the Latin.
@@ -64,6 +65,13 @@ off by one; p. 74's 25 stands at the 30th line): the Latin's line numbers follow
 marg. … alia manu scripta est: Qui autem attendunt …*; p. 207 *Nota: Non intelligo plane quomodo domus vel
 ager …*) are not in the column and not in the Latin. Give each in an **R** note (translated, briefly: what
 it says and that it is a reader's gloss in B), read from the plate foot.
+
+**Transcription notes, margin matter** (reviewed on 01-a): the scaffold's "Omitted per §3.5 / kept in the English
+(margin matter)" bullet is raw OCR of the margin (`^ocSsar.10^6`): never copy it. Replace it with ONE clean line: the
+editors' scripture references in modern form and the folio sigla, e.g. "**Margin matter not reproduced:** the editors'
+scripture references (Matt. 17:24–27; 1 Pet. 2:13–14) and their English abstract; the folio sigla (A fol. 105a; B 2b)."
+**A variant that reads like garbage is usually the manuscript's own misreading** (01-a: A *scilicet distinctione*
+for *sanctus discipline*): read the plate foot before calling the OCR garbled.
 
 **Side-notes: not reproduced.** The margin is a running English abstract by the editors (~8,000 OCR lines),
 as Harris's (*De incarn.*) and Poole's (*De civ. dom.*): not translated or shown; the headnote says so once.
@@ -187,6 +195,7 @@ set `status: translated`; lint; report.
    Wave 28: *quidditas* quiddity · *esse primum / secundum* first / second being · *codices* copies · *pseudosentencia* false teaching · *putative* putatively · full list in GLOSSARY.
    Wave 29: *correpcio* CONTEXTUAL reproof (*lex correpcionis* the law of reproof) / *correpcio fraterna* fraternal correction · *extraneus* strange · *respublica* commonwealth · *collacio* comparison · *postilacio* postilling · *moralia / iudicialia / cerimonialia* moral / judicial / ceremonial [precepts] · *massa sancta* the holy mass (lump) · full list in GLOSSARY.
    Wave 30: see GLOSSARY (registrum and ch. 44 end).
+   Wave 1 (01-a, *Off. reg.*): *vicarius dei* vicar of God · *racio* aspect (CONTEXTUAL) · *honorificare* honour, Latin kept where the argument turns on it · *sinkategoremata* syncategoremata · *reputativus* reputed · full list in GLOSSARY.
    Expected and without rows yet (render sensibly, untagged, propose): *possidere / possessio*, *proprietas*
    (ownership), *usus / usufructus*, *communicacio bonorum*, *tyrannus*, *servitus*, *excommunicacio*,
    *dotacio*. The argument turns on **who holds what *iuste simpliciter* and who *civiliter* or

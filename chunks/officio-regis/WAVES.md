@@ -1,0 +1,28 @@
+# Translation waves — *De officio regis* (stage 7; ≤4 chunks / ≤~4.3K Latin words per Opus agent)
+
+- [ ] W1: 01-a (first-chunk review)
+- [ ] W2: 01-b 01-c 01-d 01-e  (3601 words)
+- [ ] W3: 01-f  (1325 words)
+- [ ] W4: 02-a 02-b  (4127 words)
+- [ ] W5: 02-c 02-d 02-e 03-a  (3398 words)
+- [ ] W6: 03-b 03-c  (4480 words)
+- [ ] W7: 04-a  (3351 words)
+- [ ] W8: 04-b  (3661 words)
+- [ ] W9: 05-a 05-b 05-c  (4063 words)
+- [ ] W10: 05-d 05-e 05-f 05-g  (3697 words)
+- [ ] W11: 06-a 06-b 06-c 06-d  (3971 words)
+- [ ] W12: 06-e 06-f  (2234 words)
+- [ ] W13: 06-g  (3340 words)
+- [ ] W14: 07-a 07-b 07-c  (3923 words)
+- [ ] W15: 07-d  (2889 words)
+- [ ] W16: 07-e 07-f 07-g  (3762 words)
+- [ ] W17: 07-h 07-i 08-a 08-b  (3325 words)
+- [ ] W18: 08-c 08-d 08-e  (4278 words)
+- [ ] W19: 09-a 09-b 09-c  (3834 words)
+- [ ] W20: 10-a 10-b 10-c 10-d 10-e  (4146 words)
+- [ ] W21: 11  (4350 words)
+- [ ] W22: 12-a 12-b 12-c  (2901 words)
+- [ ] W23: 12-d 12-e  (2886 words)
+
+Per wave (WORKFLOW stage 8): ledger check (Opus, § C2) + connectives (Sonnet, § B2) + glossary conform + lint, then commit.
+Long single-¶ chunks (02-a, 03-c, 04-a, 04-b, 06-g, 07-d, 11, 12-d) kept whole (Wilson 2026-11-28).
