@@ -73,6 +73,11 @@ scripture references (Matt. 17:24–27; 1 Pet. 2:13–14) and their English abst
 **A variant that reads like garbage is usually the manuscript's own misreading** (01-a: A *scilicet distinctione*
 for *sanctus discipline*): read the plate foot before calling the OCR garbled.
 
+⚠ **Canon-law citations name the chapter by its incipit** (W7: *glossa … 'De officio delegati,' quia quesitum est*
+= X 1.29.1 *Quia quesitum est*, first misread as Wyclif's clause "since the question was raised"). After a title or
+*capitulo*, two or three words that look like a clause are usually the canon's opening words: italicise them as a
+title and say so in the note.
+
 **Side-notes: not reproduced.** The margin is a running English abstract by the editors (~8,000 OCR lines),
 as Harris's (*De incarn.*) and Poole's (*De civ. dom.*): not translated or shown; the headnote says so once.
 The margin's scripture references are the editors'.
