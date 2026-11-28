@@ -33,7 +33,7 @@ As to the first word, it is clear that the king as well as the abbot is both bod
 
 [^4]: **C/G/T.** *Luciferinum porisma*: a "Luciferian porism" (its row), a corollary of pride, since it makes the superior God. *De[be]o*: the editors' supply. *Peccabilis*: able to sin (its row). 106.2 *hoc*: B *hoc de deo* (order); 106.3 *mihi mandare*: B *mandare mihi*.
 
-[^5]: **S/C/T.** *Ut dicit decretum*: the canon is not named; the principle is not identified here (LEDGER O05d-1, to-verify). *Trahi in consequenciam*: "be drawn into a precedent" (its row): a subject's fulfilling of neutral commands does not set a rule. 106.10 *inniti debet*: B *debet inniti*.
+[^5]: **S/C/T.** *Ut dicit decretum*: the canon is not named; it is Gratian, *De cons.* D. 5 c. 24, given to Jerome, *Non mediocriter errat qui magno bono prefert mediocre bonum*, against putting fasts or long psalmody before charity and sound sense; Wyclif gives the sense in his own words (LEDGER O05d-1, verified; ours). *Trahi in consequenciam*: "be drawn into a precedent" (its row): a subject's fulfilling of neutral commands does not set a rule. 106.10 *inniti debet*: B *debet inniti*.
 
 [^6]: **C/G/T.** *Alius opus*: so printed, for *aliud*. 106.15 *suus*: B *sumus*. *Obaudiencia … que regulariter sonat mandatum*: the row's "ob-audience", obedience as a bare hearing, here a hearing that only echoes the command "as a rule" (*regulariter*, its row). *Et tunc indubie foret deus*: only God's every command is meritorious to fulfil; a superior whose indiscreet command can sin is not.
 
@@ -47,7 +47,7 @@ As to the first word, it is clear that the king as well as the abbot is both bod
 
 [^11]: **C/T/G.** 108.1–2 *aliis sanctis*: so printed; "other holy [men]" (the saints' teaching) is our construal, flagged: the series is with the saints, with its liege clergy, and to its own use. *Iniciative*: "as a first step". *Clerum suum elemosinarium gallicum*: the king's almsman (its row) clergy, beneficed from the king's alms, who are French. *Prestito iuramento*: "sworn an oath" (the *prestare (iuramentum)* row).
 
-[^12]: **R/S.** *Arnaldus de gravario*: Arnold Garnier, papal collector in England under Gregory XI, whose oath of fealty in ten articles before the king's council is recorded (LEDGER O05d-2, to-verify). *Utrobique*: "in either case", the foreigner and the suspected native.
+[^12]: **R/S.** *Arnaldus de gravario*: Arnold Garnier, papal collector in England under Gregory XI, named by the editors' margin as Arnoldus de Garnario, the collector of Gregory XI; the solemn oath in ten articles is Wyclif's report, its record not traced here (LEDGER O05d-2, editor). *Utrobique*: "in either case", the foreigner and the suspected native.
 
 [^13]: **C/T/G.** 108.12 *alias*: om. B; 108.12 *diceret*: B *dicit*; the subject is unexpressed, "one". *Bona pauperum collata Cristo*: church goods, the goods of the poor given to Christ. *Archiepiscopus*: the Latin does not name him; the oath is the fealty a prelate swears to the king, which binds his clergy *virtualiter* (its row). 108.26 *regni*: B *regis*. *Indigenas cultores*: native cultivators (*cultores*, its row) of the kingdom, against *alienigenas proditores*.
 

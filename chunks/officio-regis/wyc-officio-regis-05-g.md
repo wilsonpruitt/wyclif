@@ -25,7 +25,7 @@ But further, as to the law of Pope Urban that was alleged, one must note what wa
 
 ## Notes
 
-[^1]: **S/T/C.** *Legem Urbani pape allegatam*: the canon alleged in 05-e (108.33), Gratian, C. 19 q. 2 c. 2 *Duae sunt*, of Urban (see 05-e n. 1); 115.11 *pape*: A has in the margin *xixa. q. iia.* (plate n0150). Its words (*qui spiritu dei ducuntur …*, adapting Rom. 8:14) are quoted from the same canon (LEDGER O05g-1, to-verify). 115.16 *ipsa*: B *ipsa est*. *Que cum superaddit legem comunem*: "since it is superadded to the common law", the private law standing to the common as a form added over the elements' form (05-e n. 2).
+[^1]: **S/T/C.** *Legem Urbani pape allegatam*: the canon alleged in 05-e (108.33), Gratian, C. 19 q. 2 c. 2 *Duae sunt*, of Urban (see 05-e n. 1); 115.11 *pape*: A has in the margin *xixa. q. iia.* (plate n0150). Its words (*qui spiritu dei ducuntur …*, adapting Rom. 8:14) are quoted from the same canon (Friedberg I, 840), where Wyclif's *est liber* is the canon's *eat liber* (LEDGER O05g-1, verified). 115.16 *ipsa*: B *ipsa est*. *Que cum superaddit legem comunem*: "since it is superadded to the common law", the private law standing to the common as a form added over the elements' form (05-e n. 2).
 
 [^2]: **S/C.** The canon continues with 1 Tim. 1:9 and 2 Cor. 3:17 in Douay's words. *Instinctum spiritus sancti*: the instinct, the private law itself. 115.21 *contradicente suo proposito*: so the plate (n0150), "his purpose contradicting"; the canon's *episcopo contradicente* and the next sentence point to *preposito*, "his superior", flagged; the print is translated.
 
@@ -43,11 +43,11 @@ But further, as to the law of Pope Urban that was alleged, one must note what wa
 
 [^9]: **C/G/T.** *Ex aliquo quinque modorum consensuum*: the five kinds of consent (*consensus quintuplex*, its row; 04-b). *Seminare instar pluvie*: to sow his seed far and wide, like rain. The syllogism *cum igitur … sed … ergo*: "now". 117.13 *securius*: B *securus*.
 
-[^10]: **S/T.** Gratian, C. 17 q. 1, Gregory; the editors' margin has *Decret. C. XVII. Q. i.* (canon form ours; chapter to-verify) (LEDGER O05g-2, editor). 117.17 *illis*: A *aliis*. 117.24 *proficerent*: B *perficerent*. 117.29 *conspectu*: A *consensu*. *Similibus paribus undique observatis*: other things being equal on every side.
+[^10]: **S/T.** Gratian, C. 17 q. 1 c. 4 (Friedberg I, 813–814), Gregory, *Hom. in Ezech.* I.3; the editors' margin has *Decret. C. XVII. Q. i.* (canon form ours) (LEDGER O05g-2, verified). 117.17 *illis*: A *aliis*. 117.24 *proficerent*: B *perficerent*. 117.29 *conspectu*: A *consensu*. *Similibus paribus undique observatis*: other things being equal on every side.
 
 [^11]: **C/T.** *Temptatus / temptator*: the one solicited to enter religion and the one who solicits him, a recruiter; "tempter" keeps Wyclif's verb. 117.32 *hoc*: A *huc*. *Ad hoc*: for merit.
 
-[^12]: **S/G/T.** *Demonio meridiano*: the noonday devil of Ps. 90:6 (Douay). *Peiorat proselitum*: cf. Matt. 23:15. *Ex sibi dubio*: "for all he knows" (its row). *Libertas contradiccionis adauget meritum*: given to Augustine from the *Quaestiones Veteris et Novi Testamenti* (LEDGER O05g-3, to-verify). *Lignum et fructum*: the vow offers the tree with its fruit, the image of Anselm's (LEDGER O05g-4, to-verify): the seduced offers neither freely. 118.19 *sic*: the editors' correction for *sit*, A.
+[^12]: **S/G/T.** *Demonio meridiano*: the noonday devil of Ps. 90:6 (Douay). *Peiorat proselitum*: cf. Matt. 23:15. *Ex sibi dubio*: "for all he knows" (its row). *Libertas contradiccionis adauget meritum*: given to Augustine from the *Quaestiones Veteris et Novi Testamenti*, where the words are not found (LEDGER O05g-3, untraced). *Lignum et fructum*: the vow offers the tree with its fruit, the image of Anselm's *De similitudinibus* c. 84, the monk who gives his lord the tree with its fruit, not the fruit only (PL 159, 656A) (LEDGER O05g-4, verified; ours): the seduced offers neither freely. 118.19 *sic*: the editors' correction for *sit*, A.
 
 [^13]: **C/T.** *Quos tantum comendat*: so printed; construed with *religiosi*, whom their father (the founder) so commends; *quem*, "which [rite] he so commends", would read more easily, flagged. 118.21 *ordinem* after *comendando*: om. A.
 
