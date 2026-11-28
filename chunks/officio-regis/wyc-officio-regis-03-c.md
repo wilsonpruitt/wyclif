@@ -29,9 +29,9 @@ The third thing to which the king, [insofar as]{g:in-quantum} he is such, must [
 
 [^2]: **C/G.** The rule of the kingdom has three parts, taken in order below: few just laws (55.23 ff.), their execution (*Sed secundum*, 56.25), and the king's threefold work toward his lieges (*Sed pro tercio*, 58.16). *Ius*, two senses (its row): here "right", what each liege is entitled to, as in *in suo iure* (58.27).
 
-[^3]: **S.** Aristotle, *Politics* III, on whether rule by the best law is preferable to rule by the best man: law is without passion (LEDGER O03c-1, to-verify). *Videtur dicere*: Wyclif gives it as Aristotle's apparent sense, not a quotation.
+[^3]: **S.** Aristotle, *Politics* III, on whether rule by the best law is preferable to rule by the best man: law is without passion (III.15, 1286a17–20, Moerbeke *legi quidem igitur hoc non inest*, the passional, which every human soul has; III.16, 1287a28–32, *sine appetitu intellectus lex est*) (LEDGER O03c-1, verified). *Videtur dicere*: Wyclif gives it as Aristotle's apparent sense, not a quotation.
 
-[^4]: **S/C.** Augustine, *Ep.* 185 (*De correctione Donatistarum*) 5.19, in Wyclif's numbering letter 32; the editors' margin has *Aug. Ep.* (LEDGER O03c-2, editor, wording to-verify). Augustine's *leges iusta praecipientes* ("laws that command just things") stands in the print as *leges iustas precipientes*, construed "just laws that command [what is right]". The parenthesis *(rex)* is the editors'. The five kings (in Augustine Hezekiah, Josiah, the king of Nineveh, Darius and Nebuchadnezzar, from memory) were treated in *De civ. dom.* I ch. 26, the third book of the *Summa* (LEDGER O03c-3, to-verify).
+[^4]: **S/C.** Augustine, *Ep.* 185 (*De correctione Donatistarum*) 5.19, in Wyclif's numbering letter 32; the editors' margin has *Aug. Ep.* (PL 33, 801) (LEDGER O03c-2, verified). Augustine's *leges iusta praecipientes* ("laws that command just things") stands in the print as *leges iustas precipientes*, construed "just laws that command [what is right]". The parenthesis *(rex)* is the editors'. The five kings (in Augustine Hezekiah, Josiah, the king of Nineveh, Darius and Nebuchadnezzar) were treated in *De civ. dom.* I ch. 26, the third book of the *Summa* (Poole, p. 190, where the passage is quoted with all five kings) (LEDGER O03c-3, verified).
 
 [^5]: **C.** *Quia sunt principales excedentes statum innocencie*: translated as printed, "principal [things] exceeding the state of innocence": laws belong to fallen man beyond the state of innocence, and of such things only what is necessary is to be kept. The sense would be plainer with *penales*, "penal"; the foot has nothing, and the print is kept.
 
@@ -43,7 +43,7 @@ The third thing to which the king, [insofar as]{g:in-quantum} he is such, must [
 
 [^9]: **S/T.** John 14:23 as in Douay. 56.31 *sermonem*: A *servitionem*. 56.34 *procedatur*: A *proceditur*. 56.35 *frustrat*: B *frustra* (pp. 56's foot read on the plate n0091). *Ex vi comunitatis totius regni*: the king commands by the force of the whole community of the kingdom, not by his own person only.
 
-[^10]: **S/T.** The *Secretum secretorum*, on keeping the king's reputation (LEDGER O03c-4, to-verify). *[iii]* and *[sua]* are the editors' supplies; the chapter number, as elsewhere in the chapter, is theirs.
+[^10]: **S/T.** The *Secretum secretorum*, part 1, ch. 9 in Philip of Tripoli's Latin (ed. Steele, 1920, p. 47), on the king's fame through wisdom; the *Secretum*'s law is God's (*divine legi … Dei legem … contemptor divine legis … condempnatus est in lege*), Wyclif's the king's own (LEDGER O03c-4, verified). *[iii]* and *[sua]* are the editors' supplies; neither is in Steele's text.
 
 [^11]: **C/T.** *Sic autem quicumque rex qui … ipsam legem in servitutem redigit*: the sentence changes construction after *qui*; the sense is plain. *Gracia cuius*: for whose sake. 57.13 *legis*: B *legis est*.
 
@@ -51,7 +51,7 @@ The third thing to which the king, [insofar as]{g:in-quantum} he is such, must [
 
 [^13]: **T/S.** 57.26 *impediendo*: B *expediendo*, corrected from an erasure; A *impendendo*. 57.30 *tamen*: A *tamquam*; *quando*: om. A. *Speluncam proditorum*: after Matt. 21:13, "a den of thieves", with traitors for thieves. *Dispensabilitatis racio*: the ground that makes a dispensation allowable.
 
-[^14]: **S/T.** *Ubi supra*: in the place cited above, the *Secretum* (LEDGER O03c-5, to-verify). 58.3 *in facti*: A and B *infecti*, corrected by the editors. 58.6 *in apparencia tantum*: B *tantum in apparentiam*. 58.8 *celari*: A *celare*.
+[^14]: **S/T.** *Ubi supra*: the same chapter of the *Secretum*, part 1, ch. 9, *De regis religione* (ed. Steele, p. 47), quoted closely; Steele has *in firma et vera facti evidencia*, which bears out the editors' *in facti* (LEDGER O03c-5, verified). 58.3 *in facti*: A and B *infecti*, corrected by the editors. 58.6 *in apparencia tantum*: B *tantum in apparentiam*. 58.8 *celari*: A *celare*.
 
 [^15]: **C/T.** *Sentencia*, CONTEXTUAL (teaching / sentence): here the teaching of the philosopher. *Ex racione principiorum fidei*: "from the reason of the principles of the faith"; *racio* is not the "aspect" of its row in this chunk (also *dispensabilitatis racio*, *talis racio*, "argument"). *Utrumque membrum*: both halves, the honour of the king who keeps his law and the contempt of the one who does not. 58.10 *huius philosophi*: B *philosophi huius*. 58.14 *virtutes*: A *virtutis*.
 
@@ -59,13 +59,13 @@ The third thing to which the king, [insofar as]{g:in-quantum} he is such, must [
 
 [^17]: **G/T.** *Ierarchie*: the three estates, called hierarchies: *oratores* "bedesmen" (its row), the *seculares domini* or defenders, and *plebei* or *laboratores*. *Presbyteri*: "presbyters" (the *presbiter* row) against *sacerdotes*, "priests". *Operari[i]* (58.30) is the editors' supply; B omits *forent*. *Seculariter operantes*: those working in secular things.
 
-[^18]: **S/C.** *Tamquam tetragonus sine vituperio*: Aristotle's good man, "foursquare without reproach", *Eth. Nic.* I.10 (1100b21–22) (LEDGER O03c-6, to-verify). The four quarters answer the four walls of the house; the two remaining directions, up and down, are the priests'.
+[^18]: **S/C.** *Tamquam tetragonus sine vituperio*: Aristotle's good man, "foursquare without reproach", *Eth. Nic.* I.10 (1100b21–22; the Latin as Thomas reads it, *Sent. Ethic.* I l. 16 n. 7, where the *tetragonus* is a cube with six square faces) (LEDGER O03c-6, verified). The four quarters answer the four walls of the house; the two remaining directions, up and down, are the priests', which makes the six faces of Thomas's cube.
 
 [^19]: **T.** 59.10 *inferum*: B *infernum*. 59.11 *et ideo.*: the full stop stands in the print (plate n0094) and is not translated. 59.12 *comparabitur*: A *comprobabitur*. 59.13 *domus*: A *deus*.
 
 [^20]: **G/T.** *Satrape*: here the king's great men, without the reproach of the *satrapa* row. The three conditions answer the three parts of the clergy's estate: the king's humility, the clergy's wages, the punishment of degenerates. 59.22 *domini*: B *dei*. 59.24 *regnum*: om. A.
 
-[^21]: **S/T.** Augustine, *De doctrina christiana* II.42.63: whatever a man learns outside scripture, if harmful, is condemned there, if useful, is found there (LEDGER O03c-7, to-verify). *Medium*: the middle of the king's three works (n. 16): the clergy's wages. 59.25 *in*: om. A. 59.33 *in regno*: in B's margin, another hand.
+[^21]: **S/T.** Augustine, *De doctrina christiana* II.42.63: whatever a man learns outside scripture, if harmful, is condemned there, if useful, is found there (LEDGER O03c-7, verified). *Medium*: the middle of the king's three works (n. 16): the clergy's wages. 59.25 *in*: om. A. 59.33 *in regno*: in B's margin, another hand.
 
 [^22]: **S/T.** Deut. 18:1–2 in Douay's words; Wyclif adds *populo*, "the people" (Vg *cum reliquo Israel*), and has *eius oblacione*, read as Douay's "his oblations". *Proximo capitulo*: Deut. 17:14–20, the law of the king. 60.6 *debeant*: A *debeat*. 60.10 *ipse*: om. A.
 
@@ -73,13 +73,13 @@ The third thing to which the king, [insofar as]{g:in-quantum} he is such, must [
 
 [^24]: **S/T.** Ezek. 44:28–29: Wyclif has *Non erit sacerdotibus hereditas* and *possessionem non dabit*, "he shall not give" (Vg *Non erit autem eis hereditas … possessionem non dabitis*), translated as his Latin; 44:29 as in Douay. A omits *et possessionem … possessio eorum* (60.19). Prov. 30:8 as in Douay, the prayer of Agur, given to Solomon as the book's author. 60.25 *mendicitatem*: B *mendacitatem*. 1 Tim. 6:8 as in Douay, without *autem*.
 
-[^25]: **S/T/C.** The *Secretum secretorum*, chapter 8 in the print (LEDGER O03c-8, to-verify): *legiferos*, *religiosos* and *sapientes*, which Wyclif applies to bishops; *religiosos* is "the religious" in the *Secretum*'s general sense, not the orders. *Iustituit* (61.2) is the print's spelling of *instituit*. 60.32 *exonerarunt*: so B and A's margin; A *exhonorarunt*, "dishonoured". 60.33 *8°*: A *con°*; *scribitur*: A *scribit*.
+[^25]: **S/T/C.** The *Secretum secretorum*, part 1, ch. 10 in Philip of Tripoli's Latin (ed. Steele, 1920, p. 48), where the print has ch. 8 (LEDGER O03c-8, verified): *legiferos*, *religiosos* and *sapientes*, which Wyclif applies to bishops (Steele: *Insuper condecet regem legiferos honorare, religiosos venerari, sapientes sublimare*; the clause *quod facerent … iustituit*, inside the editors' quotation marks, is Wyclif's); *religiosos* is "the religious" in the *Secretum*'s general sense, not the orders. *Iustituit* (61.2) is the print's spelling of *instituit*. 60.32 *exonerarunt*: so B and A's margin; A *exhonorarunt*, "dishonoured". 60.33 *8°*: A *con°*; *scribitur*: A *scribit*.
 
 [^26]: **C/T.** *Racio*: an argument. *Sed nulla si non ista*: the minor premiss, the conclusion left to the reader. *Affecto* (61.6): so the print and the plate (n0096), rendered "affection" (*affeccio*). *Instar sui*: after Christ's likeness.
 
 [^27]: **C/T.** *Vescum*: puny, feeble (B *vescum*; the editors mark it *sic*). *Ob defectum complecionis sue milicie*: for lack of the completion of his soldiery, his unfitness for the spiritual warfare; A reads *malicie*, "malice" (61.17), and omits *eum*. *Triumphans ecclesia*: the church triumphant (its row).
 
-[^28]: **S/T.** Gratian, *Decretum* D. 61, the chapter *Miramur* (LEDGER O03c-9, to-verify; the form is ours). *Constitutis* (61.19) is construed as *constituitis*, "you appoint"; A and B read *constituere*. The ellipsis is the editors'. 61.22 *putandus*: A *putandum*. 61.23 *divina*: A *divine*.
+[^28]: **S/T.** Gratian, *Decretum* D. 61, c. 5 *Miramur*, Leo I to the African bishops (PL 187, 318B–319B; Friedberg I, 227–228) (LEDGER O03c-9, verified; the form is ours). *Constitutis* (61.19) is Leo's word, but in Leo it agrees with *indignis*, unworthy men *longe extra sacerdotale meritum constitutis*; Wyclif's shortened sentence has no verb, and it is construed as *constituitis*, "you appoint"; A and B read *constituere*. The ellipsis is the editors'. 61.22 *putandus*: A *putandum*. 61.23 *divina*: A *divine*.
 
 [^29]: **T.** 61.27 *permittit*: B *promittit*; A omits *tot proditores … vel permittit*. *Proditores*: "traitors" (the *proditor* row); *prodicio*, "treason".
 
@@ -99,7 +99,7 @@ The third thing to which the king, [insofar as]{g:in-quantum} he is such, must [
 
 [^37]: **C/T.** *Repetimus*: "claim back", as a right under the old law. 63.23 *pocius*: A *plus*. 63.24 *Cristi et*: B *etiam*; *est*: B *est religiosum*.
 
-[^38]: **R/C/T.** Sergius the monk: the Christian monk of the medieval legend who instructed Muhammad (LEDGER O03c-10, to-verify). *Colaremus*: we would strain out. *Sunt onerati … nec preparacionibus*: translated as printed, our priests bear ceremonies like the Aaronites but not their sacrifices or families; the argument would run more easily with *non sunt onerati*, "are not burdened", but the print construes. 64.1 *onerati*: A *ordinati*. 64.5 *contentati*: A *contentari*.
+[^38]: **R/C/T.** Sergius the monk: the Christian monk of the medieval legend who instructed Muhammad, as in Peter the Venerable's account of the Saracen heresy (PL 189, 341A), where Sergius, a Nestorian, expounded both Testaments to him *partim, prout sibi visum est*, the picking and choosing Wyclif charges here (LEDGER O03c-10, verified). *Colaremus*: we would strain out. *Sunt onerati … nec preparacionibus*: translated as printed, our priests bear ceremonies like the Aaronites but not their sacrifices or families; the argument would run more easily with *non sunt onerati*, "are not burdened", but the print construes. 64.1 *onerati*: A *ordinati*. 64.5 *contentati*: A *contentari*.
 
 [^39]: **C/T.** *Defunctos a collatis suffragiis defraudandum*: to defraud the dead of the suffrages for which the alms were bestowed. 64.5 *ficcio tercia*: B *tertia fictio*. 64.8 *foret*: B *hac foret*. 64.9 *omnium*: A *rationem* (pp. 64's notes 5–7 read on the plate n0099).
 
@@ -117,7 +117,7 @@ The third thing to which the king, [insofar as]{g:in-quantum} he is such, must [
 
 [^46]: **C/G/T.** *Fructuarii*: usufructuaries, holders of the use and fruit while the lords keep the lordship. *Redditum* is the print's form of *redituum*; *domin[i]um* the editors' supply. *Inficiant* is from *inficere*, "infect" (not *inficiari*): the clerics, believing madly, would infect the lords; "them" may also be the friars.
 
-[^47]: **S/T/C.** Chrysostom (LEDGER O03c-11, to-verify). 65.25 *Rectificato*: A and B *Rectificacio*, corrected by the editors (foot read on the plate n0100). *Apostotas* (65.25) is the print's form of *apostatas*. *Eos*: the lieges, defended in the goods of nature and governed in temporal goods (58.25–27), by the knights and labourers.
+[^47]: **S/T/C.** Chrysostom, not traced; the editors do not identify it, and Wyclif uses the image again, the clergy as the stomach of the realm, *secundum Crisostomum*, in *Sermones* IV, sermo 1 (LEDGER O03c-11, untraced). 65.25 *Rectificato*: A and B *Rectificacio*, corrected by the editors (foot read on the plate n0100). *Apostotas* (65.25) is the print's form of *apostatas*. *Eos*: the lieges, defended in the goods of nature and governed in temporal goods (58.25–27), by the knights and labourers.
 
 ## Transcription notes
 
