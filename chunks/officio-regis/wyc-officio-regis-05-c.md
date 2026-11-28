@@ -27,7 +27,7 @@ Thirdly, [as a main head]{g:principaliter}, it is [argued]{g:arguitur} against w
 
 [^1]: **C/S.** The third objection: the whole kingdom would owe the king as much obedience as a monk owes his abbot, which seems to impugn Christ's religion. The thesis is chapter I's (1.3–5), from *De ecclesia* ch. 7: *quantum … tenetur monachus obedire abbati tantum vel plus tenetur homo legius Regi* (see 01-a n. 1). *Principaliter*: "as a main head" (its row). *Videtur totum regnum tantam obedienciam*: the sentence has no verb for *regnum*; "[owes]" and "[to give]" are our supplies.
 
-[^2]: **C/S.** *Dicta de obediencia et religione privata*: what was said on true obedience in chapter IV (04-b) and on the private religions in *De ecclesia* (LEDGER O05c-1, to-verify). *Tam experte dignitatis persone quam experte materie*: construed "by the tried (proven) dignity of the person and the tried matter", the two grounds on which a command is obeyed; *experte* may also be read "of known", our construal either way.
+[^2]: **C/S.** *Dicta de obediencia et religione privata*: what was said on true obedience in chapter IV (04-b) and on the private religions in *De civili dominio* III ch. 3, where obedience to a private superior merits only as it inclines to obeying Christ (LEDGER O05c-1, verified). *Tam experte dignitatis persone quam experte materie*: construed "by the tried (proven) dignity of the person and the tried matter", the two grounds on which a command is obeyed; *experte* may also be read "of known", our construal either way.
 
 [^3]: **T/G.** *Neutra*: neutral things (its row), neither commanded nor forbidden by God's law. 99.5 *gubernacionem*: A *gubernatorem*. *Privato abbati*: the abbot of a private religion.
 
@@ -47,9 +47,9 @@ Thirdly, [as a main head]{g:principaliter}, it is [argued]{g:arguitur} against w
 
 [^11]: **S/T.** 100.19 *quelibet*: A *quilibes*. 100.24 *ersone*: so the plate (n0135), the print's slip for *persone*, "person". Matt. 17:26 (Vulgate 17:26, the stater given *pro me et te*): the didrachma, which Wyclif reads as tribute to Caesar (see 01-a n. 4).
 
-[^12]: **S/T/C.** *Sed*: the minor of the reduction, "now". *1ᵃ. 9. 1ᵃ.*: so the plate (n0135), the *9* standing for *q.*: Gratian, C. 1 q. 1; the editors' margin has *Decret. C. I. Q. i. c. 45* (canon form ours) (LEDGER O05c-2, editor; to-verify). 101.1 *precellat*: A *precellaret*. *Honor[e]*: the editors' supply.
+[^12]: **S/T/C.** *Sed*: the minor of the reduction, "now". *1ᵃ. 9. 1ᵃ.*: so the plate (n0135), the *9* standing for *q.*: Gratian, C. 1 q. 1; the editors' margin has *Decret. C. I. Q. i. c. 45* (canon form ours) (PL 187, 502B, Symmachus, word for word; Gratian's *honore* confirms the editors' supply; LEDGER O05c-2, verified). 101.1 *precellat*: A *precellaret*. *Honor[e]*: the editors' supply.
 
-[^13]: **S/C.** *Ex dictis superius de honore*: chapters I–II, on the honour owed by rank (LEDGER O05c-3, to-verify). Eph. 6:5: servants are to obey their lords according to the flesh (the editors' italics on p. 105 quote it in the next chunk). *Isti pape vel reges*: "these popes or kings", a pointed demonstrative.
+[^13]: **S/C.** *Ex dictis superius de honore*: chapters I–II, chiefly ch. II (22.31 ff.), where true honour follows virtue, not rank or its signs (LEDGER O05c-3, verified). Eph. 6:5: servants are to obey their lords according to the flesh (the editors' italics on p. 105 quote it in the next chunk). *Isti pape vel reges*: "these popes or kings", a pointed demonstrative.
 
 [^14]: **C/G/T.** *Quarta sentencia*: "opinion", the fourth view (*sentencia*, CONTEXTUAL teaching / sentence: here an opinion taught). *Inficiat*: "denies" (the *inficiari* row): the fourth view undoes itself, since it would make seculars owe more obedience than clerics. 101.8 *ipsam*: A *ipsum*. *Sic*: "for so". *Utrobique*, CONTEXTUAL (on both sides / in both cases): here "in both cases", secular subject and secular lord.
 
@@ -67,13 +67,13 @@ Thirdly, [as a main head]{g:principaliter}, it is [argued]{g:arguitur} against w
 
 [^21]: **C.** The second argument: the question is not who is more obedient simply, but whether the liege owes more to his king or to his bishop or abbot in neutral things. The syllogism runs *sed … ergo*: "now". *Ergo conclusio*: "therefore the conclusion", the disputation's formula.
 
-[^22]: **S/T.** 102.35 *Bernhardum*: the foot (plate n0137) has *Bn. = Benedictum sive Bernardum*: the manuscripts' abbreviation may be Benedict (the Rule, ch. 68, on impossible commands) or Bernard (*De praecepto et dispensatione*); the print expands it Bernard (LEDGER O05c-4, to-verify). *Pauco servicio, debito, limitato*: a liege's service is small, owed and limited.
+[^22]: **S/T.** 102.35 *Bernhardum*: the foot (plate n0137) has *Bn. = Benedictum sive Bernardum*: the manuscripts' abbreviation may be Benedict (the Rule, ch. 68, on impossible commands) or Bernard (*De praecepto et dispensatione*); the print expands it Bernard (Bernard fits: *De praecepto et dispensatione* 9.19 and 10.23, PL 182, 873B and 874B, where what a superior commands *vice Dei* is taken as if God commanded it, and it is the imperfect heart that will *exigere de quibusque rationem*; RB 68 lets the monk explain why a command is impossible; LEDGER O05c-4, verified). *Pauco servicio, debito, limitato*: a liege's service is small, owed and limited.
 
 [^23]: **C/T/G.** 103.5 *obediencioribus*: so the plate (n0138); the dative plural does not construe with *attendi debet*, and the clause is translated as "as with the more obedient [obedience] must be measured", our supply, flagged. *Carismata*, CONTEXTUAL (charisms / chrism): here "charisms", gifts of grace. *Correpcio*: reproof (its row). 103.8 *recipiendum*: B *faciendum*.
 
-[^24]: **S/T/C.** Job 12:7, "ask now the beasts, and they shall teach thee". 103.12 *eam*: B *ea*. *Comunicent*, CONTEXTUAL (share / communicate): here "share". Gal. 2:11–14: Peter learning from Paul's rebuke. Gratian, D. 22, Gregory on the church of Constantinople (canon form ours) (LEDGER O05c-5, to-verify). 103.16 *apostolice*: A *apostoli*. *Stultus est enim …*: in the editors' roman, Wyclif's or Gratian's; quoted with the canon.
+[^24]: **S/T/C.** Job 12:7, "ask now the beasts, and they shall teach thee". 103.12 *eam*: B *ea*. *Comunicent*, CONTEXTUAL (share / communicate): here "share". Gal. 2:11–14: Peter learning from Paul's rebuke. Gratian, D. 22 c. 4, Gregory to John of Syracuse, on the church of Constantinople (canon form ours) (PL 187, 125A; LEDGER O05c-5, verified). 103.16 *apostolice*: A *apostoli*. *Stultus est enim …*: in the editors' roman, but Gregory's, the canon's closing sentence (Gratian: *qui in eo se primum existimat*).
 
-[^25]: **S/T.** Gratian, D. 38 c. 16; the editors' margin has *Decret. D. XXXVIII. c. xvi.* (canon form ours) (LEDGER O05c-6, editor). 103.21 *propter*: A *preter*.
+[^25]: **S/T.** Gratian, D. 38 c. 16; the editors' margin has *Decret. D. XXXVIII. c. xvi.* (canon form ours) (PL 187, 212B, ps.-Clement, ep. 3, word for word; Gratian has *propter*; LEDGER O05c-6, verified). 103.21 *propter*: A *preter*.
 
 [^26]: **C/G.** *Sentenciant*: "pronounce" (the *sentenciare* row). *In pellibus mortuorum*: in parchment books, the skins of dead beasts; *in humilibus vasis viventibus*: in humble living men who teach scripture. *Capitula*: the canons on the greatness of obedience. *Pompa*: boasting (its row).
 
@@ -85,7 +85,7 @@ Thirdly, [as a main head]{g:principaliter}, it is [argued]{g:arguitur} against w
 
 [^30]: **C/G.** *Apostotam*: the apostate, here a religious who withdraws his obedience from the king. *Corporale regni sui suffragium*: the bodily aid (*suffragium*, its row) of the kingdom, the king's protection.
 
-[^31]: **S/T/C.** 105.1 *plenam*: om. A. Gratian, D. 18, on bishops summoned by their metropolitan, excused only by grave illness or royal command (canon form ours; chapter to-verify) (LEDGER O05c-7, to-verify). *Summi pontificis*: in the canon the consecration of a bishop, the "highest pontiff" of a see, not the pope; rendered literally. *Ecce*: "see". *Potencia*, CONTEXTUAL (potency / power): here "power".
+[^31]: **S/T/C.** 105.1 *plenam*: om. A. Gratian, D. 18 c. 13 (Council of Agde, c. 35; PL 187, 102A–B), on bishops summoned by their metropolitan, excused only by grave illness or royal command (canon form ours; Gratian has *ordinationem* for Wyclif's *consecracionem*) (LEDGER O05c-7, verified). *Summi pontificis*: in the canon the consecration of a bishop, the "highest pontiff" of a see, not the pope; rendered literally. *Ecce*: "see". *Potencia*, CONTEXTUAL (potency / power): here "power".
 
 ## Transcription notes
 
