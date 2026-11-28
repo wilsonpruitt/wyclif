@@ -1,0 +1,18 @@
+# Wave 6 ledger rows (De off. reg.)
+
+| id | chunk / note | claim | status | how |
+|---|---|---|---|---|
+| O03b-1 | 03-b n. 3 | Augustine, Tract. in Ioh. 119 expounds John 19:26-27 (Mary given to John as mother, spiritually); Wyclif's Omilia cxix (A xix) | to-verify | CCSL 36 / PL 35, Tract. 119; confirm the sense Wyclif gives |
+| O03b-2 | 03-b n. 13 | libro vi (52.28) = the sixth book of the Summa, De veritate sacre scripture, where priests and bishops must know God's law | to-verify | Buddensieg ed.; find the passage on the clergy's duty to know scripture |
+| O03b-3 | 03-b n. 15 | Secretum secretorum (pseudo-Aristotle, Latin of Philip of Tripoli): the king's baiulus needs contempt of temporal goods, affability, truthfulness; quotations 53.17-55.9 (Servicium baiuli, aurum argentum, affabilis dulcis lingue, Racio invidie, verba pauca atque stabilia, Caveas ne infringas fidem ... ad statum pecudum) | to-verify | Steele ed. (Opera hactenus inedita R. Baconi fasc. 5); locate each quotation and the chapter numbers (print iii, iii-iv, xi; A and B vii, lxii-lxiii, xv) |
+| O03c-1 | 03-c n. 3 | Aristotle seems to say law is more necessary to the community than the king: Politics III (rule of law against rule of a man) | to-verify | Politics III.15-16 (1286a, 1287a); Latin Moerbeke text |
+| O03c-2 | 03-c n. 4 | Augustine, Ep. 185.5.19 to Boniface (Wyclif's xxxii): quia homo est servit vivendo fideliter; quia vero rex est servit leges iusta praecipientes ...; In hoc serviunt Domino reges ... | editor | editors' margin p. 55: Aug. Ep.; check wording in CSEL 57 / PL 33 and the five kings named there |
+| O03c-3 | 03-c n. 4 | ut declaravi xxvi capitulo libri iii = De civili dominio I ch. 26, on Augustine's five kings | to-verify | Poole ed., De civ. dom. I ch. 26; check the five kings passage |
+| O03c-4 | 03-c n. 10 | Secretum secretorum, chapter on keeping the king's reputation: Quicumque rex supponit regnum suum divine legi ... condempnatus est ex lege sua (editors supply [iii] and [sua]) | to-verify | Steele ed.; locate the passage and its chapter |
+| O03c-5 | 03-c n. 14 | Secretum (ubi supra): sapientes philosophi et divinitus loquentes ... decet regiam maiestatem obtemperare legalibus institutis ... a Deo reprobabitur | to-verify | Steele ed.; same chapter as O03c-4 |
+| O03c-6 | 03-c n. 18 | tamquam tetragonus sine vituperio = Aristotle, Eth. Nic. I.10, 1100b21-22, the good man foursquare without reproach | to-verify | Latin Ethics (Grosseteste/Moerbeke): tetragonus sine vituperio |
+| O03c-7 | 03-c n. 21 | Augustine, De doctrina christiana II end (II.42.63): scripture contains all useful truth | to-verify | CCSL 32 / PL 34, DDC II.42.63 |
+| O03c-8 | 03-c n. 25 | Secretum, chapter 8 in the print (A con.): Insuper decet reges legiferos honorare, religiosos venerari, et sapientes sublimare | to-verify | Steele ed.; locate and check the chapter number |
+| O03c-9 | 03-c n. 28 | Gratian, Decretum D. 61, chapter Miramur: Miramur quod ... indignos ... in pastorale officium; Nec putandus est honor ille legitimus ... (form ours) | to-verify | Friedberg vol. 1, D. 61; find the chapter number and wording (constituatis?) |
+| O03c-10 | 03-c n. 38 | Sergius the monk counselled Muhammad (the Bahira-Sergius legend in medieval Latin polemic) | to-verify | a medieval Latin source current in Wyclif's England (e.g. Vincent of Beauvais, Speculum historiale; Higden) |
+| O03c-11 | 03-c n. 47 | Chrysostom: Sanato stomacho residuum corpus foret sanum (of the clergy as the stomach of the body) | to-verify | Opus imperfectum in Matth. or a Chrysostom homily in Latin; search the phrase |
