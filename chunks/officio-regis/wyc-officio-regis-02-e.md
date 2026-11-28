@@ -27,7 +27,7 @@ Nor, finally, is it to be thought that the pope willed to assert anything perver
 
 [^1]: **C/T.** The decretal *Solitae* again (02-b): Innocent's complaint that the emperor had seated the patriarch of Constantinople at his footstool (35.25–28, 02-b n. 6). *Patriarcha predictus*: that patriarch. *Sed imperator … consideraret*: the pope's aim was that the emperor should consider the dignity of the order. *Parvipensione*: "slighting"; A *parjuripensione*, without sense (plate n0079).
 
-[^2]: **S/T/G.** The end of *Solitae*: Innocent says he invited the emperor only to what is good and just and for the church's profit (LEDGER O02e-1). *Repugnare*: "be incompatible" (its row). At 45.2 A has *dona*, "gifts", in the margin for *bona*.
+[^2]: **S/T/G.** The end of *Solitae*: Innocent says he invited the emperor only to what is good and just and for the church's profit (§7, Friedberg II, 198: *non nisi ad utilitatem ecclesiae et terrae Hierosolymitanae subsidium*, the aid of the Holy Land, which Wyclif drops) (LEDGER O02e-1, verified). *Repugnare*: "be incompatible" (its row). At 45.2 A has *dona*, "gifts", in the margin for *bona*.
 
 [^3]: **C/T.** A reduction to absurdity: if the priest's place had to answer to his dignity, no seat in the world would fit him. *Comendacio sacerdotis ad laicum*: the commending of the priest to the layman, his being set beside him (our construal); the foot reads *cominacio*, "threatening", without a siglum. *Autem* (45.11) is rendered "and". At 45.9 A *excludetur*; 45.12 A *superet* for *saperet*.
 
