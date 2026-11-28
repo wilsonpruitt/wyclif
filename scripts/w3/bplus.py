@@ -119,7 +119,7 @@ def tokens_of(lines, page):
     # punctuation printed with a space (Harris: `est :`, `‘ Si`) belongs to a word
     merged, hold = [], ''
     for t in toks:
-        if not t['foot'] and not re.search(r'\w', t['t']):
+        if not t['foot'] and not re.search(r'\w', t['t']) and not re.fullmatch(r'\[…\][.,;:?]*', t['t']):   # '[…]' = the editors' printed blank (De off. reg.)
             if re.fullmatch(r'[‘“(\[]+', t['t']):
                 hold += t['t']
             elif merged:

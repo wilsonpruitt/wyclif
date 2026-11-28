@@ -254,7 +254,7 @@
 {"t": "a", "leaf": 55, "row": 30, "ln": 31, "para": false, "head": false, "arg": false, "foot": false, "wi": 249, "pos": 253}
 {"t": "semetipso", "leaf": 55, "row": 30, "ln": 31, "para": false, "head": false, "arg": false, "foot": false, "wi": 250, "pos": 254}
 {"t": "5", "leaf": 55, "row": 30, "ln": 31, "para": false, "head": false, "arg": false, "foot": true, "wi": 250, "pos": 255}
-{"t": "non:*", "leaf": 55, "row": 30, "ln": 31, "para": false, "head": false, "arg": false, "foot": false, "wi": 251, "pos": 256}
+{"t": "non:", "leaf": 55, "row": 30, "ln": 31, "para": false, "head": false, "arg": false, "foot": false, "wi": 251, "pos": 256}
 {"t": "dixit", "leaf": 55, "row": 30, "ln": 31, "para": false, "head": false, "arg": false, "foot": false, "wi": 252, "pos": 257}
 {"t": "sed", "leaf": 55, "row": 30, "ln": 31, "para": false, "head": false, "arg": false, "foot": false, "wi": 253, "pos": 258}
 {"t": "cum", "leaf": 55, "row": 30, "ln": 31, "para": false, "head": false, "arg": false, "foot": false, "wi": 254, "pos": 259}
