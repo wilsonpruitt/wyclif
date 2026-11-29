@@ -45,7 +45,7 @@
 - p. 160: figure `^4` after *se* where the apparatus keys 5 (print's slip?); p. 165 `[?tabellionem]` (print *tabeliionem*?).
 - ⬜ ¶ check: pp. 221–230 have only 2 ¶ (reader saw no indents); compare ¶ counts per page with the vote's `para`
   flags and read the outliers on the plate.
-- p. 214: Pollard–Sayle's crux † printed twice (`† viventium`, `proprietarie †^5`), kept.
+- p. 214: the two † (`† viventium`, `proprietarie †^5`) bound the run A omits (foot: *†† om. A*), not a crux (W18); kept as printed.
 - ⬜ After 2B: grep bt/ for non-Latin characters (a Cyrillic `і` slipped into p. 61, fixed).
 
 ## ✅ Stages 2B–6 DONE 2026-11-28 — the Latin is established, 58 scaffolds written

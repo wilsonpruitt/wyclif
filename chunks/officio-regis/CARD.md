@@ -49,8 +49,7 @@ long unbroken paragraphs: never split one.
 **The editors' text** is "MS. 4514, as amended by 3933": B "freely used to correct the mistakes" of A, both
 readings given at the foot wherever they differ. **Punctuation and the capitals of proper names are the
 editors'.** Their square brackets in the text (`domin[i]um`, `[non]`) are their supplies: translate them as the
-text, and give a **T** note only where the supply changes the sense. **`†` is the editors' crux** (p. 214):
-translate the print and give a **T** note on every †.
+text, and give a **T** note only where the supply changes the sense. **`†…†` marks a run one manuscript omits** (p. 214: the foot reads *†† om. A*, the two daggers bounding *viventium … proprietarie*): not a crux. Translate the text and give the omission in the variant list (a **T** note only if it touches the sense).
 
 **The page foot** (in your brief as "apparatus", by page) is keyed by the raised **figures** in the text
 (`versibilia¹` → `¹ visibilia, B.`), not by line: the figures stand in your scaffold's Latin as superscripts
@@ -220,6 +219,7 @@ set `status: translated`; lint; report.
    Wave 15 (07-d): *fulmen* thunderbolt · *officiositas* dutifulness · *habilitas* fitness · *infamia* ill fame · canon incipits italicised (*Illud plane*, *A nobis*, *Cum medicinalis* …) · full list in GLOSSARY.
    Wave 16 (07-e–07-g): *facultas* faculty · *patronatus* patronage · *presentacio* presentation · *vacacio* vacancy · *sacra pagina* sacred scripture (the faculty) · *doctorari* take the doctorate · *christus Domini* the Lord's anointed · full list in GLOSSARY.
    Wave 17 (07-h–08-b): *lex armorum* law of arms · *rex armorum* king of arms · *proheresis* choice · *subregulus* under-kinglet · *diffidare* defy · *cliens* client · full list in GLOSSARY.
+   Wave 18 (08-c–08-e): *donarium* (*donanti obligatum*) the recipient (CONTEXTUAL; else gift) · Mal. 2:3 *brachium* arm and Num. 18:7 *administrabuntur* administered where Wyclif argues from the word (Douay in S notes) · full list in GLOSSARY.
    Expected and without rows yet (render sensibly, untagged, propose): *possidere / possessio*, *proprietas*
    (ownership), *usus / usufructus*, *communicacio bonorum*, *tyrannus*, *servitus*, *excommunicacio*,
    *dotacio*. The argument turns on **who holds what *iuste simpliciter* and who *civiliter* or
