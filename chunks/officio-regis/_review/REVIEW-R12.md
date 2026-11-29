@@ -46,3 +46,19 @@ Counts: none; weak ×0, error ×0.
 | 08-d | 0 | 1 | 0 | 0 | 0 | 1 |
 | 08-e | 1 | 0 | 0 | 1 | 0 | 2 |
 | 09-a | 0 | 0 | 0 | 0 | 0 | 0 |
+
+## Verified and applied 2026-11-28
+
+Opus, each row read against the Latin and the English; GLOSSARY grepped per term; lint 0 problems.
+
+| # | chunk | ruling | how / why |
+|---|---|---|---|
+| 1 | 08-c | applied-adjusted | Right problem (the English's "the very" does not render *solum*), wrong fix: the noun "soil" does not fit *sicud et Cristus habuit* (Christ held no land); and *ymo solum et* construes as "indeed even only", *et* "even". English now "indeed even the bare necessaries of life"; new C/T note 3 at that sentence gives the construal and the "soil" alternative, and takes over the 202.13 *sicud* variant from n. 2. Notes 3–18 renumbered 4–19; the variant list and LEDGER O08c-3…6 (nn. 4, 11, 13, 18) follow. |
+| 2 | 08-c | applied | No *enim / nam* in *Secundum beatum, inquam, Gregorium*: "For" dropped. |
+| 3 | 08-c | rejected | *Ipsius autem … legium* is a premiss of the *Lex ergo ecclesie* two sentences on (all must be Christ's lieges; he cannot share it with his vicar; therefore the church's law is his): a step bringing a premiss to bear, "now" by the card. The wave-18 connective check weighed it and kept "now". |
+| 4 | 08-c | rejected | *Habet autem clerus … triplex privilegium* brings a new premiss (the three privileges, *ex civilitate procedere*) on which *Unde … rex tenetur … innodare* rests: the card's "next step", "now". Wave-18 check kept it. |
+| 5 | 08-d | applied | *Illud autem ius limitatum est* restricts the *ius* just named; no premiss, no *ergo*: continuative "And". |
+| 6 | 08-e | applied | "[faint-hearted]{g:vecors} negligence", the *vecors* row, tagged (first occurrence). |
+| 7 | 08-e | applied | *Clerum principum*: genitive on *clerum*, as *clero suo* of the king throughout ch. 8: "for the princes' clergy to be so enriched". |
+
+Errors applied: none as proposed (row 1, the one error row, applied adjusted: *solum* kept as "only", rendered "bare", with a C note).

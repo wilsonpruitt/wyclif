@@ -54,3 +54,19 @@ Counts: class 2 ×1; weak ×1, error ×0.
 ## Totals
 
 Class 1 ×4 (rows 1, 2, 3, 5), class 2 ×2 (rows 6, 7), class 4 ×1 (row 4); weak ×7, error ×0.
+
+## Verified and applied 2026-11-28
+
+Opus, each row read against the Latin and the English; GLOSSARY grepped per term; lint 0 problems.
+
+| # | chunk | ruling | how / why |
+|---|---|---|---|
+| 1 | 09-b | applied | "its [meaning]{g:sensus}", the *sensus (of words)* row, tagged (first occurrence). |
+| 2 | 09-b | applied | "[ignorant]{g:ignorare} of the law, of [their] frailty and of their own fall", the *ignorare* row, tagged. |
+| 3 | 09-c | applied | "an [ecclesiastic]{g:ecclesiasticus}", the sg. noun row, tagged; n. 4 now glosses it "ecclesiastic" (its row), a churchman, and its paraphrase says "an ecclesiastic". |
+| 4 | 09-c | applied | *Non contentatur de*: "is not content with". |
+| 5 | 10-a | applied | *Comunicare* of a power God gives: "[share]{g:communicare} with a Christian", the CONTEXTUAL row's goods/gifts sense; new C note 4 at that sentence (it leans away from the communion sense of n. 3). Notes 4–11 renumbered 5–12; the variant list and LEDGER O10a-2…6 (nn. 5, 6, 7, 11) follow. |
+| 6 | 10-a | applied | *Excomunicacionem autem oportet intelligere primo* opens a point of method; the *igitur* that follows draws on *cum sit pena … ad peccatum*, not on it: continuative "And". |
+| 7 | 10-d | applied-adjusted | The English "And" (wave-20 connective change, continuative *autem*, no minor premiss) stands; note 9 conformed to it: *Sacerdotes autem* is now "continuative, rendered 'and'", the argument *a fortiori* (*ex istis 3°*) drawing on all three. |
+
+Errors applied: none (no error rows in R13).

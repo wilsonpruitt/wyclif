@@ -47,7 +47,7 @@ The second testimony is a [decree]{g:decretum} of Gregory, [Distinction] 63, *Sa
 
 [^8]: **S/T.** Acts 5:28–29 (Douay). *Cronica suorum operum*: the Acts of the Apostles. 240.34 *precipimus*: the editors' note gives *precipimus, A*, the print's own word (the Vulgate has *precepimus*). 241.2 *illi responderunt*: A *responderent illi*. *Ait illi petrus et ceteri apostoli … responderunt*: as printed, the sentence has two verbs for one answer; it is translated as it stands.
 
-[^9]: **S/C.** The priests obey Joshua at Josh. 3:6 ("they obeyed his commands") and 4:10; Joshua was of Ephraim, Num. 13:9 ("Osee the son of Nun"), not of the priestly tribe. Matt. 12, perhaps 12:18–20, "Behold my servant … He shall not contend" (our identification). *Sacerdotes autem*: brings the premiss of the argument *a fortiori* that follows (*ex istis 3°*), rendered "now".
+[^9]: **S/C.** The priests obey Joshua at Josh. 3:6 ("they obeyed his commands") and 4:10; Joshua was of Ephraim, Num. 13:9 ("Osee the son of Nun"), not of the priestly tribe. Matt. 12, perhaps 12:18–20, "Behold my servant … He shall not contend" (our identification). *Sacerdotes autem*: continuative, rendered "and": it adds a further point to the Joshua example, with no minor premiss; the argument *a fortiori* that follows (*ex istis 3°*) draws on all three.
 
 [^10]: **C/G.** *Ex istis 3°*: from these three, God, Christ and the apostles. *Elemosinas largiores*: the endowments. *Per accidens*, CONTEXTUAL: "by accident", against the givers' intent. *Imperfecerint*: "made imperfect" (the *inperficere* row).
 
