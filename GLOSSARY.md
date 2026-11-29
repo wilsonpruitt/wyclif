@@ -1282,6 +1282,19 @@ otherwise.
 | tabellio | notary | printed tabeliionem; no row. Ruled 2026-11-28 (coordinator, delegated; *Off. reg.* wave 14, proposed by the translator). |
 | lixa | camp-follower | no row. Ruled 2026-11-28 (coordinator, delegated; *Off. reg.* wave 14, proposed by the translator). |
 | residencia procuratoria | residence by proctor | under the procurator row. Ruled 2026-11-28 (coordinator, delegated; *Off. reg.* wave 14, proposed by the translator). |
+| fulmen / fulminare / fulminacio | thunderbolt / fulminate / fulmination | Wyclif's figure for excommunication; fulminate already used in civ-dom-1 38-a, 40-c. Ruled 2026-11-28 (coordinator, delegated; *Off. reg.* wave 15, proposed by the translator). |
+| animus (of a sentence) | intention | the third of ex causa, ex ordine, ex animo; kept apart from mind and will. Ruled 2026-11-28 (coordinator, delegated; *Off. reg.* wave 15, proposed by the translator). |
+| ordo (of a sentence) | order | the judicial order of the canon's triad; not the clerical order. Ruled 2026-11-28 (coordinator, delegated; *Off. reg.* wave 15, proposed by the translator). |
+| cauterium / cauterisare | cautery / cauterize | excommunication as the last medicine. Ruled 2026-11-28 (coordinator, delegated; *Off. reg.* wave 15, proposed by the translator). |
+| excomunicator / excomunicans | excommunicator / the one who excommunicates | agent nouns beside the excommunicacio row. Ruled 2026-11-28 (coordinator, delegated; *Off. reg.* wave 15, proposed by the translator). |
+| denunciacio (sacerdotis) | denunciation | the public announcement of an excommunication; not a sacrament (174.20). Ruled 2026-11-28 (coordinator, delegated; *Off. reg.* wave 15, proposed by the translator). |
+| citaciones | citations | the summonses of the church courts, from gentile (Roman) law. Ruled 2026-11-28 (coordinator, delegated; *Off. reg.* wave 15, proposed by the translator). |
+| officiositas | dutifulness | the superior's doing of his office, judged by the layman. Ruled 2026-11-28 (coordinator, delegated; *Off. reg.* wave 15, proposed by the translator). |
+| habilitas | fitness | the qualification that shows in work; beside the inhabilis row (unqualified). Ruled 2026-11-28 (coordinator, delegated; *Off. reg.* wave 15, proposed by the translator). |
+| infamia | ill fame | the noun beside the fama row (infamis disreputable); kept apart from diffamacio ill repute. Ruled 2026-11-28 (coordinator, delegated; *Off. reg.* wave 15, proposed by the translator). |
+| acucies (sacerdotis) | sharpness | the priest's edge, silver or rusted. Ruled 2026-11-28 (coordinator, delegated; *Off. reg.* wave 15, proposed by the translator). |
+| scandalizacio | scandal | noun beside the scandalizare rows. Ruled 2026-11-28 (coordinator, delegated; *Off. reg.* wave 15, proposed by the translator). |
+| intoxicare | poison | of the church infected by the excommunicate. Ruled 2026-11-28 (coordinator, delegated; *Off. reg.* wave 15, proposed by the translator). |
 | emuli (Scripture's) | opponents | The opponents of Scripture (44-h). Ruled 2026-11-24 (coordinator, stage 9). |
 | perplexus | perplexed | The moral-theology sense: bound to sin whichever way one turns. Ruled 2026-09-28. |
 | cataracta | trapdoor | "Floodgate" in a C note where the Genesis image is live. Ruled 2026-09-28. |
