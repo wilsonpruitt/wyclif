@@ -64,6 +64,16 @@ and church power, and the case for taking back the riches of a church that abuse
 were condemned by Gregory XI in 1377. The Latin of Reginald Lane Poole’s edition (1885), with a new English translation
 and notes: a prologue and {chapters} chapters in {parts} parts, and the medieval register of chapters that came down with the
 work, about {words:,} words of English.'''),
+    'officio-regis': dict(n=58, editor='Pollard and Sayle', name='De officio regis', year='1379', offset=35,
+                          plate='https://archive.org/details/latinworks18wycl/page/n{leaf}/mode/1up',
+                          title_re=r'^\*De officio regis\*,\s*chapter \d+(?:,\s*part \d+)?\s*[:.]\s*',
+                          sub='On the Office of the King',
+                          lede='''John Wyclif’s treatise on kingship, the eighth book of his <i>Summa theologie</i>, written in 1379 straight after
+<i>De ecclesia</i>. Having treated the clergy, Wyclif turns to the king: his power is from God and grounded in scripture,
+he is owed obedience and honour by clergy and laity alike, he governs the clergy’s temporal goods and may take back the
+endowments of a clergy that abuses them, and he must maintain the study of theology. The Latin of Alfred W. Pollard and
+Charles Sayle’s edition (1887), from two Vienna manuscripts, with a new English translation and notes: {chapters} chapters
+in {parts} parts, about {words:,} words of English.'''),
 }
 WORK = WOUT = CHUNKS = PLATE = EDITOR = TITLE_RE = None
 LEAF_OFFSET = 0
@@ -164,6 +174,13 @@ def scrub(t):
     t = re.sub(r'(?:;|,) coordinator\)', ')', t)
     t = re.sub(r'\s*\[AGREE\]', '', t)
     t = t.replace('print = bt', 'print as transcribed')
+    # De off. reg. (2026-11-28): crop-read labels and coordinator remarks in the plate-readings lists
+    t = re.sub(r'\s*\[pos re-keyed by coordinator[^\]]*\]', '', t)
+    t = re.sub(r'\s*\[(?:SUB|BT-ONLY|OMIT)\]', '', t)
+    t = re.sub(r'\bbt\b', 'the transcription', t)                     # the blind transcription, in the plate-readings lists
+    t = t.replace('take bt form', 'the transcription\u2019s form').replace('= bt', 'as transcribed')
+    t = re.sub(r'[;,]\s*the Latin\u2019s \[\?[^\]]*\] is the transcriber\u2019s query', '', t)
+    t = re.sub(r'[;,]?\s*\b(?:see |cf\. )?(?:LEDGER )?O\d\d[a-z]?-\d+(?:,\s*O\d\d[a-z]?-\d+)*', '', t)   # De off. reg. ids
     t = re.sub(r', S[23] audit \d{4}-\d\d-\d\d', '', t)
     t = re.sub(r'\s*\(\d{4}-\d\d-\d\d(?:, tokenfix\.tsv)?\)', '', t)
     t = re.sub(r';?\s*ruled \d{4}-\d\d-\d\d', '', t, flags=re.I)
@@ -284,6 +301,8 @@ def cparts(cid):
         return ('pen', m.group(1))
     if n == 'quest':
         return ('quest', 'a')
+    if re.fullmatch(r'\d+', n):                                     # De off. reg.: chapter 11 is one chunk, no part letter
+        return (n, '')
     return ('prol', 'a') if n == 'prol' else tuple(n.split('-')[-2:])
 
 
@@ -331,7 +350,7 @@ def slug(cid):
             return f'penitencia/{int(part)}' if ch == 'pen' else 'questio'
         if ch == 'reg':
             return f'registrum/{part}'
-        return f'compendium/{part}' if ch == 'comp' else f'cap/{int(ch)}/{part}'
+        return f'compendium/{part}' if ch == 'comp' else f'cap/{int(ch)}/{part}' if part else f'cap/{int(ch)}'
     return f'epilogus/{n[-1]}' if n.startswith('epil') else f'cap/{int(n)}'
 
 
@@ -408,7 +427,7 @@ def label(c):
             return f'De penitencia, chapter {int(part)}' if ch == 'pen' else 'Questio ad fratres'
         if ch == 'reg':
             return f'Registrum, part {ord(part) - 96}'
-        return f'Compendium, part {ord(part) - 96}' if ch == 'comp' else f'Chapter {int(ch)}, part {ord(part) - 96}'
+        return f'Compendium, part {ord(part) - 96}' if ch == 'comp' else f'Chapter {int(ch)}, part {ord(part) - 96}' if part else f'Chapter {int(ch)}'
     if 'epil' in c['fm']['chunk_id']:
         return 'Epilogue, part ' + ('one' if n == 'a' else 'two')
     return f'Chapter {int(n)}'
@@ -572,7 +591,7 @@ def render_work_ecclesia(chunks):
         words += sum(sum(c['words'].values()) for c in cs)
         def item(c):                                                # the label inside a group: Part 2 / Chapter 3 / the single text
             ch_, part = cparts(c['fm']['chunk_id'])
-            return f'Chapter {int(part)}' if ch_ == 'pen' else 'Text' if ch_ == 'quest' else f'Part {ord(part) - 96}'
+            return f'Chapter {int(part)}' if ch_ == 'pen' else 'Text' if ch_ == 'quest' else f'Part {ord(part) - 96}' if part else 'Whole chapter'
         toc.append(f'<h3>{ch if isinstance(ch, str) else f"Chapter {ch}"}<span class="range"> · {EDITOR} pp. {p0}–{p1}</span></h3><ol class="toc">' + ''.join(
             f'<li><a href="{c["slug"]}/"><span class="toc-n">{item(c)}</span> '
             f'<span>{html.escape(short_title(c))}</span></a></li>' for c in cs) + '</ol>')
@@ -601,7 +620,7 @@ SHELF_TITLES = {
     'civ-dom-3b': 'De civili dominio III, part 2', 'misc-phil-2': 'Miscellanea philosophica II', 'veritate': 'De veritate sacrae scripturae I–III',
     'potestate-pape': 'De potestate pape', 'ente-excerpta': 'De ente librorum duorum', 'opera-minora': 'Opera minora', 'mandatis': 'De mandatis divinis',
 }
-READ_NOW = {'dialogus': 'dialogus/', 'ecclesia': 'ecclesia/', 'potestate-pape': 'potestate-pape/', 'incarnacione': 'incarnacione/', 'eucharistia': 'eucharistia/', 'civ-dom-1': 'civ-dom-1/'}
+READ_NOW = {'dialogus': 'dialogus/', 'ecclesia': 'ecclesia/', 'potestate-pape': 'potestate-pape/', 'incarnacione': 'incarnacione/', 'eucharistia': 'eucharistia/', 'civ-dom-1': 'civ-dom-1/', 'officio-regis': 'officio-regis/'}
 
 
 def render_home(built):
