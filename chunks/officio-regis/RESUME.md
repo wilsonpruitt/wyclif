@@ -102,11 +102,13 @@
   rendered "principally"); stale "proposed / no row" notes conformed; card *carnifex* = butcher, *edificacio* = building up.
 - **Volume total ≈ 18.3M** (B+ 3.1M · stage 7 ≈ 11.8M · stage 9 ≈ 3.4M) against the 18M estimate.
 
-## ✅ Stage 10 (site) BUILT locally 2026-11-28 — ⛔ NOT pushed, NOT deployed
+## ✅ Stage 10 (site) DONE — LIVE 2026-11-29 at wyclif.wrootpress.com/officio-regis/
+- Pushed f368a6eb to origin/main; deployed once (Wilson: "push and deploy"): `dpl_HDWY95ZEB57NJxJj6WV6NXHbuokJ`, READY;
+  /, /officio-regis/, cap/11, cap/12/e, cap/3/a, /civ-dom-1/ return 200.
 - `site/build.py`: works entry (Pollard and Sayle, 1379, leaf + 35), partless chapter 11 (`cap/11/`), READ_NOW;
   scrub() now strips crop-read labels ([SUB], "pos re-keyed"), "bt" → "the transcription", O ledger ids (site-wide:
   also cleans 29 *Civ. dom.* pages at the next deploy). Built: 58 chunks, 281 page anchors; dist grep clean.
-- ⬜ Push (58+ local commits) and deploy each need Wilson's OK: `git push origin main`; then
+- (was) Push and deploy recipe: `git push origin main`; then
   `cd ~/wyclif/site/dist && npx vercel deploy --prod --yes --scope wilson-pruitts-projects` (one deploy; check with
   `npx vercel ls wyclif --scope wilson-pruitts-projects`, never re-run). Then curl /officio-regis/ and /cap/11/.
 - ⬜ Still open site-wide: no OG image/tags (pre-existing gap).
