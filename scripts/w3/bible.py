@@ -24,9 +24,21 @@ KINGS = {'1 reg': 'I Samuel', '2 reg': 'II Samuel', '3 reg': 'I Kings', '4 reg':
          '1 kings': 'I Samuel', '2 kings': 'II Samuel', '3 kings': 'I Kings', '4 kings': 'II Kings'}
 
 
+# Known faults in the scrollmapper DRC text, corrected to Challoner (reported by De off. reg. translators, 2026-11-28)
+DR_FIX = {('Romans', 13, 1): 'Let every soul be subject to higher powers. For there is no power but from God: '
+                              'and those that are, are ordained of God.',
+          ('Ephesians', 4, 12): 'For the perfecting of the saints, for the work of the ministry, '
+                                'for the edifying of the body of Christ:'}
+
+
 def load(name):
-    return {b['name']: {c['chapter']: {v['verse']: v['text'] for v in c['verses']} for c in b['chapters']}
-            for b in json.load(open(f'{RAW}/{name}.json'))['books']}
+    d = {b['name']: {c['chapter']: {v['verse']: v['text'] for v in c['verses']} for c in b['chapters']}
+         for b in json.load(open(f'{RAW}/{name}.json'))['books']}
+    if name == 'DRC':
+        for (b, c, v), t in DR_FIX.items():
+            if b in d:
+                d[b][c][v] = t
+    return d
 
 
 def book(s, books):
