@@ -361,6 +361,14 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="
          'family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">')
 
 
+NAV_LABEL = {'incarnacione': 'De incarnacione'}          # the menu's short forms; every other work shows its full name
+
+
+def nav_works(up):
+    """The works menu: every volume in READ_NOW (the live works), in that order, as italic titles."""
+    return ''.join(f'<a href="{up}{path}"><i>{NAV_LABEL.get(w, WORKS[w]["name"])}</i></a>' for w, path in READ_NOW.items())
+
+
 def page(title, body, depth, desc='', canonical=''):
     up = '../' * depth
     return f'''<!doctype html>
@@ -373,7 +381,8 @@ def page(title, body, depth, desc='', canonical=''):
 {FONTS}<link rel="icon" href="{up}favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}style.css?v={ASSET_V}"><script defer src="/_vercel/insights/script.js"></script><script defer src="https://wrootpress.com/shelves.js"></script></head>
 <body>
 <header class="top"><a class="home" href="{up}">Wyclif’s Latin works</a>
-<nav><a href="{up}ecclesia/"><i>De ecclesia</i></a><a href="{up}dialogus/"><i>Dialogus</i></a><a href="{up}potestate-pape/"><i>De potestate pape</i></a><a href="{up}incarnacione/"><i>De incarnacione</i></a><a href="{up}eucharistia/"><i>De eucharistia</i></a><a href="{up}glossary/">Glossary</a><a href="{up}about/">About this edition</a><a href="{up}rights/">Rights</a></nav></header>
+<nav class="aux" aria-label="About"><a href="{up}glossary/">Glossary</a><a href="{up}about/">About this edition</a><a href="{up}rights/">Rights</a></nav>
+<nav class="works" aria-label="Works">{nav_works(up)}</nav></header>
 <main>{body}</main>
 <footer><p>Latin: the Wyclif Society edition (1883–1922), public domain. English, notes and encoding: Wroot Press, <a href="{up}rights/">CC BY-NC 4.0</a>. A working draft.</p></footer>
 <script src="{up}site.js?v={ASSET_V}" defer></script>

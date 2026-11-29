@@ -1,32 +1,31 @@
 <!doctype html>
 <html><head><meta charset="utf-8">
 <style>
-@font-face{font-family:"EB Garamond";src:url("./fonts/EBGaramond-VF.ttf");font-weight:400 800;font-style:normal}
-@font-face{font-family:"EB Garamond";src:url("./fonts/EBGaramond-Italic-VF.ttf");font-weight:400 800;font-style:italic}
-@font-face{font-family:"Inter";src:url("./fonts/Inter-VF.ttf");font-weight:100 900}
+@font-face{font-family:"Libre Caslon Display";src:url("./fonts/LibreCaslonDisplay-normal-400.woff2")}
+@font-face{font-family:"Libre Caslon Text";src:url("./fonts/LibreCaslonText-normal-400.woff2");font-weight:400;font-style:normal}
+@font-face{font-family:"Libre Caslon Text";src:url("./fonts/LibreCaslonText-italic-400.woff2");font-weight:400;font-style:italic}
 *{box-sizing:border-box;margin:0}
-html,body{width:1200px;height:630px;background:#f7f3ec}
-body{position:relative;overflow:hidden;font-family:"Inter",sans-serif;color:#1a2128}
-.bar{position:absolute;left:0;top:0;bottom:0;width:14px;background:#2c3e4a}
-.wrap{position:absolute;left:86px;right:80px;top:64px;bottom:60px;display:flex;flex-direction:column}
-.eyebrow{font-size:21px;letter-spacing:.16em;text-transform:uppercase;color:#5b6b76;font-weight:500}
-h1{font-family:"EB Garamond",serif;font-weight:500;font-size:96px;line-height:1.02;color:#2c3e4a;margin-top:34px;letter-spacing:-.01em}
-h1 em{color:#a98748}
-.sub{font-size:31px;line-height:1.4;color:#54595e;margin-top:30px;max-width:860px}
-.foot{margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between}
-.works{font-family:"EB Garamond",serif;font-style:italic;font-size:28px;line-height:1.3;color:#2c3e4a;max-width:760px}
-.url{font-size:26px;font-weight:600;color:#2c3e4a;border-bottom:3px solid #c9a86a;padding-bottom:4px}
-.mark{position:absolute;right:80px;top:60px;width:56px;height:56px;border-radius:10px;background:#2c3e4a;color:#f7f3ec;font-family:"EB Garamond",serif;font-size:40px;text-align:center;line-height:56px}
+html,body{width:1200px;height:630px;background:#E7EAE2}
+body{position:relative;overflow:hidden;font-family:"Libre Caslon Text",Georgia,serif;color:#33291F;font-variant-numeric:oldstyle-nums}
+.wrap{position:absolute;left:72px;right:72px;top:50px;bottom:44px;display:flex;flex-direction:column}
+h1{font-family:"Libre Caslon Display",serif;font-weight:400;font-size:92px;line-height:1.04;letter-spacing:-.005em}
+h1 em{font-family:"Libre Caslon Text",serif;font-style:italic;font-size:80px;color:#7C3F24}
+.sub{font-size:27px;line-height:1.42;color:#5A5E55;margin-top:20px;max-width:900px}
+.strip{margin-top:auto}
+.mvs{display:flex;gap:22px;align-items:flex-start}
+.mv{min-width:0}
+.cols{display:flex;gap:3px;align-items:flex-end;height:150px;border-bottom:1.5px solid #33291F}
+.col{flex:1;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end}
+.bar{display:flex;flex-direction:column;height:calc(var(--h)*100%)}
+.seg{display:block;min-height:1px}
+.seg.truth{background:#8E4A2B} .seg.falsehood{background:#B08A2E} .seg.author{background:#9A9D92}
+.foot{display:flex;justify-content:space-between;align-items:baseline;margin-top:13px;font-size:20px;color:#5A5E55}
+.foot b{font-weight:400;color:#33291F;font-size:23px}
 </style></head>
-<body>
-<div class="bar"></div><div class="mark">W</div>
-<div class="wrap">
-  <div class="eyebrow">Wroot Press &middot; Wyclif Society edition</div>
+<body><div class="wrap">
   <h1>Wyclif&rsquo;s Latin works,<br><em>in English</em></h1>
-  <p class="sub">The Latin text beside a new English translation, with notes, a glossary, and the page image behind every page.</p>
-  <div class="foot">
-    <div class="works">Dialogus &middot; De ecclesia &middot; De civili dominio &middot; De officio regis &middot; and more</div>
-    <div class="url">wyclif.wrootpress.com</div>
+  <p class="sub">The Latin of the Wyclif Society&rsquo;s edition, with a new English translation, notes and a glossary.</p>
+  <div class="strip"><div class="mvs"><div class="mv" style="flex:10"><div class="cols"><span class="col" style="--h:0.246"><span class="bar"><span class="seg truth" style="flex-grow:489"></span><span class="seg author" style="flex-grow:141"></span></span></span><span class="col" style="--h:0.229"><span class="bar"><span class="seg truth" style="flex-grow:586"></span></span></span><span class="col" style="--h:0.217"><span class="bar"><span class="seg truth" style="flex-grow:555"></span></span></span><span class="col" style="--h:0.229"><span class="bar"><span class="seg truth" style="flex-grow:587"></span></span></span><span class="col" style="--h:0.221"><span class="bar"><span class="seg truth" style="flex-grow:567"></span></span></span><span class="col" style="--h:0.185"><span class="bar"><span class="seg truth" style="flex-grow:474"></span></span></span><span class="col" style="--h:0.203"><span class="bar"><span class="seg truth" style="flex-grow:521"></span></span></span><span class="col" style="--h:0.247"><span class="bar"><span class="seg falsehood" style="flex-grow:183"></span><span class="seg truth" style="flex-grow:450"></span></span></span><span class="col" style="--h:0.337"><span class="bar"><span class="seg truth" style="flex-grow:864"></span></span></span><span class="col" style="--h:0.251"><span class="bar"><span class="seg falsehood" style="flex-grow:81"></span><span class="seg truth" style="flex-grow:562"></span></span></span></div></div><div class="mv" style="flex:13"><div class="cols"><span class="col" style="--h:0.228"><span class="bar"><span class="seg truth" style="flex-grow:583"></span></span></span><span class="col" style="--h:0.272"><span class="bar"><span class="seg falsehood" style="flex-grow:139"></span><span class="seg truth" style="flex-grow:557"></span></span></span><span class="col" style="--h:0.242"><span class="bar"><span class="seg truth" style="flex-grow:619"></span></span></span><span class="col" style="--h:0.278"><span class="bar"><span class="seg falsehood" style="flex-grow:68"></span><span class="seg truth" style="flex-grow:645"></span></span></span><span class="col" style="--h:0.285"><span class="bar"><span class="seg falsehood" style="flex-grow:92"></span><span class="seg truth" style="flex-grow:638"></span></span></span><span class="col" style="--h:0.234"><span class="bar"><span class="seg truth" style="flex-grow:599"></span></span></span><span class="col" style="--h:0.259"><span class="bar"><span class="seg falsehood" style="flex-grow:118"></span><span class="seg truth" style="flex-grow:546"></span></span></span><span class="col" style="--h:0.278"><span class="bar"><span class="seg falsehood" style="flex-grow:95"></span><span class="seg truth" style="flex-grow:616"></span></span></span><span class="col" style="--h:0.286"><span class="bar"><span class="seg falsehood" style="flex-grow:159"></span><span class="seg truth" style="flex-grow:573"></span></span></span><span class="col" style="--h:0.280"><span class="bar"><span class="seg falsehood" style="flex-grow:69"></span><span class="seg truth" style="flex-grow:648"></span></span></span><span class="col" style="--h:0.314"><span class="bar"><span class="seg falsehood" style="flex-grow:66"></span><span class="seg truth" style="flex-grow:738"></span></span></span><span class="col" style="--h:0.267"><span class="bar"><span class="seg falsehood" style="flex-grow:57"></span><span class="seg truth" style="flex-grow:627"></span></span></span><span class="col" style="--h:0.367"><span class="bar"><span class="seg falsehood" style="flex-grow:155"></span><span class="seg truth" style="flex-grow:784"></span></span></span></div></div><div class="mv" style="flex:10"><div class="cols"><span class="col" style="--h:0.354"><span class="bar"><span class="seg falsehood" style="flex-grow:111"></span><span class="seg truth" style="flex-grow:795"></span></span></span><span class="col" style="--h:0.315"><span class="bar"><span class="seg falsehood" style="flex-grow:77"></span><span class="seg truth" style="flex-grow:730"></span></span></span><span class="col" style="--h:0.332"><span class="bar"><span class="seg falsehood" style="flex-grow:79"></span><span class="seg truth" style="flex-grow:771"></span></span></span><span class="col" style="--h:0.304"><span class="bar"><span class="seg falsehood" style="flex-grow:87"></span><span class="seg truth" style="flex-grow:692"></span></span></span><span class="col" style="--h:0.310"><span class="bar"><span class="seg falsehood" style="flex-grow:119"></span><span class="seg truth" style="flex-grow:675"></span></span></span><span class="col" style="--h:0.422"><span class="bar"><span class="seg falsehood" style="flex-grow:233"></span><span class="seg truth" style="flex-grow:849"></span></span></span><span class="col" style="--h:0.885"><span class="bar"><span class="seg truth" style="flex-grow:2267"></span></span></span><span class="col" style="--h:0.662"><span class="bar"><span class="seg falsehood" style="flex-grow:254"></span><span class="seg truth" style="flex-grow:1441"></span></span></span><span class="col" style="--h:0.612"><span class="bar"><span class="seg falsehood" style="flex-grow:173"></span><span class="seg truth" style="flex-grow:1396"></span></span></span><span class="col" style="--h:0.310"><span class="bar"><span class="seg truth" style="flex-grow:795"></span></span></span></div></div><div class="mv" style="flex:3"><div class="cols"><span class="col" style="--h:0.221"><span class="bar"><span class="seg truth" style="flex-grow:565"></span></span></span><span class="col" style="--h:0.229"><span class="bar"><span class="seg truth" style="flex-grow:586"></span></span></span><span class="col" style="--h:0.261"><span class="bar"><span class="seg truth" style="flex-grow:669"></span></span></span></div></div><div class="mv" style="flex:2"><div class="cols"><span class="col" style="--h:1.000"><span class="bar"><span class="seg author" style="flex-grow:2562"></span></span></span><span class="col" style="--h:0.836"><span class="bar"><span class="seg author" style="flex-grow:2142"></span></span></span></div></div></div>
+    <div class="foot"><span>The <i>Dialogus</i>, chapter by chapter: Truth speaks in russet, Falsehood in gilt.</span><b>wyclif.wrootpress.com</b></div>
   </div>
-</div>
-</body></html>
+</div></body></html>
