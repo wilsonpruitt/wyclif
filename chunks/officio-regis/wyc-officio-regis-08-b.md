@@ -33,7 +33,7 @@ Secondly it is objected, against what was said of the king's [liege]{g:legii} ma
 
 [^4]: **S/G/T.** Matt. 6:24 as in Douay, whose "masters" renders *dominis*; Wyclif's next sentence applies it to "lords" (the *dominus* row). 199.20 *unum enim*: B *enim unum*, the Vulgate's order. 199.21 *alterum*: B *alium*. 199.24 *alter*: A *aliter*; *talium*: A *talem*.
 
-[^5]: **S/C/T.** *Autonomastice*: by antonomasia, "lord" used as the proper name of the one lord who has no superior. Augustine, that God needs no service from a subject: the place is not given (LEDGER O08b-1, to-verify). 199.27 *legium*: A and B add *esse* before it; the editors omit it.
+[^5]: **S/C/T.** *Autonomastice*: by antonomasia, "lord" used as the proper name of the one lord who has no superior. Augustine, *De Genesi ad litteram* 8.11.24: *Ille quippe nostra servitute non indiget … et ideo verus solus est Dominus* (PL 34, 382; LEDGER O08b-1, verified). 199.27 *legium*: A and B add *esse* before it; the editors omit it.
 
 [^6]: **S/C.** *Usurpative et nude nuncupative*: by usurpation and by name only (*nuncupative*, its row). Matt. 12:30 as in Douay; *Nemo enim … spargit* paraphrases its second half. Matt. 6:24b, Douay "You cannot serve God and mammon"; *inculpabiliter*, "without fault", is Wyclif's. *Sensu ewangelico equivoco … sensu alio logice replicato*: Christ's two lords are God and the devil, "lord" taken equivocally; the logician's case of two temporal lords is another sense, so the gospel text does not contradict the answer (our construal of *replicato*, "taken up again").
 
