@@ -143,7 +143,7 @@ The fourth chapter makes clear, first, how the words of Christ by which this sac
 manifold [being]{g:esse} with us [humanly]{g:humanitus}, will give rest to the blessed by bodily
 vision after the day of judgement; and third, how he is in the sacrament of the altar in a manner
 unlike the being that he has in the other sacraments, and how this sacrament excels the others in
-three different ways. Second, [as a main head]{g:principaliter}, raising three doubts, it pursues
+three different ways. Second, [as a main head]{g:principaliter-secundo}, raising three doubts, it pursues
 the first, [4] which asks about the truth of the sacramental words: when the proposition is true,
 and why it ought not to be granted that "every creature is Christ", and how no form of words is
 necessarily required for the consecration of the Eucharist, and how the four evangelists vary, and

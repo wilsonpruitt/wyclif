@@ -45,7 +45,7 @@ Nor does it follow, 'The law of Christ of itself suffices for the rule of the wh
 
 > [p. 351] Secundo principaliter argumentatur ad conclusionem principalem quod non sit possibile Deum donare quidquam homini nisi sub condicione ut serviat in gracia Deo suo.
 
-Secondly, [as a main head]{g:principaliter}, it is argued for the principal conclusion: that it is not possible for God to [bestow]{g:donare} anything on man except on condition that he serve his God in grace.
+Secondly, [as a main head]{g:principaliter-secundo}, it is argued for the principal conclusion: that it is not possible for God to [bestow]{g:donare} anything on man except on condition that he serve his God in grace.
 
 ## ¶6 · 351.22–352.10
 

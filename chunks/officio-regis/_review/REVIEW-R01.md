@@ -60,3 +60,22 @@ Counts: class 1 ×3; weak ×3, error ×0.
 ## Totals
 
 Class 1 ×8 (rows 1, 2, 3, 6, 7, 10, 11, 12), class 4 ×4 (rows 4, 5, 8, 9); weak ×12, error ×0. Page.line numbers for rows 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 are read from the notes' anchors, with up to two lines of drift; the quoted English is exact and occurs once in its chunk.
+
+## Verified and applied 2026-11-28
+
+Opus, against the Latin of each chunk, CARD.md and the GLOSSARY *sensus* / *sentencia* rows. *Sensus* settled by row: *sensus misticus* "sense"; *sensus* of scripture, a prophecy, an author "meaning" (*sensus (of words)*); *sentencia (verborum)* "sense". Lint: 58 chunks, 0 problems. No note added or removed; no LEDGER row touched.
+
+- **Row 1** (01-a 2.19): applied. "where the sense is mystical".
+- **Row 2** (01-a 2.21): applied-adjusted. Retagged `{g:sentencia-verborum}`, and n. 10's line on *sentencia* rewritten to match (it named the CONTEXTUAL teaching / sentence row; now names the *sentencia (verborum)* row, "sense").
+- **Row 3** (01-a 4.31): applied. "[vicar of God]{g:vicarius-dei}".
+- **Row 4** (01-c 8.29): rejected. *Domini* is parallel to the genitive *legis divine* (despising God's law is despising the Lord); a nominative "lords" leaves *et sic* without sense. No real doubt of construal, so no C note.
+- **Row 5** (01-c 9.12): applied. "so great but that, once it is committed, good must come about from it".
+- **Row 6** (01-c 10.9): applied. Tag dropped: "keep busy", not the lordship *occupare*.
+- **Row 7** (01-d 10.22): applied. "I set down the [meaning]{g:sensus}", matching 11.20 and 11.25.
+- **Row 8** (01-d 12.13): applied. "from a singular nature, distinguished by a superior nature": the unsupported "[from her]" removed; the English keeps the Latin's ambiguity (*distincta* with *natura* or with *mulier*).
+- **Row 9** (01-e 17.1): applied-adjusted. "are to be honoured under an aspect: first, …", not "for a reason": the *patet* draws the conclusion from the sentence before (*secundum racionem aliquam honorare*, "honour them under some [aspect]"), and the two *quia* clauses name the two aspects (rational creature, power from God). This follows the chunk's ruled *racio* "aspect".
+- **Row 10** (01-f 19.29): applied-adjusted. "error in the [meaning]{g:sensus} of scripture": tagged, since this is the chunk's first *sensus*. n. 10's paraphrase "a false sense of scripture" changed to "a false meaning of scripture" to match.
+- **Row 11** (01-f 21.9): applied. "the meaning of whose prophecy".
+- **Row 12** (01-f 21.11): applied. "a meaning contrary to holy scripture".
+
+Counts: applied 8, applied-adjusted 3 (rows 2, 9, 10), rejected 1 (row 4). Error-class rows: none (all twelve weak).

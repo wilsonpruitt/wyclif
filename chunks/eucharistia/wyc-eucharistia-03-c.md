@@ -33,7 +33,7 @@ Since therefore the subtler [modern doctors]{g:moderni-doctores} see and assert 
 
 > [p. 63] Secundo principaliter arguitur de racione accidentis: nam omne accidens formaliter inherens substancie non est nisi veritas que est substanciam esse accidentaliter alicuius modi, ut hic supponitur, sed nulla talis veritas potest esse sine substancia, sicut nulla creatura potest esse sine Deo, ergo non est cumulus talium accidencium sine subiecto que sit hostia consecrata.
 
-Secondly, [as a main head]{g:principaliter}, it is argued from the account of accident:[^9] for every accident formally inhering in a [substance]{g:substancia} is nothing but a truth, which is "the substance is accidentally of some mode," as is supposed here; now no such truth can be without substance, as no [creature]{g:creatura} can be without God; therefore there is no heap of such [accidents without a subject]{g:accidens-sine-subiecto} that is the consecrated [host]{g:hostia}.
+Secondly, [as a main head]{g:principaliter-secundo}, it is argued from the account of accident:[^9] for every accident formally inhering in a [substance]{g:substancia} is nothing but a truth, which is "the substance is accidentally of some mode," as is supposed here; now no such truth can be without substance, as no [creature]{g:creatura} can be without God; therefore there is no heap of such [accidents without a subject]{g:accidens-sine-subiecto} that is the consecrated [host]{g:hostia}.
 
 ## ¶4 · 64.1–64.11
 

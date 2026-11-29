@@ -45,3 +45,15 @@ Counts: class 1 ×1, class 4 ×2; error ×1, weak ×2.
 ## Totals
 
 06-a: weak 1, error 0 · 06-b: 0 · 06-c: weak 1, error 0 · 06-d: 0 · 06-e: error 1, weak 2.
+
+## Verified and applied 2026-11-28
+
+Opus, each row checked against the Latin and the English in the chunk; CARD.md and GLOSSARY.md consulted. Lint after applying: 58 chunks, 0 problems. No note added or removed; no renumbering; LEDGER.md untouched.
+
+- **Row 1 (06-a 123.26, *sane*): rejected.** In Bernard's *sed sane ad nutum sacerdotis* (Wyclif quotes it without *sed*), *sane* is the affirming adverb, "certainly, indeed"; "indeed" is the usual and defensible rendering. "Rightly" brings in a sense of propriety that the word does not carry here, and the proviso the reviewer wants is already given by *ad nutum … et iussum*.
+- **Row 2 (06-c 129.9, *Suppono autem*): rejected.** Note 7 rules it as a deliberate choice: the *autem* moves from reporting the abbot's chain to Wyclif's reply, and it brings to bear the premiss (the argument is granted valid) from which the reductio runs (*Ex quo patet primo …*). That is "the step that brings a new premiss to bear", so it is "now" under the card. Note 7 stands.
+- **Row 3 (06-e 135.22, *propter ommissionem*): applied-adjusted.** Right problem: "[of it]" could be read as omitting the honour owed. Changed to "and to despise them for their omission [of this]", so "this" points back to "in this" (the duty), and "their" makes the kings the ones who omit it, as note 11 says. Not an error of the Latin, but now it agrees with the note.
+- **Row 4 (06-e 134.31, *principaliter*): applied.** "in this stands, [as a main head]{g:principaliter}, the" became "in this stands [principally]{g:principaliter} the". The adverb qualifies *stat*; it does not mark a division. The shared tag key resolves to two rows. That is a volume-wide glossary matter, not touched here.
+- **Row 5 (06-e 136.26, *pauperibus suis*): applied-adjusted.** Reviewer's bracket rejected: "[the king's] poor, whom [the prelate] had" splits the two pronouns in a way the Latin does not need. It is the prelate who *iniuriatus fuerat*, and the poor are those he fined, the prelate's subjects. Instead, note 14 now gives the alternative: *suis* could be read of the king, the subject of *debet*, but the one who wronged them is the prelate (*quod si prelatus*, next). The English stands.
+
+Tally: applied 1, applied-adjusted 2, rejected 2.

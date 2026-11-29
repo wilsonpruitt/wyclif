@@ -21,3 +21,14 @@ Counts: class 2 ×1, class 4 ×1; weak ×2, error ×0.
 | 4 | 150 (*Nam Canticorum vi*) | *clerici autem ewangelisantes vocantur penne ecclesie* | now the clerics who are [preachers of the gospel]{g:evangelizans} are called the wings of the church | 2 | weak | and the clerics who are [preachers of the gospel]{g:evangelizans} are called the wings of the church | This *autem* only extends the same step (the verse of the dove, then its application); the card keeps "now" for the minor premiss and says a continuative *autem* is "and", not "now". |
 
 Counts: class 2 ×1, class 4 ×1; weak ×2, error ×0.
+
+## Verified and applied 2026-11-28
+
+Opus, each row checked against the Latin and the English in the chunk; CARD.md and GLOSSARY.md consulted. Lint after applying: 58 chunks, 0 problems. No note added or removed; no renumbering; LEDGER.md untouched.
+
+- **Row 1 (06-f, *ad perfectum regis et regni proprium eius officium*): rejected.** *Eius officium* is the bishop's own office, so "proper to the king and the kingdom" misconstrues it. The genitives hang on *ad perfectum* ("to the perfecting of king and kingdom"), and the current "fulfilling to perfection, for the king and the kingdom, his own office" renders that reading fairly. It is not a doubtful construal that needs a C note.
+- **Row 2 (06-f, *quia maioris potestatis*): applied.** "; for it is the authority" became "; because it is the authority". *Quia* gives the reason the objection should not move anyone, and the next sentence's *Sic enim* keeps "For".
+- **Row 3 (06-g, *sibi abscondita*): rejected.** Note 12 (C) already gives the construal: *sibi* is the priest, and his spiritual power is hidden, against the secular power that "lies open to the world". So the choice is not silent. The proposed "hidden to him" would read as "hidden from him", that is, unknown to the priest, which is against the sense.
+- **Row 4 (06-g 150, *clerici autem ewangelisantes*): applied.** "; now the clerics who are" became "; and the clerics who are". The *autem* continues the same exegetical step (dove = church, its wings = the preachers). No *ergo* closes it: *Unde* follows. So under the card it is continuative "and". The change is outside the Douay verse.
+
+Tally: applied 2, applied-adjusted 0, rejected 2.

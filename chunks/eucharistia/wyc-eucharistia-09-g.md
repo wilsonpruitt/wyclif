@@ -27,7 +27,7 @@ And our [teaching]{g:sentencia} takes that saying less tropically than the contr
 
 > [p. 298] Quinto principaliter arguitur contra dicta per hoc quod, si corpus Christi multiplicatur ad omnem punctum hostie, tunc foret ibi non quantum, et cum hoc foret ibi corpus panis quia in signo, ergo foret simul et semel quantum et non quantum, et sic de aliis denominacionibus accidentis.
 
-Fifthly, [as a main head]{g:principaliter}, [it is argued by appeal to]{g:arguitur-per} this against what has been said: that if the body of Christ is multiplied to every point of the [host]{g:hostia}, then it would be there not [quantified]{g:quantus}; and with this the body of the bread would be there, because [it is there] in sign; therefore it would be at once and together quantified and not quantified; and so of the other [namings]{g:denominacio} of an accident.[^10]
+Fifthly, [as a main head]{g:principaliter-secundo}, [it is argued by appeal to]{g:arguitur-per} this against what has been said: that if the body of Christ is multiplied to every point of the [host]{g:hostia}, then it would be there not [quantified]{g:quantus}; and with this the body of the bread would be there, because [it is there] in sign; therefore it would be at once and together quantified and not quantified; and so of the other [namings]{g:denominacio} of an accident.[^10]
 
 ## ¶3 · 298.11–298.21
 

@@ -51,7 +51,7 @@ And it is clear that there is no assumption except of substance; and consequentl
 
 > [p. 150] 2° principaliter obicitur per hoc quod videtur esse distinccio inter humanitatem, naturam, vel formam hominis et personam hominis; cum humanitatem, naturam, et formam hominis Verbum assumpsit,⁵ non personam: et hoc sufficit ad inferendum distinccionem. Oppositum tamen dicit posicio, cum dicit naturam assumptam esse personam Verbi; et sic non videtur quod Verbum hominem assumpsit,⁶ cum omnis homo sit persona, et nullam personam assumpserit.⁶
 
-Second, [as a main head]{g:principaliter}, [it is objected, by appeal to]{g:obicitur-per} this, that there seems to be a distinction between the humanity, nature or form of man and the person of man; since the humanity, nature and form of man the Word assumed, not the person: and this suffices for inferring a distinction. Yet the [position]{g:posicio} says the opposite, since it says that the assumed nature is the person of the Word; and so it does not seem that the Word assumed a man, since every man is a person, and he assumed no person.[^15]
+Second, [as a main head]{g:principaliter-secundo}, [it is objected, by appeal to]{g:obicitur-per} this, that there seems to be a distinction between the humanity, nature or form of man and the person of man; since the humanity, nature and form of man the Word assumed, not the person: and this suffices for inferring a distinction. Yet the [position]{g:posicio} says the opposite, since it says that the assumed nature is the person of the Word; and so it does not seem that the Word assumed a man, since every man is a person, and he assumed no person.[^15]
 
 ## Notes
 

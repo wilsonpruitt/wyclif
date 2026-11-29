@@ -21,7 +21,7 @@ status: translated
 
 > [p. 96] Tercio principaliter argumentatur contra predicta per hoc ‘quod, si omnia debent esse communia, tunc non contingeret rapere aliena, cum quicunque qui usus fuerit bonis Dei, iuste ipsa occupat tamquam sua.’ Hic dicitur quod prima consequencia non valet, cum formaliter sequitur oppositum.
 
-Thirdly, [as a main head]{g:principaliter}, it is argued against what has been said by this: "that, if all things ought to be common, then it could not happen [that anyone] seizes what is another's, since whoever has used the goods of God, [justly]{g:iuste} [occupies]{g:occupare} them as his own." Here the answer is that the first [inference]{g:consequencia} is not valid, since formally the opposite follows.[^1]
+Thirdly, [as a main head]{g:principaliter-secundo}, it is argued against what has been said by this: "that, if all things ought to be common, then it could not happen [that anyone] seizes what is another's, since whoever has used the goods of God, [justly]{g:iuste} [occupies]{g:occupare} them as his own." Here the answer is that the first [inference]{g:consequencia} is not valid, since formally the opposite follows.[^1]
 
 ## ¶2 · 96.20–97.3
 

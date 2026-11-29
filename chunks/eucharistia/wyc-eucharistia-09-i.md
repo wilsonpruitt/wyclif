@@ -33,7 +33,7 @@ And thirdly [it is rejoined]{g:replicatur} by appeal to this: that it is not eff
 
 > [p. 307] Sed sexto principaliter arguitur de mocione et manducacione corporis Christi in hostia et tenetur communiter quod corpus Christi movetur cum hostia et sacramentaliter manducatur et sic in casu exscreatur, evomitur, et a sorice manducatur non solum in suo signo sed in sua essencia.
 
-But sixthly, [as a main head]{g:principaliter}, it is argued about the [motion]{g:mocio} and [eating]{g:manducacio} of the body of Christ in the host; and it is commonly held that the body of Christ is moved with the host and is sacramentally eaten, and so, in a given case, is spat out, vomited up, and eaten by a mouse, not only in its [sign]{g:signum} but in its essence.[^13]
+But sixthly, [as a main head]{g:principaliter-secundo}, it is argued about the [motion]{g:mocio} and [eating]{g:manducacio} of the body of Christ in the host; and it is commonly held that the body of Christ is moved with the host and is sacramentally eaten, and so, in a given case, is spat out, vomited up, and eaten by a mouse, not only in its [sign]{g:signum} but in its essence.[^13]
 
 ## Loserth's side-notes (PD, verbatim; not our translation)
 
