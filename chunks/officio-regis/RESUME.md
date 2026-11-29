@@ -111,4 +111,4 @@
 - (was) Push and deploy recipe: `git push origin main`; then
   `cd ~/wyclif/site/dist && npx vercel deploy --prod --yes --scope wilson-pruitts-projects` (one deploy; check with
   `npx vercel ls wyclif --scope wilson-pruitts-projects`, never re-run). Then curl /officio-regis/ and /cap/11/.
-- ⬜ Still open site-wide: no OG image/tags (pre-existing gap).
+- ✅ OG image + tags added 2026-11-29 (live); works menu lists all seven volumes.
