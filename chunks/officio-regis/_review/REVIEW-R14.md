@@ -20,3 +20,13 @@ Counts: class 1 ×1; weak ×1, error ×0.
 | 3 | 245.33 (approx.) | *et nec eleccione populi nec iure hereditario* | and neither by the election of the people nor by hereditary right. | 1 | weak | and neither by the election of the people nor by hereditary [right]{g:ius}. | First occurrence in the chunk of *ius* (a §A–C key, first occurrence is to be tagged); the tag stands only at 247 (*titulo iuris humani*, "law"). The row is two-sensed (right / law); "right" is the sense here. |
 
 Counts: class 1 ×1, class 4 ×1; weak ×2, error ×0.
+
+## Verified and applied 2026-11-28
+
+Opus, against the Latin, CARD.md and GLOSSARY.md (*sentencia*, *ius*). Lint: 58 chunks, 0 problems.
+
+- **Row 1** (10-e 245.3, *sentencia* "sentence" → "teaching"): **rejected.** n. 12's C note records the reading deliberately (the CONTEXTUAL row's first occurrence, sense picked): this *sentencia* is the operative act that *suspenderet vel diminueret regiam potestatem*, a pronouncement against the king, which the next sentence explains as the pope's attempt *potestatem illam ... diripere*. That is the judicial sense the row gives "sentence"; 245.22 *execucio istius sentencie* (the counsel of the three conclusions) stays "teaching", as the note already says. No change to text or n. 12.
+- **Row 2** (11 245.30, *per hoc pugnaret*): **applied-adjusted.** The supplied "[right]" asserts a claim of right that the Latin does not make (*ius* enters only at *iure hereditario*). Instead of the bare "by this fight", it now reads "would on this ground fight", because *per hoc* refers to the preceding reason (anyone can acquire it).
+- **Row 3** (11 245.33/246, *iure hereditario*): **applied.** This is the chunk's first occurrence of *ius*, in the sense "right": "hereditary [right]{g:ius}". The tag at 247 *titulo iuris humani* ("law") stays, since it leans to the other sense.
+
+Counts: 10-e: 0 applied, 0 adjusted, 1 rejected. 11: 1 applied, 1 adjusted, 0 rejected. No error-class rows. No note added or removed, so LEDGER.md is untouched.

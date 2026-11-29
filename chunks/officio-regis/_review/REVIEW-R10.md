@@ -26,3 +26,20 @@ Counts: class 4 ×2; weak ×2, error ×0.
 ## Latin query (not a row; no English change proposed)
 
 07-d 172.4: *uxore patris sui, **quam** i Cor. v. legitur apostolum propterea sathane tradidisse*: *quam* is feminine, agreeing with *uxore* (or *excomunicacionem*), but the English reads "whom", i.e. the Corinthian (*quem*), as 1 Cor. 5:5 requires. No note records this; plate n0207 or n0208 (p. 172 = leaf 207) would settle whether the print reads *quam* or an OCR flaw for *quem*.
+
+## Verified and applied 2026-11-28
+
+Opus, against the Latin of both chunks, CARD.md and GLOSSARY.md. Lint after: 58 chunks, 0 problems. No note added or removed; numbering unchanged; LEDGER.md untouched.
+
+**07-d**
+- Row 1 (166.23 *mundum non facit leprosum*): **applied**. *Mundum* is the object, *leprosum* the complement; Jerome's sense (the priest does not make lepers, he recognises them) and the parallel "does not bind those who are innocent" agree. English now "does not make a clean man leprous"; one sentence added to n. 3 giving the construal (no new note).
+- Row 2 (167.22 *temporalium*): **applied**. Tag moved to the first occurrence, `[temporal goods]{g:temporalia}`; the later tag at 175.13 removed (first-occurrence rule).
+- Row 3 (173.2 *elemosinas*, our emendation n. 29): **applied**. Tag moved to the first occurrence, `[alms]{g:elemosina}`; the later tag at 175.23 removed.
+
+**07-e**
+- Row 1 (180.8 *permitteret*): **applied**. No *debere* in the clause; the subjunctive states what follows from the king's duty: "he would not permit".
+- Row 2 (180.10 *resisteret*): **applied**, as row 1: "the king would resist".
+
+**Latin query 172.4 (*quam*)**: settled on the plate (n0207; the word stands at 172.3 in the print's numbering). The print reads *quam* clearly, with no figure and nothing at the foot. The print governs and *quam* construes (with *uxore*), so it is translated as printed: "his father's wife, the woman whom, as 1 Cor. 5 reads, the apostle … delivered to Satan". Folded into n. 25 (now **S/T/C.**, at the end of the same run on 1 Cor. 5): so printed; 1 Cor. 5:5 and the next sentence's *iste Corinthius … emendatus* show that Wyclif means the man; perhaps a slip for *quem*; not emended. Added to the transcription notes' plate readings.
+
+Totals: 07-d 3 applied, 0 adjusted, 0 rejected; 07-e 2 applied, 0 adjusted, 0 rejected. No error-class rows.
