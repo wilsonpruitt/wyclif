@@ -94,5 +94,19 @@
 - Close-out done so far: headnote states the +32 numbering and the unheaded ch. III, † corrected; *Finitur, De Officio
   Regis* added as 12-e ¶2; bible.py DR_FIX (Rom. 13:1, Eph. 4:12); `_verify/apply.py` accepts unlettered ids (`11`).
 
-## ▶ NEXT: stage 9 four-class review (scope = Wilson's call), then stage 10 site (⛔ deploy only on his OK)
-- Prompts ready: `CLOSEOUT-PROMPTS.md` (§ R Sonnet reading, § V Opus verify-and-apply).
+## ✅ Stage 9 DONE 2026-11-28 (Wilson: "A" = all 58 chunks)
+- 15 Sonnet readings (`_review/REVIEW-R01..R15.md`, ≈ 2.3M) + 11 Opus verify-and-apply passes (≈ 1.0M): ~10 error rows
+  (e.g. 03-b *gracia huius officii*, 04-a 69.23 *assumpti*, 06-e 135.22, 08-c 202 *solum*, 12-c 269 / 271 *enim*) and
+  ~95 weak rows; every row ruled (applied / adjusted / rejected, logged at the end of each review file).
+- Also: `{g:principaliter}` "as a main head" tags → `{g:principaliter-secundo}` in ALL volumes (31; the shared key
+  rendered "principally"); stale "proposed / no row" notes conformed; card *carnifex* = butcher, *edificacio* = building up.
+- **Volume total ≈ 18.3M** (B+ 3.1M · stage 7 ≈ 11.8M · stage 9 ≈ 3.4M) against the 18M estimate.
+
+## ✅ Stage 10 (site) BUILT locally 2026-11-28 — ⛔ NOT pushed, NOT deployed
+- `site/build.py`: works entry (Pollard and Sayle, 1379, leaf + 35), partless chapter 11 (`cap/11/`), READ_NOW;
+  scrub() now strips crop-read labels ([SUB], "pos re-keyed"), "bt" → "the transcription", O ledger ids (site-wide:
+  also cleans 29 *Civ. dom.* pages at the next deploy). Built: 58 chunks, 281 page anchors; dist grep clean.
+- ⬜ Push (58+ local commits) and deploy each need Wilson's OK: `git push origin main`; then
+  `cd ~/wyclif/site/dist && npx vercel deploy --prod --yes --scope wilson-pruitts-projects` (one deploy; check with
+  `npx vercel ls wyclif --scope wilson-pruitts-projects`, never re-run). Then curl /officio-regis/ and /cap/11/.
+- ⬜ Still open site-wide: no OG image/tags (pre-existing gap).
