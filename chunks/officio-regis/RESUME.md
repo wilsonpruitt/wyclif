@@ -81,4 +81,18 @@
   ⬜ `[verify]` items; (5) `bible.py` Douay text faults reported: Rom. 13:1 ("and those that are ordained"), Eph. 4:12 ("word" for "work"): check the source file; (4) earlier chunks (01-a…05-g) may carry Wyclif chapter numbers glossed as other works: grep
   'capitulo' references in notes and conform to the +32 rule.
 
-## ▶ NEXT: continue WAVES.md from W5; close-out (stage 9) and site (stage 10, ⛔ deploy OK) after
+## ✅ Stage 7 DONE 2026-11-28 — all 58 chunks translated, every wave checked (connectives + ledger) and applied
+- Measured (agent reports): translation 23 Opus agents ≈ 5.1M · connectives 23 Sonnet ≈ 1.85M (≈ 12 changes in ~950
+  occurrences) · ledger 23 Opus ≈ 4.9M (~410 rows; ~60 loci corrected, ~25 untraced) ⇒ stage 7 ≈ 11.8M (≈ 152 per
+  Latin word, against Civ. dom.'s 183). With B+ 3.1M the volume so far ≈ 14.9M (estimate 18M).
+- Rulings this stage (all in CARD/GLOSSARY): Wyclif's chapter numbers = this book's + 32; canon incipits as titles;
+  `†…†` = a run one MS omits (p. 214), not a crux; proditor / satrapa / donarium CONTEXTUAL; A/B readings followed where
+  the source confirms them (48.18, 54.17, 80.21, 88.21, 123.21, 144.22 …); source-backed emendations (43.26 pectore,
+  85.18 praeter, 90.12 vertuntur, 111.20 Iuda, 188.18 legum, 194.27 asserit).
+- bt fixes found by translators: folio `*`, empty `[ ]` → `[…]` (bplus keeps it a word), 68.25 viᵗⁱ, 69.4 wltfacere,
+  71.35 tyrranni, 169.2 ink fleck, 267.22 medium.
+- Close-out done so far: headnote states the +32 numbering and the unheaded ch. III, † corrected; *Finitur, De Officio
+  Regis* added as 12-e ¶2; bible.py DR_FIX (Rom. 13:1, Eph. 4:12); `_verify/apply.py` accepts unlettered ids (`11`).
+
+## ▶ NEXT: stage 9 four-class review (scope = Wilson's call), then stage 10 site (⛔ deploy only on his OK)
+- Prompts ready: `CLOSEOUT-PROMPTS.md` (§ R Sonnet reading, § V Opus verify-and-apply).

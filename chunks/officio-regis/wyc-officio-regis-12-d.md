@@ -37,7 +37,7 @@ Now, third, [as a main head]{g:principaliter}, it is argued against one who admi
 
 [^6]: **C/T.** *Gwerratim*: an adverb from *gwerra*, construed with *viatori*, the wayfarer who wars (it may go with *coniungitur*, "joined in the manner of war"). *Illud* is the bodily war, *prius bellum* the spiritual war, named first; *ipsum*, the bodily war, is to be put off. A omits *in* before *infinitum* and reads *aggravatur*.
 
-[^7]: **S.** Job 40:27 (the editors' margin gives Job 41:8, the English numbering); Wyclif *non addas quicquam ultra loqui* for the Vulgate's *nec ultra addas loqui*, Douay kept. *Exponunt doctores*: perhaps Gregory, *Moralia* XXXIII, on this verse (LEDGER O12d-1, to be checked).
+[^7]: **S.** Job 40:27 (the editors' margin gives Job 41:8, the English numbering); Wyclif *non addas quicquam ultra loqui* for the Vulgate's *nec ultra addas loqui*, Douay kept. *Exponunt doctores*: Gregory, *Moralia* XXXIII.19.35–36, on this verse (PL 76, 696B–697C): the hidden enemy's war is the graver, *bella occulti adversarii graviora ponderemus* (LEDGER O12d-1, verified).
 
 [^8]: **S/T.** Echoes Matt. 10:36, "a man's enemies shall be they of his own household" (Douay). A reads *domino* for *dominio et*; B *corrigendo* for *corripiendo* in the next sentence. The parenthesis that follows is the editors'.
 
@@ -45,7 +45,7 @@ Now, third, [as a main head]{g:principaliter}, it is argued against one who admi
 
 [^10]: **S.** Rom. 8:28, Wyclif *timentibus* for *diligentibus* (Douay "to them that love God"), translated as his. Matt. 10:23, "flee into another" (Douay), given in indirect form.
 
-[^11]: **S/C.** *Procuracio*: the seeking out of martyrdom (the *procurement* row). Martin: his offer to stand unarmed before the enemy (Sulpicius Severus, *Vita Martini* 4; LEDGER O12d-2, to be checked); Bernard: not identified (LEDGER O12d-3, to be checked). *Intendendo eminenciori caritati* is construed with *ponere*; it may go with *proficeret*, "profit the church more by attending to a more eminent charity".
+[^11]: **S/C.** *Procuracio*: the seeking out of martyrdom (the *procurement* row). Martin: his offer to stand unarmed before the enemy (Sulpicius Severus, *Vita Martini* 4, PL 20, 162D–163A: *crastina die ante aciem inermis astabo … hostium cuneos penetrabo securus*; LEDGER O12d-2, verified); Bernard: not identified (LEDGER O12d-3, untraced). *Intendendo eminenciori caritati* is construed with *ponere*; it may go with *proficeret*, "profit the church more by attending to a more eminent charity".
 
 [^12]: **C/T.** *Inhabiles*: unqualified for martyrdom; sin, not the right of war, is why a secular may resist. *A malo*: it is by reason of evil that knighthood's office seems meritorious, not of itself. B reads *violente*.
 
@@ -65,7 +65,7 @@ Now, third, [as a main head]{g:principaliter}, it is argued against one who admi
 
 [^20]: **S/C/T.** 1 John 5:19 (Douay "the whole world is seated in wickedness"). *Sophisticatur*: the *sophisticare* row, counterfeit, as metal is debased. A reads *arguuntur* for *arguunt*. In the second argument *potissime modo* is construed as "most of all, now"; it may be one phrase, "in the most powerful manner".
 
-[^21]: **S/C/T.** *De maioritate et obediencia*: the title of the Decretals on the precedence of spiritual power over temporal (X 1.33, form ours) and its commentators; construed as the title under the card's canon rule, not "of greatness and obedience" (LEDGER O12d-4, to be checked). A reads *consideraret*.
+[^21]: **S/C/T.** *De maioritate et obediencia*: the title of the Decretals on precedence and obedience (X 1.33, form ours), whose c. 6 *Solitae* (Innocent III, 1201; Friedberg II, 196) sets the empire beneath the priesthood, and its commentators; construed as the title under the card's canon rule, not "of greatness and obedience" (LEDGER O12d-4, verified). A reads *consideraret*.
 
 [^22]: **C.** *Suppeteret eis unde*: construed of the seculars, who would then have the means to hire a minister without simony. *Detencio curati a cura pastorali*: the curate held back from his cure (the *detencio* row, used of withheld tithes). *Curatus*: a priest with the cure of souls. The three sides answer the three arguments of the clergy above.
 
@@ -73,15 +73,15 @@ Now, third, [as a main head]{g:principaliter}, it is argued against one who admi
 
 [^24]: **T/C.** *Clerus nec sua* is the editors' emendation; A and B read *nec clerus suus nec*, "that neither his clergy …"; A also reads *consinuat* for *consumat*. *Talium comitivam*: the retinue of such men, men of war. *Late descendere*: the broad way of Matt. 7:13.
 
-[^25]: **S/T.** *Vim vi repellere licet*: the civil law's maxim (Digest 43.16.1.27; cited in the Decretals, X 5.12.18 *Si vero*; forms ours) (LEDGER O12d-5, to be checked). In the sixth counsel A reads *olus* for *oculus* (plate n0312); *suo officii* is the print's, for *sui officii*.
+[^25]: **S/T.** *Vim vi repellere licet*: the civil law's maxim (Digest 43.16.1.27, *idque ius natura comparatur*; in the Decretals, *vim vi repellere omnes leges et omnia iura permittant*, X 5.12.18 *Significasti* and X 5.39.3 *Si vero*; forms ours) (LEDGER O12d-5, verified, corrected). In the sixth counsel A reads *olus* for *oculus* (plate n0312); *suo officii* is the print's, for *sui officii*.
 
 [^26]: **S/T.** Matt. 12:18–21 (Isa. 42:1–4), Douay save where Wyclif's text departs: *electus* added ("chosen"); *lignum* "wood" for the Vulgate's *linum* (Douay "smoking flax"); *eiciatur* passive for *eiciat*. *Lignum* stands in the print with nothing at the foot (plate n0312), here and in the exposition at 277.35; Wyclif's own exposition at 279.13 reads *linum*. *Rex pacificus*: Christ, the peaceful king (12-b).
 
 [^27]: **T/C.** *Petiit* is the editors' correction; A and B read *peccit* (plate n0312). *Ut lignum fumigans* is construed with the simple, in whom charity smoulders.
 
-[^28]: **S/C/T.** Gratian, D. 8 c. 9 *Si solus Christus* (form ours), from Cyprian, *Ep.* 63.14 (LEDGER O12d-6, to be checked). Isa. 29:13 in the form of Matt. 15:9 (Douay "teaching doctrines and commandments of men"), in Cyprian's order; A omits *dicens*. *Mille pedagogi* recalls 1 Cor. 4:15, "ten thousand instructors" (Douay). *Sentencia*: teaching (CONTEXTUAL row), Cyprian's; *illi* is God's law.
+[^28]: **S/C/T.** Gratian, D. 8 c. 9 *Si solus Christus* (form ours; Friedberg I, 15–16), from Cyprian, *Ep.* 63.14 (PL 4, 385A; LEDGER O12d-6, verified). Isa. 29:13 in the form of Matt. 15:9 (Douay "teaching doctrines and commandments of men"), in Cyprian's order; A omits *dicens*. *Mille pedagogi* recalls 1 Cor. 4:15, "ten thousand instructors" (Douay). *Sentencia*: teaching (CONTEXTUAL row), Cyprian's; *illi* is God's law.
 
-[^29]: **C/R.** The right of sanctuary: churches that shelter criminals, defended from the asylum of pagan temples. Wyclif argued against it in *De ecclesia* after the killing in Westminster Abbey in August 1378 (LEDGER O12d-7, to be checked).
+[^29]: **C/R.** The right of sanctuary: churches that shelter criminals, defended from the asylum of pagan temples. Wyclif argued against it in *De ecclesia* after the killing in Westminster Abbey in August 1378 (ch. 7, ed. Loserth, pp. 142–143, from Exod. 21:14, *ab altari meo evellas eum*; ch. 10, p. 218, *tutela facinorosorum*; LEDGER O12d-7, verified).
 
 [^30]: **S/C.** Prov. 30:15, "The horseleech hath two daughters" (Douay), as in 12-c. *Scola* is the print's (plate n0313): the school of the endowed clergy, set against the *scola Cristi*; the construal is ours.
 
@@ -91,7 +91,7 @@ Now, third, [as a main head]{g:principaliter}, it is argued against one who admi
 
 [^33]: **C.** The chariot figure: the curates should pull in Christ's chariot, but the strongest horses go backward. *Aurigati*: harnessed, yoked as a team. *Aurigam cesaream*, feminine, is construed as the chariot; it may be the charioteer, the caesarean driver.
 
-[^34]: **S/T.** *In solucione quarti argumenti*: not located (LEDGER O12d-8, to be checked); *dictumest* is the print's (plate n0314). Jer. 48:10, Wyclif *Dei* for *Domini* (Douay "the work of the Lord"); the second clause is his, in place of the Vulgate's "cursed be he that withholdeth his sword from blood". B reverses *iniuria sua* in the next sentence.
+[^34]: **S/T.** *In solucione quarti argumenti*: not located; no fourth argument is numbered in this chapter; the nearest are the answer to the clergy's three arguments at 276, the caesarean endowment and the curate held back from his cure, and the reply at 278.20–31 to those who argue for endowing the church (LEDGER O12d-8, untraced); *dictumest* is the print's (plate n0314). Jer. 48:10, Wyclif *Dei* for *Domini* (Douay "the work of the Lord"); the second clause is his, in place of the Vulgate's "cursed be he that withholdeth his sword from blood". B reverses *iniuria sua* in the next sentence.
 
 [^35]: **C/T.** The birds are those the church's net should take (Matt. 13:47), frightened off by the clergy. *Vendicat dominancius ministrari*: claims, in more lordly fashion, to be served (the comparative of *dominanter*). A reverses *quis plus*.
 
