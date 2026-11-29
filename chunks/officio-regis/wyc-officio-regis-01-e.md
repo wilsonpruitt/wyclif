@@ -53,6 +53,6 @@ Now further, it is clear from what has often been said that such men would not r
 
 - **Margin matter not reproduced:** the editors' scripture references (1 Pet. 4:11; Rom. 9:21; 2 Tim. 2:20) and their English abstract; the folio sigla and B's paragraph letters.
 - **Variants** (complete against the page-foot apparatus; the feet of pp. 15 and 17 read on the plates n0050, n0052): 15.34 *episcopali*: B *temporali* (n. 1); 16.9 *dignitatis*: B *dignitas*; 16.10 *non*: A *vero*; 16.11 *foret*: A *fore* (n. 2); 16.16 *concedo*: A *concedendo*; 16.18 *quandocunque*: A *quaecunque* (n. 3); 16.29 *possimus*: A *possumus*; 16.31 *earum*: A *eorum* (n. 4); 17.7 *est*: *mult. est.* (no siglum) (n. 6); 17.26 *nominetenus*: B *vocetenus*; 17.27 *habent*: A, B *habentem*; *regendum*: B *regnandum* (n. 9). The foot of p. 18 belongs to 01-f.
-- 16.4, 17.11, 17.13: the print's folio asterisks stand in the established Latin (*discolos \**, *honorandi. \**, *sed \**); not translated. 17.32 *et racionabiliter laudandus*: so the plate (n0052) (n. 9).
+- 16.4, 17.11, 17.13: the print has folio asterisks (after *discolos*, *honorandi.*, *sed*); they mark a change of manuscript folio, are not words, and are dropped from the Latin. 17.32 *et racionabiliter laudandus*: so the plate (n0052) (n. 9).
 - The editors' italic runs on p. 16 (1 Pet. 4:11) are followed as the quotation bounds.
 - **Stood by rule:** none.

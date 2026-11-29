@@ -47,8 +47,8 @@ def tx(s, lang, notes=None, foot=False):
         s = re.sub(r'\[p\. (\d+)\]\s*', lambda m: ph(f'#pg[{m.group(1)}];'), s)
     else:
         s = re.sub(r'\[(\d{1,3})\]\s*', lambda m: ph(f'#pg[{m.group(1)}];'), s)
-    s = re.sub(r'\*\*(.+?)\*\*', '\x05\\1\x04', s)
-    s = re.sub(r'(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])', '\x03\\1\x04', s)
+    s = re.sub(r'\*\*(.+?)\*\*', '\x05\\1\x04', s, flags=re.S)
+    s = re.sub(r'(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?!\*)', '\x03\\1\x04', s, flags=re.S)   # spans may wrap lines; *sed*s and *Tales*³ close too
     s = re.sub(r'`([^`]+)`', r'\1', s)
     s = esc(s)
     s = s.replace('\x03', '#emph[').replace('\x05', '#strong[').replace('\x04', '];')
@@ -68,7 +68,7 @@ def para(markup):
 
 # ------------------------------------------------------------------ structure
 def heading_text(c):
-    h = B.TITLE_RE.sub('', c['title'])
+    h = B.TITLE_RE.sub('', c['title']).replace('*', '')                 # the site drops italic markers in headings too
     return h[:1].upper() + h[1:]
 
 
@@ -77,7 +77,8 @@ def chapter_key(c):
     if B.WORK == 'dialogus':
         return 'Epilogue' if 'epil' in cid else f'Chapter {int(cid.split("-")[-1])}'
     ch = B.cparts(cid)[0]
-    return 'Prologue' if ch == 'prol' else 'Compendium' if ch == 'comp' else f'Chapter {int(ch)}'
+    return ('Prologue' if ch == 'prol' else 'Compendium' if ch == 'comp' else 'Registrum' if ch == 'reg'
+            else 'De eucharistia et penitencia' if ch == 'pen' else 'Questio ad fratres' if ch == 'quest' else f'Chapter {int(ch)}')
 
 
 def part_label(c):
@@ -85,7 +86,13 @@ def part_label(c):
         cid = c['fm']['chunk_id']
         return ('Part ' + ('one' if cid.endswith('a') else 'two')) if 'epil' in cid else ''
     ch, part = B.cparts(c['fm']['chunk_id'])
-    return '' if ch == 'prol' else 'Part ' + str(ord(part) - 96)
+    if ch == 'quest' or not part:                                      # a single text; a chapter that is one chunk (De off. reg. 11)
+        return ''
+    if ch == 'pen':                                                    # De eucharistia et penitencia: chapters 1-6
+        return f'Chapter {int(part)}'
+    if ch == 'prol' and B.WORK != 'eucharistia':                       # one prologue chunk (De eucharistia's has parts)
+        return ''
+    return 'Part ' + str(ord(part) - 96)
 
 
 def groups(chunks):
@@ -265,10 +272,12 @@ def build_typst(work, edition):
         lede = ('John Wyclif’s dialogue between Truth and Falsehood on whether the church should own property, '
                 'written in 1379. The Latin of Alfred Pollard’s edition, with a new English translation and notes.')
     else:
-        nch = len({chapter_key(c) for c in chunks if chapter_key(c) not in ('Compendium', 'Prologue')})
-        lede = re.sub(r'<[^>]+>', '', w['lede']).replace('\n', ' ').format(chapters=nch, parts=sum(1 for c in chunks if chapter_key(c) not in ('Compendium', 'Prologue')), words=0)
-        lede = re.sub(r'\s*about 0 words of English\.', '', lede)
-    year_ed = {'dialogus': '1886', 'ecclesia': '1886', 'potestate-pape': '1907', 'incarnacione': '1886'}[work]
+        numbered = [c for c in chunks if chapter_key(c).startswith('Chapter ')]          # as the site counts them
+        lede = re.sub(r'<[^>]+>', '', w['lede']).replace('\n', ' ').format(
+            chapters=len({chapter_key(c) for c in numbered}), parts=len(numbered), words=0)
+        lede = re.sub(r'[,;]?\s*about 0 words of English\.', '.', lede)             # word counts exist only after the HTML render
+    year_ed = {'dialogus': '1886', 'ecclesia': '1886', 'potestate-pape': '1907', 'incarnacione': '1886',
+               'eucharistia': '1892', 'civ-dom-1': '1885', 'officio-regis': '1887'}[work]
     foot = edition == 'english'
     title = f'{name}: ' + ('Latin and English' if edition == 'bilingual' else 'English')
     out = [PREAMBLE, (BILINGUAL if edition == 'bilingual' else ENGLISH).replace('__TITLE__', title).replace('__SHORT__', name), FRONT]
