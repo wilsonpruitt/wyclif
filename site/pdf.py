@@ -1,6 +1,8 @@
 """Build PDFs of the finished Wyclif works with typst, from the same chunks the site reads.
 
-    cd ~/wyclif && python3 site/pdf.py dialogus [bilingual|english|both]   -> pdf/<work>-<edition>.pdf
+    cd ~/wyclif && python3 site/pdf.py dialogus [bilingual|english|both]   -> pdf-staged/<work>-<edition>.pdf
+
+To PUBLISH a work's PDFs: cp pdf-staged/<work>-*.pdf pdf/ (the site build links and ships whatever is in pdf/).
 
 Reuses site/build.py's parser (scrub, curly, speeches, parse, load_work), so the PDF and the site cannot
 disagree about the text. Editions: 'bilingual' (landscape, Latin | English, side-notes in a rail, notes at
@@ -13,7 +15,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import build as B                                                # noqa: E402  (importing does not build)
 
-PDF_DIR = os.path.join(B.ROOT, 'pdf')
+PDF_DIR = os.path.join(B.ROOT, 'pdf-staged')                  # STAGING: build.py only publishes what is copied into ~/wyclif/pdf/
 SPECIAL = {c: '\\' + c for c in '\\#$*_@<>[]~`'}
 ESC = re.compile('[' + re.escape(''.join(SPECIAL)) + ']')
 
