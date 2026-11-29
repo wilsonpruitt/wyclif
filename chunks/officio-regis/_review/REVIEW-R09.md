@@ -33,3 +33,13 @@ Counts: class 2 ×1, class 4 ×1; weak ×2, error ×0.
 ## Totals
 
 07-a: 1 weak. 07-b: 1 error (connective), 1 weak. 07-c: 2 weak. Tags checked against GLOSSARY keys named in the notes; no class 1 or class 3 fix found.
+
+## Verified and applied 2026-11-28
+
+Opus, each row read against the Latin and English in the chunk, CARD.md connective rule and the wave-14 connective check (`_connectives/RESULTS-14.md`). No note added or removed; no renumbering; no LEDGER.md row touched. Lint: 58 chunks, 0 problems.
+
+- **Row 1** (07-a, 154.17), **applied.** *Decretum autem sequens* sets the canon against the gloss (wages to be paid vs. *nec ab ecclesia partem suscipere*): adversative. "and the following decree" → "but the following decree".
+- **Row 2** (07-b, 159.1), **applied.** An *igitur* does follow (*Numerus igitur cleri …*): the *sed* question is the step that carries the warning (froward consumption of a third of the goods) to the conclusion, not a contrast. "But what would" → "Now what would". Note 4 ("the minor, 'now'") stands. This reverses wave 14's "Now → But" at 159, whose reasoning ("no *ergo* closes it") does not hold against the Latin.
+- **Row 3** (07-b, 160.30), **applied-adjusted.** Right problem ("thought to profit" reads as a failed intention), but the proposal's present tense breaks the sequence with *viderentur*: "those who thought they were profiting their clergy". Added to n. 11: *Putantes se proficere*, what they believed they were doing, set against *viderentur … officere*.
+- **Row 4** (07-c, 163.27), **rejected.** No *ergo / igitur / ideo* follows this *sed*: *Sic enim* gives its reason, and the next *igitur* (163.31) belongs to the *Item* argument. The *sed* answers the papal assignee who must be admitted as liege: "But" stands (wave 14 upheld). Note 3 conformed instead: *Sed rex non permitteret*: "but", against the papal assignee who must be admitted as liege; no *ergo* follows (*Sic enim* gives the reason).
+- **Row 5** (07-c, 164.21), **applied-adjusted.** Dative *suis legiis* + *ut vacent … et dimittant* is the content of a command; supplied "[to command]" rather than "[to enjoin]", to answer the pope's *mandantis oppositum* in the same sentence: "ought [to command] his [lieges]{g:legii} that they give themselves …". N. 7 conformed (the supply and why).
