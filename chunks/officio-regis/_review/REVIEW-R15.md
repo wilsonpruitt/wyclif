@@ -62,3 +62,40 @@ Counts: class 1 ×1, class 2 ×2, class 4 ×2; weak ×5.
 | 20 | 281 | *sic utrumque membrum ecclesie debet* | so each member of the church ought | 4 | weak | so both members of the church ought | *Utrumque* is "each of the two": the two members of the church (clergy and seculars), set against the one horseleech; "each member" loses the pair. |
 
 Counts: class 4 ×1; weak ×1.
+
+## Verified and applied 2026-11-28
+
+Opus, every row read against the Latin and the English in the chunk; CARD.md and GLOSSARY.md rows checked per term. Lint: 58 chunks, 0 problems.
+
+**12-a**
+- 1 applied: "the sin of [those on the road]{g:viantes}" (GLOSSARY *viantes*, kept apart from *viator*).
+- 2 applied-adjusted: "for the honour of the [age]{g:seculum}"; the tag moved here from 263 (the chunk's first *seculum*), 263 now reads plain "the age".
+- 3 applied: "with [exacting]{g:exaccio} laid aside" (the *exaccio* row names the act; *exacciones* "exactions" is the plural row).
+- 4 applied: English unchanged; new **T** n. 9 at "slaying his neighbour." (*habet* + infinitive, "[the warrant]" our supply). Old nn. 9–21 renumbered 10–22, with every "(n. N)" in the chunk's variant list and the LEDGER rows O12a-4 … O12a-11 (n. 9→10, 12→13, 13→14, 15→16, 17→18, 20→21).
+- 5 applied: "a wrong done to God" (*iniuriam* is in the Latin; not a supply).
+- Query (Chrysostom *ipsa natura est hominum*): no change. PG 56 (n. 13) has *creaturae sunt omnium rerum*, so the genitives may hang on *natura* / *creatura*, but "the mistress of all justice for men" says the same thing; taste, not construal.
+
+**12-b**
+- 6 applied: "they [wage war]{g:bellare} for [peace]" (*bellare*, wave 23; tag at the chunk's first *bellare*).
+- 7 rejected: *Sed Eph. 2° testatur apostolus* is not adversative ("but" opposes nothing); it brings the text that Christ is "our peace" to bear on the argument for the mean, the step the card's "now" covers ("the step that brings a new premiss to bear"). "Now" stands.
+
+**12-c**
+- 8 applied (error, class 4): "a [wrong]{g:iniuria} done by the one warred upon"; the **C** point (the genitive, and why the war-maker must forgive a wrong done to him, Matt. 18:15, 21) added to n. 4, the note on this passage; no renumbering.
+- 9 applied: "of the lawful reproof of anyone, by which it invades" (*qua*, ablative relative on *correpcione*, not "whom").
+- 10 applied: "in a mystical [sense]{g:sensus}" (the *sensus* row: *sensus misticus* stays "sense").
+- 11 applied-adjusted: English kept (the Word as "the Truth" and "the Speech of the Father" is the reading the passage needs: eternal Truth against the truth sprung from the earth, and *sermo Patris* is the Son's title); the reviewer's rewording is not adopted. The **C** note it asked for (one *qui* in the Latin; strictly the Spirit would be the subject) added to n. 9, the note on this passage.
+- 12 applied: "[exposes]{g:detegere}".
+- 13 applied: "the art of [waging war]{g:bellare}" (*bellandi*; tagged, the chunk's first *bellare*).
+- 14 applied (error, class 2): "For hence too God showed" (*Et hinc enim*: *enim* "for", never "indeed").
+
+**12-d**
+- 15 rejected: *Sed 3° principaliter arguitur* opens the third main head, the card's "next step" (*sed / autem* marking the minor premiss or next step: "now"); "but" would set it against the second head, which it continues. "Now" stands.
+- 16 rejected: *inimici … hominibus* is the dative with *inimici*, "enemies to men", echoing Matt. 10:36 *inimici hominis domestici eius* (n. 8 cites it); "crueller than men" makes the comparison nonsense (the enemies are men). The English stands.
+- 17 applied: "in this [meaning]{g:sensus} the doctors expound" (*sensus* of words: "meaning").
+- 18 rejected: *Theologus autem examinatus* opens the theologian's seven counsels, a new step after the clergy's renunciation, not an extension of it; "now" by the card.
+- 19 applied: English unchanged; n. 29 (anchored at this sentence) now **C/R/T.** and says *privilegiare* has no object in the Latin, "[our churches]" our supply, with the alternative object *facinorosos*.
+
+**12-e**
+- 20 applied-adjusted: "so each of the two members of the church ought" (keeps the distributive *utrumque* and the pair; "both members" loses the "each").
+
+Totals: applied 13 (rows 1, 3, 4, 5, 6, 8, 9, 10, 12, 13, 14, 17, 19), applied-adjusted 3 (2, 11, 20), rejected 4 (7, 15, 16, 18).
