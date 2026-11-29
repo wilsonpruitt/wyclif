@@ -15,16 +15,16 @@ for r in rows:
     assert m, rid
     new = f'| {rid} | {m.group(1)} | {m.group(2)} | {stat} | {how.replace("|", "/")} (see `{res}`) |'
     L = L[:m.start()] + new + L[m.end():]
-    want = chg.count(' → '); got = sum(len(re.findall(r'"((?:[^"\\]|\\.)*)" → "((?:[^"\\]|\\.)*)"', cm.group(2))) for cm in re.finditer(r'((?:\d\d-[a-z]|reg-[a-d]|prol)) n\d+: ((?:"(?:[^"\\]|\\.)*" → "(?:[^"\\]|\\.)*"(?: and )?)+)', chg))
+    want = chg.count(' → '); got = sum(len(re.findall(r'"((?:[^"\\]|\\.)*)" → "((?:[^"\\]|\\.)*)"', cm.group(2))) for cm in re.finditer(r'((?:\d\d(?:-[a-z])?|reg-[a-d]|prol)) n\d+: ((?:"(?:[^"\\]|\\.)*" → "(?:[^"\\]|\\.)*"(?: and )?)+)', chg))
     if want != got and got == 0 and want == 1:
-        fm = re.match(r'((?:\d\d-[a-z]|reg-[a-d]|prol)) n\d+: "?(.*?)"? → "?(.*?)"?$', chg.strip())
+        fm = re.match(r'((?:\d\d(?:-[a-z])?|reg-[a-d]|prol)) n\d+: "?(.*?)"? → "?(.*?)"?$', chg.strip())
         if fm:
             fo, fn = fm.group(2).replace('\\"', '"'), fm.group(3).replace('\\"', '"')
             ff = f'chunks/officio-regis/wyc-officio-regis-{fm.group(1)}.md'; fs = open(ff).read()
             if fs.count(fo) == 1:
                 open(ff, 'w').write(fs.replace(fo, fn)); nch += 1; print(f'FALLBACK {rid}: applied unquoted change'); continue
     if want != got: print(f'WARN {rid}: {want - got} note change(s) not parsed (unescaped quotes?) — apply by hand')
-    for cm in re.finditer(r'((?:\d\d-[a-z]|reg-[a-d]|prol)) n\d+: ((?:"(?:[^"\\]|\\.)*" → "(?:[^"\\]|\\.)*"(?: and )?)+)', chg):
+    for cm in re.finditer(r'((?:\d\d(?:-[a-z])?|reg-[a-d]|prol)) n\d+: ((?:"(?:[^"\\]|\\.)*" → "(?:[^"\\]|\\.)*"(?: and )?)+)', chg):
         f = f'chunks/officio-regis/wyc-officio-regis-{cm.group(1)}.md'
         s = open(f).read()
         for old, new_ in re.findall(r'"((?:[^"\\]|\\.)*)" → "((?:[^"\\]|\\.)*)"', cm.group(2)):
