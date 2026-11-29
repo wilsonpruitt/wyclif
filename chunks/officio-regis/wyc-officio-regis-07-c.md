@@ -25,9 +25,9 @@ The second law, by which stability would be rendered to the [kingdom]{g:regnum},
 
 ## Notes
 
-[^1]: **S/T/G.** 1 Pet. 5:3 (Douay). *Principem pastorum*: 1 Pet. 5:4, Douay "the prince of pastors", Christ, whose word the epistle gives; Wyclif may mean Peter. 163.12 *gregis*: B adds *et*. *Dominantes*: "lording it" (the *dominari* row, with a negative). *Ut dixi superius*: not located here (LEDGER O07c-1, to-verify). Job 34:30, Douay "Who maketh a man that is a hypocrite to reign for the sins of the people", recast by Wyclif.
+[^1]: **S/T/G.** 1 Pet. 5:3 (Douay). *Principem pastorum*: 1 Pet. 5:4, Douay "the prince of pastors", Christ, whose word the epistle gives; Wyclif may mean Peter. 163.12 *gregis*: B adds *et*. *Dominantes*: "lording it" (the *dominari* row, with a negative). *Ut dixi superius*: pp. 72–73 (04-a), the theologians who teach the people *obedienciam … deo et regi* and declare *ius regis et famam sui ac regni* (LEDGER O07c-1, verified). Job 34:30, Douay "Who maketh a man that is a hypocrite to reign for the sins of the people", recast by Wyclif.
 
-[^2]: **S/C/T/R.** *Libro vi° De pastorali officio*: either Wyclif's separate *De officio pastorali* or a sixth book of his *Summa* on the pastoral office; the title is italicised as his, the reference not located here (LEDGER O07c-2, to-verify). 163.20 *causa*: A *tam*. 163.20 *regem*: A's margin *Conclusio*. *In hac parte*: in seeing curates resident. *Iudices*: the bishops as judges of their clergy.
+[^2]: **S/C/T/R.** *Libro vi° De pastorali officio*: Wyclif's separate *De officio pastorali*, I.11 (ed. Lechler 1863, 19–20), against the curate who *residet per vicarium*, so the editors' index; *libro vi°* fits neither that treatise (two parts) nor the *Summa*, whose sixth book is *De veritate sacrae scripturae*, and stands as printed (LEDGER O07c-2, verified). 163.20 *causa*: A *tam*. 163.20 *regem*: A's margin *Conclusio*. *In hac parte*: in seeing curates resident. *Iudices*: the bishops as judges of their clergy.
 
 [^3]: **C/G.** *Alienigenam*: "foreigner" (its row), the alien holder of an English benefice. *Familiaris*: a member of the pope's household. *Ab eo*: by the pope. *Legius homo regis*: "the king's liege man" (the *legii* row). *Sed rex non permitteret*: the step that applies the rule, "now". *Discolare*: "turn froward" (cf. *discolisare* and the *discoli* row).
 
@@ -35,9 +35,9 @@ The second law, by which stability would be rendered to the [kingdom]{g:regnum},
 
 [^5]: **T/C.** 164.6 *posset*: B *potest*. *Alienus episcopus*: a bishop from outside the kingdom, the pope above all. *Cum non sit instandum in uno plus quam in reliquo*: a single benefice gives no ground for stopping there. *Hospitilarie*: hospitals, as printed.
 
-[^6]: **S/T.** 164.19 *depauperantes*: A *depauperans*. Bernard, *De consideratione* II.7, the ape on the roof, there of one set in a high place unfit for it (LEDGER O07c-3, to-verify). *Ex ceca similitudine*: the king would only ape his office, without its rule.
+[^6]: **S/T.** 164.19 *depauperantes*: A *depauperans*. Bernard, *De consideratione* II.7.14 (PL 182, 750C), *Simia in tecto, rex fatuus in solio sedens*, there of the pope set in a high place unfit for it (LEDGER O07c-3, verified). *Ex ceca similitudine*: the king would only ape his office, without its rule.
 
-[^7]: **C/G.** *Alienis a fide et religione*: the foreign holders, aliens to the faith and religion of England; *procurans*, procuring benefices for them. *Debet … suis legiis ut vacent*: elliptical; the English supplies "to see". *Edificatoriis*: "that build up" (its row). *Ut patet ex dictis*: the lieges' obedience to the king before the pope, argued in earlier chapters (LEDGER O07c-4, to-verify).
+[^7]: **C/G.** *Alienis a fide et religione*: the foreign holders, aliens to the faith and religion of England; *procurans*, procuring benefices for them. *Debet … suis legiis ut vacent*: elliptical; the English supplies "to see". *Edificatoriis*: "that build up" (its row). *Ut patet ex dictis*: the lieges' obedience to the king before the pope, argued at 99–104 (05-c), in matters of the realm's governance, and for the pope at 146 (06-g) (LEDGER O07c-4, verified).
 
 [^8]: **T/G/C.** 164.31 *maximo*: B *maxime*. 164.32 *quod*: om. B. *Solveretur*: "dissolved" (the *solvere* row, of oaths and charters). *Iuris nostri*: "our law" (the *ius* row, in the sense of law), England's law of benefices.
 
