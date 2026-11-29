@@ -18,7 +18,7 @@ Bible verse: Douay stands) · 3 medieval sense · 4 construal: an English that s
 argument-bearing word, reverses a negation, mistakes subject/object, or a note/title/headnote that contradicts the Latin
 or the English beside it.
 
-Do not re-verify sources (the ledger is closed), do not report taste, do not review quotation bounds or italics, and do not
+⚠ Where a T note says the English follows A, B or a source against the print ("the English follows …", "our emendation"), that is a coordinator ruling: never propose reverting it. Do not re-verify sources (the ledger is closed), do not report taste, do not review quotation bounds or italics, and do not
 touch Latin doubts already flagged in a note. Severity: **error** = says something the Latin does not, or omits an
 argument-bearing word; **weak** = a defensible but doubtful choice made silently or against the card; skip style.
 Every row: chunk · page.line · Latin · current English (copied EXACTLY from the file, grep-checked to occur once in that
@@ -33,6 +33,8 @@ proposals, not rulings: Sonnet has proposed wrong connective changes before. For
 in the chunk and decide: **apply** (the row is right), **apply-adjusted** (right problem, better fix — say how), or
 **reject** (why). Read `chunks/officio-regis/CARD.md` first (connective rule; Douay stands inside a quoted verse; glossary
 rulings), grep GLOSSARY.md per term.
+
+⚠ Reject any row that reverts a coordinator ruling recorded in a T note ("the English follows A/B/the source", "our emendation"; e.g. 54.17 follows the MSS' *vii°*, which is Steele's chapter).
 
 Rules for applying: English and notes only — never touch the `>` Latin lines or the front matter; keep note numbering
 1..n in order of anchors (if you add or remove a note, renumber and fix every "n. N" in the chunk and every LEDGER.md row
