@@ -25,11 +25,11 @@ Second, [as a main head]{g:principaliter}, it is argued from the side of our Sol
 
 ## Notes
 
-[^1]: **S/T.** The second of the three ways announced at 262 (the law of scripture), argued from Christ as Solomon, the "peaceable" king (1 Par. 22:9). Luke 2:1, the census under Augustus, the time of the Roman peace. Isa. 2:4, Douay; the reading of the verse as the Augustan peace is the commentators' (*exponunt quidam*; e.g. Jerome on Isaiah; LEDGER O12b-1, to be checked). A reads *enim* for *eius* and *exponit*; B *movet* for *moveret*.
+[^1]: **S/T.** The second of the three ways announced at 262 (the law of scripture), argued from Christ as Solomon, the "peaceable" king (1 Par. 22:9). Luke 2:1, the census under Augustus, the time of the Roman peace. Isa. 2:4, Douay; the reading of the verse as the Augustan peace is the commentators' (*exponunt quidam*: Jerome, *In Isaiam* I, on 2:4, PL 24, 45C–46A, the wars ceasing under Augustus at the first census, with the angels' *Gloria*, as here; so Haymo, PL 116, 730B; LEDGER O12b-1, verified). A reads *enim* for *eius* and *exponit*; B *movet* for *moveret*.
 
 [^2]: **S/T.** Luke 2:14; Matt. 5:9; John 20:19 (the editors' margin gives 20:26; both have *stetit in medio … Pax vobis*), all Douay. John 14:27: *[Joh.]* is the editors' supply, A and B reading *Matt.*; Wyclif inverts the verse's two clauses (Douay "Peace I leave with you: my peace I give unto you"), and *relinqua* is the print's for *relinquo*. A reads *reliqui* for *reliquit*, omits *factam* and has *quo* for *quomodo*; at *nobis incarceratis* A reads *vobis*, B *nobis*.
 
-[^3]: **S/T.** Matt. 10:12 and Luke 10:5 (Douay, Luke's wording). Augustine, *De civitate Dei* XIX.12: all, even those who wage war and robber bands, seek peace (the editors' margin; LEDGER O12b-2, editor; chapter to be checked). *Finaliter*: peace as the end for which they fight. A omits *quomodo*; B has *bonitas pacis*.
+[^3]: **S/T.** Matt. 10:12 and Luke 10:5 (Douay, Luke's wording). Augustine, *De civitate Dei* XIX.12: all, even those who wage war and robber bands, seek peace (the editors' margin; XIX.12.1, PL 41, 637: *Omnis enim homo etiam belligerando pacem requirit … Proinde latrones ipsi … pacem volunt habere sociorum*; LEDGER O12b-2, verified). *Finaliter*: peace as the end for which they fight. A omits *quomodo*; B has *bonitas pacis*.
 
 [^4]: **S/C/T.** *Habito … coniungendum*: "taking it as established …, it must be added". Matt. 12:30; Job 9:4; 1 Pet. 2:21, 23 (Douay, without its "also": Wyclif's *Unde* stands inside the editors' italics); Luke 21:19. The two "now"s bring the premisses (resisting Christ forfeits peace; Christ's school is suffering wrongs) to the *ergo*. A reads *pacificatus*, *nobis* for *vobis*, *habemus*; at Luke 21 A and B read *12*, the editors' correction *21*.
 
@@ -37,11 +37,11 @@ Second, [as a main head]{g:principaliter}, it is argued from the side of our Sol
 
 [^6]: **S/C.** *Honnor iniurie vindicande*: the honour of avenging wrongs belongs to God (Rom. 12:19), who repays it superabundantly. 2 Cor. 1:19, Douay "was not: It is and It is not". John 18:6, "they went backward and fell to the ground" (the editors' margin gives 18:36, "my servants would certainly strive"). *Triumpho hosti incognito*: a triumph the devil did not recognise.
 
-[^7]: **S/T.** *Contraria contrariis curantur*, the physicians' maxim, used by Gregory of the cure of pride by humility (LEDGER O12b-3, to be checked). *Matth. xii*: Matt. 12:19–20, the servant who "shall not contend" (Douay), is the likelier place. A reads *ceciderit*.
+[^7]: **S/T.** *Contraria contrariis curantur*, the physicians' maxim; the cure of pride by humility under it is Augustine's, *De doctrina christiana* I.14.13 (PL 34, 24), *Quia ergo per superbiam homo lapsus est, humilitatem adhibuit ad sanandum*; Gregory has the maxim of the incarnation, *Moralia* XXIV.2.2 (PL 76, 287B) (LEDGER O12b-3, verified, corrected). *Matth. xii*: Matt. 12:19–20, the servant who "shall not contend" (Douay), is the likelier place. A reads *ceciderit*.
 
-[^8]: **S/T.** Matt. 5:39, Douay, with Wyclif's *precipiendo consulit*: a counsel given as a command. The right cheek as the better goods: Augustine, *De sermone Domini in monte* I.19.58 (LEDGER O12b-4, to be checked); *ut alias exposui* not located. The cloak: Matt. 5:40. B reads *concussus*, "struck", for *excussus*; A omits *per dexteram … intelliguntur* and reads *perdidi* for *perdiderit*.
+[^8]: **S/T.** Matt. 5:39, Douay, with Wyclif's *precipiendo consulit*: a counsel given as a command. The right cheek as the better goods: Augustine, *De sermone Domini in monte* I.19.58 (PL 34, 1258–1259), the right cheek the dignity of being Christian, the left the honours of this world (LEDGER O12b-4, verified); *ut alias exposui* not located. The cloak: Matt. 5:40. B reads *concussus*, "struck", for *excussus*; A omits *per dexteram … intelliguntur* and reads *perdidi* for *perdiderit*.
 
-[^9]: **S/C.** Andrew's refusal to be set free from the cross, in his Passion (LEDGER O12b-5, to be checked). *Mala ergo proles*: war is the evil offspring of inordinate affection, its mother.
+[^9]: **S/C.** Andrew's refusal to be set free from the cross, in his Passion, as the Roman office sings it: *Domine Jesu Christe, non jubeas me deponi de ista cruce, nisi prius accipias spiritum meum* (Gregorian *Liber responsalis*, PL 78, 850A) (LEDGER O12b-5, verified). *Mala ergo proles*: war is the evil offspring of inordinate affection, its mother.
 
 
 ## Transcription notes
