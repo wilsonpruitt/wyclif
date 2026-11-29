@@ -31,13 +31,13 @@ To the second [argument] brought [as a main head]{g:principaliter}, the answer i
 
 [^3]: **S/C.** *Allegat poetam*: Tit. 1:12 (the editors' margin), Paul's Cretan "prophet of their own". *Arguendo ad hominem*: from what the other side grants. *Allegavi leges civiles superius*: as at 226.32, the law of Justinian (our identification). *Ut communicetur liberius*: freer dealing with foreigners; *communicare* is here neither the sharing of goods nor church communion.
 
-[^4]: **S/T.** Holofernes killed with his own sword: Judith 13:8–10. *Solite*, X 1.33.6 (Innocent III, the two great lights) (LEDGER O10c-1, to-verify; the form is ours); *Litteras*, X 2.13.13 (LEDGER O07d-12), discussed at 170 above: the wife who knows her marriage unlawful is to bear excommunication humbly rather than obey. *Spoli[at]orum*: the editors' supply. 238.4 *civilitatem*: A *civitatem*; 238.9 *hominem*: om. A.
+[^4]: **S/T.** Holofernes killed with his own sword: Judith 13:8–10. *Solite*, X 1.33.6 (Innocent III, the two great lights) (Friedberg II, 196–200: *imperium non praeest sacerdotio, sed subest*; the form is ours; LEDGER O10c-1, verified); *Litteras*, X 2.13.13 (LEDGER O07d-12), discussed at 170 above: the wife who knows her marriage unlawful is to bear excommunication humbly rather than obey. *Spoli[at]orum*: the editors' supply. 238.4 *civilitatem*: A *civitatem*; 238.9 *hominem*: om. A.
 
 [^5]: **C/T.** *Si … papa diceret*: if the pope means in *Litteras* that the church ought not to excommunicate such a wife, he says it defectively, teaching only the converse, that she must bear it (our construal). *Convertibile*: its row. *Talis prelatus*: the excommunicating prelate himself, who would need a revelation that he is less bad than the man he excommunicates (our construal). *Distincte*: by name. 238.11 *renitentem*: A adds *Dei*; 238.13 *convertibile*: A *convertibilem*.
 
 [^6]: **S/T.** Rom. 3:8, Douay "let us do evil that there may come good" (Wyclif *eveniant* for *veniant*); *cum infidelibus*: with the slanderers Paul names there. *Peccandum … ut bonum deus inde faciat*: cf. Rom. 6:1. *Magis magis*: printed so, "more and more" (the plate shows no slip). *Ut persone private*: judging by the record against what the judge knows privately. 238.28 *legum*: A adds *et*.
 
-[^7]: **S/C.** *In vi° et in vii° decretalium*: the *Sext* and, as the seventh book, the *Clementines* (the editors' margin: *Libb. VI, VII*); the maxim is VI 5.12 reg. 54, *Qui prior est tempore, potior est iure* (LEDGER O10c-2, to-verify). *Civiliter*: "civilly" (its row), after the manner of the civil law. *Ut patet alibi*: not identified.
+[^7]: **S/C.** *In vi° et in vii° decretalium*: the *Sext* and, as the seventh book, the *Clementines* (the editors' margin: *Libb. VI, VII*); the maxim is VI 5.12 reg. 54, *Qui prior est tempore, potior est iure* (Friedberg II, 1121–1122), which the Sext applies to papal mandates in VI 3.4.15, the earlier, *quum sit tempore anterior*, being preferred (LEDGER O10c-2, verified). *Civiliter*: "civilly" (its row), after the manner of the civil law. *Ut patet alibi*: not identified.
 
 ## Transcription notes
 

@@ -25,11 +25,11 @@ The third testimony is that of blessed Gregory the [pope]{g:papa}, in the third 
 
 ## Notes
 
-[^1]: **S/C.** Gregory, *Registrum* III.61, to the emperor Maurice, on his law forbidding soldiers to become monks, which Gregory sent on as commanded while protesting it (LEDGER O10e-1, to-verify). *Utrobique*, CONTEXTUAL (on both sides / in both cases): here the two debts, to the emperor and to God. The editors' italics give the quotation's bounds.
+[^1]: **S/C.** Gregory, *Registrum* III.61, to the emperor Maurice, on his law forbidding soldiers to become monks, which Gregory sent on as commanded while protesting it (Maurist III.65, PL 77, 662–665: *Utrobique ergo quae debui exsolvi, qui et imperatori obedientiam praebui, et pro Deo quod sensi minime tacui*; LEDGER O10e-1, verified). *Utrobique*, CONTEXTUAL (on both sides / in both cases): here the two debts, to the emperor and to God. The editors' italics give the quotation's bounds.
 
 [^2]: **C/G.** *Maior obedire debet minori*: the obedience of the greater to the lesser, the first of the three kinds set out in ch. 9 (218). *In via*: in this life (its row). *Opinio*: the opponents' view that the clergy owe the secular lord no obedience. *Infigeretur*: the hope of the faithful rests on God's "obeying" their prayers (241.33–242.5).
 
-[^3]: **S/C.** Col. 3:20 (or Eph. 6:1), the spirit of Christ speaking in Paul. *Noluit observare*: on the opponents' opinion Christ would not have kept his own law toward Mary; the English supplies "[on this opinion]". *Secundo … Secundo*: printed so; the editors' margin counts the second as "Secondly", taking blasphemy and heresy together as the first. *Synagogam sathane*: Apoc. 2:9. *Sicut aurum … plumbum*: the comparison of priestly and royal dignity to gold and lead, ps.-Ambrose, *De dignitate sacerdotali* 2 (LEDGER O10e-2, to-verify).
+[^3]: **S/C.** Col. 3:20 (or Eph. 6:1), the spirit of Christ speaking in Paul. *Noluit observare*: on the opponents' opinion Christ would not have kept his own law toward Mary; the English supplies "[on this opinion]". *Secundo … Secundo*: printed so; the editors' margin counts the second as "Secondly", taking blasphemy and heresy together as the first. *Synagogam sathane*: Apoc. 2:9. *Sicut aurum … plumbum*: the comparison of priestly and royal dignity to gold and lead, ps.-Ambrose, *De dignitate sacerdotali* 2 (PL 17, 570A, *tamquam si plumbi metallum ad auri fulgorem compares*; in Gratian, D. 96 c. 10 § 2, *aurum non tam pretiosius sit plumbo, quam regia potestate sit altior ordo sacerdotalis*, Friedberg I, 339–340; LEDGER O10e-2, verified).
 
 [^4]: **C.** *E contra*: "conversely": every act of obedience is an act of humility. *Universitati rerum*: "the totality of things", to which the humble man is subject (cf. 241.33, *Obedienti omnia obediunt*) (our construal).
 
@@ -43,7 +43,7 @@ The third testimony is that of blessed Gregory the [pope]{g:papa}, in the third 
 
 [^9]: **C/G.** *Posui superius tres conclusiones*: the three laws of ch. 7 (Wyclif's 39): bishops to visit their clergy and account to the king (152 ff.), resident curates and no aliens (163 ff.), the faculty of theology (176 ff.). *Nec iniuriatur*: "neither is [anyone] wronged", as printed. *Appropriate*: by appropriation (the *appropriare* row). *Milicie*: the spiritual soldiery, as at 07-b (the *milicia* row in its Pauline sense).
 
-[^10]: **S/T.** Aristotle, *Eth. Nic.* VIII.11, 1161a10–15, in a Latin close to Grosseteste's (LEDGER O10e-3, to-verify). 244.22 *de regibus*: B twice. 1 Chr. 11:2, "Thou shalt feed my people Israel".
+[^10]: **S/T.** Aristotle, *Eth. Nic.* VIII.11, 1161a10–15, in a Latin close to Grosseteste's (Bekker 1161a10–15, *ἐν ὑπεροχῇ εὐεργεσίας … ὥσπερ νομεὺς προβάτων*; the Latin version was not read; LEDGER O10e-3, verified for the locus). 244.22 *de regibus*: B twice. 1 Chr. 11:2, "Thou shalt feed my people Israel".
 
 [^11]: **S/G/T.** Prov. 14:28 and 14:34 (Douay). *Plebi Dei / populo principis tenebrarum*: the *plebs / populus* row ("the commons / the people") outside the verse; inside it Douay has "people" for both. *Rex autem cristianus*: the minor premiss, "now". 244.31 *quantam*: A *quandam*.
 
