@@ -31,3 +31,15 @@ Counts: class 2 ×1, class 4 ×1; weak ×2, error ×0.
 | 7 | 98.21 | *seculares domini forent nude eorum famuli vel vasalli* | barely their servants or vassals | 4 | weak | merely their servants or vassals | *Nude* is "simply, only", of what they would be reduced to; "barely" reads as "scarcely", a degree the Latin does not give. |
 
 Counts: class 1 ×1, class 4 ×2; weak ×3, error ×0.
+
+## Verified and applied 2026-11-28
+
+Opus, against the Latin, CARD.md (connective table and rule) and GLOSSARY.md. Lint: 58 chunks, 0 problems.
+
+- **Row 1** (04-b, 77.26 *Sed ut officium regis*): **rejected**. The *sed* opens *suppono quod …*, a supposition from which the next lines draw *tres conclusiones*: it is the step that brings a new premiss to bear, which the CARD gives "now". n. 1 stands.
+- **Row 2** (04-b, 79.28 *Sed reddendo*): **applied**. "Now, returning" → "But, returning". The *sed* comes back from the digression on the order of prayer and opens a thesis (*videtur mihi …*) proved by its own *Nam … ergo conclusio*, so it is not a minor premiss. n. 11 changed to match (resumptive, "but").
+- **Row 3** (05-a, 91.6 *quotlibet tale opus*): **rejected**. With a singular noun, *quotlibet* is the scholastic "any / every" (= *quilibet*), as in *quotlibet membrum illius ecclesie* in the same chunk. "Every such work" carries the argument (God makes *omne positivum*). "Any number of such works" needs a plural the Latin does not have.
+- **Row 4** (05-a, 91.15 *Sed ulterius pro materia*): **rejected**. *Ulterius* marks a step forward, not a contrast. The *sed* brings the scriptural exemplar (Gen. 14) to bear as the next premiss of the solution, which the CARD's "next step" row gives "now".
+- **Row 5** (05-b, 95.19 *ad sensum expositum*): **applied**. "[sense]{g:sensus}" → "[meaning]{g:sensus}", following the GLOSSARY row *sensus (of words)* "meaning".
+- **Row 6** (05-b, 97.34 *in regno Cristi religio*): **applied-adjusted**. The English stands. *Cristi* stands next to both words, and *religio Cristi* is the book's phrase elsewhere (01-c, 02-d, 04-b, 05-c, 10-e, 11), with *in regno* the king's kingdom of the next clause (*depauperaretur regnum*). The proposed reading is added to n. 21 (the note on that sentence) as the possible alternative. No new note and no renumbering.
+- **Row 7** (05-b, 98.21 *nude*): **applied**. "barely" → "merely".

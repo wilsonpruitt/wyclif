@@ -39,3 +39,12 @@ Counts: none; error 0, weak 0.
 No rows. The form-metaphysics (*forma superaddita / elementariter substrata / accidentalis*), the *Cum igitur ... sed ... ergo* syllogism, *dispensacio*, *temptator / temptatus* and the closing *Servent igitur* all say what the Latin says; the construals the notes flag (*contradicente suo proposito*, *quos tantum comendat*, *ad hoc*) were left alone.
 
 Counts: none; error 0, weak 0.
+
+## Verified and applied 2026-11-28
+
+Opus, against the Latin and CARD.md (connective table; GLOSSARY *regulariter* "as a rule"). No notes added or removed; no renumbering; LEDGER.md untouched. Lint: 58 chunks, 0 problems.
+
+- **Row 1** (05-c 103.17, *quos ab illicitis prohibeo*): **applied**. "whom I restrain from unlawful things": *prohibere ab* is to hold back from; the decree's English is ours (not Douay), so the wording may change.
+- **Row 2** (05-d 107.33, *ita regulariter sicut fuit in religione primeva*): **applied-adjusted**. The problem is real ("as much as a rule as" is not English), but "just as regularly" leaves the GLOSSARY sense. Applied: "whatever they command, as a rule, just as it was in the primitive religion", which keeps *regulariter* = "as a rule" (as n. 6 of the same chunk does) and renders *ita … sicut* as "just as".
+- **Row 3** (05-e 112.1, *Verumtamen non solvit*): **applied**. "Nevertheless he did not pay him the didrachma": CARD table, *verumtamen* = "nevertheless"; it matches the *Verumtamen* at 111.34 just before it.
+- 05-f, 05-g: no rows.
