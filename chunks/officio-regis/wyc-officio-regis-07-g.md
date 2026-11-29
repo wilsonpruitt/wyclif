@@ -29,7 +29,7 @@ But further it seems, since the king ought to defend theology, that he ought to 
 
 [^2]: **C/T.** *Quod autem*: the premiss that civil law hinders theology, "now". *Detraccione personarum … occupacionum*: the drawing off of men and of their time from theology. *Subiectorum*: "subjects" (its row), what each science treats of. 188.14 *In*: A's margin *Hic nota*. *Discerneret*: decree.
 
-[^3]: **S/T.** X 5.33.28 *Super specula* (Honorius III), under *De privilegiis*: the editors' margin, "Decretal. Lib. v Tit. xxxiii c. 28" (Friedberg II, 867–868; LEDGER O07g-1, verified). *Regum secularium … que … imitantur*: so printed, "kings" with a relative that wants a feminine plural; the decretal reads *legum*, "laws" (Friedberg II, 867–868, *legum saecularium … quae satis aequitatis et iustitiae vestigia imitantur*; LEDGER O07g-2, verified); translated as printed. 188.19 *imitantur*: A *mutantur*. *Sacre pagine*: the sacred page, scripture. *Vinculo*: "bond" (its row). 188.18 *regum*: the decretal (X 5.33.28) reads *legum*, "laws", which alone agrees with *que … imitantur*; the English follows it (our emendation from the source).
+[^3]: **S/T.** X 5.33.28 *Super specula* (Honorius III), under *De privilegiis*: the editors' margin, "Decretal. Lib. v Tit. xxxiii c. 28" (Friedberg II, 867–868; LEDGER O07g-1, verified). 188.18 *Regum secularium … que … imitantur*: so printed, "kings" with a relative that wants a feminine plural; the decretal reads *legum*, "laws" (Friedberg II, 867–868, *legum saecularium … quae satis aequitatis et iustitiae vestigia imitantur*; LEDGER O07g-2, verified), which alone agrees with *que … imitantur*: the English follows the decretal against the print (our reading). 188.19 *imitantur*: A *mutantur*. *Sacre pagine*: the sacred page, scripture. *Vinculo*: "bond" (its row).
 
 [^4]: **C.** *Audiciones … camerales*: hearings in a chamber, the first gloss refuted at 177.30. *Ius divinum vel ecclesiasticum … ius civile*: "divine or ecclesiastical law … civil law" (the *ius divinum / canonicum / civile* row). *Doctores nostri*: not named; their claim is that the church's law is civil law.
 
@@ -46,7 +46,7 @@ But further it seems, since the king ought to defend theology, that he ought to 
 - **Plate readings:** the feet of pp. 188 and 189, lost from the scan's text, read on the plates (n0223, n0224). 188.19 *que … imitantur* read there (print = bt; n. 3). The apparatus of p. 190 (figures 1–4) belongs to the next chunk.
 - **Margin matter not reproduced:** the editors' references in the margin (the Decretals, lib. v tit. xxxiii c. 28, at 188.17; the reference to Augustine at 190.10 belongs to the next chunk) and their English abstract; the folio sigla.
 - **Variants** (complete against the page-foot apparatus): 188.5 *sinere*: B *sineret* (n. 1); 188.14 *In*: A's margin *Hic nota* (n. 2); 188.19 *imitantur*: A *mutantur* (n. 3); 189.18 *tanta*: A *tantam* (n. 6); 189.26 *inhibicionis*: A *inexhibicionis* (n. 7).
-- **Our departures from the print:** none.
+- **Our departures from the print:** 188.18 *regum* translated as *legum*, the decretal's reading (n. 3).
 - **Editors' supplies:** none in this range.
 - The editors' italic runs are followed as the quotation bounds (188.18–28; 190.2–3).
 - **Stood by rule:** none in this range.

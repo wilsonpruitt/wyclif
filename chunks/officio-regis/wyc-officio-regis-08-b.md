@@ -29,7 +29,7 @@ Secondly it is objected, against what was said of the king's [liege]{g:legii} ma
 
 [^2]: **R/C.** B's margin marks the steps: *Conclusio* at 199.4, *Correlarium*, "corollary", at 199.5, *Questio* at 199.9, *Responsio* at 199.25. *Sibi non subalternancium*: neither subordinate to the other. *Rata servicia*: the fixed services of tenure. *Petrus*: any man, the logicians' example name.
 
-[^3]: **C/T.** *Impertibilis*: indivisible, so his liegeance cannot be parted. *Legalitas*: "legal standing" (its row), here the liege bond itself. *Capitalibus inimicis*: chief, mortal enemies; Christ and the devil. 199.15 *non stat*: A *noscat*.
+[^3]: **C/T.** *Impertibilis*: indivisible, so his liegeance cannot be parted. *Cum uterque servaret fidem* (199.14): *uterque* is nominative, "each would keep faith"; read of the liege's faith to each king, as if *utrique*, "he would keep faith with each" (our construal); taken of the kings, each would keep faith with him. *Legalitas*: "legal standing" (its row), here the liege bond itself. *Capitalibus inimicis*: chief, mortal enemies; Christ and the devil. 199.15 *non stat*: A *noscat*.
 
 [^4]: **S/G/T.** Matt. 6:24 as in Douay, whose "masters" renders *dominis*; Wyclif's next sentence applies it to "lords" (the *dominus* row). 199.20 *unum enim*: B *enim unum*, the Vulgate's order. 199.21 *alterum*: B *alium*. 199.24 *alter*: A *aliter*; *talium*: A *talem*.
 

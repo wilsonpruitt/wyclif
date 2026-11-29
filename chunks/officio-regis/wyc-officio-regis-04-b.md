@@ -87,7 +87,7 @@ Now, that the king's office may be known a little more widely, I suppose that am
 
 [^31]: **C.** *Bona propria et pauperum*: his own goods and the poor's, the alms being the poor's goods. *Quia pape … multo magis regi*: an argument from the less. *Predictorum prepositorum subtraccio … altrinsecus*: construed "withdrawal by the aforesaid superiors" (popes and bishops) harms the clergy "on both sides"; "withdrawal [of goods] from the aforesaid superiors" is possible. *Sacrilegi*: *sacrilegus*, its row.
 
-[^32]: **C.** *Sarcina temporalium*: "the load of temporal goods"; *exonerare* "unburden" (proposed). *Diaboli indurati*: if they cannot be helped they are beyond remedy, as the argument at 86.25 makes explicit. *Ut alias*: as elsewhere.
+[^32]: **C.** *Sarcina temporalium*: "the load of temporal goods"; *exonerare* "unburden" (its row). *Diaboli indurati*: if they cannot be helped they are beyond remedy, as the argument at 86.25 makes explicit. *Ut alias*: as elsewhere.
 
 [^33]: **S/T.** The *Quaestiones Veteris et Novi Testamenti* (under Augustine's name), q. 32, *xxxii* as printed (PL 35, 2233): *ubi divites saeculi egebunt, poenitentes se pauperes non fuisse* (LEDGER O04b-14, verified). *Quamvis autem*: continuative, "and". 85.6 *eiusdem*: B *quod*. 85.9 *divites*: B adds *huius*. Luke 16:22, a reference.
 
@@ -127,7 +127,7 @@ Now, that the king's office may be known a little more widely, I suppose that am
 
 [^51]: **S.** Gratian C. 11 q. 3 c. 100 *Qui consentit*, given to Isidore (canon form ours) (LEDGER O04b-26, verified).
 
-[^52]: **C/G/T.** *Viantes*: "those on the road" (its row). *Comunio sanctorum*: "the communion of saints", proposed. *Se ipsum gratis vinculat*: "gratuitously binds himself", puts himself out of the fight when battle is near. *Dux exercitus*: "general" (*dux*, its row). 89.27 *consentitur*: A *consentit*. 89.30 *tempus*: A *tempore*.
+[^52]: **C/G/T.** *Viantes*: "those on the road" (its row). *Comunio sanctorum*: "the communion of saints" (its row). *Se ipsum gratis vinculat*: "gratuitously binds himself", puts himself out of the fight when battle is near. *Dux exercitus*: "general" (*dux*, its row). 89.27 *consentitur*: A *consentit*. 89.30 *tempus*: A *tempore*.
 
 [^53]: **S.** Gratian D. 83 c. 3 *Error cui* (Innocent) and c. 5 *Consentire videtur* (Gregory; c. 4 stands between), with Gratian's dictum after it; D. 86 c. 3 *Facientis* (John VIII) (LEDGER O04b-27, verified). The parenthesis is the editors'. *Perturbare*: "disturb".
 

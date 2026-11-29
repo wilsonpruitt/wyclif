@@ -133,7 +133,7 @@ It remains to see further how far and in what way the [power]{g:potestas} of roy
 
 [^54]: **S.** *Anshelmo et Hugone*: Anselm of Canterbury, from Aosta, and Hugh of Lincoln, from Avalon in Burgundy, foreigners who ruled English sees well (Anselm 1093–1109, Hugh 1186–1200) (LEDGER O04a-17, verified). *Alienigena*: "foreigner" (its row). *Prepositi*: of the superior with the cure.
 
-[^55]: **C.** *Prefectus*: "the one set over [the cure]", *prefectorum* "those set over [others]"; untagged and proposed. *Factis conpenset*: makes good by deeds. The argument: whoever is rightly accepted to a cure must teach the faith, and so is a theologian in some degree; therefore only theologians ought to be admitted, and the more perfect the better.
+[^55]: **C.** *Prefectus*: "the one set over [the cure]", *prefectorum* "those set over [others]". *Factis conpenset*: makes good by deeds. The argument: whoever is rightly accepted to a cure must teach the faith, and so is a theologian in some degree; therefore only theologians ought to be admitted, and the more perfect the better.
 
 [^56]: **C/T.** *Domati*: "tamed". *Ad onus eorum atque periculum*: construed "[looking] to its burden and peril"; *eorum* is plural, perhaps the curates' own. 77.13 *formidoloso*: the foot gives *formidinoso*, without siglum. 77.21 *curatum*: A *tutatum*. *Correpcio*: "reproof" (its row). *Temporalis dominus*: "temporal lord" (*temporales domini*, its row).
 
