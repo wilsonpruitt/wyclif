@@ -76,4 +76,9 @@
 - Waves 1–4 done and checked (01-a … 02-b): measured ≈ 1.8M for ≈ 13.6K words (≈ 133/word: translation ≈ 0.79M,
   connectives ≈ 0.3M [4 changes in 149 occurrences], ledger ≈ 0.73M [loci corrected in ~10 of 49 rows]).
 
+- **Close-out items so far:** (1) headnote (01-a) to state that Wyclif numbers this book's chapters from 33 (his 34 =
+  ch. 2; RESULTS-11 item 1; card rule from W11); (2) add *Finitur, De Officio Regis* as 12-e's last ¶; (3) headnote
+  ⬜ `[verify]` items; (5) `bible.py` Douay text faults reported: Rom. 13:1 ("and those that are ordained"), Eph. 4:12 ("word" for "work"): check the source file; (4) earlier chunks (01-a…05-g) may carry Wyclif chapter numbers glossed as other works: grep
+  'capitulo' references in notes and conform to the +32 rule.
+
 ## ▶ NEXT: continue WAVES.md from W5; close-out (stage 9) and site (stage 10, ⛔ deploy OK) after
