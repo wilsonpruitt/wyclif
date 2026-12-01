@@ -47,3 +47,20 @@ Counts: class 1 ×2, class 4 ×2; weak ×4, error ×0.
 ## Totals
 
 12-c: class 4 ×2 (weak ×2). 13-a: class 2 ×1, class 4 ×3 (weak ×4). 13-b: class 1 ×2 (weak ×2). 13-c: class 1 ×2, class 4 ×2 (weak ×4). All chunks: error ×0, weak ×12.
+
+## Verified and applied 2026-12-01
+
+Opus, every row read against the Latin. Lint: 63 chunks, 0 problems. No note added or removed (no renumbering; LEDGER untouched).
+
+- **Row 1** (12-c 160.40) applied-adjusted: *oblatus* is attributive passive; "since the offered Isaac, Christ, and his martyrs" (no bracket needed).
+- **Row 2** (12-c 162.13, *continuo*) applied-adjusted: adverb kept ("straightway"). *Loquendum est … quod* construes as "it must be said that" (cf. *dicendum est quod*), and *et continuo* "and forthwith" is Wyclif's habit; the 159.40 / 160.2 "pairs" are *corpus … continuum* as adjective and *unum continuum descensivum*, not a *corpus et continuum* doublet. The noun reading construes too, so a **C** sentence giving it was added to n. 9 (already the note for this sentence's *pyramis visualis*).
+- **Row 3** (13-a 166.10) applied-adjusted: "it is formally the subject of every such accident" (*subici*, not *subiectare*: untagged).
+- **Row 4** (13-a 167.31) applied-adjusted: "a substance is the subject of these accidents".
+- **Row 5** (13-a 168.17) applied: "since it is not sanctified unless"; no *nichil* in the Latin, the subject is *sacramentum istud*.
+- **Row 6** (13-a 168.23, *cum* since/although) rejected: *cum* is causal. Holiness is imperceptible; because the sacrament is perceptible, holiness can be only its chief part (as the soul of man), and *Et sic non est per se sacramentum, sed [cum] aliis qualitatibus* draws exactly that conclusion. "Since" stands; per the reviewer's fallback a **C** sentence giving "although" was added to n. 13.
+- **Row 7** (13-b 172.5) applied: [inept]{g:ineptus}; n. 8 "unfitness" → "ineptitude".
+- **Row 8** (13-b 173.15) applied: "by the [wile]{g:cautela} of the devil".
+- **Row 9** (13-c 174.38) applied: [inept]{g:ineptus}.
+- **Row 10** (13-c 175.5) applied: "inept", untagged.
+- **Row 11** (13-c 174.33) applied: "so many greater heresies" (*tante* plural = so many).
+- **Row 12** (13-c 176.27) applied: "more vacant"; n. 9 "most vacant … most open" → "more vacant … more open".
