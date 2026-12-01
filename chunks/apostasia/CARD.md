@@ -81,7 +81,8 @@ reproduced:** the editor's scripture references (Jas. 1:27; Prov. 6:12–14) and
 calling the OCR garbled.
 ⭐ **Wyclif's *De divinis officiis* (his "Ambrose", "the author of *De divinis officiis*") is Rupert of Deutz, *De
 divinis officiis* (PL 170)**, not the pseudo-Alcuin text the editor names (PL 101): verified at II.2, II.5, II.9 (LEDGER
-A06a-9, A08a-5, A09a…). Look there first; translate Wyclif's attribution as printed and give Rupert in the S note.
+A06a-9, A08a-5, A09a…). Look there first, but not only there: at 225 (16-e, A16e-2) the passage is the pseudo-Alcuin *De divinis officiis* c. 40
+(PL 101, 1263A), the editor's book; check both. Translate Wyclif's attribution as printed and name the source found in the S note.
 ⚠ **Canon-law citations name the chapter by its incipit** (*capitulo X: Si quis*; *40ᵃ distinccione, capitulo Si
 papa*): after a title or *capitulo*, two or three words that look like a clause are usually the canon's opening
 words: italicise them as a title and say so in the note.
