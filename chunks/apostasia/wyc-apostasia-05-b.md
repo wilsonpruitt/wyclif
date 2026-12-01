@@ -55,7 +55,7 @@ Nor does the antiquity of times move [us to hold] that [men] are pre-eminent in 
 
 [^3]: **S/T.** Sergius, the monk said to have instructed Muhammad (Higden, *Polychronicon* V.14; LEDGER A05b-2, verified); the editor notes that Wyclif often treats Islam as a heretical sect (foot 67.23). *Ciliade*: "chiliad", the first thousand years; A reads *clade*, "disaster" (the foot: *ciliade erased; clade A*, 67.21).
 
-[^4]: **S/C.** Matt. 24:12, "the charity of many shall grow cold". That hot water cools sooner is Aristotle's, *Meteorologica* I.12, 348b (our identification; cf. LEDGER E03e-1; A05b-3, to be checked). *Satrapa* (CONTEXTUAL): here derogatory, of the church's great men. B reads *irregulariter* for *regulariter* (67.24).
+[^4]: **S/C.** Matt. 24:12, "the charity of many shall grow cold". That hot water cools sooner is Aristotle's, *Meteorologica* I.12, 348b (our identification; cf. LEDGER E03e-1; A05b-3, verified). *Satrapa* (CONTEXTUAL): here derogatory, of the church's great men. B reads *irregulariter* for *regulariter* (67.24).
 
 [^5]: **T.** *Et ideo … sine subiecto* (67.31–33) is in B alone; ACD omit it. All the manuscripts read *astruit* for *asseruit* (67.30), with the same sense.
 
@@ -65,15 +65,15 @@ Nor does the antiquity of times move [us to hold] that [men] are pre-eminent in 
 
 [^8]: **S/T.** *Firmiter* is X 1.1.1 (LEDGER A05b-5, verified). The words *Natura divina nec gignit nec gignitur* are, the editor says, in neither c. 1 nor c. 2 as they stand, though c. 2, *Damnamus*, is meant: *illa res non est generans, neque genita* (A05b-6, verified). Isa. 66:9, freely: the Vulgate reads *Numquid ego qui alios parere facio, ipse non pariam? … sterilis ero?* ABD read *dicit dicit* (68.30).
 
-[^9]: **S/T.** Ps.-Dionysius, *De divinis nominibus* 1.1 (the editor's reference, PG 3, 586; LEDGER A05b-7, editor). *Audendum*: the editor's correction; all the manuscripts read *audiendum*, "one must not hear" (69.3).
+[^9]: **S/T.** Ps.-Dionysius, *De divinis nominibus* 1.1 (the editor's reference, PG 3, 586; in Eriugena's Latin, PL 122, 1113B; LEDGER A05b-7, verified). *Audendum*: the editor's correction; all the manuscripts read *audiendum*, "one must not hear" (69.3).
 
 [^10]: **C.** *Raciones … palliantes eum per terminos ultimate abstraccionis*: the arguments that defend the pope by the most abstract terms (the divine nature, the essence), of which he says that it neither begets nor is begotten. *Fantasticus* (CONTEXTUAL): "fantastic", imaginary.
 
-[^11]: **S.** The saying of Ambrose is not identified (LEDGER A05b-8, to be checked). Augustine's *essencia de essencia*: for instance *De trinitate* VII.2.3 (our identification; A05b-9, to be checked). B reads *dicentis sic* (69.14); D omits *de essencia* (69.19).
+[^11]: **S.** The saying given to Ambrose stands, nearly word for word, in Alcuin, *Adversus haeresin Felicis* 61 (PL 101, 113B–C), quoted from a letter of Athanasius to Potamius; it was not found in Ambrose (LEDGER A05b-8, verified). Augustine's *essencia de essencia*: for instance *De trinitate* VII.2.3 (PL 42, 936) and XV.14.23, and *substantia de substantia* at XV.20.38 (our identification; A05b-9, verified). B reads *dicentis sic* (69.14); D omits *de essencia* (69.19).
 
-[^12]: **S/T.** Joachim of Fiore's treatise against the Lombard, who he said made the divine essence a fourth thing in the Trinity, was condemned in *Damnamus* at the Fourth Lateran Council, 1215 (the editor's notes to 68.28 and 69.22; LEDGER A05b-10, editor). *Et odium abbatis Joachim … ecclesie* is in A alone; BCD omit it (69.23). All the manuscripts read *obiectus* for *obiecta* (69.26).
+[^12]: **S/T.** Joachim of Fiore's treatise against the Lombard, who he said made the divine essence a fourth thing in the Trinity, was condemned in *Damnamus* at the Fourth Lateran Council, 1215 (the editor's notes to 68.28 and 69.22; X 1.1.2, *Damnamus ergo et reprobamus libellum seu tractatum, quem Abbas Ioachim edidit contra magistrum Petrum Lombardum*; LEDGER A05b-10, verified). *Et odium abbatis Joachim … ecclesie* is in A alone; BCD omit it (69.23). All the manuscripts read *obiectus* for *obiecta* (69.26).
 
-[^13]: **S/T/C.** X 1.33.6, *Solitae* (A05b-11, verified); X 5.38.12, *Omnis utriusque sexus*, Lateran IV c. 21 on yearly confession (our identification, modern form ours; A05b-12, to be checked). *Decretali … blasfemia* (69.27–31) is in B alone; ACD omit it. *Color* (a plausible ground): the rule that whatever the pope institutes is just has no colour of argument.
+[^13]: **S/T/C.** X 1.33.6, *Solitae* (A05b-11, verified); X 5.38.12, *Omnis utriusque sexus*, Lateran IV c. 21 on yearly confession (our identification, modern form ours; A05b-12, verified). *Decretali … blasfemia* (69.27–31) is in B alone; ACD omit it. *Color* (a plausible ground): the rule that whatever the pope institutes is just has no colour of argument.
 
 [^14]: **C.** The argument is against reckoning holiness by nearness in time: before Christ by nearness to his coming, after Christ by lateness. *Lux vera … sapiencia dei*: John 1:9; 1 Cor. 1:24. ACD read *vere* for *vero* (70.18); all the manuscripts read *insanie* (70.20); B omits *regulariter* (70.23–24).
 
