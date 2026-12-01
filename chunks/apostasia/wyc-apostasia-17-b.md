@@ -39,7 +39,7 @@ Nor are the evidences brought for the contrary worth remembering, as these argue
 
 > [p. 239] Secundo, obicitur quod Paulus fecit collectas sanctis Jerusalem religiose viventibus in communi; ergo, per idem, meritorium est sic facere in presenti. Sed sic arguentes attenderent quod sit undique sufficiens paritas. [p. 240] Primo, quod communitas vivat pure sine tradicionibus onerosis adiectis, ut vixerunt sancti illi Jerusalem. Secundo, quod prevalente caristia sterilitatis, ut tunc, nostri religiosi sint adeo hostibus circumsepti, quod non superest religiosis temporale relevamen subsidii aliunde.
 
-Second, it is [objected]{g:obicitur} that Paul made [collections]{g:collecta} for the saints of Jerusalem living religiously in common; therefore, [by the same token]{g:per-idem}, it is meritorious to do so at present. But those who so argue should attend whether there is a sufficient parity on every side. [240] First, that the community live purely, without burdensome [traditions]{g:tradiciones} added, as those saints of Jerusalem lived. Second, that, a dearth of barrenness prevailing, as then, our religious be so hemmed in by enemies that there remains for the religious no temporal relief of help from elsewhere.[^5]
+Second, it is [objected]{g:obicitur} that Paul made [collections]{g:collecta} for the saints of Jerusalem living religiously in common; therefore, [by the same token]{g:per-idem}, it is meritorious to do so at present. But those who so argue should make sure that there is a sufficient parity on every side. [240] First, that the community live purely, without burdensome [traditions]{g:tradiciones} added, as those saints of Jerusalem lived. Second, that, a dearth of barrenness prevailing, as then, our religious be so hemmed in by enemies that there remains for the religious no temporal relief of help from elsewhere.[^5]
 
 ## ¶5 · 240.6–241.6
 
@@ -51,7 +51,7 @@ Third, it is objected by this: that many pious [patrons]{g:patronus} founded the
 
 > [p. 241] Illud igitur nec papa nec Christus potuit confirmare; sed omnes fideles debent iuvare modo suo dissolvere. Quod foret potissime, si totus Christianismus foret unus populus habens sine talibus onerosis adinvencionibus cor unum et animam unam, pure, libere et leviter observando secundum gradum quem deus donaverit religionem Christianam. Nam quod amplius est obligans sectas regulariter sapit blasfemiam, quia observancia que in uno proficeret in alio secundum variacionem persone, loci, temporis magis officeret.
 
-That, therefore, neither pope nor Christ could confirm; but all the faithful ought to help, in their way, to dissolve [it]. Which would be best of all if the whole of [Christendom]{g:christianismus} were one people having, without such burdensome contrivances, one heart and one soul, keeping the Christian religion purely, freely and lightly, according to the degree which God has given. For what binds the sects further, as a rule, smacks of [blasphemy]{g:blasphemia}, since an observance that would profit in one [man] would, according to the variation of person, place and time, hinder more in another.[^9]
+That, therefore, neither pope nor Christ could confirm; but all the faithful ought to help, in their way, to dissolve [it]. Which would be best of all if the whole of [Christendom]{g:christianismus} were one people having, without such burdensome contrivances, one heart and one soul, keeping the Christian religion purely, freely and lightly, according to the degree which God has [bestowed]{g:donare}. For what binds the sects further by rule smacks of [blasphemy]{g:blasphemia}, since an observance that would profit in one [man] would, according to the variation of person, place and time, hinder more in another.[^9]
 
 ## ¶7 · 241.17–241.37
 
@@ -77,7 +77,7 @@ But the church of the faithful should attend how, before these men, the church p
 
 [^2]: **C.** *Dispensat cum filio suo*: God himself grants the dispensation, by moving the man to drop the vow; no licence need be sought. *Licenciam antichristi in sordibus*: the bought dispensation; *in sordibus* "in filth" (cf. Apoc. 22:11, *qui in sordibus est, sordescat adhuc*).
 
-[^3]: **S/C.** *Scopis mundatas*: the house swept (Matt. 12:44); the editor's margin at 239.13 has Matth. XII, 24 (Beelzebub). 2 Cor. 4:4 (*deus huius seculi*); Col. 3:1–2. *Serpentem Christum*: John 3:14 (Num. 21:9). The two arguments in quotation marks are the devil's. *Fratrum*: the friars, by the row. 239.26 AB *attinendum*.
+[^3]: **S/C.** *Scopis mundatas*: the house swept (Matt. 12:44); the editor's margin at 239.13 has Matth. XII, 24 (Beelzebub). 2 Cor. 4:4 (*deus huius seculi*); Col. 3:1–2. *Serpentem Christum*: John 3:14 (Num. 21:9). The two arguments in quotation marks are the devil's. *Fratrum*: the friars, whose fair houses and churches these are (the row's "friar"); "the brethren", any Christians who see such ornaments (Col. 3:2 is said to all), is possible. 239.26 AB *attinendum*.
 
 [^4]: **S/C.** Matt. 12:42 (*plus quam Salomon hic*). *Contemnencium*: those who despise the world. *Intendetur*: be intensified. *Celebritatem*: renown, the word of the argument (*fuit celebre*). 239.34 BCD *sollempnitatem*.
 
@@ -89,7 +89,7 @@ But the church of the faithful should attend how, before these men, the church p
 
 [^8]: **S/C.** Ps. 105:35 (Douay "mingled among the heathens, and learned their works"). *Sonantem in conversacionem Christi*: that consists in Christ's manner of life. *Vescibilibus*: food, by the row. 240.37–38 A *requirerant*.
 
-[^9]: **S/C.** Acts 4:32 (*cor unum et anima una*). *Quod amplius est*: what binds beyond Christ's religion; cf. Matt. 5:37 (*quod autem his abundantius est, a malo est*). 241.5 BCD *plus*; 241.16 CD *et temporis*.
+[^9]: **S/C.** Acts 4:32 (*cor unum et anima una*). *Quod amplius est*: what binds beyond Christ's religion; *regulariter* is read with *obligans* ("by rule", through the orders' rules), not the row's "as a rule", which would take it with *sapit* ("as a rule smacks of blasphemy"), the alternative; cf. Matt. 5:37 (*quod autem his abundantius est, a malo est*). 241.5 BCD *plus*; 241.16 CD *et temporis*.
 
 [^10]: **S.** 1 Cor. 1:12; 3:4. Prov. 6:14, Douay inside the quotation (*iurgia* "discord"); the same word after it is "quarrels". 241.18 *tamen* om. AB; 241.21 A *devenerant*; 241.25 BCD *sic*.
 
