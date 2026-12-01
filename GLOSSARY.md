@@ -1582,6 +1582,20 @@ otherwise.
 | significancia (panis et vini) | signifying | beside signancia (its row). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 13, proposed by the translator). |
 | oppositum in adiecto | an opposite in the adjunct | the qualifier contradicting what it qualifies. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 13, proposed by the translator). |
 | quinarium | the five | the five signings of the cross over hostiam puram … in the canon. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 13, proposed by the translator). |
+| ewum | aevum | the measure of eviternal things; GLOSSARY has eviternitas only; kept as a term. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 14, proposed by the translator). |
+| locus (physical); locatum | place; located thing | Aristotle's place, kept apart from the topic rows (locus a simili etc.). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 14, proposed by the translator). |
+| assistere (sacramentaliter) | be present (sacramentally) to | Christ's presence to the earthly substance, which remains. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 14, proposed by the translator). |
+| difficultare | encumber | paired with illibertare; the church made hard to move in. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 14, proposed by the translator). |
+| illibertas | unfreedom | the noun beside illibertare (rob of liberty). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 14, proposed by the translator). |
+| iudaisare | judaize | of those who carry the old law's priestly judgment into the law of grace. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 14, proposed by the translator). |
+| Christianismus | Christendom | the whole body of Christian peoples. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 14, proposed by the translator). |
+| supersubstancialis pontifex | supersubstantial pontiff | Christ, after the panis supersubstantialis of Matt. 6:11. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 14, proposed by the translator). |
+| inpossibiliter / possibiliter | impossibly / possibly | the mode of a proposition, kept as adverbs. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 14, proposed by the translator). |
+| mirificare | make wonderful | ABD verificare. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 14, proposed by the translator). |
+| plurificacio | plurification | one thing made many. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 14, proposed by the translator). |
+| inpeticio (heresis) | impeachment (of heresy) | the commons' accusation. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 14, proposed by the translator). |
+| solucio declarativa | declarative solution | beside the solucio row (resolution). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 14, proposed by the translator). |
+| panis sacramentalis | sacramental bread | Wyclif's defined term (quid nominis, 180.17–20). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 14, proposed by the translator). |
 | emuli (Scripture's) | opponents | The opponents of Scripture (44-h). Ruled 2026-11-24 (coordinator, stage 9). |
 | perplexus | perplexed | The moral-theology sense: bound to sin whichever way one turns. Ruled 2026-09-28. |
 | cataracta | trapdoor | "Floodgate" in a C note where the Genesis image is live. Ruled 2026-09-28. |
