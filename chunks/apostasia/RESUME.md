@@ -87,3 +87,4 @@
   (Christ's), habitus corporalis, redditus elemosinarii. Ledger A01a-1…18 in LEDGER.md.
 - Tooling ported from *Off. reg.*: `wave.py`, `coord.py` (prefix A), `_connectives/`, `_verify/apply.py`, `WAVE-PROMPTS.md`.
 - W2 done 2026-12-01 (01-b–01-d, Opus ≈ 0.28M; bt p. 13 *dubii* fixed + 6 decisions re-keyed; 18 glossary rows). W3 translating; W2 ledger + connectives running.
+- W3–W5 done 2026-12-01 (02-a … 04-b). bt fixes: p. 28 fleck, pp. 33/36 bar splits (decisions re-keyed each time). Rulings: *in seculo* = in the world; *incepcio* (university) inception; 2 Tim 3:6 *penetrant* exception; connectives: *sed* after a (quasi-)negative = "but", never "rather". Measured W1–W5 ≈ 2.7M for ≈ 17K words (≈ 155/word incl. checks): on estimate.
