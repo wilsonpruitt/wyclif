@@ -1452,6 +1452,30 @@ otherwise.
 | binarius | pair | the friars going two by two. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 4, proposed by the translator). |
 | adversancie | oppositions | iurgia et adversancie. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 4, proposed by the translator). |
 | capitales ecclesie | heads of the church | the great men of the church. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 4, proposed by the translator). |
+| perfidia | perfidy | the second attack; A reads blasfemia. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 5, proposed by the translator). |
+| ydolatra (adjective, avaricia ydolatra) | idolatrous | the noun row (idolater) does not fit the adjective. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 5, proposed by the translator). |
+| figura distancialis / presencialis | distant figure / present figure | Wyclif's pair for the type and the sacrament. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 5, proposed by the translator). |
+| typus / antitypus (tipus, antitipa) | type / antitype | Damascene's terms, kept as words. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 5, proposed by the translator). |
+| refigurativus | refigurative | Damascene's gloss on antitypa. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 5, proposed by the translator). |
+| figuracio | figuration | Augustine's per figuracionem, beside figura. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 5, proposed by the translator). |
+| corpulencia | bodiliness | Augustine's vitalis corpulencia. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 5, proposed by the translator). |
+| denominacio principalissima | the most principal naming | under the denominacio row; the bread remains, named chiefly from the body. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 5, proposed by the translator). |
+| subiectum predicacionis / mutacionis (transmutacionis) / veneracionis | subject of predication / of change (transmutation) / of veneration | the threefold subject the argument of ch. IV turns on. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 5, proposed by the translator). |
+| subieccio | subjection | Peter's subjection against Porphyry's subject. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 5, proposed by the translator). |
+| accidentari | be subject to accidents | the verb beside the accidentatus row. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 5, proposed by the translator). |
+| descensus (a termino stante mobiliter) | descent (from a term standing mobilely) | the logicians' descent under mobile supposition. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 5, proposed by the translator). |
+| analogice implicans relacionem | analogically implying a relation | terms such as sine and subiectum. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 5, proposed by the translator). |
+| figura levitatis | figure of smoothness | levitas from smooth, the clean break at Emmaus. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 5, proposed by the translator). |
+| glossa extraordinaria | the extraordinary gloss | Wyclif's jibe at the glossa ordinaria. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 5, proposed by the translator). |
+| opponere (ordinandis) | examine | to put questions to ordinands. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 5, proposed by the translator). |
+| compares (cumparibus) | fellows | the disputant's peers; dare = grant. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 5, proposed by the translator). |
+| cocus corporis / anime | cook of the body / of the soul | Wyclif's figure for the priest. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 5, proposed by the translator). |
+| sorex | shrew-mouse | beside mures, mice. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 5, proposed by the translator). |
+| pulsio / traccio / veccio / vertigo | pushing / pulling / carrying / whirling | Aristotle's four kinds of motion by another. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 5, proposed by the translator). |
+| sanguisuga | horseleech | Douay, Prov. 30:15. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 5, proposed by the translator). |
+| confessus (noun) | penitent | the one who confesses to the friar. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 5, proposed by the translator). |
+| pater spiritualis | spiritual father | ACD pater familias. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 5, proposed by the translator). |
+| pseudopropheta | false prophet | Douay, 2 Pet. 2:1. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 5, proposed by the translator). |
 | emuli (Scripture's) | opponents | The opponents of Scripture (44-h). Ruled 2026-11-24 (coordinator, stage 9). |
 | perplexus | perplexed | The moral-theology sense: bound to sin whichever way one turns. Ruled 2026-09-28. |
 | cataracta | trapdoor | "Floodgate" in a C note where the Genesis image is live. Ruled 2026-09-28. |
