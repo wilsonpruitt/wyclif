@@ -1559,6 +1559,18 @@ otherwise.
 | trimembre genus | threefold kind | the three opinions on the sacrament (quantity, quality, aggregate). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 11, proposed by the translator). |
 | meditullium (temporis) | middle span | the time after Christ's millennium. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 11, proposed by the translator). |
 | accomodacio (earum) | lending | beside acomodare (loan, lend for use). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 11, proposed by the translator). |
+| fundamentum / fundamentaliter | foundation / fundamentally | kept apart from subiectum / subiective: quantity grounds a quality, the substance is its subject; the reply turns on the pair. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 12, proposed by the translator). |
+| corporeitas | corporeity | the bodily quantity the sacrament is held to be; beside crassitudo thickness, altitudo height. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 12, proposed by the translator). |
+| ultimum singulare | last singular | the very individual; beside ultimum individuum (136.3). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 12, proposed by the translator). |
+| quantitas communis / successiva | quantity in common / successive quantity | against one permanent individual quantity. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 12, proposed by the translator). |
+| materiatum | what is made of matter | the effect of the material cause. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 12, proposed by the translator). |
+| procuracio (fratrum) | procurement | the friars' soliciting; under the procuracio (pape) row, untagged. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 12, proposed by the translator). |
+| unicordes | of one heart | the adversaries' disagreement on what bread names. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 12, proposed by the translator). |
+| intinctus | untinged | with album et rotundum; not dipped. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 12, proposed by the translator). |
+| cathechizacio | catechizing | the teaching the priest owes the secular before alms. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 12, proposed by the translator). |
+| elemosina corporalis | bodily alms | against the spiritual alms of teaching; under the elemosina row. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 12, proposed by the translator). |
+| descensivus | descending | tending downward, of a heavy body. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 12, proposed by the translator). |
+| basis trianguli visibilis | the base of the visible triangle | the optics' figure of sight (n. 12). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 12, proposed by the translator). |
 | emuli (Scripture's) | opponents | The opponents of Scripture (44-h). Ruled 2026-11-24 (coordinator, stage 9). |
 | perplexus | perplexed | The moral-theology sense: bound to sin whichever way one turns. Ruled 2026-09-28. |
 | cataracta | trapdoor | "Floodgate" in a C note where the Genesis image is live. Ruled 2026-09-28. |
