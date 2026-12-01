@@ -124,3 +124,6 @@
 - ⬜ Wilson's OKs: `git push origin main`; then `cd ~/wyclif/site/dist && npx vercel deploy --prod --yes --scope
   wilson-pruitts-projects` (one deploy; check with `npx vercel ls wyclif --scope wilson-pruitts-projects`; never re-run).
   The deploy also carries the 2026-12-01 *De eucharistia* headnote fixes, the About/home 7→8 listing, and K01a-1's note.
+
+## ✅ Stage 10 DONE — LIVE 2026-12-01 at wyclif.wrootpress.com/apostasia/
+- Pushed 386c9f75; deployed once (Wilson: "Push and deploy"): `dpl_BjvYUPX75qdCK4RWARwGHrAx1RUD`, READY; /, /apostasia/, cap/1/a, cap/17/e, /about/, /eucharistia/ return 200; home reads "Eight are ready".
