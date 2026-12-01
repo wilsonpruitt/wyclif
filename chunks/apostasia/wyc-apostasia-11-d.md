@@ -55,7 +55,7 @@ Lastly it is [argued]{g:arguitur} for our side that not only the philosophers bu
 
 ## Notes
 
-[^1]: **S/C.** Ambrose: the bread will be the body of Christ, *De sacramentis* IV.4.14–16 (as LEDGER A09b-5; LEDGER A11d-1). His examples of conversion (Moses' rod, the waters of Egypt, the Jordan) are those of *De mysteriis* 9.51–52 and *De sacramentis* IV.4.18 (LEDGER A11d-2, to be checked). Lot's wife (Gen. 19:26) is Wyclif's own instance of a change in which the common matter remains (cf. LEDGER A07a-3). *Alia materialis essencia*: "any material essence", *alia* for *aliqua*, as in these manuscripts elsewhere (144.13, 146.7).
+[^1]: **S/C.** Ambrose: the bread will be the body of Christ, *De sacramentis* IV.4.14–16 (as LEDGER A09b-5; LEDGER A11d-1). His examples of conversion are those of *De mysteriis* 9.51–52 (PL 16, 405C–406C: Moses' rod made a serpent, the rivers of Egypt turned to blood, the Red Sea, the Jordan turned back, the water from the rock, Marah, the axe-head) and *De sacramentis* IV.4.17–19 (PL 16, 441–442: the virgin birth, the Red Sea, Marah, the axe-head; LEDGER A11d-2, verified). Lot's wife (Gen. 19:26) is Wyclif's own instance of a change in which the common matter remains (cf. LEDGER A07a-3). *Alia materialis essencia*: "any material essence", *alia* for *aliqua*, as in these manuscripts elsewhere (144.13, 146.7).
 
 [^2]: **C.** Gog and Magog: the sect and its accomplices (as at 99.10; the names as LEDGER A06b-4). *Informaret*: "inform", here instruct in the faith. *Hec foramina vacua*: the "gems of empty holes" of 144.12; this is the second member there promised, the usefulness to the church.
 
@@ -71,7 +71,7 @@ Lastly it is [argued]{g:arguitur} for our side that not only the philosophers bu
 
 [^8]: **C.** *Et sic si desinit*: so printed, without a verb of its own; we take it "and so [the world ceases] if [the bread] ceases", for otherwise a part could cease and the whole stay safe. The heavens and the spheres passing into the earth's centre, with a proportionate transaccidentation, would on their account leave the great world one point, "as it was in the beginning".
 
-[^9]: **S/C.** *Extollunt se … supra deum*: 2 Thess. 2:4, the adversary "lifted up above all that is called God". *In materia de multiplicacione*: chapter VIII, *De multiplicacione corporis Christi* (from 92.1; LEDGER A11d-3, to be checked for the place). *Quantumcunque abiectas*: the print follows B and D; A and C read *quamcunque* (146.21). *Vel esse*: "or be", that is, exist of themselves.
+[^9]: **S/C.** *Extollunt se … supra deum*: 2 Thess. 2:4, the adversary "lifted up above all that is called God". *In materia de multiplicacione*: chapter VIII, *De multiplicacione corporis Christi* (from 92.1), the ninth and tenth absurdities (97.37–99.28, chunk 08-b): a subdeacon given power to transubstantiate bread into the whole world, and the power of Gog and Magog magnified, whose priest cannot celebrate without corrupting the old world God created and making a new one (LEDGER A11d-3, verified). *Quantumcunque abiectas*: the print follows B and D; A and C read *quamcunque* (146.21). *Vel esse*: "or be", that is, exist of themselves.
 
 [^10]: **C.** Their own principle, God's power given to the priest, is turned into the power to transubstantiate a saint into a stone. *Cum tanta sit utrobique distancia*: the distance is as great in either case, quantity multiplied or virtue extended, as at 142.33 (chunk 11-c, *cum par sit utrobique distancia*). The print runs the two questions in one sentence; we divide them.
 
