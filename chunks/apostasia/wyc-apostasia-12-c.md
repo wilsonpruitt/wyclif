@@ -89,7 +89,7 @@ The foundable revelation, then, on which this [teaching]{g:sentencia} would be f
 
 [^5]: **C.** *Accidentibus respectivis*: the relations in the host, which the faithful must grant have a subject; quantity and quality, acquired and lost, likewise. The subject of all is then a substance, and it is the sacrament.
 
-[^6]: **S.** Thomas, *ST* III q. 77 a. 2: the other accidents have dimensive quantity as subject (as LEDGER A10d-2); Scotus gives the common opinion, quality in quantity (as LEDGER A10d-3); *Egidium*, probably Giles of Rome (as LEDGER A10a-6, untraced; LEDGER A12c-2).
+[^6]: **S.** Thomas, *ST* III q. 77 a. 2: the other accidents have dimensive quantity as subject (as LEDGER A10d-2); Scotus gives the common opinion, quality in quantity (as LEDGER A10d-3); *Egidium*: Giles of Rome, *Theoremata de corpore Christi*, prop. 39: *sola quantitas ibi sine subiecto existit, cetera vero accidentia in quantitate fundabuntur* (ed. Rome 1554; LEDGER A12c-2, verified).
 
 [^7]: **T/C.** *Opinio illud gignens*: the print has no verb (plate n0200) and the foot reports none; we supply "[is false]" (our supply), as the editor's margin has it ("the opinion is false"). *Si non sit subiectum ad subiectans utrimque*: we take it as "if there is no substance subject to the subjecting quantity for both", quantity and quality; the margin: quantity "would itself be the subject, were there no other". *Figura*: all the MSS *figuratur* (161.28).
 
@@ -103,15 +103,15 @@ The foundable revelation, then, on which this [teaching]{g:sentencia} would be f
 
 [^12]: **T/C.** *Multitudo ex deo et aliis*: the editor (foot 162.39) suggests supplying *composita*, "composed"; the English needs no word. Such a multitude would be creative, damned and blessed at once if it took the namings of its parts. AB *creatia* (162.39).
 
-[^13]: **S.** The madmen Aristotle reproves: the editor gives no reference (LEDGER A12c-3, to be checked).
+[^13]: **S.** The madmen Aristotle reproves: the editor gives no reference. Probably *De gen. et corr.* I.8, 325a13–23, where the Eleatic view that all is one and unmoved is called next door to madness, since no madman is so far out of his senses as to think fire and ice one (our identification; LEDGER A12c-3, verified).
 
-[^14]: **S.** Cf. *Trialogus*, p. 248 (the editor, foot 163.11; as LEDGER K01a-1; LEDGER A12c-4).
+[^14]: **S.** Cf. *Trialogus*, p. 248 (the editor, foot 163.11; *Trialogus* IV.2, ed. Lechler, p. 248: the errors on the quiddity, that the sacrament is an accident without a subject or nothing, an aggregate of accidents of several genera; as LEDGER K01a-1; LEDGER A12c-4, verified).
 
 [^15]: **S.** Gratian, *De cons.* D. 2 c. 42 *Ego Berengarius* (modern form ours; as LEDGER A06b-5), whose first part anathematizes the bread as *solummodo sacramentum, et non verum corpus* (as LEDGER K09c-5; LEDGER A12c-5). All the MSS *anathemanda* (163.24).
 
 [^16]: **C.** *Communicacionem*: communion with them, the church sense of the row, not the sharing of goods. *Consecratores accidentis*: the priests who hold that they consecrate an accident.
 
-[^17]: **S.** Matt. 26:26. Ambrose's evidences: *De sacramentis* IV.4.14–16 (as LEDGER A09b-5; LEDGER A12c-6). *Nesciunt*: all the MSS *nescit* (164.3).
+[^17]: **S.** Matt. 26:26. Ambrose's evidences: *De sacramentis* IV.4.14–19, the power of Christ's word and its examples (as LEDGER A09b-5 and A11d-2; LEDGER A12c-6, verified). *Nesciunt*: all the MSS *nescit* (164.3).
 
 [^18]: **S.** Augustine: no accident without a subject, *Soliloquia* II.12–13 (as LEDGER A11b-5; LEDGER A12c-7).
 

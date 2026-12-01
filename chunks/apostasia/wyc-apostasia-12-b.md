@@ -57,23 +57,23 @@ Nor does it avail to say that the foot-long quantity will give out in the drawin
 
 [^7]: **C.** *Quantitates calicum*: the quantities of the chalices, perhaps the wine added to a consecrated chalice and mingled with its accidents (*Cum Marthe*, 155.14–17, chunk 12-a). *Quantam*: "quantified".
 
-[^8]: **S.** Innocent III, *Cum Marthe*, X 3.41.6 (as LEDGER A05a-12). That it leaves the opinion of elements in mixed bodies as probable is Wyclif's report (LEDGER A12b-1, to be checked). The print sets a stop after *capitulo* (plate n0196).
+[^8]: **S.** Innocent III, *Cum Marthe*, X 3.41.6 (as LEDGER A05a-12). The decretal does not name the elements. Its § 1 records the physicists' view that water can be separated from the wine by art, so remains in the mixture, and leaves the opinions standing, calling one only *probabilior* (Friedberg II, 639–640). Wyclif's *reliquit tanquam probabilem* is his inference (LEDGER A12b-1, verified). The print sets a stop after *capitulo* (plate n0196).
 
 [^9]: **C.** Density is reckoned by how much matter one form actuates under a given quantity: unless matter has intensive parts, fire in a mixed body would be as dense as the earth there, or would actuate only one rare part of the matter.
 
-[^10]: **C/S.** *Sentencia*: the teaching just supposed, that matter (and quality) has intensive parts. Averroes, *De caelo* III, comm. 67: the editor (foot 157.25) gives only *Averr. ubi supra*, the Junta edition of 153.32 (LEDGER A12b-2).
+[^10]: **C/S.** *Sentencia*: the teaching just supposed, that matter (and quality) has intensive parts. Averroes, *De caelo* III, comm. 67: the editor (foot 157.25) gives only *Averr. ubi supra*, the Venice edition of 153.32. Read there (1560, vol. V, on *De caelo* III text 67): the substantial forms of the elements *sunt diminutae a formis substantialibus perfectis*, their being *medium inter formas et accidentia* (LEDGER A12b-2, verified).
 
 [^11]: **C.** If a quality is extended before its quantity befalls it, nothing stops each coextended quality having its own quantity. B *quantitas* for *qualitas* (157.23).
 
 [^12]: **C/G.** The proof: A is as great as its quantity; that quantity is as great as it can be; drawn out, it can be infinitely great; so A is. *Contra ipsum*: against [the supposition]. *Per se*: in the spatial sense, laid by itself, apart.
 
-[^13]: **S.** Quantity admits no more and less: Aristotle, *Categories* 6, 6a19–25 (LEDGER A12b-3, to be checked; cf. LEDGER A01a-14, on substance).
+[^13]: **S.** Quantity admits no more and less: Aristotle, *Categories* 6, 6a19–25 (LEDGER A12b-3, verified; cf. LEDGER A01a-14, on substance).
 
 [^14]: **C.** *In proximo argumento*: the argument from the last singular at 154.17–155.23 (chunk 12-a; LEDGER A12b-4). The rolled quantity now spread out is infinitely great; so it was as great before, and its parts composed it quantitatively.
 
 [^15]: **C.** *Tum quia illud est verum*: Wyclif grants the objection's consequent: the continuum is composed of non-quanta, indivisibles, as he says outright at 159.28–29. *In confinio*: where the parts meet.
 
-[^16]: **C.** *In capitulo 10*: this book's chapter X (LEDGER A12b-5, to be checked). The print *10 a* read on the plate (n0198).
+[^16]: **C.** *In capitulo 10*: this book's chapter X, the three conclusions at 127.11–34 (chunk 10-c): whoever pertinaciously defends that the sacrament is an accident, quantity, quality or their aggregation falls into heresy (LEDGER A12b-5, verified). The print *10 a* read on the plate (n0198).
 
 ## Transcription notes
 

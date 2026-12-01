@@ -63,7 +63,7 @@ Many such [objections]{g:instancia} there are, by which the faithful man has lon
 
 [^1]: **S/C.** *Ultima via*: the last of the opinions on what the sacrament is, after quantity (151.2) and the aggregation of accidents (159.37, chunk 12-c): Scotus's, for whom it is a perceptible quality (as LEDGER A10d-3; LEDGER A13a-1). *Sacramentum sapiencie*: the sacrament of the Son, the Wisdom and form of the Father, whose trace should follow form, not matter.
 
-[^2]: **S.** The general definition, *invisibilis gratiae visibilis forma … ut ipsius imaginem gerat et causa existat*: Peter Lombard, *Sent.* IV d. 1 cc. 2 and 4, from Augustine (LEDGER A13a-2, to be checked). B *quantitati* (165.18) and *quantitas* (165.21).
+[^2]: **S.** The general definition, *invisibilis gratiae visibilis forma … ut ipsius imaginem gerat et causa existat*: Peter Lombard, *Sent.* IV d. 1 (PL 192, 839, Migne's c. 2: *ut ipsius imaginem gerat et causa existat*; *similitudinem gerit* a few lines earlier), from Augustine (LEDGER A13a-2, verified). B *quantitati* (165.18) and *quantitas* (165.21).
 
 [^3]: **C.** *Predicacio secundum materiam vel subiectum*: the sacrament "is" quantity, quality and the aggregate as their subject is said to be what is in it, the way scripture says the bread is the body; formally it is none of them. This is Wyclif's answer to all three ways.
 
@@ -83,19 +83,19 @@ Many such [objections]{g:instancia} there are, by which the faithful man has lon
 
 [^11]: **S.** The gloss *super capitulo Sacerdotum*, as at 53.39 (chunk 03-b): heaviness remains with the other accidents and nothing there is heavy; Loserth places it on *De cons.* D. 2 c. 27 *Si per negligenciam* (as LEDGER A03b-11; LEDGER A13a-4).
 
-[^12]: **S.** Thomas: quantity has individuation of itself and is the subject of the other accidents, *ST* III q. 77 a. 2 (the editor, foot 168.1, quoting the body and ad 4; as LEDGER A10d-2; LEDGER A13a-5). *Sessio sederet*: sitting would sit, were a quality the subject of quality.
+[^12]: **S.** Thomas: quantity has individuation of itself and is the subject of the other accidents, *ST* III q. 77 a. 2 (the editor, foot 168.1, quoting the body and ad 4; as LEDGER A10d-2; LEDGER A13a-5, verified). *Sessio sederet*: sitting would sit, were a quality the subject of quality.
 
 [^13]: **C.** *Secunda opinio*: we take it to be the aggregation of accidents (159.37), and *horum trium* the three ways, quantity, aggregation and quality. *Sanctitas et virtus sacramentalis*: the holiness brought in by the consecration, the chief quality on this opinion, as the soul in man. The last sentence may also be read "but the other qualities which it puts on [are the sacrament]".
 
-[^14]: **S/C/T.** *Panis sanctificatus*: Augustine, *Sermo* 227 (as LEDGER A03b-4). The author of *De divinis officiis* is Rupert of Deutz, on the canon's *hostiam puram, hostiam sanctam …*, signed five times with the cross (LEDGER A13a-6, to be checked); the editor (foot 168.29) found the exposition "quite different" in the work he had in view. *Inprimit* has no expressed subject: the editor (foot 168.32) supplies *sacerdos* and takes *quinarium* as a noun, as we do. A reads *fidelis unitas diu*, "the faithful community" (168.27).
+[^14]: **S/C/T.** *Panis sanctificatus*: Augustine, *Sermo* 227 (as LEDGER A03b-4). The author of *De divinis officiis* is Rupert of Deutz, *De div. off.* II.12 (PL 170, 43D–44A), on the canon's *hostiam puram, hostiam sanctam …*, signed five times with the cross; Wyclif quotes him word for word, *quinarium crucis signaculum panis et vini imprimit substantiae, Christo sedenti ad dexteram Patris veraciter, ut dictum est, concorporatae* (LEDGER A13a-6, verified); the editor (foot 168.29), who did not find the passage, called the exposition "quite different" in the work he had in view. *Inprimit* has no expressed subject: the editor (foot 168.32) supplies *sacerdos* and takes *quinarium* as a noun, as we do. A reads *fidelis unitas diu*, "the faithful community" (168.27).
 
-[^15]: **S.** *Firmiter*, X 1.1.1, *transsubstantiatis pane in corpus et vino in sanguinem* (as LEDGER A10b-2; LEDGER A13a-7); the ordinary gloss on it (LEDGER A13a-8, to be checked).
+[^15]: **S.** *Firmiter*, X 1.1.1, *transsubstantiatis pane in corpus et vino in sanguinem* (as LEDGER A10b-2; LEDGER A13a-7); the ordinary gloss on it (not found; LEDGER A13a-8, untraced; cf. the gloss on *Cum Marthe*, X 3.41.6, at *transubstantiatis*, whose second opinion is *substantia panis et vini desinit esse*, LEDGER K04h-2).
 
 [^16]: **C/G.** *Signacio extranea*: the strange signification given to "transubstantiate", the bread ceasing wholly; it is begged, not proved. *Oppositum in adiecto*: the qualifier contradicts what it qualifies, a passing-over with nothing left to pass.
 
-[^17]: **S.** The editor (foot 169.15): "Isid., t. 83, p. 1228 of Migne. Wyclif's quotation is very free" (LEDGER A13a-9).
+[^17]: **S.** The editor (foot 169.15): "Isid., t. 83, p. 1228 of Migne. Wyclif's quotation is very free" . It is Sermo IV, *De corpore et sanguine Domini in Pascha* (the homily *Magnitudo caelestium beneficiorum*, not Isidore's), § 15, PL 83, 1228B: *antequam invocatione summi nominis consecrentur, substantia illic est panis et vini. Post verba autem Christi, corpus et sanguis est Christi*; the dead and living member are Wyclif's (LEDGER A13a-9, verified).
 
-[^18]: **S/C.** Ambrose: the bread will be the body of Christ, *De sacramentis* IV.4.14–16 (as LEDGER A09b-5; LEDGER A13a-10, to be checked). The ordinary glosses: three ways of turning *panis erit corpus*; the editor italicises *hoc est, accidens vel forma panis* as the gloss's words.
+[^18]: **S/C.** Ambrose: the bread will be the body of Christ, *De sacramentis* IV.4.14–16 (as LEDGER A09b-5 and A11d-1; LEDGER A13a-10, verified). The ordinary glosses: three ways of turning *panis erit corpus*; the editor italicises *hoc est, accidens vel forma panis* as the gloss's words.
 
 ## Transcription notes
 
