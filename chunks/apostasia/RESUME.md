@@ -109,3 +109,18 @@
   Also conform: *vacuum* = void (W11; 08-b has vacuum/vacuities), *predicacio secundum causam* = by cause, *sensus* (of words) = meaning, *difficultare* = encumber — sweep chunks translated before each ruling.
   + *obicitur/arguitur per* = by appeal to; *illudere* = delude; *humanitas* = the humanity; *sensus* (of words) = meaning (standing rows) — the conform sweep runs AFTER all § V verify passes (one Opus agent, all 63 chunks, GLOSSARY rows listed).
   + *ineptus* = inept, *cautela* = wile, *subici* + dat. = is the subject of (R06).
+
+## ✅ Stage 9 DONE 2026-12-01 (Wilson: long/dense chunks only, ≥ 1,200 Latin words: 29 chunks, 7 batches)
+- 7 Sonnet readings (≈ 1.2M) + 5 Opus verify-and-apply (≈ 0.55M): 2 error rows (04-a *nimis* "too" → "exceedingly"; 16-b
+  concessive *cum* "since" → "though"), ~120 weak rows, every row ruled in `_review/REVIEW-R0n.md`.
+- Glossary conform sweep (Opus ≈ 0.24M, `_review/CONFORM.md`): ~100 renderings/tags across all 63 chunks to standing rows
+  the translators had missed (*nimis*, *sensus* / *sentencia verborum*, *arguitur / obicitur per*, *illudere* …).
+- Ledger close-out (≈ 0.14M): A07a-6, A10a-6 (Giles, *Theoremata* 41), A13a-8 (1584 page image), K01a-1 verified; A09d-4 in part.
+- *inercia* = ineptitude ruled. **Volume total ≈ 17M** (estimate 16.5M).
+
+## ▶ Stage 10 (site): BUILT locally, NOT pushed, NOT deployed
+- `site/build.py`: works entry (Dziewicki, c. 1380, leaf + 39, title_re with optional chapter title), READ_NOW, home card,
+  caption "Eight", About section; scrub() strips A ids and "as LEDGER …". Built 63 chunks / 254 page anchors; dist grep clean.
+- ⬜ Wilson's OKs: `git push origin main`; then `cd ~/wyclif/site/dist && npx vercel deploy --prod --yes --scope
+  wilson-pruitts-projects` (one deploy; check with `npx vercel ls wyclif --scope wilson-pruitts-projects`; never re-run).
+  The deploy also carries the 2026-12-01 *De eucharistia* headnote fixes, the About/home 7→8 listing, and K01a-1's note.
