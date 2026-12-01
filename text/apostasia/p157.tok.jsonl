@@ -58,8 +58,8 @@
 {"t": "foret", "leaf": 196, "row": 7, "ln": 8, "para": false, "head": false, "arg": false, "foot": false, "wi": 57, "pos": 57}
 {"t": "ignis", "leaf": 196, "row": 7, "ln": 8, "para": false, "head": false, "arg": false, "foot": false, "wi": 58, "pos": 58}
 {"t": "in", "leaf": 196, "row": 7, "ln": 9, "para": false, "head": false, "arg": false, "foot": false, "wi": 59, "pos": 59}
-{"t": "pane", "leaf": 196, "row": 7, "ln": 9, "para": false, "head": false, "arg": false, "foot": false, "wi": 60, "pos": 60}
-{"t": "vel", "leaf": 196, "row": 7, "ln": 9, "para": false, "head": false, "arg": false, "foot": false, "wi": 61, "pos": 61}
+{"t": "pane", "leaf": 196, "row": 7, "ln": 9, "para": false, "head": false, "arg": false, "foot": false, "wi": 59, "pos": 60}
+{"t": "vel", "leaf": 196, "row": 7, "ln": 9, "para": false, "head": false, "arg": false, "foot": false, "wi": 59, "pos": 61}
 {"t": "plumbo,", "leaf": 196, "row": 8, "ln": 9, "para": false, "head": false, "arg": false, "foot": false, "wi": 62, "pos": 62}
 {"t": "sicut", "leaf": 196, "row": 8, "ln": 9, "para": false, "head": false, "arg": false, "foot": false, "wi": 63, "pos": 63}
 {"t": "terra,", "leaf": 196, "row": 8, "ln": 9, "para": false, "head": false, "arg": false, "foot": false, "wi": 64, "pos": 64}
@@ -126,7 +126,7 @@
 {"t": "taliter", "leaf": 196, "row": 15, "ln": 16, "para": false, "head": false, "arg": false, "foot": false, "wi": 125, "pos": 125}
 {"t": "remanent", "leaf": 196, "row": 15, "ln": 16, "para": false, "head": false, "arg": false, "foot": false, "wi": 126, "pos": 126}
 {"t": "in", "leaf": 196, "row": 15, "ln": 17, "para": false, "head": false, "arg": false, "foot": false, "wi": 127, "pos": 127}
-{"t": "hostia", "leaf": 196, "row": 15, "ln": 17, "para": false, "head": false, "arg": false, "foot": false, "wi": 128, "pos": 128}
+{"t": "hostia", "leaf": 196, "row": 15, "ln": 17, "para": false, "head": false, "arg": false, "foot": false, "wi": 127, "pos": 128}
 {"t": "consecrata.", "leaf": 196, "row": 16, "ln": 17, "para": false, "head": false, "arg": false, "foot": false, "wi": 129, "pos": 129}
 {"t": "Tercio,", "leaf": 196, "row": 17, "ln": 18, "para": true, "head": false, "arg": false, "foot": false, "wi": 130, "pos": 130}
 {"t": "probatur", "leaf": 196, "row": 17, "ln": 18, "para": false, "head": false, "arg": false, "foot": false, "wi": 131, "pos": 131}

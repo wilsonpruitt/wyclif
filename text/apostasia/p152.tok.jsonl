@@ -184,8 +184,8 @@
 {"t": "et", "leaf": 191, "row": 24, "ln": 25, "para": false, "head": false, "arg": false, "foot": false, "wi": 183, "pos": 183}
 {"t": "tam", "leaf": 191, "row": 24, "ln": 25, "para": false, "head": false, "arg": false, "foot": false, "wi": 184, "pos": 184}
 {"t": "illam", "leaf": 191, "row": 24, "ln": 25, "para": false, "head": false, "arg": false, "foot": false, "wi": 185, "pos": 185}
-{"t": "quam", "leaf": 191, "row": 24, "ln": 25, "para": false, "head": false, "arg": false, "foot": false, "wi": 186, "pos": 186}
-{"t": "qualitatem", "leaf": 191, "row": 24, "ln": 26, "para": false, "head": false, "arg": false, "foot": false, "wi": 187, "pos": 187}
+{"t": "quam", "leaf": 191, "row": 24, "ln": 25, "para": false, "head": false, "arg": false, "foot": false, "wi": 185, "pos": 186}
+{"t": "qualitatem", "leaf": 191, "row": 24, "ln": 25, "para": false, "head": false, "arg": false, "foot": false, "wi": 185, "pos": 187}
 {"t": "oportet", "leaf": 191, "row": 25, "ln": 26, "para": false, "head": false, "arg": false, "foot": false, "wi": 188, "pos": 188}
 {"t": "fundari", "leaf": 191, "row": 25, "ln": 26, "para": false, "head": false, "arg": false, "foot": false, "wi": 189, "pos": 189}
 {"t": "in", "leaf": 191, "row": 25, "ln": 26, "para": false, "head": false, "arg": false, "foot": false, "wi": 190, "pos": 190}
@@ -199,7 +199,7 @@
 {"t": "verum", "leaf": 191, "row": 27, "ln": 27, "para": false, "head": false, "arg": false, "foot": false, "wi": 198, "pos": 198}
 {"t": "assumitur,", "leaf": 191, "row": 27, "ln": 27, "para": false, "head": false, "arg": false, "foot": false, "wi": 199, "pos": 199}
 {"t": "sed", "leaf": 191, "row": 27, "ln": 28, "para": false, "head": false, "arg": false, "foot": false, "wi": 200, "pos": 200}
-{"t": "inpertinenter", "leaf": 191, "row": 27, "ln": 28, "para": false, "head": false, "arg": false, "foot": false, "wi": 201, "pos": 201}
+{"t": "inpertinenter", "leaf": 191, "row": 27, "ln": 28, "para": false, "head": false, "arg": false, "foot": false, "wi": 200, "pos": 201}
 {"t": "falsum", "leaf": 191, "row": 28, "ln": 28, "para": false, "head": false, "arg": false, "foot": false, "wi": 202, "pos": 202}
 {"t": "concluditur.", "leaf": 191, "row": 28, "ln": 28, "para": false, "head": false, "arg": false, "foot": false, "wi": 203, "pos": 203}
 {"t": "Est", "leaf": 191, "row": 28, "ln": 28, "para": false, "head": false, "arg": false, "foot": false, "wi": 204, "pos": 204}

@@ -28,5 +28,5 @@ Read no other file.
 **Output:** your own file, named in your task (`text/apostasia/bplus_decisions.partN.tsv`), header
 `page	pos	rule	forms	reading	note`, one row per sheet row of YOUR sheets, `page pos rule forms` copied EXACTLY from
 the sheet `.tsv` (tabs; never retype `forms`: copy it). `note`: what the ink showed, briefly ("print = bt" when the
-transcription was right). Write the file once at the end: a Python script that copies the four columns from the
+transcription was right). Keep any working notes in a file named for your part (`dec.partN.txt`), never a shared name. Write the file once at the end: a Python script that copies the four columns from the
 sheet files and adds yours is the safe way. Report: sheets done, rows, how many differ from `bt`, and any doubt.

@@ -1,0 +1,225 @@
+page	pos	rule	forms	reading	note
+1	0	BT-ONLY	bt=CAPITULUM PRIMUM. Restat | fordham= | vote=	CAPITULUM PRIMUM. Restat	print = bt
+1	9	SUB	bt=heresis | fordham= | vote=prizi3ehto be	heresis	print = bt
+1	21	BT-ONLY	bt=consequenciam, | fordham= | vote=	consequenciam,	print = bt
+1	28	BT-ONLY	bt=personam | fordham= | vote=	personam	print = bt
+2	29	BT-ONLY	bt=I° | fordham= | vote=	I°	print = bt
+2	132	SUB	bt=Petro; | fordham= | vote=retro	Petro;	print = bt
+2	225	BT-ONLY	bt=a | fordham= | vote=	a	a begins 'a residuo' at line end
+3	0	BT-ONLY	bt=Sed | fordham= | vote=	Sed	print = bt
+3	7	BT-ONLY	bt=illa intelligi | fordham= | vote=	illa intelligi	print = bt
+3	15	SUB	bt=agregatum | fordham= | vote=the latter sense	agregatum	print = bt
+3	22	SUB	bt=quam | fordham= | vote=e takenfn two	quam	print = bt
+3	38	SUB	bt=religioni illi | fordham= | vote=aggregate of	religioni illi	print = bt
+3	53	SUB	bt=Paulus | fordham= | vote=religion or personally in	Paulus	print = bt
+3	59	SUB	bt=nostre | fordham= | vote=so far as a	nostre	print = bt
+3	97	SUB	bt=religionis | fordham= | vote=priuate	religionis	print = bt
+3	106	SUB	bt=dimitterent, | fordham= | vote=simply priuate	dimitterent,	print = bt
+3	122	SUB	bt=Primum | fordham= | vote=another	Primum	print = bt
+3	135	SUB	bt=religionem | fordham= | vote=reli potsessions	religionem	print = bt
+3	146	SUB	bt=et | fordham= | vote=possessions	et	print = bt
+3	158	SUB	bt=assignati; | fordham= | vote=possessions r f that rehgion	assignati;	print = bt
+3	163	SUB	bt=Exproprietarii vero sunt | fordham= | vote=exproprietarn which now	Exproprietarii vero sunt	print = bt
+3	177	SUB	bt=predictam de | fordham= | vote=pre dispossessed d and uice uersa	predictam de	pre-/dictam whole word
+3	185	SUB	bt=religio | fordham= | vote=st bernard	religio	print = bt
+3	207	SUB	bt=monachorum que | fordham= | vote=mona ierusalem who	monachorum que	mona-/chorum whole word
+3	213	SUB	bt=apostolorum. Et illi | fordham= | vote=aposto without	apostolorum. Et illi	print = bt
+3	220	SUB	bt=habentes | fordham= | vote=possessions	habentes	print = bt
+3	224	BT-ONLY	bt=Est autem | fordham= | vote=	Est autem	print = bt
+3	233	SUB	bt=individuantur | fordham= | vote=a difficulty as	individuantur	print = bt
+3	241	SUB	bt=Et videtur | fordham= | vote=from another	Et videtur	print = bt
+3	249	SUB	bt=apostatis) innuere, | fordham= | vote=apo for the decretal mnuere	apostatis) innuere,	apo-/statis) whole word
+3	265	SUB	bt=in capitulo I°: | fordham= | vote=de seequoted 1	in capitulo I°:	print = bt
+4	73	SUB	bt=ad | fordham= | vote=ac	ad	print = bt
+4	94	SUB	bt=aliquam differenciam sensibilem | fordham= | vote=ahquam dmerencam sens bilem	aliquam differenciam sensibilem	differen-/ciam whole word
+6	121	SUB	bt=habitu | fordham= | vote=habitus	habitus	print habitus, bt habitu
+6	256	BT-ONLY	bt=illi | fordham= | vote=	illi	print = bt
+7	28	SUB	bt=profitentur. Augustinus | fordham= | vote=prohtentur augustmus	profitentur. Augustinus	print = bt
+7	177	BT-ONLY	bt=si | fordham= | vote=	si	print = bt
+7	180	SUB	bt=foret | fordham= | vote=fo i ret	foret	fo|ret bar splits one word
+8	103	SUB	bt=sanctitatis | fordham= | vote=sanctitats	sanctitatis	print = bt
+8	194	SUB	bt=5ᵗᵒ. | fordham= | vote=5t	5ᵗᵒ.	print = bt
+8	238	SUB	bt=hec | fordham= | vote=nec	hec	print = bt
+9	64	BT-ONLY	bt=et a Christo | fordham= | vote=	et a Christo	print = bt
+9	186	BT-ONLY	bt=IIIº | fordham= | vote=	IIIº	print = bt
+9	208	BT-ONLY	bt=societate | fordham= | vote=	societate	print = bt
+10	73	SUB	bt=isti | fordham= | vote=st	isti	print = bt
+10	121	SUB	bt=alii | fordham= | vote=alu	alii	print = bt
+10	227	SUB	bt=XIᵗᵒ, | fordham= | vote=xi	XIᵗᵒ,	print = bt
+11	0	BT-ONLY	bt=predicatorum | fordham= | vote=	predicatorum	print = bt
+11	22	SUB	bt=notatur in | fordham= | vote=before under m	notatur in	print = bt
+11	29	SUB	bt=alii | fordham= | vote=alu	alii	print = bt
+11	31	SUB	bt=non | fordham= | vote=could be	non	print = bt
+11	38	SUB	bt=diffusio | fordham= | vote=more	diffusio	print = bt
+11	47	SUB	bt=homo per | fordham= | vote=complex a r m whole htetimc	homo per	print = bt
+11	56	SUB	bt=cognoscere, | fordham= | vote=is hardly	cognoscere,	print = bt
+11	68	SUB	bt=Item | fordham= | vote=obseruances	Item	print = bt
+11	91	SUB	bt=igitur | fordham= | vote=striue tobccomc r bishops i e to	igitur	print = bt
+11	97	SUB	bt=et sapiencioribus | fordham= | vote=leaue it and ioin	et sapiencioribus	print = bt
+11	120	BT-ONLY	bt=sui perfeccio se exuant. Nec valet dicere quod in hoc errant, cum papa approbat et religio non inpugnat. Nam frater vel monachus nacto episcopio vivit perfeccius, quia aliter retrocederet in lege domini tanquam apostata: quod tam clerus quam laycus inopinabile reputaret. Sicut igitur episcopi gerunt vicem apostolorum, sic sunt in statu perfectissimo quem deus dignatus est in ecclesia sua statuere et papa supra episcopos qui dicitur gerere vicem Christi. Et constat quod status episcopalis vel est statui religionis private inpertinens vel repugnans. Nam omnes tradiciones adiecte supra legem Christi non regulariter tenetur episcopus observare; quia aliter omnes apostoli et omnes seculares episcopi ante istos ordines et post forent vel irregulares episcopi, vel saltem minus regulares quam nostri religiosi: quod est incredibile; non solum quia ecclesia plus approbat et canonisat priores episcopos, verum quia in privatis ordinibus non traduntur speciales regule episcopio pertinentes, sed apostolus in Thymotheo tradit 15 regulas plenius et perfeccius regulantes statum episcopi. Tria igitur sunt, que catholicus ut fidem debet credere: primum quod status episcopalis, quem Christus in apostolis suis instituit, est perfeccior quam status privati ordinis; quia plus ecclesie regulativus et anime | fordham= | vote=	sui perfeccio se exuant. Nec valet dicere quod in hoc errant, cum papa approbat et religio non inpugnat. Nam frater vel monachus nacto episcopio vivit perfeccius, quia aliter retrocederet in lege domini tanquam apostata: quod tam clerus quam laycus inopinabile reputaret. Sicut igitur episcopi gerunt vicem apostolorum, sic sunt in statu perfectissimo quem deus dignatus est in ecclesia sua statuere et papa supra episcopos qui dicitur gerere vicem Christi. Et constat quod status episcopalis vel est statui religionis private inpertinens vel repugnans. Nam omnes tradiciones adiecte supra legem Christi non regulariter tenetur episcopus observare; quia aliter omnes apostoli et omnes seculares episcopi ante istos ordines et post forent vel irregulares episcopi, vel saltem minus regulares quam nostri religiosi: quod est incredibile; non solum quia ecclesia plus approbat et canonisat priores episcopos, verum quia in privatis ordinibus non traduntur speciales regule episcopio pertinentes, sed apostolus in Thymotheo tradit 15 regulas plenius et perfeccius regulantes statum episcopi. Tria igitur sunt, que catholicus ut fidem debet credere: primum quod status episcopalis, quem Christus in apostolis suis instituit, est perfeccior quam status privati ordinis; quia plus ecclesie regulativus et anime	whole run checked against leaf p.11
+12	166	SUB	bt=vel | fordham= | vote=ue	vel	print = bt
+12	270	SUB	bt=IXᵒ | fordham= | vote=ix	IXᵒ	print = bt
+13	0	BT-ONLY	bt=trinitatis), | fordham= | vote=	trinitatis),	print = bt
+13	6	BT-ONLY	bt=correspondeat | fordham= | vote=	correspondeat	print = bt
+13	14	SUB	bt=completam | fordham= | vote=god made all	completam	print = bt
+13	28	SUB	bt=illius mensure, | fordham= | vote=he aue a r complete rule	illius mensure,	print = bt
+13	35	SUB	bt=secularis | fordham= | vote=of religion in	secularis	print = bt
+13	50	BT-ONLY	bt=simile | fordham= | vote=	simile	print = bt
+13	66	SUB	bt=lapidum; | fordham= | vote=obseruances	lapidum;	print = bt
+13	73	SUB	bt=sepe tamen | fordham= | vote=d tru but 7 it is like adding	sepe tamen	print = bt
+13	79	SUB	bt=Secundo | fordham= | vote=a heap of	Secundo	print = bt
+13	85	SUB	bt=non esse | fordham= | vote=secularis walls of a	non esse	print = bt
+13	95	BT-ONLY	bt=dictis | fordham= | vote=	dictis	print = bt
+13	108	SUB	bt=istud instatur: | fordham= | vote=lstud better if there	istud instatur:	print = bt
+13	126	SUB	bt=ad magnam | fordham= | vote=church there	ad magnam	print = bt
+13	155	SUB	bt=paranymphus | fordham= | vote=produced many	paranymphus	print = bt
+13	181	SUB	bt=capitulo: Si | fordham= | vote=capi manu laints	capitulo: Si	capi-/tulo whole word
+13	189	SUB	bt=capi debet | fordham= | vote=haue done wrong and all	capi debet	print = bt
+13	199	SUB	bt=secundum | fordham= | vote=haue sinned	secundum	print = bt
+13	215	BT-ONLY	bt=quos ad | fordham= | vote=	quos ad	print = bt
+13	221	BT-ONLY	bt=est | fordham= | vote=	est	print = bt
+14	133	SUB	bt=de | fordham= | vote=e	de	print = bt
+14	196	SUB	bt=illis | fordham= | vote=i his	illis	print = bt
+14	267	SUB	bt=‘felicis | fordham= | vote=is	‘felicis	print = bt
+15	0	BT-ONLY	bt=sanctus | fordham= | vote=	sanctus	print = bt
+15	22	SUB	bt=et sunt multi | fordham= | vote=offshoots holy and glorious as	et sunt multi	print = bt
+15	32	BT-ONLY	bt=obstante regula ordinis sapit stulticiam et peccatum. | fordham= | vote=	obstante regula ordinis sapit stulticiam et peccatum.	print = bt
+16	101	SUB	bt=igitur | fordham= | vote=icitur	igitur	print = bt
+16	110	SUB	bt=loquor | fordham= | vote=cluor	loquor	print = bt
+16	135	SUB	bt=multi | fordham= | vote=mu	multi	print = bt
+16	209	SUB	bt=religio, | fordham= | vote=relieio	religio,	print = bt
+16	286	SUB	bt=“Melior | fordham= | vote=meor	“Melior	Me-/lior whole word
+17	266	SUB	bt=legem | fordham= | vote=le i gem	legem	le|gem bar splits word
+19	0	BT-ONLY	bt=CAPITULUM SECUNDUM. De Symonia Religiosorum. | fordham= | vote=	CAPITULUM SECUNDUM. De Symonia Religiosorum.	De Symonia line seen; CAPITULUM SECUNDUM above strip
+20	90	SUB	bt=3 1, | fordham= | vote=3r	3 1,	print = bt
+20	118	SUB	bt=obmissionis, | fordham= | vote=obi missionis	obmissionis,	ob-/missionis whole
+20	215	SUB	bt=dico, | fordham= | vote=ico	dico,	print = bt
+21	70	SUB	bt=dampnabit | fordham= | vote=damptonabit	dampnabit	damp-/nabit whole
+21	145	SUB	bt=45ᵗᵃ | fordham= | vote=o	45ᵗᵃ	print = bt
+21	154	BT-ONLY	bt=3: | fordham= | vote=	3:	print = bt
+22	30	BT-ONLY	bt=obligacio | fordham= | vote=	obligacio	print = bt
+22	35	SUB	bt=Nec | fordham= | vote=iec	Nec	print = bt
+22	166	SUB	bt=ad | fordham= | vote=ac	ad	print = bt
+23	0	BT-ONLY	bt=contra | fordham= | vote=	contra	print = bt
+23	21	SUB	bt=accusans | fordham= | vote=and an impioos r endowment	accusans	print = bt
+23	30	SUB	bt=sic quod | fordham= | vote=signi	sic quod	print = bt
+23	50	BT-ONLY	bt=Christus | fordham= | vote=	Christus	print = bt
+23	69	SUB	bt=retrocedunt. | fordham= | vote=retro snhgrfoges and	retrocedunt.	retro-/cedunt whole
+23	76	SUB	bt=exproprietarius, | fordham= | vote=ex they grant that	exproprietarius,	ex-/proprietarius whole
+23	84	SUB	bt=tantum | fordham= | vote=is more	tantum	print = bt
+23	91	SUB	bt=fuerint | fordham= | vote=christs as t r being without	fuerint	print = bt
+23	97	SUB	bt=habendo | fordham= | vote=possessions	habendo	print = bt
+23	104	BT-ONLY	bt=Et tamen, | fordham= | vote=	Et tamen,	print = bt
+23	119	SUB	bt=exproprietarie, sicut | fordham= | vote=exproprie thewhotectergy	exproprietarie, sicut	exproprie-/tarie whole
+23	125	SUB	bt=Tercia | fordham= | vote=liuing so	Tercia	print = bt
+23	132	SUB	bt=exasperarent | fordham= | vote=ex third excuse	exasperarent	ex-/asperarent whole
+24	67	SUB	bt=IIⁱ | fordham= | vote=ii	IIⁱ	superscript i/1 after II kept as bt
+24	107	SUB	bt=fidei | fordham= | vote=dei	fidei	print = bt
+24	239	SUB	bt=officiosum, | fordham= | vote=oris hciosum	officiosum,	of-/ficiosum whole
+25	0	BT-ONLY	bt=“Frater, | fordham= | vote=	“Frater,	print = bt
+25	7	BT-ONLY	bt=sentenciam; | fordham= | vote=	sentenciam;	print = bt
+25	88	SUB	bt=1ᵃ | fordham= | vote=ia	1ᵃ	print = bt
+25	90	SUB	bt=4ᵗᵒ | fordham= | vote=4t	4ᵗᵒ	print = bt
+25	95	BT-ONLY	bt=loquelam | fordham= | vote=	loquelam	print = bt
+25	101	BT-ONLY	bt=“quasi | fordham= | vote=	“quasi	print = bt
+25	110	BT-ONLY	bt=sit contra | fordham= | vote=	sit contra	print = bt
+25	152	SUB	bt=apostolus IIᵃ | fordham= | vote=apo ol n the	apostolus IIᵃ	apo-/stolus whole
+25	155	SUB	bt=IIᵒ; “Non” | fordham= | vote=11 unon	IIᵒ; “Non”	print = bt
+25	169	SUB	bt=deo, coram | fordham= | vote=he ought to	deo, coram	print = bt
+25	183	SUB	bt=a Christi | fordham= | vote=i begets r adultcrous	a Christi	print = bt
+25	228	SUB	bt=inpertinens; et | fordham= | vote=inper seuruice n r and he speaks	inpertinens; et	inper-/tinens whole
+25	235	SUB	bt=quamcunque sed edificativam | fordham= | vote=quam sincerely who i i i speaks onlu for edihcatiuam	quamcunque sed edificativam	quam-/cunque whole
+26	1	SUB	bt=1ᵃ | fordham= | vote=ia	1ᵃ	print = bt
+26	59	SUB	bt=1 | fordham= | vote=i	1	numeral printed as old-style 1, kept as bt
+26	124	SUB	bt=IVᵒ | fordham= | vote=iu	IVᵒ	print = bt
+26	163	SUB	bt=IXᵒ: | fordham= | vote=ix	IXᵒ:	print = bt
+27	0	BT-ONLY	bt=domos et | fordham= | vote=	domos et	print = bt
+27	23	SUB	bt=valde | fordham= | vote=and he is	valde	print = bt
+27	40	SUB	bt=talis secte”; | fordham= | vote=as	talis secte”;	print = bt
+27	61	SUB	bt=sanctitatem loquitur | fordham= | vote=noonday deui quitur	sanctitatem loquitur	print = bt
+27	86	SUB	bt=fidem credere, | fordham= | vote=ndem must be	fidem credere,	print = bt
+27	101	BT-ONLY	bt=in tempore | fordham= | vote=	in tempore	print = bt
+27	144	SUB	bt=devitandos. | fordham= | vote=ideo	devitandos.	print = bt
+27	168	SUB	bt=spiritus | fordham= | vote=em xouseif	spiritus	print = bt
+27	240	BT-ONLY	bt=dilatetur. | fordham= | vote=	dilatetur.	print = bt
+28	73	BT-ONLY	bt=inconstancia insit | fordham= | vote=	inconstancia insit	print = bt
+28	89	BT-ONLY	bt=quod | fordham= | vote=	quod	print = bt
+28	98	SUB	bt=subtilem. | fordham= | vote=ou ii ii	subtilem.	print = bt
+28	106	BT-ONLY	bt=quod per | fordham= | vote=	quod per	print = bt
+28	149	SUB	bt=destruccio. | fordham= | vote=cio	destruccio.	destruc-/cio whole
+28	169	SUB	bt=Philippens. II. | fordham= | vote=phili ens n	Philippens. II.	print = bt
+28	219	BT-ONLY	bt=perfeccior, | fordham= | vote=	perfeccior,	print = bt
+28	226	SUB	bt=periculose, et | fordham= | vote=at perfeccior	periculose, et	print = bt
+28	232	SUB	bt=humana. | fordham= | vote=huagrmorderpericulose et egentes mana	humana.	hu-/mana whole
+28	254	BT-ONLY	bt=Frater | fordham= | vote=	Frater	print = bt
+28	262	BT-ONLY	bt=perfecciorem | fordham= | vote=	perfecciorem	print = bt
+28	268	SUB	bt=regulam caritatis. | fordham= | vote=reperfecciorem gulam cantatis	regulam caritatis.	re-/gulam whole
+29	0	BT-ONLY	bt=Et multo | fordham= | vote=	Et multo	print = bt
+29	8	BT-ONLY	bt=mendacia | fordham= | vote=	mendacia	print = bt
+29	16	BT-ONLY	bt=temptacio | fordham= | vote=	temptacio	print = bt
+29	63	SUB	bt=ambiguo | fordham= | vote=numbers r 1 changes	ambiguo	print = bt
+29	71	SUB	bt=meritorium, | fordham= | vote=it or risks	meritorium,	print = bt
+29	85	SUB	bt=“scribe et Pharisei | fordham= | vote=sins in any casepharisei	“scribe et Pharisei	print = bt
+29	95	BT-ONLY	bt=faciatis | fordham= | vote=	faciatis	print = bt
+29	103	SUB	bt=illum filium Ychenne, | fordham= | vote=yehenne	illum filium Yehenne,	print Yehenne (zoomed leaf); bt Ychenne
+29	109	BT-ONLY	bt=Quantum | fordham= | vote=	Quantum	print = bt
+29	116	SUB	bt=fide, quod | fordham= | vote=all cannot be	fide, quod	print = bt
+29	139	SUB	bt=apostolus 1ᵃ | fordham= | vote=6f different ia	apostolus 1ᵃ	print = bt
+29	156	SUB	bt=igitur scit | fordham= | vote=boy as tne apostle saus	igitur scit	print = bt
+29	164	SUB	bt=et | fordham= | vote=1 be	et	print = bt
+29	172	SUB	bt=religionis | fordham= | vote=re and does this	religionis	re-/ligionis whole
+29	194	BT-ONLY	bt=naturalis | fordham= | vote=	naturalis	print = bt
+29	210	SUB	bt=alterius ordinis | fordham= | vote=alte inspiration will	alterius ordinis	alte-/rius whole
+29	241	SUB	bt=plus | fordham= | vote=he	plus	print = bt
+29	256	SUB	bt=fratrem. Unde | fordham= | vote=the world tratrem be better there	fratrem. Unde	print = bt
+29	263	BT-ONLY	bt=temptantibus, | fordham= | vote=	temptantibus,	print = bt
+29	270	BT-ONLY	bt=ordinis, | fordham= | vote=	ordinis,	print = bt
+29	279	BT-ONLY	bt=plus competens; | fordham= | vote=	plus competens;	print = bt
+29	287	BT-ONLY	bt=graviter | fordham= | vote=	graviter	print = bt
+30	33	SUB	bt=IIᵒ, | fordham= | vote=ii	IIᵒ,	print = bt
+30	47	SUB	bt=1ᵃ | fordham= | vote=ia	1ᵃ	print = bt
+30	115	SUB	bt=1ᵃ | fordham= | vote=ia	1ᵃ	print = bt
+30	149	BT-ONLY	bt=et | fordham= | vote=	et	print = bt
+30	223	SUB	bt=inseparabiliter | fordham= | vote=separabiliter	inseparabiliter	in-/separabiliter whole
+31	92	BT-ONLY	bt=per | fordham= | vote=	per	print = bt
+31	129	SUB	bt=1ᵃ | fordham= | vote=ia	1ᵃ	print = bt
+32	104	SUB	bt=docent | fordham= | vote=doceant	docent	print = bt
+33	0	BT-ONLY	bt=inimici | fordham= | vote=	inimici	print = bt
+33	7	BT-ONLY	bt=mendicacio | fordham= | vote=	mendicacio	print = bt
+33	13	BT-ONLY	bt=Et specialiter | fordham= | vote=	Et specialiter	print = bt
+33	30	SUB	bt=enim habuit | fordham= | vote=aif things in c	enim habuit	print = bt
+33	39	BT-ONLY	bt=genus | fordham= | vote=	genus	print = bt
+33	47	BT-ONLY	bt=non | fordham= | vote=	non	print = bt
+33	72	SUB	bt=1ᵃ | fordham= | vote=ia	1ᵃ	print = bt
+33	78	SUB	bt=itaque | fordham= | vote=i	itaque	print = bt
+33	95	BT-ONLY	bt=ad | fordham= | vote=	ad	print = bt
+33	103	BT-ONLY	bt=pares. | fordham= | vote=	pares.	print = bt
+33	110	BT-ONLY	bt=Suppono | fordham= | vote=	Suppono	print = bt
+33	116	SUB	bt=ab usu; | fordham= | vote=can a friar who	ab usu;	print = bt
+33	140	SUB	bt=digno? | fordham= | vote=to another friar	digno?	print = bt
+33	148	BT-ONLY	bt=accepcio. | fordham= | vote=	accepcio.	print = bt
+33	176	SUB	bt=ministrare in istis fratribus | fordham= | vote=brethren haue m lstis rratribus	ministrare in istis fratribus	print = bt
+33	197	BT-ONLY	bt=ordinis indigniores | fordham= | vote=	ordinis indigniores	print = bt
+33	203	BT-ONLY	bt=et econtra. | fordham= | vote=	et econtra.	print = bt
+33	209	SUB	bt=Vᵗᵒ | fordham= | vote=ut	Vᵗᵒ	print = bt
+33	212	BT-ONLY	bt=atque | fordham= | vote=	atque	print = bt
+33	219	BT-ONLY	bt=religionis | fordham= | vote=	religionis	print = bt
+33	225	BT-ONLY	bt=Nec | fordham= | vote=	Nec	print = bt
+33	235	SUB	bt=IVᵗᵒ) | fordham= | vote=iu	IVᵗᵒ)	print = bt
+33	252	SUB	bt=mendicant, | fordham= | vote=yc must an	mendicant,	print = bt
+33	275	BT-ONLY	bt=Matthaei | fordham= | vote=	Matthaei	print = bt
+35	0	BT-ONLY	bt=officit, et | fordham= | vote=	officit, et	print = bt
+35	7	SUB	bt=concluditur. | fordham= | vote=21 human is	concluditur.	print = bt
+35	19	SUB	bt=veritatem. In | fordham= | vote=ueri and sn	veritatem. In	print = bt
+35	44	BT-ONLY	bt=hic de 4ᵃ blasfemia. 5ᵗᵃ vero | fordham= | vote=	hic de 4ᵃ blasfemia. 5ᵗᵃ vero	print = bt
+35	56	SUB	bt=loquitur”, non | fordham= | vote=lo 5th mark ol	loquitur”, non	print = bt
+35	74	SUB	bt=potestatem | fordham= | vote=po by the faiger is	potestatem	print = bt
+35	96	SUB	bt=potestate | fordham= | vote=po god ishere	potestate	print = bt
+35	103	BT-ONLY	bt=acquirenda. | fordham= | vote=	acquirenda.	print = bt
+35	110	BT-ONLY	bt=materia | fordham= | vote=	materia	print = bt
+35	127	SUB	bt=indulgenciis, | fordham= | vote=concerning	indulgenciis,	print = bt
+35	149	SUB	bt=digitum suum in isto; periculum | fordham= | vote=di prelates who r cxaggerate then m lsto penculum	digitum suum in isto; periculum	print = bt
+35	158	SUB	bt=qui istam | fordham= | vote=power in this	qui istam	print = bt
+35	173	SUB	bt=et laborant | fordham= | vote=who defend	et laborant	print = bt
+35	193	SUB	bt=nostrorum concessio | fordham= | vote=nostro iu	nostrorum concessio	print = bt
+35	199	SUB	bt=Impertinens dico, | fordham= | vote=imper giuen by a	Impertinens dico,	print = bt

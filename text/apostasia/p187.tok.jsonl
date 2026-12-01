@@ -1,5 +1,5 @@
 {"t": "ex", "leaf": 226, "row": 0, "ln": 1, "para": false, "head": false, "arg": false, "foot": false, "wi": 0, "pos": 0}
-{"t": "parte", "leaf": 226, "row": 0, "ln": 1, "para": false, "head": false, "arg": false, "foot": false, "wi": 1, "pos": 1}
+{"t": "parte", "leaf": 226, "row": 0, "ln": 1, "para": false, "head": false, "arg": false, "foot": false, "wi": 0, "pos": 1}
 {"t": "rei;", "leaf": 226, "row": 0, "ln": 1, "para": false, "head": false, "arg": false, "foot": false, "wi": 2, "pos": 2}
 {"t": "ideo", "leaf": 226, "row": 0, "ln": 1, "para": false, "head": false, "arg": false, "foot": false, "wi": 3, "pos": 3}
 {"t": "pro", "leaf": 226, "row": 0, "ln": 1, "para": false, "head": false, "arg": false, "foot": false, "wi": 4, "pos": 4}
@@ -97,7 +97,7 @@
 {"t": "corpore", "leaf": 226, "row": 11, "ln": 12, "para": false, "head": false, "arg": false, "foot": false, "wi": 96, "pos": 96}
 {"t": "Christi,", "leaf": 226, "row": 11, "ln": 12, "para": false, "head": false, "arg": false, "foot": false, "wi": 97, "pos": 97}
 {"t": "quam", "leaf": 226, "row": 11, "ln": 13, "para": false, "head": false, "arg": false, "foot": false, "wi": 98, "pos": 98}
-{"t": "panis", "leaf": 226, "row": 11, "ln": 13, "para": false, "head": false, "arg": false, "foot": false, "wi": 99, "pos": 99}
+{"t": "panis", "leaf": 226, "row": 11, "ln": 13, "para": false, "head": false, "arg": false, "foot": false, "wi": 98, "pos": 99}
 {"t": "materialis;", "leaf": 226, "row": 12, "ln": 13, "para": false, "head": false, "arg": false, "foot": false, "wi": 100, "pos": 100}
 {"t": "sed", "leaf": 226, "row": 12, "ln": 13, "para": false, "head": false, "arg": false, "foot": false, "wi": 101, "pos": 101}
 {"t": "est", "leaf": 226, "row": 12, "ln": 13, "para": false, "head": false, "arg": false, "foot": false, "wi": 102, "pos": 102}
@@ -169,7 +169,7 @@
 {"t": "quodcunque", "leaf": 226, "row": 20, "ln": 21, "para": false, "head": false, "arg": false, "foot": false, "wi": 168, "pos": 168}
 {"t": "signatum", "leaf": 226, "row": 20, "ln": 21, "para": false, "head": false, "arg": false, "foot": false, "wi": 169, "pos": 169}
 {"t": "quod", "leaf": 226, "row": 20, "ln": 22, "para": false, "head": false, "arg": false, "foot": false, "wi": 170, "pos": 170}
-{"t": "deus", "leaf": 226, "row": 20, "ln": 22, "para": false, "head": false, "arg": false, "foot": false, "wi": 171, "pos": 171}
+{"t": "deus", "leaf": 226, "row": 20, "ln": 22, "para": false, "head": false, "arg": false, "foot": false, "wi": 170, "pos": 171}
 {"t": "instituit", "leaf": 226, "row": 21, "ln": 22, "para": false, "head": false, "arg": false, "foot": false, "wi": 172, "pos": 172}
 {"t": "signari", "leaf": 226, "row": 21, "ln": 22, "para": false, "head": false, "arg": false, "foot": false, "wi": 173, "pos": 173}
 {"t": "per", "leaf": 226, "row": 21, "ln": 22, "para": false, "head": false, "arg": false, "foot": false, "wi": 174, "pos": 174}
@@ -192,7 +192,7 @@
 {"t": "facere", "leaf": 226, "row": 23, "ln": 24, "para": false, "head": false, "arg": false, "foot": false, "wi": 191, "pos": 191}
 {"t": "signum,", "leaf": 226, "row": 23, "ln": 24, "para": false, "head": false, "arg": false, "foot": false, "wi": 192, "pos": 192}
 {"t": "signans", "leaf": 226, "row": 23, "ln": 25, "para": false, "head": false, "arg": false, "foot": false, "wi": 193, "pos": 193}
-{"t": "sibi", "leaf": 226, "row": 23, "ln": 25, "para": false, "head": false, "arg": false, "foot": false, "wi": 194, "pos": 194}
+{"t": "sibi", "leaf": 226, "row": 23, "ln": 25, "para": false, "head": false, "arg": false, "foot": false, "wi": 193, "pos": 194}
 {"t": "deum", "leaf": 226, "row": 24, "ln": 25, "para": false, "head": false, "arg": false, "foot": false, "wi": 195, "pos": 195}
 {"t": "omnipotentem,", "leaf": 226, "row": 24, "ln": 25, "para": false, "head": false, "arg": false, "foot": false, "wi": 196, "pos": 196}
 {"t": "qui", "leaf": 226, "row": 24, "ln": 25, "para": false, "head": false, "arg": false, "foot": false, "wi": 197, "pos": 197}
@@ -216,7 +216,7 @@
 {"t": "iudex.", "leaf": 226, "row": 26, "ln": 27, "para": false, "head": false, "arg": false, "foot": false, "wi": 215, "pos": 215}
 {"t": "Et", "leaf": 226, "row": 26, "ln": 27, "para": false, "head": false, "arg": false, "foot": false, "wi": 216, "pos": 216}
 {"t": "ut", "leaf": 226, "row": 26, "ln": 28, "para": false, "head": false, "arg": false, "foot": false, "wi": 217, "pos": 217}
-{"t": "breviter", "leaf": 226, "row": 26, "ln": 28, "para": false, "head": false, "arg": false, "foot": false, "wi": 218, "pos": 218}
+{"t": "breviter", "leaf": 226, "row": 26, "ln": 28, "para": false, "head": false, "arg": false, "foot": false, "wi": 217, "pos": 218}
 {"t": "dicatur,", "leaf": 226, "row": 27, "ln": 28, "para": false, "head": false, "arg": false, "foot": false, "wi": 219, "pos": 219}
 {"t": "Jeremias", "leaf": 226, "row": 27, "ln": 28, "para": false, "head": false, "arg": false, "foot": false, "wi": 220, "pos": 220}
 {"t": "nunquam", "leaf": 226, "row": 27, "ln": 28, "para": false, "head": false, "arg": false, "foot": false, "wi": 221, "pos": 221}
@@ -253,7 +253,7 @@
 {"t": "et", "leaf": 226, "row": 31, "ln": 32, "para": false, "head": false, "arg": false, "foot": false, "wi": 252, "pos": 252}
 {"t": "leges", "leaf": 226, "row": 31, "ln": 32, "para": false, "head": false, "arg": false, "foot": false, "wi": 253, "pos": 253}
 {"t": "ecclesie,", "leaf": 226, "row": 31, "ln": 32, "para": false, "head": false, "arg": false, "foot": false, "wi": 254, "pos": 254}
-{"t": "ad", "leaf": 226, "row": 31, "ln": 33, "para": false, "head": false, "arg": false, "foot": false, "wi": 255, "pos": 255}
+{"t": "ad", "leaf": 226, "row": 31, "ln": 32, "para": false, "head": false, "arg": false, "foot": false, "wi": 254, "pos": 255}
 {"t": "illum", "leaf": 226, "row": 32, "ln": 33, "para": false, "head": false, "arg": false, "foot": false, "wi": 256, "pos": 256}
 {"t": "sensum", "leaf": 226, "row": 32, "ln": 33, "para": false, "head": false, "arg": false, "foot": false, "wi": 257, "pos": 257}
 {"t": "exercitum;", "leaf": 226, "row": 32, "ln": 33, "para": false, "head": false, "arg": false, "foot": false, "wi": 258, "pos": 258}
@@ -316,7 +316,7 @@
 {"t": "esse", "leaf": 226, "row": 39, "ln": 40, "para": false, "head": false, "arg": false, "foot": false, "wi": 315, "pos": 315}
 {"t": "corpus", "leaf": 226, "row": 39, "ln": 40, "para": false, "head": false, "arg": false, "foot": false, "wi": 316, "pos": 316}
 {"t": "Christi", "leaf": 226, "row": 39, "ln": 41, "para": false, "head": false, "arg": false, "foot": false, "wi": 317, "pos": 317}
-{"t": "non", "leaf": 226, "row": 39, "ln": 41, "para": false, "head": false, "arg": false, "foot": false, "wi": 318, "pos": 318}
+{"t": "non", "leaf": 226, "row": 39, "ln": 41, "para": false, "head": false, "arg": false, "foot": false, "wi": 317, "pos": 318}
 {"t": "potest", "leaf": 226, "row": 40, "ln": 41, "para": false, "head": false, "arg": false, "foot": false, "wi": 319, "pos": 319}
 {"t": "tempore", "leaf": 226, "row": 40, "ln": 41, "para": false, "head": false, "arg": false, "foot": false, "wi": 320, "pos": 320}
 {"t": "mensurari.", "leaf": 226, "row": 40, "ln": 41, "para": false, "head": false, "arg": false, "foot": false, "wi": 321, "pos": 321}

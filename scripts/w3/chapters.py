@@ -69,6 +69,14 @@ META = {  # per volume: what the scaffold cannot derive
                           # the margin is a running English abstract (~8,000 OCR lines): NOT reproduced (as De incarn.,
                           # De civ. dom.; default taken 2026-11-28, reversible)
                           sidenotes=False),
+    'apostasia': dict(work_la='Tractatus de apostasia', work_en='On Apostasy',
+                      short='De apost.', editor='Michael Henry Dziewicki', year=1889,
+                      label='De apostasia', pilot='pilots/wyc-ecclesia-01a.md',
+                      # seventeen chapters, CAPITULUM PRIMUM. … SEPTEMDECIMUM.; II and VIII also print a title line
+                      # under the heading (De Symonia Religiosorum.; De multiplicacione corporis Christi.)
+                      # the margin is a running English abstract (10,137 OCR lines): NOT reproduced (as De incarn.,
+                      # De civ. dom., De off. reg.; default taken 2026-12-01, reversible)
+                      sidenotes=False),
 }
 TO_SUP = str.maketrans('0123456789', '⁰¹²³⁴⁵⁶⁷⁸⁹')
 MS_MARK = re.compile(r'^[A-D][¹1l]?\s*\.?\s*\d{1,3}\s*[a-d]\s*\.?$|^\d{2,3}\s*[a-d]?\s*\.$')

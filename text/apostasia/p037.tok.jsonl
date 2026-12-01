@@ -60,7 +60,7 @@
 {"t": "aut", "leaf": 76, "row": 7, "ln": 8, "para": false, "head": false, "arg": false, "foot": false, "wi": 59, "pos": 59}
 {"t": "minus", "leaf": 76, "row": 7, "ln": 8, "para": false, "head": false, "arg": false, "foot": false, "wi": 60, "pos": 60}
 {"t": "habet", "leaf": 76, "row": 7, "ln": 9, "para": false, "head": false, "arg": false, "foot": false, "wi": 61, "pos": 61}
-{"t": "ipse", "leaf": 76, "row": 7, "ln": 9, "para": false, "head": false, "arg": false, "foot": false, "wi": 62, "pos": 62}
+{"t": "ipse", "leaf": 76, "row": 7, "ln": 9, "para": false, "head": false, "arg": false, "foot": false, "wi": 61, "pos": 62}
 {"t": "cum", "leaf": 76, "row": 8, "ln": 9, "para": false, "head": false, "arg": false, "foot": false, "wi": 63, "pos": 63}
 {"t": "tota", "leaf": 76, "row": 8, "ln": 9, "para": false, "head": false, "arg": false, "foot": false, "wi": 64, "pos": 64}
 {"t": "secta", "leaf": 76, "row": 8, "ln": 9, "para": false, "head": false, "arg": false, "foot": false, "wi": 65, "pos": 65}
@@ -226,7 +226,7 @@
 {"t": "libencius", "leaf": 76, "row": 30, "ln": 31, "para": false, "head": false, "arg": false, "foot": false, "wi": 225, "pos": 225}
 {"t": "mereretur.", "leaf": 76, "row": 30, "ln": 31, "para": false, "head": false, "arg": false, "foot": false, "wi": 226, "pos": 226}
 {"t": "Nec", "leaf": 76, "row": 30, "ln": 32, "para": false, "head": false, "arg": false, "foot": false, "wi": 227, "pos": 227}
-{"t": "aliter", "leaf": 76, "row": 30, "ln": 32, "para": false, "head": false, "arg": false, "foot": false, "wi": 228, "pos": 228}
+{"t": "aliter", "leaf": 76, "row": 30, "ln": 32, "para": false, "head": false, "arg": false, "foot": false, "wi": 227, "pos": 228}
 {"t": "quisquam", "leaf": 76, "row": 31, "ln": 32, "para": false, "head": false, "arg": false, "foot": false, "wi": 229, "pos": 229}
 {"t": "conduceret", "leaf": 76, "row": 31, "ln": 32, "para": false, "head": false, "arg": false, "foot": false, "wi": 230, "pos": 230}
 {"t": "oratores.", "leaf": 76, "row": 31, "ln": 32, "para": false, "head": false, "arg": false, "foot": false, "wi": 231, "pos": 231}

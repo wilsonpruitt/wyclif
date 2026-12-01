@@ -49,3 +49,12 @@
   closed on every page. p. 238 *comparacione* kept (3 of 4 scans; the print's *con.paracione* is a blemish).
 - bplus run 1: 71,464 words; 66,993 supported; 2,398 ruled (999 runs: AUDIT them, no Fordham); queue 888
   (BT-ONLY 306, SUB 582) → crops.
+- Rule-accepted long runs (8 runs, 1,128 words where the vote is side-note garbage: pp. 1, 13, 15, 23, 43, 70, 97, 139)
+  checked by the coordinator against each scan's raw OCR directly: all but ~39 words supported; pp. 1, 13, 23 read on
+  the plate: print = bt. ⇒ lesson for no-Fordham volumes: "ruled" can hide whole pages; diff long ruled runs per scan.
+- Crops: 111 sheets (888 items), 4 Sonnet readers → `bplus_decisions.part1–4.tsv` → merge → bplus run 2.
+- Card notes from the Introduction (OCR n0005–n0039, columns scrambled; read the plates for the card): the title in
+  red on A f. 37 reads *tractatus de apostasia, liber XI* (= book 11 of the *Summa*); Shirley's catalogue entry
+  corrected; A = the best MS (B "serves on many occasions" to correct A; C and D least useful); A is in the same
+  collection as the MS of Poole's *De civ. dom.*; Vienna CCXCII ff. 37–124 etc.
+- ⚠ Crop readers shared a scratch file name (`dec.txt`) and one overwrote another (part1 rebuilt sheets 1–4). Next brief: "keep working notes in a file named for your part (`dec.partN.txt`)".

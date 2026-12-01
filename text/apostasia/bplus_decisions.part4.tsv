@@ -1,0 +1,217 @@
+page	pos	rule	forms	reading	note
+167	282	SUB	bt=est sic qualificatum | fordham= | vote=4 ficatum	est sic qualificatum	print = bt (quali-/ficatum)
+167	291	BT-ONLY	bt=ipsa qualitas | fordham= | vote=	ipsa qualitas	print = bt
+167	299	BT-ONLY	bt=igitur est | fordham= | vote=	igitur est	print = bt
+168	71	SUB	bt=iungenda | fordham= | vote=iuneenda	iungenda	print = bt
+168	109	SUB	bt=benedicionem, | fordham= | vote=benediccionem	benediccionem,	print has cc
+168	214	SUB	bt=“De | fordham= | vote=uie	“De	print = bt
+169	86	SUB	bt=in | fordham= | vote=i	in	print = bt
+169	184	SUB	bt=ordinarias | fordham= | vote=ordi i nanas	ordinarias	ordi/narias at folio bar
+169	210	BT-ONLY	bt=illo | fordham= | vote=	illo	print = bt
+170	170	SUB	bt=IIᵒ | fordham= | vote=ii	IIᵒ	print = bt
+170	178	SUB	bt=accidens | fordham= | vote=aci cidens	accidens	ac-/cidens
+170	221	SUB	bt=vel | fordham= | vote=uid	vel	print = bt
+171	2	SUB	bt=Quod | fordham= | vote=qiiod	Quod	print = bt
+171	173	SUB	bt=XXIIᵒ aufugit | fordham= | vote=xxii sihaufugit	XXIIᵒ aufugit	print = bt
+172	208	SUB	bt=IIⁱ | fordham= | vote=ii	IIⁱ	print = bt
+172	213	SUB	bt=“Ego | fordham= | vote=eg	“Ego	print = bt
+173	31	BT-ONLY	bt=Nec | fordham= | vote=	Nec	print = bt; Nec starts line after box
+174	7	SUB	bt=accidencium | fordham= | vote=accin dencium	accidencium	acci-/dencium
+174	168	SUB	bt=quod sit sine | fordham= | vote=quoa sil sme	quod sit sine	print = bt
+174	199	SUB	bt=Augustinum, | fordham= | vote=in aueustinum	Augustinum,	print = bt
+174	251	SUB	bt=levis | fordham= | vote=euis	levis	print = bt
+174	286	SUB	bt=ipsi | fordham= | vote=ps	ipsi	print = bt
+175	33	BT-ONLY	bt=et | fordham= | vote=	et	print = bt; et starts next line after box
+176	152	SUB	bt=iste suborte | fordham= | vote=other sudorte	iste suborte	print = bt
+176	192	SUB	bt=dico, | fordham= | vote=ii	dico,	print = bt
+177	103	BT-ONLY	bt=si | fordham= | vote=	si	print = bt
+178	254	BT-ONLY	bt=terrena substancia, | fordham= | vote=	terrena substancia,	print = bt
+179	36	BT-ONLY	bt=logice | fordham= | vote=	logice	print = bt
+180	33	SUB	bt=illis | fordham= | vote=lis	illis	print = bt
+180	131	SUB	bt=consecracionem | fordham= | vote=consecraconem	consecracionem	consecra-/cionem
+180	156	SUB	bt=quod | fordham= | vote=i	quod	print = bt
+180	170	BT-ONLY	bt=fuit | fordham= | vote=	fuit	print = bt
+182	131	SUB	bt=1ᵃ | fordham= | vote=ia	1ᵃ	print = bt
+182	259	SUB	bt=accepit in manibus | fordham= | vote=how e t m manidus	accepit in manibus	print = bt
+184	13	SUB	bt=quod | fordham= | vote=quoi	quod	print = bt
+185	255	SUB	bt=IIᵃ | fordham= | vote=ii	IIᵃ	print = bt
+186	24	SUB	bt=aliquid | fordham= | vote=i quid	aliquid	ali-/quid across folio bar
+186	233	SUB	bt=dotato; | fordham= | vote=dotatoo	dotato;	print = bt
+186	294	SUB	bt=signorum, | fordham= | vote=sinorum	signorum,	print = bt
+187	0	BT-ONLY	bt=ex parte | fordham= | vote=	ex parte	print = bt; on line above box
+187	8	SUB	bt=invenerunt | fordham= | vote=bcing except	invenerunt	print = bt; on line below box
+187	47	BT-ONLY	bt=suis | fordham= | vote=	suis	print = bt; on line below box
+187	62	BT-ONLY	bt=habent: | fordham= | vote=	habent:	print = bt
+187	66	BT-ONLY	bt=substancia, | fordham= | vote=	substancia,	print = bt; on line below box
+187	73	BT-ONLY	bt=terminos | fordham= | vote=	terminos	ter-/minos
+187	98	BT-ONLY	bt=quam panis | fordham= | vote=	quam panis	print = bt; on line below box
+187	107	BT-ONLY	bt=signato, | fordham= | vote=	signato,	print = bt; on line below box
+187	122	SUB	bt=sacramentum | fordham= | vote=theory	sacramentum	print = bt; on line below box
+187	129	BT-ONLY	bt=Christi; | fordham= | vote=	Christi;	print = bt; on line below box
+187	154	SUB	bt=magnum | fordham= | vote=2d no wc	magnum	print = bt; on line below box
+187	170	SUB	bt=quod deus | fordham= | vote=3 because if	quod deus	print = bt; on line below box
+187	186	SUB	bt=consequens | fordham= | vote=con any	consequens	con-/sequens
+187	193	SUB	bt=signans sibi | fordham= | vote=was god in	signans sibi	print = bt; on line below box
+187	217	BT-ONLY	bt=ut breviter | fordham= | vote=	ut breviter	print = bt; on line below box
+187	232	BT-ONLY	bt=copiosius | fordham= | vote=	copiosius	print = bt; on line below box
+187	238	BT-ONLY	bt=Ideo | fordham= | vote=	Ideo	print = bt; on line below box
+187	254	SUB	bt=ecclesie, ad | fordham= | vote=ec f breid2	ecclesie, ad	ec-/clesie
+187	279	BT-ONLY	bt=desperate | fordham= | vote=	desperate	print = bt; on line below box
+187	309	SUB	bt=principia | fordham= | vote=o	principia	print = bt; on line below box
+187	317	SUB	bt=Christi non | fordham= | vote=as theycstyit	Christi non	print = bt; on line below box
+188	38	SUB	bt=que | fordham= | vote=iue	que	print = bt
+189	107	BT-ONLY	bt=6° | fordham= | vote=	6°	print = bt
+190	172	SUB	bt=et | fordham= | vote=etbio8b	et	print = bt
+190	174	SUB	bt=mille | fordham= | vote=me	mille	print = bt
+190	269	SUB	bt=valde | fordham= | vote=uae	valde	print = bt
+191	314	BT-ONLY	bt=et | fordham= | vote=	et	print = bt; on line below box
+193	0	BT-ONLY	bt=CAPITULUM QUINDECIMUM. Inter 4ᵒʳ | fordham= | vote=	CAPITULUM QUINDECIMUM. Inter 4ᵒʳ	print = bt (heading with final period; checked full leaf)
+193	10	SUB	bt=materia de | fordham= | vote=one of mu	materia de	print = bt
+193	17	SUB	bt=sentenciam | fordham= | vote=attempted a	sentenciam	print = bt
+193	24	SUB	bt=ad | fordham= | vote=genealogy	ad	print = bt; on line below box
+193	31	SUB	bt=sacramentum | fordham= | vote=sacra against me	sacramentum	sacra-/mentum
+193	37	SUB	bt=accidencium | fordham= | vote=acci christ	accidencium	acci-/dencium
+193	45	BT-ONLY	bt=in hoc | fordham= | vote=	in hoc	print = bt; on line below box
+193	54	SUB	bt=omnes testes | fordham= | vote=three	omnes testes	print = bt; on line below box
+193	72	SUB	bt=ipsemet fluctuat | fordham= | vote=ipse and somethat	ipsemet fluctuat	ipse-/met fluctuat
+193	89	SUB	bt=inferius, | fordham= | vote=testimony	inferius,	print = bt; on line below box
+193	115	BT-ONLY	bt=nimis | fordham= | vote=	nimis	print = bt; on line below box
+193	124	SUB	bt=non deducit | fordham= | vote=c he does not	non deducit	print = bt; on line below box
+193	133	SUB	bt=deficit | fordham= | vote=e	deficit	print = bt; on line below box
+193	150	SUB	bt=noster fuit | fordham= | vote=corpus meum	noster fuit	print = bt; on line below box
+193	158	BT-ONLY	bt=dependent | fordham= | vote=	dependent	depen/dent at folio bar
+193	166	BT-ONLY	bt=adducendum, | fordham= | vote=	adducendum,	print = bt; on line below box
+193	173	BT-ONLY	bt=corpus | fordham= | vote=	corpus	print = bt; on line below box
+193	181	BT-ONLY	bt=catholice | fordham= | vote=	catholice	print = bt; on line below box
+193	188	BT-ONLY	bt=verbum | fordham= | vote=	verbum	print = bt; on line below box
+193	194	BT-ONLY	bt=Sunt | fordham= | vote=	Sunt	print = bt; on line below box
+193	200	SUB	bt=predictam | fordham= | vote=pre examination of	predictam	pre-/dictam
+193	206	SUB	bt=qui sunt | fordham= | vote=id number	qui sunt	print = bt; on line below box
+194	184	SUB	bt=IIᵒ | fordham= | vote=ii	IIᵒ	print = bt
+195	28	SUB	bt=ille | fordham= | vote=die	ille	print = bt
+196	23	SUB	bt=alii | fordham= | vote=an	alii	print = bt
+196	45	SUB	bt=ad | fordham= | vote=a	ad	print = bt
+196	118	SUB	bt=esse | fordham= | vote=essebuo	esse	print = bt
+196	293	SUB	bt=Anshelmi, | fordham= | vote=anis shelmi	Anshelmi,	An-/shelmi,
+196	302	SUB	bt=accidens | fordham= | vote=ac40 ci cidens	accidens	ac-/cidens
+197	265	SUB	bt=affuit, | fordham= | vote=anuit	affuit,	print = bt (ff)
+197	284	SUB	bt=affuit illa | fordham= | vote=anuit ilia	affuit illa	print = bt
+198	63	SUB	bt=de substancia | fordham= | vote=by e sudstanca	de substancia	print = bt
+198	200	SUB	bt=Anshelmus ibidem, | fordham= | vote=anshelis mus lbidem	Anshelmus ibidem,	Anshel-/mus ibidem,
+199	27	SUB	bt=falsitatis fecibus exsugenda. 12ᵒ | fordham= | vote=i 5120	falsitatis fecibus exsugenda. 12ᵒ	print = bt; 12° in column
+199	34	SUB	bt=ad istum secundum millenarium | fordham= | vote=a iob narium	ad istum secundum millenarium	mille-/narium
+199	72	BT-ONLY	bt=capitulo “Firmiter,” | fordham= | vote=	capitulo “Firmiter,”	print = bt
+199	103	BT-ONLY	bt=passivam, | fordham= | vote=	passivam,	pas-/sivam,
+199	116	BT-ONLY	bt=transsubstanciacioni, | fordham= | vote=	transsubstanciacioni,	print = bt
+199	131	BT-ONLY	bt=tercium loqui | fordham= | vote=	tercium loqui	print = bt
+199	137	SUB	bt=in ista materia; ad sensum | fordham= | vote=20 sum	in ista materia; ad sensum	sen-/sum
+199	194	BT-ONLY	bt=ad sensum | fordham= | vote=	ad sensum	print = bt
+199	209	BT-ONLY	bt=adversarii glorientur | fordham= | vote=	adversarii glorientur	print = bt
+199	215	BT-ONLY	bt=sacramenti mirabilis. | fordham= | vote=	sacramenti mirabilis.	print = bt
+199	236	SUB	bt=est | fordham= | vote=in	est	print = bt; on line below box
+199	238	SUB	bt=Innocencii IIIⁱⁱ in 3ᵒ | fordham= | vote=innoccncii iii i 3	Innocencii IIIⁱⁱ in 3ᵒ	print = bt
+199	244	SUB	bt=“Cum Marthe”, que videtur | fordham= | vote=ucum a 1041	“Cum Marthe”, que videtur	print = bt
+199	278	BT-ONLY	bt=probabiliter opinata. | fordham= | vote=	probabiliter opinata.	print = bt
+199	286	BT-ONLY	bt=subiecto ex instinctu | fordham= | vote=	subiecto ex instinctu	print = bt
+199	307	BT-ONLY	bt=primo inseri, aliis preternecessariis | fordham= | vote=	primo inseri, aliis preternecessariis	print = bt; preter-/necessariis broken at line end (second half not in crop, taken from bt)
+200	175	SUB	bt=de | fordham= | vote=e	de	print = bt
+200	227	SUB	bt=profitendo | fordham= | vote=probuic fitendo	profitendo	pro-/fitendo
+201	14	BT-ONLY	bt=3°. | fordham= | vote=	3°.	print = bt
+201	140	SUB	bt=digne | fordham= | vote=diene	digne	print = bt
+203	79	BT-ONLY	bt=per | fordham= | vote=	per	print = bt; on line below box
+203	166	SUB	bt=prefigurent | fordham= | vote=prefieurent	prefigurent	pre-/figurent
+203	283	BT-ONLY	bt=et | fordham= | vote=	et	print = bt; on line below box
+204	194	SUB	bt=sit | fordham= | vote=sitaio6b	sit	print = bt
+204	245	SUB	bt=sculptite | fordham= | vote=sctlptite	sculptite	print = bt; checked full leaf, print reads sculptite (misprint for sculptile?) kept as printed
+204	281	SUB	bt=sine | fordham= | vote=sinebn	sine	print = bt
+206	17	SUB	bt=sic de aliis | fordham= | vote=sc ae azus	sic de aliis	print = bt
+206	132	SUB	bt=ergo | fordham= | vote=ereo	ergo	print = bt
+207	0	BT-ONLY	bt=CAPITULUM SEDECIMUM. | fordham= | vote=	CAPITULUM SEDECIMUM.	heading printed; crop shows its lower half only, full stop taken as in sibling headings
+207	65	SUB	bt=5ᵗᵒ | fordham= | vote=5t	5ᵗᵒ	print = bt
+207	70	SUB	bt=XIᵒ. | fordham= | vote=xi	XIᵒ.	print = bt
+208	47	SUB	bt=utitur | fordham= | vote=utituraio7b	utitur	print = bt
+209	163	SUB	bt=quod | fordham= | vote=bii4bquod	quod	print = bt
+210	154	SUB	bt=quo sit | fordham= | vote=au slt	quo sit	print = bt
+211	207	SUB	bt=infecta | fordham= | vote=inaio8cfecta	infecta	in-/fecta
+215	0	BT-ONLY	bt=possunt | fordham= | vote=	possunt	print = bt
+215	15	BT-ONLY	bt=locutus | fordham= | vote=	locutus	print = bt; on line below box
+215	22	BT-ONLY	bt=Non est | fordham= | vote=	Non est	print = bt; on line below box
+215	31	BT-ONLY	bt=scandalum. | fordham= | vote=	scandalum.	print = bt; on line below box
+215	37	SUB	bt=expresse quod accidens non potest esse sine subiecto, sicut exemplificat de quantitate; ut patet De quantitate anime capitulo 4°; ille autem liber est notorie Augustini, ut patet in libro Retraccionum; illi libro et verbis suis in illo debemus credere specialiter, cum librum illum diligenter retractat, nec errorem illum de impossibilitate accidencium sine subiecto revocat; que negligencia in tanto philosopho tantum cavente periculum in fide non est faciliter supponenda. Supposito igitur de possibili quod ista erant verba Augustini tunc pium videtur ipsum sane intelligere isto modo quod panis vel substancia panis transit in consecracione non ad forum sed in corpus Christi, hoc est, fit et est corpus Christi per consecracionem; et sic non remanet pure panis cum sit per consecracionem corpus Christi. Sic enim loquitur magister Augustini Ambrosius. Et quantum ad beatum Gregorium in sermone de solemnitate paschali ut recitatur de consecracione distinccione 2ᵃ, capitulo “Species et similitudo”, ubi videtur dicere quod sacramentum altaris sit species panis aut vini, conceditur quod in predicacione secundum subiectum, substancia panis et vini vere est species panis et vini; sicut sacerdos magnus “in tempore iracundie factus est reconciliacio.” Et signanter substancia panis vocatur illo nomine quod oportet esse in memoria quo ad sensum. Responsio autem illorum qui in isto coniciunt quod species panis sit accidens sine subiecto, est responsio ignari sophiste et heretici ydyote. Et patet, quomodo isti quatuor doctores intellecti catholice. sicut debent, non faciunt pro magnificacione accidencium sine subiecto, nec quod panis non remanet corpus Christi, sed docent directe contrarium. Quo ad Eusebium et Isidorum patet ex dictis, quomodo ipsi militant pro nostra parte contrarii parti | fordham= | vote=cxpresc but as he says	expresse quod accidens non potest esse sine subiecto, sicut exemplificat de quantitate; ut patet De quantitate anime capitulo 4°; ille autem liber est notorie Augustini, ut patet in libro Retraccionum; illi libro et verbis suis in illo debemus credere specialiter, cum librum illum diligenter retractat, nec errorem illum de impossibilitate accidencium sine subiecto revocat; que negligencia in tanto philosopho tantum cavente periculum in fide non est faciliter supponenda. Supposito igitur de possibili quod ista erant verba Augustini tunc pium videtur ipsum sane intelligere isto modo quod panis vel substancia panis transit in consecracione non ad forum sed in corpus Christi, hoc est, fit et est corpus Christi per consecracionem; et sic non remanet pure panis cum sit per consecracionem corpus Christi. Sic enim loquitur magister Augustini Ambrosius. Et quantum ad beatum Gregorium in sermone de solemnitate paschali ut recitatur de consecracione distinccione 2ᵃ, capitulo “Species et similitudo”, ubi videtur dicere quod sacramentum altaris sit species panis aut vini, conceditur quod in predicacione secundum subiectum, substancia panis et vini vere est species panis et vini; sicut sacerdos magnus “in tempore iracundie factus est reconciliacio.” Et signanter substancia panis vocatur illo nomine quod oportet esse in memoria quo ad sensum. Responsio autem illorum qui in isto coniciunt quod species panis sit accidens sine subiecto, est responsio ignari sophiste et heretici ydyote. Et patet, quomodo isti quatuor doctores intellecti catholice. sicut debent, non faciunt pro magnificacione accidencium sine subiecto, nec quod panis non remanet corpus Christi, sed docent directe contrarium. Quo ad Eusebium et Isidorum patet ex dictis, quomodo ipsi militant pro nostra parte contrarii parti	print = bt; whole paragraph (p.215 l.5-p.216) checked against full leaf n0254, matches word for word
+216	109	SUB	bt=Christo 13ᵐᵒ “in | fordham= | vote=ghristo i3mo uin	Christo 13ᵐᵒ “in	print = bt
+216	189	SUB	bt=precepit | fordham= | vote=prebn cepit	precepit	pre-/cepit
+216	266	SUB	bt=quod | fordham= | vote=of quoi	quod	print = bt
+218	33	SUB	bt=Secunda | fordham= | vote=seuii cunda	Secunda	Se-/cunda
+218	66	BT-ONLY	bt=4º | fordham= | vote=	4º	print = bt
+218	186	SUB	bt=1ᵃ | fordham= | vote=ia	1ᵃ	print = bt
+218	209	SUB	bt=alii | fordham= | vote=a	alii	print = bt
+219	159	SUB	bt=omnes | fordham= | vote=ii7comnes	omnes	print = bt
+220	137	SUB	bt=simul | fordham= | vote=simulamd	simul	print = bt
+221	55	SUB	bt=ita conceditur | fordham= | vote=lta conced itur	ita conceditur	print = bt (con-/ceditur)
+221	135	BT-ONLY	bt=illo | fordham= | vote=	illo	print = bt
+221	212	SUB	bt=sectis | fordham= | vote=aii2bsectis	sectis	print = bt
+222	89	SUB	bt=dicit | fordham= | vote=is iicit	dicit	print = bt
+223	27	BT-ONLY	bt=quia | fordham= | vote=	quia	print = bt; on line below box
+223	67	BT-ONLY	bt=ut | fordham= | vote=	ut	print = bt (italic)
+223	80	BT-ONLY	bt=est | fordham= | vote=	est	print = bt; on line below box
+223	84	BT-ONLY	bt=IIᵒ | fordham= | vote=	IIᵒ	print = bt
+224	16	SUB	bt=ille | fordham= | vote=p ine	ille	print = bt; on line below box
+224	46	BT-ONLY	bt=sed | fordham= | vote=	sed	print = bt; on line below box
+224	284	SUB	bt=ista oblacio | fordham= | vote=sta blacio	ista oblacio	print = bt
+225	116	BT-ONLY	bt=de | fordham= | vote=	de	print = bt
+225	158	SUB	bt=8ᵛᵃ | fordham= | vote=8ua	8ᵛᵃ	print = bt
+226	58	SUB	bt=VIᵒ | fordham= | vote=ui	VIᵒ	print = bt
+227	107	SUB	bt=difficultates | fordham= | vote=i	difficultates	print = bt
+227	226	BT-ONLY	bt=3°: | fordham= | vote=	3°:	print = bt
+227	229	BT-ONLY	bt=“seu | fordham= | vote=	“seu	print = bt
+228	70	BT-ONLY	bt=in | fordham= | vote=	in	print = bt; on line below box
+228	114	SUB	bt=savatoris, | fordham= | vote=sai uatoris	salvatoris,	DOUBT: print sa'-/vatoris; l is broken to a tick at line end (checked full leaf), read as l; bt had savatoris
+228	139	SUB	bt=prudenter | fordham= | vote=pruienter	prudenter	pru-/denter
+229	25	BT-ONLY	bt=14 | fordham= | vote=	14	print = bt; figure in column after epistola
+229	30	SUB	bt=ecclesie | fordham= | vote=ecclese	ecclesie	print has eccles'e, italic, i broken to a tick; read as i
+229	242	SUB	bt=distingwit | fordham= | vote=distinewit	distingwit	print = bt
+230	5	SUB	bt=1ᵃ | fordham= | vote=ia	1ᵃ	print = bt
+230	7	SUB	bt=IIᵒ; | fordham= | vote=ii	IIᵒ;	print = bt
+230	132	SUB	bt=quantitas sine quanto. Non | fordham= | vote=5suirelwanfluailttas sne cluant on	quantitas sine quanto. Non	print = bt
+230	232	SUB	bt=credere | fordham= | vote=ere dere	credere	cre-/dere
+231	57	SUB	bt=vincet eos. Augustinus | fordham= | vote=uinaugustinus	vincet eos. Augustinus	vin-/cet eos.; Augustinus on next line
+231	107	SUB	bt=“Qui | fordham= | vote=qiii	“Qui	print = bt
+232	74	SUB	bt=epistola 14ᵃ | fordham= | vote=epiis stola 1 4a	epistola 14ᵃ	epi-/stola 14ᵃ
+234	0	BT-ONLY	bt=CAPITULUM SEPTEMDECIMUM. | fordham= | vote=	CAPITULUM SEPTEMDECIMUM.	heading printed; crop shows lower half only, full stop taken as in sibling headings
+235	103	SUB	bt=IIᵒ | fordham= | vote=ii	IIᵒ	print = bt
+235	262	SUB	bt=1ᵃ | fordham= | vote=ia	1ᵃ	print = bt
+235	264	SUB	bt=10, | fordham= | vote=io	10,	print = bt (old-style o = zero)
+235	274	BT-ONLY	bt=4ᵒ, | fordham= | vote=	4ᵒ,	print = bt
+235	279	SUB	bt=8ᵛᵒ | fordham= | vote=8uo	8ᵛᵒ	print = bt
+236	168	SUB	bt=primeva | fordham= | vote=priaii7d meua	primeva	pri-/meva
+237	55	SUB	bt=ex | fordham= | vote=e	ex	print = bt
+237	72	BT-ONLY	bt=deo; | fordham= | vote=	deo;	print = bt
+237	280	SUB	bt=sperarent | fordham= | vote=an8bspera rent	sperarent	spera/rent at folio bar
+238	87	SUB	bt=1ᵃ | fordham= | vote=ia	1ᵃ	print = bt
+238	91	BT-ONLY	bt=IIIᵒ | fordham= | vote=	IIIᵒ	print = bt
+238	267	SUB	bt=1ᵃ | fordham= | vote=ia	1ᵃ	print = bt
+238	269	SUB	bt=1ᵒ. Nec | fordham= | vote=i nee	1ᵒ. Nec	print = bt
+239	162	BT-ONLY	bt=Si | fordham= | vote=	Si	print = bt
+241	228	SUB	bt=Apostata | fordham= | vote=apobi24dstata i	Apostata	Apo-/stata
+242	12	SUB	bt=dicta | fordham= | vote=icta	dicta	print = bt
+242	81	SUB	bt=damento. | fordham= | vote=daai20 mento	fundamento.	print fun/da-/mento. (fun before folio bar, da- at line end); bt had damento.
+242	166	SUB	bt=tercio signo | fordham= | vote=aterci0 sgno i	tercio signo	print = bt
+242	283	SUB	bt=defenderant asserendo | fordham= | vote=iefenderant asse rendo	defenderant asserendo	asse/rendo at folio bar
+243	152	BT-ONLY	bt=a | fordham= | vote=	a	print = bt; a at right edge of box
+244	19	SUB	bt=Unde | fordham= | vote=i undebi25c	Unde	print = bt
+244	26	SUB	bt=licite | fordham= | vote=licte	licite	print = bt
+244	281	SUB	bt=deo | fordham= | vote=eo	deo	print = bt
+246	234	SUB	bt=racio | fordham= | vote=racioai2id	racio	print = bt
+247	107	SUB	bt=sangwine | fordham= | vote=ai22asangwine	sangwine	print = bt
+248	105	BT-ONLY	bt=domino | fordham= | vote=	domino	print = bt
+248	131	SUB	bt=contulerunt, iam | fordham= | vote=con tulerunt iambi	contulerunt, iam	con/tulerunt at folio bar
+248	211	BT-ONLY	bt=extra | fordham= | vote=	extra	print = bt
+251	135	SUB	bt=“Non | fordham= | vote=unon	“Non	print = bt
+252	10	SUB	bt=Christi. | fordham= | vote=ghristi	Christi.	print = bt
+252	87	SUB	bt=1ᵃ | fordham= | vote=ia	1ᵃ	print = bt
+252	104	SUB	bt=calice | fordham= | vote=caliceai	calice	print = bt
+252	143	SUB	bt=in | fordham= | vote=ini	in	print = bt
+252	173	SUB	bt=dicit | fordham= | vote=dicitbi28b	dicit	print = bt
+252	311	SUB	bt=quomodocunque | fordham= | vote=quomodo40 cunque	quomodocunque	quomodo-/cunque
+253	13	SUB	bt=Christi | fordham= | vote=ghristi	Christi	print = bt
+253	104	SUB	bt=nisi | fordham= | vote=i28cnisi	nisi	print = bt

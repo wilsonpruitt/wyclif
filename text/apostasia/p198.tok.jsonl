@@ -62,7 +62,7 @@
 {"t": "nichil", "leaf": 237, "row": 8, "ln": 9, "para": false, "head": false, "arg": false, "foot": false, "wi": 61, "pos": 61}
 {"t": "remanere", "leaf": 237, "row": 8, "ln": 9, "para": false, "head": false, "arg": false, "foot": false, "wi": 62, "pos": 62}
 {"t": "de", "leaf": 237, "row": 9, "ln": 10, "para": false, "head": false, "arg": false, "foot": false, "wi": 63, "pos": 63}
-{"t": "substancia", "leaf": 237, "row": 9, "ln": 10, "para": false, "head": false, "arg": false, "foot": false, "wi": 64, "pos": 64}
+{"t": "substancia", "leaf": 237, "row": 9, "ln": 10, "para": false, "head": false, "arg": false, "foot": false, "wi": 63, "pos": 64}
 {"t": "aque", "leaf": 237, "row": 9, "ln": 10, "para": false, "head": false, "arg": false, "foot": false, "wi": 65, "pos": 65}
 {"t": "principaliter", "leaf": 237, "row": 9, "ln": 10, "para": false, "head": false, "arg": false, "foot": false, "wi": 66, "pos": 66}
 {"t": "in", "leaf": 237, "row": 9, "ln": 10, "para": false, "head": false, "arg": false, "foot": false, "wi": 67, "pos": 67}
@@ -199,7 +199,7 @@
 {"t": "ut", "leaf": 237, "row": 26, "ln": 27, "para": false, "head": false, "arg": false, "foot": false, "wi": 198, "pos": 198}
 {"t": "allegat", "leaf": 237, "row": 26, "ln": 27, "para": false, "head": false, "arg": false, "foot": false, "wi": 199, "pos": 199}
 {"t": "Anshelmus", "leaf": 237, "row": 26, "ln": 27, "para": false, "head": false, "arg": false, "foot": false, "wi": 200, "pos": 200}
-{"t": "ibidem,", "leaf": 237, "row": 27, "ln": 28, "para": false, "head": false, "arg": false, "foot": false, "wi": 201, "pos": 201}
+{"t": "ibidem,", "leaf": 237, "row": 26, "ln": 27, "para": false, "head": false, "arg": false, "foot": false, "wi": 200, "pos": 201}
 {"t": "“Quod", "leaf": 237, "row": 27, "ln": 28, "para": false, "head": false, "arg": false, "foot": false, "wi": 202, "pos": 202}
 {"t": "videtur,”", "leaf": 237, "row": 27, "ln": 28, "para": false, "head": false, "arg": false, "foot": false, "wi": 203, "pos": 203}
 {"t": "inquit,", "leaf": 237, "row": 27, "ln": 28, "para": false, "head": false, "arg": false, "foot": false, "wi": 204, "pos": 204}
