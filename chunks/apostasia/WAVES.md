@@ -1,7 +1,7 @@
 # Translation waves — *De apostasia* (stage 7; ≤4 chunks / ≤~4.3K Latin words per Opus agent)
 
 - [x] W1: 01-a (first-chunk review, 2026-12-01)
-- [ ] W2: 01-b 01-c 01-d  (3781 words)
+- [x] W2: 01-b 01-c 01-d  (3781 words)
 - [ ] W3: 02-a 02-b 02-c  (3605 words)
 - [ ] W4: 02-d 02-e 02-f  (3906 words)
 - [ ] W5: 03-a 03-b 04-a 04-b  (4283 words)

@@ -86,3 +86,4 @@
   card rule "variants: list, don't note" (01-a ran 1 note / 31 words). Glossary rows: apostasia, blasphemia, religio
   (Christ's), habitus corporalis, redditus elemosinarii. Ledger A01a-1…18 in LEDGER.md.
 - Tooling ported from *Off. reg.*: `wave.py`, `coord.py` (prefix A), `_connectives/`, `_verify/apply.py`, `WAVE-PROMPTS.md`.
+- W2 done 2026-12-01 (01-b–01-d, Opus ≈ 0.28M; bt p. 13 *dubii* fixed + 6 decisions re-keyed; 18 glossary rows). W3 translating; W2 ledger + connectives running.
