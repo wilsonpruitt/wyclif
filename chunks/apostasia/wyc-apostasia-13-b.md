@@ -69,7 +69,7 @@ Nor is one to run back to the Roman pontiff in the defining of faith, unless God
 
 [^4]: **C/T.** *Facit conversum quodammodo se ipsum*: makes what is converted in a manner himself; the two ways are the sinner made Christ's member and the earthly substance made sacramentally his body. *Assistendo sacramentaliter*: being present to the earthly substance, which remains. Ps. 76:11, "the change of the right hand of the most High". *Miraculosus* is D's reading, which the editor follows; ABC read *periculosus*, "more perilous" (170.30).
 
-[^5]: **S.** The editor (foot 171.1) could not trace the saying to Jerome and calls it "perverted from Horace", *Ep.* II.1.115–116, *quod medicorum est / promittunt medici; tractant fabrilia fabri* (LEDGER A13b-2). The pearls: Matt. 7:6.
+[^5]: **S.** The saying is Jerome's quotation of Horace, *Ep.* 53.6 to Paulinus (PL 22, 544), the letter that stood as the prologue to the medieval Bible: *Quod medicorum est, promittunt medici, tractant fabrilia fabri*, followed by *Sola Scripturarum ars est, quam sibi omnes passim vindicant*. The editor (foot 171.1) did not find it in Jerome and calls it "perverted from Horace", *Ep.* II.1.115–116, *quod medicorum est / promittunt medici; tractant fabrilia fabri* (LEDGER A13b-2, verified). The pearls: Matt. 7:6.
 
 [^6]: **S.** Deut. 17:8–12 in Wyclif's summary, not the Vulgate's words (*Si difficile et ambiguum apud te iudicium esse perspexeris … qui autem superbierit, nolens obedire sacerdotis imperio … morietur homo ille*). The stoning *in eodem capitulo* (171.17) is of the idolater, Deut. 17:2–7; the blasphemer is stoned at Lev. 24:16.
 
@@ -87,7 +87,7 @@ Nor is one to run back to the Roman pontiff in the defining of faith, unless God
 
 [^13]: **S.** 3 Kings 19:18; Rom. 11:4, "I have left me seven thousand men that have not bowed their knees to Baal": Wyclif has *milia*, thousands. *Firmiter*, X 1.1.1, *transsubstantiatis pane in corpus et vino in sanguinem* (as LEDGER A10b-2; LEDGER A13b-6).
 
-[^14]: **C/S.** *Per transsubstanciacionem novellam ecclesiam intelligere conversionem*: *novellam ecclesiam* stands awkwardly; we read "the newer church's transubstantiation"; it may also be read "by the new [word] transubstantiation the church [must] understand conversion". Ambrose's *conversio*: *De sacramentis* IV.4.15–16 (LEDGER A13b-7, to be checked). *De millenario Christi*: the saints of the first thousand years.
+[^14]: **C/S.** *Per transsubstanciacionem novellam ecclesiam intelligere conversionem*: *novellam ecclesiam* stands awkwardly; we read "the newer church's transubstantiation"; it may also be read "by the new [word] transubstantiation the church [must] understand conversion". Ambrose has the verb, not the noun: *De sacramentis* IV.4.15, *ut sint quae erant, et in aliud commutentur*, and IV.5.23, *quantis generibus potens est sermo Christi universa convertere* (PL 16, 441A, 443B–444A); cf. *De mysteriis* 9.52, *ut naturam converteret* (LEDGER A13b-7, verified). *De millenario Christi*: the saints of the first thousand years.
 
 [^15]: **C/S.** *Supersubstancialem pontificem*: after the supersubstantial bread of Matt. 6:11 and the great high priest of Heb. 4:14. *Magog*: Apoc. 20:7–8; Wyclif's name for the power that claims every judgment, here the pope. *Destrueret papam alium; et econverso*: one pope would destroy another, and the other him.
 
