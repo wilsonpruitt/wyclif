@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+100.1	203	166	SUB	bt=prefigurent | fordham= | vote=prefieurent
+100.2	203	283	BT-ONLY	bt=et | fordham= | vote=
+100.3	204	194	SUB	bt=sit | fordham= | vote=sitaio6b
+100.4	204	245	SUB	bt=sculptite | fordham= | vote=sctlptite
+100.5	204	281	SUB	bt=sine | fordham= | vote=sinebn
+100.6	206	17	SUB	bt=sic de aliis | fordham= | vote=sc ae azus
+100.7	206	132	SUB	bt=ergo | fordham= | vote=ereo
+100.8	207	0	BT-ONLY	bt=CAPITULUM SEDECIMUM. | fordham= | vote=

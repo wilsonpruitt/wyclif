@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+87.1	173	31	BT-ONLY	bt=Nec | fordham= | vote=
+87.2	174	7	SUB	bt=accidencium | fordham= | vote=accin dencium
+87.3	174	168	SUB	bt=quod sit sine | fordham= | vote=quoa sil sme
+87.4	174	199	SUB	bt=Augustinum, | fordham= | vote=in aueustinum
+87.5	174	251	SUB	bt=levis | fordham= | vote=euis
+87.6	174	286	SUB	bt=ipsi | fordham= | vote=ps
+87.7	175	33	BT-ONLY	bt=et | fordham= | vote=
+87.8	176	152	SUB	bt=iste suborte | fordham= | vote=other sudorte

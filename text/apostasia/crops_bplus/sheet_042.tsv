@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+42.1	62	153	SUB	bt=ipsi | fordham= | vote=ps
+42.2	62	173	SUB	bt=Sic | fordham= | vote=ic
+42.3	63	0	BT-ONLY	bt=est de | fordham= | vote=
+42.4	63	45	SUB	bt=secundum | fordham= | vote=n1 xciude an
+42.5	63	56	BT-ONLY	bt=Unde pro | fordham= | vote=
+42.6	63	64	SUB	bt=beati Dyonisii | fordham= | vote=in fauour of
+42.7	63	72	SUB	bt=sacramentum | fordham= | vote=ig st dlonysuf
+42.8	63	100	BT-ONLY	bt=vocat | fordham= | vote=

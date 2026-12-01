@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+83.1	167	100	BT-ONLY	bt=per qualitatis | fordham= | vote=
+83.2	167	113	BT-ONLY	bt=qualitas, | fordham= | vote=
+83.3	167	122	BT-ONLY	bt=Et si | fordham= | vote=
+83.4	167	130	BT-ONLY	bt=una noviter | fordham= | vote=
+83.5	167	137	BT-ONLY	bt=sacramentalis | fordham= | vote=
+83.6	167	146	BT-ONLY	bt=per | fordham= | vote=
+83.7	167	153	BT-ONLY	bt=infinitum, | fordham= | vote=
+83.8	167	159	SUB	bt=finem cuiuscunque | fordham= | vote=cunque

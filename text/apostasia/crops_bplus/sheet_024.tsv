@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+24.1	32	104	SUB	bt=docent | fordham= | vote=doceant
+24.2	33	0	BT-ONLY	bt=inimici | fordham= | vote=
+24.3	33	7	BT-ONLY	bt=mendicacio | fordham= | vote=
+24.4	33	13	BT-ONLY	bt=Et specialiter | fordham= | vote=
+24.5	33	30	SUB	bt=enim habuit | fordham= | vote=aif things in c
+24.6	33	39	BT-ONLY	bt=genus | fordham= | vote=
+24.7	33	47	BT-ONLY	bt=non | fordham= | vote=
+24.8	33	72	SUB	bt=1ᵃ | fordham= | vote=ia

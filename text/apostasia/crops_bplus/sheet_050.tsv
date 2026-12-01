@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+50.1	86	218	SUB	bt=legittimum | fordham= | vote=leeittimum
+50.2	86	232	SUB	bt=quociescunque | fordham= | vote=quocienscunque
+50.3	90	67	BT-ONLY	bt=de | fordham= | vote=
+50.4	90	254	SUB	bt=pertinaciter deficiunt | fordham= | vote=perti naciter denciunt
+50.5	91	0	BT-ONLY	bt=symonia”. | fordham= | vote=
+50.6	91	7	SUB	bt=supra statum | fordham= | vote=and no one
+50.7	91	27	BT-ONLY	bt=ex hoc quod | fordham= | vote=
+50.8	91	42	BT-ONLY	bt=suam | fordham= | vote=

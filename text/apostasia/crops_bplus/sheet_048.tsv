@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+48.1	83	0	BT-ONLY	bt=decretum | fordham= | vote=
+48.2	83	8	SUB	bt=sequitur quod | fordham= | vote=sequi christ is indeed
+48.3	83	25	SUB	bt=sacramentum; | fordham= | vote=sacra of bread
+48.4	83	43	SUB	bt=ergo | fordham= | vote=ero
+48.5	83	85	BT-ONLY	bt=fidei corpus | fordham= | vote=
+48.6	83	88	BT-ONLY	bt=Et | fordham= | vote=
+48.7	83	156	SUB	bt=dicitur | fordham= | vote=that p r st augustine
+48.8	83	174	SUB	bt=quod ista | fordham= | vote=austine

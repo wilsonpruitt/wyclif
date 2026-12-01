@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+61.1	111	251	SUB	bt=deficit possibilitas | fordham= | vote=dehcit possi without dying
+61.2	111	266	BT-ONLY	bt=per eadem | fordham= | vote=
+61.3	111	275	BT-ONLY	bt=materie; | fordham= | vote=
+61.4	111	281	BT-ONLY	bt=Et quantum | fordham= | vote=
+61.5	112	0	SUB	bt=Christi | fordham= | vote=ghristi
+61.6	112	65	BT-ONLY	bt=et | fordham= | vote=
+61.7	112	209	BT-ONLY	bt=a | fordham= | vote=
+61.8	113	298	SUB	bt=Christi; | fordham= | vote=ghristi

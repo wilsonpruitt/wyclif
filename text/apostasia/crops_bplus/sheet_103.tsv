@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+103.1	218	186	SUB	bt=1ᵃ | fordham= | vote=ia
+103.2	218	209	SUB	bt=alii | fordham= | vote=a
+103.3	219	159	SUB	bt=omnes | fordham= | vote=ii7comnes
+103.4	220	137	SUB	bt=simul | fordham= | vote=simulamd
+103.5	221	55	SUB	bt=ita conceditur | fordham= | vote=lta conced itur
+103.6	221	135	BT-ONLY	bt=illo | fordham= | vote=
+103.7	221	212	SUB	bt=sectis | fordham= | vote=aii2bsectis
+103.8	222	89	SUB	bt=dicit | fordham= | vote=is iicit

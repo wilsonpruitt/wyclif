@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+32.1	40	7	BT-ONLY	bt=que est | fordham= | vote=
+32.2	40	101	BT-ONLY	bt=peccatis | fordham= | vote=
+32.3	41	33	SUB	bt=per | fordham= | vote=ner
+32.4	42	8	SUB	bt=dicti | fordham= | vote=uicti
+32.5	42	255	SUB	bt=graciam | fordham= | vote=eraciam
+32.6	42	267	SUB	bt=Christi primevam. | fordham= | vote=ghristi prime40
+32.7	43	7	BT-ONLY	bt=Et tantum | fordham= | vote=
+32.8	43	12	BT-ONLY	bt=Quo ad | fordham= | vote=

@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+47.1	79	82	BT-ONLY	bt=Si | fordham= | vote=
+47.2	80	43	SUB	bt=quomodo | fordham= | vote=quomoi
+47.3	80	87	SUB	bt=Augustinus, | fordham= | vote=i stinus
+47.4	80	158	SUB	bt=ille | fordham= | vote=e
+47.5	80	245	SUB	bt=XIᵒ. | fordham= | vote=xi
+47.6	81	87	SUB	bt=corpus | fordham= | vote=cornus
+47.7	82	0	BT-ONLY	bt=CAPITULUM SEPTUM. | fordham= | vote=
+47.8	82	214	SUB	bt=igitur | fordham= | vote=icitur

@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+104.1	223	27	BT-ONLY	bt=quia | fordham= | vote=
+104.2	223	67	BT-ONLY	bt=ut | fordham= | vote=
+104.3	223	80	BT-ONLY	bt=est | fordham= | vote=
+104.4	223	84	BT-ONLY	bt=IIᵒ | fordham= | vote=
+104.5	224	16	SUB	bt=ille | fordham= | vote=p ine
+104.6	224	46	BT-ONLY	bt=sed | fordham= | vote=
+104.7	224	284	SUB	bt=ista oblacio | fordham= | vote=sta blacio
+104.8	225	116	BT-ONLY	bt=de | fordham= | vote=

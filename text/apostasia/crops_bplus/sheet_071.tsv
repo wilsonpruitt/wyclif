@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+71.1	145	162	SUB	bt=idem | fordham= | vote=could
+71.2	145	179	SUB	bt=dei, | fordham= | vote=could
+71.3	145	202	SUB	bt=partes Christi | fordham= | vote=thus the worid chnsti
+71.4	145	220	BT-ONLY	bt=iste | fordham= | vote=
+71.5	145	245	BT-ONLY	bt=esse iste | fordham= | vote=
+71.6	145	253	SUB	bt=quantitativa Christi | fordham= | vote=quantita the soni of
+71.7	145	298	SUB	bt=licet | fordham= | vote=only
+71.8	145	316	SUB	bt=corpus Christi, sequitur | fordham= | vote=require that the world remained chnsti sequttur

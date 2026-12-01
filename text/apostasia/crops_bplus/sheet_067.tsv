@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+67.1	140	120	SUB	bt=resisteret | fordham= | vote=resistei ret
+67.2	140	306	SUB	bt=ad | fordham= | vote=ai
+67.3	142	10	SUB	bt=exciderat | fordham= | vote=excideret
+67.4	142	320	BT-ONLY	bt=illo | fordham= | vote=
+67.5	143	0	BT-ONLY	bt=psalmo | fordham= | vote=
+67.6	143	25	SUB	bt=et vinum. | fordham= | vote=predication of 1 1 the subiect
+67.7	143	29	SUB	bt=illarum | fordham= | vote=alarum
+67.8	143	33	SUB	bt=propter | fordham= | vote=augustine says

@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+35.1	45	183	BT-ONLY	bt=religiosos | fordham= | vote=
+35.2	46	0	BT-ONLY	bt=CAPITULUM TERTIUM. | fordham= | vote=
+35.3	47	196	SUB	bt=sentenciam fidei | fordham= | vote=senten subiecr ciam tidei
+35.4	47	251	SUB	bt=igitur | fordham= | vote=icitur
+35.5	48	228	BT-ONLY	bt=qui | fordham= | vote=
+35.6	48	245	BT-ONLY	bt=in | fordham= | vote=
+35.7	49	101	SUB	bt=excidere | fordham= | vote=i
+35.8	49	189	SUB	bt=esssse | fordham= | vote=essse

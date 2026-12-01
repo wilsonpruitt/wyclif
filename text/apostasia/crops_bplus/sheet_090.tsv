@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+90.1	187	8	SUB	bt=invenerunt | fordham= | vote=bcing except
+90.2	187	47	BT-ONLY	bt=suis | fordham= | vote=
+90.3	187	62	BT-ONLY	bt=habent: | fordham= | vote=
+90.4	187	66	BT-ONLY	bt=substancia, | fordham= | vote=
+90.5	187	73	BT-ONLY	bt=terminos | fordham= | vote=
+90.6	187	98	BT-ONLY	bt=quam panis | fordham= | vote=
+90.7	187	107	BT-ONLY	bt=signato, | fordham= | vote=
+90.8	187	122	SUB	bt=sacramentum | fordham= | vote=theory

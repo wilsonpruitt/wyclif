@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+11.1	14	196	SUB	bt=illis | fordham= | vote=i his
+11.2	14	267	SUB	bt=‘felicis | fordham= | vote=is
+11.3	15	0	BT-ONLY	bt=sanctus | fordham= | vote=
+11.4	15	22	SUB	bt=et sunt multi | fordham= | vote=offshoots holy and glorious as
+11.5	15	32	BT-ONLY	bt=obstante regula ordinis sapit stulticiam et peccatum. | fordham= | vote=
+11.6	16	101	SUB	bt=igitur | fordham= | vote=icitur
+11.7	16	110	SUB	bt=loquor | fordham= | vote=cluor
+11.8	16	135	SUB	bt=multi | fordham= | vote=mu

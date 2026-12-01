@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+44.1	63	261	BT-ONLY	bt=hostiarum | fordham= | vote=
+44.2	64	74	SUB	bt=quecunque”, | fordham= | vote=cunque
+44.3	64	159	SUB	bt=ad | fordham= | vote=ac
+44.4	65	13	SUB	bt=autem, | fordham= | vote=mans
+44.5	65	66	BT-ONLY	bt=III, | fordham= | vote=
+44.6	65	217	SUB	bt=Christi, | fordham= | vote=ghristi
+44.7	65	252	BT-ONLY	bt=non | fordham= | vote=
+44.8	66	154	SUB	bt=deo | fordham= | vote=eo

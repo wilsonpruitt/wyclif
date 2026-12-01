@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+12.1	16	209	SUB	bt=religio, | fordham= | vote=relieio
+12.2	16	286	SUB	bt=“Melior | fordham= | vote=meor
+12.3	17	266	SUB	bt=legem | fordham= | vote=le i gem
+12.4	19	0	BT-ONLY	bt=CAPITULUM SECUNDUM. De Symonia Religiosorum. | fordham= | vote=
+12.5	20	90	SUB	bt=3 1, | fordham= | vote=3r
+12.6	20	118	SUB	bt=obmissionis, | fordham= | vote=obi missionis
+12.7	20	215	SUB	bt=dico, | fordham= | vote=ico
+12.8	21	70	SUB	bt=dampnabit | fordham= | vote=damptonabit

@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+53.1	91	314	BT-ONLY	bt=debet cibaria | fordham= | vote=
+53.2	92	0	BT-ONLY	bt=CAPITULUM OCTAVUM. | fordham= | vote=
+53.3	92	152	SUB	bt=multiplicatur | fordham= | vote=mul i tiplicatur
+53.4	95	86	SUB	bt=Et | fordham= | vote=i lt
+53.5	96	251	SUB	bt=ab aliquo | fordham= | vote=a 110
+53.6	96	309	SUB	bt=complexionatis | fordham= | vote=complexio40 it natis
+53.7	97	0	BT-ONLY	bt=materiali | fordham= | vote=
+53.8	97	16	BT-ONLY	bt=corpore et | fordham= | vote=

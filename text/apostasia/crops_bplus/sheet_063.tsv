@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+63.1	120	37	SUB	bt=dum | fordham= | vote=ium
+63.2	122	110	SUB	bt=concludendum | fordham= | vote=e con cludendum
+63.3	122	265	SUB	bt=aliis | fordham= | vote=as
+63.4	122	280	BT-ONLY	bt=Christi | fordham= | vote=
+63.5	123	19	SUB	bt=Christi | fordham= | vote=ghristi
+63.6	123	173	SUB	bt=ieiunium, | fordham= | vote=ieunium
+63.7	124	205	SUB	bt=Vᵗᵒ | fordham= | vote=ut
+63.8	127	165	SUB	bt=1ᵃ | fordham= | vote=ia

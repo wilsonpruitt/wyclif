@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+34.1	44	150	BT-ONLY	bt=a | fordham= | vote=
+34.2	44	225	SUB	bt=hii | fordham= | vote=ii
+34.3	45	0	BT-ONLY	bt=prefatum, | fordham= | vote=
+34.4	45	8	SUB	bt=tutelam | fordham= | vote=t u answer if any
+34.5	45	39	SUB	bt=hoc loco. | fordham= | vote=lef xem spro ue
+34.6	45	93	SUB	bt=secundum quod | fordham= | vote=se
+34.7	45	127	BT-ONLY	bt=non est | fordham= | vote=
+34.8	45	175	BT-ONLY	bt=condicionibus | fordham= | vote=

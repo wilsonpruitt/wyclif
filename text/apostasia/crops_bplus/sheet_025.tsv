@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+25.1	33	78	SUB	bt=itaque | fordham= | vote=i
+25.2	33	95	BT-ONLY	bt=ad | fordham= | vote=
+25.3	33	103	BT-ONLY	bt=pares. | fordham= | vote=
+25.4	33	110	BT-ONLY	bt=Suppono | fordham= | vote=
+25.5	33	116	SUB	bt=ab usu; | fordham= | vote=can a friar who
+25.6	33	140	SUB	bt=digno? | fordham= | vote=to another friar
+25.7	33	148	BT-ONLY	bt=accepcio. | fordham= | vote=
+25.8	33	176	SUB	bt=ministrare in istis fratribus | fordham= | vote=brethren haue m lstis rratribus

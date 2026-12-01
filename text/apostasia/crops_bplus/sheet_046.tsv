@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+46.1	75	73	SUB	bt=Jesum | fordham= | vote=esum
+46.2	76	169	BT-ONLY	bt=fabrica | fordham= | vote=
+46.3	76	234	SUB	bt=XIᵒ: | fordham= | vote=xi
+46.4	76	281	SUB	bt=seduci | fordham= | vote=seducti
+46.5	77	80	SUB	bt=loquitur | fordham= | vote=fth quitur
+46.6	77	170	BT-ONLY	bt=legiste | fordham= | vote=
+46.7	77	219	SUB	bt=pauperior | fordham= | vote=toiiow christs
+46.8	77	317	BT-ONLY	bt=patet | fordham= | vote=

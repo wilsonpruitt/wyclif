@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+30.1	35	296	BT-ONLY	bt=remissio | fordham= | vote=
+30.2	36	198	SUB	bt=suffragium | fordham= | vote=sunragium
+30.3	37	61	BT-ONLY	bt=habet ipse | fordham= | vote=
+30.4	37	204	SUB	bt=VIᵒ | fordham= | vote=ui
+30.5	37	227	BT-ONLY	bt=Nec aliter | fordham= | vote=
+30.6	37	248	SUB	bt=expresse | fordham= | vote=exfiesicfheise presse
+30.7	37	274	SUB	bt=edificacionem | fordham= | vote=is
+30.8	38	108	SUB	bt=1ᵃ | fordham= | vote=ia

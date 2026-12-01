@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+6.1	8	238	SUB	bt=hec | fordham= | vote=nec
+6.2	9	64	BT-ONLY	bt=et a Christo | fordham= | vote=
+6.3	9	186	BT-ONLY	bt=IIIº | fordham= | vote=
+6.4	9	208	BT-ONLY	bt=societate | fordham= | vote=
+6.5	10	73	SUB	bt=isti | fordham= | vote=st
+6.6	10	121	SUB	bt=alii | fordham= | vote=alu
+6.7	10	227	SUB	bt=XIᵗᵒ, | fordham= | vote=xi
+6.8	11	0	BT-ONLY	bt=predicatorum | fordham= | vote=

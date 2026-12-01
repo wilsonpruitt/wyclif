@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+95.1	193	158	BT-ONLY	bt=dependent | fordham= | vote=
+95.2	193	166	BT-ONLY	bt=adducendum, | fordham= | vote=
+95.3	193	173	BT-ONLY	bt=corpus | fordham= | vote=
+95.4	193	181	BT-ONLY	bt=catholice | fordham= | vote=
+95.5	193	188	BT-ONLY	bt=verbum | fordham= | vote=
+95.6	193	194	BT-ONLY	bt=Sunt | fordham= | vote=
+95.7	193	200	SUB	bt=predictam | fordham= | vote=pre examination of
+95.8	193	206	SUB	bt=qui sunt | fordham= | vote=id number

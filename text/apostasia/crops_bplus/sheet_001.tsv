@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+1.1	1	0	BT-ONLY	bt=CAPITULUM PRIMUM. Restat | fordham= | vote=
+1.2	1	9	SUB	bt=heresis | fordham= | vote=prizi3ehto be
+1.3	1	21	BT-ONLY	bt=consequenciam, | fordham= | vote=
+1.4	1	28	BT-ONLY	bt=personam | fordham= | vote=
+1.5	2	29	BT-ONLY	bt=I° | fordham= | vote=
+1.6	2	132	SUB	bt=Petro; | fordham= | vote=retro
+1.7	2	225	BT-ONLY	bt=a | fordham= | vote=
+1.8	3	0	BT-ONLY	bt=Sed | fordham= | vote=

@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+15.1	23	125	SUB	bt=Tercia | fordham= | vote=liuing so
+15.2	23	132	SUB	bt=exasperarent | fordham= | vote=ex third excuse
+15.3	24	67	SUB	bt=IIⁱ | fordham= | vote=ii
+15.4	24	107	SUB	bt=fidei | fordham= | vote=dei
+15.5	24	239	SUB	bt=officiosum, | fordham= | vote=oris hciosum
+15.6	25	0	BT-ONLY	bt=“Frater, | fordham= | vote=
+15.7	25	7	BT-ONLY	bt=sentenciam; | fordham= | vote=
+15.8	25	88	SUB	bt=1ᵃ | fordham= | vote=ia

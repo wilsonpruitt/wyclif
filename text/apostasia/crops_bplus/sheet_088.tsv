@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+88.1	176	192	SUB	bt=dico, | fordham= | vote=ii
+88.2	177	103	BT-ONLY	bt=si | fordham= | vote=
+88.3	178	254	BT-ONLY	bt=terrena substancia, | fordham= | vote=
+88.4	179	36	BT-ONLY	bt=logice | fordham= | vote=
+88.5	180	33	SUB	bt=illis | fordham= | vote=lis
+88.6	180	131	SUB	bt=consecracionem | fordham= | vote=consecraconem
+88.7	180	156	SUB	bt=quod | fordham= | vote=i
+88.8	180	170	BT-ONLY	bt=fuit | fordham= | vote=

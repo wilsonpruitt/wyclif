@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+110.1	244	26	SUB	bt=licite | fordham= | vote=licte
+110.2	244	281	SUB	bt=deo | fordham= | vote=eo
+110.3	246	234	SUB	bt=racio | fordham= | vote=racioai2id
+110.4	247	107	SUB	bt=sangwine | fordham= | vote=ai22asangwine
+110.5	248	105	BT-ONLY	bt=domino | fordham= | vote=
+110.6	248	131	SUB	bt=contulerunt, iam | fordham= | vote=con tulerunt iambi
+110.7	248	211	BT-ONLY	bt=extra | fordham= | vote=
+110.8	251	135	SUB	bt=“Non | fordham= | vote=unon

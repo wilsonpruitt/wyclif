@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+89.1	182	131	SUB	bt=1ᵃ | fordham= | vote=ia
+89.2	182	259	SUB	bt=accepit in manibus | fordham= | vote=how e t m manidus
+89.3	184	13	SUB	bt=quod | fordham= | vote=quoi
+89.4	185	255	SUB	bt=IIᵃ | fordham= | vote=ii
+89.5	186	24	SUB	bt=aliquid | fordham= | vote=i quid
+89.6	186	233	SUB	bt=dotato; | fordham= | vote=dotatoo
+89.7	186	294	SUB	bt=signorum, | fordham= | vote=sinorum
+89.8	187	0	BT-ONLY	bt=ex parte | fordham= | vote=

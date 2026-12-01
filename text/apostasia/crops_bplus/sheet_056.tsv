@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+56.1	101	137	BT-ONLY	bt=est | fordham= | vote=
+56.2	102	87	SUB	bt=celó | fordham= | vote=celo
+56.3	103	0	BT-ONLY	bt=CAPITULUM NONUM. | fordham= | vote=
+56.4	103	25	BT-ONLY	bt=ad | fordham= | vote=
+56.5	104	133	SUB	bt=utrobique | fordham= | vote=utrob8ia bique
+56.6	105	151	SUB	bt=1ᵃ | fordham= | vote=ia
+56.7	106	59	SUB	bt=panis | fordham= | vote=parus
+56.8	108	38	BT-ONLY	bt=2°, | fordham= | vote=

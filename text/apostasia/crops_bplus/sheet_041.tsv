@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+41.1	58	2	SUB	bt=sacerdotem, | fordham= | vote=sacer iotem
+41.2	58	76	SUB	bt=sacramenti ab | fordham= | vote=sacramcnt a
+41.3	58	272	SUB	bt=igitur | fordham= | vote=icitur
+41.4	58	306	SUB	bt=infidelior, | fordham= | vote=in lidelior
+41.5	59	110	SUB	bt=racio | fordham= | vote=oracio
+41.6	61	84	BT-ONLY	bt=in | fordham= | vote=
+41.7	62	0	BT-ONLY	bt=CAPITULUM QUINTUM. | fordham= | vote=
+41.8	62	119	SUB	bt=Hugo | fordham= | vote=i

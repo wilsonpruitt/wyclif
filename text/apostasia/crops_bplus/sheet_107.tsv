@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+107.1	231	107	SUB	bt=“Qui | fordham= | vote=qiii
+107.2	232	74	SUB	bt=epistola 14ᵃ | fordham= | vote=epiis stola 1 4a
+107.3	234	0	BT-ONLY	bt=CAPITULUM SEPTEMDECIMUM. | fordham= | vote=
+107.4	235	103	SUB	bt=IIᵒ | fordham= | vote=ii
+107.5	235	262	SUB	bt=1ᵃ | fordham= | vote=ia
+107.6	235	264	SUB	bt=10, | fordham= | vote=io
+107.7	235	274	BT-ONLY	bt=4ᵒ, | fordham= | vote=
+107.8	235	279	SUB	bt=8ᵛᵒ | fordham= | vote=8uo

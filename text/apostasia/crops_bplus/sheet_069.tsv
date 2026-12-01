@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+69.1	144	289	SUB	bt=intelligere; | fordham= | vote=intellicere
+69.2	144	312	SUB	bt=deo | fordham= | vote=eo
+69.3	145	0	BT-ONLY	bt=pabulum | fordham= | vote=
+69.4	145	14	BT-ONLY	bt=Prov. XIV | fordham= | vote=
+69.5	145	23	BT-ONLY	bt=est.” Constat | fordham= | vote=
+69.6	145	31	SUB	bt=“boves | fordham= | vote=and as a proof
+69.7	145	46	SUB	bt=desunt | fordham= | vote=already seen
+69.8	145	71	BT-ONLY	bt=ut patet | fordham= | vote=

@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+13.1	21	145	SUB	bt=45ᵗᵃ | fordham= | vote=o
+13.2	21	154	BT-ONLY	bt=3: | fordham= | vote=
+13.3	22	30	BT-ONLY	bt=obligacio | fordham= | vote=
+13.4	22	35	SUB	bt=Nec | fordham= | vote=iec
+13.5	22	166	SUB	bt=ad | fordham= | vote=ac
+13.6	23	0	BT-ONLY	bt=contra | fordham= | vote=
+13.7	23	21	SUB	bt=accusans | fordham= | vote=and an impioos r endowment
+13.8	23	30	SUB	bt=sic quod | fordham= | vote=signi

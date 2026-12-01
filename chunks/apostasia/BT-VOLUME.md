@@ -12,7 +12,9 @@ Johannis Wiclef doctoris ewangelici.* (copy it as text, a body line, not a headi
   pieces (`Jac.` / `I, 27` beside lines 9–10; `A 37ᵇ` / `B 49ᵇ`). A line number is a bare 5, 10, 15 … in sequence. A
   number that is part of a reference (`I, 27`, `VIII, 27`) or a folio (`B 128ᵈ`) is NOT a line marker. Count the lines
   from the top to check.
-- **Folio bars** `|` inside the text pair with the margin sigla: leave them out.
+- **Folio bars** `|` inside the text pair with the margin sigla: leave them out, and leave no gap: a bar inside a word
+  joins the word (`fru | ctibus` → `fructibus`); a bar before a comma leaves no space before it (`naturalis, que`).
+- **Single capital letters in the margin** (`B.`, `C.`, `I.`) are margin marks: out.
 - **No footnote figures.** The apparatus at the page foot is keyed by LINE number (`2. perscrutando BE.`), in two tiers
   (readings, then sources: `13. Decr. Grat. …`). The apparatus is OUT; there are no `^N` marks in this volume.
 - **Italics** (quotations: *Si quis*, *apostasie*, *retro*) are written as plain text: no markup.

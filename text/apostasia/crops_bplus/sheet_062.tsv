@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+62.1	114	59	SUB	bt=moderne | fordham= | vote=moerne
+62.2	114	232	SUB	bt=theologica forent utiliter | fordham= | vote=theologtca torent to utmter
+62.3	114	274	SUB	bt=ponere situm | fordham= | vote=ponei e sitnm
+62.4	116	282	SUB	bt=illa | fordham= | vote=a
+62.5	116	315	SUB	bt=limites | fordham= | vote=limiteso
+62.6	117	25	SUB	bt=ut | fordham= | vote=iut
+62.7	117	254	SUB	bt=quod | fordham= | vote=i
+62.8	119	0	BT-ONLY	bt=CAPITULUM DECIMUM. | fordham= | vote=

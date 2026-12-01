@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+81.1	162	201	SUB	bt=sed | fordham= | vote=se i
+81.2	163	184	SUB	bt=consecracionem | fordham= | vote=consecra i cionem
+81.3	165	84	SUB	bt=agregacio | fordham= | vote=agreobgacio
+81.4	166	185	SUB	bt=ab | fordham= | vote=a
+81.5	166	253	SUB	bt=operis | fordham= | vote=peris
+81.6	167	6	BT-ONLY	bt=nichil potest | fordham= | vote=
+81.7	167	14	BT-ONLY	bt=Et | fordham= | vote=
+81.8	167	21	SUB	bt=componi | fordham= | vote=poni

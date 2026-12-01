@@ -25,3 +25,27 @@
   folio sigla + `|` bars; scripture references in the line-number margin; margins alternate by page parity.
 
 ## Stage 2B (Sonnet transcription): ▶ NEXT / in progress — see below
+- Running 2026-12-01: Sonnet transcribers, 10 pp. each (≈102K/agent measured). Reports so far — check at the plate pass:
+  p. 28 printed line numbers may sit one line off in the first 8 lines (agent kept the printed positions); p. 28 two
+  centred verse lines (*Quisquis amat … / Hanc mensam …*), "Frater igitur" (l. 36) maybe a ¶; p. 4 l. 1 *iñ*, p. 10 l. 1
+  *Prõ* written without the tilde (abbreviation marks? see bplus); pp. 9 and 53 a margin numeral "I." beside a line
+  (left out); p. 51 `,,quod` (double-comma opening quote) copied. Folio bars left in by the pp. 31–40 agent: harmless
+  (bplus strips ` | `).
+  More: p. 19 chapter II has a second heading `# De Symonia Religiosorum.` (chapter titles? check other chapters);
+  heading lines are NOT counted on pp. 1, 19, 55 but ARE on p. 46 (agent checked against the apparatus keys); p. 49
+  l. 26 *esssse* (print or speck? plate); p. 15 marker `41|` printed one line above the last; p. 11 `10` not printed
+  (siglum there). Joined mid-word folio bars (*le|gem*, *apo|stasie*, *spo|liabunt*).
+  More: single capital letters in the margin (B., C., E., G., H., I.: pp. 9, 53, 63, 65, 67, 68, 69) left out as margin
+  marks; what they key (index? Dziewicki's divisions?) — check the Introduction for the card. Line numbers are often
+  NOT printed where a siglum stands level (pp. 11, 63, 68, 69). Printer's signatures (`5`, `5*`) at the foot, out.
+  More: p. 82 heading written `CAPITULUM SEPTUM.` (print or slip for SEPTIMUM? plate); p. 87 four verse lines (*Hic presens testatur dies* …); pp. 72/77/73/3 bar-gaps and pp. 79/80 split words joined by the coordinator.
+  More: p. 151 *religionis* printed STRUCK THROUGH (plate; how to render?); heading counted as line 1 on pp. 46, 71, 82, 92, 103, 119, 132, 151, 165, 180, 193 (not on 1, 19, 55): bplus counts lines on the transcription anyway. Chapter subtitles: II *De Symonia Religiosorum*, VIII *De multiplicacione corporis Christi*.
+
+## Stage 2B transcription DONE 2026-12-01 — 26 Sonnet agents ≈ 2.7M (≈104K each, ≈10.6K/page)
+- Coordinator fixes (plate-checked): p. 122 two printed lines merged → split (*ad* / *concludendum … sit* / *accidens …*);
+  pp. 170, 212, 182 markers one line late → realigned; p. 15 printed `41` stands one line high (the apparatus key
+  *41. sectarum* puts line 41 on the last line) → marker dropped, the count stands; p. 28 the print's own numbering
+  (verse lines) stands. Folio-bar word splits joined (pp. 72, 79, 80, 101, 106, 111) and bar gaps before punctuation
+  closed on every page. p. 238 *comparacione* kept (3 of 4 scans; the print's *con.paracione* is a blemish).
+- bplus run 1: 71,464 words; 66,993 supported; 2,398 ruled (999 runs: AUDIT them, no Fordham); queue 888
+  (BT-ONLY 306, SUB 582) → crops.

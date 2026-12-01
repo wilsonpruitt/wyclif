@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+85.1	167	282	SUB	bt=est sic qualificatum | fordham= | vote=4 ficatum
+85.2	167	291	BT-ONLY	bt=ipsa qualitas | fordham= | vote=
+85.3	167	299	BT-ONLY	bt=igitur est | fordham= | vote=
+85.4	168	71	SUB	bt=iungenda | fordham= | vote=iuneenda
+85.5	168	109	SUB	bt=benedicionem, | fordham= | vote=benediccionem
+85.6	168	214	SUB	bt=“De | fordham= | vote=uie
+85.7	169	86	SUB	bt=in | fordham= | vote=i
+85.8	169	184	SUB	bt=ordinarias | fordham= | vote=ordi i nanas
