@@ -59,3 +59,29 @@ Counts: class 1 ×1, class 4 ×2; weak ×3, error ×0.
 ## Totals
 
 06-a: 8 rows (class 1 ×6, 2 ×1, 4 ×1), error ×0. 06-b: 7 rows (class 1 ×6, 2 ×1), error ×0. 07-a: 6 rows (class 1 ×5, 2 ×1), error ×0. 08-a: 3 rows (class 1 ×1, 4 ×2), error ×0. Rows 3–5, 10–15, 21 (the *sensus* family) are one ruling for the volume; rows 1 and 16 (*obicitur / arguitur per*), 18, 19–20 are single-row GLOSSARY violations.
+
+## Verified and applied 2026-12-01
+
+Opus, each row read against the Latin. Rulings used: *sensus* (of words) "meaning" and *sentencia (verborum)* "sense" (GLOSSARY, *Euch.* 2026-11-07); coordinator connective rules (W1, W16: an *autem* taking the next step or opening a division = "Now"). Lint: 63 chunks, 0 problems.
+
+- 1 applied: "[it is objected, by appeal to]{g:obicitur-per} the doctors".
+- 2 applied: "[With respect to]{g:quoad} this I say" (GLOSSARY *quoad*).
+- 3 applied-adjusted: "in the [meaning]{g:sensus} expounded"; the tag goes here (73.8 is the chunk's first *sensus*, not 73.17).
+- 4 applied, untagged: "setting this meaning aside".
+- 5 applied: "the meaning of the speech" (*corporis sensibus* stays "senses", bodily).
+- 6 applied: "the invisible Word, who in the beginning".
+- 7 applied-adjusted: "nothing of the sacrifice reaches except the visible species of bread and wine" ("to him" was already there). The same Rupert sentence quoted at 10-b ¶1 (124.33) brought into line: "except the visible species …, nothing of the sacrifice reaches".
+- 8 applied: "now the body of the sacrifice": the adversary's minor, closed by *Corpus igitur*.
+- 9 rejected: *Constat autem* brings the premiss (Christ born in the sixth millennium) on which *Christus igitur … pro suo millenario* rests; next step, "Now" stands (connective pass W7 class (a), coordinator next-step rule).
+- 10 applied: "with a catholic [meaning]{g:sensus} … an ambiguous meaning" (tag at first occurrence).
+- 11, 12, 13, 14, 15 applied ("meaning"). Also n. 11 "keep a sense and deny the words" → "keep a meaning" (same row).
+- 16 applied: "[it is argued by appeal to]{g:arguitur-per} blessed Gregory".
+- 17 rejected: *Tercium autem* opens the reply to the third alleged saying; the connective pass kept "Now" under the coordinator's next-step rule (RESULTS-7), and W16 rules a division-opening *autem* "Now".
+- 18 applied: "the [humanity]{g:humanitas}".
+- 19, 20 applied: "[deludes]{g:illudere}", "nor delude the church".
+- 21 applied, and tagged (the chunk's first *sensus*): "the [meaning]{g:sensus} of the apostle's scripture".
+- 22 applied: "the same common [thing]" (bracketed English supply of a substantival neuter, no note needed; untagged, the Latin is not *res communis*).
+- 23 applied: "it is [argued]{g:arguitur} likewise of the other genera".
+- 24 applied-adjusted: "how is he not something immense, beyond the devil?" The neuter *inmensum* is a substantival predicate ("something immense") of the religious who takes the infinite into his mouth, set against the devil of Job 40–41; the masculine subject stands, so no C note.
+
+Totals: 06-a 6 applied, 2 adjusted (3, 7), 0 rejected; 06-b 6 applied, 1 rejected; 07-a 5 applied, 1 rejected; 08-a 2 applied, 1 adjusted. No error-class rows. Left for the conform sweep (not a row): 09-a 105.24 *ad suum sensum, relicto sensu minus perfecti* still "sense" (the name's meaning; borderline with *sensus literalis / misticus*).

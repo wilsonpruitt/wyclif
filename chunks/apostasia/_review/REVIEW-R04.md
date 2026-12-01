@@ -60,3 +60,24 @@ Counts: class 1 ×5, class 3 ×1; weak ×6, error ×0.
 - 10-b ¶3 *panis vinique substancia efficitur*: the English reads the print's two nominatives as "the substance of bread and wine is made the body and blood"; the note (n. 13) records the missing *ex*. The other parsing (*corpus ... et sanguis ... substancia efficitur*) would reverse the sense; the note's choice is the sense of the source (Paschasius) and is left to the coordinator.
 - 09-b ¶6 *accidencia autem ... non memini deum assumere*, 08-b ¶3 *nec mentiri poterit* ("could not lie": a future *poterit*, "will be able"): style of tense, not sense.
 - Gloss proposals (not rows against any chunk): *inercia* "feebleness" (10-b); *vacuum* row should record that 08-b is the first use and now follows it.
+
+## Verified and applied 2026-12-01
+
+Opus, each row read against the Latin. Rulings used: *sensus* (of words) "meaning"; *vacuum* "void"; *armatura* one rendering in the passage ("armament", its GLOSSARY row); *predicacio secundum causam* "predication by cause" and *predicacio secundum materiam vel subiectum* "according to matter or subject" (GLOSSARY, *Apost.* wave 13). Lint: 63 chunks, 0 problems.
+
+- 1, 2 applied: "no [armament]{g:armatura}", "with the aforesaid armament".
+- 3 applied, tagged: "a [void]{g:vacuum} be left"; 4, 5, 6 applied ("void"); 7 applied ("voids of this kind"; *vacua* adjective stays "empty"). Also n. 10 "turned on the vacuum" → "turned on the void"; n. 9 and the source-note line keep "vacuum" where they report the editor's own English.
+- 8 applied: "his [presbyter]{g:presbiter}".
+- 9, 10 applied: tags moved to the first occurrences (97.5 "[qualities]{g:qualitas}", 97.12 "[quantity]{g:quantitas}"); ¶5 tags removed.
+- 11 applied-adjusted: "in predication according to the subject, or by cause" (*secundum subiectum* keeps "according to" by the wave-13 row; only *secundum causam* is "by cause").
+- 12 applied-adjusted: "predication according to likeness, or according to subject, or by cause" (same reason; *secundum similitudinem* has no row).
+- 13 applied, tagged (first *sensus* in the chunk): "to which [meaning]{g:sensus}".
+- 14 applied-adjusted: "as the man born, the same, shone forth God" (*deus* predicate, as Wyclif's own gloss just after, "as the man Jesus shone forth God").
+- 15 applied: "[encumbered]{g:difficultare}".
+- 16 applied-adjusted: "it is plainly inept to conclude" (*inercia* = want of skill, not *accidia*; "feeble" proposed, "inept" keeps the sense of *in-ars*). GLOSSARY proposal stands for the coordinator: *inercia* "ineptitude".
+- 17 applied: tag moved to "the fast of the [church]{g:ecclesia}" (123.27); ¶3 tag removed.
+- 18 applied-adjusted: "in predication by cause, or according to the subject or matter" (wave-13 row for *subiectum sive materiam*).
+- 19, 20, 21 applied ("meaning").
+- "Not changed" items: left as the reviewer left them.
+
+Totals: 08-b 10 applied; 09-a 2 adjusted; 09-b 2 applied, 1 adjusted; 10-b 5 applied, 1 adjusted (and 10-b ¶1's Rupert quotation conformed to R03 row 7). No error-class rows; none rejected.

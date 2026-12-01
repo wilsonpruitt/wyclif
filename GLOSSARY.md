@@ -1673,6 +1673,7 @@ otherwise.
 | reduplicare | reduplicate | the verb of the reduplicative row. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 20, proposed by the translator). |
 | magnitudo virtutis | greatness of power | what the body has in the host in place of quantity. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 20, proposed by the translator). |
 | attonia | kept in Latin | not construed (C attoma); see the Latin doubts. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 20, proposed by the translator). |
+| inercia | ineptitude | Want of skill (*in-ars*), of an argument (*patet inercia … concludere*, "it is plainly inept to conclude"); not *accidia* "sloth". Ruled 2026-12-01 (coordinator, delegated; *Apost.* stage 9, R04). |
 | emuli (Scripture's) | opponents | The opponents of Scripture (44-h). Ruled 2026-11-24 (coordinator, stage 9). |
 | perplexus | perplexed | The moral-theology sense: bound to sin whichever way one turns. Ruled 2026-09-28. |
 | cataracta | trapdoor | "Floodgate" in a C note where the Genesis image is live. Ruled 2026-09-28. |
