@@ -1476,6 +1476,22 @@ otherwise.
 | confessus (noun) | penitent | the one who confesses to the friar. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 5, proposed by the translator). |
 | pater spiritualis | spiritual father | ACD pater familias. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 5, proposed by the translator). |
 | pseudopropheta | false prophet | Douay, 2 Pet. 2:1. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 5, proposed by the translator). |
+| consideracio (fidelium) | consideration (of the faithful) | Wyclif's gloss on the doctors: the accidents are by themselves only in the faithful's act of attending. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 6, proposed by the translator). |
+| sopire (quidditas sopita) | lull to sleep | as already in De eucharistia (the quiddity lulled to sleep); a row would fix it. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 6, proposed by the translator). |
+| expergefacere | awaken | the accidents awaken the soul to consider the sign. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 6, proposed by the translator). |
+| communicatores | communicants | Grosseteste's word for those who receive; kept apart from the Civ. dom. sharing row. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 6, proposed by the translator). |
+| casualiter | by chance | Wyclif's reading of Lincoln's forte: not of necessity. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 6, proposed by the translator). |
+| ydemptitas (bare) | identity | non ydemptitate sed figurative; the bare noun beside the specifica / numeralis / ypostatica rows. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 6, proposed by the translator). |
+| docma (pl. docmata) | dogma | the noun beside the dogmatisare row (teach as dogma). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 6, proposed by the translator). |
+| ciliada | chiliad | the first thousand years of the church; A reads clade. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 6, proposed by the translator). |
+| abstraccio ultimata (termini ultimate abstraccionis) | the last abstraction (terms of the last abstraction) | the most abstract terms used to defend Firmiter. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 6, proposed by the translator). |
+| extraneare | estrange itself | of a sense of scripture departing from the early doctors. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 6, proposed by the translator). |
+| modus sacramentalis essendi | the sacramental mode of being | Damascene's inexplicable mode. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 6, proposed by the translator). |
+| assimilacio | assimilation | Christ every kind of men in his members by assimilation. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 6, proposed by the translator). |
+| vita animalis / spiritualis | the animal life / the spiritual life | the pair the De divinis officiis passage turns on. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 6, proposed by the translator). |
+| vita media (of the Word in the sacrament) | the life between | kept apart from the Civ. dom. row vita media (the middle life). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 6, proposed by the translator). |
+| hesterni doctores | the doctors of yesterday | the recent doctors, against the first millennium. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 6, proposed by the translator). |
+| incarcerati in claustro | imprisoned in the cloister | beside claustrales, of doctors bound by human traditions. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 6, proposed by the translator). |
 | emuli (Scripture's) | opponents | The opponents of Scripture (44-h). Ruled 2026-11-24 (coordinator, stage 9). |
 | perplexus | perplexed | The moral-theology sense: bound to sin whichever way one turns. Ruled 2026-09-28. |
 | cataracta | trapdoor | "Floodgate" in a C note where the Genesis image is live. Ruled 2026-09-28. |

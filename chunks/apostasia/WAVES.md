@@ -5,7 +5,7 @@
 - [x] W3: 02-a 02-b 02-c  (3605 words)
 - [x] W4: 02-d 02-e 02-f  (3906 words)
 - [x] W5: 03-a 03-b 04-a 04-b  (4283 words)
-- [ ] W6: 05-a 05-b 06-a  (3806 words)
+- [x] W6: 05-a 05-b 06-a  (3806 words)
 - [ ] W7: 06-b 07-a 07-b  (3962 words)
 - [ ] W8: 07-c 08-a 08-b 08-c  (3570 words)
 - [ ] W9: 09-a 09-b 09-c  (3745 words)
