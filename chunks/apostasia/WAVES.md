@@ -18,7 +18,7 @@
 - [x] W16: 15-b 15-c 15-d 16-a  (3707 words)
 - [x] W17: 16-b 16-c 16-d  (3496 words)
 - [x] W18: 16-e 16-f 16-g  (3192 words)
-- [ ] W19: 17-a 17-b 17-c  (4047 words)
+- [x] W19: 17-a 17-b 17-c  (4047 words)
 - [ ] W20: 17-d 17-e  (1795 words)
 
 Per wave (WORKFLOW stage 8): ledger check (Opus, § C2) + connectives (Sonnet, § B2) + glossary conform + lint, then commit.

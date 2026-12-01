@@ -1646,6 +1646,21 @@ otherwise.
 | spissim | thickly | how many ways the worshippers of signs are heretics. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 18, proposed by the translator). |
 | intercisus (verba intercisa) | broken off | words cut down from a longer sentence; kept apart from the intercise (situs intercisi) row. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 18, proposed by the translator). |
 | sacrificium | sacrifice | beside sacramentum (hoc sacrificium sive sacramentum); intransitive in Fulgentius. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 18, proposed by the translator). |
+| signum patens | open seal | sub signo patente sui capitanei: the head of the order's sealed answer, as letters patent; kept apart from the signum row (sign). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 19, proposed by the translator). |
+| religio primeva | the first religion | Christ's religion before the orders; primeva (BCD primitiva) first, primitivus early. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 19, proposed by the translator). |
+| onus ecclesie | burden of the church | the added rites and offices; beside the onustas row. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 19, proposed by the translator). |
+| usuarius tradicionis | one who uses a tradition | the keeper of an added rite, beside the religious. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 19, proposed by the translator). |
+| perpetuitas (sectarum / votorum) | perpetuity | the perpetual private religions and the perpetuity of vows (the editor's foot 238.23). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 19, proposed by the translator). |
+| votum fatuum / stultum | foolish vow | the vow that binds against the liberty of Christ. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 19, proposed by the translator). |
+| iudaisantes | judaizers | under the iudaisare row; those who argue from Solomon's temple. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 19, proposed by the translator). |
+| celebritas | renown | the temple's renown (fuit celebre) against the renown of the virtues. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 19, proposed by the translator). |
+| paritas | parity | sufficient parity between Paul's collections and alms to the orders. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 19, proposed by the translator). |
+| novitas (privata) | novelty | the founders' and Peter's private novelties. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 19, proposed by the translator). |
+| speculativa eucaristia | the speculative Eucharist | the Eucharist as a matter of speculation (ABC eukaristie). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 19, proposed by the translator). |
+| signum (tercium) | stage | in tercio signo, the third stage of the sects' teaching; kept apart from signum sign. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 19, proposed by the translator). |
+| incomposite | incompositely | the sacrament without composition, pure nothing. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 19, proposed by the translator). |
+| obediencia ficta | feigned obedience | the obediences vowed in the orders. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 19, proposed by the translator). |
+| appropriate (a Christo descendere) | as its proper source | true religion comes from Christ as its own. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 19, proposed by the translator). |
 | emuli (Scripture's) | opponents | The opponents of Scripture (44-h). Ruled 2026-11-24 (coordinator, stage 9). |
 | perplexus | perplexed | The moral-theology sense: bound to sin whichever way one turns. Ruled 2026-09-28. |
 | cataracta | trapdoor | "Floodgate" in a C note where the Genesis image is live. Ruled 2026-09-28. |
