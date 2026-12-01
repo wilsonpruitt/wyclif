@@ -71,13 +71,13 @@ And this seems to be the teaching of that subtle philosopher and great theologia
 
 [^2]: **S/C.** Rabanus, *De universo* (*De naturis rerum*) V.11, where the words are Isidore's (*De ecclesiasticis officiis* I.18.3); the editor, foot 207.11 (PL 111, 136); Wyclif alleged them at 64.35–65.3 (05-a n. 8) (LEDGER A16a-2). *Illa* is printed (Rabanus *ille corpus Christi*): translated "that". *Patris mendacii*: the devil (John 8:44). Where Rabanus is claimed for the remaining accidents is not said.
 
-[^3]: **S.** Bede's homily on John 1:29, read on the Sunday within the octave of the Epiphany: Bede, *Homiliae* I.15 (no foot; LEDGER A16a-3, to be checked). Wyclif's *Videt* for the Vulgate's *vidit*; *scribet* is printed so. Inside the homily, Apoc. 1:5 and John 1:29. *Ministerio* is printed, translated "ministry".
+[^3]: **S.** Bede's homily on John 1:29, read on the Sunday within the octave of the Epiphany: Bede, *Homiliae* I.15 (PL 94, 74C–75A, there Hom. XIV, *in dominica tertia post Theophaniam*), which Wyclif quotes nearly word for word (no foot; LEDGER A16a-3, verified). Wyclif's *Videt* for the Vulgate's *vidit*; *scribet* is printed so. Inside the homily, Apoc. 1:5 and John 1:29. *Ministerio* is printed, translated "ministry".
 
 [^4]: **C.** *Construccione intransitiva*: a construction in which the predicate names the same thing as the subject; with identical predication, *creatura transfertur in sacramentum* says that the creature which is bread becomes the sacrament, not that it passes away. *Dupliciter mortuos*: so printed; the two ways are not explained.
 
 [^5]: **S.** *In sentenciis suis, libro tercio, capitulo 84*: Damascene's *De fide orthodoxa*, the schools' "Sentences"; the passage is IV.13 (the editor, foot 208.26: PG 94, 1142; LEDGER A16a-4). The editor adds that Damascene seems to agree with Wyclif's view and finds Thomas's explanation (*ST* III q. 75 a. 2) strained (LEDGER A16a-5).
 
-[^6]: **S/G.** Scotus on Damascene's transubstantiation: *Ord.* IV d. 11 (LEDGER A16a-6, to be checked). *Non est antitipus vel umbra*: Damascene IV.13, the bread not a figure of the body (LEDGER A16a-7); *antitipus* by the GLOSSARY row. *Capitanei sectarum*: "captains", pejorative, by the GLOSSARY row.
+[^6]: **S/G.** Scotus on Damascene's transubstantiation: *Ord.* IV d. 11 q. 3, where this very passage of Damascene is the second argument that the bread is not converted, *ergo sicut in Baptismo est vere aqua … ita in Eucharistia vere est panis et vinum* (Vivès XVII, 350–351; LEDGER A16a-6, verified). *Non est antitipus vel umbra*: Damascene IV.13, the bread not a figure of the body (LEDGER A16a-7); *antitipus* by the GLOSSARY row. *Capitanei sectarum*: "captains", pejorative, by the GLOSSARY row.
 
 [^7]: **C.** The adversaries make the sacrament *duo res*: the natural thing it was (essentially) and the body (supernaturally), each named equivocally. *Generacio signa querencium*: the sect of the signs (cf. Matt. 12:39, *generatio mala et adultera signum quaerit*), set against the *filii ecclesie*.
 
@@ -85,7 +85,7 @@ And this seems to be the teaching of that subtle philosopher and great theologia
 
 [^9]: **T.** *Patet quod per idem … solummodo corpus Christi* (209.16–17) is omitted by AB: the print takes it from CD; without it the sentence runs from *Si igitur* straight to *et, cum ydemptificacio*.
 
-[^10]: **S.** The church's saying, *ut fides locum habeat et sensus a decepcione immunes reddantur*: the schools' account of the remaining accidents (cf. Thomas, *ST* III q. 75 a. 5), not checked (LEDGER A16a-9).
+[^10]: **S.** The church's saying, *ut fides locum habeat et sensus a decepcione immunes reddantur*: the second lesson of the first nocturn in the Corpus Christi office *Sacerdos*: *Accidentia etiam sine subiecto in eodem subsistunt, ut fides locum habeat … et sensus a deceptione immunes reddantur, qui de accidentibus iudicant sibi notis*; cf. Thomas, *ST* III q. 75 a. 5 (LEDGER A16a-9, verified).
 
 [^11]: **C.** *Iuxta exponentes*: by the exponents of the exclusive proposition "the sacrament is only the body of Christ": it is the body, it is not other than the body, and it is not what is not the body. *Laboratur in equivocis*: *esse* is analogical between identical and figurative being, so the worthier name, the body, is granted and the lower, earthly substance, *religiose suspenditur*.
 

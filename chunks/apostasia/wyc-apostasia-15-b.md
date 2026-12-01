@@ -47,27 +47,27 @@ But since it is possible, as is clear from the [glossators]{g:glosatores}, that 
 
 [^2]: **C/S.** *Istius philosophi*: Anselm, the realist of the comparison (the editor, foot 197.22). John 2:9: Wyclif's *dum gustasset* for the Vulgate's *ut autem gustavit*; Douay's wording fits both. *Ipsa remanserat vere vinum*: the water remained, being truly wine.
 
-[^3]: **S.** The same two examples stand in ch. 7 (82; 07-a n. 3), under Augustine's *De Eukaristia*, untraced there (LEDGER A15b-1, to be checked). Lot's wife: Gen. 19:26.
+[^3]: **S.** The same two examples stand in ch. 7 (82; 07-a n. 3), under Augustine's *De Eukaristia*, untraced there (LEDGER A15b-1, untraced). Lot's wife: Gen. 19:26.
 
 [^4]: **S.** Ambrose, *De sacramentis* IV.4, as Gratian has it in *De consecratione* D. 2 c. 55 *Panis est in altari* (the editor, foot 198.25; LEDGER A15b-2). Augustine, *Sermo* 272, in D. 2 c. 58 *Qui manducant* (feet 198.28, 198.38; LEDGER A15b-3). *Ego Berengarius*: D. 2 c. 42 (LEDGER A15b-4). The canon-law forms are ours.
 
-[^5]: **S.** *Hunc libellum*: the book in which "Anselm" alleges Ambrose and Augustine and makes the wedding-table comparison (197.26); not identified (LEDGER A15b-5, to be checked; cf. LEDGER A15a-22).
+[^5]: **S.** *Hunc libellum*: the book in which "Anselm" alleges Ambrose and Augustine and makes the wedding-table comparison (197.26); William of St-Thierry's letter to Rupert of Deutz and the *De sacramento altaris* it introduces (PL 180, 341–366), here under Anselm's name; at 343C it alleges Augustine, *Quod … videtis in altari, panis est et calix … panis corpus est Christi*, and Ambrose together (LEDGER A15b-5, verified; cf. LEDGER A15a-19, A15a-22).
 
 [^6]: **C.** *Sentencia* (CONTEXTUAL): "teaching" throughout this chunk. *Abbas tocius undenarii prioris*: Innocent III closes the dozen witnesses of the second millennium as an abbot heads his house; the eleven before him are the witnesses of 15-a.
 
-[^7]: **S.** *Firmiter*: X 1.1.1 (Lateran IV c. 1), *transsubstantiatis pane in corpus*; the form is ours (LEDGER A15b-6, to be checked).
+[^7]: **S.** *Firmiter*: X 1.1.1 (Lateran IV c. 1), *transsubstantiatis pane in corpus*; the form is ours (LEDGER A15b-6, verified).
 
 [^8]: **T/S.** *Nicolai IIIⁱ*: so printed (plate n0238), translated as printed; the decree is Nicholas II's *Ego Berengarius*, and Wyclif names *Nicolaum IIᵐ* at 203.37. *Ut supra exposui*: the accord of decree and decretal in ch. 14 (14-d n. 6; LEDGER A15b-7).
 
-[^9]: **S.** *Cum Marthe*: X 3.41.6, Innocent III's decretal in the third book (LEDGER A15b-8, to be checked). That the words on accidents without a subject are missing from Gregory IX's collection is Wyclif's claim, not checked (LEDGER A15b-9).
+[^9]: **S.** *Cum Marthe*: X 3.41.6, Innocent III's decretal in the third book (LEDGER A15b-8, verified). Wyclif's claim that the words on accidents are missing from Gregory IX's collection does not hold of the text as it stands: the water that remains *prioris vini accidentibus circumfusa*, and *Contingit igitur accidentia mutare subiectum*, are kept in X 3.41.6 § 1 (Friedberg II, 639); the parts cut from Innocent's letter (*Reg.* V.121, PL 214, 1118–1123) are on other matters. He may mean that the point was not set in the first title, on the faith (*primo inseri*) (LEDGER A15b-9, verified).
 
 [^10]: **C.** *Quia licet cum possit esse*: *licet* is taken as impersonal, "it is allowable", with *cum* causal; if *licet* is concessive, the clause lacks its main verb ("for although it could be …"). Either way the point stands: the accident could be extended through the remaining substance with its informing suspended. BC read *quod* for *quia*.
 
-[^11]: **S/C.** *Per glossatores*: which gloss is meant is not said (LEDGER A15b-10, to be checked; cf. LEDGER A13a-8). *Tunc dicitur*: the answer to the case supposed.
+[^11]: **S/C.** *Per glossatores*: which gloss is meant is not said; the ordinary gloss on *Cum Marthe* has only that by miracle accidents may change their subject, *hic natura cedit miraculo* (LEDGER A15b-10, untraced; cf. LEDGER A13a-8). *Tunc dicitur*: the answer to the case supposed.
 
-[^12]: **S.** *De symonia, capitulo 3°*: the editor's foot 201.2 reads *De Simonia, p. 27* (plate n0240); whether Wyclif's own *De simonia* or the title *De simonia* of the Decretals (X 5.3) is meant is to be checked (LEDGER A15b-11). *Super omne quod dicitur deus*: 2 Thess. 2:4, of the man of sin.
+[^12]: **S.** *De symonia, capitulo 3°*: Wyclif's own *De simonia* c. 3, which opens on p. 27 of the Society edition (the editor's foot 201.2, *De Simonia, p. 27*, plate n0240): there the many papal laws (D. 23 c. 1, D. 40 c. 6, D. 79 c. 9, C. 25 q. 1 c. 6 and others) show that *papa potest esse symoniacus, hereticus, et viciatus omni genere peccatorum* (ed. 1898, 27–28; LEDGER A15b-11, verified). *Super omne quod dicitur deus*: 2 Thess. 2:4, of the man of sin.
 
-[^13]: **S.** Gregory XI's bulls of 1377 condemned, among Wyclif's conclusions, that temporal lords may take away the goods of a delinquent church, and that the pope does not bind or loose by the very fact that he pretends to (LEDGER A15b-12, to be checked; as LEDGER E10d-5, E15g-4).
+[^13]: **S.** Gregory XI's bulls of 1377 condemned, among Wyclif's conclusions, that temporal lords may take away the goods of a delinquent church, and that the pope does not bind or loose by the very fact that he pretends to (LEDGER A15b-12, verified; as LEDGER E10d-5, E15g-4).
 
 [^14]: **C.** *Quam dampnacionem mundi … nesciunt*: taken as "this condemnation of the world", with the papal party ("they", enemies of the lords) as subject. *Mundi* may instead be the subject, "the men of the world" (plural, with *sint … nesciunt*).
 

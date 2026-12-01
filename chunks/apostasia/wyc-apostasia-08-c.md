@@ -63,7 +63,7 @@ And it is certain that one of these ways is wholly heretical, since they are sup
   - 101: *est* (print = bt) [BT-ONLY]
   - 102: *celo* (dot above o is a speck, not an accent; doubt) [SUB]
   - 100.31 *esuriens*, 101.18 *religiones*, 101.30 *corporo*, 102.3 *corpore*: so the plates (n0139–n0141); the print's oddities stand in the Latin (n. 1–4).
-- **Omitted per §3.5 / kept in the English** (margin matter): reference Host! (100.22); reference Peter, ill in (100.31); reference i5 Peter, v. g. can (101.15).
+- **Margin matter not reproduced:** the editor's scripture references and English abstract; the folio sigla.
 - **Margin matter not reproduced:** the editor's scripture references (Mark 6, 8; Gen. 2) and English abstract; the folio sigla (A 71b at 101.20; A 71c at 102.7).
 - **Variants** (complete against the page-foot apparatus, read on the plates n0139–n0141; the readings of p. 100 before 100.27 belong to 08-b): 100.29–30 *insint*: C *insit*; 100.32 *vero*: B *non*; 101.4 *casum*: AB *capitulum*; 101.12 *extensivo*: B *extensive*; 101.15 *modi* om. AB; 101.18 A *abu* (abbreviated; lemma not printed, *absoluti*?), B *obiecti*; 101.19 all MSS *quo* (lemma not printed); 101.22 *Petrum*: AB *Petrus*; 101.24 *separare*: D *separari*; 101.25 *quod* om. BCD; 101.33 *paribus*: B *partibus*; 102.6 all MSS *tempora* for the editor's *loca*; 102.11 *manendo*: AB *meando*, CD *mando*; 102.22 *et* om. BD; ib. *sic* om. CD; ib. *verum*: D *esset*; ib. *sic*: B *esset*.
 - **Editor's source notes:** 100.31 the argument rests on the scholastic belief in bilocation, which Wyclif denies.
