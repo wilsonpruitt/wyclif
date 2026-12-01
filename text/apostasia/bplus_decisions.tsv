@@ -887,3 +887,4 @@ page	pos	rule	forms	reading	note
 253	13	SUB	bt=Christi | fordham= | vote=ghristi	Christi	print = bt
 253	104	SUB	bt=nisi | fordham= | vote=i28cnisi	nisi	print = bt
 242	80	SUB	bt=fundamento. | fordham= | vote=fun daai20 mento	fundamento.	print fun|da-/mento. (folio bar + line end); bt line fixed by coordinator
+159	279	SUB	bt=profundiores | fordham= | vote=profundio i res	profundiores	plate n0198: one word split by A folio bar (W13 translator); bt fixed by coordinator

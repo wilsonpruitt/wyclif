@@ -1571,6 +1571,17 @@ otherwise.
 | elemosina corporalis | bodily alms | against the spiritual alms of teaching; under the elemosina row. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 12, proposed by the translator). |
 | descensivus | descending | tending downward, of a heavy body. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 12, proposed by the translator). |
 | basis trianguli visibilis | the base of the visible triangle | the optics' figure of sight (n. 12). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 12, proposed by the translator). |
+| intendi / remitti; intensio / remissio (of a quality or form) | be intensified / be remitted; intension / remission | the degrees of a quality; kept apart from the remissio row (of sins). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 13, proposed by the translator). |
+| partes intensive | intensive parts | degrees of a form taken as parts that can lie together. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 13, proposed by the translator). |
+| coextendi / coextensio | be coextended / coextension | already used untagged in earlier chunks; recurs through the argument. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 13, proposed by the translator). |
+| binarius | pair | Wyclif's mendax binarius on the doubled signa of Ps. 73:4. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 13, proposed by the translator). |
+| pyramis visualis | the visual pyramid | beside the basis trianguli visibilis row. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 13, proposed by the translator). |
+| consecratores accidentis | consecrators of the accident | Wyclif's name for the sign-worshipping priests. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 13, proposed by the translator). |
+| inopinabilis | unthinkable | with hereticum, of a consequence. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 13, proposed by the translator). |
+| predicacio secundum materiam vel subiectum | predication according to matter or subject | Wyclif's answer to the three ways; beside the predicacio rows. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 13, proposed by the translator). |
+| significancia (panis et vini) | signifying | beside signancia (its row). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 13, proposed by the translator). |
+| oppositum in adiecto | an opposite in the adjunct | the qualifier contradicting what it qualifies. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 13, proposed by the translator). |
+| quinarium | the five | the five signings of the cross over hostiam puram … in the canon. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 13, proposed by the translator). |
 | emuli (Scripture's) | opponents | The opponents of Scripture (44-h). Ruled 2026-11-24 (coordinator, stage 9). |
 | perplexus | perplexed | The moral-theology sense: bound to sin whichever way one turns. Ruled 2026-09-28. |
 | cataracta | trapdoor | "Floodgate" in a C note where the Genesis image is live. Ruled 2026-09-28. |
