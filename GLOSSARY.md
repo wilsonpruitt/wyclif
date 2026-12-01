@@ -1432,6 +1432,26 @@ otherwise.
 | innuitive | by intimation | the apostles' begging, against the friars' clamour. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 3, proposed by the translator). |
 | discrasia | distemper | an ill mixture of humours (ABD distrasia). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 3, proposed by the translator). |
 | episcopari | be made a bishop | friars raised to bishoprics. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 3, proposed by the translator). |
+| mendici validi | sturdy beggars | the able-bodied beggars of the statutes; untagged. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 4, proposed by the translator). |
+| incepcio (university) | inception | the row gives beginning; here the master's inception feast: CONTEXTUAL sense wanted. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 4, proposed by the translator). |
+| capitanei (of an order) | captains | the friars' leaders, pejorative; untagged. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 4, proposed by the translator). |
+| tugurium / casula | hut / cottage | the poor dwellings the friars should have. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 4, proposed by the translator). |
+| parificari | be put on a level | equal sharing of use among friars. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 4, proposed by the translator). |
+| particularitas (ordinis) | particularity | the separateness of an order. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 4, proposed by the translator). |
+| parcitas | sparingness | parce vescatur, parcitas limitata. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 4, proposed by the translator). |
+| insolubile (singular) | an insoluble | tagged under the insolubilia row; the row could list the singular. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 4, proposed by the translator). |
+| fratrifactus | the man made a friar | the pair of fratrifactor. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 4, proposed by the translator). |
+| littere / carta fraternitatis | letters / charter of fraternity | the friars' confraternity letters. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 4, proposed by the translator). |
+| confederacio / confederare | confederacy / confederate | lay people bound to an order. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 4, proposed by the translator). |
+| emibilis | purchasable | racio emibilis, the aspect of the purchasable. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 4, proposed by the translator). |
+| oratrix | bedeswoman | the feminine of oratores (bedesmen), of the church praying for one. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 4, proposed by the translator). |
+| palliator | cloaker | by the palliacio row. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 4, proposed by the translator). |
+| inhabilitare | disqualify | inhabilitantes ad merendum. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 4, proposed by the translator). |
+| dignificare | make worthy | se ipsum dignificat per graciam prevenientem. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 4, proposed by the translator). |
+| sciencia experimentalis | experimental science | the editor ties it to the charge of sorcery. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 4, proposed by the translator). |
+| binarius | pair | the friars going two by two. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 4, proposed by the translator). |
+| adversancie | oppositions | iurgia et adversancie. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 4, proposed by the translator). |
+| capitales ecclesie | heads of the church | the great men of the church. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 4, proposed by the translator). |
 | emuli (Scripture's) | opponents | The opponents of Scripture (44-h). Ruled 2026-11-24 (coordinator, stage 9). |
 | perplexus | perplexed | The moral-theology sense: bound to sin whichever way one turns. Ruled 2026-09-28. |
 | cataracta | trapdoor | "Floodgate" in a C note where the Genesis image is live. Ruled 2026-09-28. |

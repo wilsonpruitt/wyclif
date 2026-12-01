@@ -206,8 +206,8 @@ page	pos	rule	forms	reading	note
 33	219	BT-ONLY	bt=religionis | fordham= | vote=	religionis	print = bt
 33	225	BT-ONLY	bt=Nec | fordham= | vote=	Nec	print = bt
 33	235	SUB	bt=IVᵗᵒ) | fordham= | vote=iu	IVᵗᵒ)	print = bt
-33	252	SUB	bt=mendicant, | fordham= | vote=yc must an	mendicant,	print = bt
-33	275	BT-ONLY	bt=Matthaei | fordham= | vote=	Matthaei	print = bt
+33	251	SUB	bt=mendicant, | fordham= | vote=yc must an	mendicant,	print = bt
+33	274	BT-ONLY	bt=Matthaei | fordham= | vote=	Matthaei	print = bt
 35	0	BT-ONLY	bt=officit, et | fordham= | vote=	officit, et	print = bt
 35	7	SUB	bt=concluditur. | fordham= | vote=21 human is	concluditur.	print = bt
 35	19	SUB	bt=veritatem. In | fordham= | vote=ueri and sn	veritatem. In	print = bt
@@ -232,7 +232,7 @@ page	pos	rule	forms	reading	note
 35	279	SUB	bt=foret unita | fordham= | vote=ope	foret unita	print = bt
 35	288	SUB	bt=stultus | fordham= | vote=i is diminished	stultus	print = bt
 35	296	BT-ONLY	bt=remissio | fordham= | vote=	remissio	print = bt
-36	198	SUB	bt=suffragium | fordham= | vote=sunragium	suffragium	print = bt
+36	197	SUB	bt=suffragium | fordham= | vote=sunragium	suffragium	print = bt
 37	61	BT-ONLY	bt=habet ipse | fordham= | vote=	habet ipse	print = bt
 37	204	SUB	bt=VIᵒ | fordham= | vote=ui	VIᵒ	print = bt
 37	227	BT-ONLY	bt=Nec aliter | fordham= | vote=	Nec aliter	print = bt
