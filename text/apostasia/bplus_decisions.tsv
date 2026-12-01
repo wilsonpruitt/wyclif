@@ -797,7 +797,7 @@ page	pos	rule	forms	reading	note
 204	245	SUB	bt=sculptite | fordham= | vote=sctlptite	sculptite	print = bt; checked full leaf, print reads sculptite (misprint for sculptile?) kept as printed
 204	281	SUB	bt=sine | fordham= | vote=sinebn	sine	print = bt
 206	17	SUB	bt=sic de aliis | fordham= | vote=sc ae azus	sic de aliis	print = bt
-206	132	SUB	bt=ergo | fordham= | vote=ereo	ergo	print = bt
+206	131	SUB	bt=ergo | fordham= | vote=ereo	ergo	print = bt
 207	0	BT-ONLY	bt=CAPITULUM SEDECIMUM. | fordham= | vote=	CAPITULUM SEDECIMUM.	heading printed; crop shows its lower half only, full stop taken as in sibling headings
 207	65	SUB	bt=5ᵗᵒ | fordham= | vote=5t	5ᵗᵒ	print = bt
 207	70	SUB	bt=XIᵒ. | fordham= | vote=xi	XIᵒ.	print = bt
