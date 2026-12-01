@@ -45,10 +45,10 @@ printed. Some chunks are long because the edition prints long unbroken paragraph
   on many occasions to supplement the text of A".
 - **C = Prague, Chapter Library C 73**, paper, c. 1400, two columns (with *De blasphemia*, *De potestate pape* …).
 - **D = Prague, University Library III F 11**, probably a copy of C, "much inferior, with many mistakes".
-- **E = Prague, University Library III G 11**, extracts, c. 1425–45; *De apostasia* ff. 209b–221b only, **ending
-  in chapter II**.
+- **E = Prague, University Library III G 11**, extracts, c. 1425–45; *De apostasia* ff. 209b–221b only; **the foot
+  reports E ending at 30.13**.
 - **F = Trinity College Dublin C. 1. 24**, 15th century, "much abridged", ending at the end of chapter II.
-- ⚠ **E and F stop after chapter II**, and Dziewicki thought them independent of the rest, "often" giving "the right
+- ⚠ **E stops at 30.13 and F at the end of chapter II**, and Dziewicki thought them independent of the rest, "often" giving "the right
   sense when the others are at fault". C and D are the least useful.
 
 **The editor's text** follows A, departing "only when it is evidently wrong and one or more of the other MSS.
@@ -228,6 +228,7 @@ set `status: translated`; lint; report.
    (earlier volumes) Wave 22 (12-a–12-c): *gwerra / gwerrare* war / wage war · *emplastrum* plaster · *scola Cristi* the school of Christ · *facula* little torch · *incomunicabilis* (of the excommunicate) not to be communicated with · *carnifex* butcher (its GLOSSARY row) · full list in GLOSSARY.
    (earlier volumes) Wave 23 (12-d–12-e): *bellum / bellare* war / wage war (≠ *gwerrare* make war) · *prelium* battle · *stipendiarius* hired soldier · *phalsigrafus / veridicus* false writer / truth-teller · full list in GLOSSARY.
    Wave 2 (01-b–01-d): *professio* profession · *dispendium* loss (Latin kept for the *dispensacio* pun) · *episcopium* bishopric · *vitulamina* slips (Wis. 4:3) · *libertas merendi* liberty of meriting · *vasallus* vassal · F's omission of *cui* at 9.22 adopted (T note) · full list in GLOSSARY.
+   Wave 3 (02-a–02-c): *fratrifactor* friar-maker · *religio communis* the common religion · *in seculo* (vs the cloister) in the world · *species* (of an order) outward form · *mendacium iocosum / officiosum* jocose / officious lie · E ends at 30.13 · full list in GLOSSARY.
    Expected and without rows yet (render sensibly, untagged, propose): *possidere / possessio*, *proprietas*
    (ownership), *usus / usufructus*, *communicacio bonorum*, *tyrannus*, *servitus*, *excommunicacio*,
    *dotacio*. The argument turns on **who holds what *iuste simpliciter* and who *civiliter* or
