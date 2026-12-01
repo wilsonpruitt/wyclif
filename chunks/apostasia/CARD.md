@@ -1,7 +1,7 @@
 # TRANSLATOR CARD — one *De apostasia* chunk
 
 This card replaces reading CONVENTIONS, the pilot and Thakkar in full: it is their working core.
-Adapted from the *De officio regis* card (2026-12-01; review on `01-a` pending). Read it, then `GLOSSARY.md`,
+Adapted from the *De officio regis* card (2026-12-01; **reviewed 2026-12-01** on `01-a`). Read it, then `GLOSSARY.md`,
 then your scaffold (or your brief, which carries all three). Consult CONVENTIONS.md only when the card sends
 you there. Work in `~/wyclif`. Wyclif is approached with **daggers drawn**: the most recent English
 versions were "worse than useless" because of four error classes (below). Your English must survive
@@ -55,6 +55,11 @@ printed. Some chunks are long because the edition prints long unbroken paragraph
 seem to give a better"; "in a few instances I have risked a guess", always with a foot-note. He did not keep every
 variant ("philological or palaeographic" ones set aside). In the margin: folio sigla (`A 37ᶜ`, `B 49ᵃ`) and his
 scripture references; in the text, `|` bars at folio changes. None of these is in the Latin.
+
+**Variants: list, don't note** (first-chunk review, 2026-12-01: 01-a ran one note per 31 words, mostly E/F readings).
+A variant that does not change the English goes in the Transcription notes' variant list only; a **T** note only
+where a reading changes or sharpens the sense (E and F, in chapters I–II, most often will). Target ≤ 1 note per 70
+Latin words.
 
 **The page foot** (in your brief as "apparatus", by page) is keyed by **line number** (`2. perscrutando BE.`;
 `8, 9. scriptura B.`), not by figures: count the line in your scaffold's `page.line` ranges. Two tiers: the readings,

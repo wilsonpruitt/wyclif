@@ -6,7 +6,7 @@ volume_slug: apostasia
 editor: Michael Henry Dziewicki
 year: 1889
 pages: "159.37–164.30"
-divisions: "cap. 12 (heading 'CAPITULUM DUODECIMUM. Restat' at 151.0); part 3 of 3, split at the editor's ¶ (CONVENTIONS §1)"
+divisions: "cap. 12 (heading 'CAPITULUM DUODECIMUM.' at 151.0); part 3 of 3, split at the editor's ¶ (CONVENTIONS §1)"
 latin_source: B+ (blind transcription, checked against Fordham and the vote)
 witnesses: [iohanniswyclift00wyclgoog, iohanniswycliftr09wycl, latinworks01wycl, tractatusdeapost00wycl]
 check: "1469 words; 1404 confirmed by Fordham or the vote; 27 runs stood by rule (both witnesses garbled); 38 read on the plate (see Transcription notes)"

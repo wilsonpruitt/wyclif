@@ -1,7 +1,7 @@
 {"t": "CAPITULUM", "leaf": 110, "row": 0, "ln": 0, "para": false, "head": true, "arg": false, "foot": false, "wi": 0, "pos": 0}
 {"t": "SEXTUM.", "leaf": 110, "row": 0, "ln": 0, "para": false, "head": true, "arg": false, "foot": false, "wi": 0, "pos": 1}
-{"t": "Sed", "leaf": 110, "row": 0, "ln": 0, "para": false, "head": true, "arg": false, "foot": false, "wi": 0, "pos": 2}
-{"t": "obicitur", "leaf": 110, "row": 0, "ln": 0, "para": false, "head": true, "arg": false, "foot": false, "wi": 0, "pos": 3}
+{"t": "Sed", "leaf": 110, "row": 0, "ln": 2, "para": true, "head": false, "arg": false, "foot": false, "wi": 0, "pos": 2}
+{"t": "obicitur", "leaf": 110, "row": 0, "ln": 2, "para": false, "head": false, "arg": false, "foot": false, "wi": 0, "pos": 3}
 {"t": "per", "leaf": 110, "row": 0, "ln": 2, "para": false, "head": false, "arg": false, "foot": false, "wi": 4, "pos": 4}
 {"t": "doctores", "leaf": 110, "row": 0, "ln": 2, "para": false, "head": false, "arg": false, "foot": false, "wi": 5, "pos": 5}
 {"t": "primi", "leaf": 110, "row": 0, "ln": 2, "para": false, "head": false, "arg": false, "foot": false, "wi": 6, "pos": 6}

@@ -6,7 +6,7 @@ volume_slug: apostasia
 editor: Michael Henry Dziewicki
 year: 1889
 pages: "201.19–205.6"
-divisions: "cap. 15 (heading 'CAPITULUM QUINDECIMUM. Inter 4ᵒʳ' at 193.0); part 3 of 4, split at the editor's ¶ (CONVENTIONS §1)"
+divisions: "cap. 15 (heading 'CAPITULUM QUINDECIMUM.' at 193.0); part 3 of 4, split at the editor's ¶ (CONVENTIONS §1)"
 latin_source: B+ (blind transcription, checked against Fordham and the vote)
 witnesses: [iohanniswyclift00wyclgoog, iohanniswycliftr09wycl, latinworks01wycl, tractatusdeapost00wycl]
 check: "1117 words; 1094 confirmed by Fordham or the vote; 16 runs stood by rule (both witnesses garbled); 7 read on the plate (see Transcription notes)"

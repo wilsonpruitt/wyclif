@@ -6,7 +6,7 @@ volume_slug: apostasia
 editor: Michael Henry Dziewicki
 year: 1889
 pages: "9.37–13.29"
-divisions: "cap. 1 (heading 'CAPITULUM PRIMUM. Restat' at 1.0); part 3 of 4, split at the editor's ¶ (CONVENTIONS §1)"
+divisions: "cap. 1 (heading 'CAPITULUM PRIMUM.' at 1.0); part 3 of 4, split at the editor's ¶ (CONVENTIONS §1)"
 latin_source: B+ (blind transcription, checked against Fordham and the vote)
 witnesses: [iohanniswyclift00wyclgoog, iohanniswycliftr09wycl, latinworks01wycl, tractatusdeapost00wycl]
 check: "1148 words; 1088 confirmed by Fordham or the vote; 26 runs stood by rule (both witnesses garbled); 34 read on the plate (see Transcription notes)"
@@ -35,25 +35,43 @@ status: draft
 
 [ENGLISH]
 
-## ¶4 · 11.10–12.28
+## ¶4 · 11.10–11.17
 
-> [p. 11] Item periciores privati ordinis sumptuose laborant et eligunt illo exui et militare sub religione simplici Christiana, quod non fieret nisi illa foret perfeccior: igitur conclusio. Argumentum patet de proveccioribus et sapiencioribus privati ordinis qui laborant ut statum episcopalem accipiant et per capellaniam papalem vel alia media obedienciam in qua consisteret maior ordinis sui perfeccio se exuant. Nec valet dicere quod in hoc errant, cum papa approbat et religio non inpugnat. Nam frater vel monachus nacto episcopio vivit perfeccius, quia aliter retrocederet in lege domini tanquam apostata: quod tam clerus quam laycus inopinabile reputaret. Sicut igitur episcopi gerunt vicem apostolorum, sic sunt in statu perfectissimo quem deus dignatus est in ecclesia sua statuere et papa supra episcopos qui dicitur gerere vicem Christi. Et constat quod status episcopalis vel est statui religionis private inpertinens vel repugnans. Nam omnes tradiciones adiecte supra legem Christi non regulariter tenetur episcopus observare; quia aliter omnes apostoli et omnes seculares episcopi ante istos ordines et post forent vel irregulares episcopi, vel saltem minus regulares quam nostri religiosi: quod est incredibile; non solum quia ecclesia plus approbat et canonisat priores episcopos, verum quia in privatis ordinibus non traduntur speciales regule episcopio pertinentes, sed apostolus in Thymotheo tradit 15 regulas plenius et perfeccius regulantes statum episcopi. Tria igitur sunt, que catholicus ut fidem debet credere: primum quod status episcopalis, quem Christus in apostolis suis instituit, est perfeccior quam status privati ordinis; quia plus ecclesie regulativus et anime [p. 12] lucrativus. Nam nimis blasfemum foret, quod aliquis privatus ordo adinventus excederet primum ordinem quem Christus instituit, quia hoc foret implicare maiorem prudenciam in adinvencionibus humanis quam in deo, et per consequens extollere antichristum super omne quod dicitur deus. Secundo credimus quod licet episcopus degenerat a statu primevo et confundit eius noticiam, tamen status ille manet in fide scripture invariabiliter perfectus succedente universali statu prelati in moribus. In cuius signum religiosus privati ordinis (factus episcopus), relinquit regulam privati ordinis, ut repugnans, et intendit regule apostoli, quam secundum quod perficit est laudabilis, patet ex dictis alibi de quiditate status. Tercio credimus quod nec superior constitueret nec populus acciperet religiosum privati ordinis in suum episcopum, nisi utrobique crederet et confiteretur statum quem accipit plus perfectum. Cum enim perfeccio status sit dispositiva ad beatitudinem anime aquirendam et status perfeccior sit plus dispositivus, insanis foret omniquaque quelibet pars et caritati contraria, si gratis permitteret religiosum apostotare a statu perfecciori ad statum episcopalem (minus) perfectum. Nam ecclesia debet cognoscere, quod religiosus possessionatus vel exproprietarius appetens illum statum propter voluptatem, fastum, vel questum seculi est symoniacus venenosus; et per consequens benedicendo confirmando vel ordinando quemquam in sua dyocesi venenose dampnificat se et plebem. Et idem est iudicium de suffraganeis.
+> [p. 11] Item periciores privati ordinis sumptuose laborant et eligunt illo exui et militare sub religione simplici Christiana, quod non fieret nisi illa foret perfeccior: igitur conclusio. Argumentum patet de proveccioribus et sapiencioribus privati ordinis qui laborant ut statum episcopalem accipiant et per capellaniam papalem vel alia media obedienciam in qua consisteret maior ordinis sui perfeccio se exuant.
 
 [ENGLISH]
 
-## ¶5 · 12.29–12.31
+## ¶5 · 11.18–11.22
+
+> [p. 11] Nec valet dicere quod in hoc errant, cum papa approbat et religio non inpugnat. Nam frater vel monachus nacto episcopio vivit perfeccius, quia aliter retrocederet in lege domini tanquam apostata: quod tam clerus quam laycus inopinabile reputaret.
+
+[ENGLISH]
+
+## ¶6 · 11.23–11.37
+
+> [p. 11] Sicut igitur episcopi gerunt vicem apostolorum, sic sunt in statu perfectissimo quem deus dignatus est in ecclesia sua statuere et papa supra episcopos qui dicitur gerere vicem Christi. Et constat quod status episcopalis vel est statui religionis private inpertinens vel repugnans. Nam omnes tradiciones adiecte supra legem Christi non regulariter tenetur episcopus observare; quia aliter omnes apostoli et omnes seculares episcopi ante istos ordines et post forent vel irregulares episcopi, vel saltem minus regulares quam nostri religiosi: quod est incredibile; non solum quia ecclesia plus approbat et canonisat priores episcopos, verum quia in privatis ordinibus non traduntur speciales regule episcopio pertinentes, sed apostolus in Thymotheo tradit 15 regulas plenius et perfeccius regulantes statum episcopi.
+
+[ENGLISH]
+
+## ¶7 · 11.38–12.28
+
+> [p. 11] Tria igitur sunt, que catholicus ut fidem debet credere: primum quod status episcopalis, quem Christus in apostolis suis instituit, est perfeccior quam status privati ordinis; quia plus ecclesie regulativus et anime [p. 12] lucrativus. Nam nimis blasfemum foret, quod aliquis privatus ordo adinventus excederet primum ordinem quem Christus instituit, quia hoc foret implicare maiorem prudenciam in adinvencionibus humanis quam in deo, et per consequens extollere antichristum super omne quod dicitur deus. Secundo credimus quod licet episcopus degenerat a statu primevo et confundit eius noticiam, tamen status ille manet in fide scripture invariabiliter perfectus succedente universali statu prelati in moribus. In cuius signum religiosus privati ordinis (factus episcopus), relinquit regulam privati ordinis, ut repugnans, et intendit regule apostoli, quam secundum quod perficit est laudabilis, patet ex dictis alibi de quiditate status. Tercio credimus quod nec superior constitueret nec populus acciperet religiosum privati ordinis in suum episcopum, nisi utrobique crederet et confiteretur statum quem accipit plus perfectum. Cum enim perfeccio status sit dispositiva ad beatitudinem anime aquirendam et status perfeccior sit plus dispositivus, insanis foret omniquaque quelibet pars et caritati contraria, si gratis permitteret religiosum apostotare a statu perfecciori ad statum episcopalem (minus) perfectum. Nam ecclesia debet cognoscere, quod religiosus possessionatus vel exproprietarius appetens illum statum propter voluptatem, fastum, vel questum seculi est symoniacus venenosus; et per consequens benedicendo confirmando vel ordinando quemquam in sua dyocesi venenose dampnificat se et plebem. Et idem est iudicium de suffraganeis.
+
+[ENGLISH]
+
+## ¶8 · 12.29–12.31
 
 > [p. 12] Ideo, ut sepe dixi superius, oportet fideles contemptis apostatis servare legem dei et confidere in episcopo animarum.
 
 [ENGLISH]
 
-## ¶6 · 12.32–13.11
+## ¶9 · 12.32–13.11
 
 > [p. 12] Sed replicatur contra istud per hoc, quod religiosus privati ordinis obligatur et servat quicquid Christianus de lege communi servaverit, et super hoc addit perfeccionem adinventam; igitur superaddit in perfeccioni religionis; et, ut dixi alias, ad hoc sunt leges ecclesie. Sed dicitur (ut sepe alias) quod falsum assumitur. Nam ut dicit Sapien. IXᵒ deus disposuit omnia in mensura, numero et pondere. Quod expressit Augustinus (De proprietatibus [p. 13] trinitatis), sic quod mensura, sicut religio, correspondeat deo patri. Cum igitur deus dedit regulam completam religionis in lege scripture, videtur quod omnis religiosus privati ordinis deficit in observancia illius mensure, ad quam Christianus religiosus vocatus secularis debet attendere. In ista igitur perfeccione mensure excedunt omnes religiosos privati ordinis. Ideo videtur simile de istis et adiciente ad parietes domus perfectos de quadris lapidibus lutum et inordinatum acervum lapidum; quod licet adaugeat magnitudinem et numerum, sepe tamen monstruose facit fundamenta putrescere.
 
 [ENGLISH]
 
-## ¶7 · 13.12–13.29
+## ¶10 · 13.12–13.29
 
 > [p. 13] Secundo dubitatur utrum expedicius foret ecclesie non esse tales privatos ordines; et videtur quod sic, ex dictis evidenciis: cum sapiunt inperfeccionem qua caruit primitiva ecclesia quando crevit. Sed contra istud instatur: primo per hoc, quod nedum sancti fundarunt hos ordines, sed ex illis creverunt multi gloriosi viri ad magnam edificacionem ecclesie. Sed supposita veritate du bii, ad istud dicitur, quod evidencia non procedit; nam multi sancti comiserunt multas blasfemias, ymo sanctissimi citra Christum continue peccaverunt, cum paranymphus dicat (Iᵃ Joh. 1°): “Si dicimus quod peccata non habemus, nos ipsi seducimus et veritas in nobis non est”. Ideo ut docet decretum (8 distinccione, capitulo: Si solus Christus audiendus est), solus Christus capi debet inter homines pro exemplo in vita et opere, secundum hominem quem assumpsit vel secundum membra sua, in quibus ut in sanctis operatus est, et quos ad suam sentenciam inspiravit.
 

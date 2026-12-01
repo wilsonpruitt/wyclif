@@ -35,13 +35,19 @@ status: draft
 
 [ENGLISH]
 
-## ¶4 · 53.4–53.32
+## ¶4 · 53.4–53.23
 
-> [p. 53] Ex istis tribus dictis huius magni philosophi patent tria: primo, quod videtur dicere panem qui est sacramentum non esse pure panem, sed cum hoc corpus Christi, sicut carbo ignitus ignis dicitur; et illud nomen secundum notabilem excellenciam debet post consecracionem, sopito priori nomine, sibi competere, sicut, rege et scurra existentibus in eodem loco et habitu, ministri debent, scurra postposito, ad regem attendere. Secundo patet quod loquitur tropice, quando dicit, quod caro Christi est spiritus, licet substancia carnis vere substernitur. Et tercio patet quod exponit se ipsum de tipo vel antitipo, quod est figura futurorum, non ut sacramentum altaris; quia figure legis veteris non sunt corpus Christi, sicut est panis consecratus, cum Christus nunquam dixit de agno tipico: “Hoc est corpus meum.” Quod si dixisset, fidelis pari auctoritate concederet quod ille agnus est corpus Christi. Unde istum modum quo panis fit corpus Christi, dicit Damascenus esse credibilem, cum veritas illud dicit, sed non ulterius queribilem. Tercium testimonium preter Augustinum et Jeronimum est testimonium magni Ambrosii in libro suo de Sacramentis; et ponitur in canone de consecracione, distinccione 2ᵃ (capitulo, Panis est in altari) ubi probat primo multipliciter, quod panis potest esse corpus Christi per miracula veteris testamenti. Ideo dicit, quod virtute verborum Christi, panis fit corpus Christi. In quo dicto, sicut loquitur indubie de pane materiali, ita loquitur de faccione figurativa vel sacramentali.
+> [p. 53] Ex istis tribus dictis huius magni philosophi patent tria: primo, quod videtur dicere panem qui est sacramentum non esse pure panem, sed cum hoc corpus Christi, sicut carbo ignitus ignis dicitur; et illud nomen secundum notabilem excellenciam debet post consecracionem, sopito priori nomine, sibi competere, sicut, rege et scurra existentibus in eodem loco et habitu, ministri debent, scurra postposito, ad regem attendere. Secundo patet quod loquitur tropice, quando dicit, quod caro Christi est spiritus, licet substancia carnis vere substernitur. Et tercio patet quod exponit se ipsum de tipo vel antitipo, quod est figura futurorum, non ut sacramentum altaris; quia figure legis veteris non sunt corpus Christi, sicut est panis consecratus, cum Christus nunquam dixit de agno tipico: “Hoc est corpus meum.” Quod si dixisset, fidelis pari auctoritate concederet quod ille agnus est corpus Christi. Unde istum modum quo panis fit corpus Christi, dicit Damascenus esse credibilem, cum veritas illud dicit, sed non ulterius queribilem.
 
 [ENGLISH]
 
-## ¶5 · 53.33–54.17
+## ¶5 · 53.24–53.32
+
+> [p. 53] Tercium testimonium preter Augustinum et Jeronimum est testimonium magni Ambrosii in libro suo de Sacramentis; et ponitur in canone de consecracione, distinccione 2ᵃ (capitulo, Panis est in altari) ubi probat primo multipliciter, quod panis potest esse corpus Christi per miracula veteris testamenti. Ideo dicit, quod virtute verborum Christi, panis fit corpus Christi. In quo dicto, sicut loquitur indubie de pane materiali, ita loquitur de faccione figurativa vel sacramentali.
+
+[ENGLISH]
+
+## ¶6 · 53.33–54.17
 
 > [p. 53] In isto autem dicta huius sancti oportet discredere doctoribus nostris et glose ordinarie decretorum, cum ipsi glozant dicto sanctorum per suum oppositum; ut gloza ordinaria dicit super illo verbo Ambrosii: “Panis est in altari”, quod dictum huius sancti est inpossibile; quod si sit verum, cum sit materia fidei, indubie foret hereticum, et sic maior pars fidei scripture. Secundo dicit eadem glossa ordinaria, super capitulo Sacerdotum, [p. 54] quod sacramentum non est ponderosum; et per idem nec quantum nec quale: et cum sit manifeste sensibile, patet quod omnimoda foret quantitas et qualitas in abstracto. Tercio dicit super capitulo Timorem, quod nichil demonstratur pro nomine in verbis sacramentalibus; et tunc indubie sacerdos nichil plus conficit quam pica, quia requiritur ad confeccionem pronominis signacio, et sacerdotis recta intencio. Quarto dicit, super capitulo Non iste panis, quod corpus Christi non transiet gulam suam; et indubie; nisi corpus Christi sit ad omnem partem sui intrinsecam, dampnabitur tamquam obstinatus hereticus. Et sic dubitat, si aranea tangat eukaristiam; utrum remaneat corpus Christi; et sic de multis quorum opposita oportet fidelem credere. Ideo ipso abiecto qui dicit papam posse dispensare contra apostolum, alius magister in materia fidei est querendus.
 

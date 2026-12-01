@@ -28,7 +28,7 @@
 {"t": "falsitatis", "leaf": 238, "row": 4, "ln": 4, "para": false, "head": false, "arg": false, "foot": false, "wi": 27, "pos": 27}
 {"t": "fecibus", "leaf": 238, "row": 4, "ln": 4, "para": false, "head": false, "arg": false, "foot": false, "wi": 27, "pos": 28}
 {"t": "exsugenda.", "leaf": 238, "row": 4, "ln": 4, "para": false, "head": false, "arg": false, "foot": false, "wi": 27, "pos": 29}
-{"t": "12ᵒ", "leaf": 238, "row": 4, "ln": 4, "para": false, "head": false, "arg": false, "foot": false, "wi": 27, "pos": 30}
+{"t": "12ᵒ", "leaf": 238, "row": 4, "ln": 5, "para": true, "head": false, "arg": false, "foot": false, "wi": 27, "pos": 30}
 {"t": "et", "leaf": 238, "row": 4, "ln": 5, "para": false, "head": false, "arg": false, "foot": false, "wi": 31, "pos": 31}
 {"t": "ultimo", "leaf": 238, "row": 4, "ln": 5, "para": false, "head": false, "arg": false, "foot": false, "wi": 32, "pos": 32}
 {"t": "quantum", "leaf": 238, "row": 4, "ln": 5, "para": false, "head": false, "arg": false, "foot": false, "wi": 33, "pos": 33}
@@ -208,7 +208,7 @@
 {"t": "consonancior,", "leaf": 238, "row": 27, "ln": 28, "para": false, "head": false, "arg": false, "foot": false, "wi": 207, "pos": 207}
 {"t": "cum", "leaf": 238, "row": 28, "ln": 28, "para": false, "head": false, "arg": false, "foot": false, "wi": 208, "pos": 208}
 {"t": "adversarii", "leaf": 238, "row": 28, "ln": 28, "para": false, "head": false, "arg": false, "foot": false, "wi": 209, "pos": 209}
-{"t": "glorientur", "leaf": 238, "row": 28, "ln": 28, "para": false, "head": false, "arg": false, "foot": false, "wi": 209, "pos": 210}
+{"t": "glorientur", "leaf": 238, "row": 28, "ln": 29, "para": false, "head": false, "arg": false, "foot": false, "wi": 209, "pos": 210}
 {"t": "in", "leaf": 238, "row": 28, "ln": 29, "para": false, "head": false, "arg": false, "foot": false, "wi": 211, "pos": 211}
 {"t": "fictis", "leaf": 238, "row": 28, "ln": 29, "para": false, "head": false, "arg": false, "foot": false, "wi": 212, "pos": 212}
 {"t": "miraculis", "leaf": 238, "row": 28, "ln": 29, "para": false, "head": false, "arg": false, "foot": false, "wi": 213, "pos": 213}
@@ -238,8 +238,8 @@
 {"t": "eiusdem", "leaf": 238, "row": 32, "ln": 32, "para": false, "head": false, "arg": false, "foot": false, "wi": 237, "pos": 237}
 {"t": "Innocencii", "leaf": 238, "row": 32, "ln": 32, "para": false, "head": false, "arg": false, "foot": false, "wi": 238, "pos": 238}
 {"t": "IIIⁱⁱ", "leaf": 238, "row": 32, "ln": 32, "para": false, "head": false, "arg": false, "foot": false, "wi": 238, "pos": 239}
-{"t": "in", "leaf": 238, "row": 32, "ln": 32, "para": false, "head": false, "arg": false, "foot": false, "wi": 238, "pos": 240}
-{"t": "3ᵒ", "leaf": 238, "row": 32, "ln": 32, "para": false, "head": false, "arg": false, "foot": false, "wi": 238, "pos": 241}
+{"t": "in", "leaf": 238, "row": 32, "ln": 33, "para": false, "head": false, "arg": false, "foot": false, "wi": 238, "pos": 240}
+{"t": "3ᵒ", "leaf": 238, "row": 32, "ln": 33, "para": false, "head": false, "arg": false, "foot": false, "wi": 238, "pos": 241}
 {"t": "Decretalium,", "leaf": 238, "row": 32, "ln": 33, "para": false, "head": false, "arg": false, "foot": false, "wi": 242, "pos": 242}
 {"t": "capitulo", "leaf": 238, "row": 32, "ln": 33, "para": false, "head": false, "arg": false, "foot": false, "wi": 243, "pos": 243}
 {"t": "“Cum", "leaf": 238, "row": 32, "ln": 33, "para": false, "head": false, "arg": false, "foot": false, "wi": 244, "pos": 244}
@@ -286,7 +286,7 @@
 {"t": "sine", "leaf": 238, "row": 38, "ln": 38, "para": false, "head": false, "arg": false, "foot": false, "wi": 285, "pos": 285}
 {"t": "subiecto", "leaf": 238, "row": 38, "ln": 38, "para": false, "head": false, "arg": false, "foot": false, "wi": 286, "pos": 286}
 {"t": "ex", "leaf": 238, "row": 38, "ln": 38, "para": false, "head": false, "arg": false, "foot": false, "wi": 286, "pos": 287}
-{"t": "instinctu", "leaf": 238, "row": 38, "ln": 38, "para": false, "head": false, "arg": false, "foot": false, "wi": 286, "pos": 288}
+{"t": "instinctu", "leaf": 238, "row": 38, "ln": 39, "para": false, "head": false, "arg": false, "foot": false, "wi": 286, "pos": 288}
 {"t": "spiritus", "leaf": 238, "row": 38, "ln": 39, "para": false, "head": false, "arg": false, "foot": false, "wi": 289, "pos": 289}
 {"t": "sancti", "leaf": 238, "row": 38, "ln": 39, "para": false, "head": false, "arg": false, "foot": false, "wi": 290, "pos": 290}
 {"t": "est", "leaf": 238, "row": 38, "ln": 39, "para": false, "head": false, "arg": false, "foot": false, "wi": 291, "pos": 291}

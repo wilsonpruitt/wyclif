@@ -58,3 +58,17 @@
   corrected; A = the best MS (B "serves on many occasions" to correct A; C and D least useful); A is in the same
   collection as the MS of Poole's *De civ. dom.*; Vienna CCXCII ff. 37–124 etc.
 - ⚠ Crop readers shared a scratch file name (`dec.txt`) and one overwrote another (part1 rebuilt sheets 1–4). Next brief: "keep working notes in a file named for your part (`dec.partN.txt`)".
+
+## ✅ Stages 3–6 DONE 2026-12-01 — the Latin is established, 63 scaffolds, CARD written
+- Crop read: 4 Sonnet readers ≈ 0.8M, 887 rows; **15 transcription errors** (habitus, Yehenne, Christi, excideret,
+  secundo, seducti, quocienscunque ×2, benediccionem, salvatoris, fundamento …), the rest print = bt. p. 49 *esssse*
+  and p. 230-ish *sculptite* are the print's misprints (kept). bplus run 3: **queue 0**. Audit of the 999 short ruled
+  runs: OCR noise only.
+- `chapters.py` META entry added: 63 chunks `01-a … 17-e`; 0 boundaries without a stop. `italics.py`: 279 runs (only
+  61 of 306 running heads read: page numbers may drift).
+- Introduction read on the plates (pp. iii–vii): six MSS A–F (A Vienna 1343 = copy-text; B Vienna 3935; C Prague
+  Chapter C 73; D Prague Univ. III F 11; E Prague Univ. III G 11; F TCD C.1.24); **E and F stop after ch. II**;
+  Dziewicki dates the work **1383** (Despenser's crusade, *cruciatum langwidum*); book XI of the *Summa*. All in CARD.
+- LEDGER prefix for this volume: **A** (`A01a-1`).
+- ▶ Stage 6 first chunk: 01-a translating (Opus, brief `_briefs/apostasia-01-a-01-a.md`); then review in session,
+  card fixes, then stage 7 waves (3–5 chunks per brief, one brief at a time).

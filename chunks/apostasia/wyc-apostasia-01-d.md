@@ -6,7 +6,7 @@ volume_slug: apostasia
 editor: Michael Henry Dziewicki
 year: 1889
 pages: "13.30–18.28"
-divisions: "cap. 1 (heading 'CAPITULUM PRIMUM. Restat' at 1.0); part 4 of 4, split at the editor's ¶ (CONVENTIONS §1)"
+divisions: "cap. 1 (heading 'CAPITULUM PRIMUM.' at 1.0); part 4 of 4, split at the editor's ¶ (CONVENTIONS §1)"
 latin_source: B+ (blind transcription, checked against Fordham and the vote)
 witnesses: [iohanniswyclift00wyclgoog, iohanniswycliftr09wycl, latinworks01wycl, tractatusdeapost00wycl]
 check: "1486 words; 1462 confirmed by Fordham or the vote; 11 runs stood by rule (both witnesses garbled); 13 read on the plate (see Transcription notes)"

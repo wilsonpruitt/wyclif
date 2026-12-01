@@ -6,10 +6,10 @@ volume_slug: apostasia
 editor: Michael Henry Dziewicki
 year: 1889
 pages: "193.2–197.33"
-divisions: "cap. 15 (heading 'CAPITULUM QUINDECIMUM. Inter 4ᵒʳ' at 193.0); part 1 of 4, split at the editor's ¶ (CONVENTIONS §1)"
+divisions: "cap. 15 (heading 'CAPITULUM QUINDECIMUM.' at 193.0); part 1 of 4, split at the editor's ¶ (CONVENTIONS §1)"
 latin_source: B+ (blind transcription, checked against Fordham and the vote)
 witnesses: [iohanniswyclift00wyclgoog, iohanniswycliftr09wycl, latinworks01wycl, tractatusdeapost00wycl]
-check: "1385 words; 1337 confirmed by Fordham or the vote; 20 runs stood by rule (both witnesses garbled); 28 read on the plate (see Transcription notes)"
+check: "1387 words; 1338 confirmed by Fordham or the vote; 20 runs stood by rule (both witnesses garbled); 29 read on the plate (see Transcription notes)"
 italics: none
 plates: "archive.org latinworks01wycl, leaves n232–n236 (printed p. = leaf − 39)"
 status: draft
@@ -19,7 +19,7 @@ status: draft
 
 ## ¶1 · 193.2–193.25
 
-> [p. 193] ewangelistas qui ingeminant contra me in materia de eukaristia, unus laboriose nititur deducere sentenciam suam ascendendo a tempore instanti usque ad Christum, quod mansit continue fides ecclesie, sacramentum altaris esse accidens vel agregacionem accidencium sine subiecto. Sed in tribus deficit. Primo, in hoc quod extraneat in genologia. Non enim capit omnes testes suos pro conclusione illa, sed nunc pro una sentencia et nunc pro alia. In cuius signum ipsemet fluctuat in sentencia quam probaret. Secundo capit in duodena sua testes valde suspectos fidelibus: ut patet inferius, et oportet ipsemet negare illos in materia ista; et dicere quod tantum acceptat eos quantum concordant cum sua sentencia et in alio negare eos, foret nimis suspecta ficticia. Et tercio, deficit in hoc quod non deducit genologiam suam ad deum inclusive, sed sicut deficit in generacione “qui fuit”, sic deficit in ultimo verbo “qui fuit dei”. Sicut enim Christus deus noster fuit yerarch tocius ecclesie, in cuius virtute dependent omnia testimonia in ista materia vel alia adducendum, sic virtute istorum verborum, “Hoc est corpus meum”, dependet tota fides que de eukaristia catholice est credenda. Ad discuciendum igitur istud verbum “qui fuit dei”, primo intenderet.
+> [p. 193] Inter 4ᵒʳ ewangelistas qui ingeminant contra me in materia de eukaristia, unus laboriose nititur deducere sentenciam suam ascendendo a tempore instanti usque ad Christum, quod mansit continue fides ecclesie, sacramentum altaris esse accidens vel agregacionem accidencium sine subiecto. Sed in tribus deficit. Primo, in hoc quod extraneat in genologia. Non enim capit omnes testes suos pro conclusione illa, sed nunc pro una sentencia et nunc pro alia. In cuius signum ipsemet fluctuat in sentencia quam probaret. Secundo capit in duodena sua testes valde suspectos fidelibus: ut patet inferius, et oportet ipsemet negare illos in materia ista; et dicere quod tantum acceptat eos quantum concordant cum sua sentencia et in alio negare eos, foret nimis suspecta ficticia. Et tercio, deficit in hoc quod non deducit genologiam suam ad deum inclusive, sed sicut deficit in generacione “qui fuit”, sic deficit in ultimo verbo “qui fuit dei”. Sicut enim Christus deus noster fuit yerarch tocius ecclesie, in cuius virtute dependent omnia testimonia in ista materia vel alia adducendum, sic virtute istorum verborum, “Hoc est corpus meum”, dependet tota fides que de eukaristia catholice est credenda. Ad discuciendum igitur istud verbum “qui fuit dei”, primo intenderet.
 
 [ENGLISH]
 
@@ -70,6 +70,7 @@ status: draft
 ## Transcription notes
 
 - **Plate readings** (CONVENTIONS §3.4; page · reading · note):
+  - 193: *CAPITULUM QUINDECIMUM. Inter 4ᵒʳ* (print = bt (heading with final period; checked full leaf)) [BT-ONLY]
   - 193: *materia de* (print = bt) [SUB]
   - 193: *sentenciam* (print = bt) [SUB]
   - 193: *ad* (print = bt; on line below box) [SUB]

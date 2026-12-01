@@ -107,8 +107,8 @@
 {"t": "futurorum,", "leaf": 92, "row": 14, "ln": 15, "para": false, "head": false, "arg": false, "foot": false, "wi": 106, "pos": 106}
 {"t": "non", "leaf": 92, "row": 14, "ln": 15, "para": false, "head": false, "arg": false, "foot": false, "wi": 107, "pos": 107}
 {"t": "ut", "leaf": 92, "row": 14, "ln": 15, "para": false, "head": false, "arg": false, "foot": false, "wi": 108, "pos": 108}
-{"t": "sacramentum", "leaf": 92, "row": 14, "ln": 15, "para": false, "head": false, "arg": false, "foot": false, "wi": 108, "pos": 109}
-{"t": "altaris;", "leaf": 92, "row": 14, "ln": 15, "para": false, "head": false, "arg": false, "foot": false, "wi": 108, "pos": 110}
+{"t": "sacramentum", "leaf": 92, "row": 14, "ln": 16, "para": false, "head": false, "arg": false, "foot": false, "wi": 108, "pos": 109}
+{"t": "altaris;", "leaf": 92, "row": 14, "ln": 16, "para": false, "head": false, "arg": false, "foot": false, "wi": 108, "pos": 110}
 {"t": "quia", "leaf": 92, "row": 15, "ln": 16, "para": false, "head": false, "arg": false, "foot": false, "wi": 111, "pos": 111}
 {"t": "figure", "leaf": 92, "row": 15, "ln": 16, "para": false, "head": false, "arg": false, "foot": false, "wi": 112, "pos": 112}
 {"t": "legis", "leaf": 92, "row": 15, "ln": 16, "para": false, "head": false, "arg": false, "foot": false, "wi": 113, "pos": 113}
@@ -165,7 +165,7 @@
 {"t": "non", "leaf": 92, "row": 21, "ln": 22, "para": false, "head": false, "arg": false, "foot": false, "wi": 164, "pos": 164}
 {"t": "ulterius", "leaf": 92, "row": 21, "ln": 22, "para": false, "head": false, "arg": false, "foot": false, "wi": 165, "pos": 165}
 {"t": "queribilem.", "leaf": 92, "row": 21, "ln": 23, "para": false, "head": false, "arg": false, "foot": false, "wi": 166, "pos": 166}
-{"t": "Tercium", "leaf": 92, "row": 21, "ln": 23, "para": false, "head": false, "arg": false, "foot": false, "wi": 166, "pos": 167}
+{"t": "Tercium", "leaf": 92, "row": 21, "ln": 24, "para": true, "head": false, "arg": false, "foot": false, "wi": 166, "pos": 167}
 {"t": "testimonium", "leaf": 92, "row": 22, "ln": 24, "para": false, "head": false, "arg": false, "foot": false, "wi": 168, "pos": 168}
 {"t": "preter", "leaf": 92, "row": 22, "ln": 24, "para": false, "head": false, "arg": false, "foot": false, "wi": 169, "pos": 169}
 {"t": "Augustinum", "leaf": 92, "row": 22, "ln": 24, "para": false, "head": false, "arg": false, "foot": false, "wi": 170, "pos": 170}
@@ -226,8 +226,8 @@
 {"t": "de", "leaf": 92, "row": 29, "ln": 31, "para": false, "head": false, "arg": false, "foot": false, "wi": 225, "pos": 225}
 {"t": "pane", "leaf": 92, "row": 29, "ln": 31, "para": false, "head": false, "arg": false, "foot": false, "wi": 226, "pos": 226}
 {"t": "materiali,", "leaf": 92, "row": 29, "ln": 31, "para": false, "head": false, "arg": false, "foot": false, "wi": 227, "pos": 227}
-{"t": "ita", "leaf": 92, "row": 29, "ln": 31, "para": false, "head": false, "arg": false, "foot": false, "wi": 227, "pos": 228}
-{"t": "loquitur", "leaf": 92, "row": 29, "ln": 31, "para": false, "head": false, "arg": false, "foot": false, "wi": 227, "pos": 229}
+{"t": "ita", "leaf": 92, "row": 29, "ln": 32, "para": false, "head": false, "arg": false, "foot": false, "wi": 227, "pos": 228}
+{"t": "loquitur", "leaf": 92, "row": 29, "ln": 32, "para": false, "head": false, "arg": false, "foot": false, "wi": 227, "pos": 229}
 {"t": "de", "leaf": 92, "row": 30, "ln": 32, "para": false, "head": false, "arg": false, "foot": false, "wi": 230, "pos": 230}
 {"t": "faccione", "leaf": 92, "row": 30, "ln": 32, "para": false, "head": false, "arg": false, "foot": false, "wi": 231, "pos": 231}
 {"t": "figurativa", "leaf": 92, "row": 30, "ln": 32, "para": false, "head": false, "arg": false, "foot": false, "wi": 232, "pos": 232}

@@ -323,8 +323,14 @@ def main(slug, first=None, last=None):
                 continue
             if wi in replace:
                 end, reading = replace[wi]
-                for k2, w in enumerate([] if reading == '∅' else reading.split()):
-                    out.append(dict(t, t=w, para=t['para'] and k2 == 0, wi=wi))
+                rwords = [] if reading == '∅' else reading.split()
+                # the run's own tokens (heading / body, ¶, printed line): a reading of the same length keeps each
+                # word's own (a run spanning 'CAPITULUM PRIMUM. Restat' must not turn 'Restat' into heading,
+                # De apost. pp. 1, 71, 151, 193, 2026-12-01); otherwise every word takes the first token's
+                run_toks = [x for x in toks[ti:] if not x['foot']][:end - wi]
+                for k2, w in enumerate(rwords):
+                    src = run_toks[k2] if len(rwords) == len(run_toks) else t
+                    out.append(dict(src, t=w, para=src['para'] if src is not t else (t['para'] and k2 == 0), wi=wi))
                 skip_to = end
             else:
                 out.append(dict(t, wi=wi))

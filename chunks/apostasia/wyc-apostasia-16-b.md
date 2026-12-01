@@ -5,13 +5,13 @@ work_en: On Apostasy
 volume_slug: apostasia
 editor: Michael Henry Dziewicki
 year: 1889
-pages: "211.7–214.35"
+pages: "211.7–215.21"
 divisions: "cap. 16 (heading 'CAPITULUM SEDECIMUM.' at 207.0); part 2 of 7, split at the editor's ¶ (CONVENTIONS §1)"
 latin_source: B+ (blind transcription, checked against Fordham and the vote)
 witnesses: [iohanniswyclift00wyclgoog, iohanniswycliftr09wycl, latinworks01wycl, tractatusdeapost00wycl]
-check: "1090 words; 1080 confirmed by Fordham or the vote; 9 runs stood by rule (both witnesses garbled); 1 read on the plate (see Transcription notes)"
+check: "1276 words; 1258 confirmed by Fordham or the vote; 12 runs stood by rule (both witnesses garbled); 6 read on the plate (see Transcription notes)"
 italics: none
-plates: "archive.org latinworks01wycl, leaves n250–n253 (printed p. = leaf − 39)"
+plates: "archive.org latinworks01wycl, leaves n250–n254 (printed p. = leaf − 39)"
 status: draft
 ---
 
@@ -53,10 +53,21 @@ status: draft
 
 [ENGLISH]
 
+## ¶7 · 214.36–215.21
+
+> [p. 214] Quantum ad beatum Augustinum, ubi dicitur in quodam loco intitulato heretice; “noli timere asserere quod panis transit et non remanet post consecracionem”; [p. 215] possunt credere qui voluerint, illa fuisse verba Augustini, quia possibile est quod errasset. quod opinative locutus fuisset; vel quod nobis ignorantibus equivocasset. Non est autem bonum mentiri super sanctos ad eorum scandalum. Ideo cum beatus Augustinus dicit expresse quod accidens non potest esse sine subiecto, sicut exemplificat de quantitate; ut patet De quantitate anime capitulo 4°; ille autem liber est notorie Augustini, ut patet in libro Retraccionum; illi libro et verbis suis in illo debemus credere specialiter, cum librum illum diligenter retractat, nec errorem illum de impossibilitate accidencium sine subiecto revocat; que negligencia in tanto philosopho tantum cavente periculum in fide non est faciliter supponenda. Supposito igitur de possibili quod ista erant verba Augustini tunc pium videtur ipsum sane intelligere isto modo quod panis vel substancia panis transit in consecracione non ad forum sed in corpus Christi, hoc est, fit et est corpus Christi per consecracionem; et sic non remanet pure panis cum sit per consecracionem corpus Christi. Sic enim loquitur magister Augustini Ambrosius.
+
+[ENGLISH]
+
 ## Notes
 
 ## Transcription notes
 
 - **Plate readings** (CONVENTIONS §3.4; page · reading · note):
   - 211: *infecta* (in-/fecta) [SUB]
-- **Omitted per §3.5 / kept in the English** (margin matter): reference Augustine*s eac ing' (213.19).
+  - 215: *possunt* (print = bt) [BT-ONLY]
+  - 215: *locutus* (print = bt; on line below box) [BT-ONLY]
+  - 215: *Non est* (print = bt; on line below box) [BT-ONLY]
+  - 215: *scandalum.* (print = bt; on line below box) [BT-ONLY]
+  - 215: *expresse quod accidens non potest esse sine subiecto, sicut exemplificat de quantitate; ut patet De quantitate anime capitulo 4°; ille autem liber est notorie Augustini, ut patet in libro Retraccionum; illi libro et verbis suis in illo debemus credere specialiter, cum librum illum diligenter retractat, nec errorem illum de impossibilitate accidencium sine subiecto revocat; que negligencia in tanto philosopho tantum cavente periculum in fide non est faciliter supponenda. Supposito igitur de possibili quod ista erant verba Augustini tunc pium videtur ipsum sane intelligere isto modo quod panis vel substancia panis transit in consecracione non ad forum sed in corpus Christi, hoc est, fit et est corpus Christi per consecracionem; et sic non remanet pure panis cum sit per consecracionem corpus Christi. Sic enim loquitur magister Augustini Ambrosius. Et quantum ad beatum Gregorium in sermone de solemnitate paschali ut recitatur de consecracione distinccione 2ᵃ, capitulo “Species et similitudo”, ubi videtur dicere quod sacramentum altaris sit species panis aut vini, conceditur quod in predicacione secundum subiectum, substancia panis et vini vere est species panis et vini; sicut sacerdos magnus “in tempore iracundie factus est reconciliacio.” Et signanter substancia panis vocatur illo nomine quod oportet esse in memoria quo ad sensum. Responsio autem illorum qui in isto coniciunt quod species panis sit accidens sine subiecto, est responsio ignari sophiste et heretici ydyote. Et patet, quomodo isti quatuor doctores intellecti catholice. sicut debent, non faciunt pro magnificacione accidencium sine subiecto, nec quod panis non remanet corpus Christi, sed docent directe contrarium. Quo ad Eusebium et Isidorum patet ex dictis, quomodo ipsi militant pro nostra parte contrarii parti* (print = bt; whole paragraph (p.215 l.5-p.216) checked against full leaf n0254, matches word for word) [SUB]
+- **Omitted per §3.5 / kept in the English** (margin matter): reference Augustine*s eac ing' (213.19); reference Augustini, locutus (215.2); reference Ecclus .... . may mean lts (215.5); reference 8. Aug. (215.5); reference Grat. 3* Pars, (215.5).

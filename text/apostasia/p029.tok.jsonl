@@ -209,7 +209,7 @@
 {"t": "vel", "leaf": 68, "row": 29, "ln": 27, "para": false, "head": false, "arg": false, "foot": false, "wi": 208, "pos": 208}
 {"t": "religiosus", "leaf": 68, "row": 29, "ln": 27, "para": false, "head": false, "arg": false, "foot": false, "wi": 209, "pos": 209}
 {"t": "alterius", "leaf": 68, "row": 29, "ln": 27, "para": false, "head": false, "arg": false, "foot": false, "wi": 210, "pos": 210}
-{"t": "ordinis", "leaf": 68, "row": 29, "ln": 27, "para": false, "head": false, "arg": false, "foot": false, "wi": 210, "pos": 211}
+{"t": "ordinis", "leaf": 68, "row": 29, "ln": 28, "para": false, "head": false, "arg": false, "foot": false, "wi": 210, "pos": 211}
 {"t": "exproprietarii", "leaf": 68, "row": 30, "ln": 28, "para": false, "head": false, "arg": false, "foot": false, "wi": 212, "pos": 212}
 {"t": "vel", "leaf": 68, "row": 30, "ln": 28, "para": false, "head": false, "arg": false, "foot": false, "wi": 213, "pos": 213}
 {"t": "possessionati?", "leaf": 68, "row": 30, "ln": 28, "para": false, "head": false, "arg": false, "foot": false, "wi": 214, "pos": 214}
@@ -255,7 +255,7 @@
 {"t": "facere", "leaf": 68, "row": 36, "ln": 33, "para": false, "head": false, "arg": false, "foot": false, "wi": 254, "pos": 254}
 {"t": "talem", "leaf": 68, "row": 36, "ln": 33, "para": false, "head": false, "arg": false, "foot": false, "wi": 255, "pos": 255}
 {"t": "fratrem.", "leaf": 68, "row": 36, "ln": 34, "para": false, "head": false, "arg": false, "foot": false, "wi": 256, "pos": 256}
-{"t": "Unde", "leaf": 68, "row": 36, "ln": 34, "para": false, "head": false, "arg": false, "foot": false, "wi": 256, "pos": 257}
+{"t": "Unde", "leaf": 68, "row": 36, "ln": 35, "para": true, "head": false, "arg": false, "foot": false, "wi": 256, "pos": 257}
 {"t": "quidam", "leaf": 68, "row": 39, "ln": 35, "para": false, "head": false, "arg": false, "foot": false, "wi": 258, "pos": 258}
 {"t": "pueri", "leaf": 68, "row": 39, "ln": 35, "para": false, "head": false, "arg": false, "foot": false, "wi": 259, "pos": 259}
 {"t": "dicuntur", "leaf": 68, "row": 39, "ln": 35, "para": false, "head": false, "arg": false, "foot": false, "wi": 260, "pos": 260}

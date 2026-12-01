@@ -35,7 +35,7 @@ status: draft
 
 [ENGLISH]
 
-## ¶4 · 109.29–109.32
+## ¶4 · 109.29–109.38
 
 > [p. 109] In talibus autem devotis exemplis oportet cavere de heresi, ne ex totali similitudine concludatur quod corpus Christi sit dimensionaliter in hostia secundum naturam corporis glorificati, vel quod ipsum fit ex pane vel atteritur in natura sua, sed in signo solummodo; ut dicit decretum Nicolai 2°. Per ista patet de multiplicacione, quomodo corpus Christi nedum est virtualiter ad omnem punctum hostie consecrate, sed est significative quelibet particula illius hostie; et sic vere multiplicatur per totam hostiam modo suo.
 
@@ -53,9 +53,15 @@ status: draft
 
 [ENGLISH]
 
-## ¶7 · 111.7–111.39
+## ¶7 · 111.7–111.25
 
-> [p. 111] Alia enim ponitur racio philosophorum univoca licet analoga cuiuslibet essencie create, et multo magis alia est racio accidentis: que non est fingenda, ut patet in respectibus, nisi formaliter inherere. Et patet quante difficultatur ecclesia secundum scolam dyaboli de multiplicacione corporis Christi, cum fundamentum illius scole sit fictum mendacium ab utilibus occupacionibus retractum. Nec valent evidencie quibus arguitur hoc subiacere potestati divine. Sicut enim deus non potest facere eandem rem in numero esse simul per diversa instancia, sic non potest facere eandem essenciam materialem esse simul per diversa loca, nec diversas substancias materiales esse simul tempore per eundem locum adequatum; cum corpora secundum dotem subtilitatis se ipsa penetrant, et non sunt proprie coextensa; deus enim non potest in contradiccionem. Et quante distinccio instancium individuatur a distinccione motuum, tante individuatur distinccio situum a distensione essenciarum materialium. Et patet solucio ad primum argumentum factum in fine proximi contra opinionem secundam, pro prima ficticia. Et per hec patet responsio ad secundum argumentum. Non enim admittitur, quod eadem materialis essencia sit simul secundum naturam suam per diversa loca; et sic Petrus non posset mori vel mutari in Anglia, cum hoc quod simul mutetur contrariis vel quomodocunque in Yndia. Nec oportet subtiliare, quas denominaciones esset possibile eandem materialem essenciam habere simul per diversa loca, quia deficit possibilitas fundamenti. Et per hec patet responsio ad tercium, negando possibilitatem diversarum materiarum simul per eadem loca, quia tunc variaretur situs ad variacionem materie; et forent multi situs coextensi.
+> [p. 111] Alia enim ponitur racio philosophorum univoca licet analoga cuiuslibet essencie create, et multo magis alia est racio accidentis: que non est fingenda, ut patet in respectibus, nisi formaliter inherere. Et patet quante difficultatur ecclesia secundum scolam dyaboli de multiplicacione corporis Christi, cum fundamentum illius scole sit fictum mendacium ab utilibus occupacionibus retractum. Nec valent evidencie quibus arguitur hoc subiacere potestati divine. Sicut enim deus non potest facere eandem rem in numero esse simul per diversa instancia, sic non potest facere eandem essenciam materialem esse simul per diversa loca, nec diversas substancias materiales esse simul tempore per eundem locum adequatum; cum corpora secundum dotem subtilitatis se ipsa penetrant, et non sunt proprie coextensa; deus enim non potest in contradiccionem. Et quante distinccio instancium individuatur a distinccione motuum, tante individuatur distinccio situum a distensione essenciarum materialium.
+
+[ENGLISH]
+
+## ¶8 · 111.26–111.39
+
+> [p. 111] Et patet solucio ad primum argumentum factum in fine proximi contra opinionem secundam, pro prima ficticia. Et per hec patet responsio ad secundum argumentum. Non enim admittitur, quod eadem materialis essencia sit simul secundum naturam suam per diversa loca; et sic Petrus non posset mori vel mutari in Anglia, cum hoc quod simul mutetur contrariis vel quomodocunque in Yndia. Nec oportet subtiliare, quas denominaciones esset possibile eandem materialem essenciam habere simul per diversa loca, quia deficit possibilitas fundamenti. Et per hec patet responsio ad tercium, negando possibilitatem diversarum materiarum simul per eadem loca, quia tunc variaretur situs ad variacionem materie; et forent multi situs coextensi.
 
 [ENGLISH]
 

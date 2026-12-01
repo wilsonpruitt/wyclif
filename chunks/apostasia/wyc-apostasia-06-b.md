@@ -6,7 +6,7 @@ volume_slug: apostasia
 editor: Michael Henry Dziewicki
 year: 1889
 pages: "76.1–81.12"
-divisions: "cap. 6 (heading 'CAPITULUM SEXTUM. Sed obicitur' at 71.0); part 2 of 2, split at the editor's ¶ (CONVENTIONS §1)"
+divisions: "cap. 6 (heading 'CAPITULUM SEXTUM.' at 71.0); part 2 of 2, split at the editor's ¶ (CONVENTIONS §1)"
 latin_source: B+ (blind transcription, checked against Fordham and the vote)
 witnesses: [iohanniswyclift00wyclgoog, iohanniswycliftr09wycl, latinworks01wycl, tractatusdeapost00wycl]
 check: "1613 words; 1581 confirmed by Fordham or the vote; 19 runs stood by rule (both witnesses garbled); 13 read on the plate (see Transcription notes)"

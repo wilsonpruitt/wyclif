@@ -29,7 +29,7 @@ status: draft
 
 [ENGLISH]
 
-## ¶3 · 28.19–28.37
+## ¶3 · 28.19–28.38
 
 > [p. 28] Ille igitur apostata facit nutum oculis, qui dimissa intencione boni communis annuit vel assentit privato comodo, quod est maxime Christiane religionis destruccio. Ideo apostolus vocat tales apostatas homines se ipsos amantes, ut patet IIᵃ Thim. III, IIᵃ Cor. XIII et ad Philippens. II. Et ab isto peccato impossibile vel difficile est, quod privetur privata religio. Primus igitur error in intencione privata videtur, quod ad magnificandum privatum ordinem homines seducti in quacunque etate fallaciter inducuntur. Videtur igitur esse stulticia sic obligare pueros vel quoscumque; primo, quia status religionis Christiane simplicis est undequaque perfeccior, cum tradiciones sibi adiecte sint difficiles, periculose, et ex debilitate egentes confirmacione humana. Cum igitur quodcunque opus meritorium potest homo facere liberius extra talem ordinem privatum, quomodo non est stulcius ipsum ingredi ad merendum? Frater igitur, qui ipsum ingressum annuit dum statum perfecciorem tollit, peccat non mediocriter contra regulam caritatis.
 
@@ -41,25 +41,31 @@ status: draft
 
 [ENGLISH]
 
-## ¶5 · 29.15–30.14
+## ¶5 · 29.15–29.34
 
-> [p. 29] Quantum ad dissolucionem ordinis Christi patet ex fide, quod deus wult non omnes esse ewangelistas vel fratres; sed quosdam laycos, quosdam unius secte, quosdam alterius, ad edificacionem ecclesie. Ideo dicit apostolus 1ᵃ Cor XIIᵒ, “quod non expedit, sed officit ut omne membrum corporis humani sit oculus”. Quid igitur scit talis fratrifactor si dissolvit hunc ordinem, et perturbat rem publicam? Item cum ex principio religionis quilibet debet privatum bonum contempnere et bonum commune attendere, patet quod quilibet fratrifactor debet mensurari hac regula; sed quis scit, si naturalis complexio vel inpulsus spiritus in illo quem obligat plus sit, ut sit frater vel religiosus alterius ordinis exproprietarii vel possessionati? Ymo si vivat apostolicam vitam in seculo, cum notum sit, quod tales seculares sunt multis claustralibus meliores? Cum igitur talis fratrifactor nescit quod bonum est deo plus complacens vel utilius sancte ecclesie, videtur quod presumptiva dei temptacio foret sic facere talem fratrem. Unde quidam pueri dicuntur sagaciter respondere temptantibus, quod vellent libenter esse religiosi illius ordinis, quem deus plus approbat et qui foret eis plus competens; cum ignorando veritatem in isto, peccarent graviter utrimque. Si enim hoc movet, “id foret [p. 30] michi et ordini meo utilius, ideo est michi optacius”, statim sic motus dicitur esse in capitulo illorum omnium, qui querunt que sua sunt et non domini Jesu Christi. Quod dampnat apostolus, Ad Philipp. IIᵒ, et per consequens talis non ex caritate sed invidia faceret talem fratrem; cum 1ᵃ Cor. XIII dicit apostolus, quod “caritas non querit que sua sunt.” Et servata ista caritatis regula, videtur quod nullus unius ordinis procuraret personam, vel lucrum suo ordini, antequam nosceret hoc prodesse et non esse ad deterioracionem cuiuscunque ecclesie. Et hec est racio quare Christus et apostoli contentati sunt de religione communi nulli contraria. Et apostolus propter securitatem religionis cupit omnes alios vivere ut se ipsum, ut dicitur 1ᵃ Cor. VII.
+> [p. 29] Quantum ad dissolucionem ordinis Christi patet ex fide, quod deus wult non omnes esse ewangelistas vel fratres; sed quosdam laycos, quosdam unius secte, quosdam alterius, ad edificacionem ecclesie. Ideo dicit apostolus 1ᵃ Cor XIIᵒ, “quod non expedit, sed officit ut omne membrum corporis humani sit oculus”. Quid igitur scit talis fratrifactor si dissolvit hunc ordinem, et perturbat rem publicam? Item cum ex principio religionis quilibet debet privatum bonum contempnere et bonum commune attendere, patet quod quilibet fratrifactor debet mensurari hac regula; sed quis scit, si naturalis complexio vel inpulsus spiritus in illo quem obligat plus sit, ut sit frater vel religiosus alterius ordinis exproprietarii vel possessionati? Ymo si vivat apostolicam vitam in seculo, cum notum sit, quod tales seculares sunt multis claustralibus meliores? Cum igitur talis fratrifactor nescit quod bonum est deo plus complacens vel utilius sancte ecclesie, videtur quod presumptiva dei temptacio foret sic facere talem fratrem.
 
 [ENGLISH]
 
-## ¶6 · 30.15–30.32
+## ¶6 · 29.35–30.14
+
+> [p. 29] Unde quidam pueri dicuntur sagaciter respondere temptantibus, quod vellent libenter esse religiosi illius ordinis, quem deus plus approbat et qui foret eis plus competens; cum ignorando veritatem in isto, peccarent graviter utrimque. Si enim hoc movet, “id foret [p. 30] michi et ordini meo utilius, ideo est michi optacius”, statim sic motus dicitur esse in capitulo illorum omnium, qui querunt que sua sunt et non domini Jesu Christi. Quod dampnat apostolus, Ad Philipp. IIᵒ, et per consequens talis non ex caritate sed invidia faceret talem fratrem; cum 1ᵃ Cor. XIII dicit apostolus, quod “caritas non querit que sua sunt.” Et servata ista caritatis regula, videtur quod nullus unius ordinis procuraret personam, vel lucrum suo ordini, antequam nosceret hoc prodesse et non esse ad deterioracionem cuiuscunque ecclesie. Et hec est racio quare Christus et apostoli contentati sunt de religione communi nulli contraria. Et apostolus propter securitatem religionis cupit omnes alios vivere ut se ipsum, ut dicitur 1ᵃ Cor. VII.
+
+[ENGLISH]
+
+## ¶7 · 30.15–30.32
 
 > [p. 30] Secte igitur faciunt illud bonum Christi commune dimitti, cum unum utile uni privato ordini sit alteri displicens et repugnans. Abiciamus igitur religiones et utilitates privatas, quia IIᵃ Petr. IIᵒ “fuerunt vero et pseudo prophete in populo, sicut et in nobis erunt magistri mendaces, qui introducent sectas perdicionis, et eum qui emit eos Dominum negant, superducentes sibi celerem perdicionem.” Regula, inquam, Augustini non fuit clerico vel layco alicui contraria, sed prodessens; ymo sicut substancie nichil est contrarium secundum logicos, sed qualitati, ita videtur generalem ordinem nulli esse contrarium, sed privatum; qui signa et speciem inutiliter substituit tanquam ordini Christiano necessaria. Et hec racio quare civilis proprietas inseparabiliter sapit peccatum; nec homo debet sine peccato quicquam facere, nisi de quanto est certus ipsum prodesse toti ecclesie: ut sunt opera virtutum et alia privata, ad que est instinctus spiritus consulentis.
 
 [ENGLISH]
 
-## ¶7 · 30.33–31.11
+## ¶8 · 30.33–31.11
 
 > [p. 30] Unde solebam ponere quod 4ᵒʳ fratres 4ᵒʳ ordinum pro simul intendant facere quemquam fratrem sui ordinis; et signatis illis 4ᵒʳ intencionibus, non eis est fingendum, quare una earum foret licita quin per idem et quelibet; et per consequens finis proximus ab eis intentus foret utilis ecclesie; et sic, quod eadem simplex persona sit simul frater istorum ordinum: quod constat esse inpossibile, nisi inter istos ordines non [p. 31] foret talis distinccio. Nec secundum condicionatam volicionem, subintelligendo, ut dicit beatus Jacobus, “si deus voluerit,” procederent licite sic ad opus, quia sic possent licite quodcunque opus nephandum committere. Ideo videtur temerarium cuiquam non inspirato consulere ad statum privatum vel talem accipere; sed in religione communi et per se operum, virtutum, quiescere. Et patet quam temera est apostasia in faciendo fratres, non assistente spiritu consulente. Et tantum dictum sit de apostasia ex nutu oculi obliquantis a regula caritatis.
 
 [ENGLISH]
 
-## ¶8 · 31.12–31.40
+## ¶9 · 31.12–31.40
 
 > [p. 31] Quantum ad quartam apostasiam fratrum que potest in isto verbo intelligi, “terit pede,” patet quod per pedem intelligitur affeccio in scriptura ut Joh. XIII. “Qui lotus est non indiget nisi ut pedes lavet.” Sic igitur affeccio inordinata quam fratres habent ad temporalia causat in eis apostasiam multiplicem, et ydolatriam. Ideo dicit apostolus, 1ᵃ Thim. VI°, quod “radix omnium malorum est cupiditas”; potest eciam in fratribus esse hec ydolatria ex defectu mendicandi, ex defectu utendi, et ex defectu retinendi; licet autem mendicare sit licitum, tamen mendicare inordinate facit apostatas. Potest enim mendicacio esse tam clamorose et inportune continuata quod eius superfluitas sit detestabilis et inverecunda. Apostoli autem innuitive ad magnam indigenciam mendicarunt; sed necesse est fratres, propter irreligiosum globum eorum atque superfluum, indebite mendicare. Ideo causa huius peccati debet primo precidi; quod perfecte fiet, si pure viverent apostolice seiunctis suis tradicionibus adinventis. Tunc enim foret comunitas eorum perfeccior quam est modo. Ideo non mirum, si discrasia in morum principio, causat peccatum patencius consequenter. Mendicant autem fratres pro communitate cuius unum membrum habet naves in mari, thesaurum iocalium atque pecuniam, que foret communitati diu sufficiens. Quomodo igitur non debet subtrahi a tali communitate elemosina pro consensu nefando? Et eadem est consideracio de fratribus, qui episcopantur et fiunt mundo divites, dum debent habere omnia in communi.
 
