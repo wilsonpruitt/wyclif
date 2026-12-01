@@ -804,7 +804,7 @@ page	pos	rule	forms	reading	note
 208	47	SUB	bt=utitur | fordham= | vote=utituraio7b	utitur	print = bt
 209	163	SUB	bt=quod | fordham= | vote=bii4bquod	quod	print = bt
 210	154	SUB	bt=quo sit | fordham= | vote=au slt	quo sit	print = bt
-211	207	SUB	bt=infecta | fordham= | vote=inaio8cfecta	infecta	in-/fecta
+211	206	SUB	bt=infecta | fordham= | vote=inaio8cfecta	infecta	in-/fecta
 215	0	BT-ONLY	bt=possunt | fordham= | vote=	possunt	print = bt
 215	15	BT-ONLY	bt=locutus | fordham= | vote=	locutus	print = bt; on line below box
 215	22	BT-ONLY	bt=Non est | fordham= | vote=	Non est	print = bt; on line below box
@@ -813,10 +813,10 @@ page	pos	rule	forms	reading	note
 216	109	SUB	bt=Christo 13ᵐᵒ “in | fordham= | vote=ghristo i3mo uin	Christo 13ᵐᵒ “in	print = bt
 216	189	SUB	bt=precepit | fordham= | vote=prebn cepit	precepit	pre-/cepit
 216	266	SUB	bt=quod | fordham= | vote=of quoi	quod	print = bt
-218	33	SUB	bt=Secunda | fordham= | vote=seuii cunda	Secunda	Se-/cunda
-218	66	BT-ONLY	bt=4º | fordham= | vote=	4º	print = bt
-218	186	SUB	bt=1ᵃ | fordham= | vote=ia	1ᵃ	print = bt
-218	209	SUB	bt=alii | fordham= | vote=a	alii	print = bt
+218	32	SUB	bt=Secunda | fordham= | vote=seuii cunda	Secunda	Se-/cunda
+218	65	BT-ONLY	bt=4º | fordham= | vote=	4º	print = bt
+218	185	SUB	bt=1ᵃ | fordham= | vote=ia	1ᵃ	print = bt
+218	208	SUB	bt=alii | fordham= | vote=a	alii	print = bt
 219	159	SUB	bt=omnes | fordham= | vote=ii7comnes	omnes	print = bt
 220	137	SUB	bt=simul | fordham= | vote=simulamd	simul	print = bt
 221	55	SUB	bt=ita conceditur | fordham= | vote=lta conced itur	ita conceditur	print = bt (con-/ceditur)
