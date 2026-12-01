@@ -27,8 +27,8 @@ the bread *substancia* or *materialis*, words Wyclif says in *Sermo* III.54 he h
 does not hold for the printed text: Wyclif writes *substancia panis* in his own voice (34.19,
 131.19). For the controversy itself Loserth follows F. D. Matthew (Introd. §1, from *EHR* 1890),
 who puts the Oxford condemnation before Chancellor Berton left office on 30 May 1381 and its
-beginning perhaps in 1380. Modern accounts place the treatise c. 1379–80, when his denial of
-transubstantiation first became public at Oxford `[verify]`.
+beginning perhaps in 1380. Modern accounts place the treatise c. 1380, the years in which his denial of
+transubstantiation became public at Oxford.
 
 **The text.** Loserth's edition (Wyclif Society, 1892) prints the treatise from five
 manuscripts (Introd. §5): **A** Vienna 3927; **B** Vienna 3932; **C** Vienna 1387, "the best of
@@ -58,13 +58,15 @@ quantity really distinct from it, and answers it with Ockham's own rule from the
 sacramento altaris* (c. 28), that it is vain to do by more what can be done by fewer, and that no
 plurality is to be posited without reason or experience (67.1, 69.10–18).
 The fourth turns to the words of consecration, how they are true, who can consecrate, and the order
-in which the questions must be asked. Its adversary throughout is the "modern" doctrine of
-transubstantiation and the friars who teach it `[verify]`.
+in which the questions must be asked. Its adversary throughout is transubstantiation as the
+*moderni* teach it.
 
 **Where it is answered.** Wyclif's eucharistic teaching was condemned at Oxford by the
-chancellor's commission in 1381 and at the Blackfriars Council in London in 1382 `[verify]`. The
-two Prague manuscripts witness its reading in Bohemia, where Hus and his successors took up the
-question `[verify]`. No complete English translation is known to us `[verify]`.
+chancellor's commission (before May 1381; see above) and at the Blackfriars Council in London in
+May 1382. The two Prague manuscripts witness its reading in Bohemia, where his eucharistic
+teaching was disputed in the early fifteenth century. The only English we know of is Ford Lewis
+Battles's selection, "On the Eucharist", in M. Spinka (ed.), *Advocates of Reform* (1953); no
+complete English translation is known to us.
 
 ## ¶1 · 1.2–2.5
 

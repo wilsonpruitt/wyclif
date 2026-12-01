@@ -661,16 +661,18 @@ def render_home(built):
     p_words = sum(sum(c['words'].values()) for c in p_chunks)
     i_words = sum(sum(c['words'].values()) for c in i_chunks)
     u_words = sum(sum(c['words'].values()) for c in u_chunks)
+    c_words = sum(sum(c['words'].values()) for c in built['civ-dom-1'][0])
+    r_words = sum(sum(c['words'].values()) for c in built['officio-regis'][0])
     body = f"""<section class="hero">
 <h1 class="title"><span class="t-la">Wyclif</span><span class="t-sub">The Latin works, in English</span></h1>
 <p class="lede">John Wyclif (c. 1330–1384) wrote in Latin. The Wyclif Society printed his Latin works in {len(vols)} volumes
 between 1883 and 1922, and most of them have never been translated into English in full. This site sets the Society’s
-Latin beside a new English translation, one work at a time. Five are ready to read now, below.</p>
+Latin beside a new English translation, one work at a time. Seven are ready to read now, below.</p>
 <figure class="shelf" aria-label="The Wyclif Society edition as a shelf of {len(vols)} volumes">
 <div class="spines">{''.join(spines)}</div>
 <figcaption>The Society’s edition on one shelf, in order of publication, each volume as thick as it is long
 (about {round(total, -3):,} scanned pages in all). The dark spines can be read here now: <a href="ecclesia/"><i>De ecclesia</i></a>
-(Loserth, 1886), the <a href="dialogus/"><i>Dialogus</i></a> (Pollard, 1886), <a href="incarnacione/"><i>De benedicta incarnacione</i></a> (Harris, 1886), <a href="eucharistia/"><i>De eucharistia</i></a> (Loserth, 1892) and <a href="potestate-pape/"><i>De potestate pape</i></a> (Loserth, 1907).</figcaption>
+(Loserth, 1886), the <a href="dialogus/"><i>Dialogus</i></a> (Pollard, 1886), <a href="incarnacione/"><i>De benedicta incarnacione</i></a> (Harris, 1886), <a href="eucharistia/"><i>De eucharistia</i></a> (Loserth, 1892), <a href="potestate-pape/"><i>De potestate pape</i></a> (Loserth, 1907), <a href="civ-dom-1/"><i>De civili dominio</i> I</a> (Poole, 1885) and <a href="officio-regis/"><i>De officio regis</i></a> (Pollard and Sayle, 1887).</figcaption>
 </figure></section>
 <section class="now"><h2>Read now</h2>
 <div class="now-cards">
@@ -689,6 +691,12 @@ a prologue and 13 chapters, about {i_words // 1000 * 1000:,} words of English.</
 <a class="work-card" href="eucharistia/"><span class="wc-t"><i>De eucharistia</i></span><span class="wc-s">On the Eucharist</span>
 <span class="wc-d">What the consecrated host is, and why the bread does not cease to be bread: Wyclif’s denial of transubstantiation, which Oxford condemned.
 Nine chapters, with <i>De penitencia</i> and the <i>Questio</i>, about {u_words // 1000 * 1000:,} words of English.</span></a>
+<a class="work-card" href="civ-dom-1/"><span class="wc-t"><i>De civili dominio</i> I</span><span class="wc-s">On Civil Lordship, Book I</span>
+<span class="wc-d">All just lordship rests on grace: the unjust man is lord of nothing, the just man lord of all. Gregory XI condemned articles drawn from it in 1377. c. 1375–76;
+a prologue and 44 chapters, about {c_words // 1000 * 1000:,} words of English.</span></a>
+<a class="work-card" href="officio-regis/"><span class="wc-t"><i>De officio regis</i></span><span class="wc-s">On the Office of the King</span>
+<span class="wc-d">The king’s power is from God; he is owed obedience by clergy and laity, and has charge of the clergy’s temporal goods. Written in 1379;
+12 chapters, about {r_words // 1000 * 1000:,} words of English.</span></a>
 </div></section>
 <section class="catalogue"><h2>The Wyclif Society edition</h2>
 <table class="vols"><thead><tr><th>Year</th><th>Volume</th><th>Editor</th><th>On this site</th></tr></thead><tbody>{''.join(rows)}</tbody></table>
