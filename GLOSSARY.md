@@ -1596,6 +1596,24 @@ otherwise.
 | inpeticio (heresis) | impeachment (of heresy) | the commons' accusation. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 14, proposed by the translator). |
 | solucio declarativa | declarative solution | beside the solucio row (resolution). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 14, proposed by the translator). |
 | panis sacramentalis | sacramental bread | Wyclif's defined term (quid nominis, 180.17–20). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 14, proposed by the translator). |
+| actus exercitus / actus signatus | the act exercised / the act signified | the logicians' pair the nominalists use to gloss the philosophers; recurs. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 15, proposed by the translator). |
+| ydemptificari | be made identical | the verb beside the ydemptice row. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 15, proposed by the translator). |
+| desperatus (desperate substancie) | disparate | of kinds that cannot be one; not despaired. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 15, proposed by the translator). |
+| infactibilis | that cannot be made | of the body of Christ, against the priest's making. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 15, proposed by the translator). |
+| faccio duplex | twofold making | under the faccio row. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 15, proposed by the translator). |
+| adequacio (cum loco) | adequation (to place) | a body's commensuration with its place. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 15, proposed by the translator). |
+| virtus regitiva (sangwinis) | ruling power | beside iusticia regitiva ruling justice. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 15, proposed by the translator). |
+| impositor | imposer | the one who imposes a term to signify, beside imposicio primaria. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 15, proposed by the translator). |
+| verificacio | being true | the noun beside verificari be true (of). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 15, proposed by the translator). |
+| sopire (quidditas sopita) | lull asleep | of the bread's quiddity as to the faithful's consideration. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 15, proposed by the translator). |
+| ewangeliste (of the adversaries) | evangelists | ironic; the four opponents writing on the Eucharist. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 15, proposed by the translator). |
+| ingeminare | chime | echo one another. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 15, proposed by the translator). |
+| genologia | genealogy | the line of witnesses after Luke 3. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 15, proposed by the translator). |
+| duodena | dozen | the twelve witnesses. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 15, proposed by the translator). |
+| enquesta | inquest | the jury of witnesses, refused as jurors are challenged. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 15, proposed by the translator). |
+| percuntacio | question | Arnulf's five questions. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 15, proposed by the translator). |
+| conpalpitare | grope | of Guitmund's uncertain teaching. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 15, proposed by the translator). |
+| suffragium (spirituale) | spiritual suffrage | the church's suffragia, not the aid of the suffragium row. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 15, proposed by the translator). |
 | emuli (Scripture's) | opponents | The opponents of Scripture (44-h). Ruled 2026-11-24 (coordinator, stage 9). |
 | perplexus | perplexed | The moral-theology sense: bound to sin whichever way one turns. Ruled 2026-09-28. |
 | cataracta | trapdoor | "Floodgate" in a C note where the Genesis image is live. Ruled 2026-09-28. |
