@@ -502,8 +502,8 @@ page	pos	rule	forms	reading	note
 123	19	SUB	bt=Christi | fordham= | vote=ghristi	Christi	print = bt
 123	173	SUB	bt=ieiunium, | fordham= | vote=ieunium	ieiunium,	print = bt
 124	205	SUB	bt=Vᵗᵒ | fordham= | vote=ut	Vᵗᵒ	print = bt
-127	165	SUB	bt=1ᵃ | fordham= | vote=ia	1ᵃ	print = bt
-127	277	SUB	bt=natura. | fordham= | vote=na	natura.	print = bt
+127	164	SUB	bt=1ᵃ | fordham= | vote=ia	1ᵃ	print = bt
+127	276	SUB	bt=natura. | fordham= | vote=na	natura.	print = bt
 128	44	SUB	bt=vel | fordham= | vote=ue	vel	print = bt
 128	68	SUB	bt=1° | fordham= | vote=i	1°	print = bt
 128	130	SUB	bt=officio | fordham= | vote=ci	officio	print = bt
