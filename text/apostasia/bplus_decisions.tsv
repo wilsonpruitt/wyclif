@@ -72,12 +72,12 @@ page	pos	rule	forms	reading	note
 13	95	BT-ONLY	bt=dictis | fordham= | vote=	dictis	print = bt
 13	108	SUB	bt=istud instatur: | fordham= | vote=lstud better if there	istud instatur:	print = bt
 13	126	SUB	bt=ad magnam | fordham= | vote=church there	ad magnam	print = bt
-13	155	SUB	bt=paranymphus | fordham= | vote=produced many	paranymphus	print = bt
-13	181	SUB	bt=capitulo: Si | fordham= | vote=capi manu laints	capitulo: Si	capi-/tulo whole word
-13	189	SUB	bt=capi debet | fordham= | vote=haue done wrong and all	capi debet	print = bt
-13	199	SUB	bt=secundum | fordham= | vote=haue sinned	secundum	print = bt
-13	215	BT-ONLY	bt=quos ad | fordham= | vote=	quos ad	print = bt
-13	221	BT-ONLY	bt=est | fordham= | vote=	est	print = bt
+13	154	SUB	bt=paranymphus | fordham= | vote=produced many	paranymphus	print = bt
+13	180	SUB	bt=capitulo: Si | fordham= | vote=capi manu laints	capitulo: Si	capi-/tulo whole word
+13	188	SUB	bt=capi debet | fordham= | vote=haue done wrong and all	capi debet	print = bt
+13	198	SUB	bt=secundum | fordham= | vote=haue sinned	secundum	print = bt
+13	214	BT-ONLY	bt=quos ad | fordham= | vote=	quos ad	print = bt
+13	220	BT-ONLY	bt=est | fordham= | vote=	est	print = bt
 14	133	SUB	bt=de | fordham= | vote=e	de	print = bt
 14	196	SUB	bt=illis | fordham= | vote=i his	illis	print = bt
 14	267	SUB	bt=‘felicis | fordham= | vote=is	‘felicis	print = bt

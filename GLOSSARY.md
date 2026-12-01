@@ -1391,6 +1391,24 @@ otherwise.
 | veridicus | truth-teller | Wyclif's side in the closing summary. Ruled 2026-11-28 (coordinator, delegated; *Off. reg.* wave 23, proposed by the translator). |
 | distencio atque intencio | extent and intent | the play on two nouns of tendere. Ruled 2026-11-28 (coordinator, delegated; *Off. reg.* wave 23, proposed by the translator). |
 | sinistra bona | the left-hand goods | riches (Prov. 3:16). Ruled 2026-11-28 (coordinator, delegated; *Off. reg.* wave 23, proposed by the translator). |
+| dispendium; dispendiosus | loss (Latin kept where the pun on dispensacio carries the argument); costly | Hugh's definition of dispensation turns on it. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 2, proposed by the translator). |
+| recompensacio | recompense | the condition of a good dispensation in Hugh. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 2, proposed by the translator). |
+| professio | profession | the vow of an order, recurring through the book. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 2, proposed by the translator). |
+| obligacio (of an order) | obligation | what distinguishes the orders in species. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 2, proposed by the translator). |
+| patriarche (of the orders) | patriarchs | the founders, so named by their followers. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 2, proposed by the translator). |
+| strictitudo | strictness | the founders' particular austerities. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 2, proposed by the translator). |
+| subtilizacio | refinement | beside variacio, the added rites. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 2, proposed by the translator). |
+| regulacio (ordinum) | regulation | the pope's claim over the orders. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 2, proposed by the translator). |
+| comitiva | company | the honest company an alleged apostate keeps. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 2, proposed by the translator). |
+| episcopium | bishopric | the see as an office, beside status episcopalis. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 2, proposed by the translator). |
+| capellania papalis | papal chaplaincy | the exemption friars bought. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 2, proposed by the translator). |
+| mensura / numerus / pondus | measure / number / weight | Wis. 11:21, measure appropriated to the Father. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 2, proposed by the translator). |
+| vitulamina | slips | Wis. 4:3 (Douay bastard slips), the orders as grafts on the holy root. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 2, proposed by the translator). |
+| plantaria | plantings | recurring figure of growth. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 2, proposed by the translator). |
+| baptisare (of names) | baptize (christen) | the orders give their names to religion, obedience, profession. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 2, proposed by the translator). |
+| libertas merendi | liberty of meriting | what the vow of obedience takes away. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 2, proposed by the translator). |
+| vasallus | vassal | the professed bound more strictly than a vassal. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 2, proposed by the translator). |
+| garrire | prattle | the friars' teaching on obedience. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 2, proposed by the translator). |
 | emuli (Scripture's) | opponents | The opponents of Scripture (44-h). Ruled 2026-11-24 (coordinator, stage 9). |
 | perplexus | perplexed | The moral-theology sense: bound to sin whichever way one turns. Ruled 2026-09-28. |
 | cataracta | trapdoor | "Floodgate" in a C note where the Genesis image is live. Ruled 2026-09-28. |
