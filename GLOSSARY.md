@@ -1492,6 +1492,20 @@ otherwise.
 | vita media (of the Word in the sacrament) | the life between | kept apart from the Civ. dom. row vita media (the middle life). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 6, proposed by the translator). |
 | hesterni doctores | the doctors of yesterday | the recent doctors, against the first millennium. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 6, proposed by the translator). |
 | incarcerati in claustro | imprisoned in the cloister | beside claustrales, of doctors bound by human traditions. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 6, proposed by the translator). |
+| socii (moderni socii) | fellows (the modern fellows) | Wyclif's colleagues in the schools; not "companions". Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 7, proposed by the translator). |
+| millenarius (sextus millenarius) | millennium (the sixth millennium) | Augustine's reckoning of the thousand years; recurs through ch. 6–7. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 7, proposed by the translator). |
+| ligacio / solucio sathane | the binding / the loosing of Satan | Apoc. 20; the time of the loosing is Wyclif's frame for the sign-worshippers. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 7, proposed by the translator). |
+| forma verborum | the form of the words | scripture's words as they stand, against glosses that keep a sense and deny the words. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 7, proposed by the translator). |
+| corporaliter motiva | bodily moving | sense doubtful (moving the senses bodily?); a ruling would fix it. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 7, proposed by the translator). |
+| genus generalissimum | most general genus | the pair of the ruled species specialissima. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 7, proposed by the translator). |
+| forma accidentalis | accidental form | the pair of the ruled forma substancialis. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 7, proposed by the translator). |
+| similitudo | likeness | one of the three words of the objection (forma, species, similitudo); Douay keeps likeness. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 7, proposed by the translator). |
+| vocabulum (rerum) | name (of things) | the canon's vocabula; kept apart from nomen only if a ruling wants it. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 7, proposed by the translator). |
+| respectus (genera respectuum) | respects (kinds of respects) | the seven categories beside substance, quantity and quality. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 7, proposed by the translator). |
+| dimensiones interminate | indeterminate dimensions | Averroes' term. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 7, proposed by the translator). |
+| tallagia | tallages | levies on the English clergy. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 7, proposed by the translator). |
+| ecclesie extere | foreign churches | presumably the alien priories (note). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 7, proposed by the translator). |
+| oracio dominica | the Lord's prayer | fixed phrase. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 7, proposed by the translator). |
 | emuli (Scripture's) | opponents | The opponents of Scripture (44-h). Ruled 2026-11-24 (coordinator, stage 9). |
 | perplexus | perplexed | The moral-theology sense: bound to sin whichever way one turns. Ruled 2026-09-28. |
 | cataracta | trapdoor | "Floodgate" in a C note where the Genesis image is live. Ruled 2026-09-28. |
