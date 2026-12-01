@@ -95,3 +95,13 @@
 - W16 note: the September Ember Wednesday secret (*ex terre fructibus*, p. 228, 16-f) = Gelasian, PL 74, 1178B (A13c-9).
 - W6–W19 done 2026-12-01 (05-a … 17-c); W20 (17-d, 17-e) translating. bt fixes each wave (bar splits, flecks, a lost *se*); decisions re-keyed each time; apparatus.json patched from the plates for pp. 233, 241, 247. Card gained the *De divinis officiis* line (Rupert of Deutz, with the ps.-Alcuin caveat at 225).
 - ▶ After W20 + its checks: stage 9 close-out (as *Off. reg.*: Wilson chose "A" = all chunks, Sonnet readings + Opus verify ≈ 3.4M); the close-out list in this file (A07a-6, A10a-6, A13a-8, K01a-1, untraced rows); headnote's `[verify]`s; then stage 10 (site: works entry, READ_NOW, home card, About section) and Wilson's push + deploy OKs.
+
+## ✅ Stage 7 DONE 2026-12-01 — all 63 chunks translated, every wave checked (connectives + ledger) and applied
+- 20 waves (Opus translators ≈ 5.7M; Opus ledger checks ≈ 4.0M; Sonnet connectives ≈ 1.7M) ⇒ stage 7 ≈ 11.4M; with
+  B+ ≈ 3.5M the volume so far ≈ 15M (estimate 16.5M incl. stage 9 ≈ 3M ⇒ projected ≈ 18M if stage 9 runs on all chunks).
+- LEDGER A-rows: 487 (413 verified incl. corrected, 39 editor, 35 untraced). Notable: Wyclif's *De divinis officiis* = Rupert
+  of Deutz (once ps.-Alcuin c. 40); "Arnulf" = Ernulf of Rochester; "Anselm" letter = William of St-Thierry; Egidius = Giles
+  of Rome; *De veritate theologie* = Ripelin's *Compendium*; several corrections of the editor's feet.
+- ~20 source-backed emendations of ours (T notes), each where the print will not construe.
+- ▶ NEXT: stage 9 (Wilson to choose scope: all chunks as *Off. reg.*, or the long/dense only) → close-out list above →
+  headnote `[verify]` → stage 10 site → Wilson's push + deploy OKs.
