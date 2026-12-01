@@ -49,9 +49,9 @@ Again, it is to be supposed, as known of itself to the faithful philosopher, tha
 
 [^3]: **C.** *Aliis tribus*: perhaps the three just named, quantity, quality and prime matter; the print does not say. *Prioritas communis*: the order of nature in which the accident is first produced, then received. On Guitmund's difficulty, see 132.12 (chunk 11-a, n. 1).
 
-[^4]: **S/T.** Augustine, *Ep.* 187 (Wyclif's "40") to Dardanus, 6.18 (the editor, foot 138.17: c. VI, PL 33, 838; as LEDGER K03e-8; LEDGER A11b-1). *Auferatur* is the editor's supply: all the manuscripts lack it (138.21). That the letter also treats of the sacrament (LEDGER A11b-2, to be checked); the "perverse gloss" is not identified.
+[^4]: **S/T.** Augustine, *Ep.* 187 (Wyclif's "40") to Dardanus, 6.18 (the editor, foot 138.17: c. VI, PL 33, 838; as LEDGER K03e-8; LEDGER A11b-1). *Auferatur* is the editor's supply: all the manuscripts lack it (138.21). The letter touches the sacrament at 6.20 (PL 33, 840): *hujus corporis unitas nostro sacrificio commendatur … Unus panis, unum corpus multi sumus* (LEDGER A11b-2, verified); the "perverse gloss" is not identified.
 
-[^5]: **S.** The sphere as the most capacious of isoperimetric figures (cf. Aristotle, *De caelo* II.4; LEDGER A11b-3, to be checked); the equal angles of incidence and reflection from nature's economy (LEDGER A11b-4, to be checked). *Natura prima*: God, as the next sentence shows.
+[^5]: **S.** The sphere as the most capacious of isoperimetric figures (Sacrobosco, *De sphaera* c. 1: *omnium corporum isoperimetrorum sphaera maximum est, omnium etiam formarum rotunda capacissima*; cf. Aristotle, *De caelo* II.4; LEDGER A11b-3, verified); the equal angles of incidence and reflection from nature's economy (Grosseteste, *De lineis, angulis et figuris*, Baur 60–62: *natura operatur breviori modo, quo potest*, and *angulus incidentiae et reflexionis facit angulos aequales*; LEDGER A11b-4, verified). *Natura prima*: God, as the next sentence shows.
 
 [^6]: **S.** Augustine, *Soliloquia* II.12.22 (the editor, foot 139.23: II c. 12, PL 32, 895; as LEDGER K03e-6), Wyclif's "chapter 13"; *Quis concesserit … possit esse* is II.13.23 (as LEDGER K03e-7), though the print closes the quotation marks after *interrogasti*, and we follow the print. LEDGER A11b-5.
 
