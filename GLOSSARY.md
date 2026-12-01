@@ -1661,6 +1661,18 @@ otherwise.
 | incomposite | incompositely | the sacrament without composition, pure nothing. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 19, proposed by the translator). |
 | obediencia ficta | feigned obedience | the obediences vowed in the orders. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 19, proposed by the translator). |
 | appropriate (a Christo descendere) | as its proper source | true religion comes from Christ as its own. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 19, proposed by the translator). |
+| centonisare | compile as a cento | the editor's correction of the MSS' teutonisavit (Rupert centonizavit): the antiphonary pieced together from the psalms. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 20, proposed by the translator). |
+| regulariter (Rupert's sense) | according to rule | Gregory compiled the antiphonary in due order; the row's "as a rule" would misread it (n. 2). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 20, proposed by the translator). |
+| ydioma | idiom | Wyclif's copy for Rupert's diadema; translated as printed. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 20, proposed by the translator). |
+| maioritas (observancie) | the greater degree | of the new rite's observance above the virtues; as the maioritas obediencie row. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 20, proposed by the translator). |
+| distraccio | distraction | from the greater good. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 20, proposed by the translator). |
+| discursus sylogisticus | syllogistic discourse | fails through the equivocal mode of being. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 20, proposed by the translator). |
+| singulum (multorum) | the single [thing] of many | the body one and the same for each of many hosts. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 20, proposed by the translator). |
+| carnales (noun) | the carnal men | the objectors; tagged under the carneus / carnalis row. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 20, proposed by the translator). |
+| cathegorice / sincathegorice | categorematically / syncategorematically | the logicians' pair, beside the sinkategoremata row. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 20, proposed by the translator). |
+| reduplicare | reduplicate | the verb of the reduplicative row. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 20, proposed by the translator). |
+| magnitudo virtutis | greatness of power | what the body has in the host in place of quantity. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 20, proposed by the translator). |
+| attonia | kept in Latin | not construed (C attoma); see the Latin doubts. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 20, proposed by the translator). |
 | emuli (Scripture's) | opponents | The opponents of Scripture (44-h). Ruled 2026-11-24 (coordinator, stage 9). |
 | perplexus | perplexed | The moral-theology sense: bound to sin whichever way one turns. Ruled 2026-09-28. |
 | cataracta | trapdoor | "Floodgate" in a C note where the Genesis image is live. Ruled 2026-09-28. |
