@@ -1,0 +1,15 @@
+# Wave 8 ledger rows (De apost.)
+
+| id | chunk / note | claim | status | how |
+|---|---|---|---|---|
+| A07c-1 | 07-c n. 2 | primo capitulo De symonia = Wyclif, De simonia c. 1, p. 2: Describunt autem periti symoniam, quod est inordinata volicio temporalia pro spiritualibus commutandi | editor | foot 90.39 (OCR); De simonia c. 1 read for A01a-13 and A04b-2 (verified); the p. 2 wording not reread |
+| A07c-2 | 07-c n. 1 | the ancient teaching dividing the Lord's prayer into three petitions (tuum) and four (nostra, nos) = Augustine, De sermone Domini in monte II (the three for eternal life, the four for this life) | to-verify | our suggestion, from memory; check De serm. Dom. II.10.36–37 (PL 34) and any closer source for the pronoun count |
+| A08a-1 | 08-a n. 2 | rex secundum Augustinum est simul in multis partibus regni sui | to-verify | not identified; search Augustine (PL 32–47) for rex with regni sui and praesens, e.g. Ep. 187 De praesentia Dei |
+| A08a-2 | 08-a n. 3 | the editor: the series of arguments from 92.28 is hard to follow (reductio, copyists' errors); a like series in De benedicta incarnacione | editor | foot 92.28, read on the plate n0131 |
+| A08a-3 | 08-a n. 5 | Thomas super distinccione 12, questione prima = Aquinas, In IV Sent. d. 12 q. 1 a. 1–2 (the accidents remaining in the sacrament) | editor | foot 94.8, read on the plate n0133 |
+| A08a-4 | 08-a n. 7 | mundum pugillo continens: an allusion to Isa. 40:12 (pugillo), not the Vulgate's words; perhaps a liturgical text | to-verify | our suggestion; Isa. 40:12 checked with bible.py; search hymns and antiphons for pugillo continens |
+| A08a-5 | 08-a n. 9 | autor De divinis officiis, named above as Ambrose (73.17): terrenam substanciam, corpus sacrificii, collectum ex terre fructibus = Rupert of Deutz, De divinis officiis II.9 (PL 170, 40–41) | verified | 2026-12-01: read Rupert II.9 in the PL text already in the session scratchpad (t_rup.txt, from the RESULTS-6 work): sacrificium nobis constituit pontifex summus ... ex Verbo Dei ... et ex terrae fructibus, quibus solum vivit corpus; Wyclif gives the sense; cf. A06a-9 |
+| A08b-1 | 08-b n. 4 | ut patet supra De sacramento altaris: the remaining accident named from its subject and from what it signifies | to-verify | not identified: earlier chapters of this book (cc. 5–7, e.g. the denominacio principalissima of wave 5) or another work of Wyclif's |
+| A08b-2 | 08-b n. 8 | Aristotle, De caelo I.10 ff.: the world ungenerated and incorruptible, no greater or other world | editor | foot 99.22 (Didot II, 383), read on the plate n0138 |
+| A08c-1 | 08-c n. 5 | miraculo narrato de beato Ambrosio = Ambrose present at Martin's burial while asleep at Milan (Gregory of Tours, De virtutibus S. Martini I.5) | to-verify | our suggestion, from memory; PL 71 |
+| A08c-2 | 08-c n. 5 | Christ shown in the sacrament in the form of a child = the eucharistic miracle stories (Vitae patrum, Arsenius; Paschasius Radbertus, De corpore et sanguine Domini c. 14) | to-verify | our suggestion, from memory; PL 73, PL 120 |

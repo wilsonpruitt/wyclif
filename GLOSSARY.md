@@ -1506,6 +1506,23 @@ otherwise.
 | tallagia | tallages | levies on the English clergy. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 7, proposed by the translator). |
 | ecclesie extere | foreign churches | presumably the alien priories (note). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 7, proposed by the translator). |
 | oracio dominica | the Lord's prayer | fixed phrase. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 7, proposed by the translator). |
+| azimitas | unleavenness | the editor's note calls it a coined scholastic abstract; kept as one word beside raritas, claritas. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 8, proposed by the translator). |
+| raritas / densitas | rarity / density | the qualities that savour of privation; physical sense, not "rareness". Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 8, proposed by the translator). |
+| liripipium | liripipe | the tail of a hood; the friars' hood, where the sign-worshippers would hold the world. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 8, proposed by the translator). |
+| septipedalis | seven feet tall | the editor: a stock expression for a definite size. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 8, proposed by the translator). |
+| enigma | riddle | the eighth argument's case put as a puzzle. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 8, proposed by the translator). |
+| repati | be acted on in return | the reaction of every natural agent; not "suffer again". Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 8, proposed by the translator). |
+| flexibilitas arbitrii (libertas flexibilitatis arbitrii) | flexibility of choice | the freedom that makes the spirits damnable. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 8, proposed by the translator). |
+| modus essendi (extensivus, multiplicatus, materialis) | mode of being | the second way's argument turns on separable modes. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 8, proposed by the translator). |
+| cum istis paribus | other things being equal | 07-b rendered it "with these his peers" in another sense; one rendering by sense. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 8, proposed by the translator). |
+| locus a sufficienti similitudine | the topic from sufficient likeness | beside the a simili row (locus a simili). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 8, proposed by the translator). |
+| principale sacramentum | the principal sacrament | the sacrament of the altar as chief of the sacraments. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 8, proposed by the translator). |
+| status exproprietarius | the propertyless state | under the exproprietarii row. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 8, proposed by the translator). |
+| symoniace hereticus | simoniacal heretic | the adverb renders as the adjective; under the simonia row. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 8, proposed by the translator). |
+| anathematicus / anathematizatus | anathematized | under the anathema row. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 8, proposed by the translator). |
+| incipere / desinere (per remocionem aut posicionem de presenti) | begin / cease (by removal or positing of the present) | the logicians' exposition of incipit and desinit. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 8, proposed by the translator). |
+| transsubstanciare | transubstantiate | the verb under the transsubstanciacio row; here the adversaries' supposition. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 8, proposed by the translator). |
+| communicare (bodily: one food in two bodies) | share | CONTEXTUAL row; physical sharing, C note. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 8, proposed by the translator). |
 | emuli (Scripture's) | opponents | The opponents of Scripture (44-h). Ruled 2026-11-24 (coordinator, stage 9). |
 | perplexus | perplexed | The moral-theology sense: bound to sin whichever way one turns. Ruled 2026-09-28. |
 | cataracta | trapdoor | "Floodgate" in a C note where the Genesis image is live. Ruled 2026-09-28. |

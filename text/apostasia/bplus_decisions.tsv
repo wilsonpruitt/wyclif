@@ -419,8 +419,8 @@ page	pos	rule	forms	reading	note
 92	0	BT-ONLY	bt=CAPITULUM OCTAVUM. | fordham= | vote=	CAPITULUM OCTAVUM.	print = bt
 92	152	SUB	bt=multiplicatur | fordham= | vote=mul i tiplicatur	multiplicatur	print = bt
 95	86	SUB	bt=Et | fordham= | vote=i lt	Et	print = bt
-96	251	SUB	bt=ab aliquo | fordham= | vote=a 110	ab aliquo	print = bt
-96	309	SUB	bt=complexionatis | fordham= | vote=complexio40 it natis	complexionatis	print = bt
+96	252	SUB	bt=ab aliquo | fordham= | vote=a 110	ab aliquo	print = bt
+96	310	SUB	bt=complexionatis | fordham= | vote=complexio40 it natis	complexionatis	print = bt
 97	0	BT-ONLY	bt=materiali | fordham= | vote=	materiali	print = bt
 97	16	BT-ONLY	bt=corpore et | fordham= | vote=	corpore et	print = bt
 97	32	SUB	bt=accidentibus | fordham= | vote=ac absolute	accidentibus	print = bt
