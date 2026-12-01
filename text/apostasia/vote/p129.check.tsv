@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+1	R5a	latinworks01wycl=petrum | iohanniswyclift00wyclgoog=petrum | iohanniswycliftr09wycl=petrum | tractatusdeapost00wycl=petrum		4	accept
+10	R3a	latinworks01wycl=carnem | iohanniswyclift00wyclgoog=camera | iohanniswycliftr09wycl=carnem | tractatusdeapost00wycl=carnem		4	accept
+18	R3a	latinworks01wycl=et | iohanniswyclift00wyclgoog=ei | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+107	R2	latinworks01wycl=caro | iohanniswyclift00wyclgoog=earn | iohanniswycliftr09wycl=caro | tractatusdeapost00wycl=caro		4	accept
+111	R2	latinworks01wycl=mundi | iohanniswyclift00wyclgoog=mtindi | iohanniswycliftr09wycl=mundi | tractatusdeapost00wycl=mundi		4	accept
+135	R3a	latinworks01wycl=uel | iohanniswyclift00wyclgoog=ue | iohanniswycliftr09wycl=uel | tractatusdeapost00wycl=uel		4	accept
+150	R3	latinworks01wycl=ueter | iohanniswycliftr09wycl=ueteri | tractatusdeapost00wycl=uete		3	plate
+151	R3	latinworks01wycl=e8e | iohanniswycliftr09wycl=lege | tractatusdeapost00wycl=lese		3	plate
+155	R2	latinworks01wycl=ut | iohanniswyclift00wyclgoog=uc | iohanniswycliftr09wycl=ut | tractatusdeapost00wycl=ut		4	accept
+158	R3a	latinworks01wycl=ii | iohanniswyclift00wyclgoog=11 | iohanniswycliftr09wycl=ii | tractatusdeapost00wycl=ii		4	accept
+163	R2	latinworks01wycl=enim | iohanniswyclift00wyclgoog=enira | iohanniswycliftr09wycl=enim | tractatusdeapost00wycl=enim		4	accept
+170	R2	latinworks01wycl=i | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=i		4	accept
+191	R2	latinworks01wycl=christi | iohanniswyclift00wyclgoog=cbrisli | iohanniswycliftr09wycl=christi | tractatusdeapost00wycl=christi		4	accept
+226	DEL	latinworks01wycl=i | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+254	R6a	latinworks01wycl=p | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=p | tractatusdeapost00wycl=p		4	accept
+256	R2	latinworks01wycl=autem | iohanniswyclift00wyclgoog=aul | iohanniswycliftr09wycl=autem | tractatusdeapost00wycl=autem		4	accept
+271	R3a	latinworks01wycl=si | iohanniswyclift00wyclgoog=i | iohanniswycliftr09wycl=si | tractatusdeapost00wycl=si		4	accept
+272	R2	latinworks01wycl=crederet | iohanniswyclift00wyclgoog=erederci | iohanniswycliftr09wycl=erederet | tractatusdeapost00wycl=crederet		4	accept

@@ -1,0 +1,23 @@
+pos	rule	forms	support	voters	resolution
+15	R3	latinworks01wycl=ad | iohanniswycliftr09wycl=ab | tractatusdeapost00wycl=influencia		3	plate
+16	R4	latinworks01wycl=infiuencia | iohanniswycliftr09wycl=inrluencia | tractatusdeapost00wycl=∅		3	plate
+65	R2	latinworks01wycl=quam | iohanniswyclift00wyclgoog=quara | iohanniswycliftr09wycl=quam | tractatusdeapost00wycl=quam		4	accept
+71	R2	latinworks01wycl=si | iohanniswyclift00wyclgoog=si | iohanniswycliftr09wycl=si | tractatusdeapost00wycl=s1		4	accept
+97	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=el | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+118	R2	latinworks01wycl=multiplicacio | iohanniswyclift00wyclgoog=multiptii | iohanniswycliftr09wycl=multiplicacio | tractatusdeapost00wycl=multiphcacio		4	accept
+137	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+144	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+146	R3a	latinworks01wycl=ubi | iohanniswyclift00wyclgoog=tibi | iohanniswycliftr09wycl=ubi | tractatusdeapost00wycl=ubi		4	accept
+155	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=el | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+167	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+182	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=el | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+209	R4	latinworks01wycl=lta | iohanniswyclift00wyclgoog=ila | iohanniswycliftr09wycl=ita | tractatusdeapost00wycl=lta		4	plate
+212	R3a	latinworks01wycl=supernaturahter | iohanniswyclift00wyclgoog=supernaturaliter | iohanniswycliftr09wycl=supernaturahter | tractatusdeapost00wycl=supernaturahter		4	accept
+230	R2	latinworks01wycl=quqi | iohanniswycliftr09wycl=quod | tractatusdeapost00wycl=quod		3	accept
+235	R3	latinworks01wycl=foret | iohanniswyclift00wyclgoog=forel | iohanniswycliftr09wycl=roret | tractatusdeapost00wycl=roret		4	plate
+238	R4	latinworks01wycl=niei | iohanniswyclift00wyclgoog=fidei | iohanniswycliftr09wycl=flie | tractatusdeapost00wycl=niei		4	plate
+246	R3a	latinworks01wycl=notum | iohanniswyclift00wyclgoog=notum | iohanniswycliftr09wycl=notura | tractatusdeapost00wycl=notum		4	accept
+255	R3	latinworks01wycl=a | iohanniswyclift00wyclgoog=ad | iohanniswycliftr09wycl=ai | tractatusdeapost00wycl=ai		4	plate
+256	R3a	latinworks01wycl=nem | iohanniswyclift00wyclgoog=finem | iohanniswycliftr09wycl=finem | tractatusdeapost00wycl=finem		4	accept
+257	R2	latinworks01wycl=totalem | iohanniswyclift00wyclgoog=lolalem | iohanniswycliftr09wycl=totalem | tractatusdeapost00wycl=totalem		4	accept
+267	R3a	latinworks01wycl=poterit | iohanniswyclift00wyclgoog=polerit | iohanniswycliftr09wycl=potent | tractatusdeapost00wycl=poterit		4	accept

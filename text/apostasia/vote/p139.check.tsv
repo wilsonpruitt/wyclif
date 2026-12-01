@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks01wycl=omnes		1	accept
+1	THIN	latinworks01wycl=riguras		1	plate
+2	THIN	latinworks01wycl=ysopometras | tractatusdeapost00wycl=ysopometras		2	plate
+3	EDGE	latinworks01wycl=illa | tractatusdeapost00wycl=illa		2	accept
+41	R3a	latinworks01wycl=ex | iohanniswyclift00wyclgoog=e | iohanniswycliftr09wycl=ex | tractatusdeapost00wycl=ex		4	accept
+59	DEL	latinworks01wycl=t | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+66	R3a	latinworks01wycl=foret | iohanniswyclift00wyclgoog=foret | iohanniswycliftr09wycl=toret | tractatusdeapost00wycl=foret		4	accept
+109	R2	latinworks01wycl=per | iohanniswyclift00wyclgoog=hcc | iohanniswycliftr09wycl=per | tractatusdeapost00wycl=per		4	accept
+110	R2	latinworks01wycl=se | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=se | tractatusdeapost00wycl=se		4	accept
+111	R2	latinworks01wycl=ihec | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=hec | tractatusdeapost00wycl=hec		4	accept
+125	R2	latinworks01wycl=sacramentum | iohanniswyclift00wyclgoog=sacr | iohanniswycliftr09wycl=sacramenturn | tractatusdeapost00wycl=sacramentum		4	accept
+132	R3a	latinworks01wycl=moueri | iohanniswyclift00wyclgoog=moueri | iohanniswycliftr09wycl=mouent | tractatusdeapost00wycl=mouen		4	accept
+146	R3a	latinworks01wycl=glozari | iohanniswyclift00wyclgoog=o | iohanniswycliftr09wycl=glozari | tractatusdeapost00wycl=glozari		4	accept
+167	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=fet | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+181	THIN	latinworks01wycl=acciueritate		1	plate

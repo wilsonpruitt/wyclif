@@ -1,0 +1,41 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks01wycl=ghristi		1	accept
+1	INS?	responsio ad tercium negando possibilitatem diuersarum materiarum simul per eadem loca quia tunc uariaretur situs ad uariacionem materie et forent multi situs coextensi et quantum ad miracula dictum est alibi diffuse secundum sentenciam augustini quod in miraculis christi	2	4	plate
+1	EDGE	latinworks01wycl=subito | tractatusdeapost00wycl=subito		2	accept
+2	EDGE	latinworks01wycl=uel | tractatusdeapost00wycl=uel		2	accept
+3	EDGE	latinworks01wycl=insensibiliter | tractatusdeapost00wycl=insensibiliter		2	accept
+10	R2	latinworks01wycl=comixte | iohanniswyclift00wyclgoog=comixic | iohanniswycliftr09wycl=comixte | tractatusdeapost00wycl=comixte		4	accept
+19	R3a	latinworks01wycl=quod | iohanniswyclift00wyclgoog=quoi | iohanniswycliftr09wycl=quod | tractatusdeapost00wycl=quod		4	accept
+20	R2	latinworks01wycl=eadem | iohanniswyclift00wyclgoog=eailem | iohanniswycliftr09wycl=eadem | tractatusdeapost00wycl=eadem		4	accept
+24	R2	latinworks01wycl=eodem | iohanniswyclift00wyclgoog=eodera | iohanniswycliftr09wycl=eodem | tractatusdeapost00wycl=eodem		4	accept
+47	R2	latinworks01wycl=est | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=est | tractatusdeapost00wycl=est		4	accept
+65	INS?	et	2	4	plate
+66	R3	latinworks01wycl=nt | iohanniswyclift00wyclgoog=fit | iohanniswycliftr09wycl=fit		3	plate
+81	R2	latinworks01wycl=fit | iohanniswyclift00wyclgoog=fie | iohanniswycliftr09wycl=fit | tractatusdeapost00wycl=fit		4	accept
+92	R2	latinworks01wycl=dicitur | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=dicitur | tractatusdeapost00wycl=dicitur		4	accept
+97	R2	latinworks01wycl=ab | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=ab | tractatusdeapost00wycl=ab		4	accept
+98	R2	latinworks01wycl=illo | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=illo | tractatusdeapost00wycl=illo		4	accept
+101	INS	ad	3	4	accept
+113	R2	latinworks01wycl=ultimum | iohanniswyclift00wyclgoog=sipgulare | iohanniswycliftr09wycl=ultimum | tractatusdeapost00wycl=ultimum		4	accept
+114	R2	latinworks01wycl=singulare | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=sineulare | tractatusdeapost00wycl=singulare		4	accept
+115	INS?	i	2	4	plate
+122	R5a	latinworks01wycl=martini | iohanniswyclift00wyclgoog=martini | iohanniswycliftr09wycl=martini | tractatusdeapost00wycl=martini		4	accept
+129	R2	latinworks01wycl=aptare | iohanniswyclift00wyclgoog=gpigg | iohanniswycliftr09wycl=aptare | tractatusdeapost00wycl=aptare		4	accept
+147	R3a	latinworks01wycl=iocis | iohanniswyclift00wyclgoog=locis | iohanniswycliftr09wycl=iocis | tractatusdeapost00wycl=iocis		4	accept
+148	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+165	R3a	latinworks01wycl=altaris | iohanniswyclift00wyclgoog=altaris | iohanniswycliftr09wycl=altaris | tractatusdeapost00wycl=altans		4	accept
+197	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=el | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+200	R3a	latinworks01wycl=ueritate | iohanniswyclift00wyclgoog=i | iohanniswycliftr09wycl=ueritate | tractatusdeapost00wycl=ueritate		4	accept
+207	INS?	a	2	4	plate
+214	R2	latinworks01wycl=multiplicacione | iohanniswyclift00wyclgoog=mulliplic | iohanniswycliftr09wycl=multiplicacione | tractatusdeapost00wycl=multiplicacione		4	accept
+215	R4	latinworks01wycl=perm | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=per | tractatusdeapost00wycl=perm		4	plate
+216	R4	latinworks01wycl=noc | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=h0q | tractatusdeapost00wycl=hoc		4	plate
+235	R2	latinworks01wycl=in | iohanniswyclift00wyclgoog=in | iohanniswycliftr09wycl=n | tractatusdeapost00wycl=in		4	accept
+241	R4	latinworks01wycl=multiplicari | iohanniswyclift00wyclgoog=multiplicari | iohanniswycliftr09wycl=multiplicar | tractatusdeapost00wycl=multiplicar		4	plate
+250	INS	hoc	3	4	accept
+310	R3	latinworks01wycl=it | iohanniswyclift00wyclgoog=notfsyfinitiis | iohanniswycliftr09wycl=infinitus | tractatusdeapost00wycl=mfinitus		4	plate
+311	DEL	latinworks01wycl=i | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+312	DEL	latinworks01wycl=finit | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+323	THIN	latinworks01wycl=mtercisos		1	plate
+324	EDGE	latinworks01wycl=sed		1	accept
+325	EDGE	latinworks01wycl=quantumcunque		1	accept

@@ -1,0 +1,21 @@
+pos	rule	forms	support	voters	resolution
+8	R2	latinworks01wycl=est | iohanniswyclift00wyclgoog=est | iohanniswycliftr09wycl=cst | tractatusdeapost00wycl=lst		4	accept
+10	R3	latinworks01wycl=ghristi | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=christi | tractatusdeapost00wycl=ghristi		4	plate
+14	R2	latinworks01wycl=sunt | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=sunt | tractatusdeapost00wycl=sunt		4	accept
+25	R3	latinworks01wycl=llle | iohanniswyclift00wyclgoog=ille | iohanniswycliftr09wycl=die | tractatusdeapost00wycl=llle		4	plate
+34	R4	latinworks01wycl=hicx | iohanniswyclift00wyclgoog=hie | iohanniswycliftr09wycl=hie | tractatusdeapost00wycl=hicx		4	plate
+69	R3a	latinworks01wycl=corpus | iohanniswyclift00wyclgoog=corpus | iohanniswycliftr09wycl=corpus | tractatusdeapost00wycl=cornus		4	accept
+86	R2	latinworks01wycl=ap0st0us | iohanniswycliftr09wycl=apostolus | tractatusdeapost00wycl=apostolus		3	accept
+87	R4	latinworks01wycl=l | iohanniswycliftr09wycl=ia | tractatusdeapost00wycl=l		3	plate
+89	R5a	latinworks01wycl=x | iohanniswyclift00wyclgoog=x | iohanniswycliftr09wycl=x | tractatusdeapost00wycl=x		4	accept
+91	R3a	latinworks01wycl=corpus | iohanniswyclift00wyclgoog=corpus | iohanniswycliftr09wycl=corpus | tractatusdeapost00wycl=cornus		4	accept
+97	R2	latinworks01wycl=oranes | iohanniswyclift00wyclgoog=omnes | iohanniswycliftr09wycl=omnes | tractatusdeapost00wycl=omnes		4	accept
+104	R3a	latinworks01wycl=calice | iohanniswyclift00wyclgoog=caliceai | iohanniswycliftr09wycl=caliceai24a | tractatusdeapost00wycl=caliceai		4	accept
+137	R5a	latinworks01wycl=rom | iohanniswyclift00wyclgoog=rom | iohanniswycliftr09wycl=rom | tractatusdeapost00wycl=rom		4	accept
+143	R3	latinworks01wycl=ini | iohanniswyclift00wyclgoog=inu | iohanniswycliftr09wycl=inys | tractatusdeapost00wycl=inx		4	plate
+175	R2	latinworks01wycl=ie | iohanniswyclift00wyclgoog=de | iohanniswycliftr09wycl=de | tractatusdeapost00wycl=de		4	accept
+179	R3a	latinworks01wycl=ain | iohanniswyclift00wyclgoog=in | iohanniswycliftr09wycl=in | tractatusdeapost00wycl=in		4	accept
+215	R5a	latinworks01wycl=iesus | iohanniswyclift00wyclgoog=iesus | iohanniswycliftr09wycl=iesus | tractatusdeapost00wycl=iesus		4	accept
+279	R3	latinworks01wycl=nura | iohanniswyclift00wyclgoog=figura | iohanniswycliftr09wycl=tiiiura | tractatusdeapost00wycl=figura		4	plate
+311	R3a	latinworks01wycl=quomodo40 | iohanniswyclift00wyclgoog=quomodo40 | iohanniswycliftr09wycl=quomodocunque | tractatusdeapost00wycl=quomodo40		4	accept
+312	R2	latinworks01wycl=cunque | iohanniswyclift00wyclgoog=cunque | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=cunque		4	accept

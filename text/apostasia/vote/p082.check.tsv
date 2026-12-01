@@ -1,0 +1,31 @@
+pos	rule	forms	support	voters	resolution
+8	R2	latinworks01wycl=ecclesie | iohanniswyclift00wyclgoog=cccksie | iohanniswycliftr09wycl=ecclesie | tractatusdeapost00wycl=ecclesie		4	accept
+12	R2	latinworks01wycl=corpus | iohanniswyclift00wyclgoog=coqius | iohanniswycliftr09wycl=corpus | tractatusdeapost00wycl=corpus		4	accept
+17	R4	latinworks01wycl=m | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=n | tractatusdeapost00wycl=n		4	plate
+30	R3a	latinworks01wycl=eukaristia | iohanniswyclift00wyclgoog=eukaristia | iohanniswycliftr09wycl=eukaristia | tractatusdeapost00wycl=eukanstia		4	accept
+33	R5a	latinworks01wycl=cons | iohanniswyclift00wyclgoog=cons | iohanniswycliftr09wycl=cons | tractatusdeapost00wycl=lons		4	accept
+34	R4	latinworks01wycl=distinccine | iohanniswyclift00wyclgoog=disrinci | iohanniswycliftr09wycl=distinccione | tractatusdeapost00wycl=distinccine		4	plate
+35	R3a	latinworks01wycl=2 | iohanniswyclift00wyclgoog=3 | iohanniswycliftr09wycl=2 | tractatusdeapost00wycl=2		4	accept
+44	R2	latinworks01wycl=sunt | iohanniswyclift00wyclgoog=sutit | iohanniswycliftr09wycl=sunt | tractatusdeapost00wycl=sunt		4	accept
+49	R3a	latinworks01wycl=panis | iohanniswyclift00wyclgoog=panis | iohanniswycliftr09wycl=pants | tractatusdeapost00wycl=panis		4	accept
+51	R3a	latinworks01wycl=uini | iohanniswyclift00wyclgoog=uini | iohanniswycliftr09wycl=uim | tractatusdeapost00wycl=uini		4	accept
+54	R4a	latinworks01wycl=nne | iohanniswyclift00wyclgoog=fine | iohanniswycliftr09wycl=hne | tractatusdeapost00wycl=nne		4	accept
+64	NW	latinworks01wycl=quesumus | iohanniswyclift00wyclgoog=quesumus | iohanniswycliftr09wycl=quesnmus | tractatusdeapost00wycl=quesumus		4	plate
+65	R2	latinworks01wycl=tua | iohanniswyclift00wyclgoog=lua | iohanniswycliftr09wycl=tua | tractatusdeapost00wycl=tua		4	accept
+92	R3a	latinworks01wycl=ibi | iohanniswyclift00wyclgoog=ibi | iohanniswycliftr09wycl=lbl | tractatusdeapost00wycl=iti		4	accept
+94	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+107	R2	latinworks01wycl=ita | iohanniswyclift00wyclgoog=iia | iohanniswycliftr09wycl=ita | tractatusdeapost00wycl=ita		4	accept
+135	R5a	latinworks01wycl=loth | iohanniswyclift00wyclgoog=loth | iohanniswycliftr09wycl=loth | tractatusdeapost00wycl=loth		4	accept
+146	R3	latinworks01wycl=nec | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		3	plate
+178	R2	latinworks01wycl=super | iohanniswyclift00wyclgoog=t | iohanniswycliftr09wycl=super | tractatusdeapost00wycl=super		4	accept
+179	R2	latinworks01wycl=isto | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=isto | tractatusdeapost00wycl=isto		4	accept
+180	R2	latinworks01wycl=instruerent | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=instruerent | tractatusdeapost00wycl=instruerent		4	accept
+187	R3a	latinworks01wycl=et | iohanniswyclift00wyclgoog=ci | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+195	R2	latinworks01wycl=loquuntur | iohanniswyclift00wyclgoog=loqm | iohanniswycliftr09wycl=loquuntur | tractatusdeapost00wycl=loquuntur		4	accept
+201	R2	latinworks01wycl=sacramentum | iohanniswyclift00wyclgoog=sacraita | iohanniswycliftr09wycl=sacrarnentum | tractatusdeapost00wycl=sacranientum		4	accept
+202	R2	latinworks01wycl=altaris | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=altaris | tractatusdeapost00wycl=altaris		4	accept
+203	R2	latinworks01wycl=ita | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=ita | tractatusdeapost00wycl=ita		4	accept
+210	R3a	latinworks01wycl=rerum | iohanniswyclift00wyclgoog=reri | iohanniswycliftr09wycl=rerum | tractatusdeapost00wycl=rerum		4	accept
+212	R3	latinworks01wycl=icitur | iohanniswyclift00wyclgoog=igitur | iohanniswycliftr09wycl=ieitur | tractatusdeapost00wycl=ieitur		4	plate
+219	R3a	latinworks01wycl=specie | iohanniswyclift00wyclgoog=speci | iohanniswycliftr09wycl=specie | tractatusdeapost00wycl=specie		4	accept
+220	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept

@@ -1,0 +1,31 @@
+pos	rule	forms	support	voters	resolution
+6	R3a	latinworks01wycl=oportet | iohanniswyclift00wyclgoog=oportut | iohanniswycliftr09wycl=oportet | tractatusdeapost00wycl=oportet		4	accept
+10	R3a	latinworks01wycl=facere | iohanniswyclift00wyclgoog=facerc | iohanniswycliftr09wycl=lacere | tractatusdeapost00wycl=facere		4	accept
+11	R2	latinworks01wycl=continue | iohanniswyclift00wyclgoog=conttauc | iohanniswycliftr09wycl=continue | tractatusdeapost00wycl=continue		4	accept
+18	R2	latinworks01wycl=prodest | iohanniswyclift00wyclgoog=proicst | iohanniswycliftr09wycl=prodest | tractatusdeapost00wycl=prodest		4	accept
+22	R3a	latinworks01wycl=accidens | iohanniswyclift00wyclgoog=accident | iohanniswycliftr09wycl=accidens | tractatusdeapost00wycl=accidens		4	accept
+33	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=cl | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+47	R3a	latinworks01wycl=miracuium | iohanniswyclift00wyclgoog=mirai | iohanniswycliftr09wycl=miraculum | tractatusdeapost00wycl=miraculum		4	accept
+53	R3a	latinworks01wycl=fictum | iohanniswyclift00wyclgoog=tictum | iohanniswycliftr09wycl=rictum | tractatusdeapost00wycl=fictum		4	accept
+63	R3a	latinworks01wycl=substancia | iohanniswyclift00wyclgoog=substantia | iohanniswycliftr09wycl=substancia | tractatusdeapost00wycl=substancia		4	accept
+83	R3a	latinworks01wycl=sicut | iohanniswyclift00wyclgoog=sicui | iohanniswycliftr09wycl=sicut | tractatusdeapost00wycl=sicut		4	accept
+86	R2	latinworks01wycl=officiorum | iohanniswyclift00wyclgoog=ofticlurum | iohanniswycliftr09wycl=officiorum | tractatusdeapost00wycl=officiorum		4	accept
+110	R3	latinworks01wycl=e | iohanniswyclift00wyclgoog=i | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	plate
+111	R5a	latinworks01wycl=con | iohanniswyclift00wyclgoog=con | iohanniswycliftr09wycl=con | tractatusdeapost00wycl=con		4	accept
+117	R3a	latinworks01wycl=sit | iohanniswyclift00wyclgoog=sita | iohanniswycliftr09wycl=sit | tractatusdeapost00wycl=sit		4	accept
+118	R3a	latinworks01wycl=accidens | iohanniswyclift00wyclgoog=accidens | iohanniswycliftr09wycl=acciens | tractatusdeapost00wycl=accidens		4	accept
+134	INS	ut	3	4	accept
+137	R2	latinworks01wycl=cum | iohanniswyclift00wyclgoog=cum | iohanniswycliftr09wycl=cum | tractatusdeapost00wycl=cwn		4	accept
+140	R3a	latinworks01wycl=multa | iohanniswyclift00wyclgoog=mutta | iohanniswycliftr09wycl=multa | tractatusdeapost00wycl=multa		4	accept
+156	R2	latinworks01wycl=dicitur | iohanniswyclift00wyclgoog=liicilur | iohanniswycliftr09wycl=dicitur | tractatusdeapost00wycl=dicitur		4	accept
+163	R3a	latinworks01wycl=ghristi | iohanniswyclift00wyclgoog=christi | iohanniswycliftr09wycl=christi | tractatusdeapost00wycl=christi		4	accept
+216	DEL	latinworks01wycl=i | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+218	R3	latinworks01wycl=ghristi | iohanniswycliftr09wycl=christi | tractatusdeapost00wycl=christi		3	plate
+239	R3a	latinworks01wycl=sit | iohanniswyclift00wyclgoog=sii | iohanniswycliftr09wycl=sit | tractatusdeapost00wycl=sit		4	accept
+254	R2	latinworks01wycl=enim | iohanniswyclift00wyclgoog=enitn | iohanniswycliftr09wycl=enim | tractatusdeapost00wycl=enim		4	accept
+260	R3a	latinworks01wycl=facere | iohanniswyclift00wyclgoog=facere | iohanniswycliftr09wycl=lacere | tractatusdeapost00wycl=facere		4	accept
+266	R3	latinworks01wycl=yei | iohanniswyclift00wyclgoog=uel | iohanniswycliftr09wycl=ue | tractatusdeapost00wycl=uel		4	plate
+267	R3	latinworks01wycl=as | iohanniswyclift00wyclgoog=aliis | iohanniswycliftr09wycl=as | tractatusdeapost00wycl=aliis		4	plate
+282	INS?	christi	2	4	plate
+282	R3a	latinworks01wycl=fidelibus | iohanniswyclift00wyclgoog=fidelibus | iohanniswycliftr09wycl=christi | tractatusdeapost00wycl=fidelibus		4	accept
+289	EDGE	latinworks01wycl=cruciant | iohanniswycliftr09wycl=cruciant		2	accept

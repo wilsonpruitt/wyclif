@@ -1,0 +1,32 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks01wycl=nec | tractatusdeapost00wycl=nec		2	accept
+12	R2	latinworks01wycl=cleri | iohanniswyclift00wyclgoog=ccr | iohanniswycliftr09wycl=cleri | tractatusdeapost00wycl=cleri		4	accept
+13	R3a	latinworks01wycl=debet | iohanniswyclift00wyclgoog=debet | iohanniswycliftr09wycl=delict | tractatusdeapost00wycl=debet		4	accept
+20	R2	latinworks01wycl=moderatam | iohanniswyclift00wyclgoog=raaderntam | iohanniswycliftr09wycl=moderatam | tractatusdeapost00wycl=moderatam		4	accept
+28	R2	latinworks01wycl=ministrando | iohanniswyclift00wyclgoog=niiniii | iohanniswycliftr09wycl=ministrando | tractatusdeapost00wycl=ministrando		4	accept
+35	R3	latinworks01wycl=conterant | iohanniswyclift00wyclgoog=5 | iohanniswycliftr09wycl=conferant | tractatusdeapost00wycl=conferant		4	plate
+40	R2	latinworks01wycl=diuitibus | iohanniswyclift00wyclgoog=diuil | iohanniswycliftr09wycl=diyitibus | tractatusdeapost00wycl=iiyitibus		4	accept
+58	R2	latinworks01wycl=bad | iohanniswyclift00wyclgoog=s | iohanniswycliftr09wycl=bad | tractatusdeapost00wycl=bad		4	accept
+59	R2	latinworks01wycl=sed | iohanniswyclift00wyclgoog=d | iohanniswycliftr09wycl=sed | tractatusdeapost00wycl=sed		4	accept
+61	R3a	latinworks01wycl=istud | iohanniswyclift00wyclgoog=i | iohanniswycliftr09wycl=istud | tractatusdeapost00wycl=istud		4	accept
+75	R2	latinworks01wycl=uesci | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=uesci | tractatusdeapost00wycl=uesci		4	accept
+80	R2	latinworks01wycl=eciam | iohanniswyclift00wyclgoog=eciaro | tractatusdeapost00wycl=eciam		3	accept
+81	R3	latinworks01wycl=m | iohanniswyclift00wyclgoog=i | tractatusdeapost00wycl=in		3	plate
+83	THIN	latinworks01wycl=proordinis | tractatusdeapost00wycl=propni		2	plate
+89	R4	latinworks01wycl=iistinccionis | iohanniswyclift00wyclgoog=distinccionis | iohanniswycliftr09wycl=distinccionis | tractatusdeapost00wycl=iistinccionis		4	plate
+101	R3	latinworks01wycl=11 | iohanniswyclift00wyclgoog=ii | iohanniswycliftr09wycl=11 | tractatusdeapost00wycl=ii		4	plate
+102	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=el | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+121	R2	latinworks01wycl=omnes | iohanniswyclift00wyclgoog=omnes | iohanniswycliftr09wycl=onirics | tractatusdeapost00wycl=omnes		4	accept
+129	R2	latinworks01wycl=tam | iohanniswyclift00wyclgoog=lam | iohanniswycliftr09wycl=tarn | tractatusdeapost00wycl=tam		4	accept
+131	R2	latinworks01wycl=bcquam | iohanniswyclift00wyclgoog=quam | iohanniswycliftr09wycl=l | tractatusdeapost00wycl=quam		4	accept
+137	R2	latinworks01wycl=taciturnitate | iohanniswyclift00wyclgoog=taciturao | iohanniswycliftr09wycl=taciturnitate | tractatusdeapost00wycl=taciturnitate		4	accept
+146	R6	latinworks01wycl=to | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=to		4	plate
+150	R5a	latinworks01wycl=aput | iohanniswyclift00wyclgoog=aput | iohanniswycliftr09wycl=aput | tractatusdeapost00wycl=aput		4	accept
+172	R3a	latinworks01wycl=falsum | iohanniswyclift00wyclgoog=alsum | iohanniswycliftr09wycl=faisum | tractatusdeapost00wycl=falsum		4	accept
+207	R6a	latinworks01wycl=ie | iohanniswyclift00wyclgoog=de | iohanniswycliftr09wycl=ie | tractatusdeapost00wycl=ie		4	accept
+214	R3a	latinworks01wycl=eos | iohanniswyclift00wyclgoog=eos | iohanniswycliftr09wycl=cos | tractatusdeapost00wycl=eos		4	accept
+217	R2	latinworks01wycl=lpsi | iohanniswyclift00wyclgoog=ipsi | iohanniswycliftr09wycl=ipsi | tractatusdeapost00wycl=tpst		4	accept
+218	R4a	latinworks01wycl=mtendere | iohanniswyclift00wyclgoog=intendere | iohanniswycliftr09wycl=mtendcre | tractatusdeapost00wycl=mtendere		4	accept
+222	R3	latinworks01wycl=yocis | iohanniswyclift00wyclgoog=uods | iohanniswycliftr09wycl=uocis | tractatusdeapost00wycl=cls		4	plate
+243	R4	latinworks01wycl=lustincet | iohanniswyclift00wyclgoog=iustificet | iohanniswycliftr09wycl=utstilicet | tractatusdeapost00wycl=lustincet		4	plate
+246	R6a	latinworks01wycl=m | iohanniswyclift00wyclgoog=in | iohanniswycliftr09wycl=m | tractatusdeapost00wycl=m		4	accept

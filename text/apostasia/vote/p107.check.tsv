@@ -1,0 +1,57 @@
+pos	rule	forms	support	voters	resolution
+4	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | tractatusdeapost00wycl=nec		3	plate
+25	R5	latinworks01wycl=ldemque | iohanniswyclift00wyclgoog=itlemque | tractatusdeapost00wycl=ldemque		3	plate
+28	R4a	latinworks01wycl=ldemque | iohanniswyclift00wyclgoog=idemque | tractatusdeapost00wycl=ldemque		3	accept
+49	R3	latinworks01wycl=cras | iohanniswyclift00wyclgoog=eras | tractatusdeapost00wycl=cras		3	plate
+54	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | tractatusdeapost00wycl=nec		3	plate
+70	R5	latinworks01wycl=offerrimus | iohanniswyclift00wyclgoog=offerrimus | tractatusdeapost00wycl=offerrimus		3	plate
+124	R2	latinworks01wycl=oblatum | iohanniswyclift00wyclgoog=obssiatqinquotiiie | tractatusdeapost00wycl=oblatum		3	accept
+125	R2	latinworks01wycl=quotidie | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=quotidie		3	accept
+141	R5	latinworks01wycl=mtencionis | iohanniswyclift00wyclgoog=iniencionis | tractatusdeapost00wycl=mtencionis		3	plate
+143	R3	latinworks01wycl=negare | iohanniswyclift00wyclgoog=negate | tractatusdeapost00wycl=negare		3	plate
+145	R2	latinworks01wycl=esse | iohanniswyclift00wyclgoog=corporeabutiheseword | tractatusdeapost00wycl=esse		3	accept
+146	R2	latinworks01wycl=corporea | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=corporea		3	accept
+153	THIN	latinworks01wycl=illa | tractatusdeapost00wycl=illa		2	plate
+154	THIN	latinworks01wycl=in | tractatusdeapost00wycl=in		2	plate
+155	THIN	latinworks01wycl=figura | tractatusdeapost00wycl=figura		2	plate
+156	THIN	latinworks01wycl=unum | tractatusdeapost00wycl=unum		2	plate
+162	R3	latinworks01wycl=sunt | iohanniswyclift00wyclgoog=su | tractatusdeapost00wycl=sunt		3	plate
+168	R4a	latinworks01wycl=lta | iohanniswyclift00wyclgoog=ita | tractatusdeapost00wycl=lta		3	accept
+169	R4	latinworks01wycl=mtelligunt | iohanniswyclift00wyclgoog=intelligutit | tractatusdeapost00wycl=lntelhgunt		3	plate
+171	R2	latinworks01wycl=multa | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=multa		3	accept
+172	R2	latinworks01wycl=esse | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=esse		3	accept
+177	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | tractatusdeapost00wycl=nec		3	plate
+179	R3	latinworks01wycl=sacrificium | iohanniswyclift00wyclgoog=sat | tractatusdeapost00wycl=sacrificium		3	plate
+180	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=et		3	accept
+187	R2	latinworks01wycl=sed | iohanniswyclift00wyclgoog=iua | tractatusdeapost00wycl=sed		3	accept
+188	R2	latinworks01wycl=omnia | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=omnia		3	accept
+189	R2	latinworks01wycl=illa | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=illa		3	accept
+212	R2	latinworks01wycl=non | iohanniswyclift00wyclgoog=bd | tractatusdeapost00wycl=non		3	accept
+225	THIN	latinworks01wycl=hoc | tractatusdeapost00wycl=hoc		2	plate
+226	THIN	latinworks01wycl=sacramentum | tractatusdeapost00wycl=sacramentum		2	plate
+227	THIN	latinworks01wycl=est | tractatusdeapost00wycl=est		2	plate
+228	THIN	latinworks01wycl=pure | tractatusdeapost00wycl=pure		2	plate
+235	R2	latinworks01wycl=sit | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=sit		3	accept
+236	R2	latinworks01wycl=ueraciter | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=ueraciter		3	accept
+243	R2	latinworks01wycl=christi | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=christi		3	accept
+264	R3	latinworks01wycl=et | iohanniswyclift00wyclgoog=ei | tractatusdeapost00wycl=et		3	plate
+274	R2	latinworks01wycl=ut | iohanniswyclift00wyclgoog=ul | tractatusdeapost00wycl=ut		3	accept
+314	R3	latinworks01wycl=catholici | iohanniswyclift00wyclgoog=catholic | tractatusdeapost00wycl=catholici		3	plate
+321	EDGE	latinworks01wycl=duplex | tractatusdeapost00wycl=duplex		2	accept
+322	EDGE	latinworks01wycl=substancia | tractatusdeapost00wycl=substancia		2	accept
+323	THIN	latinworks01wycl=scihcet | tractatusdeapost00wycl=scihcet		2	plate
+324	EDGE	latinworks01wycl=deitas | tractatusdeapost00wycl=deitas		2	accept
+325	EDGE	latinworks01wycl=et | tractatusdeapost00wycl=et		2	accept
+326	EDGE	latinworks01wycl=humanitas | tractatusdeapost00wycl=humanitas		2	accept
+327	EDGE	latinworks01wycl=et | tractatusdeapost00wycl=et		2	accept
+328	EDGE	latinworks01wycl=sic | tractatusdeapost00wycl=sic		2	accept
+329	EDGE	latinworks01wycl=creator | tractatusdeapost00wycl=creator		2	accept
+330	EDGE	latinworks01wycl=et | tractatusdeapost00wycl=et		2	accept
+331	EDGE	latinworks01wycl=creatura | tractatusdeapost00wycl=creatura		2	accept
+332	EDGE	latinworks01wycl=sic | tractatusdeapost00wycl=sic		2	accept
+333	EDGE	latinworks01wycl=sacramentum | tractatusdeapost00wycl=sacramentum		2	accept
+334	EDGE	latinworks01wycl=altaris | tractatusdeapost00wycl=altaris		2	accept
+335	EDGE	latinworks01wycl=in | tractatusdeapost00wycl=in		2	accept
+336	EDGE	latinworks01wycl=natura | tractatusdeapost00wycl=natura		2	accept
+337	EDGE	latinworks01wycl=non | tractatusdeapost00wycl=non		2	accept
+338	EDGE	latinworks01wycl=est | tractatusdeapost00wycl=est		2	accept

@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+20	INS	oraret	3	4	accept
+22	R3	latinworks01wycl=illa | iohanniswyclift00wyclgoog=ilia | iohanniswycliftr09wycl=ilia | tractatusdeapost00wycl=illa		4	plate
+27	INS	quia	3	4	accept
+32	R2	latinworks01wycl=doctoribus | iohanniswyclift00wyclgoog=doctoribus | iohanniswycliftr09wycl=ioctonbus | tractatusdeapost00wycl=doctonbus		4	accept
+34	INS?	logice for	2	4	plate
+41	INS	facere	3	4	accept
+43	R3a	latinworks01wycl=ghristi | iohanniswyclift00wyclgoog=christi | iohanniswycliftr09wycl=christi | tractatusdeapost00wycl=christi		4	accept
+50	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+58	INS	racio	3	4	accept
+60	R4	latinworks01wycl=q | iohanniswyclift00wyclgoog=y | iohanniswycliftr09wycl=g | tractatusdeapost00wycl=q		4	plate
+66	R5a	latinworks01wycl=on | iohanniswyclift00wyclgoog=on | iohanniswycliftr09wycl=on | tractatusdeapost00wycl=on		4	accept
+67	R5a	latinworks01wycl=the | iohanniswyclift00wyclgoog=the | iohanniswycliftr09wycl=the | tractatusdeapost00wycl=the		4	accept
+68	R5a	latinworks01wycl=ms | iohanniswyclift00wyclgoog=ms | iohanniswycliftr09wycl=ms | tractatusdeapost00wycl=ms		4	accept
+70	R5a	latinworks01wycl=c | iohanniswyclift00wyclgoog=c | iohanniswycliftr09wycl=c | tractatusdeapost00wycl=c		4	accept
+71	INS	opraw	3	4	accept
+71	NW	latinworks01wycl=tho | iohanniswyclift00wyclgoog=tho | iohanniswycliftr09wycl=tho | tractatusdeapost00wycl=tho		4	plate
+75	R5	latinworks01wycl=improue | iohanniswyclift00wyclgoog=improue | iohanniswycliftr09wycl=improue		3	plate
+76	R5	latinworks01wycl=upon | iohanniswyclift00wyclgoog=upon | iohanniswycliftr09wycl=upon		3	plate
+77	THIN	latinworks01wycl=thafmonk		1	plate

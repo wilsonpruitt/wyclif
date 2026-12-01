@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+5	R2	latinworks01wycl=supponendum | iohanniswyclift00wyclgoog=suppocum | iohanniswycliftr09wycl=supponendum | tractatusdeapost00wycl=supponendum		4	accept
+12	R2	latinworks01wycl=n | iohanniswyclift00wyclgoog=iii | iohanniswycliftr09wycl=m | tractatusdeapost00wycl=in		4	accept
+15	R3	latinworks01wycl=illa | iohanniswyclift00wyclgoog=ilia | iohanniswycliftr09wycl=ilia | tractatusdeapost00wycl=illa		4	plate
+19	R5a	latinworks01wycl=panitas | iohanniswyclift00wyclgoog=panitas | iohanniswycliftr09wycl=panitas | tractatusdeapost00wycl=panitas		4	accept
+23	R3	latinworks01wycl=3us | iohanniswyclift00wyclgoog=3 | iohanniswycliftr09wycl=31s | tractatusdeapost00wycl=3us		4	plate
+28	R3a	latinworks01wycl=eukanstia | iohanniswyclift00wyclgoog=eukaristia | iohanniswycliftr09wycl=eukanstia | tractatusdeapost00wycl=eukanstia		4	accept
+58	R3a	latinworks01wycl=ecclesie | iohanniswyclift00wyclgoog=ecclcsie | iohanniswycliftr09wycl=ecclesie | tractatusdeapost00wycl=ecclesie		4	accept
+69	R3a	latinworks01wycl=ghristi | iohanniswyclift00wyclgoog=christi | iohanniswycliftr09wycl=christi | tractatusdeapost00wycl=christi		4	accept
+72	R3a	latinworks01wycl=ghristi | iohanniswyclift00wyclgoog=christi | iohanniswycliftr09wycl=christi | tractatusdeapost00wycl=christi		4	accept
+85	R3a	latinworks01wycl=m | iohanniswyclift00wyclgoog=in | iohanniswycliftr09wycl=111 | tractatusdeapost00wycl=in		4	accept
+136	R3	latinworks01wycl=illa | iohanniswyclift00wyclgoog=ilia | iohanniswycliftr09wycl=ilia | tractatusdeapost00wycl=illa		4	plate
+139	R3a	latinworks01wycl=non | iohanniswyclift00wyclgoog=ion | iohanniswycliftr09wycl=non | tractatusdeapost00wycl=non		4	accept
+140	R4	latinworks01wycl=yirtute | iohanniswyclift00wyclgoog=uirtute | iohanniswycliftr09wycl=uirtute | tractatusdeapost00wycl=yirtute		4	plate
+178	R2	latinworks01wycl=quem | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=quern | tractatusdeapost00wycl=quem		4	accept

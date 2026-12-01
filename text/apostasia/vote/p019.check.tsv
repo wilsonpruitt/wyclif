@@ -1,0 +1,32 @@
+pos	rule	forms	support	voters	resolution
+0	HEAD	De Symonia Religiosorum.			plate
+10	R3a	latinworks01wycl=possunt | iohanniswyclift00wyclgoog=possum | iohanniswycliftr09wycl=possunt | tractatusdeapost00wycl=possunt		4	accept
+15	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+17	R3	latinworks01wycl=qum | iohanniswyclift00wyclgoog=quia | iohanniswycliftr09wycl=quin | tractatusdeapost00wycl=quin		4	plate
+64	R3a	latinworks01wycl=alia | iohanniswyclift00wyclgoog=alii | iohanniswycliftr09wycl=alia | tractatusdeapost00wycl=alia		4	accept
+65	R2	latinworks01wycl=autem | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=autem | tractatusdeapost00wycl=autem		4	accept
+66	R2	latinworks01wycl=sunt | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=sunt | tractatusdeapost00wycl=sunt		4	accept
+67	R2	latinworks01wycl=nominetenus | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=nominetenus | tractatusdeapost00wycl=nominetenus		4	accept
+78	R3	latinworks01wycl=multiphcantur | iohanniswyclift00wyclgoog=multipli | iohanniswycliftr09wycl=multiphcantur | tractatusdeapost00wycl=multiplicantur		4	plate
+83	R3a	latinworks01wycl=suppono | iohanniswyclift00wyclgoog=supponi | iohanniswycliftr09wycl=suppono | tractatusdeapost00wycl=suppono		4	accept
+86	R2	latinworks01wycl=comittitur | iohanniswyclift00wyclgoog=quandocuoque | iohanniswycliftr09wycl=comittitur | tractatusdeapost00wycl=comittitur		4	accept
+87	R2	latinworks01wycl=quandocunque | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=quandocunque | tractatusdeapost00wycl=quandocunque		4	accept
+88	R2	latinworks01wycl=quis | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=quis | tractatusdeapost00wycl=quis		4	accept
+89	R2	latinworks01wycl=in | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=in | tractatusdeapost00wycl=∅		4	accept
+90	R2	latinworks01wycl=mortali | iohanniswyclift00wyclgoog=mortali | iohanniswycliftr09wycl=mortali | tractatusdeapost00wycl=∅		4	accept
+93	R2	latinworks01wycl=quia | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=quia | tractatusdeapost00wycl=quia		4	accept
+100	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=sooai | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+101	R2	latinworks01wycl=hoc | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=hoc | tractatusdeapost00wycl=hoc		4	accept
+102	R2	latinworks01wycl=sonat | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=sonat | tractatusdeapost00wycl=sonat		4	accept
+113	R3a	latinworks01wycl=non | iohanniswyclift00wyclgoog=nun | iohanniswycliftr09wycl=non | tractatusdeapost00wycl=non		4	accept
+123	R3a	latinworks01wycl=tamen | iohanniswyclift00wyclgoog=i | iohanniswycliftr09wycl=tamen | tractatusdeapost00wycl=tamen		4	accept
+129	R3a	latinworks01wycl=in | iohanniswyclift00wyclgoog=i | iohanniswycliftr09wycl=in | tractatusdeapost00wycl=in		4	accept
+130	R2	latinworks01wycl=exproprietarie | iohanniswyclift00wyclgoog=ihpnetarie | iohanniswycliftr09wycl=exproprietarie | tractatusdeapost00wycl=exprooprietarie		4	accept
+138	R2	latinworks01wycl=quia | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=quia | tractatusdeapost00wycl=quia		4	accept
+151	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+152	R2	latinworks01wycl=istis | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=istis | tractatusdeapost00wycl=istis		4	accept
+165	R3a	latinworks01wycl=tidem | iohanniswyclift00wyclgoog=fidem | iohanniswycliftr09wycl=idem | tractatusdeapost00wycl=fidem		4	accept
+167	R3a	latinworks01wycl=et | iohanniswyclift00wyclgoog=ec | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+173	R3a	latinworks01wycl=et | iohanniswyclift00wyclgoog=et | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=ei		4	accept
+180	R2	latinworks01wycl=de | iohanniswycliftr09wycl=lie | tractatusdeapost00wycl=de		3	accept
+184	R5	latinworks01wycl=abdef | iohanniswycliftr09wycl=abdef | tractatusdeapost00wycl=abdef		3	plate

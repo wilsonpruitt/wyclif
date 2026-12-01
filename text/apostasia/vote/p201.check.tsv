@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks01wycl=plebem | iohanniswycliftr09wycl=plebem		2	accept
+1	EDGE	latinworks01wycl=in | iohanniswycliftr09wycl=in		2	accept
+2	EDGE	latinworks01wycl=fide | iohanniswycliftr09wycl=fide		2	accept
+5	R3	latinworks01wycl=testantur | iohanniswycliftr09wycl=testamur | tractatusdeapost00wycl=testantur		3	plate
+19	R3a	latinworks01wycl=peruerso | iohanniswyclift00wyclgoog=peruerse | iohanniswycliftr09wycl=peruerso | tractatusdeapost00wycl=peruerso		4	accept
+33	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=el | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+41	R3a	latinworks01wycl=xius | iohanniswyclift00wyclgoog=xi | iohanniswycliftr09wycl=xius | tractatusdeapost00wycl=xius		4	accept
+54	R2	latinworks01wycl=temporales | iohanniswyclift00wyclgoog=letnporalea | iohanniswycliftr09wycl=temporales | tractatusdeapost00wycl=temporales		4	accept
+109	R3a	latinworks01wycl=angelus | iohanniswyclift00wyclgoog=angelus | iohanniswycliftr09wycl=i | tractatusdeapost00wycl=angelus		4	accept
+135	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+139	R3	latinworks01wycl=diene | iohanniswyclift00wyclgoog=digae | iohanniswycliftr09wycl=diene | tractatusdeapost00wycl=digne		4	plate
+153	R2	latinworks01wycl=omnibus | iohanniswyclift00wyclgoog=amoibus | iohanniswycliftr09wycl=omnibus | tractatusdeapost00wycl=omnibus		4	accept
+162	R2	latinworks01wycl=non | iohanniswyclift00wyclgoog=noo | iohanniswycliftr09wycl=non | tractatusdeapost00wycl=non		4	accept
+212	NW	latinworks01wycl=operac | iohanniswyclift00wyclgoog=operacio | iohanniswycliftr09wycl=operac | tractatusdeapost00wycl=operac		4	plate
+231	R5a	latinworks01wycl=romano | iohanniswyclift00wyclgoog=romano | iohanniswycliftr09wycl=romano | tractatusdeapost00wycl=romano		4	accept
+240	R3	latinworks01wycl=illa | iohanniswyclift00wyclgoog=ilia | iohanniswycliftr09wycl=ilia | tractatusdeapost00wycl=illa		4	plate
+267	R5a	latinworks01wycl=hde | iohanniswyclift00wyclgoog=lide | iohanniswycliftr09wycl=tide | tractatusdeapost00wycl=hde		4	accept

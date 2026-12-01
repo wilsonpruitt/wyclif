@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks01wycl=gregorius | tractatusdeapost00wycl=gregorius		2	accept
+1	EDGE	latinworks01wycl=multa | tractatusdeapost00wycl=multa		2	accept
+3	R5	latinworks01wycl=comoda | iohanniswycliftr09wycl=comoda | tractatusdeapost00wycl=comoda		3	plate
+5	THIN	latinworks01wycl=for | iohanniswycliftr09wycl=for		2	plate
+6	THIN	latinworks01wycl=the | iohanniswycliftr09wycl=the		2	plate
+7	THIN	latinworks01wycl=root | iohanniswycliftr09wycl=root		2	plate
+9	R3	latinworks01wycl=illa | iohanniswycliftr09wycl=ilia | tractatusdeapost00wycl=illa		3	plate
+13	R2	latinworks01wycl=et | iohanniswycliftr09wycl=ht | tractatusdeapost00wycl=et		3	accept
+16	R3	latinworks01wycl=batandyetthe | iohanniswycliftr09wycl=bad | tractatusdeapost00wycl=priuatos		3	plate
+22	THIN	latinworks01wycl=offshoots | iohanniswycliftr09wycl=s1		2	plate
+23	THIN	latinworks01wycl=holy | iohanniswycliftr09wycl=∅		2	plate
+24	THIN	latinworks01wycl=and | iohanniswycliftr09wycl=∅		2	plate
+25	THIN	latinworks01wycl=glorious | iohanniswycliftr09wycl=∅		2	plate
+26	THIN	latinworks01wycl=as | iohanniswycliftr09wycl=∅		2	plate
+34	EDGE	latinworks01wycl=in | iohanniswycliftr09wycl=in		2	accept
+35	THIN	latinworks01wycl=us | iohanniswycliftr09wycl=us		2	plate
+36	THIN	latinworks01wycl=chiidren		1	plate

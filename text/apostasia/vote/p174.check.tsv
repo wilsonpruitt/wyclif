@@ -1,0 +1,81 @@
+pos	rule	forms	support	voters	resolution
+7	NW	latinworks01wycl=accin | iohanniswyclift00wyclgoog=accin | iohanniswycliftr09wycl=accidcucium | tractatusdeapost00wycl=accin		4	plate
+8	R2	latinworks01wycl=dencium | iohanniswyclift00wyclgoog=iencium | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=dencium		4	accept
+18	R3a	latinworks01wycl=him | iohanniswyclift00wyclgoog=111 | iohanniswycliftr09wycl=iiim | tractatusdeapost00wycl=iiim		4	accept
+20	R2	latinworks01wycl=cimi | iohanniswyclift00wyclgoog=cum | iohanniswycliftr09wycl=cum | tractatusdeapost00wycl=cnm		4	accept
+29	R3a	latinworks01wycl=et | iohanniswyclift00wyclgoog=ei | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+31	R2	latinworks01wycl=uerificari | iohanniswyclift00wyclgoog=uerifie | iohanniswycliftr09wycl=uerificari | tractatusdeapost00wycl=uerihcari		4	accept
+32	R3a	latinworks01wycl=in | iohanniswyclift00wyclgoog=i | iohanniswycliftr09wycl=m | tractatusdeapost00wycl=in		4	accept
+48	R2	latinworks01wycl=assumitur | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=assumitur | tractatusdeapost00wycl=assumitur		4	accept
+49	R2	latinworks01wycl=cum | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=cum | tractatusdeapost00wycl=cum		4	accept
+58	R3	latinworks01wycl=uotum | iohanniswycliftr09wycl=notum | tractatusdeapost00wycl=notum		3	plate
+67	R3a	latinworks01wycl=mirificare | iohanniswyclift00wyclgoog=i | iohanniswycliftr09wycl=mirificare | tractatusdeapost00wycl=mirificare		4	accept
+74	R3a	latinworks01wycl=sine | iohanniswyclift00wyclgoog=sin | iohanniswycliftr09wycl=sine | tractatusdeapost00wycl=sine		4	accept
+80	R3a	latinworks01wycl=et | iohanniswyclift00wyclgoog=ex | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+81	R3a	latinworks01wycl=quantum | iohanniswyclift00wyclgoog=1 | iohanniswycliftr09wycl=quantum | tractatusdeapost00wycl=quantum		4	accept
+87	R4	latinworks01wycl=lpsum | iohanniswyclift00wyclgoog=inteihoc | iohanniswycliftr09wycl=ipsum | tractatusdeapost00wycl=lpsum		4	plate
+88	R2	latinworks01wycl=mtelligere | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=mtelbutsere | tractatusdeapost00wycl=intelligere		4	accept
+89	R2	latinworks01wycl=hoc | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=noc | tractatusdeapost00wycl=hoc		4	accept
+90	R2	latinworks01wycl=non | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=non | tractatusdeapost00wycl=non		4	accept
+96	R3a	latinworks01wycl=quod | iohanniswyclift00wyclgoog=quoi | iohanniswycliftr09wycl=quod | tractatusdeapost00wycl=quod		4	accept
+97	R2	latinworks01wycl=rrimis | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=nimis | tractatusdeapost00wycl=nmiis		4	accept
+99	R6a	latinworks01wycl=glosant | iohanniswyclift00wyclgoog=gl | iohanniswycliftr09wycl=elosant | tractatusdeapost00wycl=glosant		4	accept
+109	R4a	latinworks01wycl=lta | iohanniswycliftr09wycl=ita | tractatusdeapost00wycl=lta		3	accept
+111	R5	latinworks01wycl=memona | iohanniswycliftr09wycl=memona | tractatusdeapost00wycl=memona		3	plate
+113	R4a	latinworks01wycl=uentatem | iohanniswyclift00wyclgoog=uerilatem | iohanniswycliftr09wycl=uentatem | tractatusdeapost00wycl=ueritatem		4	accept
+116	R3a	latinworks01wycl=eukaristia | iohanniswyclift00wyclgoog=e | iohanniswycliftr09wycl=eukaristia | tractatusdeapost00wycl=eukaristia		4	accept
+118	R3a	latinworks01wycl=dicto | iohanniswyclift00wyclgoog=dicio | iohanniswycliftr09wycl=dicto | tractatusdeapost00wycl=dicto		4	accept
+131	R2	latinworks01wycl=sacramentum | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=sacramentum | tractatusdeapost00wycl=sacramentum		4	accept
+136	R2	latinworks01wycl=etbio3l | iohanniswyclift00wyclgoog=nuuibi | iohanniswycliftr09wycl=etbio | tractatusdeapost00wycl=et		4	accept
+137	R2	latinworks01wycl=nullibi | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=riullibi | tractatusdeapost00wycl=nulhbi		4	accept
+139	R3a	latinworks01wycl=ideo | iohanniswyclift00wyclgoog=idea | iohanniswycliftr09wycl=ideo | tractatusdeapost00wycl=ideo		4	accept
+147	R5	latinworks01wycl=glosant | iohanniswycliftr09wycl=glosant | tractatusdeapost00wycl=glosant		3	plate
+152	R5	latinworks01wycl=glosare | iohanniswyclift00wyclgoog=glosgre | tractatusdeapost00wycl=glosare		3	plate
+153	R3	latinworks01wycl=innocencium | iohanniswyclift00wyclgoog=ini | tractatusdeapost00wycl=innocencium		3	plate
+162	R4a	latinworks01wycl=m | iohanniswycliftr09wycl=in | tractatusdeapost00wycl=m		3	accept
+169	R4	latinworks01wycl=lno | iohanniswycliftr09wycl=qud | tractatusdeapost00wycl=quoa		3	plate
+170	R4	latinworks01wycl=slt | iohanniswycliftr09wycl=sil | tractatusdeapost00wycl=slt		3	plate
+171	R5	latinworks01wycl=sme | iohanniswycliftr09wycl=sme | tractatusdeapost00wycl=sme		3	plate
+179	R2	latinworks01wycl=suam | iohanniswyclift00wyclgoog=am | iohanniswycliftr09wycl=suam | tractatusdeapost00wycl=suam		4	accept
+183	R2	latinworks01wycl=constat | iohanniswyclift00wyclgoog=constat | iohanniswycliftr09wycl=constat | tractatusdeapost00wycl=accidents		4	accept
+186	R2	latinworks01wycl=sensus | iohanniswyclift00wyclgoog=leosus | iohanniswycliftr09wycl=sensus | tractatusdeapost00wycl=sensus		4	accept
+187	R3a	latinworks01wycl=nctus | iohanniswyclift00wyclgoog=fictus | iohanniswycliftr09wycl=rictus | tractatusdeapost00wycl=fictus		4	accept
+191	R2	latinworks01wycl=ndea | iohanniswyclift00wyclgoog=lidei | iohanniswycliftr09wycl=hdei | tractatusdeapost00wycl=fidei		4	accept
+192	R3	latinworks01wycl=eo | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=ideo | tractatusdeapost00wycl=ideo		4	plate
+193	R2	latinworks01wycl=cnc | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=dicit | tractatusdeapost00wycl=dicit		4	accept
+199	R5a	latinworks01wycl=glosant | iohanniswyclift00wyclgoog=glosant | iohanniswycliftr09wycl=glosant | tractatusdeapost00wycl=glosant		4	accept
+200	R3	latinworks01wycl=in | iohanniswyclift00wyclgoog=ia | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=augustinum		4	plate
+201	R2	latinworks01wycl=aueustinum | iohanniswyclift00wyclgoog=aubustinum | iohanniswycliftr09wycl=aueustinum | tractatusdeapost00wycl=∅		4	accept
+210	R3a	latinworks01wycl=sic | iohanniswyclift00wyclgoog=si | iohanniswycliftr09wycl=sic | tractatusdeapost00wycl=sic		4	accept
+211	R4	latinworks01wycl=llli | iohanniswyclift00wyclgoog=iui | iohanniswycliftr09wycl=1ii1 | tractatusdeapost00wycl=1ii1		4	plate
+212	NW	latinworks01wycl=glosantur | iohanniswyclift00wyclgoog=glosantur | iohanniswycliftr09wycl=glosantur | tractatusdeapost00wycl=glosantur		4	plate
+213	R3a	latinworks01wycl=quod | iohanniswyclift00wyclgoog=quoi | iohanniswycliftr09wycl=quod | tractatusdeapost00wycl=quod		4	accept
+219	R2	latinworks01wycl=impossibiliter | iohanniswyclift00wyclgoog=m | iohanniswycliftr09wycl=impossibiliter | tractatusdeapost00wycl=impossibiliter		4	accept
+226	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+237	R6a	latinworks01wycl=are | iohanniswyclift00wyclgoog=el | iohanniswycliftr09wycl=are | tractatusdeapost00wycl=are		4	accept
+238	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+253	R3a	latinworks01wycl=nimis | iohanniswyclift00wyclgoog=nimis | iohanniswycliftr09wycl=minis | tractatusdeapost00wycl=nimis		4	accept
+254	R2	latinworks01wycl=eyls | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=euis | tractatusdeapost00wycl=ieuis		4	accept
+255	R2	latinworks01wycl=est | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=est | tractatusdeapost00wycl=est		4	accept
+280	R4	latinworks01wycl=and | iohanniswyclift00wyclgoog=and | tractatusdeapost00wycl=dm		3	plate
+281	R2	latinworks01wycl=diu | iohanniswyclift00wyclgoog=diu | tractatusdeapost00wycl=∅		3	accept
+283	R2	latinworks01wycl=i | iohanniswycliftr09wycl=i | tractatusdeapost00wycl=∅		3	accept
+290	R2	latinworks01wycl=cum | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=cum | tractatusdeapost00wycl=cum		4	accept
+291	R2	latinworks01wycl=ps | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=ps | tractatusdeapost00wycl=ps		4	accept
+292	R2	latinworks01wycl=nims | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=mmis | tractatusdeapost00wycl=nimis		4	accept
+293	R2	latinworks01wycl=sinistre | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=sinistre | tractatusdeapost00wycl=sinistre		4	accept
+294	R5a	latinworks01wycl=glosant | iohanniswyclift00wyclgoog=glosant | iohanniswycliftr09wycl=glosant | tractatusdeapost00wycl=glosant		4	accept
+298	R3a	latinworks01wycl=sanctis | iohanniswyclift00wyclgoog=i | iohanniswycliftr09wycl=sanctis | tractatusdeapost00wycl=sanctis		4	accept
+299	R2	latinworks01wycl=in | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=in | tractatusdeapost00wycl=in		4	accept
+300	R2	latinworks01wycl=ista | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=ista | tractatusdeapost00wycl=ista		4	accept
+301	R2	latinworks01wycl=materia | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=materia | tractatusdeapost00wycl=materia		4	accept
+305	R3a	latinworks01wycl=sibi | iohanniswyclift00wyclgoog=sibi | iohanniswycliftr09wycl=si | tractatusdeapost00wycl=sibi		4	accept
+307	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+321	EDGE	latinworks01wycl=nec | tractatusdeapost00wycl=nec		2	accept
+322	EDGE	latinworks01wycl=est | tractatusdeapost00wycl=est		2	accept
+323	THIN	latinworks01wycl=difhniendum		1	plate
+324	EDGE	latinworks01wycl=quod		1	accept
+325	EDGE	latinworks01wycl=aliquis		1	accept
+326	EDGE	latinworks01wycl=corum		1	accept
+327	EDGE	latinworks01wycl=moriebatur		1	accept
+328	EDGE	latinworks01wycl=in		1	accept

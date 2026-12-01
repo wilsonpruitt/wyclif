@@ -1,0 +1,27 @@
+pos	rule	forms	support	voters	resolution
+4	R2	latinworks01wycl=in | iohanniswyclift00wyclgoog=la | iohanniswycliftr09wycl=in | tractatusdeapost00wycl=in		4	accept
+5	R6a	latinworks01wycl=hiis | iohanniswyclift00wyclgoog=hiu | iohanniswycliftr09wycl=hiis | tractatusdeapost00wycl=hiis		4	accept
+11	R2	latinworks01wycl=publicaret | iohanniswyclift00wyclgoog=publicnrci | iohanniswycliftr09wycl=publicaret | tractatusdeapost00wycl=publicaret		4	accept
+17	R2	latinworks01wycl=fide | iohanniswyclift00wyclgoog=lidc | iohanniswycliftr09wycl=fide | tractatusdeapost00wycl=fide		4	accept
+31	R3a	latinworks01wycl=in | iohanniswyclift00wyclgoog=hi | iohanniswycliftr09wycl=in | tractatusdeapost00wycl=in		4	accept
+36	R2	latinworks01wycl=sensum | iohanniswyclift00wyclgoog=sciisum | iohanniswycliftr09wycl=sensum | tractatusdeapost00wycl=sensum		4	accept
+40	R3a	latinworks01wycl=est | iohanniswyclift00wyclgoog=est | iohanniswycliftr09wycl=es | tractatusdeapost00wycl=est		4	accept
+41	R2	latinworks01wycl=de | iohanniswyclift00wyclgoog=de | iohanniswycliftr09wycl=ig | tractatusdeapost00wycl=de		4	accept
+50	R2	latinworks01wycl=millenarii | iohanniswyclift00wyclgoog=millenarii | iohanniswycliftr09wycl=mulenani | tractatusdeapost00wycl=millenarii		4	accept
+52	R3a	latinworks01wycl=ecclesie | iohanniswyclift00wyclgoog=ecclcsie | iohanniswycliftr09wycl=ecclesie | tractatusdeapost00wycl=ecclesie		4	accept
+68	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+81	R2	latinworks01wycl=pompa | iohanniswyclift00wyclgoog=pontpa | iohanniswycliftr09wycl=pompa | tractatusdeapost00wycl=pompa		4	accept
+88	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+97	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+98	R2	latinworks01wycl=mouet | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=mouet | tractatusdeapost00wycl=mouet		4	accept
+104	R2	latinworks01wycl=sanctitate | iohanniswyclift00wyclgoog=sanctiprepollenles | iohanniswycliftr09wycl=sanctitate | tractatusdeapost00wycl=sanctitate		4	accept
+105	R3	latinworks01wycl=et | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=ei | tractatusdeapost00wycl=et		4	plate
+106	R2	latinworks01wycl=sciencia | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=sciencia | tractatusdeapost00wycl=sciencia		4	accept
+107	R2	latinworks01wycl=prepollentes | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=prepollentes | tractatusdeapost00wycl=prepollentes		4	accept
+109	R3a	latinworks01wycl=ex | iohanniswyclift00wyclgoog=es | iohanniswycliftr09wycl=ex | tractatusdeapost00wycl=ex		4	accept
+121	R3a	latinworks01wycl=dei | iohanniswyclift00wyclgoog=dei | iohanniswycliftr09wycl=ei | tractatusdeapost00wycl=dei		4	accept
+123	R3a	latinworks01wycl=et | iohanniswyclift00wyclgoog=ec | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+127	R5a	latinworks01wycl=adam | iohanniswyclift00wyclgoog=adam | iohanniswycliftr09wycl=adam | tractatusdeapost00wycl=adam		4	accept
+130	R5a	latinworks01wycl=abraham | iohanniswyclift00wyclgoog=abraham | iohanniswycliftr09wycl=abraham | tractatusdeapost00wycl=abraham		4	accept
+151	R3a	latinworks01wycl=proporcionabiliter | iohanniswyclift00wyclgoog=propor | iohanniswycliftr09wycl=proporcionabiliter | tractatusdeapost00wycl=proporcionabiliter		4	accept
+188	THIN	latinworks01wycl=frucobicitur		1	plate

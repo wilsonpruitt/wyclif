@@ -1,0 +1,44 @@
+pos	rule	forms	support	voters	resolution
+6	R4	latinworks01wycl=whatdifficulties | iohanniswycliftr09wycl=what | tractatusdeapost00wycl=whatdifficultics		3	plate
+7	R4	latinworks01wycl=se | iohanniswycliftr09wycl=difficulties | tractatusdeapost00wycl=∅		3	plate
+13	R3	latinworks01wycl=franciscans | iohanniswycliftr09wycl=mi | tractatusdeapost00wycl=i		3	plate
+14	R4	latinworks01wycl=honorium | iohanniswycliftr09wycl=prandscans | tractatusdeapost00wycl=frandscans		3	plate
+15	R2	latinworks01wycl=iiim | iohanniswycliftr09wycl=iii111 | tractatusdeapost00wycl=iiim		3	accept
+20	THIN	latinworks01wycl=before		1	plate
+21	EDGE	latinworks01wycl=under		1	accept
+22	THIN	latinworks01wycl=m		1	plate
+26	R2	latinworks01wycl=taliter | iohanniswyclift00wyclgoog=callter | iohanniswycliftr09wycl=tauter | tractatusdeapost00wycl=tahter		4	accept
+29	R4a	latinworks01wycl=ordmes | iohanniswycliftr09wycl=ordines | tractatusdeapost00wycl=ordmes		3	accept
+32	R6	latinworks01wycl=prophani | iohanniswyclift00wyclgoog=prophani | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	plate
+38	R3	latinworks01wycl=smore | iohanniswyclift00wyclgoog=diffusio | iohanniswycliftr09wycl=art | tractatusdeapost00wycl=more		4	plate
+46	THIN	latinworks01wycl=sufficit | tractatusdeapost00wycl=sufficit		2	plate
+47	THIN	latinworks01wycl=complex | tractatusdeapost00wycl=compiex		2	plate
+48	THIN	latinworks01wycl=a | tractatusdeapost00wycl=a		2	plate
+49	THIN	latinworks01wycl=r | tractatusdeapost00wycl=∅		2	plate
+50	THIN	latinworks01wycl=m | tractatusdeapost00wycl=∅		2	plate
+51	THIN	latinworks01wycl=whole | tractatusdeapost00wycl=∅		2	plate
+52	THIN	latinworks01wycl=htetimc | tractatusdeapost00wycl=∅		2	plate
+55	NW	latinworks01wycl=cenmonias | iohanniswyclift00wyclgoog=cerimonias | iohanniswycliftr09wycl=cenmonias | tractatusdeapost00wycl=cenmonias		4	plate
+60	R3a	latinworks01wycl=is | iohanniswyclift00wyclgoog=cognoscere | iohanniswycliftr09wycl=is | tractatusdeapost00wycl=is		4	accept
+61	R4	latinworks01wycl=hardly | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=hardiu | tractatusdeapost00wycl=hardly		4	plate
+67	NW	latinworks01wycl=correc | iohanniswyclift00wyclgoog=correcclone | iohanniswycliftr09wycl=correc | tractatusdeapost00wycl=correc		4	plate
+68	R4	latinworks01wycl=fearailthe | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=lerrtaii		3	plate
+74	R3a	latinworks01wycl=obseruances | iohanniswyclift00wyclgoog=item | iohanniswycliftr09wycl=obseruances | tractatusdeapost00wycl=obscruanccs		4	accept
+80	R5	latinworks01wycl=again | iohanniswycliftr09wycl=again | tractatusdeapost00wycl=again		3	plate
+88	R3	latinworks01wycl=ifctorder | iohanniswyclift00wyclgoog=christiana | iohanniswycliftr09wycl=i | tractatusdeapost00wycl=ifheachsordcr		4	plate
+93	R3	latinworks01wycl=illa | iohanniswyclift00wyclgoog=ilia | iohanniswycliftr09wycl=ilia | tractatusdeapost00wycl=illa		4	plate
+96	NW	latinworks01wycl=striue | iohanniswyclift00wyclgoog=igitur | iohanniswycliftr09wycl=striue | tractatusdeapost00wycl=striue		4	plate
+97	R4	latinworks01wycl=tobccomc | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=to | tractatusdeapost00wycl=∅		4	plate
+98	R6	latinworks01wycl=r | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=r | tractatusdeapost00wycl=∅		4	plate
+99	R6	latinworks01wycl=bishops | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=bishops | tractatusdeapost00wycl=∅		4	plate
+100	R2	latinworks01wycl=i | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=i | tractatusdeapost00wycl=∅		4	accept
+101	R2	latinworks01wycl=e | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=e | tractatusdeapost00wycl=∅		4	accept
+102	R6a	latinworks01wycl=to | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=to | tractatusdeapost00wycl=to		4	accept
+108	R2	latinworks01wycl=leaue | iohanniswycliftr09wycl=leaue | tractatusdeapost00wycl=∅		3	accept
+110	R5	latinworks01wycl=and | iohanniswycliftr09wycl=and | tractatusdeapost00wycl=and		3	plate
+111	R5	latinworks01wycl=ioin | iohanniswycliftr09wycl=ioin | tractatusdeapost00wycl=ioin		3	plate
+112	DEL	latinworks01wycl=sapiencioribus | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		3	accept
+119	R4	latinworks01wycl=refiguonof | iohanniswycliftr09wycl=rehe10npof | tractatusdeapost00wycl=refigtonof		3	plate
+123	R5	latinworks01wycl=capellaniam | iohanniswycliftr09wycl=capellaniam | tractatusdeapost00wycl=capellaniam		3	plate
+125	THIN	latinworks01wycl=uc		1	plate
+126	THIN	latinworks01wycl=ikicms		1	plate

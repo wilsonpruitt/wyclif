@@ -1,0 +1,31 @@
+pos	rule	forms	support	voters	resolution
+7	R2	latinworks01wycl=bonum | iohanniswyclift00wyclgoog=bonura | iohanniswycliftr09wycl=bonum | tractatusdeapost00wycl=bonum		4	accept
+18	R2	latinworks01wycl=solicitudinem | iohanniswyclift00wyclgoog=solid | iohanniswycliftr09wycl=solicitudincm | tractatusdeapost00wycl=solicitudinem		4	accept
+37	R3a	latinworks01wycl=natura | iohanniswyclift00wyclgoog=naiura | iohanniswycliftr09wycl=natura | tractatusdeapost00wycl=natura		4	accept
+45	R3a	latinworks01wycl=illa | iohanniswyclift00wyclgoog=lua | iohanniswycliftr09wycl=ilia | tractatusdeapost00wycl=illa		4	accept
+93	R5a	latinworks01wycl=existenciam | iohanniswyclift00wyclgoog=exisienciam | iohanniswycliftr09wycl=existenciam | tractatusdeapost00wycl=existenciam		4	accept
+103	R3a	latinworks01wycl=nec | iohanniswyclift00wyclgoog=15 | iohanniswycliftr09wycl=nec | tractatusdeapost00wycl=nec		4	accept
+105	R3a	latinworks01wycl=quod | iohanniswyclift00wyclgoog=quoi | iohanniswycliftr09wycl=quod | tractatusdeapost00wycl=quod		4	accept
+113	NW	latinworks01wycl=uaritate | iohanniswyclift00wyclgoog=uaritate | iohanniswycliftr09wycl=uaritate | tractatusdeapost00wycl=uaritate		4	plate
+125	R2	latinworks01wycl=ymmo | iohanniswyclift00wyclgoog=ymmo | iohanniswycliftr09wycl=ymrao | tractatusdeapost00wycl=ymmo		4	accept
+131	R2	latinworks01wycl=lllis | iohanniswyclift00wyclgoog=ilus | iohanniswycliftr09wycl=libs | tractatusdeapost00wycl=illis		4	accept
+149	R3	latinworks01wycl=uane | iohanniswyclift00wyclgoog=uarie | iohanniswycliftr09wycl=uane | tractatusdeapost00wycl=uarie		4	plate
+172	R3a	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nec | tractatusdeapost00wycl=nec		4	accept
+197	R3	latinworks01wycl=poterit | iohanniswyclift00wyclgoog=potent | iohanniswycliftr09wycl=potentper | tractatusdeapost00wycl=poterit		4	plate
+198	R2	latinworks01wycl=per | iohanniswyclift00wyclgoog=per | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=per		4	accept
+209	R2	latinworks01wycl=anime | iohanniswyclift00wyclgoog=anime | iohanniswycliftr09wycl=anhne | tractatusdeapost00wycl=anime		4	accept
+211	R3a	latinworks01wycl=40 | iohanniswyclift00wyclgoog=4 | iohanniswycliftr09wycl=40 | tractatusdeapost00wycl=40		4	accept
+229	R4	latinworks01wycl=bquista | iohanniswyclift00wyclgoog=rporalibus | iohanniswycliftr09wycl=bi2cista | tractatusdeapost00wycl=b92cista		4	plate
+230	R2	latinworks01wycl=tria | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=tria | tractatusdeapost00wycl=tria		4	accept
+231	R2	latinworks01wycl=esse | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=esse | tractatusdeapost00wycl=esse		4	accept
+232	R2	latinworks01wycl=nisi | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=nisi | tractatusdeapost00wycl=nisi		4	accept
+233	R2	latinworks01wycl=in | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=in | tractatusdeapost00wycl=in		4	accept
+234	R2	latinworks01wycl=corporalibus | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=corporalibus | tractatusdeapost00wycl=corporalibus		4	accept
+239	R2	latinworks01wycl=esse | iohanniswyclift00wyclgoog=ilibi | iohanniswycliftr09wycl=esse | tractatusdeapost00wycl=esse		4	accept
+240	R2	latinworks01wycl=alibi | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=alibi | tractatusdeapost00wycl=alibi		4	accept
+245	R3	latinworks01wycl=illum | iohanniswycliftr09wycl=ilium | tractatusdeapost00wycl=illum		3	plate
+251	R2	latinworks01wycl=confirmauit | iohanniswyclift00wyclgoog=conitem | iohanniswycliftr09wycl=confirmauit | tractatusdeapost00wycl=confirmauit		4	accept
+252	R2	latinworks01wycl=item | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=item | tractatusdeapost00wycl=item		4	accept
+258	R2	latinworks01wycl=sunt | iohanniswyclift00wyclgoog=lultis | iohanniswycliftr09wycl=sunt | tractatusdeapost00wycl=sunt		4	accept
+259	R2	latinworks01wycl=multis | iohanniswyclift00wyclgoog=s | iohanniswycliftr09wycl=multis | tractatusdeapost00wycl=multis		4	accept
+298	R5	latinworks01wycl=eligibiliores | iohanniswyclift00wyclgoog=eligibiliores | tractatusdeapost00wycl=eligibiliores		3	plate

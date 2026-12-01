@@ -1,0 +1,25 @@
+pos	rule	forms	support	voters	resolution
+8	R3	latinworks01wycl=ordo | iohanniswycliftr09wycl=ordo | tractatusdeapost00wycl=ori		3	plate
+13	R2	latinworks01wycl=quem | iohanniswycliftr09wycl=quern | tractatusdeapost00wycl=i601		3	accept
+44	R2	latinworks01wycl=a | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=a | tractatusdeapost00wycl=a		4	accept
+61	NW	latinworks01wycl=uniuersah | iohanniswyclift00wyclgoog=uniuersali | iohanniswycliftr09wycl=uniuersah | tractatusdeapost00wycl=uniuersah		4	plate
+80	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=el | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+87	R2	latinworks01wycl=perficit | iohanniswyclift00wyclgoog=perh | iohanniswycliftr09wycl=perficit | tractatusdeapost00wycl=perficit		4	accept
+100	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+103	R3a	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nec | tractatusdeapost00wycl=nec		4	accept
+144	R3	latinworks01wycl=cantati | iohanniswyclift00wyclgoog=caritati | iohanniswycliftr09wycl=cantati | tractatusdeapost00wycl=caritati		4	plate
+145	R3a	latinworks01wycl=contraria | iohanniswyclift00wyclgoog=coniraria | iohanniswycliftr09wycl=contraria | tractatusdeapost00wycl=contraria		4	accept
+169	R3	latinworks01wycl=illum | iohanniswyclift00wyclgoog=ilium | iohanniswycliftr09wycl=ilium | tractatusdeapost00wycl=illum		4	plate
+174	R3a	latinworks01wycl=uel | iohanniswyclift00wyclgoog=ue | iohanniswycliftr09wycl=uel | tractatusdeapost00wycl=uel		4	accept
+190	NW	latinworks01wycl=dyocesi | iohanniswyclift00wyclgoog=dyocesi | iohanniswycliftr09wycl=dyocesi | tractatusdeapost00wycl=dyocesi		4	plate
+201	R5	latinworks01wycl=suftraganeis | iohanniswycliftr09wycl=suffraganeis | tractatusdeapost00wycl=suffraganeis		3	plate
+202	R5	latinworks01wycl=the | iohanniswycliftr09wycl=the | tractatusdeapost00wycl=the		3	plate
+219	R2	latinworks01wycl=animarum | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=animarum | tractatusdeapost00wycl=animarum		4	accept
+220	DEL	latinworks01wycl=to | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+231	R2	latinworks01wycl=i | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=i | tractatusdeapost00wycl=∅		4	accept
+237	R6a	latinworks01wycl=ie | iohanniswyclift00wyclgoog=de | iohanniswycliftr09wycl=ie | tractatusdeapost00wycl=ie		4	accept
+238	R3	latinworks01wycl=epe | iohanniswyclift00wyclgoog=lege | iohanniswycliftr09wycl=eoe | tractatusdeapost00wycl=iege		4	plate
+247	R6a	latinworks01wycl=lgitur | iohanniswyclift00wyclgoog=ipitur | iohanniswycliftr09wycl=lgitur | tractatusdeapost00wycl=lgitur		4	accept
+249	R3	latinworks01wycl=111 | iohanniswyclift00wyclgoog=in | iohanniswycliftr09wycl=in | tractatusdeapost00wycl=111		4	plate
+250	R3a	latinworks01wycl=perfeccioni | iohanniswyclift00wyclgoog=perfeccioni | iohanniswycliftr09wycl=perleccioni | tractatusdeapost00wycl=perfeccioni		4	accept
+286	R5	latinworks01wycl=protrinitatis | iohanniswycliftr09wycl=protrinitatis | tractatusdeapost00wycl=protrinitatis		3	plate

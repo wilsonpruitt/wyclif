@@ -1,0 +1,88 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks01wycl=hunc | iohanniswycliftr09wycl=hunc		2	accept
+1	EDGE	latinworks01wycl=libellum | iohanniswycliftr09wycl=libellum		2	accept
+2	EDGE	latinworks01wycl=qui | iohanniswycliftr09wycl=qui		2	accept
+3	EDGE	latinworks01wycl=inponitur | iohanniswycliftr09wycl=inponitur		2	accept
+4	THIN	latinworks01wycl=cius | iohanniswycliftr09wycl=anshelmo		2	plate
+5	R5	latinworks01wycl=augustino | iohanniswycliftr09wycl=augustino | tractatusdeapost00wycl=augustino		3	plate
+8	GAP	capit in manibus. Ideo	2	4	plate
+13	GAP	totaliter omittenda, vel	2	4	plate
+13	R3a	latinworks01wycl=aliter | iohanniswyclift00wyclgoog=totaliter | iohanniswycliftr09wycl=aliter | tractatusdeapost00wycl=aliter		4	accept
+18	THIN	latinworks01wycl=i		1	plate
+19	THIN	latinworks01wycl=5120		1	plate
+20	THIN	latinworks01wycl=et | tractatusdeapost00wycl=et		2	plate
+23	THIN	latinworks01wycl=a		1	plate
+24	THIN	latinworks01wycl=io4b		1	plate
+25	THIN	latinworks01wycl=narium		1	plate
+29	GAP	tercius, qui quasi	3	4	plate
+32	THIN	latinworks01wycl=prioris | tractatusdeapost00wycl=prioris		2	plate
+33	THIN	latinworks01wycl=lnsolubihter		1	plate
+34	THIN	latinworks01wycl=connrmare | iohanniswycliftr09wycl=connrmare		2	plate
+36	GAP	vere sunt dicta Innoeeocii	3	4	plate
+40	R2	latinworks01wycl=ex | iohanniswyclift00wyclgoog=cm | iohanniswycliftr09wycl=ex | tractatusdeapost00wycl=ex		4	accept
+42	R2	latinworks01wycl=toprimum | iohanniswyclift00wyclgoog=fingitur | iohanniswycliftr09wycl=fingitur | tractatusdeapost00wycl=fingitur		4	accept
+43	GAP	ista blasfemia; o primum	3	4	plate
+52	THIN	latinworks01wycl=b		1	plate
+53	THIN	latinworks01wycl=iiiin		1	plate
+58	GAP	Sed sepe dictum est I tion	3	4	plate
+63	R3a	latinworks01wycl=nere | iohanniswyclift00wyclgoog=panis | iohanniswycliftr09wycl=panis | tractatusdeapost00wycl=panis		4	accept
+64	GAP	et vini remanere	3	4	plate
+67	R2	latinworks01wycl=isiuam | iohanniswycliftr09wycl=illam | tractatusdeapost00wycl=illam		3	accept
+68	INS?	passiuam	2	4	plate
+71	GAP	non potest esse sine	3	4	plate
+76	INS?	transsubstanciacioni	2	4	plate
+77	R3a	latinworks01wycl=ipsum | iohanniswyclift00wyclgoog=ipsum | iohanniswycliftr09wycl=insum | tractatusdeapost00wycl=ipsum		4	accept
+82	GAP	quod nichil est moveretur.	2	4	plate
+82	R3a	latinworks01wycl=supponendum | iohanniswyclift00wyclgoog=quod | iohanniswycliftr09wycl=supponendum | tractatusdeapost00wycl=supponendum		4	accept
+86	INS?	tercium loqui	2	4	plate
+90	THIN	latinworks01wycl=20		1	plate
+91	THIN	latinworks01wycl=sum | iohanniswyclift00wyclgoog=sum		2	plate
+96	GAP	panem converti in corpus	2	4	plate
+101	GAP	esse per consecracionem	2	4	plate
+104	GAP	papam istum intelligere	2	4	plate
+105	R3	latinworks01wycl=illum | iohanniswycliftr09wycl=ilium | tractatusdeapost00wycl=illum		3	plate
+107	GAP	et tunc patet quod, si	2	4	plate
+111	THIN	latinworks01wycl=2		1	plate
+112	THIN	latinworks01wycl=lmpossibile		1	plate
+116	GAP	ex dictis sanctorum: nec	2	4	plate
+120	INS?	ad sensum	2	4	plate
+120	R3a	latinworks01wycl=contrarium | iohanniswyclift00wyclgoog=i | iohanniswycliftr09wycl=contrarium | tractatusdeapost00wycl=contrarium		4	accept
+124	R2	latinworks01wycl=bilior | iohanniswyclift00wyclgoog=quo | iohanniswycliftr09wycl=quo | tractatusdeapost00wycl=quo		4	accept
+125	GAP	mutacio ista est mirabihor,	2	4	plate
+125	R3a	latinworks01wycl=est | iohanniswyclift00wyclgoog=mula | iohanniswycliftr09wycl=est | tractatusdeapost00wycl=est		4	accept
+126	R3a	latinworks01wycl=sacramento | iohanniswyclift00wyclgoog=cum | iohanniswycliftr09wycl=sacramento | tractatusdeapost00wycl=sacramento		4	accept
+127	R3a	latinworks01wycl=consonancior | iohanniswyclift00wyclgoog=aduersarii | iohanniswycliftr09wycl=consonancior | tractatusdeapost00wycl=consonancior		4	accept
+128	R3	latinworks01wycl=glorientur | iohanniswyclift00wyclgoog=filoricotur | iohanniswycliftr09wycl=cum | tractatusdeapost00wycl=cum		4	plate
+129	R3a	latinworks01wycl=in | iohanniswyclift00wyclgoog=ir | iohanniswycliftr09wycl=in | tractatusdeapost00wycl=in		4	accept
+130	R3a	latinworks01wycl=fictis | iohanniswyclift00wyclgoog=uiis | iohanniswycliftr09wycl=fictis | tractatusdeapost00wycl=fictis		4	accept
+131	R3a	latinworks01wycl=miraculis | iohanniswyclift00wyclgoog=hui | iohanniswycliftr09wycl=miraculis | tractatusdeapost00wycl=miraculis		4	accept
+132	R3	latinworks01wycl=30 | iohanniswyclift00wyclgoog=o | iohanniswycliftr09wycl=huius | tractatusdeapost00wycl=huius		4	plate
+133	INS?	sacramenti mirabilis	2	4	plate
+136	R3a	latinworks01wycl=sensum | iohanniswyclift00wyclgoog=i | iohanniswycliftr09wycl=sensum | tractatusdeapost00wycl=sensum		4	accept
+138	R3	latinworks01wycl=lai | iohanniswyclift00wyclgoog=concordari | iohanniswycliftr09wycl=concordari		3	plate
+139	R4	latinworks01wycl=iii1 | iohanniswyclift00wyclgoog=dccretum | iohanniswycliftr09wycl=iii1		3	plate
+140	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=nico | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+143	R2	latinworks01wycl=k | iohanniswycliftr09wycl=pape | tractatusdeapost00wycl=pape		3	accept
+144	GAP	sequentis, ut supra	2	4	plate
+147	R3	latinworks01wycl=in | iohanniswyclift00wyclgoog=est | iohanniswycliftr09wycl=in | tractatusdeapost00wycl=est		4	plate
+148	GAP	eiusdem Innoccncii III'' I	2	4	plate
+151	THIN	latinworks01wycl=ucum | iohanniswycliftr09wycl=ulum		2	plate
+152	THIN	latinworks01wycl=a | iohanniswycliftr09wycl=marine		2	plate
+153	THIN	latinworks01wycl=1041 | iohanniswycliftr09wycl=que		2	plate
+154	R3	latinworks01wycl=dicere | iohanniswyclift00wyclgoog=dicere | iohanniswycliftr09wycl=uidetur		3	plate
+159	R3	latinworks01wycl=35 | iohanniswycliftr09wycl=subiecto | tractatusdeapost00wycl=subiecto		3	plate
+160	GAP	quod non foret	2	4	plate
+164	R3a	latinworks01wycl=mentum | iohanniswyclift00wyclgoog=fuerit | iohanniswycliftr09wycl=fuerit | tractatusdeapost00wycl=fuerit		4	accept
+165	GAP	hoc sensibile sacramentum.	3	4	plate
+169	THIN	latinworks01wycl=tahum | tractatusdeapost00wycl=dicta		2	plate
+170	THIN	latinworks01wycl=m | tractatusdeapost00wycl=m		2	plate
+171	THIN	latinworks01wycl=lsta | tractatusdeapost00wycl=lsta		2	plate
+180	R4	latinworks01wycl=mstinctu | iohanniswyclift00wyclgoog=sine | tractatusdeapost00wycl=mstinctu		3	plate
+184	EDGE	latinworks01wycl=40		1	accept
+185	THIN	latinworks01wycl=gorii		1	plate
+190	EDGE	latinworks01wycl=tam | tractatusdeapost00wycl=tam		2	accept
+191	THIN	latinworks01wycl=b		1	plate
+192	THIN	latinworks01wycl=iiibdum		1	plate
+193	EDGE	latinworks01wycl=fidem		1	accept
+194	EDGE	latinworks01wycl=ecclesie		1	accept
+195	EDGE	latinworks01wycl=deberet		1	accept

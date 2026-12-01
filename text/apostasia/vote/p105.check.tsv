@@ -1,0 +1,46 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks01wycl=fallaciam | tractatusdeapost00wycl=fallaciam		2	accept
+1	EDGE	latinworks01wycl=accidentis | tractatusdeapost00wycl=accidentis		2	accept
+2	EDGE	latinworks01wycl=nam | tractatusdeapost00wycl=nam		2	accept
+3	EDGE	latinworks01wycl=accidens | tractatusdeapost00wycl=accidens		2	accept
+4	EDGE	latinworks01wycl=et | tractatusdeapost00wycl=et		2	accept
+5	EDGE	latinworks01wycl=figura | tractatusdeapost00wycl=figura		2	accept
+6	EDGE	latinworks01wycl=decipiunt | tractatusdeapost00wycl=decipiunt		2	accept
+7	EDGE	latinworks01wycl=multos | tractatusdeapost00wycl=multos		2	accept
+8	THIN	latinworks01wycl=magdgi | tractatusdeapost00wycl=magog		2	plate
+9	EDGE	latinworks01wycl=ut | tractatusdeapost00wycl=ut		2	accept
+10	EDGE	latinworks01wycl=recitat | tractatusdeapost00wycl=recitat		2	accept
+11	EDGE	latinworks01wycl=anshelmus | tractatusdeapost00wycl=anshelmus		2	accept
+12	EDGE	latinworks01wycl=in | tractatusdeapost00wycl=in		2	accept
+13	EDGE	latinworks01wycl=de | tractatusdeapost00wycl=de		2	accept
+14	THIN	latinworks01wycl=gramatico | tractatusdeapost00wycl=gramatico		2	plate
+15	EDGE	latinworks01wycl=si | tractatusdeapost00wycl=si		2	accept
+16	EDGE	latinworks01wycl=inquiunt | tractatusdeapost00wycl=inquiunt		2	accept
+17	EDGE	latinworks01wycl=sophiste | tractatusdeapost00wycl=sophiste		2	accept
+18	THIN	latinworks01wycl=gratnaticus | tractatusdeapost00wycl=sramaticus		2	plate
+26	R2	latinworks01wycl=ex | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=ex		3	accept
+33	THIN	latinworks01wycl=operaciones | tractatusdeapost00wycl=operaciones		2	plate
+34	THIN	latinworks01wycl=uitales | tractatusdeapost00wycl=uitales		2	plate
+39	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=el | tractatusdeapost00wycl=et		3	accept
+42	R2	latinworks01wycl=ac | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=ac		3	accept
+43	R2	latinworks01wycl=sic | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=sic		3	accept
+50	R2	latinworks01wycl=a | iohanniswyclift00wyclgoog=iplici | tractatusdeapost00wycl=a		3	accept
+51	R2	latinworks01wycl=simplici | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=simplici		3	accept
+59	R3	latinworks01wycl=maiori | iohanniswyclift00wyclgoog=i | tractatusdeapost00wycl=maiori		3	plate
+62	R2	latinworks01wycl=simpliciter | iohanniswyclift00wyclgoog=implic | tractatusdeapost00wycl=simpliciter		3	accept
+69	R2	latinworks01wycl=concretiue | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=concretiue		3	accept
+70	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=et		3	accept
+71	R2	latinworks01wycl=sic | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=sic		3	accept
+112	R5	latinworks01wycl=similitudmem | iohanniswyclift00wyclgoog=siroilitudbem | tractatusdeapost00wycl=similitudmem		3	plate
+151	R3	latinworks01wycl=ia | iohanniswyclift00wyclgoog=i | tractatusdeapost00wycl=ia		3	plate
+153	R5	latinworks01wycl=x | iohanniswyclift00wyclgoog=x | tractatusdeapost00wycl=x		3	plate
+169	R3	latinworks01wycl=ioh | iohanniswyclift00wyclgoog=iob | tractatusdeapost00wycl=ioh		3	plate
+191	R3	latinworks01wycl=per | iohanniswyclift00wyclgoog=per | tractatusdeapost00wycl=perrecti		3	plate
+192	R6	latinworks01wycl=fecti | iohanniswyclift00wyclgoog=fecti | tractatusdeapost00wycl=∅		3	plate
+224	R5	latinworks01wycl=lntelligere | iohanniswyclift00wyclgoog=intelhgere | tractatusdeapost00wycl=lntelligere		3	plate
+227	R4a	latinworks01wycl=scihcet | iohanniswyclift00wyclgoog=scilicet | tractatusdeapost00wycl=scihcet		3	accept
+252	THIN	latinworks01wycl=principaliter | tractatusdeapost00wycl=principaliter		2	plate
+253	THIN	latinworks01wycl=intelligitur | tractatusdeapost00wycl=intelligitur		2	plate
+257	R3	latinworks01wycl=in | iohanniswyclift00wyclgoog=hi | tractatusdeapost00wycl=in		3	plate
+283	R2	latinworks01wycl=imb8tcpncatur | iohanniswyclift00wyclgoog=implicatur | tractatusdeapost00wycl=im8teplicatur		3	accept
+289	EDGE	latinworks01wycl=sacramentum | tractatusdeapost00wycl=sacramentum		2	accept

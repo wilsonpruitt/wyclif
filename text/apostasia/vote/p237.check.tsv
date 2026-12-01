@@ -1,0 +1,36 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks01wycl=talem | iohanniswycliftr09wycl=talem		2	accept
+1	THIN	latinworks01wycl=onustatem | iohanniswycliftr09wycl=onustatem		2	plate
+2	EDGE	latinworks01wycl=ecclesie | iohanniswycliftr09wycl=ecclesie		2	accept
+3	EDGE	latinworks01wycl=a | iohanniswycliftr09wycl=a		2	accept
+4	THIN	latinworks01wycl=peecato | iohanniswycliftr09wycl=peccato		2	plate
+5	EDGE	latinworks01wycl=cum | iohanniswycliftr09wycl=cum		2	accept
+6	EDGE	latinworks01wycl=infinitum | iohanniswycliftr09wycl=infinitum		2	accept
+23	R3a	latinworks01wycl=rides | iohanniswyclift00wyclgoog=fides | iohanniswycliftr09wycl=fides | tractatusdeapost00wycl=fides		4	accept
+44	R3a	latinworks01wycl=conrirmat | iohanniswyclift00wyclgoog=confirmai | iohanniswycliftr09wycl=confirmat | tractatusdeapost00wycl=confirmat		4	accept
+51	R2	latinworks01wycl=supra | iohanniswyclift00wyclgoog=sitpra | iohanniswycliftr09wycl=supra | tractatusdeapost00wycl=supra		4	accept
+55	R3a	latinworks01wycl=e | iohanniswyclift00wyclgoog=e | iohanniswycliftr09wycl=e | tractatusdeapost00wycl=ex		4	accept
+71	R4	latinworks01wycl=aii8ldeo | iohanniswyclift00wyclgoog=a | iohanniswycliftr09wycl=aiisdeo | tractatusdeapost00wycl=an8deo		4	plate
+105	R3a	latinworks01wycl=e | iohanniswyclift00wyclgoog=ex | iohanniswycliftr09wycl=ex | tractatusdeapost00wycl=ex		4	accept
+113	R3	latinworks01wycl=odeo | iohanniswyclift00wyclgoog=5 | iohanniswycliftr09wycl=deo | tractatusdeapost00wycl=deo		4	plate
+129	R4	latinworks01wycl=nomen | iohanniswyclift00wyclgoog=nonien | iohanniswycliftr09wycl=i23bnomen | tractatusdeapost00wycl=i23bnomen		4	plate
+141	R4	latinworks01wycl=m | iohanniswyclift00wyclgoog=m | iohanniswycliftr09wycl=in | tractatusdeapost00wycl=tn		4	plate
+152	R2	latinworks01wycl=ouidetur | iohanniswyclift00wyclgoog=f | iohanniswycliftr09wycl=uidetur | tractatusdeapost00wycl=uidetur		4	accept
+170	R3	latinworks01wycl=testa | iohanniswyclift00wyclgoog=festa | iohanniswycliftr09wycl=testa | tractatusdeapost00wycl=festa		4	plate
+209	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+210	R2	latinworks01wycl=aliqua | iohanniswyclift00wyclgoog=aliqua | iohanniswycliftr09wycl=anqua | tractatusdeapost00wycl=aliqua		4	accept
+211	NW	latinworks01wycl=orac | iohanniswyclift00wyclgoog=oracio | iohanniswycliftr09wycl=orac | tractatusdeapost00wycl=orac		4	plate
+218	R2	latinworks01wycl=yel | iohanniswyclift00wyclgoog=uel | iohanniswycliftr09wycl=uel | tractatusdeapost00wycl=uel		4	accept
+221	R2	latinworks01wycl=honorem | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=honorem | tractatusdeapost00wycl=honorem		4	accept
+228	R2	latinworks01wycl=deuocionem | iohanniswyclift00wyclgoog=delidelium | iohanniswycliftr09wycl=desouocionem | tractatusdeapost00wycl=deuocionem		4	accept
+229	R2	latinworks01wycl=tidelium | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=fidelium | tractatusdeapost00wycl=fidelium		4	accept
+242	R2	latinworks01wycl=uel | iohanniswyclift00wyclgoog=uet | iohanniswycliftr09wycl=uel | tractatusdeapost00wycl=uel		4	accept
+262	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=kt | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+273	R2	latinworks01wycl=tali | iohanniswyclift00wyclgoog=oraciune | iohanniswycliftr09wycl=tali | tractatusdeapost00wycl=tali		4	accept
+274	R2	latinworks01wycl=oracione | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=oracione | tractatusdeapost00wycl=oracione		4	accept
+280	R3a	latinworks01wycl=an8bspera | iohanniswyclift00wyclgoog=spera | iohanniswycliftr09wycl=au8hspera | tractatusdeapost00wycl=an8bspera		4	accept
+288	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=credituf | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+289	R2	latinworks01wycl=creditur | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=creditur | tractatusdeapost00wycl=creditur		4	accept
+293	THIN	latinworks01wycl=arleccionem		1	plate
+294	EDGE	latinworks01wycl=et		1	accept
+295	EDGE	latinworks01wycl=institucionem		1	accept

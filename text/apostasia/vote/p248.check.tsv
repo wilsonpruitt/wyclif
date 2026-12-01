@@ -1,0 +1,22 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks01wycl=thc		1	plate
+9	R3	latinworks01wycl=illa | iohanniswyclift00wyclgoog=il | iohanniswycliftr09wycl=ia | tractatusdeapost00wycl=iha		4	plate
+13	R3a	latinworks01wycl=heri | iohanniswyclift00wyclgoog=fieri | iohanniswycliftr09wycl=fieri | tractatusdeapost00wycl=fieri		4	accept
+26	R4	latinworks01wycl=of | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=hus | tractatusdeapost00wycl=∅		4	plate
+27	R6a	latinworks01wycl=hiis | iohanniswyclift00wyclgoog=hiis | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=hiis		4	accept
+38	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+42	R3a	latinworks01wycl=nomine | iohanniswyclift00wyclgoog=homine | iohanniswycliftr09wycl=homine | tractatusdeapost00wycl=homine		4	accept
+53	R5a	latinworks01wycl=romane | iohanniswyclift00wyclgoog=romane | iohanniswycliftr09wycl=romane | tractatusdeapost00wycl=romane		4	accept
+86	R5a	latinworks01wycl=leuitarum | iohanniswyclift00wyclgoog=leuitarum | iohanniswycliftr09wycl=leuitarum | tractatusdeapost00wycl=leuitarum		4	accept
+89	R3	latinworks01wycl=muipnc | iohanniswyclift00wyclgoog=multiplici | iohanniswycliftr09wycl=multinlici | tractatusdeapost00wycl=has		4	plate
+96	R3a	latinworks01wycl=altaris | iohanniswyclift00wyclgoog=altaris | iohanniswycliftr09wycl=altans | tractatusdeapost00wycl=altaris		4	accept
+107	INS?	domino	2	4	plate
+115	R5a	latinworks01wycl=romana | iohanniswyclift00wyclgoog=romana | iohanniswycliftr09wycl=romana | tractatusdeapost00wycl=romana		4	accept
+132	R5a	latinworks01wycl=con | iohanniswyclift00wyclgoog=con | iohanniswycliftr09wycl=con | tractatusdeapost00wycl=con		4	accept
+134	R3a	latinworks01wycl=iam | iohanniswyclift00wyclgoog=iambi | iohanniswycliftr09wycl=iambi | tractatusdeapost00wycl=iambi27n		4	accept
+149	R2	latinworks01wycl=42us | iohanniswyclift00wyclgoog=42 | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=42		4	accept
+152	R3	latinworks01wycl=psalmi | iohanniswyclift00wyclgoog=psalmi | iohanniswycliftr09wycl=psalm | tractatusdeapost00wycl=psalrm		4	plate
+188	R5a	latinworks01wycl=romana | iohanniswyclift00wyclgoog=romana | iohanniswycliftr09wycl=romana | tractatusdeapost00wycl=romana		4	accept
+206	R5a	latinworks01wycl=aput | iohanniswyclift00wyclgoog=aput | iohanniswycliftr09wycl=aput | tractatusdeapost00wycl=aput		4	accept
+212	R4	latinworks01wycl=aeuxa | iohanniswycliftr09wycl=alleluya | tractatusdeapost00wycl=auxa		3	plate
+213	INS?	extra	2	4	plate

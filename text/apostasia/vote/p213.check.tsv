@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+42	R4	latinworks01wycl=40l | iohanniswycliftr09wycl=40a | tractatusdeapost00wycl=40a		3	plate
+86	R3	latinworks01wycl=nec | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		3	plate
+105	R2	latinworks01wycl=umo | iohanniswycliftr09wycl=ymo | tractatusdeapost00wycl=ymo		3	accept
+120	R3	latinworks01wycl=dimensionahter | iohanniswycliftr09wycl=dimensionaliter | tractatusdeapost00wycl=dimensionahter		3	plate
+138	R5	latinworks01wycl=reau5liter | iohanniswycliftr09wycl=rean5cliter | tractatusdeapost00wycl=rean5cliter		3	plate
+146	R5	latinworks01wycl=analoicum | iohanniswycliftr09wycl=analoicum | tractatusdeapost00wycl=analoicum		3	plate
+152	R3	latinworks01wycl=inde | iohanniswycliftr09wycl=unde | tractatusdeapost00wycl=unde		3	plate
+153	R2	latinworks01wycl=coad | iohanniswycliftr09wycl=ad | tractatusdeapost00wycl=ad		3	accept
+225	R4a	latinworks01wycl=chnsti | iohanniswycliftr09wycl=christi | tractatusdeapost00wycl=chnsti		3	accept
+239	R2	latinworks01wycl=hsurat | iohanniswycliftr09wycl=rigurat | tractatusdeapost00wycl=figurat		3	accept
+257	R5	latinworks01wycl=equiuocans | iohanniswycliftr09wycl=equiuocans | tractatusdeapost00wycl=equiuocans		3	plate
+269	R5	latinworks01wycl=plurificatur | iohanniswycliftr09wycl=plurificatur | tractatusdeapost00wycl=plurificatur		3	plate
+278	EDGE	latinworks01wycl=loqui | tractatusdeapost00wycl=loqui		2	accept
+279	THIN	latinworks01wycl=deeretum		1	plate
+280	EDGE	latinworks01wycl=nicolai		1	accept
+281	EDGE	latinworks01wycl=secundi		1	accept

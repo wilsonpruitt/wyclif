@@ -1,0 +1,25 @@
+pos	rule	forms	support	voters	resolution
+1	R5	latinworks01wycl=iectus | iohanniswycliftr09wycl=iectus | tractatusdeapost00wycl=iectus		3	plate
+30	R2	latinworks01wycl=innec | iohanniswycliftr09wycl=insanie | tractatusdeapost00wycl=insanie		3	accept
+31	INS?	nee	2	4	plate
+41	R3a	latinworks01wycl=sicut | iohanniswyclift00wyclgoog=si | iohanniswycliftr09wycl=sicut | tractatusdeapost00wycl=sicut		4	accept
+47	R2	latinworks01wycl=qua | iohanniswyclift00wyclgoog=iua | iohanniswycliftr09wycl=qua | tractatusdeapost00wycl=qua		4	accept
+50	R2	latinworks01wycl=maniaci | iohanniswyclift00wyclgoog=lim | iohanniswycliftr09wycl=maniaci | tractatusdeapost00wycl=maniaci		4	accept
+51	R2	latinworks01wycl=cum | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=cum | tractatusdeapost00wycl=cum		4	accept
+66	R2	latinworks01wycl=se | iohanniswyclift00wyclgoog=ie | iohanniswycliftr09wycl=se | tractatusdeapost00wycl=se		4	accept
+68	R3a	latinworks01wycl=et | iohanniswyclift00wyclgoog=et | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=lt		4	accept
+69	R3a	latinworks01wycl=patet | iohanniswyclift00wyclgoog=pate | iohanniswycliftr09wycl=patet | tractatusdeapost00wycl=patet		4	accept
+73	R3a	latinworks01wycl=opinio | iohanniswyclift00wyclgoog=opi | iohanniswycliftr09wycl=opinio | tractatusdeapost00wycl=opinio		4	accept
+76	R2	latinworks01wycl=determinac | iohanniswyclift00wyclgoog=detern | iohanniswycliftr09wycl=determinacio | tractatusdeapost00wycl=determinacio		4	accept
+85	R4a	latinworks01wycl=decretahum | iohanniswyclift00wyclgoog=decreialium | iohanniswycliftr09wycl=decretahum | tractatusdeapost00wycl=decretalium		4	accept
+132	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=20 | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+154	R5a	latinworks01wycl=iesum | iohanniswyclift00wyclgoog=iesum | iohanniswycliftr09wycl=iesum | tractatusdeapost00wycl=iesum		4	accept
+163	R3a	latinworks01wycl=2non | iohanniswyclift00wyclgoog=3 | iohanniswycliftr09wycl=non | tractatusdeapost00wycl=non		4	accept
+173	R3a	latinworks01wycl=toret | iohanniswyclift00wyclgoog=foret | iohanniswycliftr09wycl=foret | tractatusdeapost00wycl=foret		4	accept
+177	R3a	latinworks01wycl=uicanus | iohanniswyclift00wyclgoog=uicarius | iohanniswycliftr09wycl=uicarius | tractatusdeapost00wycl=uicarius		4	accept
+224	R2	latinworks01wycl=quod | iohanniswyclift00wyclgoog=quod | iohanniswycliftr09wycl=quod | tractatusdeapost00wycl=qtxod		4	accept
+238	R5a	latinworks01wycl=romano | iohanniswyclift00wyclgoog=romano | iohanniswycliftr09wycl=romano | tractatusdeapost00wycl=romano		4	accept
+279	R2	latinworks01wycl=otaxatur | iohanniswyclift00wyclgoog=4aiaiiatur | iohanniswycliftr09wycl=40taxatur | tractatusdeapost00wycl=taxatur		4	accept
+288	R5a	latinworks01wycl=petrus | iohanniswyclift00wyclgoog=petrus | iohanniswycliftr09wycl=petrus | tractatusdeapost00wycl=petrus		4	accept
+296	R4a	latinworks01wycl=contrarium | iohanniswyclift00wyclgoog=conlrarium | iohanniswycliftr09wycl=contranum | tractatusdeapost00wycl=contranum		4	accept
+297	R3	latinworks01wycl=neri | iohanniswyclift00wyclgoog=fieri | iohanniswycliftr09wycl=hen | tractatusdeapost00wycl=heri		4	plate

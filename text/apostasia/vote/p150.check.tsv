@@ -1,0 +1,25 @@
+pos	rule	forms	support	voters	resolution
+9	R2	latinworks01wycl=scola | iohanniswyclift00wyclgoog=scnia | iohanniswycliftr09wycl=scola | tractatusdeapost00wycl=scola		4	accept
+15	R3a	latinworks01wycl=christi | iohanniswyclift00wyclgoog=chrisii | iohanniswycliftr09wycl=christi | tractatusdeapost00wycl=christi		4	accept
+23	R3a	latinworks01wycl=ghristi | iohanniswyclift00wyclgoog=christi | iohanniswycliftr09wycl=christi | tractatusdeapost00wycl=christi		4	accept
+26	R2	latinworks01wycl=tanquam | iohanniswyclift00wyclgoog=tanqiiatu | iohanniswycliftr09wycl=tanquam | tractatusdeapost00wycl=tanquam		4	accept
+27	R2	latinworks01wycl=hostiam | iohanniswyclift00wyclgoog=bosliam | iohanniswycliftr09wycl=hostiam | tractatusdeapost00wycl=hostiam		4	accept
+68	R3a	latinworks01wycl=turi | iohanniswyclift00wyclgoog=iuri | iohanniswycliftr09wycl=iuri | tractatusdeapost00wycl=luri		4	accept
+71	R2	latinworks01wycl=seciuares | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=seculares | tractatusdeapost00wycl=seculares		4	accept
+72	R2	latinworks01wycl=non | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=non | tractatusdeapost00wycl=non		4	accept
+73	R2	latinworks01wycl=ent | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=dent | tractatusdeapost00wycl=dent		4	accept
+86	R2	latinworks01wycl=illud | iohanniswyclift00wyclgoog=illud | iohanniswycliftr09wycl=illud | tractatusdeapost00wycl=nlud		4	accept
+89	R2	latinworks01wycl=illam | iohanniswyclift00wyclgoog=illam | iohanniswycliftr09wycl=111am | tractatusdeapost00wycl=lllam		4	accept
+93	R2	latinworks01wycl=sacramento | iohanniswyclift00wyclgoog=sacranicnio | iohanniswycliftr09wycl=sacramento | tractatusdeapost00wycl=sacramento		4	accept
+101	R3a	latinworks01wycl=ia | iohanniswyclift00wyclgoog=i | iohanniswycliftr09wycl=ia | tractatusdeapost00wycl=ia		4	accept
+111	R5a	latinworks01wycl=con | iohanniswyclift00wyclgoog=con | iohanniswycliftr09wycl=con | tractatusdeapost00wycl=con		4	accept
+125	R3a	latinworks01wycl=parte | iohanniswyclift00wyclgoog=pane | iohanniswycliftr09wycl=parte | tractatusdeapost00wycl=parte		4	accept
+131	R3a	latinworks01wycl=st | iohanniswyclift00wyclgoog=isto | iohanniswycliftr09wycl=isto | tractatusdeapost00wycl=isto		4	accept
+132	R3a	latinworks01wycl=uanant | iohanniswyclift00wyclgoog=uariani | iohanniswycliftr09wycl=uariant | tractatusdeapost00wycl=uariant		4	accept
+140	R3	latinworks01wycl=uam | iohanniswyclift00wyclgoog=illam | iohanniswycliftr09wycl=iam | tractatusdeapost00wycl=am		4	plate
+160	R2	latinworks01wycl=tidei | iohanniswyclift00wyclgoog=fidei | iohanniswycliftr09wycl=fidei | tractatusdeapost00wycl=hdet		4	accept
+203	R3a	latinworks01wycl=nam | iohanniswyclift00wyclgoog=nam | iohanniswycliftr09wycl=nam | tractatusdeapost00wycl=nani		4	accept
+210	R3a	latinworks01wycl=et | iohanniswyclift00wyclgoog=ft | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+212	R2	latinworks01wycl=prudenter | iohanniswyclift00wyclgoog=pruicntcr | iohanniswycliftr09wycl=prudenter | tractatusdeapost00wycl=prudenter		4	accept
+219	THIN	latinworks01wycl=tide | iohanniswyclift00wyclgoog=tide		2	plate
+220	EDGE	latinworks01wycl=contrarios | iohanniswyclift00wyclgoog=contrarios		2	accept

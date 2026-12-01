@@ -1,0 +1,36 @@
+pos	rule	forms	support	voters	resolution
+4	R3a	latinworks01wycl=nec | iohanniswyclift00wyclgoog=ncc | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	accept
+6	R3a	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nec | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	accept
+7	R3a	latinworks01wycl=habitus | iohanniswyclift00wyclgoog=habitu | iohanniswycliftr09wycl=habitus | tractatusdeapost00wycl=habitus		4	accept
+13	R3a	latinworks01wycl=religioni | iohanniswyclift00wyclgoog=religion | iohanniswycliftr09wycl=religioni | tractatusdeapost00wycl=religioni		4	accept
+14	R2	latinworks01wycl=uel | iohanniswyclift00wyclgoog=uul | iohanniswycliftr09wycl=uel | tractatusdeapost00wycl=uel		4	accept
+16	R3a	latinworks01wycl=sed | iohanniswyclift00wyclgoog=sei | iohanniswycliftr09wycl=sed | tractatusdeapost00wycl=sed		4	accept
+19	R2	latinworks01wycl=religioso | iohanniswyclift00wyclgoog=reugiaso | iohanniswycliftr09wycl=religioso | tractatusdeapost00wycl=religioso		4	accept
+27	R3	latinworks01wycl=hic | iohanniswyclift00wyclgoog=sic | iohanniswycliftr09wycl=bic | tractatusdeapost00wycl=sic		4	plate
+29	R3a	latinworks01wycl=quod | iohanniswyclift00wyclgoog=quoi | iohanniswycliftr09wycl=quod | tractatusdeapost00wycl=quod		4	accept
+31	R2	latinworks01wycl=det | iohanniswyclift00wyclgoog=del | iohanniswycliftr09wycl=det | tractatusdeapost00wycl=det		4	accept
+38	R3a	latinworks01wycl=habitu | iohanniswyclift00wyclgoog=habiti | iohanniswycliftr09wycl=habitu | tractatusdeapost00wycl=habitu		4	accept
+70	NW	latinworks01wycl=placencius | iohanniswyclift00wyclgoog=placencius | iohanniswycliftr09wycl=placencius | tractatusdeapost00wycl=placencius		4	plate
+75	DEL	latinworks01wycl=of | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+94	R2	latinworks01wycl=quo | iohanniswyclift00wyclgoog=q | iohanniswycliftr09wycl=quo | tractatusdeapost00wycl=quo		4	accept
+96	R3a	latinworks01wycl=illi | iohanniswyclift00wyclgoog=illi | iohanniswycliftr09wycl=i | tractatusdeapost00wycl=illi		4	accept
+102	R3a	latinworks01wycl=causa | iohanniswyclift00wyclgoog=ausa | iohanniswycliftr09wycl=causa | tractatusdeapost00wycl=causa		4	accept
+105	THIN	latinworks01wycl=m | tractatusdeapost00wycl=inteliigendo		2	plate
+106	THIN	latinworks01wycl=telligendo | tractatusdeapost00wycl=∅		2	plate
+112	R3a	latinworks01wycl=quod | iohanniswyclift00wyclgoog=quod | iohanniswycliftr09wycl=quoi | tractatusdeapost00wycl=quod		4	accept
+116	R3a	latinworks01wycl=ex | iohanniswyclift00wyclgoog=i | iohanniswycliftr09wycl=ex | tractatusdeapost00wycl=ex		4	accept
+130	R3a	latinworks01wycl=habitus | iohanniswyclift00wyclgoog=habiti | iohanniswycliftr09wycl=habitus | tractatusdeapost00wycl=habitus		4	accept
+136	R2	latinworks01wycl=in | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=in | tractatusdeapost00wycl=in		4	accept
+137	R2	latinworks01wycl=anima | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=anima | tractatusdeapost00wycl=anima		4	accept
+152	R6a	latinworks01wycl=sc | iohanniswyclift00wyclgoog=sic | iohanniswycliftr09wycl=sc | tractatusdeapost00wycl=sc		4	accept
+174	R3	latinworks01wycl=illum | iohanniswyclift00wyclgoog=ilium | iohanniswycliftr09wycl=ilium | tractatusdeapost00wycl=illum		4	plate
+184	R2	latinworks01wycl=talem | iohanniswyclift00wyclgoog=talera | iohanniswycliftr09wycl=talem | tractatusdeapost00wycl=talem		4	accept
+215	R2	latinworks01wycl=40r | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=orciines | tractatusdeapost00wycl=40r		4	accept
+216	R2	latinworks01wycl=ordines | iohanniswyclift00wyclgoog=ordines | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=orimes		4	accept
+221	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=el | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+235	R3a	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nec | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	accept
+237	R3	latinworks01wycl=geera | iohanniswyclift00wyclgoog=ilia | iohanniswycliftr09wycl=ia | tractatusdeapost00wycl=ia		4	plate
+238	INS	genera	3	4	accept
+257	R2	latinworks01wycl=ordines | iohanniswyclift00wyclgoog=ordines | iohanniswycliftr09wycl=ormes | tractatusdeapost00wycl=orciines		4	accept
+290	R4	latinworks01wycl=habituso | iohanniswyclift00wyclgoog=habitus | iohanniswycliftr09wycl=habitus | tractatusdeapost00wycl=habituso		4	plate
+294	R3	latinworks01wycl=illa | iohanniswyclift00wyclgoog=ilia | iohanniswycliftr09wycl=ilia | tractatusdeapost00wycl=illa		4	plate

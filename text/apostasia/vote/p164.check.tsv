@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+0	R5	latinworks01wycl=and | iohanniswycliftr09wycl=and | tractatusdeapost00wycl=and		3	plate
+10	INS?	i	2	4	plate
+16	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=q | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+27	R3	latinworks01wycl=facto | iohanniswyclift00wyclgoog=tacto | iohanniswycliftr09wycl=facto | tractatusdeapost00wycl=tacto		4	plate
+90	R2	latinworks01wycl=hoc | iohanniswyclift00wyclgoog=mioc | iohanniswycliftr09wycl=hoc | tractatusdeapost00wycl=hoc		4	accept
+102	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=kt | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+125	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+128	R2	latinworks01wycl=innuit | iohanniswyclift00wyclgoog=iiiiuii | iohanniswycliftr09wycl=innuit | tractatusdeapost00wycl=innuit		4	accept
+129	R2	latinworks01wycl=clim | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=cum | tractatusdeapost00wycl=cum		4	accept
+142	R3a	latinworks01wycl=ideo | iohanniswyclift00wyclgoog=idee | iohanniswycliftr09wycl=ideo | tractatusdeapost00wycl=ideo		4	accept
+169	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+173	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+176	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+194	R4a	latinworks01wycl=tundaretur | iohanniswyclift00wyclgoog=fundaretur | iohanniswycliftr09wycl=rundaretur | tractatusdeapost00wycl=tundaretur		4	accept
+202	R4	latinworks01wycl=orimnaiis | iohanniswyclift00wyclgoog=iginalis | iohanniswycliftr09wycl=orieinalis | tractatusdeapost00wycl=ormnans		4	plate
+211	R6a	latinworks01wycl=iii | iohanniswyclift00wyclgoog=iip | iohanniswycliftr09wycl=iii | tractatusdeapost00wycl=iii		4	accept
+216	R3a	latinworks01wycl=ride | iohanniswyclift00wyclgoog=fide | iohanniswycliftr09wycl=fide | tractatusdeapost00wycl=fide		4	accept

@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks01wycl=subiectum | iohanniswycliftr09wycl=subiectum		2	accept
+8	R4	latinworks01wycl=alls | iohanniswyclift00wyclgoog=sliis | iohanniswycliftr09wycl=ails | tractatusdeapost00wycl=ans		4	plate
+25	R4	latinworks01wycl=lnquiunt | iohanniswyclift00wyclgoog=inquiuiit | iohanniswycliftr09wycl=inquiuiit | tractatusdeapost00wycl=lnquiunt		4	plate
+31	R3	latinworks01wycl=sessiosecieret | iohanniswyclift00wyclgoog=sessio | iohanniswycliftr09wycl=sessioue | tractatusdeapost00wycl=sessioue		4	plate
+32	INS~	sederet | secjeret | sec[eret	3	4	accept sederet
+35	R4	latinworks01wycl=n | iohanniswyclift00wyclgoog=in | iohanniswycliftr09wycl=in | tractatusdeapost00wycl=n		4	plate
+70	R3a	latinworks01wycl=iuneenda | iohanniswyclift00wyclgoog=iungenda | iohanniswycliftr09wycl=iuneenda | tractatusdeapost00wycl=iuneenda		4	accept
+81	R2	latinworks01wycl=sic | iohanniswyclift00wyclgoog=sic | iohanniswycliftr09wycl=sic | tractatusdeapost00wycl=stc		4	accept
+125	R4	latinworks01wycl=experiniento | iohanniswyclift00wyclgoog=experimcnto | iohanniswycliftr09wycl=experimnto | tractatusdeapost00wycl=experi1tento		4	plate
+139	R3a	latinworks01wycl=sacramentalis | iohanniswyclift00wyclgoog=sacra | iohanniswycliftr09wycl=sacramentalis | tractatusdeapost00wycl=sacramentalis		4	accept
+147	R3	latinworks01wycl=aiie | iohanniswyclift00wyclgoog=alie | iohanniswycliftr09wycl=aue | tractatusdeapost00wycl=aiie		4	plate
+152	R3	latinworks01wycl=illa | iohanniswyclift00wyclgoog=ilia | iohanniswycliftr09wycl=ilia | tractatusdeapost00wycl=illa		4	plate
+189	R3	latinworks01wycl=nqelis | iohanniswyclift00wyclgoog=fils | iohanniswycliftr09wycl=es | tractatusdeapost00wycl=fidelis		4	plate
+190	R3	latinworks01wycl=1u | iohanniswyclift00wyclgoog=diu | iohanniswycliftr09wycl=iu | tractatusdeapost00wycl=diu		4	plate
+210	R2	latinworks01wycl=ofnciis | iohanniswyclift00wyclgoog=officiis | iohanniswycliftr09wycl=orncns | tractatusdeapost00wycl=ofhciis		4	accept
+212	R3	latinworks01wycl=5to | iohanniswyclift00wyclgoog=5 | iohanniswycliftr09wycl=5to | tractatusdeapost00wycl=510		4	plate
+213	R3	latinworks01wycl=uie | iohanniswyclift00wyclgoog=ug | iohanniswycliftr09wycl=rie | tractatusdeapost00wycl=de		4	plate
+243	DEL	latinworks01wycl=the | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept

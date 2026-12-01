@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+63	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+64	R3a	latinworks01wycl=illa | iohanniswyclift00wyclgoog=iua | iohanniswycliftr09wycl=ilia | tractatusdeapost00wycl=illa		4	accept
+88	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+94	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+104	R2	latinworks01wycl=cultoribus | iohanniswyclift00wyclgoog=cul | iohanniswycliftr09wycl=cultoribus | tractatusdeapost00wycl=cultoribus		4	accept
+125	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+133	R2	latinworks01wycl=naturaliter | iohanniswyclift00wyclgoog=nased | iohanniswycliftr09wycl=naturaliter | tractatusdeapost00wycl=naturaliter		4	accept
+134	R2	latinworks01wycl=sed | iohanniswyclift00wyclgoog=supernatural | iohanniswycliftr09wycl=sed | tractatusdeapost00wycl=sed		4	accept
+135	R3a	latinworks01wycl=supernaturaliter | iohanniswyclift00wyclgoog=iter | iohanniswycliftr09wycl=supernaturaliter | tractatusdeapost00wycl=supernaturaliter		4	accept
+141	R3a	latinworks01wycl=sic | iohanniswyclift00wyclgoog=ac | iohanniswycliftr09wycl=sic | tractatusdeapost00wycl=sic		4	accept
+142	R3a	latinworks01wycl=inherere | iohanniswyclift00wyclgoog=ere | iohanniswycliftr09wycl=inherere | tractatusdeapost00wycl=inherere		4	accept
+148	R2	latinworks01wycl=quantitati | iohanniswyclift00wyclgoog=quaoqualitati | iohanniswycliftr09wycl=quantitati | tractatusdeapost00wycl=quantitati		4	accept
+149	R2	latinworks01wycl=aut | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=aut | tractatusdeapost00wycl=aut		4	accept
+150	R2	latinworks01wycl=qualitati | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=qualitati | tractatusdeapost00wycl=qualitati		4	accept

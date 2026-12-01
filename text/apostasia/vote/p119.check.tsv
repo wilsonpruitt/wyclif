@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+4	R3	latinworks01wycl=altans | iohanniswycliftr09wycl=altaris | tractatusdeapost00wycl=altaris		3	plate
+10	R3	latinworks01wycl=ae | iohanniswycliftr09wycl=cle | tractatusdeapost00wycl=de		3	plate
+19	R2	latinworks01wycl=est | iohanniswyclift00wyclgoog=est | iohanniswycliftr09wycl=esl | tractatusdeapost00wycl=est		4	accept
+26	R3a	latinworks01wycl=et | iohanniswyclift00wyclgoog=ee | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+30	R5	latinworks01wycl=signihcacione | iohanniswycliftr09wycl=signihcacione | tractatusdeapost00wycl=signihcacione		3	plate
+32	R4a	latinworks01wycl=hgura | iohanniswycliftr09wycl=figura | tractatusdeapost00wycl=hgura		3	accept
+35	R4a	latinworks01wycl=chnsti | iohanniswyclift00wyclgoog=christi | iohanniswycliftr09wycl=chnsti | tractatusdeapost00wycl=lhristi		4	accept
+47	R2	latinworks01wycl=opinionis | iohanniswyclift00wyclgoog=opinionls | iohanniswycliftr09wycl=opmioms | tractatusdeapost00wycl=opinionis		4	accept
+57	R4	latinworks01wycl=a77brimando | iohanniswyclift00wyclgoog=7rimando | iohanniswycliftr09wycl=a77brimando | tractatusdeapost00wycl=rimando		4	plate
+87	R3a	latinworks01wycl=siue | iohanniswyclift00wyclgoog=siue | iohanniswycliftr09wycl=siue | tractatusdeapost00wycl=osiue		4	accept
+95	R2	latinworks01wycl=85sic | iohanniswycliftr09wycl=sic | tractatusdeapost00wycl=∅		3	accept
+154	R3a	latinworks01wycl=mocione | iohanniswyclift00wyclgoog=modone | iohanniswycliftr09wycl=mocione | tractatusdeapost00wycl=mocione		4	accept
+175	R2	latinworks01wycl=tamen | iohanniswyclift00wyclgoog=timea | iohanniswycliftr09wycl=tamen | tractatusdeapost00wycl=tamen		4	accept
+179	R3a	latinworks01wycl=inuolucro | iohanniswyclift00wyclgoog=inuolucre | iohanniswycliftr09wycl=inuolucro | tractatusdeapost00wycl=inuolucro		4	accept
+192	R2	latinworks01wycl=aliter | iohanniswyclift00wyclgoog=alilcr | iohanniswycliftr09wycl=aliter | tractatusdeapost00wycl=aliter		4	accept

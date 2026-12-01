@@ -1,0 +1,13 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks01wycl=ulterius | tractatusdeapost00wycl=ulterius		2	accept
+1	EDGE	latinworks01wycl=ponere | tractatusdeapost00wycl=ponere		2	accept
+2	EDGE	latinworks01wycl=aliud | tractatusdeapost00wycl=aliud		2	accept
+3	EDGE	latinworks01wycl=principium | tractatusdeapost00wycl=principium		2	accept
+4	EDGE	latinworks01wycl=pro | tractatusdeapost00wycl=pro		2	accept
+5	EDGE	latinworks01wycl=ambitu | tractatusdeapost00wycl=ambitu		2	accept
+6	THIN	latinworks01wycl=prii3ehto | tractatusdeapost00wycl=apother		2	plate
+7	THIN	latinworks01wycl=be | tractatusdeapost00wycl=∅		2	plate
+13	R4	latinworks01wycl=estabiished | iohanniswyclift00wyclgoog=blasphemia | tractatusdeapost00wycl=estabiished		3	plate
+14	R3	latinworks01wycl=et | iohanniswyclift00wyclgoog=ec | tractatusdeapost00wycl=et		3	plate
+30	EDGE	latinworks01wycl=tamen | tractatusdeapost00wycl=tamen		2	accept
+31	THIN	latinworks01wycl=biasphemyand		1	plate

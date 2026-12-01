@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+21	R6a	latinworks01wycl=augustino | iohanniswyclift00wyclgoog=augustini | iohanniswycliftr09wycl=augustino | tractatusdeapost00wycl=augustino		4	accept
+23	R2	latinworks01wycl=non | iohanniswyclift00wyclgoog=nnn | iohanniswycliftr09wycl=non | tractatusdeapost00wycl=non		4	accept
+29	R2	latinworks01wycl=sed | iohanniswyclift00wyclgoog=sed | iohanniswycliftr09wycl=sec | tractatusdeapost00wycl=sed		4	accept
+30	R3a	latinworks01wycl=solum | iohanniswyclift00wyclgoog=solui | iohanniswycliftr09wycl=solum | tractatusdeapost00wycl=solum		4	accept
+44	R2	latinworks01wycl=remanere | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=remanere | tractatusdeapost00wycl=remanere		4	accept
+46	R2	latinworks01wycl=tantum | iohanniswyclift00wyclgoog=latitum | iohanniswycliftr09wycl=tantum | tractatusdeapost00wycl=tantum		4	accept
+51	R2	latinworks01wycl=ecclesie | iohanniswyclift00wyclgoog=ecinl | iohanniswycliftr09wycl=ecclesie | tractatusdeapost00wycl=ecclesie		4	accept
+52	R2	latinworks01wycl=dicunt | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=dicunt | tractatusdeapost00wycl=dicunt		4	accept
+63	R3a	latinworks01wycl=accidencium | iohanniswyclift00wyclgoog=accidentium | iohanniswycliftr09wycl=accidencium | tractatusdeapost00wycl=accidencium		4	accept
+65	R3	latinworks01wycl=illi | iohanniswyclift00wyclgoog=1111 | tractatusdeapost00wycl=illi		3	plate
+71	R2	latinworks01wycl=potest | iohanniswyclift00wyclgoog=poiesc | iohanniswycliftr09wycl=potest | tractatusdeapost00wycl=potest		4	accept
+81	R2	latinworks01wycl=in | iohanniswyclift00wyclgoog=in | iohanniswycliftr09wycl=n | tractatusdeapost00wycl=in		4	accept
+114	R2	latinworks01wycl=gog | iohanniswyclift00wyclgoog=gog | iohanniswycliftr09wycl=gog | tractatusdeapost00wycl=lrog		4	accept
+116	R4	latinworks01wycl=magog | iohanniswyclift00wyclgoog=agg | iohanniswycliftr09wycl=ags | tractatusdeapost00wycl=ags		4	plate
+135	R4	latinworks01wycl=forma | iohanniswyclift00wyclgoog=forma | iohanniswycliftr09wycl=frma | tractatusdeapost00wycl=frma		4	plate
+152	R3	latinworks01wycl=11 | iohanniswyclift00wyclgoog=ii | iohanniswycliftr09wycl=11 | tractatusdeapost00wycl=ii		4	plate
+213	R3a	latinworks01wycl=communiter | iohanniswyclift00wyclgoog=com | iohanniswycliftr09wycl=communiter | tractatusdeapost00wycl=communiter		4	accept
+252	R2	latinworks01wycl=quod | iohanniswyclift00wyclgoog=q0 | iohanniswycliftr09wycl=quod | tractatusdeapost00wycl=quod		4	accept

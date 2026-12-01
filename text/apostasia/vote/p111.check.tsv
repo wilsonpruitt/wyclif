@@ -1,0 +1,111 @@
+pos	rule	forms	support	voters	resolution
+6	R2	latinworks01wycl=they | iohanniswycliftr09wycl=sunt | tractatusdeapost00wycl=sunt		3	accept
+7	DEL	latinworks01wycl=will | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		3	accept
+15	R3a	latinworks01wycl=absolute | iohanniswyclift00wyclgoog=substanciis | iohanniswycliftr09wycl=substanciis | tractatusdeapost00wycl=substanciis		4	accept
+19	R2	latinworks01wycl=deus | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=deus | tractatusdeapost00wycl=deus		4	accept
+21	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+22	R2	latinworks01wycl=subltancesl | iohanniswyclift00wyclgoog=fundatur | iohanniswycliftr09wycl=rundatur | tractatusdeapost00wycl=fundatur		4	accept
+26	R2	latinworks01wycl=que | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=que | tractatusdeapost00wycl=que		4	accept
+27	R2	latinworks01wycl=sunt | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=sunt | tractatusdeapost00wycl=sunt		4	accept
+28	R2	latinworks01wycl=in | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=in | tractatusdeapost00wycl=m		4	accept
+29	R2	latinworks01wycl=natura | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=natura | tractatusdeapost00wycl=natura		4	accept
+31	THIN	latinworks01wycl=still		1	plate
+32	THIN	latinworks01wycl=continue		1	plate
+33	THIN	latinworks01wycl=to		1	plate
+36	R2	latinworks01wycl=cum | iohanniswyclift00wyclgoog=alls | iohanniswycliftr09wycl=cum | tractatusdeapost00wycl=cum		4	accept
+37	R2	latinworks01wycl=naturalis | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=naturalis | tractatusdeapost00wycl=naturalis		4	accept
+39	INS?	accidentis	2	4	plate
+42	INS	alia enim	3	4	accept
+47	INS	ana loga	3	4	accept
+53	INS	alia est	3	4	accept
+61	R3	latinworks01wycl=euery | iohanniswyclift00wyclgoog=respectibus | iohanniswycliftr09wycl=in | tractatusdeapost00wycl=in		4	plate
+62	R3	latinworks01wycl=being | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=respectibus | tractatusdeapost00wycl=respectibus		4	plate
+69	R3	latinworks01wycl=essence | iohanniswyclift00wyclgoog=diffi | iohanniswycliftr09wycl=difficultatur | tractatusdeapost00wycl=difficultatur		4	plate
+70	R4	latinworks01wycl=tnd | iohanniswyclift00wyclgoog=ilcatur | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	plate
+76	R3	latinworks01wycl=multi | iohanniswyclift00wyclgoog=lultiplic | iohanniswycliftr09wycl=multiphcacione | tractatusdeapost00wycl=multiplicacione		4	plate
+77	DEL	latinworks01wycl=accident | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+78	DEL	latinworks01wycl=thm | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+84	THIN	latinworks01wycl=belonging		1	plate
+85	THIN	latinworks01wycl=to		1	plate
+86	THIN	latinworks01wycl=a		1	plate
+90	R3a	latinworks01wycl=utilibus | iohanniswyclift00wyclgoog=i | iohanniswycliftr09wycl=utilibus | tractatusdeapost00wycl=utilibus		4	accept
+92	R3	latinworks01wycl=subect | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=retractum | tractatusdeapost00wycl=retractum		4	plate
+93	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+97	R3a	latinworks01wycl=arguitur | iohanniswyclift00wyclgoog=arguitur | iohanniswycliftr09wycl=arquitur | tractatusdeapost00wycl=areuitur		4	accept
+99	R2	latinworks01wycl=wercannot8 | iohanniswyclift00wyclgoog=5subiacere | iohanniswycliftr09wycl=idsubiacere | tractatusdeapost00wycl=subiacere		4	accept
+107	R3	latinworks01wycl=make | iohanniswyclift00wyclgoog=facere | iohanniswycliftr09wycl=facere | tractatusdeapost00wycl=iacere		4	plate
+108	DEL	latinworks01wycl=it | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+109	DEL	latinworks01wycl=not | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+110	DEL	latinworks01wycl=to | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+119	R3a	latinworks01wycl=subiect | iohanniswyclift00wyclgoog=instancia | iohanniswycliftr09wycl=instancia | tractatusdeapost00wycl=instancia		4	accept
+126	INS	materialem	3	4	accept
+131	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+133	INS	substancias	3	4	accept
+144	R2	latinworks01wycl=subipsa | iohanniswyclift00wyclgoog=subtilitatis | iohanniswycliftr09wycl=subtilitatis | tractatusdeapost00wycl=subtilitatis		4	accept
+145	INS	se ipsa	3	4	accept
+151	INS	deus enim	3	4	accept
+157	R2	latinworks01wycl=for | iohanniswyclift00wyclgoog=distinccio | iohanniswycliftr09wycl=distinccio | tractatusdeapost00wycl=distinccio		4	accept
+158	DEL	latinworks01wycl=god | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+164	R2	latinworks01wycl=whahnuolues | iohanniswycliftr09wycl=tante | tractatusdeapost00wycl=tante		3	accept
+170	THIN	latinworks01wycl=es		1	plate
+171	THIN	latinworks01wycl=contradiction		1	plate
+174	R2	latinworks01wycl=primum | iohanniswyclift00wyclgoog=prii | iohanniswycliftr09wycl=primum | tractatusdeapost00wycl=primum		4	accept
+178	R2	latinworks01wycl=this | iohanniswycliftr09wycl=fine | tractatusdeapost00wycl=fine		3	accept
+179	R2	latinworks01wycl=answers | iohanniswycliftr09wycl=proximi | tractatusdeapost00wycl=proximi		3	accept
+185	R2	latinworks01wycl=andthesecond | iohanniswyclift00wyclgoog=ficticia | iohanniswycliftr09wycl=ficticia | tractatusdeapost00wycl=ficticia		4	accept
+186	INS	et	3	4	accept
+189	R3a	latinworks01wycl=responsio | iohanniswyclift00wyclgoog=sio | iohanniswycliftr09wycl=responsio | tractatusdeapost00wycl=responsio		4	accept
+192	R3	latinworks01wycl=argu | iohanniswyclift00wyclgoog=agunon | iohanniswycliftr09wycl=areumentum | tractatusdeapost00wycl=argumentum		4	plate
+193	DEL	latinworks01wycl=86 | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+194	DEL	latinworks01wycl=iii | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+195	DEL	latinworks01wycl=tne | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+196	R2	latinworks01wycl=non | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=non | tractatusdeapost00wycl=non		4	accept
+198	R2	latinworks01wycl=admittitur | iohanniswyclift00wyclgoog=adm | iohanniswycliftr09wycl=admittitur | tractatusdeapost00wycl=admittitur		4	accept
+202	R3	latinworks01wycl=former | iohanniswycliftr09wycl=essencia | tractatusdeapost00wycl=essencia		3	plate
+203	R3	latinworks01wycl=chapter | iohanniswycliftr09wycl=sit | tractatusdeapost00wycl=sit		3	plate
+209	R3a	latinworks01wycl=diuersa | iohanniswyclift00wyclgoog=dis | iohanniswycliftr09wycl=diuersa | tractatusdeapost00wycl=diuersa		4	accept
+210	R4	latinworks01wycl=ist | iohanniswyclift00wyclgoog=loca | iohanniswycliftr09wycl=ca | tractatusdeapost00wycl=ca		4	plate
+211	R2	latinworks01wycl=opiiiion16 | iohanniswyclift00wyclgoog=et | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+213	R5a	latinworks01wycl=petrus | iohanniswyclift00wyclgoog=petrus | iohanniswycliftr09wycl=petrus | tractatusdeapost00wycl=petrus		4	accept
+220	THIN	latinworks01wycl=the		1	plate
+221	THIN	latinworks01wycl=same		1	plate
+222	THIN	latinworks01wycl=tnins		1	plate
+223	THIN	latinworks01wycl=i		1	plate
+224	THIN	latinworks01wycl=cannot		1	plate
+225	THIN	latinworks01wycl=be		1	plate
+226	THIN	latinworks01wycl=at		1	plate
+231	R4a	latinworks01wycl=contrarns | iohanniswycliftr09wycl=contrarns | tractatusdeapost00wycl=contrariis		3	accept
+233	R2	latinworks01wycl=once | iohanniswycliftr09wycl=quomodocunque | tractatusdeapost00wycl=quomodocunque		3	accept
+234	DEL	latinworks01wycl=in | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		3	accept
+237	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+240	R3a	latinworks01wycl=quas | iohanniswyclift00wyclgoog=qua | iohanniswycliftr09wycl=quas | tractatusdeapost00wycl=quas		4	accept
+241	R2	latinworks01wycl=sethereires | iohanniswyclift00wyclgoog=denominaeiones | iohanniswycliftr09wycl=denominaciones | tractatusdeapost00wycl=denominaciones		4	accept
+246	THIN	latinworks01wycl=essen		1	plate
+247	THIN	latinworks01wycl=pcter		1	plate
+248	THIN	latinworks01wycl=could		1	plate
+249	THIN	latinworks01wycl=not		1	plate
+250	THIN	latinworks01wycl=r		1	plate
+251	THIN	latinworks01wycl=n		1	plate
+252	THIN	latinworks01wycl=die		1	plate
+253	THIN	latinworks01wycl=in		1	plate
+254	THIN	latinworks01wycl=india		1	plate
+260	THIN	latinworks01wycl=dehcit		1	plate
+261	THIN	latinworks01wycl=possi		1	plate
+262	THIN	latinworks01wycl=without		1	plate
+263	THIN	latinworks01wycl=dying		1	plate
+271	R3a	latinworks01wycl=tercium | iohanniswyclift00wyclgoog=cercium | iohanniswycliftr09wycl=tercium | tractatusdeapost00wycl=tercium		4	accept
+272	R2	latinworks01wycl=n | iohanniswyclift00wyclgoog=negando | iohanniswycliftr09wycl=negando | tractatusdeapost00wycl=negando		4	accept
+275	R3a	latinworks01wycl=materiarum | iohanniswyclift00wyclgoog=per | iohanniswycliftr09wycl=materiarum | tractatusdeapost00wycl=materiarum		4	accept
+276	R3a	latinworks01wycl=simul | iohanniswyclift00wyclgoog=eadem | iohanniswycliftr09wycl=simul | tractatusdeapost00wycl=simul		4	accept
+277	INS?	per eadem	2	4	plate
+283	R2	latinworks01wycl=uariamaterie | iohanniswycliftr09wycl=uariacionem | tractatusdeapost00wycl=uariacionem		3	accept
+284	INS?	materie	2	4	plate
+287	R3a	latinworks01wycl=situs | iohanniswyclift00wyclgoog=et | iohanniswycliftr09wycl=situs | tractatusdeapost00wycl=situs		4	accept
+288	R3a	latinworks01wycl=coextensi | iohanniswyclift00wyclgoog=quantum | iohanniswycliftr09wycl=coextensi | tractatusdeapost00wycl=coextensi		4	accept
+289	INS?	et quantum	2	4	plate
+295	R3a	latinworks01wycl=as | iohanniswyclift00wyclgoog=secundum | iohanniswycliftr09wycl=secundum | tractatusdeapost00wycl=secundum		4	accept
+296	DEL	latinworks01wycl=for | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+297	DEL	latinworks01wycl=the | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+303	THIN	latinworks01wycl=aiiegedwemay		1	plate
+304	THIN	latinworks01wycl=say		1	plate
+305	THIN	latinworks01wycl=with		1	plate

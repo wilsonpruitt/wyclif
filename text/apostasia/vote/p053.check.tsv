@@ -1,0 +1,85 @@
+pos	rule	forms	support	voters	resolution
+10	R5	latinworks01wycl=contribus | iohanniswycliftr09wycl=contribus | tractatusdeapost00wycl=contribus		3	plate
+17	R5	latinworks01wycl=things | iohanniswycliftr09wycl=things | tractatusdeapost00wycl=things		3	plate
+26	R2	latinworks01wycl=non | iohanniswycliftr09wycl=non | tractatusdeapost00wycl=deatf		3	accept
+34	R4	latinworks01wycl=l9t | iohanniswycliftr09wycl=l | tractatusdeapost00wycl=∅		3	plate
+36	R2	latinworks01wycl=sicut | iohanniswyclift00wyclgoog=sicut | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+38	R4	latinworks01wycl=lgnitus | iohanniswyclift00wyclgoog=iguiilis | iohanniswycliftr09wycl=ignitus | tractatusdeapost00wycl=lgnitus		4	plate
+42	R5	latinworks01wycl=lllud | iohanniswycliftr09wycl=lllud | tractatusdeapost00wycl=lllud		3	plate
+45	R5	latinworks01wycl=of | iohanniswycliftr09wycl=of | tractatusdeapost00wycl=of		3	plate
+46	R5	latinworks01wycl=christ | iohanniswycliftr09wycl=christ | tractatusdeapost00wycl=christ		3	plate
+51	R2	latinworks01wycl=consecra | iohanniswyclift00wyclgoog=consccrasopito | iohanniswycliftr09wycl=consecra | tractatusdeapost00wycl=consecra		4	accept
+52	R4	latinworks01wycl=lb | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=ls | tractatusdeapost00wycl=1s		4	plate
+53	R4	latinworks01wycl=fheread11 | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=theread | tractatusdeapost00wycl=fhebread11		4	plate
+54	R2	latinworks01wycl=sopito | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=sopito | tractatusdeapost00wycl=sopito		4	accept
+81	R5	latinworks01wycl=that | iohanniswycliftr09wycl=that | tractatusdeapost00wycl=that		3	plate
+82	R5	latinworks01wycl=when | iohanniswycliftr09wycl=when | tractatusdeapost00wycl=when		3	plate
+83	DEL	latinworks01wycl=speaks | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		3	accept
+89	R2	latinworks01wycl=uere | iohanniswyclift00wyclgoog=substerniiur | iohanniswycliftr09wycl=uere | tractatusdeapost00wycl=uere		4	accept
+90	R4a	latinworks01wycl=chrisfs | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=christs | tractatusdeapost00wycl=chrisfs		4	accept
+91	R2	latinworks01wycl=body | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=body | tractatusdeapost00wycl=body		4	accept
+100	R4	latinworks01wycl=buses | iohanniswycliftr09wycl=he | tractatusdeapost00wycl=neusesf		3	plate
+101	R4	latinworks01wycl=a | iohanniswycliftr09wycl=uses | tractatusdeapost00wycl=∅		3	plate
+102	R5	latinworks01wycl=antitipo | iohanniswycliftr09wycl=antitipo | tractatusdeapost00wycl=antitipo		3	plate
+107	R3a	latinworks01wycl=non | iohanniswyclift00wyclgoog=no | iohanniswycliftr09wycl=non | tractatusdeapost00wycl=non		4	accept
+108	THIN	latinworks01wycl=lit | iohanniswyclift00wyclgoog=sacramentum		2	plate
+109	THIN	latinworks01wycl=fisurealtans | iohanniswyclift00wyclgoog=altarts		2	plate
+116	R3	latinworks01wycl=3rd | iohanniswycliftr09wycl=3 | tractatusdeapost00wycl=3		3	plate
+117	R5	latinworks01wycl=the | iohanniswycliftr09wycl=the | tractatusdeapost00wycl=the		3	plate
+119	R5	latinworks01wycl=and | iohanniswycliftr09wycl=and | tractatusdeapost00wycl=and		3	plate
+120	R2	latinworks01wycl=christi | iohanniswyclift00wyclgoog=christi | iohanniswycliftr09wycl=christi | tractatusdeapost00wycl=∅		4	accept
+127	R4	latinworks01wycl=iatterwasonlu | iohanniswyclift00wyclgoog=unquam | iohanniswycliftr09wycl=lauerwasnuu | tractatusdeapost00wycl=utterwasonlu		4	plate
+135	R2	latinworks01wycl=meum | iohanniswyclift00wyclgoog=meum | iohanniswycliftr09wycl=raeum | tractatusdeapost00wycl=meum		4	accept
+137	THIN	latinworks01wycl=fiiurf		1	plate
+138	THIN	latinworks01wycl=tne		1	plate
+144	R5	latinworks01wycl=christ | iohanniswycliftr09wycl=christ | tractatusdeapost00wycl=christ		3	plate
+145	R4	latinworks01wycl=tells | iohanniswycliftr09wycl=tells | tractatusdeapost00wycl=teifs		3	plate
+146	R5	latinworks01wycl=us | iohanniswycliftr09wycl=us | tractatusdeapost00wycl=us		3	plate
+148	R2	latinworks01wycl=est | iohanniswyclift00wyclgoog=esc | iohanniswycliftr09wycl=est | tractatusdeapost00wycl=est		4	accept
+154	THIN	latinworks01wycl=hbodyso | tractatusdeapost00wycl=hisbody		2	plate
+155	THIN	latinworks01wycl=fit | tractatusdeapost00wycl=fit		2	plate
+161	R3a	latinworks01wycl=we | iohanniswyclift00wyclgoog=credibilem | iohanniswycliftr09wycl=we | tractatusdeapost00wycl=we		4	accept
+162	R6a	latinworks01wycl=must | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=must | tractatusdeapost00wycl=must		4	accept
+163	R6a	latinworks01wycl=belieue | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=relieue | tractatusdeapost00wycl=belieue		4	accept
+171	R5	latinworks01wycl=cnquiring | iohanniswycliftr09wycl=enquiring | tractatusdeapost00wycl=enquiring		3	plate
+172	R5	latinworks01wycl=how | iohanniswycliftr09wycl=how | tractatusdeapost00wycl=how		3	plate
+173	R2	latinworks01wycl=i | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=i		3	accept
+176	R3	latinworks01wycl=augustinum | iohanniswyclift00wyclgoog=august | iohanniswycliftr09wycl=aueustinum | tractatusdeapost00wycl=augustinum		4	plate
+178	R3a	latinworks01wycl=iero | iohanniswyclift00wyclgoog=ieronimum | iohanniswycliftr09wycl=iero | tractatusdeapost00wycl=iero		4	accept
+179	R2	latinworks01wycl=testimony | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=testimony | tractatusdeapost00wycl=testimony		4	accept
+180	R6a	latinworks01wycl=of | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=of | tractatusdeapost00wycl=of		4	accept
+181	R2	latinworks01wycl=est | iohanniswyclift00wyclgoog=est | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+184	R3	latinworks01wycl=ambrosn | iohanniswyclift00wyclgoog=ambrosii | iohanniswycliftr09wycl=ambrosn | tractatusdeapost00wycl=ambrosii		4	plate
+188	R6a	latinworks01wycl=who | iohanniswyclift00wyclgoog=de | iohanniswycliftr09wycl=who | tractatusdeapost00wycl=who		4	accept
+189	R6a	latinworks01wycl=proues | iohanniswyclift00wyclgoog=sacramentis | iohanniswycliftr09wycl=proues | tractatusdeapost00wycl=proues		4	accept
+195	THIN	latinworks01wycl=consccracione | iohanniswyclift00wyclgoog=consccracione		2	plate
+196	THIN	latinworks01wycl=chrilt11 | iohanniswyclift00wyclgoog=distinccione		2	plate
+197	R3a	latinworks01wycl=2a | iohanniswyclift00wyclgoog=2 | iohanniswycliftr09wycl=2a | tractatusdeapost00wycl=2a		4	accept
+205	R3a	latinworks01wycl=body | iohanniswyclift00wyclgoog=primo | iohanniswycliftr09wycl=body | tractatusdeapost00wycl=body		4	accept
+218	R3a	latinworks01wycl=uerborlim | iohanniswyclift00wyclgoog=uirtute | iohanniswycliftr09wycl=uerborum | tractatusdeapost00wycl=uerborum		4	accept
+227	R5	latinworks01wycl=speaks | iohanniswycliftr09wycl=speaks | tractatusdeapost00wycl=speaks		3	plate
+233	R5	latinworks01wycl=matenali | iohanniswycliftr09wycl=matenah | tractatusdeapost00wycl=matenah		3	plate
+234	R5	latinworks01wycl=bread | iohanniswycliftr09wycl=bread | tractatusdeapost00wycl=bread		3	plate
+236	R5	latinworks01wycl=speaks | iohanniswycliftr09wycl=speaks | tractatusdeapost00wycl=speaks		3	plate
+242	THIN	latinworks01wycl=sacramental | iohanniswycliftr09wycl=sacramental		2	plate
+243	THIN	latinworks01wycl=alitem | iohanniswycliftr09wycl=autem		2	plate
+249	R3a	latinworks01wycl=becoming | iohanniswyclift00wyclgoog=doctoribus | iohanniswycliftr09wycl=becoming | tractatusdeapost00wycl=becoming		4	accept
+253	R3a	latinworks01wycl=ordinarie | iohanniswyclift00wyclgoog=ordinarie | iohanniswycliftr09wycl=ordinarie | tractatusdeapost00wycl=ordinane		4	accept
+256	R5	latinworks01wycl=beware | iohanniswycliftr09wycl=beware | tractatusdeapost00wycl=beware		3	plate
+257	R5	latinworks01wycl=of | iohanniswycliftr09wycl=of | tractatusdeapost00wycl=of		3	plate
+258	R5	latinworks01wycl=the | iohanniswycliftr09wycl=the | tractatusdeapost00wycl=the		3	plate
+265	R4	latinworks01wycl=expiafn | iohanniswyclift00wyclgoog=gloza | iohanniswycliftr09wycl=fxpiafn		3	plate
+266	R6	latinworks01wycl=thfs | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=thfs		3	plate
+267	R2	latinworks01wycl=ordinaria | iohanniswyclift00wyclgoog=ordinaria | iohanniswycliftr09wycl=∅		3	accept
+274	R3a	latinworks01wycl=saint | iohanniswyclift00wyclgoog=est | iohanniswycliftr09wycl=saint | tractatusdeapost00wycl=saint		4	accept
+276	R3a	latinworks01wycl=a | iohanniswyclift00wyclgoog=altari | iohanniswycliftr09wycl=a | tractatusdeapost00wycl=a		4	accept
+284	R5	latinworks01wycl=mstances | iohanniswycliftr09wycl=instances | tractatusdeapost00wycl=mstances		3	plate
+292	R2	latinworks01wycl=denusomeof | iohanniswyclift00wyclgoog=hereiicum | iohanniswycliftr09wycl=deny | tractatusdeapost00wycl=denysomeof		4	accept
+300	R4	latinworks01wycl=nis | iohanniswycliftr09wycl=hip | tractatusdeapost00wycl=ms		3	plate
+301	R5	latinworks01wycl=writings | iohanniswycliftr09wycl=writings | tractatusdeapost00wycl=writings		3	plate
+302	R5	latinworks01wycl=to | iohanniswycliftr09wycl=to | tractatusdeapost00wycl=to		3	plate
+308	R5	latinworks01wycl=make | iohanniswycliftr09wycl=make | tractatusdeapost00wycl=make		3	plate
+309	R5	latinworks01wycl=him | iohanniswycliftr09wycl=him | tractatusdeapost00wycl=him		3	plate
+310	THIN	latinworks01wycl=say | tractatusdeapost00wycl=say		2	plate
+311	THIN	latinworks01wycl=sacrament | tractatusdeapost00wycl=sacrament		2	plate
+312	EDGE	latinworks01wycl=has | tractatusdeapost00wycl=has		2	accept

@@ -1,0 +1,93 @@
+pos	rule	forms	support	voters	resolution
+11	THIN	latinworks01wycl=regulam | tractatusdeapost00wycl=regulam		2	plate
+12	THIN	latinworks01wycl=god | tractatusdeapost00wycl=god		2	plate
+13	THIN	latinworks01wycl=made | tractatusdeapost00wycl=made		2	plate
+14	THIN	latinworks01wycl=all | tractatusdeapost00wycl=all		2	plate
+15	THIN	latinworks01wycl=religionis | tractatusdeapost00wycl=religionis		2	plate
+21	R4	latinworks01wycl=meafure | iohanniswyclift00wyclgoog=omnis | tractatusdeapost00wycl=meafure		3	plate
+28	R2	latinworks01wycl=he | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=he		3	accept
+29	R4	latinworks01wycl=fue | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=aue		3	plate
+30	R2	latinworks01wycl=a | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=a		3	accept
+31	DEL	latinworks01wycl=f | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=∅		3	accept
+32	R6	latinworks01wycl=r | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=r		3	plate
+33	DEL	latinworks01wycl=t | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=∅		3	accept
+34	R2	latinworks01wycl=complete | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=complete		3	accept
+35	R6	latinworks01wycl=rule | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=rule		3	plate
+36	DEL	latinworks01wycl=mensure | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=∅		3	accept
+37	R2	latinworks01wycl=ad | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=ad		3	accept
+38	R2	latinworks01wycl=quam | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=quam		3	accept
+39	R2	latinworks01wycl=christianus | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=christianus		3	accept
+40	R2	latinworks01wycl=religiosus | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=religiosus		3	accept
+41	R2	latinworks01wycl=uocatus | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=uocatus		3	accept
+42	R6	latinworks01wycl=of | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=of		3	plate
+43	R2	latinworks01wycl=religion | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=religion		3	accept
+44	R2	latinworks01wycl=in | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=in		3	accept
+51	R4	latinworks01wycl=andeuery | iohanniswyclift00wyclgoog=measure | tractatusdeapost00wycl=andeuery		3	plate
+58	R4	latinworks01wycl=eparts | iohanniswyclift00wyclgoog=uidetur | tractatusdeapost00wycl=rehgious		3	plate
+66	R3	latinworks01wycl=per | iohanniswyclift00wyclgoog=perfectos | tractatusdeapost00wycl=per		3	plate
+67	R4	latinworks01wycl=therefrom | iohanniswyclift00wyclgoog=de | tractatusdeapost00wycl=therefrom		3	plate
+74	R3	latinworks01wycl=obseruances | iohanniswyclift00wyclgoog=lapidum | tractatusdeapost00wycl=obseruances		3	plate
+79	THIN	latinworks01wycl=et | tractatusdeapost00wycl=et		2	plate
+80	THIN	latinworks01wycl=numerum | tractatusdeapost00wycl=numerum		2	plate
+81	THIN	latinworks01wycl=d | tractatusdeapost00wycl=adi11tru1eiut		2	plate
+82	THIN	latinworks01wycl=tru | tractatusdeapost00wycl=∅		2	plate
+83	THIN	latinworks01wycl=but | tractatusdeapost00wycl=∅		2	plate
+84	THIN	latinworks01wycl=7 | tractatusdeapost00wycl=∅		2	plate
+85	THIN	latinworks01wycl=it | tractatusdeapost00wycl=∅		2	plate
+86	THIN	latinworks01wycl=is | tractatusdeapost00wycl=∅		2	plate
+87	THIN	latinworks01wycl=like | tractatusdeapost00wycl=∅		2	plate
+88	THIN	latinworks01wycl=adding | tractatusdeapost00wycl=∅		2	plate
+93	R3	latinworks01wycl=a | iohanniswyclift00wyclgoog=secundo | tractatusdeapost00wycl=a		3	plate
+94	R6	latinworks01wycl=heap | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=heap		3	plate
+95	R6	latinworks01wycl=of | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=of		3	plate
+99	R3	latinworks01wycl=toret | iohanniswyclift00wyclgoog=foret | tractatusdeapost00wycl=ioret		3	plate
+101	R4	latinworks01wycl=tne | iohanniswyclift00wyclgoog=secularis | tractatusdeapost00wycl=the		3	plate
+102	R4	latinworks01wycl=walls | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=waiis		3	plate
+103	R6	latinworks01wycl=of | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=of		3	plate
+104	R2	latinworks01wycl=a | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=a		3	accept
+112	R4	latinworks01wycl=pertciiins | iohanniswyclift00wyclgoog=ex | tractatusdeapost00wycl=pertectbuilding		3	plate
+118	R4	latinworks01wycl=question | iohanniswyclift00wyclgoog=caruit | tractatusdeapost00wycl=question		3	plate
+125	THIN	latinworks01wycl=lstud | tractatusdeapost00wycl=lstud		2	plate
+126	THIN	latinworks01wycl=better | tractatusdeapost00wycl=better		2	plate
+127	THIN	latinworks01wycl=if | tractatusdeapost00wycl=if		2	plate
+128	THIN	latinworks01wycl=there | tractatusdeapost00wycl=there		2	plate
+135	THIN	latinworks01wycl=fundarunt | tractatusdeapost00wycl=fundarunt		2	plate
+136	THIN	latinworks01wycl=ondesinshe | tractatusdeapost00wycl=were		2	plate
+143	THIN	latinworks01wycl=uiri | tractatusdeapost00wycl=uiri		2	plate
+144	THIN	latinworks01wycl=church | tractatusdeapost00wycl=church		2	plate
+145	THIN	latinworks01wycl=there | tractatusdeapost00wycl=there		2	plate
+150	THIN	latinworks01wycl=ueritate | tractatusdeapost00wycl=ueritate		2	plate
+151	THIN	latinworks01wycl=thefirsttiuws		1	plate
+152	THIN	latinworks01wycl=ad | iohanniswyclift00wyclgoog=ad		2	plate
+159	R4	latinworks01wycl=xheseordera | iohanniswyclift00wyclgoog=aonam | tractatusdeapost00wycl=ti5beioin		3	plate
+165	R4	latinworks01wycl=founded | iohanniswyclift00wyclgoog=sanctissimi | tractatusdeapost00wycl=founded		3	plate
+166	R6	latinworks01wycl=by | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=by		3	plate
+172	R4	latinworks01wycl=produced | iohanniswyclift00wyclgoog=p | tractatusdeapost00wycl=produced		3	plate
+173	R3	latinworks01wycl=many | iohanniswyclift00wyclgoog=paranymphus | tractatusdeapost00wycl=many		3	plate
+175	THIN	latinworks01wycl=iaioh | tractatusdeapost00wycl=iaioh		2	plate
+176	THIN	latinworks01wycl=10 | tractatusdeapost00wycl=i		2	plate
+181	R4	latinworks01wycl=anfwer | iohanniswyclift00wyclgoog=non | tractatusdeapost00wycl=∅		3	plate
+182	R4	latinworks01wycl=the | iohanniswyclift00wyclgoog=habemus | tractatusdeapost00wycl=∅		3	plate
+190	R4	latinworks01wycl=obiection | iohanniswyclift00wyclgoog=non | tractatusdeapost00wycl=obiection		3	plate
+191	R4	latinworks01wycl=proues | iohanniswyclift00wyclgoog=est | tractatusdeapost00wycl=proues		3	plate
+198	THIN	latinworks01wycl=capi | tractatusdeapost00wycl=capi		2	plate
+199	THIN	latinworks01wycl=manu | tractatusdeapost00wycl=many		2	plate
+200	THIN	latinworks01wycl=laints | tractatusdeapost00wycl=laints		2	plate
+203	THIN	latinworks01wycl=audiendus | tractatusdeapost00wycl=audiendus		2	plate
+204	THIN	latinworks01wycl=est | tractatusdeapost00wycl=est		2	plate
+205	THIN	latinworks01wycl=solus | tractatusdeapost00wycl=solus		2	plate
+206	THIN	latinworks01wycl=christus | tractatusdeapost00wycl=christus		2	plate
+207	THIN	latinworks01wycl=haue | tractatusdeapost00wycl=haue		2	plate
+208	THIN	latinworks01wycl=done | tractatusdeapost00wycl=done		2	plate
+209	THIN	latinworks01wycl=wrong | tractatusdeapost00wycl=wrong		2	plate
+210	THIN	latinworks01wycl=and | tractatusdeapost00wycl=and		2	plate
+211	THIN	latinworks01wycl=all | tractatusdeapost00wycl=all		2	plate
+220	THIN	latinworks01wycl=haue | tractatusdeapost00wycl=haue		2	plate
+221	THIN	latinworks01wycl=sinned | tractatusdeapost00wycl=sinned		2	plate
+222	THIN	latinworks01wycl=hominem | tractatusdeapost00wycl=hominem		2	plate
+227	R4	latinworks01wycl=oughttobe | iohanniswyclift00wyclgoog=membra | tractatusdeapost00wycl=oughttobe		3	plate
+237	THIN	latinworks01wycl=suam | tractatusdeapost00wycl=suam		2	plate
+238	THIN	latinworks01wycl=sentenciam | tractatusdeapost00wycl=sentenciam		2	plate
+240	R4	latinworks01wycl=by | iohanniswyclift00wyclgoog=ideo | tractatusdeapost00wycl=by		3	plate
+248	THIN	latinworks01wycl=tosay | tractatusdeapost00wycl=tosay		2	plate
+249	THIN	latinworks01wycl=th		1	plate

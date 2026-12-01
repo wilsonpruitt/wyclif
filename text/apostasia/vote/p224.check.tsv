@@ -1,0 +1,34 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks01wycl=sectarum | tractatusdeapost00wycl=sectarum		2	accept
+7	R2	latinworks01wycl=infideli | iohanniswyclift00wyclgoog=inliddi | iohanniswycliftr09wycl=infideli | tractatusdeapost00wycl=infideli		4	accept
+14	R3a	latinworks01wycl=ghristi | iohanniswyclift00wyclgoog=christi | iohanniswycliftr09wycl=christi | tractatusdeapost00wycl=christi		4	accept
+16	R4	latinworks01wycl=p | iohanniswyclift00wyclgoog=p | tractatusdeapost00wycl=ihe		3	plate
+17	R3	latinworks01wycl=ine | iohanniswyclift00wyclgoog=i | tractatusdeapost00wycl=∅		3	plate
+26	R2	latinworks01wycl=slgni | iohanniswycliftr09wycl=siiini | tractatusdeapost00wycl=signi		3	accept
+28	R2	latinworks01wycl=noc | iohanniswycliftr09wycl=hoc | tractatusdeapost00wycl=hoc		3	accept
+40	R3a	latinworks01wycl=ad | iohanniswyclift00wyclgoog=ai | iohanniswycliftr09wycl=ad | tractatusdeapost00wycl=ad		4	accept
+43	R2	latinworks01wycl=naturalem | iohanniswyclift00wyclgoog=natorakni | iohanniswycliftr09wycl=naturalem | tractatusdeapost00wycl=naturalem		4	accept
+47	INS?	sei	2	4	plate
+47	R2	latinworks01wycl=creditur | iohanniswyclift00wyclgoog=creiiimr | iohanniswycliftr09wycl=creditur | tractatusdeapost00wycl=creditur		4	accept
+49	R3a	latinworks01wycl=sit | iohanniswyclift00wyclgoog=ait | iohanniswycliftr09wycl=sit | tractatusdeapost00wycl=sit		4	accept
+68	R2	latinworks01wycl=multiplicari | iohanniswyclift00wyclgoog=ti | iohanniswycliftr09wycl=multiplicari | tractatusdeapost00wycl=multiplicari		4	accept
+69	NW	latinworks01wycl=concomitanter | iohanniswyclift00wyclgoog=concomitanter | iohanniswycliftr09wycl=concomitanter | tractatusdeapost00wycl=concomitanter		4	plate
+126	R5a	latinworks01wycl=existenciam | iohanniswyclift00wyclgoog=existenciam | iohanniswycliftr09wycl=existenciam | tractatusdeapost00wycl=existenciam		4	accept
+136	R3a	latinworks01wycl=secundum | iohanniswyclift00wyclgoog=dum | iohanniswycliftr09wycl=secundum | tractatusdeapost00wycl=secundum		4	accept
+140	NW	latinworks01wycl=concomitanter | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=concomitanter | tractatusdeapost00wycl=concomitanter		4	plate
+151	R2	latinworks01wycl=ghnsti | iohanniswyclift00wyclgoog=christi | iohanniswycliftr09wycl=christi | tractatusdeapost00wycl=chnsti		4	accept
+155	R2	latinworks01wycl=m | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=in | tractatusdeapost00wycl=rn		4	accept
+162	R3a	latinworks01wycl=cum | iohanniswyclift00wyclgoog=cuni | iohanniswycliftr09wycl=cum | tractatusdeapost00wycl=cum		4	accept
+170	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+178	R2	latinworks01wycl=secundum | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=notoserfecuusecuncuin | tractatusdeapost00wycl=secuntlum		4	accept
+195	R3a	latinworks01wycl=causa | iohanniswyclift00wyclgoog=i | iohanniswycliftr09wycl=causa | tractatusdeapost00wycl=causa		4	accept
+202	R2	latinworks01wycl=ipsa | iohanniswyclift00wyclgoog=ip | iohanniswycliftr09wycl=psa | tractatusdeapost00wycl=ipsa		4	accept
+203	R2	latinworks01wycl=est | iohanniswyclift00wyclgoog=gi | iohanniswycliftr09wycl=est | tractatusdeapost00wycl=est		4	accept
+204	NW	latinworks01wycl=principaiius | iohanniswyclift00wyclgoog=principalius | iohanniswycliftr09wycl=principaiius | tractatusdeapost00wycl=principaiius		4	plate
+236	NW	latinworks01wycl=preexistenciam | iohanniswyclift00wyclgoog=preexistenciatn | iohanniswycliftr09wycl=preexistenciam | tractatusdeapost00wycl=preexistenciam		4	plate
+244	R3a	latinworks01wycl=cum | iohanniswyclift00wyclgoog=eum | iohanniswycliftr09wycl=cum | tractatusdeapost00wycl=cum		4	accept
+281	R2	latinworks01wycl=tamen | iohanniswyclift00wyclgoog=taraen | iohanniswycliftr09wycl=tamen | tractatusdeapost00wycl=tamen		4	accept
+284	R3a	latinworks01wycl=sta | iohanniswyclift00wyclgoog=ista | iohanniswycliftr09wycl=sta | tractatusdeapost00wycl=sta		4	accept
+285	R2	latinworks01wycl=odaci | iohanniswyclift00wyclgoog=oblaeio | iohanniswycliftr09wycl=blacio | tractatusdeapost00wycl=blaci		4	accept
+286	R2	latinworks01wycl=ex | iohanniswyclift00wyclgoog=tx | iohanniswycliftr09wycl=ex | tractatusdeapost00wycl=ex		4	accept
+305	EDGE	latinworks01wycl=substancialiter | iohanniswycliftr09wycl=substancialiter		2	accept

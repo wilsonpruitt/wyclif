@@ -1,0 +1,11 @@
+pos	rule	forms	support	voters	resolution
+3	R3	latinworks01wycl=illa | iohanniswycliftr09wycl=ilia | tractatusdeapost00wycl=illa		3	plate
+6	INS	augustini	3	4	accept
+12	INS?	cutus	2	4	plate
+20	R2	latinworks01wycl=mentiri | iohanniswyclift00wyclgoog=nienliri | iohanniswycliftr09wycl=mentiri | tractatusdeapost00wycl=mentiri		4	accept
+25	R3a	latinworks01wycl=ideo | iohanniswyclift00wyclgoog=ideo | iohanniswycliftr09wycl=scandalum | tractatusdeapost00wycl=ideo		4	accept
+30	THIN	latinworks01wycl=cxpresc		1	plate
+31	THIN	latinworks01wycl=but		1	plate
+32	EDGE	latinworks01wycl=as		1	accept
+33	EDGE	latinworks01wycl=he		1	accept
+34	THIN	latinworks01wycl=says		1	plate

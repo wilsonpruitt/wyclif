@@ -1,0 +1,23 @@
+pos	rule	forms	support	voters	resolution
+48	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=el | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+49	R2	latinworks01wycl=mrundabiliter | iohanniswyclift00wyclgoog=infundabiliter | iohanniswycliftr09wycl=infundabiliter | tractatusdeapost00wycl=lnrundabihter		4	accept
+59	R2	latinworks01wycl=obligari | iohanniswyclift00wyclgoog=obia | iohanniswycliftr09wycl=obligari | tractatusdeapost00wycl=obligari		4	accept
+71	R2	latinworks01wycl=fieri | iohanniswyclift00wyclgoog=lieri | iohanniswycliftr09wycl=fieri | tractatusdeapost00wycl=nen		4	accept
+75	R4	latinworks01wycl=so | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=reiigi | tractatusdeapost00wycl=reiii		4	plate
+76	R2	latinworks01wycl=religio | iohanniswyclift00wyclgoog=religio | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+77	R3a	latinworks01wycl=ex | iohanniswyclift00wyclgoog=e | iohanniswycliftr09wycl=ex | tractatusdeapost00wycl=ex		4	accept
+90	R3a	latinworks01wycl=sublectus | iohanniswyclift00wyclgoog=subiectus | iohanniswycliftr09wycl=subiectus | tractatusdeapost00wycl=subiectus		4	accept
+100	R3	latinworks01wycl=mer | iohanniswyclift00wyclgoog=meriti | iohanniswycliftr09wycl=meriti | tractatusdeapost00wycl=me		4	plate
+110	DEL	latinworks01wycl=not | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+139	R3a	latinworks01wycl=greeis | iohanniswyclift00wyclgoog=gregis | iohanniswycliftr09wycl=precis | tractatusdeapost00wycl=gregis		4	accept
+146	R3a	latinworks01wycl=meriti | iohanniswyclift00wyclgoog=meriti | iohanniswycliftr09wycl=menti | tractatusdeapost00wycl=meriti		4	accept
+148	R3a	latinworks01wycl=mandato | iohanniswyclift00wyclgoog=mandate | iohanniswycliftr09wycl=mandato | tractatusdeapost00wycl=mandato		4	accept
+159	R3a	latinworks01wycl=caritatis | iohanniswyclift00wyclgoog=caritatis | iohanniswycliftr09wycl=caritatis | tractatusdeapost00wycl=cantatis		4	accept
+167	R2	latinworks01wycl=inuentam | iohanniswyclift00wyclgoog=inueutani | iohanniswycliftr09wycl=inuentam | tractatusdeapost00wycl=inuentam		4	accept
+189	NW	latinworks01wycl=subticiunt | iohanniswyclift00wyclgoog=subticiunt | iohanniswycliftr09wycl=subticiunt | tractatusdeapost00wycl=subticiunt		4	plate
+190	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+192	R2	latinworks01wycl=quod | iohanniswyclift00wyclgoog=tiuod | iohanniswycliftr09wycl=quod | tractatusdeapost00wycl=quod		4	accept
+195	R2	latinworks01wycl=quandoque | iohanniswyclift00wyclgoog=quandoque | iohanniswycliftr09wycl=quandoque | tractatusdeapost00wycl=q116		4	accept
+204	THIN	latinworks01wycl=lpsam		1	plate
+205	EDGE	latinworks01wycl=esse		1	accept
+206	TAIL	De Symonia Religiosorum.	3	4	plate

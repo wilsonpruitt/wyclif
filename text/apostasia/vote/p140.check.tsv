@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+10	R2	latinworks01wycl=eciam | iohanniswyclift00wyclgoog=eciatn | iohanniswycliftr09wycl=eciam | tractatusdeapost00wycl=eciam		4	accept
+32	R3a	latinworks01wycl=5 | iohanniswyclift00wyclgoog=sed | iohanniswycliftr09wycl=sed | tractatusdeapost00wycl=sed		4	accept
+33	DEL	latinworks01wycl=sea | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+53	R4	latinworks01wycl=qualitet | iohanniswyclift00wyclgoog=qualibei | iohanniswycliftr09wycl=qualidet | tractatusdeapost00wycl=qualider		4	plate
+80	R2	latinworks01wycl=trinitatis | iohanniswyclift00wyclgoog=irinltain | iohanniswycliftr09wycl=trinitatis | tractatusdeapost00wycl=trinitaas		4	accept
+81	R2	latinworks01wycl=in | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=in | tractatusdeapost00wycl=in		4	accept
+87	R2	latinworks01wycl=potenciam | iohanniswyclift00wyclgoog=poiencianabga | iohanniswycliftr09wycl=potenciam | tractatusdeapost00wycl=potenciam		4	accept
+95	R4a	latinworks01wycl=quantum | iohanniswyclift00wyclgoog=quanturn | iohanniswycliftr09wycl=quanturn | tractatusdeapost00wycl=quanrum		4	accept
+120	THIN	latinworks01wycl=resistei | tractatusdeapost00wycl=resisterer		2	plate
+121	THIN	latinworks01wycl=ret | tractatusdeapost00wycl=∅		2	plate
+122	THIN	latinworks01wycl=suo | tractatusdeapost00wycl=suo		2	plate
+158	R2	latinworks01wycl=primo | iohanniswyclift00wyclgoog=ao | iohanniswycliftr09wycl=primo | tractatusdeapost00wycl=primo		4	accept
+173	R3a	latinworks01wycl=sit | iohanniswyclift00wyclgoog=sii | iohanniswycliftr09wycl=sit | tractatusdeapost00wycl=sit		4	accept
+217	R3a	latinworks01wycl=suas | iohanniswyclift00wyclgoog=sua | iohanniswycliftr09wycl=suas | tractatusdeapost00wycl=suas		4	accept
+256	R3a	latinworks01wycl=4uia | iohanniswyclift00wyclgoog=1 | iohanniswycliftr09wycl=quia | tractatusdeapost00wycl=quia		4	accept
+307	R3	latinworks01wycl=ai | iohanniswyclift00wyclgoog=a | iohanniswycliftr09wycl=ac | tractatusdeapost00wycl=ad		4	plate

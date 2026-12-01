@@ -1,0 +1,27 @@
+pos	rule	forms	support	voters	resolution
+7	THIN	latinworks01wycl=u | tractatusdeapost00wycl=u		2	plate
+8	THIN	latinworks01wycl=g | tractatusdeapost00wycl=g		2	plate
+9	THIN	latinworks01wycl=thatthe | tractatusdeapost00wycl=thatthe		2	plate
+17	R3	latinworks01wycl=fide | iohanniswyclift00wyclgoog=fidelibus | tractatusdeapost00wycl=fide		3	plate
+18	R4	latinworks01wycl=orsethan | iohanniswyclift00wyclgoog=quod | tractatusdeapost00wycl=uuorse		3	plate
+23	THIN	latinworks01wycl=ghristus		1	plate
+24	THIN	latinworks01wycl=or		1	plate
+25	THIN	latinworks01wycl=tchuist		1	plate
+32	THIN	latinworks01wycl=de | tractatusdeapost00wycl=de		2	plate
+33	THIN	latinworks01wycl=would | tractatusdeapost00wycl=would		2	plate
+34	THIN	latinworks01wycl=haue | tractatusdeapost00wycl=haue		2	plate
+40	THIN	latinworks01wycl=de | tractatusdeapost00wycl=de		2	plate
+41	THIN	latinworks01wycl=hue		1	plate
+42	THIN	latinworks01wycl=ktptthe		1	plate
+50	R4	latinworks01wycl=natural | iohanniswyclift00wyclgoog=m | tractatusdeapost00wycl=natural		3	plate
+52	R4a	latinworks01wycl=monbus | iohanniswyclift00wyclgoog=monbus | tractatusdeapost00wycl=moribus		3	accept
+56	R4	latinworks01wycl=ser | iohanniswyclift00wyclgoog=seruando | tractatusdeapost00wycl=ser		3	plate
+57	R6	latinworks01wycl=bread | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=bread		3	plate
+58	R2	latinworks01wycl=as | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=as		3	accept
+59	R2	latinworks01wycl=it | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=it		3	accept
+60	R2	latinworks01wycl=is | iohanniswyclift00wyclgoog=∅ | tractatusdeapost00wycl=is		3	accept
+66	R4	latinworks01wycl=church | iohanniswyclift00wyclgoog=in | tractatusdeapost00wycl=church		3	plate
+67	R3	latinworks01wycl=iiad | iohanniswyclift00wyclgoog=ipso | tractatusdeapost00wycl=had		3	plate
+74	R4	latinworks01wycl=oth5fe | iohanniswyclift00wyclgoog=hec | tractatusdeapost00wycl=otd1eceed		3	plate
+79	THIN	latinworks01wycl=submelius | tractatusdeapost00wycl=submelius		2	plate
+80	EDGE	latinworks01wycl=recreari | tractatusdeapost00wycl=recreari		2	accept

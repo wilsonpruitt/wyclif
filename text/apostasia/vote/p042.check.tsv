@@ -1,0 +1,44 @@
+pos	rule	forms	support	voters	resolution
+7	R4	latinworks01wycl=s | iohanniswycliftr09wycl=s | tractatusdeapost00wycl=si		3	plate
+8	R4	latinworks01wycl=iicti | iohanniswycliftr09wycl=iicti | tractatusdeapost00wycl=uicti		3	plate
+22	R4a	latinworks01wycl=ahter | iohanniswycliftr09wycl=ahter | tractatusdeapost00wycl=aliter		3	accept
+30	R3	latinworks01wycl=nec | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		3	plate
+51	R4	latinworks01wycl=conbresantur | iohanniswycliftr09wycl=f | tractatusdeapost00wycl=conereeantur		3	plate
+52	R5	latinworks01wycl=gregaliter | iohanniswycliftr09wycl=gregaliter | tractatusdeapost00wycl=ereealiter		3	plate
+63	R5	latinworks01wycl=assunt | iohanniswycliftr09wycl=assunt | tractatusdeapost00wycl=assunt		3	plate
+71	R2	latinworks01wycl=m | iohanniswycliftr09wycl=n | tractatusdeapost00wycl=in		3	accept
+76	R5	latinworks01wycl=irreeulariter | iohanniswycliftr09wycl=irreculariter | tractatusdeapost00wycl=irreeulariter		3	plate
+80	R2	latinworks01wycl=inquitfratres | iohanniswycliftr09wycl=inquitfratres | tractatusdeapost00wycl=mquit		3	accept
+84	R4	latinworks01wycl=fidei | iohanniswycliftr09wycl=fitiei | tractatusdeapost00wycl=udei		3	plate
+87	R5	latinworks01wycl=gregaliter | iohanniswycliftr09wycl=gregaliter | tractatusdeapost00wycl=gregaliter		3	plate
+89	R3	latinworks01wycl=nec | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		3	plate
+96	R3	latinworks01wycl=nec | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		3	plate
+102	R5	latinworks01wycl=edihcacioni | iohanniswycliftr09wycl=editicacioni | tractatusdeapost00wycl=edihcacioni		3	plate
+116	R4a	latinworks01wycl=binarn | iohanniswycliftr09wycl=binarn | tractatusdeapost00wycl=binarii		3	accept
+123	R2	latinworks01wycl=m | iohanniswycliftr09wycl=in | tractatusdeapost00wycl=∅		3	accept
+128	R2	latinworks01wycl=fuerit | iohanniswycliftr09wycl=merit | tractatusdeapost00wycl=fuerit		3	accept
+131	R5	latinworks01wycl=assunt | iohanniswycliftr09wycl=assunt | tractatusdeapost00wycl=assunt		3	plate
+135	R4	latinworks01wycl=congreeando | iohanniswycliftr09wycl=consrecando | tractatusdeapost00wycl=conereeando		3	plate
+137	R2	latinworks01wycl=corporalia | iohanniswycliftr09wycl=corporalia | tractatusdeapost00wycl=lrreligiously		3	accept
+140	R5	latinworks01wycl=hdei | iohanniswycliftr09wycl=ndei | tractatusdeapost00wycl=hdei		3	plate
+143	R5	latinworks01wycl=rerrigescit | iohanniswycliftr09wycl=refngescit | tractatusdeapost00wycl=rerrigescit		3	plate
+149	R5	latinworks01wycl=inpingwantur | iohanniswycliftr09wycl=inpingwantur | tractatusdeapost00wycl=inpingwantur		3	plate
+154	R2	latinworks01wycl=dum | iohanniswycliftr09wycl=dion | tractatusdeapost00wycl=dum		3	accept
+158	THIN	latinworks01wycl=secretis | tractatusdeapost00wycl=secretis		2	plate
+159	THIN	latinworks01wycl=cameris | tractatusdeapost00wycl=cameris		2	plate
+160	R5	latinworks01wycl=bursa | iohanniswycliftr09wycl=bursa | tractatusdeapost00wycl=bursa		3	plate
+173	R3	latinworks01wycl=aduerso | iohanniswycliftr09wycl=aduerse | tractatusdeapost00wycl=aduerso		3	plate
+180	R2	latinworks01wycl=predicti | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=predicti		3	accept
+195	R2	latinworks01wycl=n | iohanniswycliftr09wycl=in | tractatusdeapost00wycl=m		3	accept
+197	R3	latinworks01wycl=ei | iohanniswycliftr09wycl=dei | tractatusdeapost00wycl=dei		3	plate
+205	DEL	latinworks01wycl=are | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		3	accept
+220	R5	latinworks01wycl=conhrmabunt | iohanniswycliftr09wycl=conhrmabunt | tractatusdeapost00wycl=conhrmabunt		3	plate
+235	R3	latinworks01wycl=nec | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		3	plate
+237	R5	latinworks01wycl=iratrem | iohanniswycliftr09wycl=rratrem | tractatusdeapost00wycl=rratrem		3	plate
+258	R3	latinworks01wycl=graciam | iohanniswycliftr09wycl=eraciam | tractatusdeapost00wycl=eraciam		3	plate
+261	R4a	latinworks01wycl=lstam | iohanniswycliftr09wycl=istam | tractatusdeapost00wycl=lstam		3	accept
+263	R5	latinworks01wycl=conhrmantes | iohanniswycliftr09wycl=conhrmantes | tractatusdeapost00wycl=conhrmantes		3	plate
+265	THIN	latinworks01wycl=malorum | tractatusdeapost00wycl=malorum		2	plate
+266	THIN	latinworks01wycl=anclin | tractatusdeapost00wycl=ahqui		2	plate
+270	EDGE	latinworks01wycl=ghristi		1	accept
+271	THIN	latinworks01wycl=prime40		1	plate

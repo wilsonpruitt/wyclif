@@ -1,0 +1,48 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks01wycl=70		1	accept
+1	EDGE	latinworks01wycl=aliquam | tractatusdeapost00wycl=aliquam		2	accept
+2	EDGE	latinworks01wycl=parturire | tractatusdeapost00wycl=parturire		2	accept
+3	EDGE	latinworks01wycl=nec | tractatusdeapost00wycl=nec		2	accept
+16	R3a	latinworks01wycl=de | iohanniswyclift00wyclgoog=de | iohanniswycliftr09wycl=he | tractatusdeapost00wycl=de		4	accept
+17	R2	latinworks01wycl=diuinis | iohanniswyclift00wyclgoog=uiuiois | iohanniswycliftr09wycl=diuinis | tractatusdeapost00wycl=diuinis		4	accept
+24	R3a	latinworks01wycl=dicere | iohanniswyclift00wyclgoog=ulcere | iohanniswycliftr09wycl=dicere | tractatusdeapost00wycl=dicere		4	accept
+46	R3	latinworks01wycl=toret | iohanniswyclift00wyclgoog=foret | iohanniswycliftr09wycl=ilium | tractatusdeapost00wycl=ret		4	plate
+47	R4a	latinworks01wycl=lllum | iohanniswyclift00wyclgoog=ilium | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=lllum		4	accept
+57	R3a	latinworks01wycl=symonia | iohanniswyclift00wyclgoog=1 | iohanniswycliftr09wycl=sumonia | tractatusdeapost00wycl=symonia		4	accept
+61	R3	latinworks01wycl=quantum | iohanniswyclift00wyclgoog=quanturn | iohanniswycliftr09wycl=ouanturn | tractatusdeapost00wycl=ouantum		4	plate
+63	R3a	latinworks01wycl=raciones | iohanniswyclift00wyclgoog=lu | iohanniswycliftr09wycl=raciones | tractatusdeapost00wycl=raciones		4	accept
+64	R2	latinworks01wycl=omnes | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=omnes | tractatusdeapost00wycl=omnes		4	accept
+65	R2	latinworks01wycl=palliantes | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=palliantes | tractatusdeapost00wycl=palliantes		4	accept
+66	R2	latinworks01wycl=eum | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=eum | tractatusdeapost00wycl=eum		4	accept
+67	R2	latinworks01wycl=per | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=per | tractatusdeapost00wycl=per		4	accept
+68	R2	latinworks01wycl=terminos | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=terminos | tractatusdeapost00wycl=terminos		4	accept
+70	R2	latinworks01wycl=abstraccioms | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=abstraccionis | tractatusdeapost00wycl=abstraccionis		4	accept
+75	R2	latinworks01wycl=natura | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=natura | tractatusdeapost00wycl=natura		4	accept
+76	R2	latinworks01wycl=diuina | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=diuina | tractatusdeapost00wycl=diuina		4	accept
+77	R2	latinworks01wycl=producit | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=producit | tractatusdeapost00wycl=producit		4	accept
+85	R2	latinworks01wycl=sicut | iohanniswyclift00wyclgoog=t | iohanniswycliftr09wycl=sicut | tractatusdeapost00wycl=sicut		4	accept
+92	R3a	latinworks01wycl=istis | iohanniswyclift00wyclgoog=is | iohanniswycliftr09wycl=istis | tractatusdeapost00wycl=istis		4	accept
+110	R3a	latinworks01wycl=presumpsisse | iohanniswyclift00wyclgoog=1 | iohanniswycliftr09wycl=presumpsisse | tractatusdeapost00wycl=presumpsisse		4	accept
+130	R2	latinworks01wycl=est | iohanniswyclift00wyclgoog=el | iohanniswycliftr09wycl=est | tractatusdeapost00wycl=est		4	accept
+133	R2	latinworks01wycl=substancia | iohanniswyclift00wyclgoog=atancia | iohanniswycliftr09wycl=substancia | tractatusdeapost00wycl=substancia		4	accept
+140	R2	latinworks01wycl=moueret | iohanniswyclift00wyclgoog=ropapam | iohanniswycliftr09wycl=moueret | tractatusdeapost00wycl=moueret		4	accept
+141	R2	latinworks01wycl=papam | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=papam | tractatusdeapost00wycl=papam		4	accept
+150	R6a	latinworks01wycl=hdei | iohanniswyclift00wyclgoog=fidei | iohanniswycliftr09wycl=hdei | tractatusdeapost00wycl=hdei		4	accept
+151	R2	latinworks01wycl=unum | iohanniswyclift00wyclgoog=unum | iohanniswycliftr09wycl=uinim | tractatusdeapost00wycl=unum		4	accept
+155	R3a	latinworks01wycl=dirhnire | iohanniswyclift00wyclgoog=diffinire | iohanniswycliftr09wycl=dirhnire | tractatusdeapost00wycl=dirhnire		4	accept
+159	R2	latinworks01wycl=credimus | iohanniswyclift00wyclgoog=credirai | iohanniswycliftr09wycl=credimus | tractatusdeapost00wycl=credimus		4	accept
+166	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+170	R2	latinworks01wycl=quia | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=quia | tractatusdeapost00wycl=quia		4	accept
+172	R3	latinworks01wycl=derectus | iohanniswycliftr09wycl=delectus | tractatusdeapost00wycl=defectus		3	plate
+173	R5	latinworks01wycl=romane | iohanniswycliftr09wycl=romane | tractatusdeapost00wycl=romane		3	plate
+177	R2	latinworks01wycl=onus | iohanniswyclift00wyclgoog=c | iohanniswycliftr09wycl=onus | tractatusdeapost00wycl=onus		4	accept
+181	R3a	latinworks01wycl=ueritas | iohanniswyclift00wyclgoog=ue | iohanniswycliftr09wycl=ueritas | tractatusdeapost00wycl=ueritas		4	accept
+182	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=t | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+184	R2	latinworks01wycl=confirmetur | iohanniswyclift00wyclgoog=c | iohanniswycliftr09wycl=confirmetur | tractatusdeapost00wycl=confirmetur		4	accept
+185	R3a	latinworks01wycl=et | iohanniswyclift00wyclgoog=ei | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+189	R3a	latinworks01wycl=est | iohanniswyclift00wyclgoog=esi | iohanniswycliftr09wycl=est | tractatusdeapost00wycl=est		4	accept
+210	R3	latinworks01wycl=illa | iohanniswyclift00wyclgoog=ilia | iohanniswycliftr09wycl=ilia | tractatusdeapost00wycl=illa		4	plate
+218	R2	latinworks01wycl=oinnis | iohanniswyclift00wyclgoog=omins | iohanniswycliftr09wycl=0inis | tractatusdeapost00wycl=omnis		4	accept
+235	R3a	latinworks01wycl=romanus | iohanniswyclift00wyclgoog=komanus | iohanniswycliftr09wycl=romanus | tractatusdeapost00wycl=romanus		4	accept
+241	R4a	latinworks01wycl=mstum | iohanniswyclift00wyclgoog=iustum | iohanniswycliftr09wycl=mstum | tractatusdeapost00wycl=utstum		4	accept
+242	NW	latinworks01wycl=bed | iohanniswyclift00wyclgoog=scd | iohanniswycliftr09wycl=bed | tractatusdeapost00wycl=hed		4	plate

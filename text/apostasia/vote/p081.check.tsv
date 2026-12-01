@@ -1,0 +1,21 @@
+pos	rule	forms	support	voters	resolution
+7	R2	latinworks01wycl=quod | iohanniswyclift00wyclgoog=quod | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=quod		4	accept
+8	R2	latinworks01wycl=panis | iohanniswyclift00wyclgoog=panis | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=panis		4	accept
+15	R2	latinworks01wycl=conaosequens | iohanniswyclift00wyclgoog=consequens | iohanniswycliftr09wycl=concorpus | tractatusdeapost00wycl=cona64dsequens		4	accept
+16	R2	latinworks01wycl=corpus | iohanniswyclift00wyclgoog=corpus | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=corpus		4	accept
+22	R2	latinworks01wycl=natura | iohanniswyclift00wyclgoog=natura | iohanniswycliftr09wycl=lor | tractatusdeapost00wycl=natura		4	accept
+34	INS?	i	2	4	plate
+38	R2	latinworks01wycl=mensa | iohanniswyclift00wyclgoog=mensa | iohanniswycliftr09wycl=clinstf | tractatusdeapost00wycl=mensa		4	accept
+45	R2	latinworks01wycl=abiecti | iohanniswyclift00wyclgoog=abiecti | iohanniswycliftr09wycl=imperfect | tractatusdeapost00wycl=abiecti		4	accept
+46	R3a	latinworks01wycl=panis | iohanniswyclift00wyclgoog=panis | iohanniswycliftr09wycl=in | tractatusdeapost00wycl=panis		4	accept
+53	R2	latinworks01wycl=est | iohanniswyclift00wyclgoog=est | iohanniswycliftr09wycl=common | tractatusdeapost00wycl=est		4	accept
+54	R2	latinworks01wycl=panis | iohanniswyclift00wyclgoog=panis | iohanniswycliftr09wycl=bread | tractatusdeapost00wycl=panis		4	accept
+60	R3a	latinworks01wycl=procreare | iohanniswyclift00wyclgoog=procreare | iohanniswycliftr09wycl=prosi | tractatusdeapost00wycl=procreare		4	accept
+61	R2	latinworks01wycl=que | iohanniswyclift00wyclgoog=que | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=que		4	accept
+62	R2	latinworks01wycl=si | iohanniswyclift00wyclgoog=si | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=si		4	accept
+65	R3a	latinworks01wycl=detenderem | iohanniswyclift00wyclgoog=defenderem | iohanniswycliftr09wycl=defenderem | tractatusdeapost00wycl=defenderem		4	accept
+67	R2	latinworks01wycl=tanquam | iohanniswyclift00wyclgoog=tanquam | iohanniswycliftr09wycl=tan | tractatusdeapost00wycl=tanquam		4	accept
+74	R3a	latinworks01wycl=scripture | iohanniswyclift00wyclgoog=scripture | iohanniswycliftr09wycl=i | tractatusdeapost00wycl=scripture		4	accept
+79	R3	latinworks01wycl=tingerem | iohanniswyclift00wyclgoog=fingerem | tractatusdeapost00wycl=fingerem		3	plate
+87	EDGE	latinworks01wycl=cornus		1	accept
+88	EDGE	latinworks01wycl=suum		1	accept

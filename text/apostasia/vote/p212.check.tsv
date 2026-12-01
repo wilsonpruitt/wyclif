@@ -1,0 +1,36 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks01wycl=nuncupandam		1	accept
+1	EDGE	latinworks01wycl=nec		1	accept
+2	EDGE	latinworks01wycl=dubium | iohanniswycliftr09wycl=dubium		2	accept
+8	R3	latinworks01wycl=rorent | iohanniswycliftr09wycl=forent | tractatusdeapost00wycl=rorent		3	plate
+22	R4	latinworks01wycl=great | iohanniswyclift00wyclgoog=it | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=great		4	plate
+30	R3a	latinworks01wycl=certum | iohanniswyclift00wyclgoog=cenum | iohanniswycliftr09wycl=certum | tractatusdeapost00wycl=certum		4	accept
+51	R3a	latinworks01wycl=sunt | iohanniswyclift00wyclgoog=sum | iohanniswycliftr09wycl=sunt | tractatusdeapost00wycl=sunt		4	accept
+72	R3a	latinworks01wycl=2a | iohanniswyclift00wyclgoog=2 | iohanniswycliftr09wycl=2a | tractatusdeapost00wycl=2a		4	accept
+105	R4	latinworks01wycl=domini | iohanniswyclift00wyclgoog=doi | iohanniswycliftr09wycl=doi | tractatusdeapost00wycl=domini		4	plate
+106	INS?	mini	2	4	plate
+106	R5a	latinworks01wycl=iesu | iohanniswyclift00wyclgoog=iesu | iohanniswycliftr09wycl=iesu | tractatusdeapost00wycl=iesu		4	accept
+113	R3a	latinworks01wycl=quanto | iohanniswyclift00wyclgoog=quanta | iohanniswycliftr09wycl=quanto | tractatusdeapost00wycl=quanto		4	accept
+115	INS	i	3	4	accept
+132	R4	latinworks01wycl=er | iohanniswyclift00wyclgoog=rnon | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	plate
+133	R2	latinworks01wycl=non | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=non | tractatusdeapost00wycl=non		4	accept
+135	R3a	latinworks01wycl=sed | iohanniswyclift00wyclgoog=sed | iohanniswycliftr09wycl=sed | tractatusdeapost00wycl=sei		4	accept
+140	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=el | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+141	R3a	latinworks01wycl=facta | iohanniswyclift00wyclgoog=facia | iohanniswycliftr09wycl=facta | tractatusdeapost00wycl=facta		4	accept
+142	R3a	latinworks01wycl=siuit | iohanniswyclift00wyclgoog=sunt | iohanniswycliftr09wycl=sunt | tractatusdeapost00wycl=sunt		4	accept
+166	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=el | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+168	R3a	latinworks01wycl=eu | iohanniswyclift00wyclgoog=est | iohanniswycliftr09wycl=est | tractatusdeapost00wycl=est		4	accept
+171	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=el | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+172	R2	latinworks01wycl=creatum | iohanniswyclift00wyclgoog=creatum | iohanniswycliftr09wycl=creation | tractatusdeapost00wycl=creatum		4	accept
+200	R3a	latinworks01wycl=fit | iohanniswyclift00wyclgoog=it | iohanniswycliftr09wycl=fit | tractatusdeapost00wycl=fit		4	accept
+221	R3a	latinworks01wycl=dicta | iohanniswyclift00wyclgoog=dicta | iohanniswycliftr09wycl=dicta | tractatusdeapost00wycl=uicta		4	accept
+223	R3a	latinworks01wycl=ambrosn | iohanniswyclift00wyclgoog=ambrosii | iohanniswycliftr09wycl=ambrosn | tractatusdeapost00wycl=ambrosu		4	accept
+228	R4	latinworks01wycl=nua | iohanniswyclift00wyclgoog=nulla | iohanniswycliftr09wycl=nuiia | tractatusdeapost00wycl=nua		4	plate
+251	R2	latinworks01wycl=sibi | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=sibi | tractatusdeapost00wycl=sibi		4	accept
+252	R2	latinworks01wycl=construere | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=construere | tractatusdeapost00wycl=construere		4	accept
+253	R2	latinworks01wycl=quantum | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=quantum | tractatusdeapost00wycl=quantum		4	accept
+255	R3a	latinworks01wycl=beatum | iohanniswyclift00wyclgoog=beat | iohanniswycliftr09wycl=beatum | tractatusdeapost00wycl=beatum		4	accept
+256	R2	latinworks01wycl=ieronimum | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=ieronimum | tractatusdeapost00wycl=ieronimum		4	accept
+257	R2	latinworks01wycl=notum | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=notum | tractatusdeapost00wycl=notum		4	accept
+267	R4	latinworks01wycl=epistla | iohanniswycliftr09wycl=epistola | tractatusdeapost00wycl=epistla		3	plate
+268	R3	latinworks01wycl=a | iohanniswycliftr09wycl=ad | tractatusdeapost00wycl=ad		3	plate

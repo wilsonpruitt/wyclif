@@ -1,0 +1,23 @@
+pos	rule	forms	support	voters	resolution
+0	HEAD	De multiplicacione corporis Christi.			plate
+32	R6a	latinworks01wycl=of | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=of | tractatusdeapost00wycl=of		4	accept
+34	R2	latinworks01wycl=autem | iohanniswyclift00wyclgoog=autetn | iohanniswycliftr09wycl=autem | tractatusdeapost00wycl=autem		4	accept
+38	R3a	latinworks01wycl=multiplicacio | iohanniswyclift00wyclgoog=mi | iohanniswycliftr09wycl=multiplicacio | tractatusdeapost00wycl=multiplicacio		4	accept
+39	R3a	latinworks01wycl=corporis | iohanniswyclift00wyclgoog=poris | iohanniswycliftr09wycl=corpons | tractatusdeapost00wycl=corporis		4	accept
+77	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=t | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+83	R5a	latinworks01wycl=aput | iohanniswyclift00wyclgoog=aput | iohanniswycliftr09wycl=aput | tractatusdeapost00wycl=aput		4	accept
+86	R2	latinworks01wycl=ln | iohanniswyclift00wyclgoog=in | iohanniswycliftr09wycl=in | tractatusdeapost00wycl=n		4	accept
+127	R3a	latinworks01wycl=augustinum | iohanniswyclift00wyclgoog=augustinum | iohanniswycliftr09wycl=aueustinum | tractatusdeapost00wycl=augustinum		4	accept
+145	R2	latinworks01wycl=sit | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=sit | tractatusdeapost00wycl=sit		4	accept
+152	R2	latinworks01wycl=i | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=i		3	accept
+153	R5	latinworks01wycl=tiplicatur | iohanniswycliftr09wycl=tiplicatur | tractatusdeapost00wycl=tiplicatur		3	plate
+161	R3	latinworks01wycl=lliarum | iohanniswyclift00wyclgoog=illarum | iohanniswycliftr09wycl=uiarum | tractatusdeapost00wycl=lliarurn		4	plate
+163	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+165	R2	latinworks01wycl=natura | iohanniswyclift00wyclgoog=cipii | iohanniswycliftr09wycl=natura | tractatusdeapost00wycl=natura		4	accept
+166	R2	latinworks01wycl=sua | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=sua | tractatusdeapost00wycl=sua		4	accept
+167	R2	latinworks01wycl=recipit | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=recipit | tractatusdeapost00wycl=recipit		4	accept
+172	R2	latinworks01wycl=signa | iohanniswyclift00wyclgoog=s | iohanniswycliftr09wycl=signa | tractatusdeapost00wycl=signa		4	accept
+182	R3a	latinworks01wycl=uel | iohanniswyclift00wyclgoog=ue | iohanniswycliftr09wycl=uel | tractatusdeapost00wycl=uel		4	accept
+188	R3a	latinworks01wycl=way | iohanniswyclift00wyclgoog=ly | iohanniswycliftr09wycl=way | tractatusdeapost00wycl=way		4	accept
+191	R2	latinworks01wycl=replicatum | iohanniswyclift00wyclgoog=rep | iohanniswycliftr09wycl=replicatum | tractatusdeapost00wycl=replicatum		4	accept
+199	R2	latinworks01wycl=magnum | iohanniswyclift00wyclgoog=mag | iohanniswycliftr09wycl=magnum | tractatusdeapost00wycl=magnum		4	accept

@@ -1,0 +1,58 @@
+pos	rule	forms	support	voters	resolution
+14	R3a	latinworks01wycl=tum | iohanniswyclift00wyclgoog=cum | iohanniswycliftr09wycl=cum | tractatusdeapost00wycl=cum		4	accept
+15	R2	latinworks01wycl=umiit3 | iohanniswyclift00wyclgoog=omnes | iohanniswycliftr09wycl=omnes | tractatusdeapost00wycl=omnes		4	accept
+16	R2	latinworks01wycl=ille | iohanniswyclift00wyclgoog=ilk | iohanniswycliftr09wycl=ille | tractatusdeapost00wycl=ille		4	accept
+25	R3a	latinworks01wycl=arguitur | iohanniswyclift00wyclgoog=arguitur | iohanniswycliftr09wycl=areuitur | tractatusdeapost00wycl=arguitur		4	accept
+36	R2	latinworks01wycl=b | iohanniswyclift00wyclgoog=peiiale | iohanniswycliftr09wycl=pedale | tractatusdeapost00wycl=pedale		4	accept
+39	R2	latinworks01wycl=infinitum | iohanniswyclift00wyclgoog=iniiniium | iohanniswycliftr09wycl=infinitum | tractatusdeapost00wycl=infinitum		4	accept
+53	INS?	ilia	2	4	plate
+59	DEL	latinworks01wycl=m | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+62	R2	latinworks01wycl=liuctunu | iohanniswyclift00wyclgoog=quecunque | iohanniswycliftr09wycl=quecunque | tractatusdeapost00wycl=quecunque		4	accept
+69	R3a	latinworks01wycl=magna | iohanniswyclift00wyclgoog=magna | iohanniswycliftr09wycl=mapna | tractatusdeapost00wycl=maena		4	accept
+92	DEL	latinworks01wycl=et | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+93	DEL	latinworks01wycl=quantitatis | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+103	INS?	et	2	4	plate
+103	R3a	latinworks01wycl=continuatum | iohanniswyclift00wyclgoog=et | iohanniswycliftr09wycl=continuatum | tractatusdeapost00wycl=continuatum		4	accept
+125	INS?	conuolute	2	4	plate
+126	THIN	latinworks01wycl=cst		1	plate
+127	THIN	latinworks01wycl=masnum		1	plate
+128	THIN	latinworks01wycl=muolutum		1	plate
+129	THIN	latinworks01wycl=rolled		1	plate
+135	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+144	R2	latinworks01wycl=quot | iohanniswyclift00wyclgoog=quel | iohanniswycliftr09wycl=quot | tractatusdeapost00wycl=quot		4	accept
+152	R3a	latinworks01wycl=in | iohanniswyclift00wyclgoog=ia | iohanniswycliftr09wycl=in | tractatusdeapost00wycl=in		4	accept
+182	THIN	latinworks01wycl=ms | tractatusdeapost00wycl=in2		2	plate
+183	THIN	latinworks01wycl=linite | tractatusdeapost00wycl=finite		2	plate
+184	THIN	latinworks01wycl=nec | tractatusdeapost00wycl=nec		2	plate
+193	R2	latinworks01wycl=intensiue | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=intensiue | tractatusdeapost00wycl=intensiue		4	accept
+197	R3a	latinworks01wycl=thequia | iohanniswyclift00wyclgoog=quia | iohanniswycliftr09wycl=qua | tractatusdeapost00wycl=quia		4	accept
+200	R2	latinworks01wycl=eque | iohanniswyclift00wyclgoog=eq | iohanniswycliftr09wycl=eque | tractatusdeapost00wycl=eque		4	accept
+201	R2	latinworks01wycl=intense | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=intense | tractatusdeapost00wycl=intense		4	accept
+202	R2	latinworks01wycl=magnum | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=magnum | tractatusdeapost00wycl=magnum		4	accept
+204	R3a	latinworks01wycl=unam | iohanniswyclift00wyclgoog=sicut | iohanniswycliftr09wycl=unam | tractatusdeapost00wycl=unam		4	accept
+205	INS?	sicut	2	4	plate
+208	R3a	latinworks01wycl=coextensas | iohanniswyclift00wyclgoog=idee | iohanniswycliftr09wycl=coextensas | tractatusdeapost00wycl=coextensas		4	accept
+209	R3a	latinworks01wycl=ideo | iohanniswyclift00wyclgoog=sophi | iohanniswycliftr09wycl=ideo | tractatusdeapost00wycl=ideo		4	accept
+210	R3a	latinworks01wycl=dicunt | iohanniswyclift00wyclgoog=quod | iohanniswycliftr09wycl=dicunt | tractatusdeapost00wycl=dicunt		4	accept
+211	R3	latinworks01wycl=philoquantitas | iohanniswyclift00wyclgoog=quantitas | iohanniswycliftr09wycl=philosophi | tractatusdeapost00wycl=philosophi		4	plate
+212	INS?	quod quantitas	2	4	plate
+212	R3a	latinworks01wycl=non | iohanniswyclift00wyclgoog=no | iohanniswycliftr09wycl=non | tractatusdeapost00wycl=non		4	accept
+217	R3a	latinworks01wycl=sophi | iohanniswyclift00wyclgoog=secundo | iohanniswycliftr09wycl=secundo | tractatusdeapost00wycl=secundo		4	accept
+218	DEL	latinworks01wycl=quod | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+219	DEL	latinworks01wycl=minosecundo | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+222	R3a	latinworks01wycl=quantitas | iohanniswyclift00wyclgoog=quanti | iohanniswycliftr09wycl=quantitas | tractatusdeapost00wycl=quantitas		4	accept
+226	R3a	latinworks01wycl=rari | iohanniswyclift00wyclgoog=minorari | iohanniswycliftr09wycl=minoran | tractatusdeapost00wycl=minorari		4	accept
+240	R3	latinworks01wycl=pansa | iohanniswycliftr09wycl=expansa | tractatusdeapost00wycl=expansa		3	plate
+249	R3a	latinworks01wycl=coextensionis | iohanniswyclift00wyclgoog=i | iohanniswycliftr09wycl=coextensionis | tractatusdeapost00wycl=coextensionis		4	accept
+251	R2	latinworks01wycl=ita | iohanniswyclift00wyclgoog=ita | iohanniswycliftr09wycl=ita | tractatusdeapost00wycl=tta		4	accept
+256	R2	latinworks01wycl=parbetes | iohanniswyclift00wyclgoog=tes | iohanniswycliftr09wycl=partes | tractatusdeapost00wycl=partes		4	accept
+257	R2	latinworks01wycl=sicut | iohanniswyclift00wyclgoog=sicut | iohanniswycliftr09wycl=sicut | tractatusdeapost00wycl=scui		4	accept
+266	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+271	INS	quantitates	3	4	accept
+277	R4	latinworks01wycl=comqantitates | iohanniswycliftr09wycl=cornp0nuni | tractatusdeapost00wycl=comp0nunt		3	plate
+278	DEL	latinworks01wycl=sicut | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		3	accept
+279	DEL	latinworks01wycl=p0nunt | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		3	accept
+286	R2	latinworks01wycl=sasssssxquaiflitate | iohanniswyclift00wyclgoog=sicut | iohanniswycliftr09wycl=sicut | tractatusdeapost00wycl=sicut		4	accept
+287	INS?	quantitates	2	4	plate
+288	R2	latinworks01wycl=extrahi | iohanniswyclift00wyclgoog=exiruhi | iohanniswycliftr09wycl=extrahi | tractatusdeapost00wycl=extrahi		4	accept
+293	R3	latinworks01wycl=ere | iohanniswyclift00wyclgoog=f | iohanniswycliftr09wycl=componere | tractatusdeapost00wycl=componere		4	plate

@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks01wycl=q2d | iohanniswycliftr09wycl=q2d		2	plate
+5	R2	latinworks01wycl=sacramentum | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=sacramentum | tractatusdeapost00wycl=sacramentum		4	accept
+6	R2	latinworks01wycl=altaris | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=altaris | tractatusdeapost00wycl=altaris		4	accept
+16	R2	latinworks01wycl=quam | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=quam | tractatusdeapost00wycl=quam		4	accept
+51	R2	latinworks01wycl=genera | iohanniswyclift00wyclgoog=seoera | iohanniswycliftr09wycl=genera | tractatusdeapost00wycl=genera		4	accept
+58	R3a	latinworks01wycl=et | iohanniswyclift00wyclgoog=ut | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+60	R3a	latinworks01wycl=est | iohanniswyclift00wyclgoog=esi | iohanniswycliftr09wycl=est | tractatusdeapost00wycl=est		4	accept
+83	R3a	latinworks01wycl=agrebioobgacio | iohanniswyclift00wyclgoog=agregacio | iohanniswycliftr09wycl=agreobgacio | tractatusdeapost00wycl=agreobgacio		4	accept
+98	R3a	latinworks01wycl=quod | iohanniswyclift00wyclgoog=quoi | iohanniswycliftr09wycl=quod | tractatusdeapost00wycl=quod		4	accept
+135	R4	latinworks01wycl=lorma | iohanniswyclift00wyclgoog=forma | iohanniswycliftr09wycl=lorma | tractatusdeapost00wycl=iorma		4	plate
+141	R3a	latinworks01wycl=certum | iohanniswyclift00wyclgoog=cerium | iohanniswycliftr09wycl=certum | tractatusdeapost00wycl=certum		4	accept
+155	R4a	latinworks01wycl=tides | iohanniswyclift00wyclgoog=lides | iohanniswycliftr09wycl=tides | tractatusdeapost00wycl=fides		4	accept
+182	R3a	latinworks01wycl=facit | iohanniswyclift00wyclgoog=facil | iohanniswycliftr09wycl=facit | tractatusdeapost00wycl=facit		4	accept
+188	R3a	latinworks01wycl=est | iohanniswyclift00wyclgoog=et | iohanniswycliftr09wycl=est | tractatusdeapost00wycl=est		4	accept
+189	R2	latinworks01wycl=tam | iohanniswyclift00wyclgoog=lam | iohanniswycliftr09wycl=tarn | tractatusdeapost00wycl=tam		4	accept
+198	R3a	latinworks01wycl=congregata | iohanniswyclift00wyclgoog=congregate | iohanniswycliftr09wycl=congregata | tractatusdeapost00wycl=congregata		4	accept
+224	EDGE	latinworks01wycl=hic | tractatusdeapost00wycl=hic		2	accept

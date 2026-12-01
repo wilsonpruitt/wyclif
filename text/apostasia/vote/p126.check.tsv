@@ -1,0 +1,27 @@
+pos	rule	forms	support	voters	resolution
+7	R2	latinworks01wycl=equiuoce | iohanniswyclift00wyclgoog=ur | iohanniswycliftr09wycl=equiuoce | tractatusdeapost00wycl=equiuoce		4	accept
+8	R2	latinworks01wycl=panis | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=panis | tractatusdeapost00wycl=panis		4	accept
+9	R2	latinworks01wycl=dicitur | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=dicitur | tractatusdeapost00wycl=dicitur		4	accept
+13	R2	latinworks01wycl=accidenis | iohanniswyclift00wyclgoog=accidenquantitalis | iohanniswycliftr09wycl=accidencium | tractatusdeapost00wycl=accidencium		4	accept
+14	DEL	latinworks01wycl=cium | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+15	R2	latinworks01wycl=quantitatis | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=quantitatis | tractatusdeapost00wycl=quantitatis		4	accept
+18	R2	latinworks01wycl=gum | iohanniswyclift00wyclgoog=cum | iohanniswycliftr09wycl=cum | tractatusdeapost00wycl=cum		4	accept
+27	R2	latinworks01wycl=directe | iohanniswyclift00wyclgoog=dtrecie | iohanniswycliftr09wycl=directe | tractatusdeapost00wycl=directe		4	accept
+63	R3a	latinworks01wycl=antiquos | iohanniswyclift00wyclgoog=antiques | iohanniswycliftr09wycl=antiquos | tractatusdeapost00wycl=antiquos		4	accept
+69	R2	latinworks01wycl=9uou | iohanniswyclift00wyclgoog=quod | iohanniswycliftr09wycl=qud | tractatusdeapost00wycl=quod		4	accept
+80	R5a	latinworks01wycl=augustino | iohanniswyclift00wyclgoog=augustino | iohanniswycliftr09wycl=augustino | tractatusdeapost00wycl=augustmo		4	accept
+90	R3a	latinworks01wycl=et | iohanniswyclift00wyclgoog=ei | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+91	R3a	latinworks01wycl=multo | iohanniswyclift00wyclgoog=mulio | iohanniswycliftr09wycl=multo | tractatusdeapost00wycl=multo		4	accept
+105	R5a	latinworks01wycl=augustino | iohanniswyclift00wyclgoog=augustino | iohanniswycliftr09wycl=augustino | tractatusdeapost00wycl=augustino		4	accept
+111	R2	latinworks01wycl=tum | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=turn | tractatusdeapost00wycl=tum		4	accept
+145	R2	latinworks01wycl=patet | iohanniswyclift00wyclgoog=g | iohanniswycliftr09wycl=patet | tractatusdeapost00wycl=patet		4	accept
+152	R3a	latinworks01wycl=ia | iohanniswyclift00wyclgoog=i | iohanniswycliftr09wycl=ia | tractatusdeapost00wycl=ia		4	accept
+154	R5a	latinworks01wycl=x | iohanniswyclift00wyclgoog=x | iohanniswycliftr09wycl=x | tractatusdeapost00wycl=x		4	accept
+172	R3	latinworks01wycl=uertas | iohanniswyclift00wyclgoog=iigura | iohanniswycliftr09wycl=ueritas | tractatusdeapost00wycl=ueritas		4	plate
+173	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+174	R2	latinworks01wycl=ngura | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=fisnira | tractatusdeapost00wycl=figura		4	accept
+177	R3a	latinworks01wycl=dum | iohanniswyclift00wyclgoog=dura | iohanniswycliftr09wycl=dum | tractatusdeapost00wycl=dum		4	accept
+219	R5a	latinworks01wycl=augustino | iohanniswyclift00wyclgoog=augusttno | iohanniswycliftr09wycl=augustino | tractatusdeapost00wycl=augustino		4	accept
+224	R3a	latinworks01wycl=ude | iohanniswyclift00wyclgoog=de | iohanniswycliftr09wycl=de | tractatusdeapost00wycl=de		4	accept
+227	R3	latinworks01wycl=qreienium | iohanniswyclift00wyclgoog=i | iohanniswycliftr09wycl=gredendum | tractatusdeapost00wycl=credendum		4	plate
+234	R3a	latinworks01wycl=conficiantur | iohanniswyclift00wyclgoog=conficiantur | iohanniswycliftr09wycl=conliciantur | tractatusdeapost00wycl=conficiantur		4	accept

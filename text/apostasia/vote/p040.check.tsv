@@ -1,0 +1,35 @@
+pos	rule	forms	support	voters	resolution
+6	R2	latinworks01wycl=agre | iohanniswycliftr09wycl=agregata | tractatusdeapost00wycl=agresata		3	accept
+9	R5	latinworks01wycl=possessionate | iohanniswycliftr09wycl=possessionate | tractatusdeapost00wycl=possessionate		3	plate
+19	R2	latinworks01wycl=mundanis | iohanniswycliftr09wycl=raundams | tractatusdeapost00wycl=mundanis		3	accept
+34	R2	latinworks01wycl=persona | iohanniswyclift00wyclgoog=persuua | iohanniswycliftr09wycl=persona | tractatusdeapost00wycl=persona		4	accept
+36	R3a	latinworks01wycl=expropnetane | iohanniswyclift00wyclgoog=exproprietarie | iohanniswycliftr09wycl=exproprietarie | tractatusdeapost00wycl=exproprietarie		4	accept
+42	R4a	latinworks01wycl=ypocritas | iohanniswyclift00wyclgoog=ypocriitts | iohanniswycliftr09wycl=ypocntas | tractatusdeapost00wycl=ypocntas		4	accept
+53	R3a	latinworks01wycl=notemus | iohanniswyclift00wyclgoog=nolemus | iohanniswycliftr09wycl=notemus | tractatusdeapost00wycl=notemus		4	accept
+54	R2	latinworks01wycl=unum | iohanniswyclift00wyclgoog=unum | iohanniswycliftr09wycl=unimi | tractatusdeapost00wycl=unum		4	accept
+70	R2	latinworks01wycl=comitiuam | iohanniswyclift00wyclgoog=c | iohanniswycliftr09wycl=comitiuam | tractatusdeapost00wycl=comitiuam		4	accept
+80	R2	latinworks01wycl=quilibet | iohanniswyclift00wyclgoog=qiiilibct | iohanniswycliftr09wycl=quilibet | tractatusdeapost00wycl=quilibet		4	accept
+82	R2	latinworks01wycl=consumit | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=consumit | tractatusdeapost00wycl=consumit		4	accept
+92	R2	latinworks01wycl=tenet | iohanniswyclift00wyclgoog=icncl | iohanniswycliftr09wycl=tenet | tractatusdeapost00wycl=tenet		4	accept
+99	INS?	peccatis	2	4	plate
+100	R2	latinworks01wycl=gum | iohanniswycliftr09wycl=cum | tractatusdeapost00wycl=cum		3	accept
+105	R2	latinworks01wycl=monachi | iohanniswyclift00wyclgoog=nionachi | iohanniswycliftr09wycl=monachi | tractatusdeapost00wycl=monacru		4	accept
+121	R4a	latinworks01wycl=saitem | iohanniswyclift00wyclgoog=saltern | iohanniswycliftr09wycl=saltern | tractatusdeapost00wycl=saltem		4	accept
+122	R2	latinworks01wycl=non | iohanniswyclift00wyclgoog=oon | iohanniswycliftr09wycl=non | tractatusdeapost00wycl=non		4	accept
+123	NW	latinworks01wycl=sufricienter | iohanniswyclift00wyclgoog=suflicienter | iohanniswycliftr09wycl=suthcienter | tractatusdeapost00wycl=sufricienter		4	plate
+125	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+129	R5a	latinworks01wycl=quiubet | iohanniswyclift00wyclgoog=qullibet | iohanniswycliftr09wycl=qullibet | tractatusdeapost00wycl=quiiibet		4	accept
+143	R2	latinworks01wycl=ht | iohanniswyclift00wyclgoog=et | tractatusdeapost00wycl=et		3	accept
+144	R2	latinworks01wycl=hmc | iohanniswyclift00wyclgoog=hinc | tractatusdeapost00wycl=kii		3	accept
+145	R3	latinworks01wycl=crei | iohanniswyclift00wyclgoog=credo | tractatusdeapost00wycl=creao		3	plate
+168	R2	latinworks01wycl=tempus | iohanniswyclift00wyclgoog=lerapus | iohanniswycliftr09wycl=tempus | tractatusdeapost00wycl=tempus		4	accept
+192	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=el | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+200	NW	latinworks01wycl=communir | iohanniswyclift00wyclgoog=communir | iohanniswycliftr09wycl=comnuinir | tractatusdeapost00wycl=communir		4	plate
+209	R3a	latinworks01wycl=defectus | iohanniswyclift00wyclgoog=defectus | iohanniswycliftr09wycl=delectus | tractatusdeapost00wycl=defectus		4	accept
+213	R2	latinworks01wycl=plurimos | iohanniswyclift00wyclgoog=ptudmos | iohanniswycliftr09wycl=plurimos | tractatusdeapost00wycl=plurimos		4	accept
+224	R3	latinworks01wycl=ad | iohanniswyclift00wyclgoog=ad | iohanniswycliftr09wycl=a | tractatusdeapost00wycl=aa		4	plate
+244	R3a	latinworks01wycl=uiciis | iohanniswyclift00wyclgoog=uiciis | iohanniswycliftr09wycl=uiens | tractatusdeapost00wycl=uicns		4	accept
+265	R3	latinworks01wycl=deficiunt | iohanniswyclift00wyclgoog=deliciunt | iohanniswycliftr09wycl=dehcutnt | tractatusdeapost00wycl=dehciunt		4	plate
+267	R2	latinworks01wycl=tercio | iohanniswyclift00wyclgoog=tercio | iohanniswycliftr09wycl=tcrci | tractatusdeapost00wycl=terc		4	accept
+279	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate
+283	R3	latinworks01wycl=nec | iohanniswyclift00wyclgoog=nee | iohanniswycliftr09wycl=nee | tractatusdeapost00wycl=nec		4	plate

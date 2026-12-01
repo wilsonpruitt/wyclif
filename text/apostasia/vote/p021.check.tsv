@@ -1,0 +1,32 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks01wycl=et		1	accept
+1	EDGE	latinworks01wycl=reuera		1	accept
+2	THIN	latinworks01wycl=tides		1	plate
+31	R2	latinworks01wycl=domum | iohanniswyclift00wyclgoog=5domiim | iohanniswycliftr09wycl=domum | tractatusdeapost00wycl=domum		4	accept
+53	R2	latinworks01wycl=et | iohanniswyclift00wyclgoog=el | iohanniswycliftr09wycl=et | tractatusdeapost00wycl=et		4	accept
+67	R3a	latinworks01wycl=dampnat | iohanniswyclift00wyclgoog=dampnai | iohanniswycliftr09wycl=dampnat | tractatusdeapost00wycl=dampnat		4	accept
+73	R2	latinworks01wycl=mdicii | iohanniswyclift00wyclgoog=iudicii | iohanniswycliftr09wycl=iudicii | tractatusdeapost00wycl=ludicn		4	accept
+83	R5a	latinworks01wycl=math | iohanniswyclift00wyclgoog=math | iohanniswycliftr09wycl=math | tractatusdeapost00wycl=math		4	accept
+84	R3a	latinworks01wycl=xxuto | iohanniswyclift00wyclgoog=xxu | iohanniswycliftr09wycl=xxut | tractatusdeapost00wycl=xxut		4	accept
+97	R3a	latinworks01wycl=dum | iohanniswyclift00wyclgoog=dum | iohanniswycliftr09wycl=dura | tractatusdeapost00wycl=dum		4	accept
+99	R2	latinworks01wycl=m | iohanniswyclift00wyclgoog=pecuniaaccepta | iohanniswycliftr09wycl=in | tractatusdeapost00wycl=in		4	accept
+100	R2	latinworks01wycl=pecunia | iohanniswyclift00wyclgoog=domimcumsciunt | iohanniswycliftr09wycl=pecunia | tractatusdeapost00wycl=pecunia		4	accept
+101	R3a	latinworks01wycl=accepta | iohanniswyclift00wyclgoog=quod | iohanniswycliftr09wycl=accepta | tractatusdeapost00wycl=accepta		4	accept
+102	R3a	latinworks01wycl=domini | iohanniswyclift00wyclgoog=deus | iohanniswycliftr09wycl=domini | tractatusdeapost00wycl=domini		4	accept
+103	R3a	latinworks01wycl=cumsciuntquoddeusinfinitum | iohanniswyclift00wyclgoog=infinitum | iohanniswycliftr09wycl=cumsciuntquoddeusinfinitum | tractatusdeapost00wycl=cumsciuntquoddeusinfinitum		4	accept
+106	R5a	latinworks01wycl=uii | iohanniswyclift00wyclgoog=uii | iohanniswycliftr09wycl=uii | tractatusdeapost00wycl=uii		4	accept
+130	R2	latinworks01wycl=ofticium | iohanniswyclift00wyclgoog=officium | iohanniswycliftr09wycl=officium | tractatusdeapost00wycl=orncium		4	accept
+137	R2	latinworks01wycl=ut | iohanniswyclift00wyclgoog=uc | iohanniswycliftr09wycl=ut | tractatusdeapost00wycl=ut		4	accept
+139	DEL	latinworks01wycl=i | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		4	accept
+142	R4	latinworks01wycl=45til | iohanniswyclift00wyclgoog=o | iohanniswycliftr09wycl=45ta | tractatusdeapost00wycl=45ta		4	plate
+151	R3a	latinworks01wycl=non | iohanniswyclift00wyclgoog=no | iohanniswycliftr09wycl=non | tractatusdeapost00wycl=non		4	accept
+163	R3a	latinworks01wycl=lsti | iohanniswyclift00wyclgoog=isti | iohanniswycliftr09wycl=isti | tractatusdeapost00wycl=isti		4	accept
+164	R3a	latinworks01wycl=autem | iohanniswyclift00wyclgoog=amem | iohanniswycliftr09wycl=autem | tractatusdeapost00wycl=autem		4	accept
+177	R2	latinworks01wycl=ewangelii | iohanniswyclift00wyclgoog=ewan | iohanniswycliftr09wycl=ewangelii | tractatusdeapost00wycl=ewangelii		4	accept
+193	R3a	latinworks01wycl=prodicionem | iohanniswyclift00wyclgoog=prodic | iohanniswycliftr09wycl=prodicionem | tractatusdeapost00wycl=prodicionem		4	accept
+200	R2	latinworks01wycl=grauior | iohanniswyclift00wyclgoog=grau | iohanniswycliftr09wycl=grauior | tractatusdeapost00wycl=grauior		4	accept
+206	R3	latinworks01wycl=tactant | iohanniswycliftr09wycl=iactant | tractatusdeapost00wycl=lactant		3	plate
+222	R2	latinworks01wycl=ut | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=ut | tractatusdeapost00wycl=ut		4	accept
+223	R2	latinworks01wycl=testimonium | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=testimonium | tractatusdeapost00wycl=testimonium		4	accept
+227	R2	latinworks01wycl=xuiii | iohanniswyclift00wyclgoog=xuiu | iohanniswycliftr09wycl=xuiii | tractatusdeapost00wycl=xuiii		4	accept
+252	R3	latinworks01wycl=dommus | iohanniswycliftr09wycl=dominus | tractatusdeapost00wycl=dominus		3	plate

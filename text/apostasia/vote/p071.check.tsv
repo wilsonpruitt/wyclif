@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+5	THIN	latinworks01wycl=obiechon | tractatusdeapost00wycl=obiection		2	plate
+6	THIN	latinworks01wycl=from | tractatusdeapost00wycl=from		2	plate
+13	R3	latinworks01wycl=quam | iohanniswycliftr09wycl=presencia | tractatusdeapost00wycl=quam		3	plate
+14	R4	latinworks01wycl=threfuteds | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=refuted		3	plate
+21	THIN	latinworks01wycl=uere | tractatusdeapost00wycl=uere		2	plate
+22	THIN	latinworks01wycl=iifon | tractatusdeapost00wycl=if		2	plate
+30	THIN	latinworks01wycl=ianuis | tractatusdeapost00wycl=ianuis		2	plate
+31	THIN	latinworks01wycl=per | tractatusdeapost00wycl=per		2	plate
+32	THIN	latinworks01wycl=altar | tractatusdeapost00wycl=altar		2	plate
+33	THIN	latinworks01wycl=in | tractatusdeapost00wycl=in		2	plate
+40	THIN	latinworks01wycl=in | iohanniswycliftr09wycl=ascensione		2	plate
+41	THIN	latinworks01wycl=figuratiueutie | iohanniswycliftr09wycl=∅		2	plate
+49	EDGE	latinworks01wycl=foret | tractatusdeapost00wycl=foret		2	accept
+50	THIN	latinworks01wycl=would | tractatusdeapost00wycl=would		2	plate
+51	EDGE	latinworks01wycl=be | tractatusdeapost00wycl=be		2	accept

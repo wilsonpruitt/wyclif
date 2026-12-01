@@ -1,0 +1,53 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks01wycl=lxuiii | tractatusdeapost00wycl=lxuiii		2	plate
+5	R3	latinworks01wycl=quod | iohanniswycliftr09wycl=quod | tractatusdeapost00wycl=quoi		3	plate
+7	R5	latinworks01wycl=confounded | iohanniswycliftr09wycl=confounded | tractatusdeapost00wycl=confounded		3	plate
+15	R4	latinworks01wycl=concrete6 | iohanniswycliftr09wycl=concrete0 | tractatusdeapost00wycl=concrcte		3	plate
+24	R5	latinworks01wycl=predication | iohanniswycliftr09wycl=predication | tractatusdeapost00wycl=prpdicatipn		3	plate
+25	R5	latinworks01wycl=of | iohanniswycliftr09wycl=of | tractatusdeapost00wycl=of		3	plate
+26	R4	latinworks01wycl=1 | iohanniswycliftr09wycl=c | tractatusdeapost00wycl=u		3	plate
+27	R4	latinworks01wycl=1 | iohanniswycliftr09wycl=r | tractatusdeapost00wycl=l		3	plate
+28	R5	latinworks01wycl=the | iohanniswycliftr09wycl=the | tractatusdeapost00wycl=the		3	plate
+30	R4a	latinworks01wycl=sed | iohanniswycliftr09wycl=bed | tractatusdeapost00wycl=bed		3	accept
+37	R5	latinworks01wycl=says | iohanniswycliftr09wycl=says | tractatusdeapost00wycl=says		3	plate
+42	R5	latinworks01wycl=car | iohanniswycliftr09wycl=car | tractatusdeapost00wycl=car		3	plate
+43	THIN	latinworks01wycl=clsteds8 | tractatusdeapost00wycl=cnfatedus		2	plate
+44	THIN	latinworks01wycl=extincuitur | tractatusdeapost00wycl=extineuitur		2	plate
+46	R4	latinworks01wycl=inis | iohanniswycliftr09wycl=ienis | tractatusdeapost00wycl=ienis		3	plate
+51	R5	latinworks01wycl=then | iohanniswycliftr09wycl=then | tractatusdeapost00wycl=then		3	plate
+58	R5	latinworks01wycl=accidents | iohanniswycliftr09wycl=accidents | tractatusdeapost00wycl=accidents		3	plate
+64	THIN	latinworks01wycl=perfeccionem | iohanniswycliftr09wycl=perfeccionem		2	plate
+65	THIN	latinworks01wycl=of | iohanniswycliftr09wycl=otaccfdems		2	plate
+66	THIN	latinworks01wycl=acctdenis | iohanniswycliftr09wycl=∅		2	plate
+73	R4	latinworks01wycl=tne | iohanniswycliftr09wycl=tllc | tractatusdeapost00wycl=hc		3	plate
+74	R5	latinworks01wycl=beinginaquantitates | iohanniswycliftr09wycl=beinginaquantitates | tractatusdeapost00wycl=beinginaquantitates		3	plate
+79	R5	latinworks01wycl=quantity | iohanniswycliftr09wycl=quantity | tractatusdeapost00wycl=quantity		3	plate
+85	R5	latinworks01wycl=con | iohanniswycliftr09wycl=con | tractatusdeapost00wycl=con		3	plate
+86	R4	latinworks01wycl=thmateria | iohanniswycliftr09wycl=t | tractatusdeapost00wycl=tn		3	plate
+87	INS~	^ten'a | ^atena	2	3	plate
+93	R4	latinworks01wycl=prhfi | iohanniswycliftr09wycl=priml | tractatusdeapost00wycl=pnma		3	plate
+95	R4	latinworks01wycl=the | iohanniswycliftr09wycl=the | tractatusdeapost00wycl=of		3	plate
+96	DEL	latinworks01wycl=1 | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		3	accept
+97	R6	latinworks01wycl=r | iohanniswycliftr09wycl=r | tractatusdeapost00wycl=∅		3	plate
+98	R6	latinworks01wycl=lowest | iohanniswycliftr09wycl=lowest | tractatusdeapost00wycl=∅		3	plate
+99	R2	latinworks01wycl=is | iohanniswycliftr09wycl=is | tractatusdeapost00wycl=∅		3	accept
+100	R6	latinworks01wycl=ot | iohanniswycliftr09wycl=ot | tractatusdeapost00wycl=∅		3	plate
+101	R5	latinworks01wycl=all | iohanniswycliftr09wycl=all | tractatusdeapost00wycl=all		3	plate
+108	THIN	latinworks01wycl=llla		1	plate
+109	THIN	latinworks01wycl=quahcorporales		1	plate
+110	THIN	latinworks01wycl=ut		1	plate
+111	THIN	latinworks01wycl=tactum		1	plate
+117	R5	latinworks01wycl=who | iohanniswycliftr09wycl=who | tractatusdeapost00wycl=who		3	plate
+118	R5	latinworks01wycl=posits | iohanniswycliftr09wycl=posits | tractatusdeapost00wycl=posits		3	plate
+120	R3	latinworks01wycl=altans | iohanniswycliftr09wycl=altaris | tractatusdeapost00wycl=altaris		3	plate
+124	R5	latinworks01wycl=accidents | iohanniswycliftr09wycl=accidents | tractatusdeapost00wycl=accidents		3	plate
+131	R5	latinworks01wycl=uacuumthis | iohanniswycliftr09wycl=uacuuntthis | tractatusdeapost00wycl=uacuumthis		3	plate
+140	THIN	latinworks01wycl=absurd | iohanniswycliftr09wycl=absurd		2	plate
+141	THIN	latinworks01wycl=so | iohanniswycliftr09wycl=so		2	plate
+142	THIN	latinworks01wycl=is | iohanniswycliftr09wycl=is		2	plate
+143	THIN	latinworks01wycl=uacuum | iohanniswycliftr09wycl=infinitum		2	plate
+144	THIN	latinworks01wycl=inlinitum | iohanniswycliftr09wycl=∅		2	plate
+150	R5	latinworks01wycl=if | iohanniswycliftr09wycl=if | tractatusdeapost00wycl=if		3	plate
+151	R5	latinworks01wycl=the | iohanniswycliftr09wycl=the | tractatusdeapost00wycl=the		3	plate
+157	R5	latinworks01wycl=quantumcun | iohanniswycliftr09wycl=quantumcun | tractatusdeapost00wycl=quantumcun		3	plate
+158	EDGE	latinworks01wycl=sacramentis		1	accept

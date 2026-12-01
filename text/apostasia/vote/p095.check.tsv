@@ -1,0 +1,23 @@
+pos	rule	forms	support	voters	resolution
+12	R2	latinworks01wycl=modo | iohanniswyclift00wyclgoog=roodo | iohanniswycliftr09wycl=modo | tractatusdeapost00wycl=modo		4	accept
+20	R3a	latinworks01wycl=mundum | iohanniswyclift00wyclgoog=mundum | iohanniswycliftr09wycl=munium | tractatusdeapost00wycl=mundum		4	accept
+21	R3	latinworks01wycl=pugil | iohanniswyclift00wyclgoog=pugluo | iohanniswycliftr09wycl=pugil | tractatusdeapost00wycl=pugillo		4	plate
+37	R2	latinworks01wycl=lnnnitum | iohanniswyclift00wyclgoog=infinitum | iohanniswycliftr09wycl=infinitum | tractatusdeapost00wycl=infinitum		4	accept
+47	R2	latinworks01wycl=xlis | iohanniswyclift00wyclgoog=in | iohanniswycliftr09wycl=in | tractatusdeapost00wycl=4in		4	accept
+48	R2	latinworks01wycl=memm | iohanniswyclift00wyclgoog=medium | iohanniswycliftr09wycl=medium | tractatusdeapost00wycl=medium		4	accept
+51	R3a	latinworks01wycl=uls | iohanniswyclift00wyclgoog=quis | iohanniswycliftr09wycl=quis | tractatusdeapost00wycl=quis		4	accept
+83	R4a	latinworks01wycl=lnmensum | iohanniswyclift00wyclgoog=inmensum | iohanniswycliftr09wycl=mmensum | tractatusdeapost00wycl=lnmensum		4	accept
+86	R2	latinworks01wycl=i | iohanniswycliftr09wycl=t | tractatusdeapost00wycl=i		3	accept
+87	R4	latinworks01wycl=ht | iohanniswycliftr09wycl=ht | tractatusdeapost00wycl=lt		3	plate
+111	R3a	latinworks01wycl=conclusiones | iohanniswyclift00wyclgoog=coni | iohanniswycliftr09wycl=conclusiones | tractatusdeapost00wycl=conclusiones		4	accept
+131	R2	latinworks01wycl=e | iohanniswyclift00wyclgoog=k | iohanniswycliftr09wycl=e | tractatusdeapost00wycl=∅		4	accept
+139	R3a	latinworks01wycl=presbiten | iohanniswyclift00wyclgoog=presbiteri | iohanniswycliftr09wycl=presbiten | tractatusdeapost00wycl=presbiten		4	accept
+144	R2	latinworks01wycl=suum | iohanniswyclift00wyclgoog=suura | iohanniswycliftr09wycl=suum | tractatusdeapost00wycl=suum		4	accept
+152	R2	latinworks01wycl=corpus | iohanniswyclift00wyclgoog=corpus | iohanniswycliftr09wycl=corpus | tractatusdeapost00wycl=c01tus		4	accept
+177	R2	latinworks01wycl=natura | iohanniswyclift00wyclgoog=nasua | iohanniswycliftr09wycl=natura | tractatusdeapost00wycl=natura		4	accept
+178	R2	latinworks01wycl=sua | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=sua | tractatusdeapost00wycl=sua		4	accept
+181	R2	latinworks01wycl=aut | iohanniswyclift00wyclgoog=aul | iohanniswycliftr09wycl=aut | tractatusdeapost00wycl=aut		4	accept
+206	R4	latinworks01wycl=perfecc | iohanniswyclift00wyclgoog=perfeccio | iohanniswycliftr09wycl=perfecc | tractatusdeapost00wycl=perfeccio		4	plate
+253	R2	latinworks01wycl=quod | iohanniswyclift00wyclgoog=∅ | iohanniswycliftr09wycl=quod | tractatusdeapost00wycl=quod		4	accept
+260	R2	latinworks01wycl=corpus | iohanniswyclift00wyclgoog=coqius | iohanniswycliftr09wycl=corpus | tractatusdeapost00wycl=corpus		4	accept
+275	R3	latinworks01wycl=illum | iohanniswyclift00wyclgoog=ilium | iohanniswycliftr09wycl=ilium | tractatusdeapost00wycl=illum		4	plate

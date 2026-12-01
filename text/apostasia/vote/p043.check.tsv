@@ -1,0 +1,35 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks01wycl=autcm		1	plate
+5	R4	latinworks01wycl=dampnatantum | iohanniswycliftr09wycl=dampnatantum | tractatusdeapost00wycl=dampnabuntur		3	plate
+15	R2	latinworks01wycl=seyenth | iohanniswycliftr09wycl=seuenth | tractatusdeapost00wycl=∅		3	accept
+16	R2	latinworks01wycl=mark | iohanniswycliftr09wycl=mark | tractatusdeapost00wycl=∅		3	accept
+22	R3	latinworks01wycl=0 | iohanniswycliftr09wycl=lowing | tractatusdeapost00wycl=quod		3	plate
+23	DEL	latinworks01wycl=wfn | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		3	accept
+24	R2	latinworks01wycl=proprium | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=proprium		3	accept
+30	R4	latinworks01wycl=iyiis | iohanniswycliftr09wycl=quarrels | tractatusdeapost00wycl=inquam		3	plate
+31	DEL	latinworks01wycl=isthc | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		3	accept
+38	R4	latinworks01wycl=sep | iohanniswycliftr09wycl=sep | tractatusdeapost00wycl=septemplicem		3	plate
+39	R4	latinworks01wycl=charactcristic | iohanniswycliftr09wycl=characteristic | tractatusdeapost00wycl=∅		3	plate
+40	R6	latinworks01wycl=of | iohanniswycliftr09wycl=of | tractatusdeapost00wycl=∅		3	plate
+47	R4	latinworks01wycl=iftsyow | iohanniswycliftr09wycl=ifptheysow | tractatusdeapost00wycl=aduersancie		3	plate
+50	R5	latinworks01wycl=pululabunt | iohanniswycliftr09wycl=pululabunt | tractatusdeapost00wycl=pululabunt		3	plate
+54	R4	latinworks01wycl=apostasy | iohanniswycliftr09wycl=apostasy | tractatusdeapost00wycl=corporaliter		3	plate
+55	DEL	latinworks01wycl=r | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		3	accept
+56	DEL	latinworks01wycl=i | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		3	accept
+57	DEL	latinworks01wycl=quarrcls | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		3	accept
+58	DEL	latinworks01wycl=and | iohanniswycliftr09wycl=∅ | tractatusdeapost00wycl=∅		3	accept
+64	R4	latinworks01wycl=discord | iohanniswycliftr09wycl=discord | tractatusdeapost00wycl=suum		3	plate
+65	R4	latinworks01wycl=must | iohanniswycliftr09wycl=must | tractatusdeapost00wycl=et		3	plate
+73	R4	latinworks01wycl=spiinronicrt | iohanniswycliftr09wycl=spilfronucrc | tractatusdeapost00wycl=foueat		3	plate
+79	THIN	latinworks01wycl=and | iohanniswycliftr09wycl=and		2	plate
+80	THIN	latinworks01wycl=tne | iohanniswycliftr09wycl=tne		2	plate
+81	THIN	latinworks01wycl=dey | iohanniswycliftr09wycl=deuil		2	plate
+90	THIN	latinworks01wycl=om | iohanniswycliftr09wycl=om		2	plate
+91	THIN	latinworks01wycl=his | iohanniswycliftr09wycl=his		2	plate
+92	THIN	latinworks01wycl=angels | iohanniswycliftr09wycl=angels		2	plate
+101	R4	latinworks01wycl=theeutoet | iohanniswycliftr09wycl=heseed | tractatusdeapost00wycl=sibi		3	plate
+107	THIN	latinworks01wycl=tan | iohanniswycliftr09wycl=tan		2	plate
+108	THIN	latinworks01wycl=sowspirituales | iohanniswycliftr09wycl=sowspirituales		2	plate
+121	R3	latinworks01wycl=a | iohanniswycliftr09wycl=a | tractatusdeapost00wycl=primo		3	plate
+122	R3	latinworks01wycl=thrccfoid | iohanniswycliftr09wycl=threefold | tractatusdeapost00wycl=quod		3	plate
+130	THIN	latinworks01wycl=sldscordhls		1	plate
