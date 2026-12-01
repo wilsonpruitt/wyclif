@@ -77,11 +77,11 @@ Fourth, it seems that in ordaining such perpetual [private religions]{g:religio-
 
 [^5]: **S/C.** Augustine, *Enarr. in Ps.* 98.9, *non hoc corpus quod videtis manducaturi estis* (LEDGER A17a-3). Phil. 2:7 (Vulgate *sed semetipsum*). *Habitudo*: "respect" (the CONTEXTUAL row), the bread's sacramental relation to the body. *Multorum singulum*: one and the same body is the single thing of many hosts; the hosts vary, not the body. *Persone verbi*: dative, "to the person of the Word". 235.20 BCD omit *verbi*; 235.22 BCD *essencia*.
 
-[^6]: **S/C.** *Auctor De divinis officiis*: Wyclif's author of that title is Rupert of Deutz (PL 170) elsewhere in this book; the place is not identified (LEDGER A17a-4). That the apostles consecrated with the Lord's Prayer alone is Gregory's (LEDGER A17a-5). *Ut superius exponebam*: 1 Cor. 10 expounded earlier in this book (LEDGER A17a-6). *Sentencia*: the sense of a text, its row.
+[^6]: **S/C.** *Auctor De divinis officiis*: Wyclif's author of that title is Rupert of Deutz (PL 170) elsewhere in this book; here *De div. off.* II.21, *Quomodo vel a quibus missae officium ordinatum sit* (PL 170, 46D–48B), on the popes who added the parts of the mass one by one (LEDGER A17a-4). That the apostles consecrated with the Lord's Prayer alone is Gregory's, *Reg.* IX.26 to John of Syracuse (PL 77, 957A, as IX.12): *mos apostolorum fuit ut ad ipsam solummodo orationem oblationis hostiam consecrarent* (LEDGER A17a-5). *Ut superius exponebam*: 1 Cor. 10–11 expounded at 86.15–87.30 (07-a ¶6, 07-b ¶2), where the apostle speaks of corporal bread, offered and shared in common at the supper (LEDGER A17a-6). *Sentencia*: the sense of a text, its row.
 
-[^7]: **S/T.** *Cestrensis*: Higden, *Polychronicon* IV (Wyclif c. 4; the editor's foot 235.37: c. 6) (LEDGER A17a-7); Cassiodorus's chronicle for the eclipse (LEDGER A17a-8). *Jerosolimorum*: of Jerusalem (B *Jerosolimitarum*). 236.4: the stop after *anno* is a fleck; *eodemque anno* goes with Peter.
+[^7]: **S/T.** *Cestrensis*: Higden, *Polychronicon* IV.6 (Rolls Series IV, 344–358), as the editor's foot 235.37; the passion, James and Peter all verbatim there; Wyclif's c. 4 is a slip, IV.4 being Tiberius and Pilate (LEDGER A17a-7); Cassiodorus's chronicle for the eclipse (PL 69, 1228C: *passus est 8 calend. Aprilis, et defectio solis facta est, qualis ante vel postmodum nunquam fuit*), named by Higden in the same sentence (LEDGER A17a-8). *Jerosolimorum*: of Jerusalem (B *Jerosolimitarum*). 236.4: the stop after *anno* is a fleck; *eodemque anno* goes with Peter.
 
-[^8]: **S.** Augustine, *Ep.* 54.6.8 to Januarius, in Gratian, *De cons.* D. 2 c. 54 (the editor's foot 236.9; form ours) (LEDGER A17a-9).
+[^8]: **S.** Augustine, *Ep.* 54.6.7 to Januarius, in Gratian, *De cons.* D. 2 c. 54 (the editor's foot 236.9; form ours) (LEDGER A17a-9).
 
 [^9]: **C.** *Ritus religiosi … appositi*: the rites added to the mass. *Papas capitales ecclesie*: popes as heads; BCD *papas esse*, "that there be popes". *Illibertando*: the church robs herself of liberty, by the row.
 
@@ -89,7 +89,7 @@ Fourth, it seems that in ordaining such perpetual [private religions]{g:religio-
 
 [^11]: **C.** *Usuarius tradicionis*: one who keeps an added tradition. *Apostotare* is Wyclif's spelling. *Sed generaliter … ergo*: "now", the minor premiss. *Summi Christi vicarii*: the highest vicar of Christ; 237.14 AB *primus*.
 
-[^12]: **S.** Augustine "in the first book to Januarius": *Ep.* 54.1.1, on the few sacraments of the new law (the editor's foot 237.25: PL 33, 200, "in general terms of unnecessary observances"); the burdens themselves are *Ep.* 55.19.35 (LEDGER A17a-10).
+[^12]: **S.** Augustine "in the first book to Januarius": *Ep.* 54.1.1, on the few sacraments of the new law (the editor's foot 237.25: PL 33, 200, "in general terms of unnecessary observances"); the burdens themselves are *Ep.* 55.19.35 (PL 33, 221: *servilibus oneribus premunt*), which PL heads *Ad inquisitiones Januarii liber secundus*, Ep. 54 being the *liber primus* (LEDGER A17a-10).
 
 [^13]: **C.** *Necessitavit … dirigerent*: the church's collects are addressed to Christ, the saint being only the occasion (*ad instanciam*). *Nam in solum Christum … attendere*: one sentence: belief goes to Christ alone, attention to his members only so far as they lead to him. 237.30 BCD *in Christo*; 237.32 BCD *primitiva*.
 
