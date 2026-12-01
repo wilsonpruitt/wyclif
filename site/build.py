@@ -75,6 +75,16 @@ he is owed obedience and honour by clergy and laity alike, he governs the clergy
 endowments of a clergy that abuses them, and he must maintain the study of theology. The Latin of Alfred W. Pollard and
 Charles Sayle’s edition (1887), from two Vienna manuscripts, with a new English translation and notes: {chapters} chapters
 in {parts} parts, about {words:,} words of English.'''),
+    'apostasia': dict(n=63, editor='Dziewicki', name='De apostasia', year='c. 1380', offset=39,
+                      plate='https://archive.org/details/latinworks01wycl/page/n{leaf}/mode/1up',
+                      title_re=r'^\*De apostasia\*,\s*chapter \d+(?:,\s*"[^"]*")?,\s*part \d+\s*[:.]\s*',
+                      sub='On Apostasy',
+                      lede='''John Wyclif’s treatise on apostasy, the eleventh book of his <i>Summa theologie</i>. Apostasy is the breaking of the
+league of the religion Christ instituted: Wyclif sets it beside simony and blasphemy as the three sins against the Trinity,
+charges the private religions of the orders, above all the friars, with it, and from chapter VIII carries the charge over to
+the eucharist, against those who hold the sacrament an accident without a subject. The Latin of Michael Henry Dziewicki’s
+edition (1889), from six manuscripts, with a new English translation and notes: {chapters} chapters in {parts} parts, about
+{words:,} words of English.'''),
 }
 WORK = WOUT = CHUNKS = PLATE = EDITOR = TITLE_RE = None
 LEAF_OFFSET = 0
@@ -182,6 +192,14 @@ def scrub(t):
     t = t.replace('take bt form', 'the transcription\u2019s form').replace('= bt', 'as transcribed')
     t = re.sub(r'[;,]\s*the Latin\u2019s \[\?[^\]]*\] is the transcriber\u2019s query', '', t)
     t = re.sub(r'[;,]?\s*\b(?:see |cf\. )?(?:LEDGER )?O\d\d[a-z]?-\d+(?:,\s*O\d\d[a-z]?-\d+)*', '', t)   # De off. reg. ids
+    # De apost. (2026-12-01): ids A01a-1 …, often with a status and an "as K…" reuse tail
+    ST = r'(?:verified|editor|untraced|to-verify|to be checked|corrected|ours|reused|internal)'
+    t = re.sub(r'\s*\(\s*(?:see |cf\. )?(?:LEDGER )?A\d\d[a-z]-\d+(?:\s*[,;/]\s*(?:A\d\d[a-z]-\d+|' + ST + r'|as [^,;)]+|verified there))*\s*\)', '', t)
+    t = re.sub(r'[;,]\s*(?:see |cf\. )?(?:LEDGER )?A\d\d[a-z]-\d+(?:\s*[,/]\s*(?:A\d\d[a-z]-\d+|' + ST + r'|as [^,;)]+|verified there))*(?=\s*[);.])', '', t)
+    t = re.sub(r'\b(?:LEDGER )?A\d\d[a-z]-\d+(?:\s*[,/]\s*A\d\d[a-z]-\d+)*', '', t)
+    t = re.sub(r'\s*\(as LEDGER [A-Za-z0-9-]+(?:\s*[,/]\s*[A-Za-z0-9-]+)*\)', '', t)            # "(as LEDGER Kprola-7)"
+    t = re.sub(r'[;,]\s*as LEDGER [A-Za-z0-9-]+(?:\s*[,/]\s*[A-Za-z0-9-]+)*(?=\s*\))', '', t)
+    t = re.sub(r',?\s*as LEDGER [A-Za-z0-9-]+ records(?:\s*\((?:verified|editor)\))?', '', t)
     t = re.sub(r', S[23] audit \d{4}-\d\d-\d\d', '', t)
     t = re.sub(r'\s*\(\d{4}-\d\d-\d\d(?:, tokenfix\.tsv)?\)', '', t)
     t = re.sub(r';?\s*ruled \d{4}-\d\d-\d\d', '', t, flags=re.I)
@@ -633,7 +651,7 @@ SHELF_TITLES = {
     'civ-dom-3b': 'De civili dominio III, part 2', 'misc-phil-2': 'Miscellanea philosophica II', 'veritate': 'De veritate sacrae scripturae I–III',
     'potestate-pape': 'De potestate pape', 'ente-excerpta': 'De ente librorum duorum', 'opera-minora': 'Opera minora', 'mandatis': 'De mandatis divinis',
 }
-READ_NOW = {'dialogus': 'dialogus/', 'ecclesia': 'ecclesia/', 'potestate-pape': 'potestate-pape/', 'incarnacione': 'incarnacione/', 'eucharistia': 'eucharistia/', 'civ-dom-1': 'civ-dom-1/', 'officio-regis': 'officio-regis/'}
+READ_NOW = {'dialogus': 'dialogus/', 'ecclesia': 'ecclesia/', 'potestate-pape': 'potestate-pape/', 'incarnacione': 'incarnacione/', 'eucharistia': 'eucharistia/', 'civ-dom-1': 'civ-dom-1/', 'officio-regis': 'officio-regis/', 'apostasia': 'apostasia/'}
 
 
 def render_home(built):
@@ -663,16 +681,17 @@ def render_home(built):
     u_words = sum(sum(c['words'].values()) for c in u_chunks)
     c_words = sum(sum(c['words'].values()) for c in built['civ-dom-1'][0])
     r_words = sum(sum(c['words'].values()) for c in built['officio-regis'][0])
+    a_words = sum(sum(c['words'].values()) for c in built['apostasia'][0])
     body = f"""<section class="hero">
 <h1 class="title"><span class="t-la">Wyclif</span><span class="t-sub">The Latin works, in English</span></h1>
 <p class="lede">John Wyclif (c. 1330–1384) wrote in Latin. The Wyclif Society printed his Latin works in {len(vols)} volumes
 between 1883 and 1922, and most of them have never been translated into English in full. This site sets the Society’s
-Latin beside a new English translation, one work at a time. Seven are ready to read now, below.</p>
+Latin beside a new English translation, one work at a time. Eight are ready to read now, below.</p>
 <figure class="shelf" aria-label="The Wyclif Society edition as a shelf of {len(vols)} volumes">
 <div class="spines">{''.join(spines)}</div>
 <figcaption>The Society’s edition on one shelf, in order of publication, each volume as thick as it is long
 (about {round(total, -3):,} scanned pages in all). The dark spines can be read here now: <a href="ecclesia/"><i>De ecclesia</i></a>
-(Loserth, 1886), the <a href="dialogus/"><i>Dialogus</i></a> (Pollard, 1886), <a href="incarnacione/"><i>De benedicta incarnacione</i></a> (Harris, 1886), <a href="eucharistia/"><i>De eucharistia</i></a> (Loserth, 1892), <a href="potestate-pape/"><i>De potestate pape</i></a> (Loserth, 1907), <a href="civ-dom-1/"><i>De civili dominio</i> I</a> (Poole, 1885) and <a href="officio-regis/"><i>De officio regis</i></a> (Pollard and Sayle, 1887).</figcaption>
+(Loserth, 1886), the <a href="dialogus/"><i>Dialogus</i></a> (Pollard, 1886), <a href="incarnacione/"><i>De benedicta incarnacione</i></a> (Harris, 1886), <a href="eucharistia/"><i>De eucharistia</i></a> (Loserth, 1892), <a href="potestate-pape/"><i>De potestate pape</i></a> (Loserth, 1907), <a href="civ-dom-1/"><i>De civili dominio</i> I</a> (Poole, 1885), <a href="officio-regis/"><i>De officio regis</i></a> (Pollard and Sayle, 1887) and <a href="apostasia/"><i>De apostasia</i></a> (Dziewicki, 1889).</figcaption>
 </figure></section>
 <section class="now"><h2>Read now</h2>
 <div class="now-cards">
@@ -697,6 +716,9 @@ a prologue and 44 chapters, about {c_words // 1000 * 1000:,} words of English.</
 <a class="work-card" href="officio-regis/"><span class="wc-t"><i>De officio regis</i></span><span class="wc-s">On the Office of the King</span>
 <span class="wc-d">The king’s power is from God; he is owed obedience by clergy and laity, and has charge of the clergy’s temporal goods. Written in 1379;
 12 chapters, about {r_words // 1000 * 1000:,} words of English.</span></a>
+<a class="work-card" href="apostasia/"><span class="wc-t"><i>De apostasia</i></span><span class="wc-s">On Apostasy</span>
+<span class="wc-d">The friars' private religions as apostasy from the religion of Christ, and then the eucharist: why the bread is not an accident without a subject. c. 1380;
+17 chapters, about {a_words // 1000 * 1000:,} words of English.</span></a>
 </div></section>
 <section class="catalogue"><h2>The Wyclif Society edition</h2>
 <table class="vols"><thead><tr><th>Year</th><th>Volume</th><th>Editor</th><th>On this site</th></tr></thead><tbody>{''.join(rows)}</tbody></table>
