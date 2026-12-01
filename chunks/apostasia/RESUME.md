@@ -105,3 +105,6 @@
 - ~20 source-backed emendations of ours (T notes), each where the print will not construe.
 - ▶ NEXT: stage 9 (Wilson to choose scope: all chunks as *Off. reg.*, or the long/dense only) → close-out list above →
   headnote `[verify]` → stage 10 site → Wilson's push + deploy OKs.
+- Close-out conform (stage 9): *nimis* = exceedingly (ruled W10) — sweep all chunks for 'too' renderings of *nimis* (R02 found 04-a ×4); *presciti* first-occurrence G note (R02).
+  Also conform: *vacuum* = void (W11; 08-b has vacuum/vacuities), *predicacio secundum causam* = by cause, *sensus* (of words) = meaning, *difficultare* = encumber — sweep chunks translated before each ruling.
+  + *obicitur/arguitur per* = by appeal to; *illudere* = delude; *humanitas* = the humanity; *sensus* (of words) = meaning (standing rows) — the conform sweep runs AFTER all § V verify passes (one Opus agent, all 63 chunks, GLOSSARY rows listed).

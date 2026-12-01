@@ -34,6 +34,7 @@ in the chunk and decide: **apply** (the row is right), **apply-adjusted** (right
 **reject** (why). Read `chunks/apostasia/CARD.md` first (connective rule; Douay stands inside a quoted verse; glossary
 rulings), grep GLOSSARY.md per term.
 
+⚠ Reject any row that reverts a coordinator connective ruling (the "**Coordinator (Wn):**" lines at the end of `chunks/apostasia/_connectives/RESULTS-*.md`: e.g. W1 kept "Now religion is so called" at 2.4; *autem* opening a division or next step = "Now"; *Sed notandum / Sed tercio* = "But").
 ⚠ Reject any row that reverts a coordinator ruling recorded in a T note ("the English follows A/B/C/D/E/F/the source", "our emendation", "our supply").
 
 Rules for applying: English and notes only — never touch the `>` Latin lines or the front matter; keep note numbering
