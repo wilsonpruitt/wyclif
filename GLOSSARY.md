@@ -1637,6 +1637,15 @@ otherwise.
 | locus a testimonio | the topic from testimony | beside the locus a sufficienti similitudine row and argumentum topicum. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 17, proposed by the translator). |
 | generacio signorum | the generation of signs | the sect of the signs (16-a: generacio signa querencium, the generation of those who seek signs). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 17, proposed by the translator). |
 | comptus | dandy | the dialectical example, comptus est luxuriosus. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 17, proposed by the translator). |
+| accepcio (of the bread into the union) | taking | the union of the bread with the body, below the hypostatic union; kept apart from the accepcio personarum row. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 18, proposed by the translator). |
+| adorare condicionaliter | adore conditionally | the religious adore the host on the condition that it is consecrated. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 18, proposed by the translator). |
+| virtuosus | virtuous | kept for the play with virtus Christi (the virtues of Christ's soul). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 18, proposed by the translator). |
+| binio | doublet | the heretic's two-faced answer, stopped up by doing well (1 Pet. 2:15). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 18, proposed by the translator). |
+| obmutescencia | silencing | the noun of obmutescere, after 1 Pet. 2:15. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 18, proposed by the translator). |
+| vox (propria) | term | the heretic does not know his own term and fails in grounding it. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 18, proposed by the translator). |
+| spissim | thickly | how many ways the worshippers of signs are heretics. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 18, proposed by the translator). |
+| intercisus (verba intercisa) | broken off | words cut down from a longer sentence; kept apart from the intercise (situs intercisi) row. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 18, proposed by the translator). |
+| sacrificium | sacrifice | beside sacramentum (hoc sacrificium sive sacramentum); intransitive in Fulgentius. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 18, proposed by the translator). |
 | emuli (Scripture's) | opponents | The opponents of Scripture (44-h). Ruled 2026-11-24 (coordinator, stage 9). |
 | perplexus | perplexed | The moral-theology sense: bound to sin whichever way one turns. Ruled 2026-09-28. |
 | cataracta | trapdoor | "Floodgate" in a C note where the Genesis image is live. Ruled 2026-09-28. |
