@@ -27,7 +27,7 @@ And the third species of the sin of the tongue, which is proper to the said [apo
 
 > [p. 28] Tres autem alie species possibiles inesse fratribus innuuntur dum sequitur: “Annuit oculis, terit pede, digito loquitur”; licet autem corporalis inconstancia insit apostatis, cum agitantur a malo spiritu qui inordinate commovet omnia membra sua, tamen videtur quod spiritus sanctus voluit in istis esse sentenciam plus subtilem. Constat autem ex fide ewangelii (Math. VI) quod per oculos intelligitur intencio intellectus; quia per intellectum dirigitur tota alia operacio cognitiva anime, sicut omnia membra hominis diriguntur oculo corporali.
 
-And three other species that can be in the [friars]{g:frater} are indicated where it follows: "He winketh with the eyes, presseth with the foot, speaketh with the finger"; and although bodily unsteadiness is in apostates, since they are driven by an evil spirit that moves all their members inordinately, yet it seems that the Holy Spirit meant there to be a subtler [sense]{g:sentencia} in these [words]. Now it is evident from the faith of the gospel (Matthew 6) that by the eyes is meant the intention of the intellect; for by the intellect all the other cognitive operation of the soul is directed, as all a man's members are directed by the bodily eye.[^3]
+And three other species that can be in the [friars]{g:frater} are indicated where it follows: "He winketh with the eyes, presseth with the foot, speaketh with the finger"; and although bodily unsteadiness is in apostates, since they are driven by an evil spirit that moves all their members inordinately, yet it seems that the Holy Spirit meant there to be a subtler [sense]{g:sentencia-verborum} in these [words]. Now it is evident from the faith of the gospel (Matthew 6) that by the eyes is meant the intention of the intellect; for by the intellect all the other cognitive operation of the soul is directed, as all a man's members are directed by the bodily eye.[^3]
 
 ## ¶3 · 28.19–28.38
 
@@ -77,7 +77,7 @@ As to the fourth apostasy of the friars, which can be understood in this word, "
 
 [^2]: **S/T.** Possidius, *Vita Augustini* c. 22, tells that Augustine had these verses written on his table (PL 32, 52), with *indignam* as in the print (LEDGER A02c-1, verified). *Pater religionis multiplicis*: the father of the many orders that follow his rule. In the verse, E reads *Quis*, A *absentem*, B *verbis* for *dictis* (28.5, the foot's numbering).
 
-[^3]: **C/S.** *Sentencia* (CONTEXTUAL): here the "sense" of the verse, the meaning of scripture, not a teaching. The eye as the intention: Matt. 6:22, "If thy eye be single, thy whole body shall be lightsome". *Constat autem* brings the premiss from which 28.19 concludes (*Ille igitur*).
+[^3]: **C/S.** *Sentencia*: here the "sense" of the verse, the meaning of scripture (the row *sentencia (verborum, scripture)*), not a teaching. The eye as the intention: Matt. 6:22, "If thy eye be single, thy whole body shall be lightsome". *Constat autem* brings the premiss from which 28.19 concludes (*Ille igitur*).
 
 [^4]: **S/C.** 2 Tim. 3:2, "Men shall be lovers of themselves"; Phil. 2:21. No verse of 2 Cor. 13 fits; the place is very likely 1 Cor. 13:5, "seeketh not her own", which Wyclif quotes at 30.6. *Annuit*: the nod of Prov. 6:13 is read as assent; so again at 28.37.
 

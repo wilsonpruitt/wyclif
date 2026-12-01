@@ -45,7 +45,7 @@ The third, most wicked blasphemy of Antichrist says that the four evangelists, P
 
 > [p. 47] Possunt autem fieri pro via veritatis alique raciones; primo sic, sicut spiritus sanctus dedit fidelibus sentenciam fidei in scriptura, ita dedit eis formam verborum in quacunque lingwa; sed spiritus sanctus regulariter vocat sacramentum altaris panem et nunquam accidens, igitur fideles debent hoc observare. Argumentum patet ex hoc, quod aliter spiritus sanctus superflue dedisset fidem in lingwis, nisi ille forent servande. Similiter aliqua forma verborum est servanda; sed illa est potissima, igitur etc.
 
-And some reasons can be made for the way of truth. First thus: as the Holy Spirit gave the faithful the [sense]{g:sentencia} of the faith in scripture, so he gave them the form of words in whatever tongue; now the Holy Spirit regularly calls the [sacrament of the altar]{g:sacramentum-altaris} bread and never accident; therefore the faithful ought to observe this. The argument is clear from this, that otherwise the Holy Spirit would superfluously have given the faith in tongues, unless those [tongues] were to be kept. Likewise, some form of words is to be kept; now that one is the most powerful; therefore etc.[^5]
+And some reasons can be made for the way of truth. First thus: as the Holy Spirit gave the faithful the [sense]{g:sentencia-verborum} of the faith in scripture, so he gave them the form of words in whatever tongue; now the Holy Spirit regularly calls the [sacrament of the altar]{g:sacramentum-altaris} bread and never accident; therefore the faithful ought to observe this. The argument is clear from this, that otherwise the Holy Spirit would superfluously have given the faith in tongues, unless those [tongues] were to be kept. Likewise, some form of words is to be kept; now that one is the most powerful; therefore etc.[^5]
 
 ## ¶6 · 48.1–48.28
 
@@ -81,7 +81,7 @@ Since therefore, this being granted, infinite [absurdities]{g:inconveniens} woul
 
 [^4]: **C/T.** *Predicaciones signi de signato*: the sentences that predicate the sign of the thing signified ("this bread is my body"). The peace the devil fears is the sacrament as the sign of the church's unity (1 Cor. 10:17), its mystical sense. C reads *realiter* for *regulariter* (47.16), "in calling this sacrament really bread".
 
-[^5]: **C.** *Sentencia* (CONTEXTUAL): here the sense, the content of the faith, set against the form of words that carries it. *In lingwis*: the gift of tongues (Acts 2:4). *Potissima*: the form the Spirit himself uses, "bread".
+[^5]: **C.** *Sentencia* (row *sentencia (verborum, scripture)*): here the sense, the content of the faith, set against the form of words that carries it. *In lingwis*: the gift of tongues (Acts 2:4). *Potissima*: the form the Spirit himself uses, "bread".
 
 [^6]: **C/S.** *Pro nomine istius*: so printed (as at 54.5), for *pronomine*: the pronoun *hoc* of the words of consecration, and what it points out (*demonstratur*). The six places are those of 47.14–16: the four evangelists (Matt. 26:26; Mark 14:22; Luke 22:19; John 6), Paul (1 Cor. 10:16–17; 11:23–29) and Acts (2:42; 20:7) (our identification). The talent (48.24) is that of Matt. 25:24–26.
 
