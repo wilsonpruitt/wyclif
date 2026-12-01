@@ -19,13 +19,13 @@ status: translated
 
 ## Headnote
 
-**Occasion.** *De apostasia* is the eleventh book of Wyclif's *Summa theologie* (MS A's red title: *Incipit tractatus de apostasia, liber XI*). It follows *De simonia* `[verify]` and opens by setting simony, blasphemy and apostasy side by side as the three sins against the Trinity. Dziewicki dates it to 1383, because Wyclif mentions a "languishing crusade" (*cruciatum langwidum*), which he takes to be Bishop Despenser's crusade in Flanders, May–October 1383 (Introduction, pp. vi–vii). Modern accounts place it earlier, c. 1380 `[verify]`.
+**Occasion.** *De apostasia* is the eleventh book of Wyclif's *Summa theologie* (MS A's red title: *Incipit tractatus de apostasia, liber XI*), following *De simonia*, book X; it opens by setting simony, blasphemy and apostasy side by side as the three sins against the Trinity. Dziewicki dated it 1383, reading Wyclif's "languishing crusade" (*cruciatum langwidum*) as Despenser's in Flanders (Introduction, pp. vi–vii); the 1898 Introduction to *De simonia* put it before *De blasphemia* (1381–2), and modern accounts place it c. 1380 (*Stanford Encyclopedia of Philosophy*, s.v. Wyclif).
 
-**The text.** Dziewicki's edition (Wyclif Society, 1889) prints Vienna, cod. 1343 (**A**). He departs from it "only when it is evidently wrong" and another manuscript seems to give a better reading, and he marks his few conjectures in a foot-note. He collates five other copies. **B** is Vienna 3935 (mid-fifteenth century). **C** is Prague, Chapter Library C 73 (c. 1400), and **D**, Prague University III F 11, is probably a copy of C. **E** is Prague University III G 11 (extracts) and **F** is Trinity College Dublin C. 1. 24 (much abridged). E and F stop after chapter II; the editor held them independent of the rest and often right where the others fail. The editor's running English abstract in the margin is not reproduced, and neither are his folio sigla.
+**The text.** Dziewicki's edition (Wyclif Society, 1889) prints Vienna, cod. 1343 (**A**), departing from it "only when it is evidently wrong", with five other copies at the foot: **B** Vienna 3935; **C** Prague, Chapter Library C 73, and **D**, Prague University III F 11, probably a copy of C; **E** Prague University III G 11 (extracts) and **F** Trinity College Dublin C. 1. 24 (abridged). E and F stop after chapter II; he held them independent of the rest. His English abstract in the margin and the folio sigla are not reproduced.
 
 **The move.** Apostasy is the breaking of the "league" (*liga*) of the religion Christ instituted. Wyclif therefore defines religion first. In its first sense religion is the observance of Christ's law, and it needs no human authorisation. In its second sense it is the sects marked off by perceptible rites. He then tests the orders' own mark of identity, the bodily habit. He sets out the canon-law case for its being essential, and then the arguments against: if the habit were essential, the pope could not dispense from it, and yet popes have changed habits. From chapter VIII on, the larger part of the book carries the charge of apostasy over to the eucharist, against those who hold the sacrament to be an accident without a subject.
 
-**Where it is answered.** The Carmelite Thomas Netter answered Wyclif on the religious orders and on the eucharist in his *Doctrinale* `[verify]`. No English translation is known.
+**Where it is answered.** The Carmelite Thomas Netter answered Wyclif on the religious orders and on the eucharist in his *Doctrinale*: on the religious in books III–IV of the first volume, on the eucharist in the second volume, *De sacramentis*. No English translation is known.
 
 ## ¶1 · 1.1–1.18
 
@@ -55,7 +55,7 @@ In the second way those are called [religious]{g:religiosi} who are distinguishe
 
 > [p. 3] Sed notandum est diligenter ulterius, quod religio illa intelligi potest dupliciter: vel simpliciter, ut dicit agregatum ex humanis ritibus et essenciali religione quam Christus instituit; vel personaliter, ut dicit per se religionem Christi et religionem privatam, de quanto religioni illi consonat accedentaliter adiacentem. Et isto modo videtur michi scripturam loqui Act. XXVI, ubi Paulus sic loquitur: “Secundum certissimam sectam nostre religionis vixi Phariseus”. Et propter aliquas observancias eorum laudabiles, contendunt quidam inaniter, quod Christus fuerat Phariseus. Non dubium Paulus non sic fuit desponsatus cum illo ordine phariseico; sicut nec Nicodemus, de quo Joh. III°; vel alii sancti religionis istius, quod eo ipso quo ritus istos adiectos dimitterent, forent apostate. Et in illis religionibus privatis sunt et fuerunt multi sancti clerici et subtiles. Primum autem membrum istius divisionis voco religionem privatam simpliciter, et secundum membrum voco religionem privatam per accidens.
 
-[3] Now it must be carefully noted further that that religion can be understood in two ways:[^19] either [without qualification]{g:simpliciter}, as it signifies the [aggregate]{g:aggregatum} of human rites and the essential religion which Christ instituted; or personally, as it signifies of itself the religion of Christ, and the private religion lying accidentally alongside it to the extent that it accords with that religion.[^20] And in this way scripture seems to me to speak in Acts 26, where Paul speaks thus: "According to the most sure sect of our religion I lived, a Pharisee." And because of some praiseworthy observances of theirs, some contend, vainly, that Christ had been a Pharisee. No doubt Paul was not so wedded to that Pharisaic order (any more than Nicodemus, of whom John 3 [speaks], or other saints of that religion) that by the very fact of laying aside those added rites they would be apostates.[^21] And in those [private religions]{g:religio-privata} there are and have been many holy and subtle [clerics]{g:clericus}. And the first member of this division I call private religion without qualification, and the second member I call private religion [by accident]{g:per-accidens}.[^22]
+[3] But it must be carefully noted further that that religion can be understood in two ways:[^19] either [without qualification]{g:simpliciter}, as it signifies the [aggregate]{g:aggregatum} of human rites and the essential religion which Christ instituted; or personally, as it signifies of itself the religion of Christ, and the private religion lying accidentally alongside it to the extent that it accords with that religion.[^20] And in this way scripture seems to me to speak in Acts 26, where Paul speaks thus: "According to the most sure sect of our religion I lived, a Pharisee." And because of some praiseworthy observances of theirs, some contend, vainly, that Christ had been a Pharisee. No doubt Paul was not so wedded to that Pharisaic order (any more than Nicodemus, of whom John 3 [speaks], or other saints of that religion) that by the very fact of laying aside those added rites they would be apostates.[^21] And in those [private religions]{g:religio-privata} there are and have been many holy and subtle [clerics]{g:clericus}. And the first member of this division I call private religion without qualification, and the second member I call private religion [by accident]{g:per-accidens}.[^22]
 
 ## ¶6 · 3.20–3.32
 
@@ -119,7 +119,7 @@ From which it is clear that some rite other than the bodily habit is essential t
 
 ## Notes
 
-[^1]: **T/C.** E reads *perscrutando* for *pertractando* ("searching out"), and the sense is the same. *Aliud principium*: "another principle" beside those of the book before, apparently *De simonia* in the *Summa* (LEDGER A01a-13).
+[^1]: **T/C.** E reads *perscrutando* for *pertractando* ("searching out"), and the sense is the same. *Aliud principium*: "another principle" beside those of the book before, that is, *De simonia*, book X of the *Summa* (so Vienna 1343, this volume's A, in *De simonia*: *liber X in ordine summe sue*), whose first chapter sets out simony, apostasy and blasphemy as the three heresies against the Trinity (LEDGER A01a-13, verified).
 
 [^2]: **C.** *Convertantur ad subsistendi consequenciam*: the three sins are convertible terms as to existence: where one is, the others are, and the inference from one to the others holds. The reason given is that the divine persons are inseparable in their works.
 
@@ -127,11 +127,11 @@ From which it is clear that some rite other than the bodily habit is essential t
 
 [^4]: **S/G.** Jas. 1:27, quoted only to *hec est*. *Liga*, "league", is the bond of the worship owed to the Father. It is the image that governs the treatise: apostasy is the dissolving of that bond.
 
-[^5]: **S/T.** Gratian, D. 79 c. 1, *Si quis* (Nicholas II's election decree); and D. 40 c. 6, *Si papa*, the canon that a pope may be judged when he is found to have strayed from the faith (the editor's references; modern form ours; LEDGER A01a-1, A01a-2). The plate prints *capitulo X*, but the editor's note gives c. 1. F omits *capitulo* (14). *Non apostolicus sed apostaticus* is the canon's wordplay: "apostolic" is the papal title.
+[^5]: **S/T.** Gratian, D. 79 c. 1, *Si quis* (Nicholas II's election decree); and D. 40 c. 6, *Si papa*, the canon that a pope may be judged when he is found to have strayed from the faith (the editor's references; modern form ours). D. 79 c. 1 reads *non Papa vel Apostolicus, sed apostaticus habeatur*; D. 40 c. 6 exempts the pope from judgement *nisi deprehendatur a fide devius* (LEDGER A01a-1, A01a-2, verified). The plate prints *capitulo X*, but the editor's note gives c. 1. F omits *capitulo* (14). *Non apostolicus sed apostaticus* is the canon's wordplay: "apostolic" is the papal title.
 
-[^6]: **S/G.** The grammarians' etymology: *apos* "back" plus *stolos* "a sending", so an apostate is one "sent back" (LEDGER A01a-4). *Refuga*, "deserter": one who flees back from the line. CD read *per se perversus* (22).
+[^6]: **S/G.** The grammarians' etymology: *apos* "back" plus *stolos* "a sending", so an apostate is one "sent back" (not traced: Isidore, *Etym.* VIII.10.5, gives no etymology, and the usual medieval gloss is *apostata, id est retro abiens*, as in Gratian, C. 26 q. 7 c. 16; *stolos* seems borrowed from the etymology of *apostolus*; LEDGER A01a-4, untraced). *Refuga*, "deserter": one who flees back from the line. CD read *per se perversus* (22).
 
-[^7]: **S.** Augustine's naming of Antichrist as *refuga* is not identified by the editor (LEDGER A01a-3).
+[^7]: **S.** Augustine, *De civitate Dei* XX.19.2 (PL 41, 685). His text of 2 Thess. 2:3 reads *nisi venerit refuga primum*, and he says that Paul plainly means Antichrist, *quem refugam vocat, utique a Domino Deo* (our identification; the editor gives none; LEDGER A01a-3, verified).
 
 [^8]: **S.** Prov. 6:12–14, as the Vulgate (*apostota* is the scribe's spelling of *apostata*). D reads *malum in* (26). E reads *et omni virga* for *et omni tempore* (27): no sense.
 
@@ -139,7 +139,7 @@ From which it is clear that some rite other than the bodily habit is essential t
 
 [^10]: **T.** BE read *Tripliciter*, "in three ways" (2.4), but only two ways follow. BEF read *vere observancia*, "the true observance" (2.5). The print follows A in both.
 
-[^11]: **S/T.** *Ut alias diffuse exposui*: where Wyclif expounded Jas. 1:27 at length is not stated (LEDGER A01a-5). E reads *et illam describitur*, B *illam describit* (5).
+[^11]: **S/T.** *Ut alias diffuse exposui*: Wyclif does not say where he expounded Jas. 1:27 at length; the place is very likely *De civili dominio* III, c. 1 (Society ed., pp. 2–3), where he gives the verse as the act of religion and expounds it; cf. *Sermones* III, Sermo 30, p. 243 (our identification; LEDGER A01a-5, verified). E reads *et illam describitur*, B *illam describit* (5).
 
 [^12]: **S/G.** Cornelius: Acts 10:2, "a religious man, and fearing God". The eunuch: Acts 8:27. Wyclif calls both of them *milites*, "soldiers". Cornelius was a centurion; the eunuch was a court official of Candace (Douay "of great authority"), and Wyclif's *duobus … militibus* covers him too. A reads *candatis regimine* (9); F omits *dei* (10); for *religiositatem illam*, BE read *religionem* and CD *religionem / religioni illum* (11), and E reads *auctorisata* (11).
 
@@ -151,7 +151,7 @@ From which it is clear that some rite other than the bodily habit is essential t
 
 [^16]: **G/T.** *Sophisticati religiosi*: religious who are counterfeited, a false copy of the religion of 2.4. F reads *sophistici*, "sophistical" (28).
 
-[^17]: **S/T.** Peter Comestor, *Historia scholastica*, *In evangelia*, on the three Jewish sects (LEDGER A01a-6). The editor refers to his note to F. D. Matthew's *English Works of Wyclif*, p. 489 (LEDGER A01a-7). E reads *in hystoria scolastica super* (32), and *ritu* for *residuo* (31).
+[^17]: **S/T.** Peter Comestor, *Historia scholastica*, *Historia evangelica* c. 31, *De tribus sectis Judaeorum* (PL 198, 1553): *Erant autem tunc in Judaea tres sectae … Pharisaei, Sadducaei, Essaei* (LEDGER A01a-6, verified). The editor refers to F. D. Matthew's note in *The English Works of Wyclif* (1880), p. 489, on the same three sects in the English tract *Of the Leaven of Pharisees* (p. 2), where Matthew identifies Comestor's chapter (LEDGER A01a-7, verified). E reads *in hystoria scolastica super* (32), and *ritu* for *residuo* (31).
 
 [^18]: **C.** *Quod nomen … est extinctum*: we take *quod* as consecutive ("so that"): the sects have taken over the name "religion", so that the name of Christ's whole religion is put out. *Quod* may also be causal ("because"). *Famose*: in the well-known, common usage, against the usage of scripture.
 
@@ -167,13 +167,13 @@ From which it is clear that some rite other than the bodily habit is essential t
 
 [^24]: **C.** *Et econtra*: taken as private religion by accident, the distinction is not one of kind, so one and the same religion has passed from being propertyless to being possessioner. Bernard's sentence that follows is the proof.
 
-[^25]: **S/T.** Bernard, *Apologia ad Guillelmum* c. 10 (PL 182, 912; the editor's reference; LEDGER A01a-8). *Habentes omnia in communi*: Acts 2:44, 4:32. A reads *paperum* (30); CE read *exproprietarii* (31); E reads *Sicut* (27).
+[^25]: **S/T.** Bernard, *Apologia ad Guillelmum* c. 10 (PL 182, 912B–C; the editor's reference): the monks' order *qui primus fuit in Ecclesia*, founded by the apostles and begun by the saints of Jerusalem, among whom no one kept anything as his own; Bernard is attacking the luxury of monks' dress (LEDGER A01a-8, verified). *Habentes omnia in communi*: Acts 2:44, 4:32. A reads *paperum* (30); CE read *exproprietarii* (31); E reads *Sicut* (27).
 
 [^26]: **C.** *Unde individuantur*: "by what they are individuated", the question of the principle that makes each order this order. Not "whence" (a place).
 
 [^27]: **G/T.** *In 5ᵗᵒ decreto*: Wyclif names the fifth book of the Decretals of Gregory IX "decree", and the reference is X 5.9 (*De apostatis*). *Habitus corporalis*: the religious habit, the garment. The *habitus* rows in GLOSSARY are the philosophical senses; the garment is the sense used here.
 
-[^28]: **S.** X 5.9.1, *Clerici qui relicto* (the editor's reference; modern form ours; LEDGER A01a-9). *Per censuram ecclesiasticam* goes with *liberari*: the church will not use its censure to free such clerics from secular justice. D reads *describur* for *scribitur* (38); E omits *in* (39).
+[^28]: **S.** X 5.9.1, Alexander III, *Praeterea clerici* (the editor's reference; modern form ours). Wyclif quotes it nearly word for word; the Roman text's *ordine clericali* is not in the manuscripts Friedberg collated, and Wyclif has *ordine* alone (LEDGER A01a-9, verified). *Per censuram ecclesiasticam* goes with *liberari*: the church will not use its censure to free such clerics from secular justice. D reads *describur* for *scribitur* (38); E omits *in* (39).
 
 [^29]: **G.** *Non haberet colorem*: "would have no colour", that is, no show of plausibility.
 
@@ -181,29 +181,29 @@ From which it is clear that some rite other than the bodily habit is essential t
 
 [^31]: **T.** EF read *ergo* for *igitur* (13). B reads *ergo dare aliam regulam*, "therefore one must give another rule" (13): the print's "difference" answers the argument from the shared rule.
 
-[^32]: **S/T.** X 5.9.5, *A nobis* (the editor's reference; LEDGER A01a-10). A reads *eruere* for *induere* (20); E omits *in* (21); D reads *septimo nobis* (22).
+[^32]: **S/T.** X 5.9.5, Honorius III, *A nobis*: monks who refuse to take back the habit they have cast off may be kept *sub gravi custodia* (the editor's reference; LEDGER A01a-10, verified). A reads *eruere* for *induere* (20); E omits *in* (21); D reads *septimo nobis* (22).
 
-[^33]: **S/T.** *Capitulo finali*: the last chapter of the same title, X 5.9.6 (LEDGER A01a-11). E reads *vltimo* (24).
+[^33]: **S/T.** *Capitulo finali*: the last chapter of the same title, X 5.9.6, Honorius III, *Consultationi tuae*, which Wyclif follows closely (LEDGER A01a-11, verified). E reads *vltimo* (24).
 
 [^34]: **C/T.** *Prima consequencia*: the first inference of the argument, that if the habit were accidental a man could change it without a superior's authority. *Quamdiu voluerit*: we take the prior as the subject ("as long as he wills"). It may be the religious ("for as long as he wishes to lay it aside"). E reads *hoc statu pro quo stant* for *quo stant* (31).
 
-[^35]: **S.** The case of an impossible command laid on a monk recalls the Rule of Benedict, c. 68 (*Si fratri impossibilia iniungantur*) (our identification; LEDGER A01a-12).
+[^35]: **S.** The case of an impossible command laid on a monk recalls the Rule of Benedict, c. 68 (*Si fratri impossibilia iniungantur*) (PL 66, 918; our identification, a parallel rather than a cited source; LEDGER A01a-12, verified).
 
 [^36]: **G/T.** *Habitus mentis / habitus corporalis*: the argument plays on the one word, the habit of mind (a moral *habitus*) against the habit worn. "Habit" keeps the play. F reads *anima* for *animo* (38).
 
 [^37]: **T/G.** *Moveretur*: struck out in A; B reads *servaretur*, D *moneretur* (5.5). The print keeps *moveretur*, and the argument needs it: a religion kept in clothes moves where the clothes go. *Ut sic*: "as such", by the mere wearing.
 
-[^38]: **G/T.** *Susciperet magis et minus*: "would admit of more and less", Aristotle's mark of what is not a substance (*Categories* 5, 3b33) (LEDGER A01a-14). An order whose essence was the habit would wax and wane by degrees, as the dressing does. C omits *essencialem … habitum* (9–10); ACD read *induccio* for *induicio* (12).
+[^38]: **G/T.** *Susciperet magis et minus*: "would admit of more and less", Aristotle's mark of what is not a substance (*Categories* 5, 3b33) (LEDGER A01a-14, verified). An order whose essence was the habit would wax and wane by degrees, as the dressing does. C omits *essencialem … habitum* (9–10); ACD read *induccio* for *induicio* (12).
 
 [^39]: **C/T.** *Sentencia* (CONTEXTUAL): the teaching under attack, that the habit is essential to the order; not a sentence. *Dispensare cum ordine*: to grant an order a dispensation. E reads *alios ritus* (16) and *Conclusio* (17).
 
 [^40]: **G/T.** *Passio*: an attribute in the *Posterior Analytics* sense, a proper property of its subject, not "passion". *Vel per deum*: "even by God". *Posset in contradictoria*: the pope would have power to make contradictories true together, which is beyond God. E omits *essencialis* (18).
 
-[^41]: **S/T.** X 3.35.6, *Cum ad monasterium* (Innocent III; the editor's reference), and the ordinary gloss of Bernard of Parma on it (LEDGER A01a-15). *Glozator cum textu*: the glossator, in agreement with the decretal's text. *Proprietarius*: as a noun, "proprietor", one who owns. E omits *capitulo … monasterium* and reads *ad modum* (23).
+[^41]: **S/T.** X 3.35.6, *Cum ad monasterium* (Innocent III; the editor's reference), whose last words are that the renunciation of property is so bound to the monastic rule *ut contra eam nec summus Pontifex possit licentiam indulgere*; and the ordinary gloss of Bernard of Parma on it, at *Abdicatio proprietatis*: the pope cannot let a monk hold property *existendo monachus*, *sed de monacho potest facere non monachum* (LEDGER A01a-15, verified). *Glozator cum textu*: the glossator, in agreement with the decretal's text. *Proprietarius*: as a noun, "proprietor", one who owns. E omits *capitulo … monasterium* and reads *ad modum* (23).
 
 [^42]: **C.** The renunciation of property is a rite essential to the monk, so the pope cannot dispense from it while the order stands. The habit can be varied, as the examples that follow show.
 
-[^43]: **T/S.** The black canons are the Augustinian canons; the white monks are the Cistercians, against the black Benedictines. For *albi*, ABD read *alibi*, "elsewhere" (29); the print follows C. AD omit *sic eciam mutatus … eodem ordine* (30–31); the print takes the clause from B and C. The change in the Carmelite habit (LEDGER A01a-16).
+[^43]: **T/S.** The black canons are the Augustinian canons; the white monks are the Cistercians, against the black Benedictines. For *albi*, ABD read *alibi*, "elsewhere" (29); the print follows C. AD omit *sic eciam mutatus … eodem ordine* (30–31); the print takes the clause from B and C. The change in the Carmelite habit: the general chapter of Montpellier (1287) replaced the striped mantle with a white one, and the Barnwell *Liber memorandorum* records the English friars changing their habit about 1290 (LEDGER A01a-16, verified).
 
 ## Transcription notes
 

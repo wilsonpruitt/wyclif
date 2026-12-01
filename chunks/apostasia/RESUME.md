@@ -72,3 +72,17 @@
 - LEDGER prefix for this volume: **A** (`A01a-1`).
 - ▶ Stage 6 first chunk: 01-a translating (Opus, brief `_briefs/apostasia-01-a-01-a.md`); then review in session,
   card fixes, then stage 7 waves (3–5 chunks per brief, one brief at a time).
+
+## Stage 7 in progress (Opus translators, Sonnet connectives, Opus ledger; plan `WAVES.md`, 19 waves W2–W20)
+- ⚠ **bplus.py fix (2026-12-01):** a decision reading that spans a heading and the first body words gave every word
+  the first token's properties (heading, ¶, line): chapters I, VI, XII, XV lost *Restat* / *Sed obicitur* / *Restat* /
+  *Inter 4ᵒʳ* into the heading. Now a reading of the run's own length keeps each token's own. Scaffolds rebuilt
+  (`chapters.py --force`; 01-a re-spliced by hand, headings unchanged).
+  ⚠ **Earlier volumes, same bug (NOT applied — they are live):** a re-run shows lost ¶ breaks inside multi-word
+  readings in *De euch.* (pp. 173, 192, 283) and *Civ. dom.* I (pp. 400, 404–406), and *De incarn.* p. 13 *Ex istis …*
+  joined to the argument line (the word is present in the live chunk). Cosmetic; a close-out item for those volumes
+  (re-run bplus, then `relatin.py --also` and re-key the ¶ headings by hand).
+- 01-a reviewed in session (W1): supply fix (*de multis* = later popes), *redditus elemosinarii* = revenues of alms,
+  card rule "variants: list, don't note" (01-a ran 1 note / 31 words). Glossary rows: apostasia, blasphemia, religio
+  (Christ's), habitus corporalis, redditus elemosinarii. Ledger A01a-1…18 in LEDGER.md.
+- Tooling ported from *Off. reg.*: `wave.py`, `coord.py` (prefix A), `_connectives/`, `_verify/apply.py`, `WAVE-PROMPTS.md`.
