@@ -57,7 +57,7 @@ The sixth and seventh are included in these words: "With a wicked heart he devis
 
 [^1]: **S/C.** *Loquitur super digito suo*: the friar of the verse (Prov. 6:13) speaks upon his own power, not God's (Exod. 8:19, at 35.12). Letters of fraternity: letters admitting lay people to a share in an order's suffrages. The editor takes them as letters of admission to a Third Order, and cites Silvera (*opusc.* 38) for 1221 as the date of the first Third Order, founded by Francis (foot 36.13; LEDGER A02e-1, editor).
 
-[^2]: **S/G.** Matt. 23:5, "they make their phylacteries broad and enlarge their fringes". Wyclif's *magnificant* is kept as "magnify" through the passage, for it ties the fringes to the finger the friars "magnify" (35.21). The phylacteries as strips bearing the precepts of the law: so Jerome on the verse (*In Matthaeum* IV; our identification; LEDGER A02e-2, to be checked). *Colligatum*: one bound to the order without being a friar.
+[^2]: **S/G.** Matt. 23:5, "they make their phylacteries broad and enlarge their fringes". Wyclif's *magnificant* is kept as "magnify" through the passage, for it ties the fringes to the finger the friars "magnify" (35.21). The phylacteries as strips bearing the precepts of the law: so Jerome on the verse (*In Matthaeum* IV, PL 26, 168: *scribebant in membranulis Decalogum Moysi, id est decem verba Legis*; our identification; LEDGER A02e-2, verified). *Colligatum*: one bound to the order without being a friar.
 
 [^3]: **G.** *Fratrifacto*: the man made a friar (*fratrifactor*, the friar-maker of 29.20). *Signa*: the habit and the outward marks of the order (cf. 30.29–30).
 

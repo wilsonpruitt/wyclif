@@ -63,13 +63,13 @@ But it is objected that the said teaching about the sevenfold apostasy is not a 
 
 [^1]: **C/T.** *Frater* here is Christ's brethren, the apostles, not friars. *Defectus talis similitudinis*: the likeness fails, for Christ chose his company, formed it, and gave it no property, and the monks' convents have none of the three. *Spersim*: so the print, for *sparsim*; CD read *maturatim spassim*, B *sparsim* (40.35).
 
-[^2]: **S.** The third sign: Exod. 8:18–19, the sciniphs, which the magicians "could not" bring forth. The raven: Gen. 8:7, "which went forth and did not return"; that it stayed out because it found carrion is an old reading of the verse (LEDGER A02f-1, to be checked).
+[^2]: **S.** The third sign: Exod. 8:18–19, the sciniphs, which the magicians "could not" bring forth. The raven: Gen. 8:7, "which went forth and did not return"; that it stayed out because it found carrion is an old reading of the verse: Augustine, *Contra Faustum* XII.20 (PL 42, 264), the raven *aliquo supernatante cadavere illectus* (LEDGER A02f-1, verified).
 
-[^3]: **S/C.** *Blasfemia confessionis*: the friars as confessors to the great (cf. 43.18–19). The editor takes *sciencia experimentalis* as an allusion to the charge of sorcery made elsewhere against the friars, whose zeal for experimental science laid them open to it, citing Buddensieg, *Polemical Works*, p. 700, and Brewer's preface to *Monumenta Franciscana*, pp. xliv–xlv (foot 41.30; LEDGER A02f-2, editor).
+[^3]: **S/C.** *Blasfemia confessionis*: the friars as confessors to the great (cf. 43.18–19). The editor takes *sciencia experimentalis* as an allusion to the charge of sorcery made elsewhere against the friars, whose zeal for experimental science laid them open to it, citing Buddensieg, *Polemical Works*, p. 700 (Wyclif, *De contrarietate duorum dominorum*, c. 2, where necromancy is said to have been brought in by the friars), and Brewer's preface to *Monumenta Franciscana*, pp. xliv–xlv (foot 41.30; LEDGER A02f-2, verified).
 
 [^4]: **C.** *Noticie in experte*: the print's spacing; we read *inexperte*, "knowledge without experience": it would take one who had lived among them to number their machinations. *Carceri mancipantur*: consigned to prison, the punishment of the runaway religious.
 
-[^5]: **S/G/T.** *Quidam*: not identified (LEDGER A02f-3, to be checked); all the manuscripts read *comparant*, "some compare" (42.8); the print's singular agrees with *inquit*. 2 Tim. 3:6, Douay "creep into houses": "penetrate" keeps the word that ties the verse to the geese that "pierce" (*penetrant*) the air. *Domesticorum fidei*: Gal. 6:10, "the household of the faith", against which the "household" geese are set. Matt. 24:12, "the charity of many shall grow cold". The proverb rhymes: *Dum peccatum regnat in secretis cameris bursa fratrum pregnat*.
+[^5]: **S/G/T.** *Quidam*: not identified, nor the proverb, in Wyclif's other Latin works, Arnold's *Select English Works*, or FitzRalph's *Defensio curatorum* (LEDGER A02f-3, untraced); all the manuscripts read *comparant*, "some compare" (42.8); the print's singular agrees with *inquit*. 2 Tim. 3:6, Douay "creep into houses": "penetrate" keeps the word that ties the verse to the geese that "pierce" (*penetrant*) the air. *Domesticorum fidei*: Gal. 6:10, "the household of the faith", against which the "household" geese are set. Matt. 24:12, "the charity of many shall grow cold". The proverb rhymes: *Dum peccatum regnat in secretis cameris bursa fratrum pregnat*.
 
 [^6]: **S.** Ps. 11:9, "The wicked walk round about" (*in circuitu impii ambulant*): *circulari numero* takes up the wheeling flight of the geese.
 
@@ -79,9 +79,9 @@ But it is objected that the said teaching about the sevenfold apostasy is not a 
 
 [^9]: **C.** The period does not run straight: *et cum domini …* has no main verb, and *iustificaciones fratrum qui … satis indicant* passes from the justifications to the friars. We give the sense: the friars, as the lords' confessors, at most dress up the lords' wars in their sermons, and that is enough to show their consent. *Iustificant*: "justify" (the wars), not "bring to justice".
 
-[^10]: **S/T.** *Cestrensem*: Ranulf Higden, monk of Chester, in the *Polychronicon*; the editor gives book VII, c. 33 for Wyclif's c. 24 (foot 43.35; LEDGER A02f-4, editor). ACD read *Sestrensem* (43.35). *Que pacis sunt*: after Ps. 121:6, "Pray ye for the things that are for the peace of Jerusalem".
+[^10]: **S/T.** *Cestrensem*: Ranulf Higden, monk of Chester, in the *Polychronicon*; the editor gives book VII, c. 33 for Wyclif's c. 24 (foot 43.35), rightly: *Hoc anno, qui fuit sextus Innocentii tertii, ordo fratrum Praedicatorum incepit in Tholosanis partibus sub duce Dominico* (Rolls Series, VIII, 184; LEDGER A02f-4, verified). ACD read *Sestrensem* (43.35). *Que pacis sunt*: after Ps. 121:6, "Pray ye for the things that are for the peace of Jerusalem".
 
-[^11]: **S.** Sergius: the monk of the legend who helped Muhammad to frame his law (our identification; LEDGER A02f-5, to be checked); Julian: the emperor Julian the Apostate. Wyclif carries the church's troubles back before the friars.
+[^11]: **S.** Sergius: the monk of the legend who helped Muhammad to frame his law (Higden, *Polychronicon* V, c. 14, Rolls Series, VI, 20: *Monachus quidam Sergius … in Arabiam venit, Machometoque adhaesit, quem et instruxit*; our identification; LEDGER A02f-5, verified); Julian: the emperor Julian the Apostate. Wyclif carries the church's troubles back before the friars.
 
 [^12]: **T.** *Immiscent*: so the print, after B; ACDF read *immiscet*, "why he [the devil] so sophistically mixes good things in with evil" (44.13). ABCD omit *quin* (44.4), which the print takes from F.
 
