@@ -1546,6 +1546,19 @@ otherwise.
 | evidencie arundinee | reed-like evidences | the devil's three frail proofs. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 10, proposed by the translator). |
 | rima (rime doctorum) | chinks | the doctors' weak places, palliantur; rhymes possible (C note). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 10, proposed by the translator). |
 | nimis (nimis heretica) | exceedingly | medieval intensive, not too. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 10, proposed by the translator). |
+| panitas / vinitas | breadness / wineness | Innocent III's substantial forms of bread and wine; formed like igneitas (fireness, its row). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 11, proposed by the translator). |
+| inherere / inherencia | inhere / inherence | the essential difference of accident; recurs through ch. 11. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 11, proposed by the translator). |
+| superfluere / superflue | be superfluous / superfluously | the economy argument (deus nichil agit superflue). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 11, proposed by the translator). |
+| compendiose | economically | nature acting by the shortest way; dispendiose wastefully its pair. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 11, proposed by the translator). |
+| quantificacio / qualificacio | quantification / qualification | the informing as act; quantum / quale rendered quantified / qualified. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 11, proposed by the translator). |
+| vacuum | void | the physics term; plenum kept for plenum. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 11, proposed by the translator). |
+| deteccio (predicacionis formalis) | stripping bare | sense uncertain; the editor's margin reads an abstract predication of the form. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 11, proposed by the translator). |
+| appetitus (proprius) | appetite | the natural appetite of a separable form for its own being. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 11, proposed by the translator). |
+| separabilitas | separability | of an accident from its subject. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 11, proposed by the translator). |
+| per se notum | known of itself | under the per-se row; the self-evident principle. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 11, proposed by the translator). |
+| trimembre genus | threefold kind | the three opinions on the sacrament (quantity, quality, aggregate). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 11, proposed by the translator). |
+| meditullium (temporis) | middle span | the time after Christ's millennium. Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 11, proposed by the translator). |
+| accomodacio (earum) | lending | beside acomodare (loan, lend for use). Ruled 2026-12-01 (coordinator, delegated; *Apost.* wave 11, proposed by the translator). |
 | emuli (Scripture's) | opponents | The opponents of Scripture (44-h). Ruled 2026-11-24 (coordinator, stage 9). |
 | perplexus | perplexed | The moral-theology sense: bound to sin whichever way one turns. Ruled 2026-09-28. |
 | cataracta | trapdoor | "Floodgate" in a C note where the Genesis image is live. Ruled 2026-09-28. |
