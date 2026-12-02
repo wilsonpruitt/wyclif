@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+10	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc		3	plate
+84	R5	latinworks06wycl=tinenciam | bwb_S0-DFL-028=tinenciam | iohanniswyclifd00mattgoog=tinenciam		3	plate
+88	R5	latinworks06wycl=uariciam | bwb_S0-DFL-028=uariciam | iohanniswyclifd00mattgoog=uariciam		3	plate
+116	R5	latinworks06wycl=conuentuali | bwb_S0-DFL-028=conuentuali | iohanniswyclifd00mattgoog=conuentuaii		3	plate
+121	R4a	latinworks06wycl=distmguuntur | bwb_S0-DFL-028=distinguuntur | iohanniswyclifd00mattgoog=distmguuntur		3	accept
+124	R5	latinworks06wycl=anacoretis | bwb_S0-DFL-028=anacoretis | iohanniswyclifd00mattgoog=anacoretis		3	plate
+130	R5	latinworks06wycl=conuentualibus | bwb_S0-DFL-028=conuentualibus | iohanniswyclifd00mattgoog=conuentualibus		3	plate
+192	R5	latinworks06wycl=conuentuali | bwb_S0-DFL-028=conuentuali | iohanniswyclifd00mattgoog=conuentuaii		3	plate
+250	THIN	latinworks06wycl=i | iohanniswyclifd00mattgoog=l		2	plate
+251	THIN	latinworks06wycl=cor | iohanniswyclifd00mattgoog=cor		2	plate
+252	THIN	latinworks06wycl=iu | iohanniswyclifd00mattgoog=iu		2	plate
+253	THIN	latinworks06wycl=irt | iohanniswyclifd00mattgoog=et		2	plate
+254	THIN	latinworks06wycl=ninc | iohanniswyclifd00mattgoog=hinc		2	plate
+296	EDGE	latinworks06wycl=illis | bwb_S0-DFL-028=illis		2	accept
+297	EDGE	latinworks06wycl=supponitur | bwb_S0-DFL-028=supponitur		2	accept
+298	EDGE	latinworks06wycl=27		1	accept
+299	EDGE	latinworks06wycl=cod		1	accept
+300	EDGE	latinworks06wycl=suo		1	accept
+301	EDGE	latinworks06wycl=periodo		1	accept

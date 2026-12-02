@@ -77,6 +77,13 @@ META = {  # per volume: what the scaffold cannot derive
                       # the margin is a running English abstract (10,137 OCR lines): NOT reproduced (as De incarn.,
                       # De civ. dom., De off. reg.; default taken 2026-12-01, reversible)
                       sidenotes=False),
+    'civ-dom-3a': dict(work_la='Tractatus de civili dominio, liber tercius', work_en='On Civil Lordship, Book III',
+                       short='De civ. dom. III', editor='Johann Loserth', year=1903, label='De civili dominio III',
+                       pilot='pilots/wyc-ecclesia-01a.md',
+                       # tome 1 of Book III (Wyclif Society 1903); scope so far: chapter I (pp. 1-13.13), for the
+                       # definition of religio that De apostasia c. 1 cites (A01a-5). Short English side-notes in the
+                       # right margin: dropped here as on every B+ volume so far (reversible)
+                       sidenotes=False),
 }
 TO_SUP = str.maketrans('0123456789', '⁰¹²³⁴⁵⁶⁷⁸⁹')
 MS_MARK = re.compile(r'^[A-D][¹1l]?\s*\.?\s*\d{1,3}\s*[a-d]\s*\.?$|^\d{2,3}\s*[a-d]?\s*\.$')

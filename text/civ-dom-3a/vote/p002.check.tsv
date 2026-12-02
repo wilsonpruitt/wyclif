@@ -1,0 +1,13 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=uestrum | bwb_S0-DFL-028=uestrum		2	accept
+1	EDGE	latinworks06wycl=sum | bwb_S0-DFL-028=sum		2	accept
+9	R5	latinworks06wycl=rom | bwb_S0-DFL-028=rom | iohanniswyclifd00mattgoog=rom		3	plate
+14	R5	latinworks06wycl=iesum | bwb_S0-DFL-028=iesum | iohanniswyclifd00mattgoog=iesum		3	plate
+16	R2	latinworks06wycl=ministrinn | bwb_S0-DFL-028=ministrum | iohanniswyclifd00mattgoog=ministrum		3	accept
+40	DEL	latinworks06wycl=the | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+49	R2	latinworks06wycl=secundum | bwb_S0-DFL-028=secundum | iohanniswyclifd00mattgoog=∅		3	accept
+55	DEL	latinworks06wycl=an | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+105	R5	latinworks06wycl=aput | bwb_S0-DFL-028=aput | iohanniswyclifd00mattgoog=aput		3	plate
+147	R5	latinworks06wycl=gen | bwb_S0-DFL-028=gen | iohanniswyclifd00mattgoog=gen		3	plate
+176	R4	latinworks06wycl=iii | bwb_S0-DFL-028=ii | iohanniswyclifd00mattgoog=iii		3	plate
+201	R5	latinworks06wycl=circumcisionali | bwb_S0-DFL-028=circumcisionali | iohanniswyclifd00mattgoog=circumcisionali		3	plate

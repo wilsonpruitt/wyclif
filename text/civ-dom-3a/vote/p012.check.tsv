@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+11	R2	latinworks06wycl=sed | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=sed		3	accept
+24	R3	latinworks06wycl=1 | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=i		3	plate
+59	R3	latinworks06wycl=plus | bwb_S0-DFL-028=plus | iohanniswyclifd00mattgoog=pius		3	plate
+69	R5	latinworks06wycl=lazarus | bwb_S0-DFL-028=lazarus | iohanniswyclifd00mattgoog=lazarus		3	plate
+80	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc		3	plate
+84	R3	latinworks06wycl=plus | bwb_S0-DFL-028=plus | iohanniswyclifd00mattgoog=pius		3	plate
+93	R5	latinworks06wycl=habundancie | bwb_S0-DFL-028=habundancie | iohanniswyclifd00mattgoog=habundancie		3	plate
+120	R2	latinworks06wycl=csse | bwb_S0-DFL-028=esse | iohanniswyclifd00mattgoog=euangeiicos		3	accept
+121	R2	latinworks06wycl=euangelicos | bwb_S0-DFL-028=euangelicos | iohanniswyclifd00mattgoog=∅		3	accept
+123	R3	latinworks06wycl=illa | bwb_S0-DFL-028=illa | iohanniswyclifd00mattgoog=ilia		3	plate
+154	R5	latinworks06wycl=franciscum | bwb_S0-DFL-028=franciscum | iohanniswyclifd00mattgoog=franciscum		3	plate
+205	R2	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=i		3	accept
+207	R5	latinworks06wycl=subsanemus | bwb_S0-DFL-028=subsanemus | iohanniswyclifd00mattgoog=subsancmus		3	plate
+234	DEL	latinworks06wycl=mau | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+241	R5	latinworks06wycl=discolariter | bwb_S0-DFL-028=discolariter | iohanniswyclifd00mattgoog=discoiariter		3	plate
+250	R3	latinworks06wycl=male | bwb_S0-DFL-028=male | iohanniswyclifd00mattgoog=maie		3	plate
+269	R5	latinworks06wycl=deonustacionem | bwb_S0-DFL-028=deonustacionem | iohanniswyclifd00mattgoog=deonustacionem		3	plate
+295	THIN	latinworks06wycl=quandocunquc		1	plate

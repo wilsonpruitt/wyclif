@@ -1,0 +1,29 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=mendicauit		1	accept
+1	THIN	latinworks06wycl=ncc		1	plate
+2	THIN	latinworks06wycl=moucat		1	plate
+3	THIN	latinworks06wycl=qaod		1	plate
+4	EDGE	latinworks06wycl=uocat		1	accept
+5	THIN	latinworks06wycl=collcctam		1	plate
+6	EDGE	latinworks06wycl=ministerium		1	accept
+7	THIN	latinworks06wycl=ct		1	plate
+18	R3	latinworks06wycl=ghristi | bwb_S0-DFL-028=christi | iohanniswyclifd00mattgoog=christi		3	plate
+41	R5	latinworks06wycl=zacheo | bwb_S0-DFL-028=zacheo | iohanniswyclifd00mattgoog=zacheo		3	plate
+45	R2	latinworks06wycl=tua | bwb_S0-DFL-028=tua | iohanniswyclifd00mattgoog=ttta		3	accept
+58	DEL	latinworks06wycl=law | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+63	DEL	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+66	R4a	latinworks06wycl=cst | bwb_S0-DFL-028=est | iohanniswyclifd00mattgoog=cst		3	accept
+75	R2	latinworks06wycl=tn | bwb_S0-DFL-028=in | iohanniswyclifd00mattgoog=in		3	accept
+79	R3	latinworks06wycl=ghristus | bwb_S0-DFL-028=christus | iohanniswyclifd00mattgoog=christus		3	plate
+91	R4a	latinworks06wycl=soluerc | bwb_S0-DFL-028=soluere | iohanniswyclifd00mattgoog=soluerc		3	accept
+92	R4a	latinworks06wycl=ct | bwb_S0-DFL-028=et | iohanniswyclifd00mattgoog=ct		3	accept
+120	R4a	latinworks06wycl=obcst | bwb_S0-DFL-028=obest | iohanniswyclifd00mattgoog=obcst		3	accept
+129	R3	latinworks06wycl=ghristi | bwb_S0-DFL-028=christi | iohanniswyclifd00mattgoog=christi		3	plate
+152	R4a	latinworks06wycl=indigentcs | bwb_S0-DFL-028=indigentes | iohanniswyclifd00mattgoog=indigentcs		3	accept
+156	R2	latinworks06wycl=proporcionalem | bwb_S0-DFL-028=pro2 | iohanniswyclifd00mattgoog=proporcionalem		3	accept
+171	R4a	latinworks06wycl=diuitcs | bwb_S0-DFL-028=diuites | iohanniswyclifd00mattgoog=diuitcs		3	accept
+176	R4a	latinworks06wycl=testamcnti | bwb_S0-DFL-028=testamenti | iohanniswyclifd00mattgoog=testamcnti		3	accept
+248	R4a	latinworks06wycl=cciam | bwb_S0-DFL-028=eciam | iohanniswyclifd00mattgoog=cciam		3	accept
+256	R4a	latinworks06wycl=mcndicus | bwb_S0-DFL-028=mendicus | iohanniswyclifd00mattgoog=mcndicus		3	accept
+283	DEL	latinworks06wycl=thc | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+293	R3	latinworks06wycl=esi | bwb_S0-DFL-028=legi | iohanniswyclifd00mattgoog=legi		3	plate

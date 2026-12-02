@@ -139,7 +139,7 @@ From which it is clear that some rite other than the bodily habit is essential t
 
 [^10]: **T.** BE read *Tripliciter*, "in three ways" (2.4), but only two ways follow. BEF read *vere observancia*, "the true observance" (2.5). The print follows A in both.
 
-[^11]: **S/T.** *Ut alias diffuse exposui*: Wyclif does not say where he expounded Jas. 1:27 at length; the place is very likely *De civili dominio* III, c. 1 (Society ed., pp. 2–3), where he gives the verse as the act of religion and expounds it; cf. *Sermones* III, Sermo 30, p. 243 (our identification; LEDGER A01a-5, verified). E reads *et illam describitur*, B *illam describit* (5).
+[^11]: **S/T.** *Ut alias diffuse exposui*: Wyclif does not say where he expounded Jas. 1:27 at length; the place is *De civili dominio* III, c. 1 (Society ed., pp. 2–4; [translated on this site](/civ-dom-3a/cap/1/a/)), where he defines religion as "the form according to which a person of an order is called religious", gives the verse as its act, and expounds it clause by clause; cf. *Sermones* III, Sermo 30, p. 243 (our identification; LEDGER A01a-5, verified). E reads *et illam describitur*, B *illam describit* (5).
 
 [^12]: **S/G.** Cornelius: Acts 10:2, "a religious man, and fearing God". The eunuch: Acts 8:27. Wyclif calls both of them *milites*, "soldiers". Cornelius was a centurion; the eunuch was a court official of Candace (Douay "of great authority"), and Wyclif's *duobus … militibus* covers him too. A reads *candatis regimine* (9); F omits *dei* (10); for *religiositatem illam*, BE read *religionem* and CD *religionem / religioni illum* (11), and E reads *auctorisata* (11).
 

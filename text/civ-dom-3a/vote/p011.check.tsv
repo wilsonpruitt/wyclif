@@ -1,0 +1,13 @@
+pos	rule	forms	support	voters	resolution
+8	R3	latinworks06wycl=illa | bwb_S0-DFL-028=illa | iohanniswyclifd00mattgoog=ilia		3	plate
+13	R3	latinworks06wycl=cis | bwb_S0-DFL-028=eis | iohanniswyclifd00mattgoog=eis		3	plate
+19	R5	latinworks06wycl=promptitudincm | bwb_S0-DFL-028=promptitudinem | iohanniswyclifd00mattgoog=promptitudinem		3	plate
+42	R3	latinworks06wycl=nunc | bwb_S0-DFL-028=nune | iohanniswyclifd00mattgoog=nunc		3	plate
+49	R2	latinworks06wycl=cum | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=cum		3	accept
+89	R3	latinworks06wycl=i | bwb_S0-DFL-028=est | iohanniswyclifd00mattgoog=est		3	plate
+90	DEL	latinworks06wycl=cst | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+97	R2	latinworks06wycl=rtngcntes | bwb_S0-DFL-028=fingentes | iohanniswyclifd00mattgoog=fingentes		3	accept
+110	R5	latinworks06wycl=prodigalis | bwb_S0-DFL-028=prodigalis | iohanniswyclifd00mattgoog=prodigalis		3	plate
+141	R5	latinworks06wycl=sophisticantes | bwb_S0-DFL-028=sophisticantes | iohanniswyclifd00mattgoog=sophisticantes		3	plate
+209	R5	latinworks06wycl=quitquid | bwb_S0-DFL-028=quitquid | iohanniswyclifd00mattgoog=quitquid		3	plate
+242	TAIL	4. Cod.: caritatem. 8. Cod.: percuciuntur. 17. et cod.: oportet.	2	3	plate

@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+5	R3	latinworks06wycl=iacio | bwb_S0-DFL-028=facio | iohanniswyclifd00mattgoog=facio		3	plate
+6	R4a	latinworks06wycl=ditferenciam | bwb_S0-DFL-028=differenciam | iohanniswyclifd00mattgoog=ditferenciam		3	accept
+19	R5	latinworks06wycl=iii | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=iii		3	plate
+27	R5	latinworks06wycl=aput | bwb_S0-DFL-028=aput | iohanniswyclifd00mattgoog=aput		3	plate
+28	R2	latinworks06wycl=deum | bwb_S0-DFL-028=deum | iohanniswyclifd00mattgoog=detim		3	accept
+37	R5	latinworks06wycl=subpriorum | bwb_S0-DFL-028=subpriorum | iohanniswyclifd00mattgoog=subpriorum		3	plate
+40	R2	latinworks06wycl=c | bwb_S0-DFL-028=ex | iohanniswyclifd00mattgoog=ex		3	accept
+65	R4	latinworks06wycl=differorenciam | bwb_S0-DFL-028=diffe | iohanniswyclifd00mattgoog=difte		3	plate
+66	INS	renciam	2	3	accept
+175	DEL	latinworks06wycl=f | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+225	R3	latinworks06wycl=domini | bwb_S0-DFL-028=domini | iohanniswyclifd00mattgoog=dominiy		3	plate
+244	R5	latinworks06wycl=firmariis | bwb_S0-DFL-028=firmariis | iohanniswyclifd00mattgoog=firmariis		3	plate
+245	R5	latinworks06wycl=accomodatariis | bwb_S0-DFL-028=accomodatariis | iohanniswyclifd00mattgoog=accomodatariis		3	plate
+260	R5	latinworks06wycl=innuitiua | bwb_S0-DFL-028=innuitiua | iohanniswyclifd00mattgoog=innuitiua		3	plate
+262	R5	latinworks06wycl=insinuatiua | bwb_S0-DFL-028=insinuatiua | iohanniswyclifd00mattgoog=insinuatiua		3	plate
+264	R5	latinworks06wycl=declamatiua | bwb_S0-DFL-028=declamatiua | iohanniswyclifd00mattgoog=declamatiua		3	plate
+265	R5	latinworks06wycl=innuitiua | bwb_S0-DFL-028=innuitiua | iohanniswyclifd00mattgoog=innuitiua		3	plate
+292	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate
+298	EDGE	latinworks06wycl=egenciam | bwb_S0-DFL-028=egenciam		2	accept

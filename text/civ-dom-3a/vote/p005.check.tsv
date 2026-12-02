@@ -1,0 +1,14 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=fidelibus		1	accept
+1	EDGE	latinworks06wycl=per		1	accept
+2	EDGE	latinworks06wycl=quadringentos | iohanniswyclifd00mattgoog=quadringentos		2	accept
+49	R5	latinworks06wycl=abrenuncciando | bwb_S0-DFL-028=abrenuncciando | iohanniswyclifd00mattgoog=abrenuncciando		3	plate
+61	DEL	latinworks06wycl=6 | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+70	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+71	R3	latinworks06wycl=xii | bwb_S0-DFL-028=xi | iohanniswyclifd00mattgoog=xii		3	plate
+73	R3	latinworks06wycl=qiii | bwb_S0-DFL-028=qui | iohanniswyclifd00mattgoog=qui		3	plate
+97	R5	latinworks06wycl=abrenunciando | bwb_S0-DFL-028=abrenunciando | iohanniswyclifd00mattgoog=abrenunciando		3	plate
+114	R5	latinworks06wycl=iesu | bwb_S0-DFL-028=iesu | iohanniswyclifd00mattgoog=iesu		3	plate
+135	R5	latinworks06wycl=uenereos | bwb_S0-DFL-028=uenereos | iohanniswyclifd00mattgoog=uenereos		3	plate
+154	R5	latinworks06wycl=con | bwb_S0-DFL-028=con | iohanniswyclifd00mattgoog=con		3	plate
+180	R2	latinworks06wycl=quam | bwb_S0-DFL-028=quanr | iohanniswyclifd00mattgoog=quam		3	accept

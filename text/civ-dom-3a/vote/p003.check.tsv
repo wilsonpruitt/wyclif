@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=instanti | bwb_S0-DFL-028=instanti		2	accept
+1	EDGE	latinworks06wycl=deficeret | bwb_S0-DFL-028=deficeret		2	accept
+2	EDGE	latinworks06wycl=huius | bwb_S0-DFL-028=huius		2	accept
+3	EDGE	latinworks06wycl=uana | bwb_S0-DFL-028=uana		2	accept
+4	EDGE	latinworks06wycl=religio | bwb_S0-DFL-028=religio		2	accept
+9	R5	latinworks06wycl=inhonorificat | bwb_S0-DFL-028=inhonorificat | iohanniswyclifd00mattgoog=inhonorificat		3	plate
+103	DEL	latinworks06wycl=5 | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+206	R3	latinworks06wycl=1 | bwb_S0-DFL-028=i | iohanniswyclifd00mattgoog=f		3	plate
+216	R5	latinworks06wycl=x | bwb_S0-DFL-028=x | iohanniswyclifd00mattgoog=x		3	plate
+242	R3	latinworks06wycl=fit | bwb_S0-DFL-028=fit | iohanniswyclifd00mattgoog=iit		3	plate
+275	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc		3	plate

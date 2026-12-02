@@ -1,0 +1,127 @@
+page	pos	rule	forms	leaf	box
+1	138	R5	latinworks06wycl=coloss | bwb_S0-DFL-028=coloss | iohanniswyclifd00mattgoog=coloss	12	1581,2468,1805,2513
+1	140	R3	latinworks06wycl=18 | bwb_S0-DFL-028=18 | iohanniswyclifd00mattgoog=i	12	1877,2467,2019,2514
+1	155	R5	latinworks06wycl=rom | bwb_S0-DFL-028=rom | iohanniswyclifd00mattgoog=rom	12	1174,2616,1348,2662
+1	156	R5	latinworks06wycl=uiii | bwb_S0-DFL-028=uiii | iohanniswyclifd00mattgoog=uiii	12	1348,2616,1512,2674
+1	205	R5	latinworks06wycl=subprioris | bwb_S0-DFL-028=subprioris | iohanniswyclifd00mattgoog=subprioris	12	1116,2983,1411,3044
+1	233	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc	12	623,3278,778,3323
+2	9	R5	latinworks06wycl=rom | bwb_S0-DFL-028=rom | iohanniswyclifd00mattgoog=rom	13	894,545,1096,589
+2	14	R5	latinworks06wycl=iesum | bwb_S0-DFL-028=iesum | iohanniswyclifd00mattgoog=iesum	13	1735,543,1965,589
+2	105	R5	latinworks06wycl=aput | bwb_S0-DFL-028=aput | iohanniswyclifd00mattgoog=aput	13	1452,1499,1610,1561
+2	147	R5	latinworks06wycl=gen | bwb_S0-DFL-028=gen | iohanniswyclifd00mattgoog=gen	13	771,1866,923,1912
+2	176	R4	latinworks06wycl=iii | bwb_S0-DFL-028=ii | iohanniswyclifd00mattgoog=iii	13	1000,2088,1111,2131
+2	201	R5	latinworks06wycl=circumcisionali | bwb_S0-DFL-028=circumcisionali | iohanniswyclifd00mattgoog=circumcisionali	13	561,2306,1033,2353
+3	9	R5	latinworks06wycl=inhonorificat | bwb_S0-DFL-028=inhonorificat | iohanniswyclifd00mattgoog=inhonorificat	14	454,536,875,592
+3	206	R3	latinworks06wycl=1 | bwb_S0-DFL-028=i | iohanniswyclifd00mattgoog=f	14	846,2518,933,2564
+3	216	R5	latinworks06wycl=x | bwb_S0-DFL-028=x | iohanniswyclifd00mattgoog=x	14	838,2593,921,2637
+3	242	R3	latinworks06wycl=fit | bwb_S0-DFL-028=fit | iohanniswyclifd00mattgoog=iit	14	242,2811,368,2874
+3	275	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc	14	1795,3036,1916,3083
+4	3	R3	latinworks06wycl=maior | bwb_S0-DFL-028=maior | iohanniswyclifd00mattgoog=maiory	15	971,482,1188,526
+4	66	R3	latinworks06wycl=ghristi | bwb_S0-DFL-028=christi | iohanniswyclifd00mattgoog=christi	15	2020,1053,2207,1099
+4	78	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis	15	653,1199,805,1246
+4	80	R5	latinworks06wycl=baptisati | bwb_S0-DFL-028=baptisati | iohanniswyclifd00mattgoog=baptisati	15	948,1201,1244,1262
+4	119	R5	latinworks06wycl=conuentuali | bwb_S0-DFL-028=conuentuali | iohanniswyclifd00mattgoog=conuentuali	15	782,1641,1145,1688
+4	130	R5	latinworks06wycl=conuentuali | bwb_S0-DFL-028=conuentuali | iohanniswyclifd00mattgoog=conuentuali	15	1888,1714,2207,1761
+4	153	R5	latinworks06wycl=tollerant | bwb_S0-DFL-028=tollerant | iohanniswyclifd00mattgoog=touerant	15	549,2083,838,2129
+4	242	R5	latinworks06wycl=exod | bwb_S0-DFL-028=exod | iohanniswyclifd00mattgoog=exod	15	847,2967,1041,3015
+4	245	R5	latinworks06wycl=uiii | bwb_S0-DFL-028=uiii | iohanniswyclifd00mattgoog=uiii	15	1370,2967,1537,3030
+4	248	R5	latinworks06wycl=esdre | bwb_S0-DFL-028=esdre | iohanniswyclifd00mattgoog=esdre	15	1894,2964,2090,3010
+4	249	R5	latinworks06wycl=uiii | bwb_S0-DFL-028=uiii | iohanniswyclifd00mattgoog=uiii	15	2090,2965,2235,3016
+4	263	THIN	latinworks06wycl=ommbus	15	1481,3190,1787,3232
+4	264	THIN	latinworks06wycl=cetens	15	1787,3190,2024,3231
+4	265	THIN	latinworks06wycl=chnsti	15	2024,3190,2211,3229
+5	49	R5	latinworks06wycl=abrenuncciando | bwb_S0-DFL-028=abrenuncciando | iohanniswyclifd00mattgoog=abrenuncciando	16	353,979,845,1026
+5	70	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math	16	262,1201,446,1249
+5	71	R3	latinworks06wycl=xii | bwb_S0-DFL-028=xi | iohanniswyclifd00mattgoog=xii	16	446,1201,578,1258
+5	73	R3	latinworks06wycl=qiii | bwb_S0-DFL-028=qui | iohanniswyclifd00mattgoog=qui	16	709,1200,830,1255
+5	97	R5	latinworks06wycl=abrenunciando | bwb_S0-DFL-028=abrenunciando | iohanniswyclifd00mattgoog=abrenunciando	16	1057,1419,1521,1466
+5	114	R5	latinworks06wycl=iesu | bwb_S0-DFL-028=iesu | iohanniswyclifd00mattgoog=iesu	16	257,1640,413,1687
+5	135	R5	latinworks06wycl=uenereos | bwb_S0-DFL-028=uenereos | iohanniswyclifd00mattgoog=uenereos	16	1252,1872,1576,1918
+5	154	R5	latinworks06wycl=con | bwb_S0-DFL-028=con | iohanniswyclifd00mattgoog=con	16	255,2158,386,2200
+6	10	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc	17	1436,542,1576,586
+6	84	R5	latinworks06wycl=tinenciam | bwb_S0-DFL-028=tinenciam | iohanniswyclifd00mattgoog=tinenciam	17	1328,1200,1670,1257
+6	88	R5	latinworks06wycl=uariciam | bwb_S0-DFL-028=uariciam | iohanniswyclifd00mattgoog=uariciam	17	655,1272,897,1319
+6	116	R5	latinworks06wycl=conuentuali | bwb_S0-DFL-028=conuentuali | iohanniswyclifd00mattgoog=conuentuaii	17	1741,1567,2102,1613
+6	124	R5	latinworks06wycl=anacoretis | bwb_S0-DFL-028=anacoretis | iohanniswyclifd00mattgoog=anacoretis	17	902,1713,1246,1759
+6	130	R5	latinworks06wycl=conuentualibus | bwb_S0-DFL-028=conuentualibus | iohanniswyclifd00mattgoog=conuentualibus	17	554,1786,1015,1833
+6	192	R5	latinworks06wycl=conuentuali | bwb_S0-DFL-028=conuentuali | iohanniswyclifd00mattgoog=conuentuaii	17	549,2374,914,2421
+6	250	THIN	latinworks06wycl=i | iohanniswyclifd00mattgoog=l	17	878,2891,956,2935
+6	251	THIN	latinworks06wycl=cor | iohanniswyclifd00mattgoog=cor	17	956,2891,1114,2934
+6	252	THIN	latinworks06wycl=iu | iohanniswyclifd00mattgoog=iu	17	1114,2891,1218,2938
+6	253	THIN	latinworks06wycl=irt | iohanniswyclifd00mattgoog=et	17	621,2962,737,3007
+6	254	THIN	latinworks06wycl=ninc | iohanniswyclifd00mattgoog=hinc	17	737,2962,903,3008
+7	5	R3	latinworks06wycl=iacio | bwb_S0-DFL-028=facio | iohanniswyclifd00mattgoog=facio	18	1377,465,1541,513
+7	19	R5	latinworks06wycl=iii | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=iii	18	1196,614,1305,676
+7	27	R5	latinworks06wycl=aput | bwb_S0-DFL-028=aput | iohanniswyclifd00mattgoog=aput	18	675,687,815,748
+7	37	R5	latinworks06wycl=subpriorum | bwb_S0-DFL-028=subpriorum | iohanniswyclifd00mattgoog=subpriorum	18	1214,759,1572,819
+7	65	R4	latinworks06wycl=differorenciam | bwb_S0-DFL-028=diffe | iohanniswyclifd00mattgoog=difte	18	1768,1050,1905,1099
+7	225	R3	latinworks06wycl=domini | bwb_S0-DFL-028=domini | iohanniswyclifd00mattgoog=dominiy	18	1234,2669,1503,2730
+7	244	R5	latinworks06wycl=firmariis | bwb_S0-DFL-028=firmariis | iohanniswyclifd00mattgoog=firmariis	18	1649,2815,1903,2877
+7	245	R5	latinworks06wycl=accomodatariis | bwb_S0-DFL-028=accomodatariis | iohanniswyclifd00mattgoog=accomodatariis	18	240,2888,709,2936
+7	260	R5	latinworks06wycl=innuitiua | bwb_S0-DFL-028=innuitiua | iohanniswyclifd00mattgoog=innuitiua	18	613,3037,914,3084
+7	262	R5	latinworks06wycl=insinuatiua | bwb_S0-DFL-028=insinuatiua | iohanniswyclifd00mattgoog=insinuatiua	18	1047,3037,1404,3084
+7	264	R5	latinworks06wycl=declamatiua | bwb_S0-DFL-028=declamatiua | iohanniswyclifd00mattgoog=declamatiua	18	1540,3017,1982,3095
+7	265	R5	latinworks06wycl=innuitiua | bwb_S0-DFL-028=innuitiua | iohanniswyclifd00mattgoog=innuitiua	18	239,3109,543,3157
+7	292	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u	18	481,3333,596,3391
+8	17	R5	latinworks06wycl=ethimologia | bwb_S0-DFL-028=ethimologia | iohanniswyclifd00mattgoog=ethimologia	19	1145,618,1511,680
+8	35	R5	latinworks06wycl=mandicus | bwb_S0-DFL-028=mandicus | iohanniswyclifd00mattgoog=mandicus	19	1946,766,2240,826
+8	37	R5	latinworks06wycl=consonancius | bwb_S0-DFL-028=consonancius | iohanniswyclifd00mattgoog=consonancius	19	700,838,1139,885
+8	52	R3	latinworks06wycl=illo | bwb_S0-DFL-028=illo | iohanniswyclifd00mattgoog=ilio	19	646,985,772,1032
+8	57	R3	latinworks06wycl=ghristus | bwb_S0-DFL-028=christus | iohanniswyclifd00mattgoog=christus	19	1465,985,1736,1032
+8	77	R5	latinworks06wycl=uiii | bwb_S0-DFL-028=uiii | iohanniswyclifd00mattgoog=uiii	19	1071,1207,1250,1270
+8	162	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc	19	711,1942,863,1987
+8	167	R5	latinworks06wycl=iesus | bwb_S0-DFL-028=iesus | iohanniswyclifd00mattgoog=iesus	19	1492,1941,1660,1987
+8	169	R3	latinworks06wycl=duodecim | bwb_S0-DFL-028=duodecim | iohanniswyclifd00mattgoog=duodecimy	19	1944,1941,2214,1999
+8	206	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc	19	1581,2310,1741,2354
+8	209	R5	latinworks06wycl=zachee | bwb_S0-DFL-028=zachee | iohanniswyclifd00mattgoog=zachee	19	2029,2309,2217,2354
+8	243	R4	latinworks06wycl=bcg | bwb_S0-DFL-028=ad | iohanniswyclifd00mattgoog=∅	19	421,2654,660,2716
+8	252	R5	latinworks06wycl=quitquam | bwb_S0-DFL-028=quitquam | iohanniswyclifd00mattgoog=quitquam	19	928,2749,1239,2811
+9	30	R5	latinworks06wycl=habundantes | bwb_S0-DFL-028=habundantes | iohanniswyclifd00mattgoog=habundantes	20	254,762,677,814
+9	50	R3	latinworks06wycl=domini | bwb_S0-DFL-028=domini | iohanniswyclifd00mattgoog=dominiy	20	1692,903,1927,963
+9	60	R5	latinworks06wycl=caritatiuum | bwb_S0-DFL-028=caritatiuum | iohanniswyclifd00mattgoog=caritatiuum	20	1784,977,1911,1022
+9	65	R5	latinworks06wycl=iii | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=iii	20	1652,1050,1764,1097
+9	111	R5	latinworks06wycl=rom | bwb_S0-DFL-028=rom | iohanniswyclifd00mattgoog=rom	20	1206,1494,1392,1541
+9	118	R5	latinworks06wycl=uiii | bwb_S0-DFL-028=uiii | iohanniswyclifd00mattgoog=uiii	20	509,1568,673,1614
+9	172	R5	latinworks06wycl=peres | bwb_S0-DFL-028=peres | iohanniswyclifd00mattgoog=peres	20	1608,2080,1793,2142
+9	192	R5	latinworks06wycl=caritatiuum | bwb_S0-DFL-028=caritatiuum | iohanniswyclifd00mattgoog=caritatiuum	20	1031,2301,1393,2349
+9	213	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc	20	1454,2526,1616,2571
+9	218	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc	20	392,2598,541,2643
+9	219	R5	latinworks06wycl=uiii | bwb_S0-DFL-028=uiii | iohanniswyclifd00mattgoog=uiii	20	541,2598,707,2651
+9	285	R5	latinworks06wycl=sauli | bwb_S0-DFL-028=sauli | iohanniswyclifd00mattgoog=sauli	20	1150,3187,1347,3232
+10	1	THIN	latinworks06wycl=ncc	21	907,466,1039,510
+10	2	THIN	latinworks06wycl=moucat	21	1039,466,1266,510
+10	3	THIN	latinworks06wycl=qaod	21	1266,466,1421,524
+10	5	THIN	latinworks06wycl=collcctam	21	1596,467,1891,511
+10	7	THIN	latinworks06wycl=ct	21	557,547,644,583
+10	18	R3	latinworks06wycl=ghristi | bwb_S0-DFL-028=christi | iohanniswyclifd00mattgoog=christi	21	1664,612,1895,658
+10	41	R5	latinworks06wycl=zacheo | bwb_S0-DFL-028=zacheo | iohanniswyclifd00mattgoog=zacheo	21	1316,832,1603,878
+10	79	R3	latinworks06wycl=ghristus | bwb_S0-DFL-028=christus | iohanniswyclifd00mattgoog=christus	21	1165,1197,1421,1243
+10	129	R3	latinworks06wycl=ghristi | bwb_S0-DFL-028=christi | iohanniswyclifd00mattgoog=christi	21	1503,1638,1738,1684
+10	293	R3	latinworks06wycl=esi | bwb_S0-DFL-028=legi | iohanniswyclifd00mattgoog=legi	21	847,3255,1001,3315
+11	8	R3	latinworks06wycl=illa | bwb_S0-DFL-028=illa | iohanniswyclifd00mattgoog=ilia	22	254,537,390,585
+11	13	R3	latinworks06wycl=cis | bwb_S0-DFL-028=eis | iohanniswyclifd00mattgoog=eis	22	1177,534,1295,581
+11	19	R5	latinworks06wycl=promptitudincm | bwb_S0-DFL-028=promptitudinem | iohanniswyclifd00mattgoog=promptitudinem	22	913,607,1431,669
+11	42	R3	latinworks06wycl=nunc | bwb_S0-DFL-028=nune | iohanniswyclifd00mattgoog=nunc	22	576,906,763,948
+11	89	R3	latinworks06wycl=i | bwb_S0-DFL-028=est | iohanniswyclifd00mattgoog=est	22	1324,1338,1367,1408
+11	110	R5	latinworks06wycl=prodigalis | bwb_S0-DFL-028=prodigalis | iohanniswyclifd00mattgoog=prodigalis	22	632,1564,950,1625
+11	141	R5	latinworks06wycl=sophisticantes | bwb_S0-DFL-028=sophisticantes | iohanniswyclifd00mattgoog=sophisticantes	22	247,1930,677,1991
+11	209	R5	latinworks06wycl=quitquid | bwb_S0-DFL-028=quitquid | iohanniswyclifd00mattgoog=quitquid	22	486,2594,745,2656
+11	242	TAIL	4. Cod.: caritatem. 8. Cod.: percuciuntur. 17. et cod.: oportet.	22	0,2887,100000,3103
+12	24	R3	latinworks06wycl=1 | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=i	23	1673,690,1699,735
+12	59	R3	latinworks06wycl=plus | bwb_S0-DFL-028=plus | iohanniswyclifd00mattgoog=pius	23	1398,984,1551,1043
+12	69	R5	latinworks06wycl=lazarus | bwb_S0-DFL-028=lazarus | iohanniswyclifd00mattgoog=lazarus	23	1769,1058,2041,1103
+12	80	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc	23	734,1204,895,1249
+12	84	R3	latinworks06wycl=plus | bwb_S0-DFL-028=plus | iohanniswyclifd00mattgoog=pius	23	1348,1203,1500,1264
+12	93	R5	latinworks06wycl=habundancie | bwb_S0-DFL-028=habundancie | iohanniswyclifd00mattgoog=habundancie	23	1852,1278,2210,1324
+12	123	R3	latinworks06wycl=illa | bwb_S0-DFL-028=illa | iohanniswyclifd00mattgoog=ilia	23	1443,1570,1573,1616
+12	154	R5	latinworks06wycl=franciscum | bwb_S0-DFL-028=franciscum | iohanniswyclifd00mattgoog=franciscum	23	1468,1864,1861,1910
+12	207	R5	latinworks06wycl=subsanemus | bwb_S0-DFL-028=subsanemus | iohanniswyclifd00mattgoog=subsancmus	23	1639,2377,2037,2424
+12	241	R5	latinworks06wycl=discolariter | bwb_S0-DFL-028=discolariter | iohanniswyclifd00mattgoog=discoiariter	23	1897,2743,2213,2790
+12	250	R3	latinworks06wycl=male | bwb_S0-DFL-028=male | iohanniswyclifd00mattgoog=maie	23	553,2893,725,2939
+12	269	R5	latinworks06wycl=deonustacionem | bwb_S0-DFL-028=deonustacionem | iohanniswyclifd00mattgoog=deonustacionem	23	1031,3038,1542,3086
+12	295	THIN	latinworks06wycl=quandocunquc	23	1792,3260,2211,3318
+13	27	R5	latinworks06wycl=edificiis | bwb_S0-DFL-028=edificiis | iohanniswyclifd00mattgoog=edificiis	24	1822,684,1926,731
+13	58	R5	latinworks06wycl=ludicriosis | bwb_S0-DFL-028=ludicriosis | iohanniswyclifd00mattgoog=ludicriosis	24	265,1054,608,1109
+13	93	HEAD	CAPITULUM SECUNDUM.	24	650,1570,1132,1630
+13	154	R5	latinworks06wycl=indiuiduatam | bwb_S0-DFL-028=indiuiduatam | iohanniswyclifd00mattgoog=indiuiduatam	24	830,2305,1271,2364
+13	221	R5	latinworks06wycl=cuiusomnes | bwb_S0-DFL-028=cuiusomnes | iohanniswyclifd00mattgoog=cuiusomnes	24	771,2969,1137,3015

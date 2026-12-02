@@ -111,7 +111,7 @@ But the church of the faithful should attend how, before these men, the church p
   - 242: *dicta* (print = bt) [SUB]
   - 242: *tercio signo* (print = bt) [SUB]
   - 242: *defenderant asserendo* (asse/rendo at folio bar) [SUB]
-  - 242: *fundamento.* (print fun|da-/mento. (folio bar + line end); bt line fixed by coordinator) [SUB]
+  - 242: *fundamento.* (print fun|da-/mento. (folio bar + line end); transcription corrected) [SUB]
 - Read on the plates in this wave: the feet of pp. 238–242 (n0277–n0281). **The foot of p. 241 has entries the OCR apparatus lacks:** *21. devenerant A. 22. reparari debent C. 25. sic BCD; ib. adiret BC.*
 - No word split or lost in these pages.
 - **Margin matter not reproduced:** the editor's English abstract and his section letters; his scripture references (Matth. XII, 24 at 239.13; Gal. II, 11 at 240.24); the folio sigla (A 118ᶜ 238.24; B 123ᵈ 238.37; A 118ᵈ 239.10; B 124ᵃ 239.28; A 119ᵃ 239.34; B 124ᵇ 240.17; A 119ᵇ 240.19; A 119ᶜ 241.2; B 124ᶜ 241.4; A 119ᵈ 241.27; B 124ᵈ 241.33; A 120ᵃ 242.11; B 125ᵃ 242.23; A 120ᵇ 242.39).
