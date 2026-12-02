@@ -22,7 +22,10 @@
 ## Done 2026-12-01 (cont.)
 - Translated 01-a–01-c (one Opus agent ≈ 301K); ledger check (Opus ≈ 139K): 16 rows verified, 18 note fixes; connectives (Sonnet ≈ 85K): 3 changes. Stage 9 skipped (short chunks). Headnote verify marks cleared. Built: civ-dom-3a 3 chunks; leak scan clean (new generic bare-id scrub). *De apostasia* 01-a n. 11 now links `/civ-dom-3a/cap/1/a/`; A01a-5 updated. Three stale apostasia transcription notes (05-a, 06-a, 17-b) reworded.
 
+## Done 2026-12-01 (live)
+- Pushed `386c9f75..4163594c`; deployed once, `dpl_24MQfFy3JEuVq9pn9bLvHj4szDgK` READY; live pages and the
+  apostasia n. 11 link verified 200.
+
 ## Next
-- Push (2 local commits) and deploy: each Wilson's OK.
 - Rest of Book III (chs. II–…, ≈ 21M est. for tome 1): its own "which model, and go?". Raise last_page in
   `catalog/plate_offsets.tsv`, fetch leaves, transcribe from p. 13 (chapter II opens at 13.15).
