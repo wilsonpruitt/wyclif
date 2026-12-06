@@ -234,3 +234,5 @@
   ⭐ WILSON'S CALL at stage 9: 284.36 *non sunt indivisa* — plate clear, apparatus silent; context (*tota Trinitas
   solvit precium*) and Wyclif's own statements elsewhere (Eccl. 247, Dom. div. 57–58, Civ. dom. III 590) want
   *sunt indivisa*. Kept as printed with the evidence in 15-g n6; an emendation would be doctrinal, so his decision.
+- W24 done (15-i–16-b, Opus ≈ 0.34M; 62 notes; 21 B rows, 12 verified; 15 glossary rows). Chapter XV done. Accepted
+  297.14 *conduccionem* (Matt. 20 proof), supplies 303.9, 304.16 (ours). No transcription slips.
