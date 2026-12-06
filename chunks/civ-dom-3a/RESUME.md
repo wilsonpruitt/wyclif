@@ -252,3 +252,6 @@
   cc. 5–17). Eve's debt = ps.-Aug. *Hypomnesticon* V.1.2.
 - W27 done (17-b–17-d, Opus ≈ 0.34M; 60 notes; 34 B rows, 15 verified, 14 to-verify; 13 glossary rows). 4 emendations
   + 1 supply accepted (ours). No bt slips. 332.12 Wyclif's *Non licet* vs Gratian's *Licet itaque* kept, noted.
+- W27 checks: connectives 35/2; ledger 34/34 verified (B17b-8, B17b-10 as probable/nearest), 21 note fixes.
+  336.18–337.6 is from FitzRalph DPS VII cc. 8–10 (incl. his *Quoniam vir reprobus* chapter numbers). B17b-3 gloss is
+  *Apostoli* on C. 25 q. 1 c. 6. ⚠ Stage 9: 258 (14-f) printed *moraliter* looks like *melius* — check 14-f.
