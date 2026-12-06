@@ -187,3 +187,6 @@
 - **FitzRalph sweep (RESULTS-F, Opus ≈ 0.28M):** 28 DPS rows, all now traced in Lahey's transcription of Brock's ed.
   (V–VII); 31 note fixes. Wyclif's book-VI numerals often drop an X (II→20, XII→22, XIX→29, …). 112.11 English now
   "[nor]" (nec, after FitzRalph + Wyclif's own 130 quotation; T). Kept print: 112.1–4 *si nisi*/*adductus*, 116.35 *exemplatum*.
+- W15 checks: connectives 34/0; ledger 32 rows (24 verified, 2 part, 2 untraced, 4 editor), 30 note fixes. 13 civil acts
+  = *De dom. div.* III c. 1, p. 198. *clarius* not in DMLBS/Du Cange (Logeion API works for both) → stays Latin.
+  178.30 *a prophetis* kept (construes; Gratian *a philosophis* in note).
