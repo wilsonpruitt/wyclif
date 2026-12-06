@@ -147,3 +147,6 @@
 - W8 done (06-c–07-c, Opus ≈ 0.29M; 53 notes; 30 B rows; 18 glossary rows). OCR apparatus incomplete on pp. 87, 96:
   the translator read the plate feet. ⚠ 100.3–5 prints Wyclif calling his own reading "not catholic" (negative
   likely lost); English keeps the print with a doubt note: a stage-9 review item. *persecucio consilii* = pursuing.
+- W8 checks: connectives 44/0; ledger 30 rows (20 verified, 3 untraced, rest editor), 31 note fixes. **100.3–5 emended
+  in the English** ("to [deny]" for *asserere*; T note): context fixes the sense, plate has no help (CONVENTIONS § 5:
+  makes Wyclif contradict himself). *Doctor solemnis* (B07a-3) left open: Wyclif's title for Henry of Ghent elsewhere.
