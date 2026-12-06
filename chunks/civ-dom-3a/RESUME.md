@@ -222,3 +222,5 @@
 - W21 checks: connectives 36/1; ledger to-verify rows closed (9 verified, 3 untraced), note fixes. 251.33 *Si quis* =
   C. 1 q. 2 c. 8 (Pomerius); 259.11 *capitulo Consuevit* = a paragraph of Hostiensis *Summa* III *De decimis*, not a
   decretal; Joachim *Concordia* II.1.2.
+- W22 done (15-a–15-d, Opus ≈ 0.34M; 57 notes; 32 B rows, 23 verified; 24 glossary rows). bt fix p. 266.2 *venit,*
+  (stop → comma, plate); 15-a Latin patched; queue 0. Accepted 265.13 *enim dacio*, 276.12 *[in]conveniens* (ours).
