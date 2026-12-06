@@ -164,3 +164,4 @@
 - W11 done (09-a–09-c, Opus ≈ 0.28M; 50 notes; 27 B rows; 16 glossary rows). Accepted 137.36 *aperiens* (ours, T).
   Apparatus OCR wrong/missing on pp. 127, 131, 133, 137 (plate-read). 133.9 *devincta* text / *divincta* foot lemma:
   both on the OCR, bt correct.
+- Downloaded checker sources now kept in sources/aux/ (gitignored; README there). Later ledger prompts point to it.
