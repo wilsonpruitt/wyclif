@@ -200,3 +200,6 @@
 - W17 checks: connectives 54/2; ledger 21 rows (1 untraced), note fixes. 205.38 FitzRalph "III c. 3" fits c. 13
   (Poole 402). John's *Sol, luna* sermon = *Legenda aurea* c. 9 (saved). ⚠ Stage 9: B12a-5 Book I half (untraced in W16)
   is probably *De civ. dom.* I c. 20, p. 142 (per RESULTS-17 B12d-1) — update 12-a's note then.
+- W18 done (13-a–13-c, Opus ≈ 0.31M; 46 notes; 26 B rows, 16 verified by the translator; 13 glossary rows). Accepted
+  *imminuens* 221.11 (after FitzRalph), *infidelibus* 215.27 (print breaks without hyphen; ours), FitzRalph quote closed
+  before *et in isto iudicio* (noted). Feet of pp. 219, 224 missing in OCR (plate-read).
