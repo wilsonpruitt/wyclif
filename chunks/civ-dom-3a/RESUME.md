@@ -203,3 +203,6 @@
 - W18 done (13-a–13-c, Opus ≈ 0.31M; 46 notes; 26 B rows, 16 verified by the translator; 13 glossary rows). Accepted
   *imminuens* 221.11 (after FitzRalph), *infidelibus* 215.27 (print breaks without hyphen; ours), FitzRalph quote closed
   before *et in isto iudicio* (noted). Feet of pp. 219, 224 missing in OCR (plate-read).
+- W18 checks: connectives 44/0; ledger 27 rows (18 verified, 5 untraced), 10 note fixes. 224.35 *Dudum* = Clem. 3.7.2
+  (Friedberg II 1161–64), not C. 18 q. 2 c. 27. "Ep. XXXIII" 216.30 = Aug. Ep. 153.26. ⚠ Stage 9: in ch. XIII Wyclif's
+  *II / secundi / primo* all seem to mean ch. XI (a new count from a section start?) — test across chs. XI–XVIII.
