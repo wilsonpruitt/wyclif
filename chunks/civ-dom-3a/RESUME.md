@@ -141,3 +141,6 @@
 - W7 done (05-d–06-b, Opus ≈ 0.24M; 48 notes; 20 B rows; 17 glossary rows). bt fix p. 83 *precio sum* → *preciosum*
   (bar split between two REAL words: the join scan cannot see these; translators' plate checks are the net); 06-b Latin
   patched by hand. Accepted: 82.6 *esce* (ours, after Augustine's Rule); editor's corrections 73.27, 80.23, 83.28 (T).
+- W7 checks: connectives 54/7 (one applied by hand: tagged term); ledger 20/20 verified, 23 note fixes. B05e-2: editor's
+  pp. 8/42 wrong → *De civ. dom.* I c. 27 (Hos. 13:9–11). B06b-8 Comestor *dispositissima* (English keeps the print).
+  06-b n9: an unchecked Augustine quotation replaced by a description (PL 39 not on disk).

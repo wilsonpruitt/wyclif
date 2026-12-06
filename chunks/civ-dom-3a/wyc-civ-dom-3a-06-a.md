@@ -93,7 +93,7 @@ Secondly, after the form of those ministering, the measure of those ministered t
 
 [^4]: **S/G.** Rom. 15:6. Inside the verse Douay's "glorify" renders *honorificent*.
 
-[^5]: **S/C.** 1 Cor. 13:5; 10:24; 10:33 (the editor's foot, 78.17; Wyclif omits Douay's "As … also"); Rom. 14:7 (without *enim* and *et*); 1 Cor. 12:12, 27; Luke 14:33. *Amovere prohibens scilicet amicabilem communicacionem*: *prohibens* governs *communicacionem*, "what hinders friendly sharing". *Ut expositum et XV capitulo IV huius*: the fourth book of the *Summa* is *De civ. dom.* II, and the editor's foot (78.25) gives its p. 191 (LEDGER B06a-1, editor). *Et* may stand for *est* (Latin doubt).
+[^5]: **S/C.** 1 Cor. 13:5; 10:24; 10:33 (the editor's foot, 78.17; Wyclif omits Douay's "As … also"); Rom. 14:7 (without *enim* and *et*); 1 Cor. 12:12, 27; Luke 14:33. *Amovere prohibens scilicet amicabilem communicacionem*: *prohibens* governs *communicacionem*, "what hinders friendly sharing". *Ut expositum et XV capitulo IV huius*: the fourth book of the *Summa* is *De civ. dom.* II, and the editor's foot (78.25) gives its p. 191 (pp. 191–192, on Luke 14:33, with Augustine's letter to Laetus on renouncing; LEDGER B06a-1, verified). *Et* may stand for *est* (Latin doubt).
 
 [^6]: **S/T.** Ps. 132:1–2 (the editor's foot, 78.29), Douay's wording without "precious", which the Vulgate lacks. The manuscript has *barbam* twice, as the Vulgate does (78.31); the editor prints it once. *I. Joh. II, 27*: the manuscript lacks the *I* (78.32). John 1:16. *Ora vestimentorum*: the skirt of Aaron's garment in Ps. 132:2, read as the last of the saved.
 
