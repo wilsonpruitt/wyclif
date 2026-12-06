@@ -167,3 +167,6 @@
 - Downloaded checker sources now kept in sources/aux/ (gitignored; README there). Later ledger prompts point to it.
 - W11 checks: connectives 37/1; ledger 27 rows (17 verified, 4 untraced, 6 editor), 21 note fixes. B09c-4: the editor's
   "not in Bede" is wrong: Bede *Ep. ad Ecgberctum*, PL 94, 668B. No English decisions raised.
+- W12 done (09-d–10-a, Opus ≈ 0.32M; 62 notes; 48 B rows; 16 glossary rows). bt fix p. 140 *inpertinencium fortitudine*
+  (glued by transcription); 09-d Latin hand-patched; bplus queue 0. Accepted *voluit* 140.32 (⚠ the note's Augustine
+  paraphrase was from memory: W12 ledger asked to verify), *decere* 142.15, *Indie* 143.35 (ours, T). Chapter IX done.
