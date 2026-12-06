@@ -263,3 +263,5 @@
 - W29 done (18-b–18-d, Opus ≈ 0.31M; 52 notes; 26 B rows; 18 glossary rows). No bt slips. Supply [not] 362.37 (ours).
   *usurarius* row extended to the civil user of goods. ⚠ Stage 9: 16-d 310.12 T note calls *usuarius* "our emendation"
   — with *usurarius* now ruled this book's form for "user", recast that note as a spelling, not an emendation.
+- W29 checks: connectives 41/0; ledger 26/26 verified, 13 note fixes + 17-g n9 page (251). All four "unfound" Augustine
+  places found (Wyclif's *Contra Donatistas* = *Contra Adimantum* 20.1). 361.6 blank = ch. 13 (230, 232).
