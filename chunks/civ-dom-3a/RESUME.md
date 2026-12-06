@@ -224,3 +224,5 @@
   decretal; Joachim *Concordia* II.1.2.
 - W22 done (15-a–15-d, Opus ≈ 0.34M; 57 notes; 32 B rows, 23 verified; 24 glossary rows). bt fix p. 266.2 *venit,*
   (stop → comma, plate); 15-a Latin patched; queue 0. Accepted 265.13 *enim dacio*, 276.12 *[in]conveniens* (ours).
+- W22 checks: connectives 41/0; ledger 32 rows, 9 note fixes. 276.7 English follows Cod. *II q. VII* (C. 2 q. 7, Paul
+  of Dyaclina; Wyclif's own use in II c. 7) against the editor's conjectured *XXXII q. V, Ad Deum* (§ 5.2, T).
