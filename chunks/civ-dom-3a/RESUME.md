@@ -192,3 +192,6 @@
   178.30 *a prophetis* kept (construes; Gratian *a philosophis* in note).
 - W16 done (11-e–12-b, Opus ≈ 0.33M; 60 notes; 38 B rows; 18 glossary rows). Chapter XI done. 11-e's "Chrysostom" =
   *Opus imperfectum* hom. 35 (PG 56, 850–851), which fills the lacunae at 190.15, 192.19 (English, ours, T).
+- W16 checks: connectives 55/2; ledger 38 rows (35 verified incl. earlier, 3 untraced), note fixes applied. Wrong
+  internal refs: 192.10 "V" = ch. 3 (40); 199.12 blank = ch. 2 (Comestor sermon on Augustine, 18–19); 201.7 "II" = 163.
+  Jerome Ep. 52 quote bounds kept (editor's italics; note says Jerome's words end at *dominos*).
