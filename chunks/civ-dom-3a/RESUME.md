@@ -184,3 +184,6 @@
   S. E. Lahey's transcription, sources/aux/fitzralph-dps-5-7-lahey.xml → a sweep of the earlier untraced FitzRalph rows.
 - W15 done (11-b–11-d, Opus ≈ 0.30M; 50 notes; 32 B rows; 19 glossary rows). Accepted 182.29 *inedia*, 183.38
   *seiungit* (ours), 182.29–30 as a question, quotation bounds 178.19–30 (noted departure). *clarius* stays Latin.
+- **FitzRalph sweep (RESULTS-F, Opus ≈ 0.28M):** 28 DPS rows, all now traced in Lahey's transcription of Brock's ed.
+  (V–VII); 31 note fixes. Wyclif's book-VI numerals often drop an X (II→20, XII→22, XIX→29, …). 112.11 English now
+  "[nor]" (nec, after FitzRalph + Wyclif's own 130 quotation; T). Kept print: 112.1–4 *si nisi*/*adductus*, 116.35 *exemplatum*.
