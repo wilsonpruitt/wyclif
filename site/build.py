@@ -85,16 +85,17 @@ charges the private religions of the orders, above all the friars, with it, and 
 the eucharist, against those who hold the sacrament an accident without a subject. The Latin of Michael Henry Dziewicki’s
 edition (1889), from six manuscripts, with a new English translation and notes: {chapters} chapters in {parts} parts, about
 {words:,} words of English.'''),
-    'civ-dom-3a': dict(n=3, editor='Loserth', name='De civili dominio III', year='c. 1377–78', offset=11,
+    'civ-dom-3a': dict(n=99, editor='Loserth', name='De civili dominio III', year='c. 1377–78', offset=11,
                        plate='https://archive.org/details/latinworks06wycl/page/n{leaf}/mode/1up',
                        title_re=r'^\*De civili dominio III\*,\s*chapter \d+,\s*part \d+\s*[:.]\s*',
                        sub='On Civil Lordship, Book III',
                        lede='''John Wyclif’s treatise on religion and the religious orders, the third book of <i>De civili dominio</i> and the
-fifth in the order of his <i>Summa theologie</i>. Only the first chapter is translated so far: Wyclif’s account of what an
-order is, of Christ as the head of every order, and of religion as the form by which a member of an order is called
-religious, with its act set out from James 1:27. <i>De apostasia</i> sends its reader here for that definition. The Latin of
-Johann Loserth’s edition (1903), from the single Vienna manuscript, with a new English translation and notes: chapter I in
-{parts} parts, about {words:,} words of English.'''),
+fifth in the order of his <i>Summa theologie</i>. It opens with what an order is, Christ as the head of every order, and
+religion as the form by which a member of an order is called religious (the definition <i>De apostasia</i> sends its reader
+to), and goes on to whether the clergy may hold civil lordship, tithes and endowment, begging, and the quarrel over
+Christ’s poverty between John XXII, the friars and Richard FitzRalph. The Latin of the first volume of Johann Loserth’s
+edition (1903), from the single Vienna manuscript, with a new English translation and notes: chapters I–XVIII of the
+book’s twenty-seven, in {parts} parts, about {words:,} words of English.'''),
 }
 WORK = WOUT = CHUNKS = PLATE = EDITOR = TITLE_RE = None
 LEAF_OFFSET = 0
@@ -664,7 +665,7 @@ SHELF_TITLES = {
     'civ-dom-3b': 'De civili dominio III, part 2', 'misc-phil-2': 'Miscellanea philosophica II', 'veritate': 'De veritate sacrae scripturae I–III',
     'potestate-pape': 'De potestate pape', 'ente-excerpta': 'De ente librorum duorum', 'opera-minora': 'Opera minora', 'mandatis': 'De mandatis divinis',
 }
-PARTIAL = {'civ-dom-3a'}                                      # works with only part translated (shelf/catalogue wording)
+PARTIAL = set()                                      # works with only part translated (shelf/catalogue wording)
 READ_NOW = {'dialogus': 'dialogus/', 'ecclesia': 'ecclesia/', 'potestate-pape': 'potestate-pape/', 'incarnacione': 'incarnacione/', 'eucharistia': 'eucharistia/', 'civ-dom-1': 'civ-dom-1/', 'officio-regis': 'officio-regis/', 'apostasia': 'apostasia/', 'civ-dom-3a': 'civ-dom-3a/'}
 
 
@@ -702,12 +703,12 @@ def render_home(built):
 <h1 class="title"><span class="t-la">Wyclif</span><span class="t-sub">The Latin works, in English</span></h1>
 <p class="lede">John Wyclif (c. 1330–1384) wrote in Latin. The Wyclif Society printed his Latin works in {len(vols)} volumes
 between 1883 and 1922, and most of them have never been translated into English in full. This site sets the Society’s
-Latin beside a new English translation, one work at a time. Eight are ready to read now, below, with the first chapter of a ninth.</p>
+Latin beside a new English translation, one work at a time. Nine are ready to read now, below; the ninth, <i>De civili dominio</i> III, in its first volume (chapters I–XVIII).</p>
 <figure class="shelf" aria-label="The Wyclif Society edition as a shelf of {len(vols)} volumes">
 <div class="spines">{''.join(spines)}</div>
 <figcaption>The Society’s edition on one shelf, in order of publication, each volume as thick as it is long
 (about {round(total, -3):,} scanned pages in all). The dark spines can be read here now: <a href="ecclesia/"><i>De ecclesia</i></a>
-(Loserth, 1886), the <a href="dialogus/"><i>Dialogus</i></a> (Pollard, 1886), <a href="incarnacione/"><i>De benedicta incarnacione</i></a> (Harris, 1886), <a href="eucharistia/"><i>De eucharistia</i></a> (Loserth, 1892), <a href="potestate-pape/"><i>De potestate pape</i></a> (Loserth, 1907), <a href="civ-dom-1/"><i>De civili dominio</i> I</a> (Poole, 1885), <a href="officio-regis/"><i>De officio regis</i></a> (Pollard and Sayle, 1887) and <a href="apostasia/"><i>De apostasia</i></a> (Dziewicki, 1889); of <a href="civ-dom-3a/"><i>De civili dominio</i> III</a> (Loserth, 1903), the first chapter.</figcaption>
+(Loserth, 1886), the <a href="dialogus/"><i>Dialogus</i></a> (Pollard, 1886), <a href="incarnacione/"><i>De benedicta incarnacione</i></a> (Harris, 1886), <a href="eucharistia/"><i>De eucharistia</i></a> (Loserth, 1892), <a href="potestate-pape/"><i>De potestate pape</i></a> (Loserth, 1907), <a href="civ-dom-1/"><i>De civili dominio</i> I</a> (Poole, 1885), <a href="officio-regis/"><i>De officio regis</i></a> (Pollard and Sayle, 1887), <a href="apostasia/"><i>De apostasia</i></a> (Dziewicki, 1889) and the first volume of <a href="civ-dom-3a/"><i>De civili dominio</i> III</a> (Loserth, 1903).</figcaption>
 </figure></section>
 <section class="now"><h2>Read now</h2>
 <div class="now-cards">
@@ -735,9 +736,9 @@ a prologue and 44 chapters, about {c_words // 1000 * 1000:,} words of English.</
 <a class="work-card" href="apostasia/"><span class="wc-t"><i>De apostasia</i></span><span class="wc-s">On Apostasy</span>
 <span class="wc-d">The friars' private religions as apostasy from the religion of Christ, and then the eucharist: why the bread is not an accident without a subject. c. 1380;
 17 chapters, about {a_words // 1000 * 1000:,} words of English.</span></a>
-<a class="work-card" href="civ-dom-3a/"><span class="wc-t"><i>De civili dominio</i> III, chapter I</span><span class="wc-s">On Civil Lordship, Book III</span>
-<span class="wc-d">What an order is, why Christ is the head of every order, and what religion is: the definition <i>De apostasia</i> points to. c. 1377–78;
-the first chapter, about {t_words // 100 * 100:,} words of English.</span></a>
+<a class="work-card" href="civ-dom-3a/"><span class="wc-t"><i>De civili dominio</i> III, chapters I–XVIII</span><span class="wc-s">On Civil Lordship, Book III</span>
+<span class="wc-d">Religion and the orders, and what the clergy may own: Christ the head of every order, tithes, endowment and begging, and the quarrel over Christ’s poverty with John XXII and FitzRalph. c. 1377–78;
+Loserth’s first volume, about {t_words // 1000 * 1000:,} words of English.</span></a>
 </div></section>
 <section class="catalogue"><h2>The Wyclif Society edition</h2>
 <table class="vols"><thead><tr><th>Year</th><th>Volume</th><th>Editor</th><th>On this site</th></tr></thead><tbody>{''.join(rows)}</tbody></table>
