@@ -1,0 +1,11 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=corporalia | bwb_S0-DFL-028=corporalia		2	accept
+1	EDGE	latinworks06wycl=prouidere | bwb_S0-DFL-028=prouidere		2	accept
+3	R5	latinworks06wycl=difformaret | bwb_S0-DFL-028=difformaret | iohanniswyclifd00mattgoog=difformaret		3	plate
+16	R5	latinworks06wycl=petrus | bwb_S0-DFL-028=petrus | iohanniswyclifd00mattgoog=petrus		3	plate
+41	R2	latinworks06wycl=10 | bwb_S0-DFL-028=10 | iohanniswyclifd00mattgoog=lo		3	accept
+42	R3	latinworks06wycl=ii | bwb_S0-DFL-028=11 | iohanniswyclifd00mattgoog=li		3	plate
+115	R4	latinworks06wycl=mulccndum | bwb_S0-DFL-028=mulcednm | iohanniswyclifd00mattgoog=mulcerim		3	plate
+212	R3	latinworks06wycl=ghristi | bwb_S0-DFL-028=christi | iohanniswyclifd00mattgoog=christi		3	plate
+274	THIN	latinworks06wycl=quibusdaiii		1	plate
+275	EDGE	latinworks06wycl=religiosis		1	accept

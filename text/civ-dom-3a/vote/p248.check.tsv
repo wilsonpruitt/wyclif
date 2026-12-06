@@ -1,0 +1,10 @@
+pos	rule	forms	support	voters	resolution
+2	R5	latinworks06wycl=gracianus | bwb_S0-DFL-028=gracianus | iohanniswyclifd00mattgoog=gracianus		3	plate
+22	R5	latinworks06wycl=laycatu | bwb_S0-DFL-028=laycatu | iohanniswyclifd00mattgoog=laycatu		3	plate
+45	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+78	R5	latinworks06wycl=gracianum | bwb_S0-DFL-028=gracianum | iohanniswyclifd00mattgoog=gracianum		3	plate
+80	DEL	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+105	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+218	R3	latinworks06wycl=nisi | bwb_S0-DFL-028=mist | iohanniswyclifd00mattgoog=nisi		3	plate
+225	R2	latinworks06wycl=sed | bwb_S0-DFL-028=sed | iohanniswyclifd00mattgoog=gi		3	accept
+258	DEL	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept

@@ -1,0 +1,13 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=consonat | bwb_S0-DFL-028=consonat		2	accept
+15	R5	latinworks06wycl=grossicie | bwb_S0-DFL-028=grossicie | iohanniswyclifd00mattgoog=grossicie		3	plate
+46	R5	latinworks06wycl=ysophagum | bwb_S0-DFL-028=ysophagum | iohanniswyclifd00mattgoog=ysophagum		3	plate
+49	R5	latinworks06wycl=arthoriam | bwb_S0-DFL-028=arthoriam | iohanniswyclifd00mattgoog=arthoriam		3	plate
+72	R3	latinworks06wycl=ui | bwb_S0-DFL-028=ui | iohanniswyclifd00mattgoog=iui		3	plate
+81	R5	latinworks06wycl=ysophagum | bwb_S0-DFL-028=ysophagum | iohanniswyclifd00mattgoog=ysophagum		3	plate
+133	R5	latinworks06wycl=misticam | bwb_S0-DFL-028=misticam | iohanniswyclifd00mattgoog=misticam		3	plate
+209	R3	latinworks06wycl=in | bwb_S0-DFL-028=in | iohanniswyclifd00mattgoog=ia		3	plate
+233	R3	latinworks06wycl=11011 | bwb_S0-DFL-028=non | iohanniswyclifd00mattgoog=non		3	plate
+248	R3	latinworks06wycl=non | bwb_S0-DFL-028=non | iohanniswyclifd00mattgoog=ion		3	plate
+264	R2	latinworks06wycl=nulli | bwb_S0-DFL-028=nulli | iohanniswyclifd00mattgoog=isulli		3	accept
+274	EDGE	latinworks06wycl=sublimior | iohanniswyclifd00mattgoog=sublimior		2	accept

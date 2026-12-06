@@ -1,0 +1,72 @@
+page	pos	rule	forms	reading	note
+194	138	SUB	bt=capituli | fordham= | vote=capitulo	capitulo	print capitulo (bt capituli wrong)
+195	32	SUB	bt=exspirarunt. | fordham= | vote=ex	exspirarunt.	broken ex-/spirarunt.; print = bt
+195	39	SUB	bt=reservantes | fordham= | vote=reserantes	reservantes	print = bt
+195	81	BT-ONLY	bt=5 | fordham= | vote=	5	Sap. I, 5 in column; print = bt
+195	284	SUB	bt=Qui | fordham= | vote=qiii	Qui	print = bt
+196	54	SUB	bt=10: | fordham= | vote=io	10:	print = bt
+196	200	SUB	bt=IVᵒ | fordham= | vote=iu	IVᵒ	print = bt
+196	287	SUB	bt=VIᵒ | fordham= | vote=ui	VIᵒ	print = bt
+209	96	BT-ONLY	bt=qui | fordham= | vote=	qui	print = bt
+211	133	BT-ONLY	bt=mundanum. | fordham= | vote=	mundanum.	on next line (line 20); print = bt
+212	310	SUB	bt=habendi | fordham= | vote=habendo	habendi	print = bt
+213	167	SUB	bt=Iᵃ. | fordham= | vote=i	Iᵃ.	print = bt
+213	169	SUB	bt=III, | fordham= | vote=ii	III,	print = bt
+218	7	SUB	bt=1: | fordham= | vote=i	1:	print = bt
+218	17	SUB	bt=Iᵃ. | fordham= | vote=i	Iᵃ.	print = bt
+223	41	SUB	bt=sic, | fordham= | vote=sicy	sic,	print = bt
+231	161	SUB	bt=infirmo | fordham= | vote=infimo	infirmo	print = bt (damaged r)
+232	308	SUB	bt=Christus | fordham= | vote=ghristus	Christus	print = bt
+239	134	SUB	bt=sententiam, | fordham= | vote=sentenciam	sentenciam,	print sentenciam (c); bt sententiam wrong
+239	268	SUB	bt=IIᵃ | fordham= | vote=ii	IIᵃ	print = bt
+241	26	SUB	bt=vendicamus. | fordham= | vote=uendi e	vendicamus.	broken vendi-/camus.; print = bt
+241	125	SUB	bt=Iᵃ, | fordham= | vote=i	Iᵃ,	print = bt
+242	26	SUB	bt=III | fordham= | vote=ii	III	print = bt
+251	119	SUB	bt=propriis | fordham= | vote=proprias	proprias	print proprias; bt propriis wrong
+251	277	SUB	bt=1ᵃ: | fordham= | vote=ia	Iᵃ:	print roman I (bt 1ᵃ wrong)
+254	14	SUB	bt=ad | fordham= | vote=ai	ad	print = bt
+254	236	SUB	bt=ordinato | fordham= | vote=ordizo nato	ordinato	broken ordi-/nato; print = bt
+262	148	BT-ONLY	bt=I | fordham= | vote=	I	print = bt
+262	159	BT-ONLY	bt=curam | fordham= | vote=	curam	next line; print = bt
+266	296	SUB	bt=III | fordham= | vote=ii	III	print = bt
+281	219	BT-ONLY	bt=computet. | fordham= | vote=	computet.	next line; print = bt
+282	239	BT-ONLY	bt=sua, | fordham= | vote=	sua,	next line; print = bt
+282	257	SUB	bt=III | fordham= | vote=ii	III	print = bt
+283	8	SUB	bt=quis | fordham= | vote=ciuis	quis	print = bt
+283	26	SUB	bt=V, | fordham= | vote=uy	V,	print = bt
+283	33	SUB	bt=redemptoris | fordham= | vote=re	redemptoris	broken re-/demptoris; print = bt
+285	266	SUB	bt=humimilitatis | fordham= | vote=humilitatis	humilitatis	hu-/militatis; bt humimilitatis wrong
+290	0	SUB	bt=bonum, | fordham= | vote=donum	bonum,	print = bt
+292	20	SUB	bt=maledicionis | fordham= | vote=malediccionis	malediccionis	print malediccionis; bt maledicionis wrong
+296	136	SUB	bt=Dei | fordham= | vote=ei	Dei	print = bt
+298	141	BT-ONLY	bt=id | fordham= | vote=	id	next line; print = bt
+302	199	SUB	bt=1), | fordham= | vote=i	1),	print = bt
+309	19	SUB	bt=9ᵃ: Unusquisque | fordham= | vote=ga unus quisque	9ᵃ: Unusquisque	Unus-/quisque; print = bt
+311	240	SUB	bt=11: | fordham= | vote=ii	11:	print = bt
+323	50	SUB	bt=custodi, | fordham= | vote=custodiy	custodi,	print = bt
+324	154	SUB	bt=III | fordham= | vote=ii	III	print = bt
+325	147	SUB	bt=digentissimus | fordham= | vote=diligentissimus	diligentissimus	dili-/gentissimus; bt digentissimus wrong
+328	48	SUB	bt=genti | fordham= | vote=enti	genti	damaged g; print = bt
+329	210	SUB	bt=Iᵃ | fordham= | vote=i	Iᵃ	print = bt
+329	265	SUB	bt=3: | fordham= | vote=i	3:	print = bt
+334	72	SUB	bt=operose | fordham= | vote=perose	operose	print = bt
+345	10	SUB	bt=Nichil, | fordham= | vote=nichily	Nichil,	print = bt
+346	111	SUB	bt=vel | fordham= | vote=ue	vel	print = bt
+349	32	BT-ONLY	bt=Thim. V, 23 | fordham= | vote=	Thim. V, 23	23 at box edge; print = bt
+351	59	SUB	bt=multas | fordham= | vote=e	multas	print = bt
+353	42	SUB	bt=11. | fordham= | vote=ii	11.	print = bt
+355	19	SUB	bt=magis | fordham= | vote=mais	magis	print = bt
+355	226	SUB	bt=sic | fordham= | vote=si	sic	print = bt
+356	257	SUB	bt=ab habitu | fordham= | vote=a habita	ab habitu	print = bt
+356	298	SUB	bt=per | fordham= | vote=pero	per	print = bt
+357	205	BT-ONLY	bt=in | fordham= | vote=	in	print = bt
+358	295	SUB	bt=et | fordham= | vote=eto	et	print = bt
+362	270	SUB	bt=fuissent | fordham= | vote=uissent	fuissent	print = bt
+364	264	SUB	bt=peram. Ubi ponit quod | fordham= | vote=01 pornt iud	peram. Ubi ponit quod	peram. just left of box on same line; print = bt
+366	47	BT-ONLY	bt=Hic | fordham= | vote=	Hic	next line; print = bt
+367	150	SUB	bt=Math. | fordham= | vote=alath	Math.	print = bt
+369	251	SUB	bt=Nec | fordham= | vote=ec	Nec	print = bt
+369	258	SUB	bt=episcopi | fordham= | vote=scopi	episcopi	print = bt
+374	0	SUB	bt=IVᵒ | fordham= | vote=iu	IVᵒ	print = bt
+374	20	SUB	bt=Christus | fordham= | vote=ghristus	Christus	print = bt
+374	304	SUB	bt=construi | fordham= | vote=con40 i potest cod ponit 34 cod deus deest	construi	con-/strui across p374-375; print = bt

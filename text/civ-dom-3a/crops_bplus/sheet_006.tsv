@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+6.1	102	51	BT-ONLY	bt=a | fordham= | vote=
+6.2	107	148	SUB	bt=Exiit. | fordham= | vote=exit
+6.3	109	28	SUB	bt=III, | fordham= | vote=ii
+6.4	113	274	SUB	bt=IVⁱ | fordham= | vote=iu
+6.5	118	67	SUB	bt=14. | fordham= | vote=i
+6.6	120	137	SUB	bt=3: | fordham= | vote=i
+6.7	124	90	BT-ONLY	bt=a | fordham= | vote=
+6.8	124	122	SUB	bt=submittentes | fordham= | vote=subi mittentes

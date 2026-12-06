@@ -1,0 +1,36 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=racionem | bwb_S0-DFL-028=racionem		2	accept
+1	EDGE	latinworks06wycl=sibi | bwb_S0-DFL-028=sibi		2	accept
+2	EDGE	latinworks06wycl=propriam | bwb_S0-DFL-028=propriam		2	accept
+3	EDGE	latinworks06wycl=licet | bwb_S0-DFL-028=licet		2	accept
+4	EDGE	latinworks06wycl=secundum | bwb_S0-DFL-028=secundum		2	accept
+5	EDGE	latinworks06wycl=aliam | bwb_S0-DFL-028=aliam		2	accept
+6	EDGE	latinworks06wycl=sit | bwb_S0-DFL-028=sit		2	accept
+7	EDGE	latinworks06wycl=communis | bwb_S0-DFL-028=communis		2	accept
+15	R3	latinworks06wycl=cum | bwb_S0-DFL-028=cum | iohanniswyclifd00mattgoog=curo		3	plate
+19	R2	latinworks06wycl=omnis | bwb_S0-DFL-028=omnis | iohanniswyclifd00mattgoog=oronis		3	accept
+20	R2	latinworks06wycl=homo | bwb_S0-DFL-028=homo | iohanniswyclifd00mattgoog=horoo		3	accept
+24	R3	latinworks06wycl=tam | bwb_S0-DFL-028=tam | iohanniswyclifd00mattgoog=taro		3	plate
+26	R3	latinworks06wycl=usum | bwb_S0-DFL-028=usum | iohanniswyclifd00mattgoog=usuro		3	plate
+27	R2	latinworks06wycl=quam | bwb_S0-DFL-028=quam | iohanniswyclifd00mattgoog=quaro		3	accept
+34	R5	latinworks06wycl=uestibilibus | bwb_S0-DFL-028=uestibilibus | iohanniswyclifd00mattgoog=uestibilibus		3	plate
+47	R2	latinworks06wycl=autem | bwb_S0-DFL-028=autem | iohanniswyclifd00mattgoog=autero		3	accept
+56	R2	latinworks06wycl=uiatoris | bwb_S0-DFL-028=uiatoris | iohanniswyclifd00mattgoog=utatons		3	accept
+58	R2	latinworks06wycl=solum | bwb_S0-DFL-028=solum | iohanniswyclifd00mattgoog=soluro		3	accept
+72	R2	latinworks06wycl=ipsum | bwb_S0-DFL-028=ipsum | iohanniswyclifd00mattgoog=ipsuro		3	accept
+109	R3	latinworks06wycl=cum | bwb_S0-DFL-028=cum | iohanniswyclifd00mattgoog=curo		3	plate
+134	R5	latinworks06wycl=subministratorie | bwb_S0-DFL-028=subministratorie | iohanniswyclifd00mattgoog=subroinistratorie		3	plate
+150	R2	latinworks06wycl=dominum | bwb_S0-DFL-028=dominum | iohanniswyclifd00mattgoog=doroinuro		3	accept
+160	R3	latinworks06wycl=actum | bwb_S0-DFL-028=actum | iohanniswyclifd00mattgoog=acturo		3	plate
+170	R2	latinworks06wycl=multi | bwb_S0-DFL-028=multi | iohanniswyclifd00mattgoog=roulti		3	accept
+175	R2	latinworks06wycl=solum | bwb_S0-DFL-028=solum | iohanniswyclifd00mattgoog=soluro		3	accept
+178	R2	latinworks06wycl=omnes | bwb_S0-DFL-028=omnes | iohanniswyclifd00mattgoog=orones		3	accept
+194	R2	latinworks06wycl=enim | bwb_S0-DFL-028=enim | iohanniswyclifd00mattgoog=eniro		3	accept
+197	R2	latinworks06wycl=dominum | bwb_S0-DFL-028=dominum | iohanniswyclifd00mattgoog=doroinuro		3	accept
+209	R2	latinworks06wycl=prima | bwb_S0-DFL-028=prima | iohanniswyclifd00mattgoog=priroa		3	accept
+210	R2	latinworks06wycl=autem | bwb_S0-DFL-028=autem | iohanniswyclifd00mattgoog=autero		3	accept
+215	DEL	latinworks06wycl=g | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+225	R2	latinworks06wycl=dominum | bwb_S0-DFL-028=dominum | iohanniswyclifd00mattgoog=doroinuro		3	accept
+259	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+269	EDGE	latinworks06wycl=dominium | bwb_S0-DFL-028=dominium		2	accept
+270	EDGE	latinworks06wycl=ideo | bwb_S0-DFL-028=ideo		2	accept

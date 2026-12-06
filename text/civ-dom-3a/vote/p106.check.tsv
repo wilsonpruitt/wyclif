@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+52	R3	latinworks06wycl=18 | bwb_S0-DFL-028=18 | iohanniswyclifd00mattgoog=i		3	plate
+65	R5	latinworks06wycl=principiam | bwb_S0-DFL-028=principiam | iohanniswyclifd00mattgoog=principiam		3	plate
+79	R5	latinworks06wycl=egipcie | bwb_S0-DFL-028=egipcie | iohanniswyclifd00mattgoog=egipcie		3	plate
+180	R5	latinworks06wycl=abraham | bwb_S0-DFL-028=abraham | iohanniswyclifd00mattgoog=abraham		3	plate
+242	R3	latinworks06wycl=hanc | bwb_S0-DFL-028=hance | iohanniswyclifd00mattgoog=hanc		3	plate
+251	R3	latinworks06wycl=hanc | bwb_S0-DFL-028=hance | iohanniswyclifd00mattgoog=hanc		3	plate
+262	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate
+284	R5	latinworks06wycl=iii | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=iii		3	plate
+320	R5	latinworks06wycl=iii | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=iii		3	plate
+334	R4	latinworks06wycl=christio | bwb_S0-DFL-028=christi | iohanniswyclifd00mattgoog=christio		3	plate
+335	THIN	latinworks06wycl=36 | bwb_S0-DFL-028=∅		2	plate
+336	EDGE	latinworks06wycl=fingatur | bwb_S0-DFL-028=fingatur		2	accept
+337	EDGE	latinworks06wycl=adde | bwb_S0-DFL-028=adde		2	accept
+338	EDGE	latinworks06wycl=quod | bwb_S0-DFL-028=quod		2	accept

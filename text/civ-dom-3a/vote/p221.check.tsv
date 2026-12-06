@@ -1,0 +1,9 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=altissimam | bwb_S0-DFL-028=altissimam		2	accept
+12	R2	latinworks06wycl=sed | bwb_S0-DFL-028=sed | iohanniswyclifd00mattgoog=5ei		3	accept
+16	R5	latinworks06wycl=comutando | bwb_S0-DFL-028=comutando | iohanniswyclifd00mattgoog=comutando		3	plate
+40	R4a	latinworks06wycl=sf | bwb_S0-DFL-028=sf | iohanniswyclifd00mattgoog=si		3	accept
+50	R3	latinworks06wycl=uestitu | bwb_S0-DFL-028=uestitu | iohanniswyclifd00mattgoog=uestitui		3	plate
+106	R2	latinworks06wycl=in | bwb_S0-DFL-028=in | iohanniswyclifd00mattgoog=∅		3	accept
+174	R2	latinworks06wycl=propnetarn | bwb_S0-DFL-028=proprietarii | iohanniswyclifd00mattgoog=proprietarii		3	accept
+297	R2	latinworks06wycl=suo | bwb_S0-DFL-028=suo | iohanniswyclifd00mattgoog=40su0		3	accept

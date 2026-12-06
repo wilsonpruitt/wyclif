@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+90	R5	latinworks06wycl=quitquid | bwb_S0-DFL-028=quitquid | iohanniswyclifd00mattgoog=quitquid		3	plate
+102	R5	latinworks06wycl=ierem | bwb_S0-DFL-028=ierem | iohanniswyclifd00mattgoog=ierem		3	plate
+111	R5	latinworks06wycl=recabitas | bwb_S0-DFL-028=recabitas | iohanniswyclifd00mattgoog=recabitas		3	plate
+127	R5	latinworks06wycl=ionadab | bwb_S0-DFL-028=ionadab | iohanniswyclifd00mattgoog=ionadab		3	plate
+129	R5	latinworks06wycl=recab | bwb_S0-DFL-028=recab | iohanniswyclifd00mattgoog=recab		3	plate
+158	R2	latinworks06wycl=facere | bwb_S0-DFL-028=facere | iohanniswyclifd00mattgoog=∅		3	accept
+192	DEL	latinworks06wycl=g | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+196	R5	latinworks06wycl=correlarie | bwb_S0-DFL-028=correlarie | iohanniswyclifd00mattgoog=correlarie		3	plate
+217	R5	latinworks06wycl=quitquid | bwb_S0-DFL-028=quitquid | iohanniswyclifd00mattgoog=quitquid		3	plate
+224	R5	latinworks06wycl=aput | bwb_S0-DFL-028=aput | iohanniswyclifd00mattgoog=aput		3	plate
+272	R3	latinworks06wycl=illa | bwb_S0-DFL-028=illa | iohanniswyclifd00mattgoog=ilia		3	plate
+284	R5	latinworks06wycl=incompossibilem | bwb_S0-DFL-028=incompossibilem | iohanniswyclifd00mattgoog=incompossibilem		3	plate
+296	R2	latinworks06wycl=si | bwb_S0-DFL-028=si | iohanniswyclifd00mattgoog=∅		3	accept
+306	R4	latinworks06wycl=40potest | bwb_S0-DFL-028=potest | iohanniswyclifd00mattgoog=40potest		3	plate

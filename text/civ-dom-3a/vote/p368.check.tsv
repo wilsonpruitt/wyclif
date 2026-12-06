@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+30	R4a	latinworks06wycl=ct | bwb_S0-DFL-028=et | iohanniswyclifd00mattgoog=ct		3	accept
+39	R5	latinworks06wycl=mirra | bwb_S0-DFL-028=mirra | iohanniswyclifd00mattgoog=mirra		3	plate
+44	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+121	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate
+124	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate
+129	R3	latinworks06wycl=et | bwb_S0-DFL-028=et | iohanniswyclifd00mattgoog=ei		3	plate
+164	R2	latinworks06wycl=rir | bwb_S0-DFL-028=uir | iohanniswyclifd00mattgoog=uir		3	accept
+188	DEL	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+201	DEL	latinworks06wycl=and | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+228	R2	latinworks06wycl=nlos | bwb_S0-DFL-028=illos | iohanniswyclifd00mattgoog=illos		3	accept
+240	R3	latinworks06wycl=ros | bwb_S0-DFL-028=uos | iohanniswyclifd00mattgoog=uos		3	plate
+249	R3	latinworks06wycl=1 | bwb_S0-DFL-028=1 | iohanniswyclifd00mattgoog=i		3	plate
+262	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+267	R2	latinworks06wycl=legem | bwb_S0-DFL-028=legem | iohanniswyclifd00mattgoog=icgcm		3	accept
+299	R4	latinworks06wycl=possi46 | bwb_S0-DFL-028=possidentes | iohanniswyclifd00mattgoog=possi40		3	plate
+300	R2	latinworks06wycl=dentes | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=dentes		3	accept

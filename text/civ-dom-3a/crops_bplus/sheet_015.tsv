@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+15.1	298	141	BT-ONLY	bt=id | fordham= | vote=
+15.2	302	199	SUB	bt=1), | fordham= | vote=i
+15.3	309	19	SUB	bt=9ᵃ: Unusquisque | fordham= | vote=ga unus quisque
+15.4	311	240	SUB	bt=11: | fordham= | vote=ii
+15.5	323	50	SUB	bt=custodi, | fordham= | vote=custodiy
+15.6	324	154	SUB	bt=III | fordham= | vote=ii
+15.7	325	147	SUB	bt=digentissimus | fordham= | vote=diligentissimus
+15.8	328	48	SUB	bt=genti | fordham= | vote=enti

@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+79	DEL	latinworks06wycl=no | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+95	R2	latinworks06wycl=nom | bwb_S0-DFL-028=homo | iohanniswyclifd00mattgoog=homo		3	accept
+129	R5	latinworks06wycl=literalem | bwb_S0-DFL-028=literalem | iohanniswyclifd00mattgoog=literalem		3	plate
+135	R5	latinworks06wycl=salphat | bwb_S0-DFL-028=salphat | iohanniswyclifd00mattgoog=salphat		3	plate
+174	R5	latinworks06wycl=ozee | bwb_S0-DFL-028=ozee | iohanniswyclifd00mattgoog=ozee		3	plate
+180	THIN	latinworks06wycl=in | bwb_S0-DFL-028=in		2	plate
+181	THIN	latinworks06wycl=furore | bwb_S0-DFL-028=furore		2	plate
+182	THIN	latinworks06wycl=meo | bwb_S0-DFL-028=meo		2	plate
+187	R5	latinworks06wycl=iii | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=iii		3	plate
+210	R3	latinworks06wycl=filii | bwb_S0-DFL-028=fili | iohanniswyclifd00mattgoog=filii		3	plate
+225	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+246	R5	latinworks06wycl=gum | bwb_S0-DFL-028=gum | iohanniswyclifd00mattgoog=gum		3	plate
+289	INS	a	2	3	accept
+290	R5	latinworks06wycl=pedagii | bwb_S0-DFL-028=pedagii | iohanniswyclifd00mattgoog=pedagii		3	plate

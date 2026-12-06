@@ -1,0 +1,14 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=lecture | bwb_S0-DFL-028=lecture		2	accept
+1	EDGE	latinworks06wycl=sue | bwb_S0-DFL-028=sue		2	accept
+15	R4	latinworks06wycl=chaym | bwb_S0-DFL-028=chaym | iohanniswyclifd00mattgoog=chaynty		3	plate
+48	R5	latinworks06wycl=chaym | bwb_S0-DFL-028=chaym | iohanniswyclifd00mattgoog=chaym		3	plate
+66	R5	latinworks06wycl=chaym | bwb_S0-DFL-028=chaym | iohanniswyclifd00mattgoog=chaym		3	plate
+79	R5	latinworks06wycl=niniue | bwb_S0-DFL-028=niniue | iohanniswyclifd00mattgoog=niniue		3	plate
+86	R5	latinworks06wycl=niniue | bwb_S0-DFL-028=niniue | iohanniswyclifd00mattgoog=niniue		3	plate
+114	R5	latinworks06wycl=persas | bwb_S0-DFL-028=persas | iohanniswyclifd00mattgoog=persas		3	plate
+141	R5	latinworks06wycl=latinis | bwb_S0-DFL-028=latinis | iohanniswyclifd00mattgoog=latinis		3	plate
+165	R3	latinworks06wycl=micio | bwb_S0-DFL-028=inicio | iohanniswyclifd00mattgoog=inicioy		3	plate
+185	R5	latinworks06wycl=uiii | bwb_S0-DFL-028=uiii | iohanniswyclifd00mattgoog=uiii		3	plate
+209	R5	latinworks06wycl=gen | bwb_S0-DFL-028=gen | iohanniswyclifd00mattgoog=gen		3	plate
+211	R2	latinworks06wycl=10 | bwb_S0-DFL-028=10 | iohanniswyclifd00mattgoog=lo		3	accept

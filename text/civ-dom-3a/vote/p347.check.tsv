@@ -1,0 +1,11 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks06wycl=pontiticum		1	plate
+28	R3	latinworks06wycl=et | bwb_S0-DFL-028=det | iohanniswyclifd00mattgoog=et		3	plate
+99	DEL	latinworks06wycl=5 | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+106	R3	latinworks06wycl=dominus | bwb_S0-DFL-028=dominus | iohanniswyclifd00mattgoog=dommus		3	plate
+111	R2	latinworks06wycl=qiiomam | bwb_S0-DFL-028=quoniam | iohanniswyclifd00mattgoog=quoniam		3	accept
+179	R4a	latinworks06wycl=diffmire | bwb_S0-DFL-028=diffinire | iohanniswyclifd00mattgoog=diffmire		3	accept
+207	R3	latinworks06wycl=xliii | bwb_S0-DFL-028=xlii | iohanniswyclifd00mattgoog=xliii		3	plate
+215	R5	latinworks06wycl=romana | bwb_S0-DFL-028=romana | iohanniswyclifd00mattgoog=romana		3	plate
+267	R5	latinworks06wycl=autentificacionis | bwb_S0-DFL-028=autentificacionis | iohanniswyclifd00mattgoog=autentificacionis		3	plate
+272	R4	latinworks06wycl=iudicii | bwb_S0-DFL-028=iudiciiiohn | iohanniswyclifd00mattgoog=iudiciiiohn		3	plate

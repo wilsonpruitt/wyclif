@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=secunda | bwb_S0-DFL-028=secunda		2	accept
+13	R2	latinworks06wycl=exiit | bwb_S0-DFL-028=fuiit | iohanniswyclifd00mattgoog=exiit		3	accept
+15	R2	latinworks06wycl=quod | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=quod		3	accept
+17	R2	latinworks06wycl=proprietatis | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=proprictatis		3	accept
+32	R2	latinworks06wycl=cptam | bwb_S0-DFL-028=quam | iohanniswyclifd00mattgoog=quam		3	accept
+107	R5	latinworks06wycl=consumptibilium | bwb_S0-DFL-028=consumptibilium | iohanniswyclifd00mattgoog=consumptibilium		3	plate
+122	R2	latinworks06wycl=rir | bwb_S0-DFL-028=uir | iohanniswyclifd00mattgoog=uir		3	accept
+132	R5	latinworks06wycl=inteilexit | bwb_S0-DFL-028=inteilexit | iohanniswyclifd00mattgoog=inteilexit		3	plate
+173	R3	latinworks06wycl=xliii | bwb_S0-DFL-028=xlii | iohanniswyclifd00mattgoog=xliii		3	plate
+225	R5	latinworks06wycl=prestarius | bwb_S0-DFL-028=prestarius | iohanniswyclifd00mattgoog=prestarius		3	plate
+227	R5	latinworks06wycl=conductorius | bwb_S0-DFL-028=conductorius | iohanniswyclifd00mattgoog=conductorius		3	plate
+231	R5	latinworks06wycl=usibilis | bwb_S0-DFL-028=usibilis | iohanniswyclifd00mattgoog=usibilis		3	plate
+244	R5	latinworks06wycl=dominabili | bwb_S0-DFL-028=dominabili | iohanniswyclifd00mattgoog=dominabili		3	plate
+270	R5	latinworks06wycl=adam | bwb_S0-DFL-028=adam | iohanniswyclifd00mattgoog=adam		3	plate

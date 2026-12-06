@@ -1,0 +1,9 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks06wycl=q		1	plate
+1	EDGE	latinworks06wycl=ex | bwb_S0-DFL-028=ex		2	accept
+53	R3	latinworks06wycl=ghristi | bwb_S0-DFL-028=christi | iohanniswyclifd00mattgoog=christi		3	plate
+73	R3	latinworks06wycl=habitu | bwb_S0-DFL-028=habitu | iohanniswyclifd00mattgoog=habituy		3	plate
+110	R3	latinworks06wycl=iactu | bwb_S0-DFL-028=actu | iohanniswyclifd00mattgoog=actu		3	plate
+166	R3	latinworks06wycl=perliceret | bwb_S0-DFL-028=perficeret | iohanniswyclifd00mattgoog=perficeret		3	plate
+244	R5	latinworks06wycl=insuffocati | bwb_S0-DFL-028=insuffocati | iohanniswyclifd00mattgoog=insuftocati		3	plate
+278	R5	latinworks06wycl=iesu | bwb_S0-DFL-028=iesu | iohanniswyclifd00mattgoog=iesu		3	plate

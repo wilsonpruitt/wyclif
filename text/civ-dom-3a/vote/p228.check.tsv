@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+13	R4a	latinworks06wycl=ordmatur | bwb_S0-DFL-028=ordinatur | iohanniswyclifd00mattgoog=ordmatur		3	accept
+16	R4	latinworks06wycl=ie | bwb_S0-DFL-028=de | iohanniswyclifd00mattgoog=∅		3	plate
+46	R4	latinworks06wycl=iii | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=iip		3	plate
+49	R5	latinworks06wycl=uiii | bwb_S0-DFL-028=uiii | iohanniswyclifd00mattgoog=uiip		3	plate
+50	DEL	latinworks06wycl=to | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+94	DEL	latinworks06wycl=no | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+101	R4	latinworks06wycl=yei | bwb_S0-DFL-028=uel | iohanniswyclifd00mattgoog=gi		3	plate
+102	R5	latinworks06wycl=iomigerium | bwb_S0-DFL-028=domigerium | iohanniswyclifd00mattgoog=domigerium		3	plate
+128	DEL	latinworks06wycl=be | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+178	R5	latinworks06wycl=necessttamur | bwb_S0-DFL-028=necessitamur | iohanniswyclifd00mattgoog=necessitamur		3	plate
+221	R3	latinworks06wycl=nomini | bwb_S0-DFL-028=homini | iohanniswyclifd00mattgoog=hommi		3	plate
+225	R5	latinworks06wycl=beatudinem | bwb_S0-DFL-028=beatudinem | iohanniswyclifd00mattgoog=beatudmem		3	plate
+226	R4a	latinworks06wycl=m | bwb_S0-DFL-028=in | iohanniswyclifd00mattgoog=m		3	accept
+228	R4	latinworks06wycl=recp | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=cp		3	plate
+253	R5	latinworks06wycl=adam | bwb_S0-DFL-028=adam | iohanniswyclifd00mattgoog=adam		3	plate

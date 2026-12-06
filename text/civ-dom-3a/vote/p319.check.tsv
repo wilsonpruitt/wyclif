@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+19	R2	latinworks06wycl=quasi | bwb_S0-DFL-028=guast | iohanniswyclifd00mattgoog=quasi		3	accept
+20	R5	latinworks06wycl=cyrografo | bwb_S0-DFL-028=cyrografo | iohanniswyclifd00mattgoog=cyrografo		3	plate
+22	R2	latinworks06wycl=itt | bwb_S0-DFL-028=ut | iohanniswyclifd00mattgoog=ut		3	accept
+25	R2	latinworks06wycl=sp | bwb_S0-DFL-028=sponte | iohanniswyclifd00mattgoog=spcnte		3	accept
+26	DEL	latinworks06wycl=nte | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+47	R3	latinworks06wycl=99 | bwb_S0-DFL-028=39 | iohanniswyclifd00mattgoog=igy		3	plate
+79	R5	latinworks06wycl=indentura | bwb_S0-DFL-028=indentura | iohanniswyclifd00mattgoog=indentura		3	plate
+94	R3	latinworks06wycl=ghristus | bwb_S0-DFL-028=christus | iohanniswyclifd00mattgoog=christus		3	plate
+117	R5	latinworks06wycl=cyrografum | bwb_S0-DFL-028=1icyrografum | iohanniswyclifd00mattgoog=cyrografum		3	plate
+142	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+143	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate
+159	R3	latinworks06wycl=ghristus | bwb_S0-DFL-028=christus | iohanniswyclifd00mattgoog=christus		3	plate
+189	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate
+196	R3	latinworks06wycl=pro | bwb_S0-DFL-028=pro | iohanniswyclifd00mattgoog=ibpro		3	plate
+239	R5	latinworks06wycl=apostastancium | bwb_S0-DFL-028=apostastancium | iohanniswyclifd00mattgoog=apostastancium		3	plate
+264	R5	latinworks06wycl=cyrografum | bwb_S0-DFL-028=cyrografum | iohanniswyclifd00mattgoog=cyrografum		3	plate
+286	R5	latinworks06wycl=cyrografum | bwb_S0-DFL-028=cyrografum | iohanniswyclifd00mattgoog=cyrografum		3	plate
+297	R5	latinworks06wycl=adam | bwb_S0-DFL-028=adam | iohanniswyclifd00mattgoog=adam		3	plate

@@ -1,0 +1,11 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks06wycl=aput | bwb_S0-DFL-028=aput		2	plate
+1	EDGE	latinworks06wycl=eos | bwb_S0-DFL-028=eos		2	accept
+39	DEL	latinworks06wycl=e | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+60	R3	latinworks06wycl=dicere | bwb_S0-DFL-028=dicere | iohanniswyclifd00mattgoog=icere		3	plate
+64	R5	latinworks06wycl=usibili | bwb_S0-DFL-028=usibili | iohanniswyclifd00mattgoog=usibili		3	plate
+81	R5	latinworks06wycl=gando | bwb_S0-DFL-028=gando | iohanniswyclifd00mattgoog=gando		3	plate
+97	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate
+103	DEL	latinworks06wycl=a | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+247	R5	latinworks06wycl=dominabilis | bwb_S0-DFL-028=dominabilis | iohanniswyclifd00mattgoog=dominabilis		3	plate
+272	R5	latinworks06wycl=porphyrii | bwb_S0-DFL-028=porphyrii | iohanniswyclifd00mattgoog=porphyrti		3	plate

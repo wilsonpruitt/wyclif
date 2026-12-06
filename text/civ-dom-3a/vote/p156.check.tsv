@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+7	R3	latinworks06wycl=multo | bwb_S0-DFL-028=multo | iohanniswyclifd00mattgoog=mulio		3	plate
+17	R3	latinworks06wycl=qiiod | bwb_S0-DFL-028=quod | iohanniswyclifd00mattgoog=quod		3	plate
+77	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate
+79	R5	latinworks06wycl=uii | bwb_S0-DFL-028=uii | iohanniswyclifd00mattgoog=uii		3	plate
+89	R2	latinworks06wycl=de | bwb_S0-DFL-028=deto | iohanniswyclifd00mattgoog=de		3	accept
+116	R5	latinworks06wycl=repperis | bwb_S0-DFL-028=repperis | iohanniswyclifd00mattgoog=repperis		3	plate
+145	R3	latinworks06wycl=ei | bwb_S0-DFL-028=et | iohanniswyclifd00mattgoog=ei		3	plate
+152	R5	latinworks06wycl=tipicam | bwb_S0-DFL-028=tipicam | iohanniswyclifd00mattgoog=tipicam		3	plate
+164	R5	latinworks06wycl=beda | bwb_S0-DFL-028=beda | iohanniswyclifd00mattgoog=beda		3	plate
+211	R5	latinworks06wycl=abrahe | bwb_S0-DFL-028=abrahe | iohanniswyclifd00mattgoog=abrahe		3	plate
+243	R5	latinworks06wycl=mititas | bwb_S0-DFL-028=mititas | iohanniswyclifd00mattgoog=mititas		3	plate
+250	R3	latinworks06wycl=ad | bwb_S0-DFL-028=ad | iohanniswyclifd00mattgoog=adso		3	plate
+290	R4	latinworks06wycl=persequerisy | bwb_S0-DFL-028=persequeris | iohanniswyclifd00mattgoog=persequerisy		3	plate
+292	THIN	latinworks06wycl=israhely | bwb_S0-DFL-028=israhel		2	plate
+293	EDGE	latinworks06wycl=quem | bwb_S0-DFL-028=quem		2	accept
+294	EDGE	latinworks06wycl=persequeris | bwb_S0-DFL-028=persequeris		2	accept
+295	EDGE	latinworks06wycl=canem | bwb_S0-DFL-028=canem		2	accept

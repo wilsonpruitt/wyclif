@@ -1,0 +1,27 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=cum | bwb_S0-DFL-028=cum		2	accept
+16	R5	latinworks06wycl=preponderancius | bwb_S0-DFL-028=preponderancius | iohanniswyclifd00mattgoog=preponderancius		3	plate
+45	R3	latinworks06wycl=per | bwb_S0-DFL-028=per | iohanniswyclifd00mattgoog=fer		3	plate
+88	R5	latinworks06wycl=auctorisatur | bwb_S0-DFL-028=auctorisatur | iohanniswyclifd00mattgoog=auctorisatur		3	plate
+164	R2	latinworks06wycl=1 | bwb_S0-DFL-028=ike | iohanniswyclifd00mattgoog=1		3	accept
+186	R5	latinworks06wycl=iesum | bwb_S0-DFL-028=iesum | iohanniswyclifd00mattgoog=iesum		3	plate
+222	R5	latinworks06wycl=x | bwb_S0-DFL-028=x | iohanniswyclifd00mattgoog=x		3	plate
+267	R5	latinworks06wycl=bonorumdomini | bwb_S0-DFL-028=bonorumdomini | iohanniswyclifd00mattgoog=bonorumdomini		3	plate
+273	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc		3	plate
+289	EDGE	latinworks06wycl=4		1	accept
+290	EDGE	latinworks06wycl=perspectissimam		1	accept
+291	EDGE	latinworks06wycl=cod		1	accept
+292	THIN	latinworks06wycl=ppiissimam		1	plate
+293	THIN	latinworks06wycl=perpiissimam		1	plate
+294	EDGE	latinworks06wycl=9		1	accept
+295	EDGE	latinworks06wycl=cod		1	accept
+296	EDGE	latinworks06wycl=ad		1	accept
+297	EDGE	latinworks06wycl=deest		1	accept
+298	EDGE	latinworks06wycl=24		1	accept
+299	EDGE	latinworks06wycl=cod		1	accept
+300	EDGE	latinworks06wycl=in		1	accept
+301	EDGE	latinworks06wycl=hominibus		1	accept
+302	EDGE	latinworks06wycl=26		1	accept
+303	EDGE	latinworks06wycl=cod		1	accept
+304	EDGE	latinworks06wycl=ad		1	accept
+305	EDGE	latinworks06wycl=deest		1	accept

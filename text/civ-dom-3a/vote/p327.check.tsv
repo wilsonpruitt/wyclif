@@ -1,0 +1,10 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=et		1	accept
+1	EDGE	latinworks06wycl=patet		1	accept
+2	THIN	latinworks06wycl=qnod		1	plate
+24	R3	latinworks06wycl=et | bwb_S0-DFL-028=det | iohanniswyclifd00mattgoog=3et		3	plate
+64	R4	latinworks06wycl=incapacitas | bwb_S0-DFL-028=inrocapacitas | iohanniswyclifd00mattgoog=intocapacitas		3	plate
+195	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+202	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+215	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+258	R5	latinworks06wycl=correlaria | bwb_S0-DFL-028=correlaria | iohanniswyclifd00mattgoog=correlaria		3	plate

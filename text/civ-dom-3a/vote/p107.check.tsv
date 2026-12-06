@@ -1,0 +1,13 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=inpunes		1	accept
+1	THIN	latinworks06wycl=permittuhtur		1	plate
+25	R2	latinworks06wycl=sensinn | bwb_S0-DFL-028=sensum | iohanniswyclifd00mattgoog=sensum		3	accept
+27	R4	latinworks06wycl=inbtelligerent | bwb_S0-DFL-028=intelligerent | iohanniswyclifd00mattgoog=inbtelligerent		3	plate
+29	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc		3	plate
+118	R5	latinworks06wycl=ortodoxa | bwb_S0-DFL-028=ortodoxa | iohanniswyclifd00mattgoog=ortodoxa		3	plate
+129	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate
+137	DEL	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+143	R5	latinworks06wycl=iii | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=iii		3	plate
+149	R3	latinworks06wycl=exit | bwb_S0-DFL-028=euxiit | iohanniswyclifd00mattgoog=exilt		3	plate
+165	R5	latinworks06wycl=directiuo | bwb_S0-DFL-028=directiuo | iohanniswyclifd00mattgoog=directiuo		3	plate
+173	R5	latinworks06wycl=lxuiii | bwb_S0-DFL-028=lxuiii | iohanniswyclifd00mattgoog=lxuiii		3	plate

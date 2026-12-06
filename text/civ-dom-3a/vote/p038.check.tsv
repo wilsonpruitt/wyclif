@@ -1,0 +1,9 @@
+pos	rule	forms	support	voters	resolution
+6	R5	latinworks06wycl=dampnificabitur | bwb_S0-DFL-028=dampnificabitur | iohanniswyclifd00mattgoog=dampnificabitur		3	plate
+61	R2	latinworks06wycl=capitulo | bwb_S0-DFL-028=catercio | iohanniswyclifd00mattgoog=capitulo		3	accept
+62	DEL	latinworks06wycl=us | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+63	R2	latinworks06wycl=tercio | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=tercio		3	accept
+123	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+212	R4a	latinworks06wycl=essc | bwb_S0-DFL-028=esse | iohanniswyclifd00mattgoog=essc		3	accept
+233	DEL	latinworks06wycl=of | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+290	R5	latinworks06wycl=strictitudinem | bwb_S0-DFL-028=strictitudinem | iohanniswyclifd00mattgoog=striciitudinem		3	plate

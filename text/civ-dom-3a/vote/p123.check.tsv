@@ -1,0 +1,13 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=exemplificando | bwb_S0-DFL-028=exemplificando		2	accept
+1	EDGE	latinworks06wycl=omnem | bwb_S0-DFL-028=omnem		2	accept
+2	EDGE	latinworks06wycl=aliam | bwb_S0-DFL-028=aliam		2	accept
+3	THIN	latinworks06wycl=uitam | bwb_S0-DFL-028=yitam		2	plate
+12	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+52	R5	latinworks06wycl=strictitudine | bwb_S0-DFL-028=strictitudine | iohanniswyclifd00mattgoog=strictitudine		3	plate
+63	R3	latinworks06wycl=ghristi | bwb_S0-DFL-028=christi | iohanniswyclifd00mattgoog=christi		3	plate
+71	R4	latinworks06wycl=uidetur | bwb_S0-DFL-028=rouidetur | iohanniswyclifd00mattgoog=rouidetur		3	plate
+76	R3	latinworks06wycl=ghristi | bwb_S0-DFL-028=christi | iohanniswyclifd00mattgoog=christi		3	plate
+151	R5	latinworks06wycl=specificis | bwb_S0-DFL-028=specificis | iohanniswyclifd00mattgoog=specificis		3	plate
+176	R3	latinworks06wycl=ghristi | bwb_S0-DFL-028=christi | iohanniswyclifd00mattgoog=christi		3	plate
+243	DEL	latinworks06wycl=n | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept

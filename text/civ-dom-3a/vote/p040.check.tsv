@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+17	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+50	R2	latinworks06wycl=in | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=in		3	accept
+51	R2	latinworks06wycl=accionibus | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=accionibus		3	accept
+61	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+77	R5	latinworks06wycl=agenciis | bwb_S0-DFL-028=agenciis | iohanniswyclifd00mattgoog=agenciis		3	plate
+81	R5	latinworks06wycl=agencie | bwb_S0-DFL-028=agencie | iohanniswyclifd00mattgoog=agencie		3	plate
+92	R2	latinworks06wycl=quis | bwb_S0-DFL-028=quis | iohanniswyclifd00mattgoog=∅		3	accept
+182	R5	latinworks06wycl=mititas | bwb_S0-DFL-028=mititas | iohanniswyclifd00mattgoog=mititas		3	plate
+228	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+244	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+261	R3	latinworks06wycl=delectetur | bwb_S0-DFL-028=delectetur | iohanniswyclifd00mattgoog=deiectetur		3	plate
+307	EDGE	latinworks06wycl=beniuolencie | bwb_S0-DFL-028=beniuolencie		2	accept
+308	EDGE	latinworks06wycl=si | bwb_S0-DFL-028=si		2	accept
+309	EDGE	latinworks06wycl=tam | bwb_S0-DFL-028=tam		2	accept

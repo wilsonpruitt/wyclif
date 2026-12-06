@@ -80,8 +80,8 @@ META = {  # per volume: what the scaffold cannot derive
     'civ-dom-3a': dict(work_la='Tractatus de civili dominio, liber tercius', work_en='On Civil Lordship, Book III',
                        short='De civ. dom. III', editor='Johann Loserth', year=1903, label='De civili dominio III',
                        pilot='pilots/wyc-ecclesia-01a.md',
-                       # tome 1 of Book III (Wyclif Society 1903); scope so far: chapter I (pp. 1-13.13), for the
-                       # definition of religio that De apostasia c. 1 cites (A01a-5). Short English side-notes in the
+                       # tome 1 of Book III (Wyclif Society 1903): chapters I-XVIII, pp. 1-376 (chapter I done 2026-12-01
+                       # for De apostasia c. 1, A01a-5; the rest from 2026-12-05). Short English side-notes in the
                        # right margin: dropped here as on every B+ volume so far (reversible)
                        sidenotes=False),
 }

@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+29	R5	latinworks06wycl=dominabili | bwb_S0-DFL-028=dominabili | iohanniswyclifd00mattgoog=dominabili		3	plate
+32	R3	latinworks06wycl=eius | bwb_S0-DFL-028=elus | iohanniswyclifd00mattgoog=eius		3	plate
+35	R5	latinworks06wycl=aggregatiuas | bwb_S0-DFL-028=aggregatiuas | iohanniswyclifd00mattgoog=aggregatiuas		3	plate
+66	R5	latinworks06wycl=dominabili | bwb_S0-DFL-028=dominabili | iohanniswyclifd00mattgoog=dominabili		3	plate
+96	R5	latinworks06wycl=intensiuas | bwb_S0-DFL-028=intensiuas | iohanniswyclifd00mattgoog=intensiuas		3	plate
+150	R2	latinworks06wycl=proprietario | bwb_S0-DFL-028=proprietario | iohanniswyclifd00mattgoog=proprie20		3	accept
+234	R5	latinworks06wycl=ingrossatur | bwb_S0-DFL-028=ingrossatur | iohanniswyclifd00mattgoog=ingrossatur		3	plate
+243	R5	latinworks06wycl=usibilium | bwb_S0-DFL-028=usibilium | iohanniswyclifd00mattgoog=usibilium		3	plate
+260	R5	latinworks06wycl=usibilis | bwb_S0-DFL-028=usibilis | iohanniswyclifd00mattgoog=usibilis		3	plate
+264	R5	latinworks06wycl=iii | bwb_S0-DFL-028=ill | iohanniswyclifd00mattgoog=iii		3	plate
+266	R5	latinworks06wycl=x | bwb_S0-DFL-028=x | iohanniswyclifd00mattgoog=x		3	plate
+298	R2	latinworks06wycl=fuit | bwb_S0-DFL-028=fuit | iohanniswyclifd00mattgoog=fiiit		3	accept
+308	EDGE	latinworks06wycl=ghristus		1	accept
+309	EDGE	latinworks06wycl=primeuum		1	accept
+310	EDGE	latinworks06wycl=statum		1	accept

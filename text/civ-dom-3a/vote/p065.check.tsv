@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+15	R3	latinworks06wycl=1 | bwb_S0-DFL-028=1 | iohanniswyclifd00mattgoog=i		3	plate
+45	R5	latinworks06wycl=zach | bwb_S0-DFL-028=zach | iohanniswyclifd00mattgoog=zach		3	plate
+109	R2	latinworks06wycl=gui | bwb_S0-DFL-028=cui | iohanniswyclifd00mattgoog=cui		3	accept
+112	R5	latinworks06wycl=liii | bwb_S0-DFL-028=liii | iohanniswyclifd00mattgoog=liii		3	plate
+144	INS	26	2	3	accept
+153	R5	latinworks06wycl=zach | bwb_S0-DFL-028=zach | iohanniswyclifd00mattgoog=zach		3	plate
+175	DEL	latinworks06wycl=e | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+185	R3	latinworks06wycl=ht | bwb_S0-DFL-028=fit | iohanniswyclifd00mattgoog=nt		3	plate
+191	R5	latinworks06wycl=regnacione | bwb_S0-DFL-028=regnacione | iohanniswyclifd00mattgoog=regnacione		3	plate
+194	R5	latinworks06wycl=nullicubi | bwb_S0-DFL-028=nullicubi | iohanniswyclifd00mattgoog=nullicubi		3	plate
+210	R5	latinworks06wycl=regnacionem | bwb_S0-DFL-028=regnacionem | iohanniswyclifd00mattgoog=regnacionem		3	plate
+225	R3	latinworks06wycl=ghristus | bwb_S0-DFL-028=christus | iohanniswyclifd00mattgoog=christus		3	plate
+240	R3	latinworks06wycl=ghristi | bwb_S0-DFL-028=christi | iohanniswyclifd00mattgoog=christi		3	plate
+260	R5	latinworks06wycl=iii | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=iii		3	plate
+262	R5	latinworks06wycl=iii | bwb_S0-DFL-028=ill | iohanniswyclifd00mattgoog=iii		3	plate
+307	R5	latinworks06wycl=equiparanciam | bwb_S0-DFL-028=equiparanciam | iohanniswyclifd00mattgoog=equiparanciam		3	plate
+315	R3	latinworks06wycl=ghristus | bwb_S0-DFL-028=christus | iohanniswyclifd00mattgoog=christus		3	plate

@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=cleri		1	accept
+1	THIN	latinworks06wycl=mortiricacione		1	plate
+9	R5	latinworks06wycl=perquisicio | bwb_S0-DFL-028=perquisicio | iohanniswyclifd00mattgoog=perquisicio		3	plate
+15	R5	latinworks06wycl=sempersit | bwb_S0-DFL-028=sempersit | iohanniswyclifd00mattgoog=sempersit		3	plate
+17	DEL	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+19	R5	latinworks06wycl=adfaciendum | bwb_S0-DFL-028=adfaciendum | iohanniswyclifd00mattgoog=adfaciendum		3	plate
+31	R5	latinworks06wycl=perquisicionem | bwb_S0-DFL-028=perquisicionem | iohanniswyclifd00mattgoog=perquisicionem		3	plate
+34	R5	latinworks06wycl=turbatiuam | bwb_S0-DFL-028=turbatiuam | iohanniswyclifd00mattgoog=turbatiuam		3	plate
+39	R2	latinworks06wycl=sunt | bwb_S0-DFL-028=sunt | iohanniswyclifd00mattgoog=∅		3	accept
+40	R2	latinworks06wycl=de | bwb_S0-DFL-028=de | iohanniswyclifd00mattgoog=∅		3	accept
+195	R3	latinworks06wycl=we | bwb_S0-DFL-028=si | iohanniswyclifd00mattgoog=si		3	plate
+198	R4a	latinworks06wycl=m | bwb_S0-DFL-028=in | iohanniswyclifd00mattgoog=m		3	accept
+202	R3	latinworks06wycl=dona | bwb_S0-DFL-028=bona | iohanniswyclifd00mattgoog=bona		3	plate
+213	R3	latinworks06wycl=patrie | bwb_S0-DFL-028=patrie | iohanniswyclifd00mattgoog=patne		3	plate
+258	R5	latinworks06wycl=paruipensionis | bwb_S0-DFL-028=paruipensionis | iohanniswyclifd00mattgoog=paruipensionis		3	plate

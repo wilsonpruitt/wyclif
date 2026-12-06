@@ -1,0 +1,11 @@
+pos	rule	forms	support	voters	resolution
+65	R5	latinworks06wycl=abraham | bwb_S0-DFL-028=abraham | iohanniswyclifd00mattgoog=abraham		3	plate
+67	R5	latinworks06wycl=uiii | bwb_S0-DFL-028=uiii | iohanniswyclifd00mattgoog=uiii		3	plate
+100	R5	latinworks06wycl=egipciorum | bwb_S0-DFL-028=egipciorum | iohanniswyclifd00mattgoog=egipciorum		3	plate
+176	R5	latinworks06wycl=finees | bwb_S0-DFL-028=finees | iohanniswyclifd00mattgoog=finees		3	plate
+179	R3	latinworks06wycl=elus | bwb_S0-DFL-028=zelus | iohanniswyclifd00mattgoog=selus		3	plate
+242	R2	latinworks06wycl=perfecte | bwb_S0-DFL-028=perfecte | iohanniswyclifd00mattgoog=per30		3	accept
+250	DEL	latinworks06wycl=are | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+285	R3	latinworks06wycl=precedentes | bwb_S0-DFL-028=precedentes | iohanniswyclifd00mattgoog=cedentes		3	plate
+297	EDGE	latinworks06wycl=tempore | bwb_S0-DFL-028=tempore		2	accept
+298	THIN	latinworks06wycl=uestigiantes | bwb_S0-DFL-028=uestigiantes		2	plate

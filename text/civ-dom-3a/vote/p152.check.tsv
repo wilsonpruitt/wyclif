@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+24	R4	latinworks06wycl=ut | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=m		3	plate
+70	R3	latinworks06wycl=m | bwb_S0-DFL-028=in | iohanniswyclifd00mattgoog=i		3	plate
+78	R2	latinworks06wycl=et | bwb_S0-DFL-028=et | iohanniswyclifd00mattgoog=∅		3	accept
+106	R2	latinworks06wycl=est | bwb_S0-DFL-028=est | iohanniswyclifd00mattgoog=6st		3	accept
+110	R4a	latinworks06wycl=m | bwb_S0-DFL-028=in | iohanniswyclifd00mattgoog=m		3	accept
+188	R5	latinworks06wycl=abraham | bwb_S0-DFL-028=abraham | iohanniswyclifd00mattgoog=abraham		3	plate
+207	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc		3	plate
+212	R5	latinworks06wycl=abrahe | bwb_S0-DFL-028=abrahe | iohanniswyclifd00mattgoog=abrahe		3	plate
+244	R2	latinworks06wycl=et | bwb_S0-DFL-028=et | iohanniswyclifd00mattgoog=etlb		3	accept
+275	EDGE	latinworks06wycl=paulinum		1	accept
+276	TAIL	Pauli6. Cod.: saxa latonia. 21. Cod.: sed quod. num	2	3	plate

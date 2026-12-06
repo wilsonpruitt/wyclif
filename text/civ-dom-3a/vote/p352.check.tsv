@@ -1,0 +1,13 @@
+pos	rule	forms	support	voters	resolution
+32	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc		3	plate
+40	R4	latinworks06wycl=el | bwb_S0-DFL-028=et | iohanniswyclifd00mattgoog=el		3	plate
+42	R3	latinworks06wycl=ei | bwb_S0-DFL-028=et | iohanniswyclifd00mattgoog=et		3	plate
+60	R3	latinworks06wycl=ghristus | bwb_S0-DFL-028=christus | iohanniswyclifd00mattgoog=christus		3	plate
+99	R5	latinworks06wycl=marc | bwb_S0-DFL-028=marc | iohanniswyclifd00mattgoog=marc		3	plate
+103	THIN	latinworks06wycl=quod | bwb_S0-DFL-028=quod		2	plate
+104	THIN	latinworks06wycl=uestitus | bwb_S0-DFL-028=uestitus		2	plate
+105	THIN	latinworks06wycl=erat | bwb_S0-DFL-028=erat		2	plate
+161	R5	latinworks06wycl=uiii | bwb_S0-DFL-028=uiii | iohanniswyclifd00mattgoog=uiii		3	plate
+192	R3	latinworks06wycl=loculos | bwb_S0-DFL-028=loculos | iohanniswyclifd00mattgoog=culos		3	plate
+210	R4a	latinworks06wycl=iude | bwb_S0-DFL-028=iude | iohanniswyclifd00mattgoog=lude		3	accept
+304	EDGE	latinworks06wycl=arma | bwb_S0-DFL-028=arma		2	accept

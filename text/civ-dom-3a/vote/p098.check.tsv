@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+9	R2	latinworks06wycl=gum | bwb_S0-DFL-028=cum | iohanniswyclifd00mattgoog=cum		3	accept
+19	R3	latinworks06wycl=ghristi | bwb_S0-DFL-028=christi | iohanniswyclifd00mattgoog=christi		3	plate
+54	DEL	latinworks06wycl=the | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+56	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+57	R5	latinworks06wycl=uiii | bwb_S0-DFL-028=uiii | iohanniswyclifd00mattgoog=uiii		3	plate
+72	R5	latinworks06wycl=repulit | bwb_S0-DFL-028=repulit | iohanniswyclifd00mattgoog=repulit		3	plate
+84	R3	latinworks06wycl=habent | bwb_S0-DFL-028=habent | iohanniswyclifd00mattgoog=habenti		3	plate
+142	DEL	latinworks06wycl=a | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+147	R3	latinworks06wycl=ghristi | bwb_S0-DFL-028=christi | iohanniswyclifd00mattgoog=christi		3	plate
+190	R5	latinworks06wycl=iesuchristi | bwb_S0-DFL-028=iesuchristi | iohanniswyclifd00mattgoog=iesuchristi		3	plate
+208	R5	latinworks06wycl=philocofinis | bwb_S0-DFL-028=philocofinis | iohanniswyclifd00mattgoog=philocofinis		3	plate
+210	R5	latinworks06wycl=philoreis | bwb_S0-DFL-028=philoreis | iohanniswyclifd00mattgoog=philoreis		3	plate
+248	R5	latinworks06wycl=pedagogiam | bwb_S0-DFL-028=pedagogiam | iohanniswyclifd00mattgoog=pedagogiam		3	plate
+260	R5	latinworks06wycl=micilium | bwb_S0-DFL-028=micilium | iohanniswyclifd00mattgoog=micilium		3	plate
+274	EDGE	latinworks06wycl=sequitur | bwb_S0-DFL-028=sequitur		2	accept

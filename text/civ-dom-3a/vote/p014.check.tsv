@@ -1,0 +1,30 @@
+pos	rule	forms	support	voters	resolution
+25	R3	latinworks06wycl=diuis | bwb_S0-DFL-028=diuisio | iohanniswyclifd00mattgoog=diuisio		3	plate
+26	R3	latinworks06wycl=in | bwb_S0-DFL-028=in | iohanniswyclifd00mattgoog=iu		3	plate
+34	R2	latinworks06wycl=rehgionum | bwb_S0-DFL-028=wor | iohanniswyclifd00mattgoog=religionum		3	accept
+96	R5	latinworks06wycl=iesu | bwb_S0-DFL-028=iesu | iohanniswyclifd00mattgoog=iesu		3	plate
+102	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+118	R3	latinworks06wycl=cor | bwb_S0-DFL-028=11 | iohanniswyclifd00mattgoog=cor		3	plate
+119	R4	latinworks06wycl=y | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=i		3	plate
+120	R2	latinworks06wycl=ii | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=ii		3	accept
+122	R4a	latinworks06wycl=iii | bwb_S0-DFL-028=ili | iohanniswyclifd00mattgoog=iii		3	accept
+124	R2	latinworks06wycl=cum | bwb_S0-DFL-028=cum | iohanniswyclifd00mattgoog=cim		3	accept
+129	R3	latinworks06wycl=elus | bwb_S0-DFL-028=zelus | iohanniswyclifd00mattgoog=elus		3	plate
+146	THIN	latinworks06wycl=pauli | bwb_S0-DFL-028=pauli		2	plate
+147	THIN	latinworks06wycl=aliusautem | bwb_S0-DFL-028=aliusautem		2	plate
+150	R5	latinworks06wycl=apollo | bwb_S0-DFL-028=apollo | iohanniswyclifd00mattgoog=apolloy		3	plate
+196	R4	latinworks06wycl=baptiauit | bwb_S0-DFL-028=baptizauit | iohanniswyclifd00mattgoog=baptiauit		3	plate
+200	R5	latinworks06wycl=gayum | bwb_S0-DFL-028=gayum | iohanniswyclifd00mattgoog=gayum		3	plate
+209	R3	latinworks06wycl=baptiati | bwb_S0-DFL-028=baptizati | iohanniswyclifd00mattgoog=baptiati		3	plate
+211	R3	latinworks06wycl=i | bwb_S0-DFL-028=1 | iohanniswyclifd00mattgoog=i		3	plate
+213	R2	latinworks06wycl=1 | bwb_S0-DFL-028=1 | iohanniswyclifd00mattgoog=p		3	accept
+273	R5	latinworks06wycl=paulinus | bwb_S0-DFL-028=paulinus | iohanniswyclifd00mattgoog=paulinus		3	plate
+274	R4a	latinworks06wycl=aiius | bwb_S0-DFL-028=alius | iohanniswyclifd00mattgoog=aiius		3	accept
+275	R5	latinworks06wycl=apollonius | bwb_S0-DFL-028=apollonius | iohanniswyclifd00mattgoog=apouonius		3	plate
+307	THIN	latinworks06wycl=solemmus | bwb_S0-DFL-028=solemnzus		2	plate
+308	EDGE	latinworks06wycl=meus | bwb_S0-DFL-028=meus		2	accept
+309	EDGE	latinworks06wycl=cod | bwb_S0-DFL-028=cod		2	accept
+310	THIN	latinworks06wycl=nimis | bwb_S0-DFL-028=nimts		2	plate
+311	EDGE	latinworks06wycl=23 | bwb_S0-DFL-028=23		2	accept
+312	EDGE	latinworks06wycl=christi | bwb_S0-DFL-028=christi		2	accept
+313	EDGE	latinworks06wycl=adde | bwb_S0-DFL-028=adde		2	accept

@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+5.1	86	308	SUB	bt=pecunia | fordham= | vote=peccunia
+5.2	88	227	SUB	bt=appropient; | fordham= | vote=approprient
+5.3	90	58	BT-ONLY	bt=8: | fordham= | vote=
+5.4	94	230	SUB	bt=ad | fordham= | vote=ac
+5.5	95	41	SUB	bt=convivia | fordham= | vote=conriuia
+5.6	95	277	SUB	bt=pondera, | fordham= | vote=ponderay
+5.7	98	141	BT-ONLY	bt=a | fordham= | vote=
+5.8	100	137	BT-ONLY	bt=20 | fordham= | vote=

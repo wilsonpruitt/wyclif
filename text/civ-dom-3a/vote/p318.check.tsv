@@ -1,0 +1,32 @@
+pos	rule	forms	support	voters	resolution
+2	R5	latinworks06wycl=onesimo | bwb_S0-DFL-028=onesimo | iohanniswyclifd00mattgoog=onesimo		3	plate
+7	R4	latinworks06wycl=sif | bwb_S0-DFL-028=si | iohanniswyclifd00mattgoog=sif		3	plate
+34	R2	latinworks06wycl=quia | bwb_S0-DFL-028=quia | iohanniswyclifd00mattgoog=∅		3	accept
+35	R2	latinworks06wycl=ex | bwb_S0-DFL-028=ex | iohanniswyclifd00mattgoog=∅		3	accept
+43	R3	latinworks06wycl=portare | bwb_S0-DFL-028=portare | iohanniswyclifd00mattgoog=uy		3	plate
+64	R3	latinworks06wycl=fi | bwb_S0-DFL-028=fi | iohanniswyclifd00mattgoog=lit		3	plate
+65	R6	latinworks06wycl=t | bwb_S0-DFL-028=t | iohanniswyclifd00mattgoog=∅		3	plate
+119	R4	latinworks06wycl=nosi | bwb_S0-DFL-028=nos | iohanniswyclifd00mattgoog=nosi		3	plate
+152	R5	latinworks06wycl=exod | bwb_S0-DFL-028=exod | iohanniswyclifd00mattgoog=exod		3	plate
+154	R3	latinworks06wycl=11 | bwb_S0-DFL-028=11 | iohanniswyclifd00mattgoog=ii		3	plate
+155	R2	latinworks06wycl=19 | bwb_S0-DFL-028=19 | iohanniswyclifd00mattgoog=ig		3	accept
+156	R3	latinworks06wycl=quod | bwb_S0-DFL-028=quod | iohanniswyclifd00mattgoog=qiiod		3	plate
+164	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc		3	plate
+171	R5	latinworks06wycl=abraham | bwb_S0-DFL-028=abraham | iohanniswyclifd00mattgoog=abraham		3	plate
+186	R5	latinworks06wycl=rom | bwb_S0-DFL-028=rom | iohanniswyclifd00mattgoog=rom		3	plate
+187	R5	latinworks06wycl=uiii | bwb_S0-DFL-028=uiii | iohanniswyclifd00mattgoog=uiii		3	plate
+197	R5	latinworks06wycl=indenturam | bwb_S0-DFL-028=indenturam | iohanniswyclifd00mattgoog=indenturam		3	plate
+206	R4	latinworks06wycl=cyrographum | bwb_S0-DFL-028=cyrographum | iohanniswyclifd00mattgoog=cyro25		3	plate
+212	R5	latinworks06wycl=cyrographus | bwb_S0-DFL-028=cyrographus | iohanniswyclifd00mattgoog=cyrographus		3	plate
+214	R5	latinworks06wycl=cyrographum | bwb_S0-DFL-028=cyrographum | iohanniswyclifd00mattgoog=cyrographum		3	plate
+217	R5	latinworks06wycl=cyror | bwb_S0-DFL-028=cyror | iohanniswyclifd00mattgoog=cyror		3	plate
+220	R5	latinworks06wycl=graphum | bwb_S0-DFL-028=graphum | iohanniswyclifd00mattgoog=graphum		3	plate
+225	R5	latinworks06wycl=cyrografus | bwb_S0-DFL-028=cyrografus | iohanniswyclifd00mattgoog=cyrografus		3	plate
+254	R5	latinworks06wycl=coloss | bwb_S0-DFL-028=coloss | iohanniswyclifd00mattgoog=coloss		3	plate
+255	THIN	latinworks06wycl=ii | iohanniswyclifd00mattgoog=11		2	plate
+256	THIN	latinworks06wycl=13 | iohanniswyclifd00mattgoog=13		2	plate
+257	THIN	latinworks06wycl=15 | iohanniswyclifd00mattgoog=15		2	plate
+270	R3	latinworks06wycl=uos | bwb_S0-DFL-028=nos | iohanniswyclifd00mattgoog=nos		3	plate
+271	R5	latinworks06wycl=cyrographum | bwb_S0-DFL-028=cyrographum | iohanniswyclifd00mattgoog=cyrographum		3	plate
+296	R5	latinworks06wycl=uii | bwb_S0-DFL-028=uii | iohanniswyclifd00mattgoog=uii		3	plate
+297	R5	latinworks06wycl=cyrografum | bwb_S0-DFL-028=cyrografum | iohanniswyclifd00mattgoog=cyrografum		3	plate

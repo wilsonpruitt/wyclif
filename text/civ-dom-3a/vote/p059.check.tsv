@@ -1,0 +1,14 @@
+pos	rule	forms	support	voters	resolution
+17	R5	latinworks06wycl=t | bwb_S0-DFL-028=t | iohanniswyclifd00mattgoog=t		3	plate
+52	R5	latinworks06wycl=adam | bwb_S0-DFL-028=adam | iohanniswyclifd00mattgoog=adam		3	plate
+67	R2	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=i		3	accept
+155	R2	latinworks06wycl=qiiis | bwb_S0-DFL-028=quis | iohanniswyclifd00mattgoog=quis		3	accept
+174	R3	latinworks06wycl=predicat | bwb_S0-DFL-028=predicat | iohanniswyclifd00mattgoog=predicati		3	plate
+192	R5	latinworks06wycl=theaurum | bwb_S0-DFL-028=thezaurum | iohanniswyclifd00mattgoog=theaurum		3	plate
+222	R2	latinworks06wycl=qiiid | bwb_S0-DFL-028=quid | iohanniswyclifd00mattgoog=quid		3	accept
+249	R5	latinworks06wycl=infantilia | bwb_S0-DFL-028=infantilia | iohanniswyclifd00mattgoog=infantilia		3	plate
+261	R2	latinworks06wycl=qiiis | bwb_S0-DFL-028=quis | iohanniswyclifd00mattgoog=quis		3	accept
+280	R3	latinworks06wycl=sapiencia | bwb_S0-DFL-028=sapiencia | iohanniswyclifd00mattgoog=sapienda		3	plate
+283	R5	latinworks06wycl=ocultis | bwb_S0-DFL-028=ocultis | iohanniswyclifd00mattgoog=ocultis		3	plate
+285	R3	latinworks06wycl=o | bwb_S0-DFL-028=0 | iohanniswyclifd00mattgoog=∅		3	plate
+299	R5	latinworks06wycl=ysaiam | bwb_S0-DFL-028=ysaiam | iohanniswyclifd00mattgoog=ysaiam		3	plate

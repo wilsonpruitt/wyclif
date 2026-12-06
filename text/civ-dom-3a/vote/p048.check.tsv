@@ -1,0 +1,35 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=nec		1	accept
+1	EDGE	latinworks06wycl=dens		1	accept
+7	R5	latinworks06wycl=necessitans | bwb_S0-DFL-028=necessitans | iohanniswyclifd00mattgoog=necessitans		3	plate
+9	R5	latinworks06wycl=debitans | bwb_S0-DFL-028=debitans | iohanniswyclifd00mattgoog=debitans		3	plate
+66	R5	latinworks06wycl=wlstano | bwb_S0-DFL-028=wlstano | iohanniswyclifd00mattgoog=wlstano		3	plate
+68	R4	latinworks06wycl=claustonia | bwb_S0-DFL-028=ciieicais | iohanniswyclifd00mattgoog=claustonia		3	plate
+135	R5	latinworks06wycl=helizei | bwb_S0-DFL-028=helizei | iohanniswyclifd00mattgoog=helizei		3	plate
+138	R5	latinworks06wycl=recabite | bwb_S0-DFL-028=recabite | iohanniswyclifd00mattgoog=recabite		3	plate
+147	R5	latinworks06wycl=heremita | bwb_S0-DFL-028=heremita | iohanniswyclifd00mattgoog=heremita		3	plate
+156	R5	latinworks06wycl=cenobite | bwb_S0-DFL-028=cenobite | iohanniswyclifd00mattgoog=cenobite		3	plate
+161	R5	latinworks06wycl=anachorite | bwb_S0-DFL-028=anachorite | iohanniswyclifd00mattgoog=anachorite		3	plate
+210	R5	latinworks06wycl=x | bwb_S0-DFL-028=x | iohanniswyclifd00mattgoog=x		3	plate
+217	R5	latinworks06wycl=cornelii | bwb_S0-DFL-028=cornelii | iohanniswyclifd00mattgoog=cornelii		3	plate
+232	R2	latinworks06wycl=qui | bwb_S0-DFL-028=gui | iohanniswyclifd00mattgoog=qui		3	accept
+235	R2	latinworks06wycl=et | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=et		3	accept
+275	R2	latinworks06wycl=non | bwb_S0-DFL-028=mon | iohanniswyclifd00mattgoog=non		3	accept
+277	R5	latinworks06wycl=parificari | bwb_S0-DFL-028=parificari | iohanniswyclifd00mattgoog=parificari		3	plate
+295	THIN	latinworks06wycl=pre9		1	plate
+296	THIN	latinworks06wycl=clanstonia		1	plate
+297	EDGE	latinworks06wycl=ita		1	accept
+298	EDGE	latinworks06wycl=cod		1	accept
+299	EDGE	latinworks06wycl=rectius		1	accept
+300	EDGE	latinworks06wycl=ut		1	accept
+301	EDGE	latinworks06wycl=uidetur		1	accept
+302	EDGE	latinworks06wycl=de		1	accept
+303	EDGE	latinworks06wycl=claustro		1	accept
+304	EDGE	latinworks06wycl=nouo		1	accept
+305	EDGE	latinworks06wycl=24		1	accept
+306	EDGE	latinworks06wycl=cui		1	accept
+307	EDGE	latinworks06wycl=cod		1	accept
+308	EDGE	latinworks06wycl=cum		1	accept
+309	EDGE	latinworks06wycl=3i		1	accept
+310	EDGE	latinworks06wycl=cod		1	accept
+311	EDGE	latinworks06wycl=stabit		1	accept

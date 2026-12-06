@@ -1,0 +1,28 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks06wycl=rom | bwb_S0-DFL-028=rom		2	plate
+1	EDGE	latinworks06wycl=ui | bwb_S0-DFL-028=ui		2	accept
+2	EDGE	latinworks06wycl=1 | bwb_S0-DFL-028=1		2	accept
+3	EDGE	latinworks06wycl=2 | bwb_S0-DFL-028=2		2	accept
+4	EDGE	latinworks06wycl=medius | bwb_S0-DFL-028=medius		2	accept
+5	EDGE	latinworks06wycl=autem | bwb_S0-DFL-028=autem		2	accept
+46	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate
+49	R2	latinworks06wycl=tuum | bwb_S0-DFL-028=tuum | iohanniswyclifd00mattgoog=tiium		3	accept
+50	R3	latinworks06wycl=custodiy | bwb_S0-DFL-028=custodi | iohanniswyclifd00mattgoog=custodiy		3	plate
+55	R5	latinworks06wycl=accidiam | bwb_S0-DFL-028=accidiam | iohanniswyclifd00mattgoog=accidiam		3	plate
+67	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc		3	plate
+68	R2	latinworks06wycl=ix | bwb_S0-DFL-028=1x | iohanniswyclifd00mattgoog=ix		3	accept
+73	R5	latinworks06wycl=iii | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=iii		3	plate
+75	R3	latinworks06wycl=errim | bwb_S0-DFL-028=enim | iohanniswyclifd00mattgoog=enim		3	plate
+97	R5	latinworks06wycl=uadium | bwb_S0-DFL-028=uadium | iohanniswyclifd00mattgoog=uadium		3	plate
+106	R2	latinworks06wycl=gor | bwb_S0-DFL-028=cor | iohanniswyclifd00mattgoog=cor		3	accept
+153	R5	latinworks06wycl=uadiis | bwb_S0-DFL-028=uadiis | iohanniswyclifd00mattgoog=uadiis		3	plate
+181	DEL	latinworks06wycl=meriti | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+185	INS	meriti	2	3	accept
+192	R5	latinworks06wycl=thezaurum | bwb_S0-DFL-028=thezaurum | iohanniswyclifd00mattgoog=thezaurum		3	plate
+196	R5	latinworks06wycl=aput | bwb_S0-DFL-028=aput | iohanniswyclifd00mattgoog=aput		3	plate
+203	R5	latinworks06wycl=thi | bwb_S0-DFL-028=thi | iohanniswyclifd00mattgoog=thi		3	plate
+229	R5	latinworks06wycl=uadiat | bwb_S0-DFL-028=uadiat | iohanniswyclifd00mattgoog=uadiat		3	plate
+241	R5	latinworks06wycl=onesimo | bwb_S0-DFL-028=onesimo | iohanniswyclifd00mattgoog=onesimo		3	plate
+251	R5	latinworks06wycl=iii | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=iii		3	plate
+277	R5	latinworks06wycl=dan | bwb_S0-DFL-028=dan | iohanniswyclifd00mattgoog=dan		3	plate
+301	EDGE	latinworks06wycl=testificacionem | iohanniswyclifd00mattgoog=testificacionem		2	accept

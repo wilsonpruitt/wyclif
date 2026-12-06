@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+36	R3	latinworks06wycl=ghristi | bwb_S0-DFL-028=christi | iohanniswyclifd00mattgoog=christi		3	plate
+97	R2	latinworks06wycl=gor | bwb_S0-DFL-028=cor | iohanniswyclifd00mattgoog=cor		3	accept
+99	R3	latinworks06wycl=1 | bwb_S0-DFL-028=1 | iohanniswyclifd00mattgoog=i		3	plate
+100	R3	latinworks06wycl=cum | bwb_S0-DFL-028=cum | iohanniswyclifd00mattgoog=curo		3	plate
+141	R3	latinworks06wycl=dei | bwb_S0-DFL-028=det | iohanniswyclifd00mattgoog=dei		3	plate
+150	R2	latinworks06wycl=gor | bwb_S0-DFL-028=cor | iohanniswyclifd00mattgoog=cor		3	accept
+159	R5	latinworks06wycl=beda | bwb_S0-DFL-028=beda | iohanniswyclifd00mattgoog=beda		3	plate
+162	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+164	R2	latinworks06wycl=9 | bwb_S0-DFL-028=g | iohanniswyclifd00mattgoog=9		3	accept
+173	R3	latinworks06wycl=qui | bwb_S0-DFL-028=qui | iohanniswyclifd00mattgoog=quiy		3	plate
+195	R2	latinworks06wycl=sectanfugere | bwb_S0-DFL-028=sectari | iohanniswyclifd00mattgoog=sectarifugere		3	accept
+237	THIN	latinworks06wycl=rigere | bwb_S0-DFL-028=rigere		2	plate
+238	THIN	latinworks06wycl=hec | bwb_S0-DFL-028=hec		2	plate
+247	DEL	latinworks06wycl=of | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept

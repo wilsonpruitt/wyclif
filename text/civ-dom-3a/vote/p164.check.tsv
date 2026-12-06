@@ -1,0 +1,11 @@
+pos	rule	forms	support	voters	resolution
+26	R5	latinworks06wycl=paliantis | bwb_S0-DFL-028=paliantis | iohanniswyclifd00mattgoog=paliantis		3	plate
+80	R5	latinworks06wycl=solemnisat | bwb_S0-DFL-028=solemnisat | iohanniswyclifd00mattgoog=solemnisat		3	plate
+198	R3	latinworks06wycl=illum | bwb_S0-DFL-028=illum | iohanniswyclifd00mattgoog=ilium		3	plate
+204	R5	latinworks06wycl=parrochiam | bwb_S0-DFL-028=parrochiam | iohanniswyclifd00mattgoog=parrochiam		3	plate
+220	R5	latinworks06wycl=iurisdiciones | bwb_S0-DFL-028=iurisdiciones | iohanniswyclifd00mattgoog=iurisdiciones		3	plate
+221	R2	latinworks06wycl=extensas | bwb_S0-DFL-028=extensas | iohanniswyclifd00mattgoog=ex30		3	accept
+242	R2	latinworks06wycl=ln | bwb_S0-DFL-028=in | iohanniswyclifd00mattgoog=dommante		3	accept
+243	R2	latinworks06wycl=dominante | bwb_S0-DFL-028=dominante | iohanniswyclifd00mattgoog=∅		3	accept
+246	R4a	latinworks06wycl=m | bwb_S0-DFL-028=in | iohanniswyclifd00mattgoog=m		3	accept
+293	THIN	latinworks06wycl=ciuileo | iohanniswyclifd00mattgoog=ciuileo		2	plate

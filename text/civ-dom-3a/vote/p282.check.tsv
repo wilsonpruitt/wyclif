@@ -1,0 +1,11 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=dispensare		1	accept
+7	R3	latinworks06wycl=utihtate | bwb_S0-DFL-028=dispensare | iohanniswyclifd00mattgoog=utilitate		3	plate
+94	R5	latinworks06wycl=tacit | bwb_S0-DFL-028=tacit | iohanniswyclifd00mattgoog=tacit		3	plate
+101	R4	latinworks06wycl=caritace | bwb_S0-DFL-028=caritate | iohanniswyclifd00mattgoog=caritace		3	plate
+140	R3	latinworks06wycl=ghristi | bwb_S0-DFL-028=christi | iohanniswyclifd00mattgoog=christi		3	plate
+153	R3	latinworks06wycl=ghristus | bwb_S0-DFL-028=christus | iohanniswyclifd00mattgoog=christus		3	plate
+166	R3	latinworks06wycl=xix | bwb_S0-DFL-028=xix | iohanniswyclifd00mattgoog=xi		3	plate
+211	R3	latinworks06wycl=uendit | bwb_S0-DFL-028=uendit | iohanniswyclifd00mattgoog=uenditi		3	plate
+241	R2	latinworks06wycl=xiy | bwb_S0-DFL-028=xiu | iohanniswyclifd00mattgoog=xiu		3	accept
+256	R4	latinworks06wycl=iii | bwb_S0-DFL-028=ii | iohanniswyclifd00mattgoog=iii		3	plate

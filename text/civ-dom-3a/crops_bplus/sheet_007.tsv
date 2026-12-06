@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+7.1	124	147	SUB	bt=11, | fordham= | vote=ii
+7.2	128	51	SUB	bt=10: | fordham= | vote=io
+7.3	130	51	SUB	bt=ista | fordham= | vote=sta
+7.4	134	16	BT-ONLY	bt=Si | fordham= | vote=
+7.5	134	138	BT-ONLY	bt=illo | fordham= | vote=
+7.6	134	188	BT-ONLY	bt=12, | fordham= | vote=
+7.7	135	14	SUB	bt=Gezi | fordham= | vote=gei
+7.8	137	189	SUB	bt=suis | fordham= | vote=sus

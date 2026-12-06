@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+10.1	194	138	SUB	bt=capituli | fordham= | vote=capitulo
+10.2	195	32	SUB	bt=exspirarunt. | fordham= | vote=ex
+10.3	195	39	SUB	bt=reservantes | fordham= | vote=reserantes
+10.4	195	81	BT-ONLY	bt=5 | fordham= | vote=
+10.5	195	284	SUB	bt=Qui | fordham= | vote=qiii
+10.6	196	54	SUB	bt=10: | fordham= | vote=io
+10.7	196	200	SUB	bt=IVᵒ | fordham= | vote=iu
+10.8	196	287	SUB	bt=VIᵒ | fordham= | vote=ui

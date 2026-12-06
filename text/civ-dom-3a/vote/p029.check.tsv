@@ -1,0 +1,14 @@
+pos	rule	forms	support	voters	resolution
+24	R5	latinworks06wycl=esdre | bwb_S0-DFL-028=esdre | iohanniswyclifd00mattgoog=esdre		3	plate
+25	R5	latinworks06wycl=uii | bwb_S0-DFL-028=uii | iohanniswyclifd00mattgoog=uii		3	plate
+37	R5	latinworks06wycl=ultimatum | bwb_S0-DFL-028=ultimatum | iohanniswyclifd00mattgoog=ultimatum		3	plate
+79	R3	latinworks06wycl=1 | bwb_S0-DFL-028=i | iohanniswyclifd00mattgoog=f		3	plate
+139	R5	latinworks06wycl=remurmerent | bwb_S0-DFL-028=remurmerent | iohanniswyclifd00mattgoog=remurmerent		3	plate
+143	R5	latinworks06wycl=ablaeionem | bwb_S0-DFL-028=ablaeionem | iohanniswyclifd00mattgoog=ablaeionem		3	plate
+179	R5	latinworks06wycl=reprobris | bwb_S0-DFL-028=reprobris | iohanniswyclifd00mattgoog=rcprobris		3	plate
+200	DEL	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+201	R5	latinworks06wycl=ripiendo | bwb_S0-DFL-028=ripiendo | iohanniswyclifd00mattgoog=ripiendo		3	plate
+271	R5	latinworks06wycl=condempnacionem | bwb_S0-DFL-028=condempnacionem | iohanniswyclifd00mattgoog=condempnacionem		3	plate
+276	R5	latinworks06wycl=esdre | bwb_S0-DFL-028=esdre | iohanniswyclifd00mattgoog=esdre		3	plate
+277	R4	latinworks06wycl=uii | bwb_S0-DFL-028=uii | iohanniswyclifd00mattgoog=uip		3	plate
+294	EDGE	latinworks06wycl=nixi		1	accept

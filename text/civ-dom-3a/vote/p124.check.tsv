@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks06wycl=not		1	plate
+43	R2	latinworks06wycl=uoluisset | bwb_S0-DFL-028=uoluisset | iohanniswyclifd00mattgoog=uo3		3	accept
+77	R3	latinworks06wycl=plus | bwb_S0-DFL-028=plus | iohanniswyclifd00mattgoog=pius		3	plate
+91	DEL	latinworks06wycl=a | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+103	R5	latinworks06wycl=quitquid | bwb_S0-DFL-028=quitquid | iohanniswyclifd00mattgoog=quitquid		3	plate
+114	R5	latinworks06wycl=quitquid | bwb_S0-DFL-028=quitquid | iohanniswyclifd00mattgoog=quitquid		3	plate
+123	R3	latinworks06wycl=subi | bwb_S0-DFL-028=submittentes | iohanniswyclifd00mattgoog=subi		3	plate
+124	R2	latinworks06wycl=mittentes | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=mittentes		3	accept
+147	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+149	R3	latinworks06wycl=ii | bwb_S0-DFL-028=11 | iohanniswyclifd00mattgoog=ii		3	plate
+155	R2	latinworks06wycl=me | bwb_S0-DFL-028=m | iohanniswyclifd00mattgoog=me		3	accept
+156	R2	latinworks06wycl=autem | bwb_S0-DFL-028=autem | iohanniswyclifd00mattgoog=autetn		3	accept
+160	R2	latinworks06wycl=x | bwb_S0-DFL-028=ex | iohanniswyclifd00mattgoog=ex		3	accept
+161	R2	latinworks06wycl=u | bwb_S0-DFL-028=quo | iohanniswyclifd00mattgoog=quo		3	accept
+257	R5	latinworks06wycl=signatissime | bwb_S0-DFL-028=signatissime | iohanniswyclifd00mattgoog=signatissime		3	plate
+289	R5	latinworks06wycl=iesum | bwb_S0-DFL-028=iesum | iohanniswyclifd00mattgoog=iesum		3	plate

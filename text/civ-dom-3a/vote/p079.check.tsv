@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=ueri		1	accept
+1	EDGE	latinworks06wycl=ghristi		1	accept
+10	R5	latinworks06wycl=pon | bwb_S0-DFL-028=pon | iohanniswyclifd00mattgoog=pon		3	plate
+11	R5	latinworks06wycl=tifex | bwb_S0-DFL-028=tifex | iohanniswyclifd00mattgoog=tifex		3	plate
+28	R5	latinworks06wycl=iii | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=iii		3	plate
+30	R3	latinworks06wycl=istam | bwb_S0-DFL-028=istam | iohanniswyclifd00mattgoog=sistam		3	plate
+31	R5	latinworks06wycl=communicatiuam | bwb_S0-DFL-028=communicatiuam | iohanniswyclifd00mattgoog=communicatiuam		3	plate
+34	R3	latinworks06wycl=qui | bwb_S0-DFL-028=qui | iohanniswyclifd00mattgoog=quii		3	plate
+75	R5	latinworks06wycl=iii | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=iii		3	plate
+76	R2	latinworks06wycl=10 | bwb_S0-DFL-028=10 | iohanniswyclifd00mattgoog=lo		3	accept
+96	R5	latinworks06wycl=iesu | bwb_S0-DFL-028=iesu | iohanniswyclifd00mattgoog=iesu		3	plate
+116	R5	latinworks06wycl=iesum | bwb_S0-DFL-028=iesum | iohanniswyclifd00mattgoog=iesum		3	plate
+121	R5	latinworks06wycl=iesu | bwb_S0-DFL-028=iesu | iohanniswyclifd00mattgoog=iesu		3	plate
+210	R5	latinworks06wycl=discordacio | bwb_S0-DFL-028=discordacio | iohanniswyclifd00mattgoog=discordacio		3	plate
+270	R3	latinworks06wycl=scandaliatur | bwb_S0-DFL-028=scandalizatur | iohanniswyclifd00mattgoog=scandaliiatur		3	plate

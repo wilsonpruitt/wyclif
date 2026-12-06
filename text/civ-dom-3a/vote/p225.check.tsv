@@ -1,0 +1,11 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=magis | bwb_S0-DFL-028=magis		2	accept
+30	R5	latinworks06wycl=possidius | bwb_S0-DFL-028=possidius | iohanniswyclifd00mattgoog=possidius		3	plate
+34	R4a	latinworks06wycl=m | bwb_S0-DFL-028=in | iohanniswyclifd00mattgoog=m		3	accept
+60	R5	latinworks06wycl=hiisque | bwb_S0-DFL-028=hiisque | iohanniswyclifd00mattgoog=hiisque		3	plate
+83	R5	latinworks06wycl=dumforteut | bwb_S0-DFL-028=dumforteut | iohanniswyclifd00mattgoog=dumorteut		3	plate
+85	R2	latinworks06wycl=de | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=de		3	accept
+132	R5	latinworks06wycl=comparticipari | bwb_S0-DFL-028=comparticipari | iohanniswyclifd00mattgoog=comparticipari		3	plate
+147	R5	latinworks06wycl=semiclerici | bwb_S0-DFL-028=semiclerici | iohanniswyclifd00mattgoog=semiclerici		3	plate
+221	R5	latinworks06wycl=affidatus | bwb_S0-DFL-028=affidatus | iohanniswyclifd00mattgoog=affidatus		3	plate
+222	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate

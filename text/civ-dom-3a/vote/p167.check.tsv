@@ -1,0 +1,13 @@
+pos	rule	forms	support	voters	resolution
+76	DEL	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+77	R5	latinworks06wycl=scipulis | bwb_S0-DFL-028=scipulis | iohanniswyclifd00mattgoog=scipulis		3	plate
+78	R5	latinworks06wycl=renuncciando | bwb_S0-DFL-028=renuncciando | iohanniswyclifd00mattgoog=renuncciando		3	plate
+85	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc		3	plate
+93	R3	latinworks06wycl=est | bwb_S0-DFL-028=est | iohanniswyclifd00mattgoog=esi		3	plate
+176	R5	latinworks06wycl=nabuchodonozor | bwb_S0-DFL-028=nabuchodonozor | iohanniswyclifd00mattgoog=nabuchodonozor		3	plate
+182	R5	latinworks06wycl=iii | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=iii		3	plate
+219	DEL	latinworks06wycl=p | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+264	R5	latinworks06wycl=uiii | bwb_S0-DFL-028=uiii | iohanniswyclifd00mattgoog=uiii		3	plate
+302	EDGE	latinworks06wycl=talis | bwb_S0-DFL-028=talis		2	accept
+303	EDGE	latinworks06wycl=remissio | bwb_S0-DFL-028=remissio		2	accept
+304	EDGE	latinworks06wycl=caritatis | bwb_S0-DFL-028=caritatis		2	accept

@@ -1,0 +1,23 @@
+pos	rule	forms	support	voters	resolution
+6	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc		3	plate
+25	DEL	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+40	R5	latinworks06wycl=proprietaria | bwb_S0-DFL-028=proprietaria | iohanniswyclifd00mattgoog=proprietaria		3	plate
+45	R4a	latinworks06wycl=ofticio | bwb_S0-DFL-028=officio | iohanniswyclifd00mattgoog=ofticio		3	accept
+182	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+183	R5	latinworks06wycl=x | bwb_S0-DFL-028=x | iohanniswyclifd00mattgoog=x		3	plate
+184	R5	latinworks06wycl=marc | bwb_S0-DFL-028=marc | iohanniswyclifd00mattgoog=marc		3	plate
+190	R3	latinworks06wycl=sus | bwb_S0-DFL-028=suis | iohanniswyclifd00mattgoog=sus		3	plate
+213	R5	latinworks06wycl=specificari | bwb_S0-DFL-028=specificari | iohanniswyclifd00mattgoog=specificari		3	plate
+257	R5	latinworks06wycl=methaphysicam | bwb_S0-DFL-028=methaphysicam | iohanniswyclifd00mattgoog=methaphysicam		3	plate
+293	DEL	latinworks06wycl=l | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+316	INS	secundum philosophos unitas est a forma sic enim christus dicit math xix	2	3	accept
+316	EDGE	latinworks06wycl=5		1	accept
+317	THIN	latinworks06wycl=prohwito		1	plate
+318	EDGE	latinworks06wycl=sic		1	accept
+319	EDGE	latinworks06wycl=cod		1	accept
+320	EDGE	latinworks06wycl=aliquot		1	accept
+321	EDGE	latinworks06wycl=uerba		1	accept
+322	EDGE	latinworks06wycl=desunt		1	accept
+323	EDGE	latinworks06wycl=41		1	accept
+324	EDGE	latinworks06wycl=cod		1	accept
+325	THIN	latinworks06wycl=gencia		1	plate

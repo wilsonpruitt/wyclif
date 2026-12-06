@@ -1,0 +1,10 @@
+pos	rule	forms	support	voters	resolution
+15	R5	latinworks06wycl=cyrografum | bwb_S0-DFL-028=cyrografum | iohanniswyclifd00mattgoog=cyrografum		3	plate
+22	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate
+25	R2	latinworks06wycl=autem | bwb_S0-DFL-028=autem | iohanniswyclifd00mattgoog=aittem		3	accept
+27	R2	latinworks06wycl=sunt | bwb_S0-DFL-028=sunt | iohanniswyclifd00mattgoog=siiut		3	accept
+32	R3	latinworks06wycl=uiciis | bwb_S0-DFL-028=uictis | iohanniswyclifd00mattgoog=uiciis		3	plate
+54	DEL	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+113	R5	latinworks06wycl=sinistralem | bwb_S0-DFL-028=sinistralem | iohanniswyclifd00mattgoog=sinistralem		3	plate
+213	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+287	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate

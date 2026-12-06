@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=donum		1	accept
+53	R5	latinworks06wycl=planacione | bwb_S0-DFL-028=planacione | iohanniswyclifd00mattgoog=planacione		3	plate
+72	R5	latinworks06wycl=inhonestacionem | bwb_S0-DFL-028=inhonestacionem | iohanniswyclifd00mattgoog=inhonestacionem		3	plate
+102	R5	latinworks06wycl=uolendum | bwb_S0-DFL-028=uolendum | iohanniswyclifd00mattgoog=uolendum		3	plate
+103	R2	latinworks06wycl=in | bwb_S0-DFL-028=in | iohanniswyclifd00mattgoog=∅		3	accept
+227	R5	latinworks06wycl=obmittit | bwb_S0-DFL-028=obmittit | iohanniswyclifd00mattgoog=obmittit		3	plate
+231	R5	latinworks06wycl=uolendum | bwb_S0-DFL-028=uolendum | iohanniswyclifd00mattgoog=uolendum		3	plate
+235	R3	latinworks06wycl=deas | bwb_S0-DFL-028=deus | iohanniswyclifd00mattgoog=deus		3	plate
+239	R5	latinworks06wycl=uolendum | bwb_S0-DFL-028=uolendum | iohanniswyclifd00mattgoog=uolendum		3	plate
+263	R5	latinworks06wycl=correlarie | bwb_S0-DFL-028=correlarie | iohanniswyclifd00mattgoog=correlarie		3	plate
+267	R5	latinworks06wycl=correlarie | bwb_S0-DFL-028=correlarie | iohanniswyclifd00mattgoog=correlarie		3	plate
+273	R5	latinworks06wycl=beatudinis | bwb_S0-DFL-028=beatudinis | iohanniswyclifd00mattgoog=beatudinis		3	plate
+278	R5	latinworks06wycl=mercimoniis | bwb_S0-DFL-028=mercimoniis | iohanniswyclifd00mattgoog=mercimoniis		3	plate
+299	EDGE	latinworks06wycl=negociatori | bwb_S0-DFL-028=negociatori		2	accept

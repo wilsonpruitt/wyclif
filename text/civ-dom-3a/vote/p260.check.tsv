@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=laycos | bwb_S0-DFL-028=laycos		2	accept
+7	R5	latinworks06wycl=frenesim | bwb_S0-DFL-028=frenesim | iohanniswyclifd00mattgoog=frenesim		3	plate
+40	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate
+51	R5	latinworks06wycl=petrus | bwb_S0-DFL-028=petrus | iohanniswyclifd00mattgoog=petrus		3	plate
+86	R3	latinworks06wycl=ghristus | bwb_S0-DFL-028=christus | iohanniswyclifd00mattgoog=christus		3	plate
+89	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+90	R5	latinworks06wycl=uii | bwb_S0-DFL-028=uii | iohanniswyclifd00mattgoog=uii		3	plate
+123	R2	latinworks06wycl=euii | bwb_S0-DFL-028=euidencius | iohanniswyclifd00mattgoog=euiiencius		3	accept
+124	DEL	latinworks06wycl=iencius | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+140	R2	latinworks06wycl=surnciens | bwb_S0-DFL-028=sufficiens | iohanniswyclifd00mattgoog=sufficiens		3	accept
+147	R3	latinworks06wycl=lmpiere | bwb_S0-DFL-028=implere | iohanniswyclifd00mattgoog=impiere		3	plate
+160	R2	latinworks06wycl=n | bwb_S0-DFL-028=in | iohanniswyclifd00mattgoog=in		3	accept
+170	R3	latinworks06wycl=corporalis | bwb_S0-DFL-028=corporalis | iohanniswyclifd00mattgoog=corporali		3	plate
+241	THIN	latinworks06wycl=omnia | bwb_S0-DFL-028=omnia		2	plate
+242	THIN	latinworks06wycl=debent | bwb_S0-DFL-028=debent		2	plate

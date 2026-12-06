@@ -1,0 +1,37 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=sunt | bwb_S0-DFL-028=sunt		2	accept
+79	INS	a	2	3	accept
+107	R2	latinworks06wycl=michi | bwb_S0-DFL-028=michi | iohanniswyclifd00mattgoog=roichi		3	accept
+118	R5	latinworks06wycl=donatorii | bwb_S0-DFL-028=donatorii | iohanniswyclifd00mattgoog=donatorii		3	plate
+150	R2	latinworks06wycl=iu | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=iu		3	accept
+186	R5	latinworks06wycl=riualiter | bwb_S0-DFL-028=riualiter | iohanniswyclifd00mattgoog=riualiter		3	plate
+199	R4a	latinworks06wycl=chnsto | bwb_S0-DFL-028=christo | iohanniswyclifd00mattgoog=chnsto		3	accept
+204	R5	latinworks06wycl=lunuenciam | bwb_S0-DFL-028=iufluenciam | iohanniswyclifd00mattgoog=lunuenciam		3	plate
+250	R3	latinworks06wycl=40 | bwb_S0-DFL-028=4 | iohanniswyclifd00mattgoog=4		3	plate
+274	R5	latinworks06wycl=iii | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=iii		3	plate
+280	R2	latinworks06wycl=onuri | bwb_S0-DFL-028=omni | iohanniswyclifd00mattgoog=omni		3	accept
+310	EDGE	latinworks06wycl=5		1	accept
+311	EDGE	latinworks06wycl=cod		1	accept
+312	EDGE	latinworks06wycl=loquens		1	accept
+313	EDGE	latinworks06wycl=7		1	accept
+314	EDGE	latinworks06wycl=dotata		1	accept
+315	EDGE	latinworks06wycl=seu		1	accept
+316	THIN	latinworks06wycl=doiatai		1	plate
+317	EDGE	latinworks06wycl=8		1	accept
+318	EDGE	latinworks06wycl=cod		1	accept
+319	EDGE	latinworks06wycl=promouent		1	accept
+320	EDGE	latinworks06wycl=racionem		1	accept
+321	EDGE	latinworks06wycl=deest		1	accept
+322	EDGE	latinworks06wycl=27		1	accept
+323	EDGE	latinworks06wycl=st		1	accept
+324	EDGE	latinworks06wycl=augustini		1	accept
+325	EDGE	latinworks06wycl=opp		1	accept
+326	EDGE	latinworks06wycl=tom		1	accept
+327	THIN	latinworks06wycl=iii		1	plate
+328	EDGE	latinworks06wycl=2		1	accept
+329	EDGE	latinworks06wycl=291		1	accept
+330	EDGE	latinworks06wycl=30		1	accept
+331	EDGE	latinworks06wycl=1		1	accept
+332	THIN	latinworks06wycl=c		1	plate
+333	EDGE	latinworks06wycl=tom		1	accept
+334	EDGE	latinworks06wycl=ii		1	accept

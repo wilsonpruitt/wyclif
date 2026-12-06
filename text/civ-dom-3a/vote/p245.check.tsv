@@ -1,0 +1,13 @@
+pos	rule	forms	support	voters	resolution
+29	R2	latinworks06wycl=leges | bwb_S0-DFL-028=leges | iohanniswyclifd00mattgoog=31eges		3	accept
+119	R4	latinworks06wycl=h | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=elx		3	plate
+120	R2	latinworks06wycl=ex | bwb_S0-DFL-028=ex | iohanniswyclifd00mattgoog=∅		3	accept
+144	R2	latinworks06wycl=et | bwb_S0-DFL-028=et | iohanniswyclifd00mattgoog=aoet		3	accept
+147	R4a	latinworks06wycl=m | bwb_S0-DFL-028=in | iohanniswyclifd00mattgoog=m		3	accept
+173	R5	latinworks06wycl=x | bwb_S0-DFL-028=x | iohanniswyclifd00mattgoog=x		3	plate
+192	R5	latinworks06wycl=diocesis | bwb_S0-DFL-028=diocesis | iohanniswyclifd00mattgoog=diocesis		3	plate
+232	R5	latinworks06wycl=nicena | bwb_S0-DFL-028=nicena | iohanniswyclifd00mattgoog=nicena		3	plate
+235	R5	latinworks06wycl=symoniacis | bwb_S0-DFL-028=symoniacis | iohanniswyclifd00mattgoog=symoniacis		3	plate
+250	THIN	latinworks06wycl=benefcio		1	plate
+251	EDGE	latinworks06wycl=eterni		1	accept
+252	EDGE	latinworks06wycl=incendii		1	accept

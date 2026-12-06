@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+54	THIN	latinworks06wycl=apostolis | bwb_S0-DFL-028=apostolis		2	plate
+55	THIN	latinworks06wycl=nemo | bwb_S0-DFL-028=nemo		2	plate
+56	THIN	latinworks06wycl=fuit | bwb_S0-DFL-028=fuit		2	plate
+108	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+112	R3	latinworks06wycl=huius | bwb_S0-DFL-028=auius | iohanniswyclifd00mattgoog=huius		3	plate
+141	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hits | iohanniswyclifd00mattgoog=hiis		3	plate
+142	R5	latinworks06wycl=penalitatibus | bwb_S0-DFL-028=penalitatibus | iohanniswyclifd00mattgoog=penalitatibus		3	plate
+155	R5	latinworks06wycl=penalitatum | bwb_S0-DFL-028=penalitatum | iohanniswyclifd00mattgoog=penalitatum		3	plate
+166	R5	latinworks06wycl=tren | bwb_S0-DFL-028=tren | iohanniswyclifd00mattgoog=tren		3	plate
+167	R5	latinworks06wycl=iii | bwb_S0-DFL-028=ill | iohanniswyclifd00mattgoog=iii		3	plate
+168	R3	latinworks06wycl=1 | bwb_S0-DFL-028=1 | iohanniswyclifd00mattgoog=i		3	plate
+179	R5	latinworks06wycl=tropologicum | bwb_S0-DFL-028=tropologicum | iohanniswyclifd00mattgoog=tropologicum		3	plate
+236	R2	latinworks06wycl=fuit | bwb_S0-DFL-028=fuit | iohanniswyclifd00mattgoog=fiiit		3	accept
+266	R4	latinworks06wycl=uii | bwb_S0-DFL-028=uii | iohanniswyclifd00mattgoog=uip		3	plate

@@ -1,0 +1,9 @@
+pos	rule	forms	support	voters	resolution
+5	R4	latinworks06wycl=enitn | bwb_S0-DFL-028=enim | iohanniswyclifd00mattgoog=enhn		3	plate
+11	R5	latinworks06wycl=eor | bwb_S0-DFL-028=eor | iohanniswyclifd00mattgoog=eor		3	plate
+22	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+42	R2	latinworks06wycl=owncs | bwb_S0-DFL-028=omnes | iohanniswyclifd00mattgoog=omnes		3	accept
+128	R5	latinworks06wycl=hii | bwb_S0-DFL-028=hii | iohanniswyclifd00mattgoog=hii		3	plate
+210	R5	latinworks06wycl=practisatum | bwb_S0-DFL-028=practisatum | iohanniswyclifd00mattgoog=practisatum		3	plate
+239	R2	latinworks06wycl=ex | bwb_S0-DFL-028=ex | iohanniswyclifd00mattgoog=ez		3	accept
+275	EDGE	latinworks06wycl=ciuilem | bwb_S0-DFL-028=ciuilem		2	accept

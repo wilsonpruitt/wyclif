@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+26	R2	latinworks06wycl=inperfecto | bwb_S0-DFL-028=inperfecto | iohanniswyclifd00mattgoog=ipgifggiq		3	accept
+58	R5	latinworks06wycl=contentatos | bwb_S0-DFL-028=contentatos | iohanniswyclifd00mattgoog=contentatos		3	plate
+113	R2	latinworks06wycl=unde | bwb_S0-DFL-028=unde | iohanniswyclifd00mattgoog=∅		3	accept
+127	R5	latinworks06wycl=melchiadis | bwb_S0-DFL-028=melchiadis | iohanniswyclifd00mattgoog=melchiadis		3	plate
+147	R4a	latinworks06wycl=infringere | bwb_S0-DFL-028=intringere | iohanniswyclifd00mattgoog=intringere		3	accept
+230	R5	latinworks06wycl=collegialiter | bwb_S0-DFL-028=collegialiter | iohanniswyclifd00mattgoog=collegialiter		3	plate
+249	THIN	latinworks06wycl=xxxiiideclaratsecundam | bwb_S0-DFL-028=xxxiiideclaratsecundam		2	plate
+250	THIN	latinworks06wycl=conclusionem | bwb_S0-DFL-028=conclusionem		2	plate
+268	EDGE	latinworks06wycl=i		1	accept
+269	THIN	latinworks06wycl=falsificassent		1	plate
+270	EDGE	latinworks06wycl=paupertatem		1	accept

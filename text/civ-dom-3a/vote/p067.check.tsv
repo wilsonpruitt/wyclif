@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+31	R2	latinworks06wycl=et | bwb_S0-DFL-028=et | iohanniswyclifd00mattgoog=t		3	accept
+39	R5	latinworks06wycl=condempnacione | bwb_S0-DFL-028=condempnacione | iohanniswyclifd00mattgoog=condempnacione		3	plate
+126	R5	latinworks06wycl=conregnaciones | bwb_S0-DFL-028=conregnaciones | iohanniswyclifd00mattgoog=conregnaciones		3	plate
+187	R5	latinworks06wycl=herodes | bwb_S0-DFL-028=herodes | iohanniswyclifd00mattgoog=herodes		3	plate
+219	R2	latinworks06wycl=ii | bwb_S0-DFL-028=il | iohanniswyclifd00mattgoog=ilf		3	accept
+258	R2	latinworks06wycl=xuii | bwb_S0-DFL-028=xuii | iohanniswyclifd00mattgoog=∅		3	accept
+259	R2	latinworks06wycl=15 | bwb_S0-DFL-028=15 | iohanniswyclifd00mattgoog=∅		3	accept
+260	R2	latinworks06wycl=16 | bwb_S0-DFL-028=16 | iohanniswyclifd00mattgoog=∅		3	accept
+287	R3	latinworks06wycl=xuii | bwb_S0-DFL-028=xuii | iohanniswyclifd00mattgoog=xuiii		3	plate
+312	DEL	latinworks06wycl=g | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+317	R5	latinworks06wycl=regnacionem | bwb_S0-DFL-028=regnacionem | iohanniswyclifd00mattgoog=regnacionem		3	plate
+321	THIN	latinworks06wycl=communicabilem | bwb_S0-DFL-028=communicabilem		2	plate
+322	EDGE	latinworks06wycl=spiritualem | bwb_S0-DFL-028=spiritualem		2	accept
+323	EDGE	latinworks06wycl=in | bwb_S0-DFL-028=in		2	accept
+324	EDGE	latinworks06wycl=hoc | bwb_S0-DFL-028=hoc		2	accept
+325	EDGE	latinworks06wycl=quod | bwb_S0-DFL-028=quod		2	accept

@@ -1,0 +1,51 @@
+---
+chunk_id: wyc-civ-dom-3a-17-b
+work_la: Tractatus de civili dominio, liber tercius
+work_en: On Civil Lordship, Book III
+volume_slug: civ-dom-3a
+editor: Johann Loserth
+year: 1903
+pages: "328.14–332.29"
+divisions: "cap. 17 (heading 'CAPITULUM SEPTIMUMDECIMUM.' at 324.0); part 2 of 7, split at the editor's ¶ (CONVENTIONS §1)"
+latin_source: B+ (blind transcription, checked against Fordham and the vote)
+witnesses: [bwb_S0-DFL-028, iohanniswyclifd00mattgoog, latinworks06wycl]
+check: "1295 words; 1291 confirmed by Fordham or the vote; 2 runs stood by rule (both witnesses garbled); 2 read on the plate (see Transcription notes)"
+italics: none
+plates: "archive.org latinworks06wycl, leaves n339–n343 (printed p. = leaf − 11)"
+status: draft
+---
+
+# *De civili dominio III*, chapter 17, part 2: [TITLE]
+
+## ¶1 · 328.14–329.22
+
+> [p. 328] Ex quo patet secunda pars conclusionis, nam non licet Deo statuere legem iniustam, quia Ysai. X, 1 dicitur: Ve qui condunt leges iniquas; ergo non licet creature sic condere leges iniustas. Et loquor formaliter de legibus et de morum iusticia ac iniusticia. Secundum correlarium est, licet quis dispenset contra legem sui ipsius vel alterius, non tamen oportet quod dispenset contra conditorem huius legis, ut sit sibi contrarius; patet ex hoc, quod Deus sepe dispensat contra legem propriam; nec tamen potest esse contrarius sibi ipsi, non enim Deus principaliter dispensaret contra legem propriam, cuius continuacio foret irracionabilis, condendo legem contrariam exemplaretur creature leges sic contrarias statuere, quod est falsum, cum leges temporales sibi succedentes sunt contrarie quoad effectum, non autem quoad mores, cum utraque tempore suo sit iusta. Si enim quis dispensat contra Deum, tunc dispensat contra racionem atque iusticiam. Ideo dixi capitulo XV huius, quod dominus papa non dispensat contra Apostolum, sed quia doctores decretorum mittentes falcem in messem alienam videntur tenere oppositum, ideo restat illud racione ostendere. Sequitur enim papa nunc dispensat contra Apostolum, et ipse est nunc in celo voluntati divine plene conformis, ergo papa nunc dispensat contra Christum et per consequens tum oportet Christum prius dispensare contra se ipsum. [p. 329] Quomodo ergo est aliqua racionabilis ordinacio in ecclesia contra Paulum, qui tam vivus quam mortuus habet tantum zelum ad profectum ecclesie? licet enim album sit contrarium nigro simpliciter, tamen subiectum quod est album non est forme contrarium sed solum forma forme. Item in decretis XXV questione I Sunt quidem sic scribitur sub auctoritate pape Urbani: Sciendum, inquit, summopere est quia inde novas leges potest papa condere, unde evangeliste nequaquam dixerunt. Ubi vero aperte Dominus vel eius apostoli et eos sequentes sancti patres sentencialiter aliquid diffinierunt, ibi non novam legem Romanus pontifex dare, sed pocius quod predicatum usque ad animam et sanguinem confirmare debet. Si enim quod docuerunt apostoli et prophete destruere (quod absit) niteretur, non fundare, sed magis errare convinceretur. Hec regula canonis daret maiorem fidem quam glosa; ideo ibidem dicit quod satis potest sustinere quod papa dispensat contra Apostolum. Et eodem modo dispensat contra evangelium, ymmo contra Deum, cum Psalmo LXXV, 12 scribitur: Vovete et reddite, et tamen papa dispensat a iuramento, a voto, ut patet questione VI Iuratos.
+
+[ENGLISH]
+
+## ¶2 · 329.23–330.8
+
+> [p. 329] Hic autem videtur iste doctor dicere cum formidine illud quod supra inseruit, cum dicit quod potest sustinere papam dispensare contra Apostolum, videtur eciam contrarius sibi ipsi, tum quia papam dicit dispensare contra evangelium et Deum; cum tamen Leo XIX questione Iᵃ dicit quod si decretorum intencionem diligenter advertamus, nequaquam pape contra sanctorum canonum auctoritatem aliquid concedunt vel faciunt. Si ergo pape non faciunt contra sacros canones a pari vel maiori non faciunt contra apostolum, dicente Augustino in De verbis Domini sermone XVI: Non, inquit, Christus apostolo suo contrarium locutus est sicut dicitur II. Cor. XIII, 3: An vultis experimentum eius accipere qui in me loquitur Christus, Christus in evangelio, [p. 330] Christus in apostolo, Christus ergo utrumque dixit. Sic ergo non licet dispensare contra Deum in evangelio nec contra Apostolum paris auctoritatis cum quocunque quatuor evangelistarum, cum raptus fuit in via usque ad terciam visionem. Sicut ergo privilegia sunt preter iura communia et non contra, sic dispensaciones papales sunt preter scripturam sacram et non sibi opposite.
+
+[ENGLISH]
+
+## ¶3 · 330.9–331.26
+
+> [p. 330] Item, si licet pape dispensare contra Apostolum, tunc licet dispensare quod omnes epistole sue non sunt autentice, quia auctoritate pape canonisantur et apocrifantur libri de biblia; quo habito papa cum quolibet articulo fidei potest dispensare et per consequens catholicum quemcunque hereticare et econtra; consequens contra glosatorem excipientem evangelium et articulos fidei. Sed certum est quod cum evangelio, quia cum eius consiliis papa dispensare poterit si contra apostolum; sic enim dicit regula Christum dispensasse cum illo Luc. IX, 3: Nichil tuleritis in via, precipiendo Luc. XXII, 36 emere gladium cum tunica. Et ut breviter dicatur, quandocunque quis rite alternat secundum leges contrarias temporales, Deus dispensat et suspendit unam legem vivificando reliquam; eius dispensacionis promulgator potest esse quilibet sacerdos Christi sive prepositus; nec potest dominus papa in istam dispensacionem vel suspensionem nisi tanquam organum vocis Dei prius sic facientis. Sic enim dispensavit Deus cum lege circumcisionis per suum Apostolum (ut patet epistola ad Galat.), et breviter cum omnibus iudicialibus et cerimonialibus veteris testamenti. Quando ergo dominus papa rite dispensat, tamen cum voto non facit ut vovens non sic vovit, nec facit ut non obligetur Deo reddere votum si fuerit racionabile ut reddatur, sed facit communiter ut reddatur Deo prestancius quam illud quod inprovide vovebatur. Et hoc potest simplex sacerdos facere, cum in omni voto debet subintelligi condicio: si Deo placuerit; ymmo ex proximo capitulo, videtur quod illud dispensatum non vovebatur. Si autem papa dicit se dispensare, ubi racio non dictat, ut non impleat quod vovebat est dispensacio solum pretensa et voventis ut privilegiati illusio. Unde irracionabiliter [p. 331] dicit XV questione VI, quod faciens fidem alteri de aliquo ministerio temporali, dum alter ceciderit in excommunicacionem vel heresim non tenetur tunc sibi ministrare, quia subintelligenda fuit condicio divine placencie; quam sentenciam vellem nos clericos placitantes pro temporalium inmeritos quoad Deum attendere; licet enim dominus papa potest interpretari scripturam sacram ad sensum quem Sanctus Spiritus intenderat et sancti doctores exposuerant, non tamen quomodocunque voluerit, quia ut supra allegatur XXV questione 1ᵃ, ille solus valet sic canones interpretari qui ius condendi eos habuit; sicut ergo dominus papa non habet ius condendi scripturam sacram plus quam scriptor, sic non habet potestatem papa interpretandi, quomodocunque voluerit, sed si in hoc erravit, peccat turpiter, ostendens in hoc sibi non esse obediendum sed resistendum. Patet sic: dominus papa debet quemlibet talem usque ad animam et sanguinem confirmare (ut patet supra XXV questione I); cum ergo non sit sibi obediendum vel credendum in illicitis atque erroneis, patet quod in hoc non est sibi credendum vel parendum. Et cum scriptura sacra manet non eo minus fides ecclesie, sequitur quod quilibet christianus debet contra dominum papam in tali casu usque ad effusionem sanguinis decertare; tales tamen casus non debet christianus contra dominum papam nisi cum patenti maturitate supponere.
+
+[ENGLISH]
+
+## ¶4 · 331.27–332.29
+
+> [p. 331] Videtur tamen illos esse possibiles ex declaracione ab observancia legis Christi et affeccione ad temporalia cum ignorancia scripturarum, et iste casus periculosissimus est timendus; nec moveat quod eadem sentencia que nunc est catholica fuit olim heretica et econtra, ut incarnacio, circumcisio et baptismus, cum legibus sibi similibus, patet quod falsum assumitur cum in omni etate ecclesie oportet credere nunc ut futura nunc ut preterita; pretericiones et futuriciones sunt de substancia fidei credende esse perpetue, nec est in potestate domini pape facere illos articulos, licet pertineat [p. 332] sibi principaliter docere christicolas, quod Deus eternaliter ordinat eos fidelibus ut credantur. Ulterius pro concordancia canonum notanda est distinccio contrariorum quam supra tetigi. Aliqua enim sunt nude contraria positiva, ut azureum, nigrum, calidum, frigidum, sive pro diversis temporibus eciam privativa, ut mors et vita, forma et privacio. Alia enim sunt quoad diversitatem et virtutem contraria, ut signa quorum unum est verum, reliquum falsum, licet potuerit simul esse falsum et iustum ac iniustum moraliter. Primo modo videntur leges temporales scripture sacre et canonum esse sibi contrarie; sic intelligitur illud XXVI questione I: Non licet, inquit Leo papa, Romano pontifici contra generalia decreta specialia privilegia indulgere, et speciali beneficio concedere quod generali prohibetur decreto. Et isto modo omnes leges temporales scripture sibi succedentes, quas repugnat simul esse, videntur sibi contrarie, ut quod licet carnaliter circumcidi; non enim repugnant iste leges quoad veritatem sive iusticiam, cum utraque sit tempore suo vera et iusta, sed contrariantur secundum raciones effectuum et in possibilitate simul inexistencie secundum idem; Deus ergo vel homo faciens pro oportunitate temporis secundum leges sibi contrarias non est contrarius, sed consonus sibi ipsi; nec Deus vel prelatus dispensans contra leges huiusmodi non exhinc dispensat contra sed pocius propter conditorem vel usurarium huius legis, quia tunc utens rite hiis legibus faceret contra se ipsum, cum tamen facit utiliter et debite pro se ipso.
+
+[ENGLISH]
+
+## Notes
+
+## Transcription notes
+
+- **Plate readings** (CONVENTIONS §3.4; page · reading · note):
+  - 329: *Iᵃ* (print = bt) [SUB]
+  - 329: *3:* (print = bt) [SUB]
+- **Omitted per §3.5 / kept in the English** (margin matter): reference Corollary: 3o (332.30).

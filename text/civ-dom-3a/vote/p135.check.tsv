@@ -1,0 +1,22 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=perdidit | bwb_S0-DFL-028=perdidit		2	accept
+1	EDGE	latinworks06wycl=ac | bwb_S0-DFL-028=ac		2	accept
+2	EDGE	latinworks06wycl=polluit | bwb_S0-DFL-028=polluit		2	accept
+4	R5	latinworks06wycl=iosue | bwb_S0-DFL-028=iosue | iohanniswyclifd00mattgoog=iosue		3	plate
+5	R5	latinworks06wycl=uii | bwb_S0-DFL-028=uii | iohanniswyclifd00mattgoog=uii		3	plate
+6	R5	latinworks06wycl=saul | bwb_S0-DFL-028=saul | iohanniswyclifd00mattgoog=saul		3	plate
+14	R3	latinworks06wycl=gei | bwb_S0-DFL-028=gezi | iohanniswyclifd00mattgoog=gei		3	plate
+26	R5	latinworks06wycl=iudam | bwb_S0-DFL-028=iudam | iohanniswyclifd00mattgoog=iudam		3	plate
+27	R5	latinworks06wycl=iscarioth | bwb_S0-DFL-028=iscarioth | iohanniswyclifd00mattgoog=iscarioth		3	plate
+33	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+64	R5	latinworks06wycl=elerici | bwb_S0-DFL-028=elerici | iohanniswyclifd00mattgoog=elerici		3	plate
+73	R5	latinworks06wycl=iii | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=iii		3	plate
+82	R5	latinworks06wycl=beda | bwb_S0-DFL-028=beda | iohanniswyclifd00mattgoog=beda		3	plate
+95	R3	latinworks06wycl=hinc | bwb_S0-DFL-028=hine | iohanniswyclifd00mattgoog=hinc		3	plate
+103	R2	latinworks06wycl=10 | bwb_S0-DFL-028=10 | iohanniswyclifd00mattgoog=lo		3	accept
+152	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+162	R5	latinworks06wycl=iii | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=iii		3	plate
+163	R3	latinworks06wycl=1 | bwb_S0-DFL-028=1 | iohanniswyclifd00mattgoog=i		3	plate
+187	R2	latinworks06wycl=gor | bwb_S0-DFL-028=cor | iohanniswyclifd00mattgoog=cor		3	accept
+271	R3	latinworks06wycl=dictis | bwb_S0-DFL-028=dictis | iohanniswyclifd00mattgoog=diciis		3	plate
+308	R5	latinworks06wycl=40seruanda | bwb_S0-DFL-028=40seruanda | iohanniswyclifd00mattgoog=40scruanda		3	plate

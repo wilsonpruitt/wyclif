@@ -1,0 +1,11 @@
+pos	rule	forms	support	voters	resolution
+20	R3	latinworks06wycl=illo | bwb_S0-DFL-028=illo | iohanniswyclifd00mattgoog=ilio		3	plate
+52	R2	latinworks06wycl=habuerunt | bwb_S0-DFL-028=habuerunt | iohanniswyclifd00mattgoog=ucrunt		3	accept
+76	R3	latinworks06wycl=subditis | bwb_S0-DFL-028=sub10 | iohanniswyclifd00mattgoog=subio		3	plate
+77	INS	ditis	2	3	accept
+93	R5	latinworks06wycl=iii | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=iii		3	plate
+169	R5	latinworks06wycl=reponsio | bwb_S0-DFL-028=reponsio | iohanniswyclifd00mattgoog=reponsio		3	plate
+170	R2	latinworks06wycl=ad | bwb_S0-DFL-028=ad | iohanniswyclifd00mattgoog=∅		3	accept
+171	R2	latinworks06wycl=sex | bwb_S0-DFL-028=sex | iohanniswyclifd00mattgoog=∅		3	accept
+236	R5	latinworks06wycl=imperatiua | bwb_S0-DFL-028=imperatiua | iohanniswyclifd00mattgoog=imperatiua		3	plate
+304	THIN	latinworks06wycl=contritus40		1	plate

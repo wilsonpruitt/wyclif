@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=uulpina | bwb_S0-DFL-028=uulpina		2	accept
+1	EDGE	latinworks06wycl=reticula | bwb_S0-DFL-028=reticula		2	accept
+38	R4	latinworks06wycl=euangel | bwb_S0-DFL-028=euangel | iohanniswyclifd00mattgoog=euangelio		3	plate
+106	R5	latinworks06wycl=cesaris | bwb_S0-DFL-028=cesaris | iohanniswyclifd00mattgoog=cesaris		3	plate
+111	R3	latinworks06wycl=hanc | bwb_S0-DFL-028=hance | iohanniswyclifd00mattgoog=hanc		3	plate
+144	R2	latinworks06wycl=sentencia | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=sentencia		3	accept
+146	R2	latinworks06wycl=dictis | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=dictis		3	accept
+148	DEL	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+151	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate
+156	R2	latinworks06wycl=et | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=et		3	accept
+159	R2	latinworks06wycl=non | bwb_S0-DFL-028=non | iohanniswyclifd00mattgoog=for		3	accept
+160	R4	latinworks06wycl=naet | bwb_S0-DFL-028=habet | iohanniswyclifd00mattgoog=atfe		3	plate
+201	R5	latinworks06wycl=animabus | bwb_S0-DFL-028=animabus | iohanniswyclifd00mattgoog=animabus		3	plate
+214	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate
+232	R5	latinworks06wycl=seminandem | bwb_S0-DFL-028=seminandem | iohanniswyclifd00mattgoog=seminandem		3	plate
+294	EDGE	latinworks06wycl=quilibet | bwb_S0-DFL-028=quilibet		2	accept

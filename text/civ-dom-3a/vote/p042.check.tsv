@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks06wycl=cipui		1	plate
+1	EDGE	latinworks06wycl=doctores		1	accept
+2	EDGE	latinworks06wycl=sic		1	accept
+3	THIN	latinworks06wycl=locuiitur		1	plate
+8	R3	latinworks06wycl=eorum | bwb_S0-DFL-028=eorum | iohanniswyclifd00mattgoog=corum		3	plate
+14	R5	latinworks06wycl=aput | bwb_S0-DFL-028=aput | iohanniswyclifd00mattgoog=aput		3	plate
+15	R3	latinworks06wycl=eos | bwb_S0-DFL-028=os | iohanniswyclifd00mattgoog=eos		3	plate
+137	R5	latinworks06wycl=hugo | bwb_S0-DFL-028=hugo | iohanniswyclifd00mattgoog=hugo		3	plate
+145	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+151	R2	latinworks06wycl=qiiedam | bwb_S0-DFL-028=quedam | iohanniswyclifd00mattgoog=quedaniy		3	accept
+180	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+196	R3	latinworks06wycl=inpugnat | bwb_S0-DFL-028=inpugnat | iohanniswyclifd00mattgoog=inpugnaty		3	plate
+237	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hits | iohanniswyclifd00mattgoog=hiis		3	plate
+263	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+304	EDGE	latinworks06wycl=manifestam | bwb_S0-DFL-028=manifestam		2	accept

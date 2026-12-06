@@ -1,0 +1,13 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=corporis | bwb_S0-DFL-028=corporis		2	accept
+23	R3	latinworks06wycl=infantilis | bwb_S0-DFL-028=infantilis | iohanniswyclifd00mattgoog=infanthis		3	plate
+48	R2	latinworks06wycl=pro | bwb_S0-DFL-028=pro | iohanniswyclifd00mattgoog=pq		3	accept
+50	R3	latinworks06wycl=ue | bwb_S0-DFL-028=uie | iohanniswyclifd00mattgoog=uie		3	plate
+69	R5	latinworks06wycl=uirtuosissimum | bwb_S0-DFL-028=uirtuosissimum | iohanniswyclifd00mattgoog=uirtuosissimum		3	plate
+90	R3	latinworks06wycl=ghristi | bwb_S0-DFL-028=christi | iohanniswyclifd00mattgoog=christi		3	plate
+132	R5	latinworks06wycl=operabiliter | bwb_S0-DFL-028=operabiliter | iohanniswyclifd00mattgoog=operabiliter		3	plate
+175	HEAD	CAPITULUM QUINTUM.			plate
+177	R4	latinworks06wycl=rule | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=uiterius		3	plate
+178	R2	latinworks06wycl=ulterius | bwb_S0-DFL-028=ulterius | iohanniswyclifd00mattgoog=∅		3	accept
+190	R5	latinworks06wycl=ardmachanum | bwb_S0-DFL-028=ardmachanum | iohanniswyclifd00mattgoog=ardmachanum		3	plate
+195	R3	latinworks06wycl=iut | bwb_S0-DFL-028=iu | iohanniswyclifd00mattgoog=iu		3	plate

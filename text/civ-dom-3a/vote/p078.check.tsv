@@ -1,0 +1,14 @@
+pos	rule	forms	support	voters	resolution
+8	R2	latinworks06wycl=quod | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=quod		3	accept
+28	R2	latinworks06wycl=unum | bwb_S0-DFL-028=unum | iohanniswyclifd00mattgoog=unutn		3	accept
+64	R5	latinworks06wycl=rom | bwb_S0-DFL-028=rom | iohanniswyclifd00mattgoog=rom		3	plate
+96	R5	latinworks06wycl=gramaticos | bwb_S0-DFL-028=gramaticos | iohanniswyclifd00mattgoog=gramaticos		3	plate
+119	R5	latinworks06wycl=x | bwb_S0-DFL-028=x | iohanniswyclifd00mattgoog=x		3	plate
+146	R2	latinworks06wycl=salui | bwb_S0-DFL-028=salui | iohanniswyclifd00mattgoog=sahi		3	accept
+150	R5	latinworks06wycl=rom | bwb_S0-DFL-028=rom | iohanniswyclifd00mattgoog=rom		3	plate
+164	R2	latinworks06wycl=i | bwb_S0-DFL-028=i | iohanniswyclifd00mattgoog=∅		3	accept
+258	R3	latinworks06wycl=ii | bwb_S0-DFL-028=ii | iohanniswyclifd00mattgoog=11		3	plate
+264	R2	latinworks06wycl=a | bwb_S0-DFL-028=a | iohanniswyclifd00mattgoog=∅		3	accept
+272	R5	latinworks06wycl=unitiuam | bwb_S0-DFL-028=unitiuam | iohanniswyclifd00mattgoog=unitiuam		3	plate
+287	R2	latinworks06wycl=deu | bwb_S0-DFL-028=de | iohanniswyclifd00mattgoog=ie		3	accept
+319	EDGE	latinworks06wycl=distinguantur | iohanniswyclifd00mattgoog=distinguantur		2	accept

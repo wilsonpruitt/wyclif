@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+78	R3	latinworks06wycl=ea | bwb_S0-DFL-028=ea | iohanniswyclifd00mattgoog=ei		3	plate
+85	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+87	R2	latinworks06wycl=mecum | bwb_S0-DFL-028=mecum | iohanniswyclifd00mattgoog=tnecum		3	accept
+93	R4	latinworks06wycl=rom | bwb_S0-DFL-028=rom | iohanniswyclifd00mattgoog=rora		3	plate
+95	R3	latinworks06wycl=13 | bwb_S0-DFL-028=13 | iohanniswyclifd00mattgoog=i		3	plate
+144	R2	latinworks06wycl=notare | bwb_S0-DFL-028=notare | iohanniswyclifd00mattgoog=nolarc		3	accept
+159	R2	latinworks06wycl=enim | bwb_S0-DFL-028=enim | iohanniswyclifd00mattgoog=eniro		3	accept
+186	R3	latinworks06wycl=ghristus | bwb_S0-DFL-028=christus | iohanniswyclifd00mattgoog=christus		3	plate
+279	THIN	latinworks06wycl=obser16		1	plate
+280	EDGE	latinworks06wycl=17		1	accept
+281	EDGE	latinworks06wycl=cod		1	accept
+282	EDGE	latinworks06wycl=unusquisque		1	accept
+283	EDGE	latinworks06wycl=nostrorum		1	accept
+284	EDGE	latinworks06wycl=3		1	accept
+285	EDGE	latinworks06wycl=anglicus		1	accept
+286	THIN	latinworks06wycl=addc		1	plate
+287	EDGE	latinworks06wycl=rex		1	accept

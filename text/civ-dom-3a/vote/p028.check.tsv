@@ -1,0 +1,31 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks06wycl=cnim | iohanniswyclifd00mattgoog=cnim		2	plate
+20	R5	latinworks06wycl=esdre | bwb_S0-DFL-028=esdre | iohanniswyclifd00mattgoog=esdre		3	plate
+21	R5	latinworks06wycl=uii | bwb_S0-DFL-028=uii | iohanniswyclifd00mattgoog=uii		3	plate
+52	R5	latinworks06wycl=condempnacionem | bwb_S0-DFL-028=condempnacionem | iohanniswyclifd00mattgoog=condempnacionem		3	plate
+62	R5	latinworks06wycl=esdras | bwb_S0-DFL-028=esdras | iohanniswyclifd00mattgoog=esdras		3	plate
+70	R5	latinworks06wycl=artaxerxis | bwb_S0-DFL-028=artaxerxis | iohanniswyclifd00mattgoog=artaxerxis		3	plate
+83	R2	latinworks06wycl=magis | bwb_S0-DFL-028=magis | iohanniswyclifd00mattgoog=raagis		3	accept
+96	R5	latinworks06wycl=cesari | bwb_S0-DFL-028=cesari | iohanniswyclifd00mattgoog=cesari		3	plate
+99	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+107	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+112	R5	latinworks06wycl=petrus | bwb_S0-DFL-028=petrus | iohanniswyclifd00mattgoog=petrus		3	plate
+114	R5	latinworks06wycl=petr | bwb_S0-DFL-028=petr | iohanniswyclifd00mattgoog=petr		3	plate
+116	THIN	latinworks06wycl=13 | iohanniswyclifd00mattgoog=13		2	plate
+117	THIN	latinworks06wycl=15 | iohanniswyclifd00mattgoog=15		2	plate
+118	THIN	latinworks06wycl=subiecti | iohanniswyclifd00mattgoog=subiecti		2	plate
+137	R5	latinworks06wycl=subdicit | bwb_S0-DFL-028=subdicit | iohanniswyclifd00mattgoog=subdicit		3	plate
+187	R5	latinworks06wycl=cominabatur | bwb_S0-DFL-028=cominabatur | iohanniswyclifd00mattgoog=cominabatur		3	plate
+222	DEL	latinworks06wycl=to | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+229	R5	latinworks06wycl=rom | bwb_S0-DFL-028=rom | iohanniswyclifd00mattgoog=rom		3	plate
+230	R3	latinworks06wycl=xiii | bwb_S0-DFL-028=xi | iohanniswyclifd00mattgoog=111		3	plate
+231	R2	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=i		3	accept
+243	R4	latinworks06wycl=tributumy | bwb_S0-DFL-028=tributum | iohanniswyclifd00mattgoog=tributumy		3	plate
+261	R5	latinworks06wycl=uiii | bwb_S0-DFL-028=uiii | iohanniswyclifd00mattgoog=uiii		3	plate
+262	R2	latinworks06wycl=1 | bwb_S0-DFL-028=t1hoe | iohanniswyclifd00mattgoog=1		3	accept
+263	R2	latinworks06wycl=1 | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=1		3	accept
+264	R2	latinworks06wycl=hoc | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=hoc		3	accept
+271	R2	latinworks06wycl=in | bwb_S0-DFL-028=im | iohanniswyclifd00mattgoog=in		3	accept
+279	R2	latinworks06wycl=10 | bwb_S0-DFL-028=10 | iohanniswyclifd00mattgoog=lo		3	accept
+280	R3	latinworks06wycl=ii | bwb_S0-DFL-028=11 | iohanniswyclifd00mattgoog=11		3	plate
+286	R5	latinworks06wycl=cesaris | bwb_S0-DFL-028=cesaris | iohanniswyclifd00mattgoog=cesaris		3	plate

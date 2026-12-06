@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+3	R5	latinworks06wycl=nepocianum | bwb_S0-DFL-028=nepocianum | iohanniswyclifd00mattgoog=nepocianum		3	plate
+5	R3	latinworks06wycl=et | bwb_S0-DFL-028=et | iohanniswyclifd00mattgoog=ei		3	plate
+19	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate
+31	R3	latinworks06wycl=dominantes | bwb_S0-DFL-028=dominantes | iohanniswyclifd00mattgoog=dominanies		3	plate
+33	R3	latinworks06wycl=clero | bwb_S0-DFL-028=clero | iohanniswyclifd00mattgoog=ciero		3	plate
+71	R3	latinworks06wycl=superat | bwb_S0-DFL-028=superat | iohanniswyclifd00mattgoog=superai		3	plate
+73	R3	latinworks06wycl=est | bwb_S0-DFL-028=est | iohanniswyclifd00mattgoog=esi		3	plate
+80	DEL	latinworks06wycl=m | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+104	R2	latinworks06wycl=eos | bwb_S0-DFL-028=e0s | iohanniswyclifd00mattgoog=eos		3	accept
+199	R5	latinworks06wycl=antonius | bwb_S0-DFL-028=antonius | iohanniswyclifd00mattgoog=antonius		3	plate
+211	R3	latinworks06wycl=ecclcsie | bwb_S0-DFL-028=ecclesie | iohanniswyclifd00mattgoog=ecclesie		3	plate
+234	R5	latinworks06wycl=iii | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=iii		3	plate
+270	R5	latinworks06wycl=damasum | bwb_S0-DFL-028=damasum | iohanniswyclifd00mattgoog=damasum		3	plate
+278	R3	latinworks06wycl=ia | bwb_S0-DFL-028=12 | iohanniswyclifd00mattgoog=i		3	plate
+284	EDGE	latinworks06wycl=est | bwb_S0-DFL-028=est		2	accept

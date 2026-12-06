@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+2	R5	latinworks06wycl=uadiacionem | bwb_S0-DFL-028=uadiacionem | iohanniswyclifd00mattgoog=uadiacionem		3	plate
+39	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate
+44	R5	latinworks06wycl=talliare | bwb_S0-DFL-028=talliare | iohanniswyclifd00mattgoog=talliare		3	plate
+58	R5	latinworks06wycl=septimumdecimum | bwb_S0-DFL-028=septimumdecimum | iohanniswyclifd00mattgoog=septimumdecimum		3	plate
+59	DEL	latinworks06wycl=to | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+64	R5	latinworks06wycl=incidenter | bwb_S0-DFL-028=incidenter | iohanniswyclifd00mattgoog=incidenter		3	plate
+70	R5	latinworks06wycl=nicolay | bwb_S0-DFL-028=nicolay | iohanniswyclifd00mattgoog=nicolay		3	plate
+71	R4	latinworks06wycl=111 | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=iii		3	plate
+73	R5	latinworks06wycl=extrauagancmm | bwb_S0-DFL-028=extrauagancium | iohanniswyclifd00mattgoog=extrauagancium		3	plate
+103	R3	latinworks06wycl=nec | bwb_S0-DFL-028=nec | iohanniswyclifd00mattgoog=neci		3	plate
+125	R5	latinworks06wycl=elicibiles | bwb_S0-DFL-028=elicibiles | iohanniswyclifd00mattgoog=elicibiles		3	plate
+136	R5	latinworks06wycl=ardmachanum | bwb_S0-DFL-028=ardmachanum | iohanniswyclifd00mattgoog=ardmachanum		3	plate
+155	R4	latinworks06wycl=iii | bwb_S0-DFL-028=ii | iohanniswyclifd00mattgoog=iii		3	plate
+159	R4	latinworks06wycl=hxut | bwb_S0-DFL-028=ewit | iohanniswyclifd00mattgoog=exitt		3	plate
+237	R5	latinworks06wycl=romane | bwb_S0-DFL-028=romane | iohanniswyclifd00mattgoog=romane		3	plate
+244	R2	latinworks06wycl=rebits | bwb_S0-DFL-028=rebus | iohanniswyclifd00mattgoog=rebus		3	accept
+249	EDGE	latinworks06wycl=decet | bwb_S0-DFL-028=decet		2	accept
+250	EDGE	latinworks06wycl=procuratores | bwb_S0-DFL-028=procuratores		2	accept
+251	THIN	latinworks06wycl=romane | bwb_S0-DFL-028=romane		2	plate

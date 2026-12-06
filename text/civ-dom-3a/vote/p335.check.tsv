@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=eius		1	accept
+1	EDGE	latinworks06wycl=tota		1	accept
+2	THIN	latinworks06wycl=ccclesia		1	plate
+8	R3	latinworks06wycl=ii | bwb_S0-DFL-028=i | iohanniswyclifd00mattgoog=ii		3	plate
+13	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate
+17	R5	latinworks06wycl=correlarie | bwb_S0-DFL-028=correlarie | iohanniswyclifd00mattgoog=correlarie		3	plate
+21	R5	latinworks06wycl=iii | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=iii		3	plate
+38	R4a	latinworks06wycl=potestatcm | bwb_S0-DFL-028=potestatem | iohanniswyclifd00mattgoog=potestatcm		3	accept
+73	R5	latinworks06wycl=romane | bwb_S0-DFL-028=romane | iohanniswyclifd00mattgoog=romane		3	plate
+80	R2	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=i		3	accept
+97	R5	latinworks06wycl=ratonibus | bwb_S0-DFL-028=ratonibus | iohanniswyclifd00mattgoog=ratonibus		3	plate
+100	R5	latinworks06wycl=pullicibus | bwb_S0-DFL-028=pullicibus | iohanniswyclifd00mattgoog=pullicibus		3	plate
+128	R5	latinworks06wycl=romane | bwb_S0-DFL-028=romane | iohanniswyclifd00mattgoog=romane		3	plate
+151	R5	latinworks06wycl=iii | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=iii		3	plate
+206	R5	latinworks06wycl=romane | bwb_S0-DFL-028=romane | iohanniswyclifd00mattgoog=romanc		3	plate
+221	R4a	latinworks06wycl=utilitatcm | bwb_S0-DFL-028=utilitatem | iohanniswyclifd00mattgoog=utilitatcm		3	accept

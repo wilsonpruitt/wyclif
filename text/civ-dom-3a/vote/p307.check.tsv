@@ -1,0 +1,9 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=de		1	accept
+1	EDGE	latinworks06wycl=bonis		1	accept
+2	THIN	latinworks06wycl=ecclesic		1	plate
+89	R3	latinworks06wycl=aci | bwb_S0-DFL-028=ac | iohanniswyclifd00mattgoog=ac		3	plate
+94	R3	latinworks06wycl=fine | bwb_S0-DFL-028=fine | iohanniswyclifd00mattgoog=iine		3	plate
+109	R5	latinworks06wycl=ministraliter | bwb_S0-DFL-028=ministraliter | iohanniswyclifd00mattgoog=ministraliter		3	plate
+257	R3	latinworks06wycl=conlidendum | bwb_S0-DFL-028=confidendum | iohanniswyclifd00mattgoog=confidendum		3	plate
+264	R5	latinworks06wycl=caritatatis | bwb_S0-DFL-028=caritatatis | iohanniswyclifd00mattgoog=caritatatis		3	plate

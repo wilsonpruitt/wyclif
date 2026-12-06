@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+55	DEL	latinworks06wycl=had | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+64	R4	latinworks06wycl=ncet | bwb_S0-DFL-028=licet | iohanniswyclifd00mattgoog=∅		3	plate
+76	R5	latinworks06wycl=canonisantur | bwb_S0-DFL-028=canonisantur | iohanniswyclifd00mattgoog=canonisantur		3	plate
+78	R5	latinworks06wycl=apocrifantur | bwb_S0-DFL-028=apocrifantur | iohanniswyclifd00mattgoog=apocrifantur		3	plate
+96	R5	latinworks06wycl=hereticare | bwb_S0-DFL-028=hereticare | iohanniswyclifd00mattgoog=hereticare		3	plate
+101	R5	latinworks06wycl=glosatorem | bwb_S0-DFL-028=glosatorem | iohanniswyclifd00mattgoog=glosatorem		3	plate
+131	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc		3	plate
+139	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc		3	plate
+173	R3	latinworks06wycl=ghristi | bwb_S0-DFL-028=christi | iohanniswyclifd00mattgoog=christi		3	plate
+246	INS	sed	2	3	accept
+276	DEL	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept

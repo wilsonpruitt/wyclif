@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+13.1	251	277	SUB	bt=1ᵃ: | fordham= | vote=ia
+13.2	254	14	SUB	bt=ad | fordham= | vote=ai
+13.3	254	236	SUB	bt=ordinato | fordham= | vote=ordizo nato
+13.4	262	148	BT-ONLY	bt=I | fordham= | vote=
+13.5	262	159	BT-ONLY	bt=curam | fordham= | vote=
+13.6	266	296	SUB	bt=III | fordham= | vote=ii
+13.7	281	219	BT-ONLY	bt=computet. | fordham= | vote=
+13.8	282	239	BT-ONLY	bt=sua, | fordham= | vote=

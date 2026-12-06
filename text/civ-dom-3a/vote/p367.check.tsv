@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+81	R5	latinworks06wycl=strepa | bwb_S0-DFL-028=strepa | iohanniswyclifd00mattgoog=strepa		3	plate
+97	R5	latinworks06wycl=sensibilitatis | bwb_S0-DFL-028=sensibilitatis | iohanniswyclifd00mattgoog=sensibilitatis		3	plate
+119	R3	latinworks06wycl=a | bwb_S0-DFL-028=ad | iohanniswyclifd00mattgoog=ad		3	plate
+120	DEL	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+147	R3	latinworks06wycl=roret | bwb_S0-DFL-028=foret | iohanniswyclifd00mattgoog=foret		3	plate
+151	R4	latinworks06wycl=alath | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+152	R5	latinworks06wycl=x | bwb_S0-DFL-028=x | iohanniswyclifd00mattgoog=x		3	plate
+240	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate
+291	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc		3	plate
+292	R3	latinworks06wycl=1 | bwb_S0-DFL-028=1 | iohanniswyclifd00mattgoog=i		3	plate
+296	R2	latinworks06wycl=ig | bwb_S0-DFL-028=19 | iohanniswyclifd00mattgoog=19		3	accept
+302	R3	latinworks06wycl=25 | bwb_S0-DFL-028=25 | iohanniswyclifd00mattgoog=35		3	plate
+305	R2	latinworks06wycl=16 | bwb_S0-DFL-028=16 | iohanniswyclifd00mattgoog=lo		3	accept
+313	R5	latinworks06wycl=donatistorum | bwb_S0-DFL-028=donatistorum | iohanniswyclifd00mattgoog=donatistorum		3	plate

@@ -1,0 +1,13 @@
+pos	rule	forms	support	voters	resolution
+23	R5	latinworks06wycl=accomodatum | bwb_S0-DFL-028=accomodatum | iohanniswyclifd00mattgoog=accomodatum		3	plate
+70	R3	latinworks06wycl=inferiores | bwb_S0-DFL-028=in | iohanniswyclifd00mattgoog=inferiores		3	plate
+82	R5	latinworks06wycl=supereroganter | bwb_S0-DFL-028=supereroganter | iohanniswyclifd00mattgoog=supereroganter		3	plate
+114	R5	latinworks06wycl=eminen | bwb_S0-DFL-028=eminen | iohanniswyclifd00mattgoog=eminen		3	plate
+121	R5	latinworks06wycl=commutatiuam | bwb_S0-DFL-028=commutatiuam | iohanniswyclifd00mattgoog=commutatiuam		3	plate
+138	R3	latinworks06wycl=fueritis | bwb_S0-DFL-028=fueritis | iohanniswyclifd00mattgoog=ueritis		3	plate
+157	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+158	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate
+205	R5	latinworks06wycl=iii | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=iii		3	plate
+206	R2	latinworks06wycl=qiiid | bwb_S0-DFL-028=quid | iohanniswyclifd00mattgoog=quid		3	accept
+214	R2	latinworks06wycl=qiiid | bwb_S0-DFL-028=quid | iohanniswyclifd00mattgoog=quid		3	accept
+278	EDGE	latinworks06wycl=superimpendar | bwb_S0-DFL-028=superimpendar		2	accept

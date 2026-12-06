@@ -1,0 +1,10 @@
+pos	rule	forms	support	voters	resolution
+2	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+84	R2	latinworks06wycl=ix | bwb_S0-DFL-028=1x | iohanniswyclifd00mattgoog=ix		3	accept
+101	DEL	latinworks06wycl=of | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+145	R4	latinworks06wycl=proprietati | bwb_S0-DFL-028=prorietati | iohanniswyclifd00mattgoog=prorietati		3	plate
+171	R5	latinworks06wycl=circumstancionatam | bwb_S0-DFL-028=circumstancionatam | iohanniswyclifd00mattgoog=circumstancionatam		3	plate
+187	DEL	latinworks06wycl=of | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+204	R2	latinworks06wycl=n | bwb_S0-DFL-028=in | iohanniswyclifd00mattgoog=iii		3	accept
+205	R2	latinworks06wycl=9uaam | bwb_S0-DFL-028=quadam | iohanniswyclifd00mattgoog=quadam		3	accept
+206	R5	latinworks06wycl=inproporcionalitate | bwb_S0-DFL-028=inproporcionalitate | iohanniswyclifd00mattgoog=inproporcionalitate		3	plate

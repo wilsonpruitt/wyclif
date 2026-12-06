@@ -1,0 +1,14 @@
+pos	rule	forms	support	voters	resolution
+40	R5	latinworks06wycl=proposicionaliter | bwb_S0-DFL-028=proposicionaliter | iohanniswyclifd00mattgoog=proposicionaliter		3	plate
+59	R5	latinworks06wycl=humiliari | bwb_S0-DFL-028=humiliari | iohanniswyclifd00mattgoog=humiliari		3	plate
+60	R3	latinworks06wycl=et | bwb_S0-DFL-028=et | iohanniswyclifd00mattgoog=ei		3	plate
+121	R2	latinworks06wycl=qiiid | bwb_S0-DFL-028=quid | iohanniswyclifd00mattgoog=quid		3	accept
+136	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate
+137	R3	latinworks06wycl=i | bwb_S0-DFL-028=3 | iohanniswyclifd00mattgoog=i		3	plate
+204	R2	latinworks06wycl=in | bwb_S0-DFL-028=in | iohanniswyclifd00mattgoog=inss		3	accept
+250	R3	latinworks06wycl=ex | bwb_S0-DFL-028=ex | iohanniswyclifd00mattgoog=i		3	plate
+251	R2	latinworks06wycl=ista | bwb_S0-DFL-028=ista | iohanniswyclifd00mattgoog=∅		3	accept
+257	R2	latinworks06wycl=uie | bwb_S0-DFL-028=uie | iohanniswyclifd00mattgoog=∅		3	accept
+270	R2	latinworks06wycl=laudafbilem | bwb_S0-DFL-028=laudabilem | iohanniswyclifd00mattgoog=lauda35		3	accept
+302	R5	latinworks06wycl=consumabitur | bwb_S0-DFL-028=consumabitur | iohanniswyclifd00mattgoog=consumabitur		3	plate
+310	EDGE	latinworks06wycl=temporalia | bwb_S0-DFL-028=temporalia		2	accept

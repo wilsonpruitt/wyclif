@@ -1,0 +1,22 @@
+pos	rule	forms	support	voters	resolution
+8	R5	latinworks06wycl=dispositiuum | bwb_S0-DFL-028=dispositiuum | iohanniswyclifd00mattgoog=dispositiuum		3	plate
+142	DEL	latinworks06wycl=k | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+257	EDGE	latinworks06wycl=i		1	accept
+258	EDGE	latinworks06wycl=cod		1	accept
+259	EDGE	latinworks06wycl=dampnatur		1	accept
+260	EDGE	latinworks06wycl=2		1	accept
+261	EDGE	latinworks06wycl=cod		1	accept
+262	EDGE	latinworks06wycl=dispositum		1	accept
+263	EDGE	latinworks06wycl=similiter		1	accept
+264	EDGE	latinworks06wycl=error		1	accept
+265	EDGE	latinworks06wycl=ut		1	accept
+266	THIN	latinworks06wycl=ui22		1	plate
+267	EDGE	latinworks06wycl=ut		1	accept
+268	EDGE	latinworks06wycl=cod		1	accept
+269	EDGE	latinworks06wycl=nec		1	accept
+270	THIN	latinworks06wycl=abutinur		1	plate
+271	EDGE	latinworks06wycl=cum		1	accept
+272	EDGE	latinworks06wycl=27		1	accept
+273	EDGE	latinworks06wycl=insultantes		1	accept
+274	EDGE	latinworks06wycl=adde		1	accept
+275	EDGE	latinworks06wycl=pugnare		1	accept

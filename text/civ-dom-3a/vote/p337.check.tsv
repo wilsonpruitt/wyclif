@@ -1,0 +1,25 @@
+pos	rule	forms	support	voters	resolution
+1	R5	latinworks06wycl=adam | bwb_S0-DFL-028=adam | iohanniswyclifd00mattgoog=adam		3	plate
+14	R3	latinworks06wycl=ghristus | bwb_S0-DFL-028=christus | iohanniswyclifd00mattgoog=christus		3	plate
+17	R5	latinworks06wycl=usibilium | bwb_S0-DFL-028=usibilium | iohanniswyclifd00mattgoog=usibilium		3	plate
+31	R3	latinworks06wycl=de | bwb_S0-DFL-028=de | iohanniswyclifd00mattgoog=le		3	plate
+34	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate
+36	R5	latinworks06wycl=uiii | bwb_S0-DFL-028=uih | iohanniswyclifd00mattgoog=uiii		3	plate
+70	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+74	R5	latinworks06wycl=iesu | bwb_S0-DFL-028=iesu | iohanniswyclifd00mattgoog=iesu		3	plate
+79	R3	latinworks06wycl=uolens | bwb_S0-DFL-028=nolens | iohanniswyclifd00mattgoog=nolens		3	plate
+158	R3	latinworks06wycl=iure | bwb_S0-DFL-028=iure | iohanniswyclifd00mattgoog=lure		3	plate
+183	R3	latinworks06wycl=nullus | bwb_S0-DFL-028=mullus | iohanniswyclifd00mattgoog=nullus		3	plate
+197	R3	latinworks06wycl=eorum | bwb_S0-DFL-028=eorum | iohanniswyclifd00mattgoog=corum		3	plate
+199	R4	latinworks06wycl=l | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=hiiy		3	plate
+200	R6	latinworks06wycl=hii | bwb_S0-DFL-028=hii | iohanniswyclifd00mattgoog=∅		3	plate
+205	R3	latinworks06wycl=serui | bwb_S0-DFL-028=serui | iohanniswyclifd00mattgoog=seruiy		3	plate
+256	R3	latinworks06wycl=sic | bwb_S0-DFL-028=sic | iohanniswyclifd00mattgoog=sicy		3	plate
+291	R5	latinworks06wycl=iesus | bwb_S0-DFL-028=iesus | iohanniswyclifd00mattgoog=iesus		3	plate
+292	THIN	latinworks06wycl=chnstus | bwb_S0-DFL-028=christus		2	plate
+293	EDGE	latinworks06wycl=satagebat | bwb_S0-DFL-028=satagebat		2	accept
+294	EDGE	latinworks06wycl=reducere | bwb_S0-DFL-028=reducere		2	accept
+295	THIN	latinworks06wycl=ierarchiam | bwb_S0-DFL-028=ierarchiam		2	plate
+296	EDGE	latinworks06wycl=ecclesiasticam | bwb_S0-DFL-028=ecclesiasticam		2	accept
+297	EDGE	latinworks06wycl=ad | bwb_S0-DFL-028=ad		2	accept
+298	THIN	latinworks06wycl=conformitatcm		1	plate

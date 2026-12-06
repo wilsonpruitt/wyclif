@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=cum		1	accept
+1	EDGE	latinworks06wycl=ero		1	accept
+29	R5	latinworks06wycl=quitquam | bwb_S0-DFL-028=quitquam | iohanniswyclifd00mattgoog=quitquam		3	plate
+34	R3	latinworks06wycl=sicut | bwb_S0-DFL-028=sicut | iohanniswyclifd00mattgoog=sicuty		3	plate
+44	R3	latinworks06wycl=carne | bwb_S0-DFL-028=carne | iohanniswyclifd00mattgoog=came		3	plate
+51	R3	latinworks06wycl=deturpant | bwb_S0-DFL-028=deturpant | iohanniswyclifd00mattgoog=deturpanti		3	plate
+55	R5	latinworks06wycl=innaturalium | bwb_S0-DFL-028=innaturalium | iohanniswyclifd00mattgoog=innaturalium		3	plate
+64	R5	latinworks06wycl=pulcrificat | bwb_S0-DFL-028=pulcrificat | iohanniswyclifd00mattgoog=pulcrificat		3	plate
+91	R5	latinworks06wycl=pulchrificacio | bwb_S0-DFL-028=pulchrificacio | iohanniswyclifd00mattgoog=pulchrificacio		3	plate
+101	R4a	latinworks06wycl=hat | bwb_S0-DFL-028=fiat | iohanniswyclifd00mattgoog=hat		3	accept
+112	R5	latinworks06wycl=uii | bwb_S0-DFL-028=uii | iohanniswyclifd00mattgoog=uii		3	plate
+149	R3	latinworks06wycl=iohannem | bwb_S0-DFL-028=omelia | iohanniswyclifd00mattgoog=iohannem		3	plate
+150	R4	latinworks06wycl=omeliaui | bwb_S0-DFL-028=ui | iohanniswyclifd00mattgoog=omeliaui		3	plate
+158	R3	latinworks06wycl=fructibus | bwb_S0-DFL-028=fructibus | iohanniswyclifd00mattgoog=ructibus		3	plate
+161	HEAD	CAPITULUM TERCIUM.			plate
+177	R2	latinworks06wycl=rengi | bwb_S0-DFL-028=religio | iohanniswyclifd00mattgoog=religio		3	accept
+227	DEL	latinworks06wycl=his | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+236	R4	latinworks06wycl=lt | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=pe		3	plate
+237	R2	latinworks06wycl=pure | bwb_S0-DFL-028=pure | iohanniswyclifd00mattgoog=∅		3	accept

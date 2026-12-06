@@ -1,0 +1,26 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=est | bwb_S0-DFL-028=est		2	accept
+1	EDGE	latinworks06wycl=enim | bwb_S0-DFL-028=enim		2	accept
+11	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+12	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate
+13	R3	latinworks06wycl=1 | bwb_S0-DFL-028=1 | iohanniswyclifd00mattgoog=i		3	plate
+60	R5	latinworks06wycl=octipliciter | bwb_S0-DFL-028=octipliciter | iohanniswyclifd00mattgoog=octipliciter		3	plate
+63	R5	latinworks06wycl=kalendis | bwb_S0-DFL-028=kalendis | iohanniswyclifd00mattgoog=kalendis		3	plate
+70	R5	latinworks06wycl=hee | bwb_S0-DFL-028=hee | iohanniswyclifd00mattgoog=hee		3	plate
+106	R5	latinworks06wycl=mercimonium | bwb_S0-DFL-028=mercimonium | iohanniswyclifd00mattgoog=mercimonium		3	plate
+118	R5	latinworks06wycl=mercimonium | bwb_S0-DFL-028=mercimonium | iohanniswyclifd00mattgoog=mercimonium		3	plate
+127	R5	latinworks06wycl=allectiuum | bwb_S0-DFL-028=allectiuum | iohanniswyclifd00mattgoog=allectiuum		3	plate
+157	R5	latinworks06wycl=mercimonium | bwb_S0-DFL-028=mercimonium | iohanniswyclifd00mattgoog=mercimonium		3	plate
+158	R3	latinworks06wycl=sunt | bwb_S0-DFL-028=aut | iohanniswyclifd00mattgoog=sunt		3	plate
+164	R3	latinworks06wycl=nt | bwb_S0-DFL-028=fit | iohanniswyclifd00mattgoog=nt		3	plate
+166	R4a	latinworks06wycl=m | bwb_S0-DFL-028=in | iohanniswyclifd00mattgoog=m		3	accept
+181	DEL	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+218	R5	latinworks06wycl=aput | bwb_S0-DFL-028=aput | iohanniswyclifd00mattgoog=aput		3	plate
+219	R4	latinworks06wycl=omnipoteno | bwb_S0-DFL-028=omnipotenclam | iohanniswyclifd00mattgoog=omnipotensociam		3	plate
+220	DEL	latinworks06wycl=ciam | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+227	R5	latinworks06wycl=senonensium | bwb_S0-DFL-028=senonensium | iohanniswyclifd00mattgoog=senonensium		3	plate
+239	R5	latinworks06wycl=uenumdatus | bwb_S0-DFL-028=uenumdatus | iohanniswyclifd00mattgoog=uenumdatus		3	plate
+271	R4a	latinworks06wycl=euangeiice | bwb_S0-DFL-028=euangelice | iohanniswyclifd00mattgoog=euangeiice		3	accept
+282	EDGE	latinworks06wycl=instillauit | iohanniswyclifd00mattgoog=instillauit		2	accept
+283	EDGE	latinworks06wycl=hec | iohanniswyclifd00mattgoog=hec		2	accept
+284	EDGE	latinworks06wycl=feditatis | iohanniswyclifd00mattgoog=feditatis		2	accept

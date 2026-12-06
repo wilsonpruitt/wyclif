@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+8	R3	latinworks06wycl=m | bwb_S0-DFL-028=in | iohanniswyclifd00mattgoog=iti		3	plate
+9	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+19	R2	latinworks06wycl=est | bwb_S0-DFL-028=est | iohanniswyclifd00mattgoog=gg		3	accept
+32	R2	latinworks06wycl=mdicii | bwb_S0-DFL-028=iudicii | iohanniswyclifd00mattgoog=ludicu		3	accept
+38	R3	latinworks06wycl=ghristi | bwb_S0-DFL-028=christi | iohanniswyclifd00mattgoog=christi		3	plate
+77	R5	latinworks06wycl=communicabile | bwb_S0-DFL-028=communicabile | iohanniswyclifd00mattgoog=communicabile		3	plate
+117	R5	latinworks06wycl=regnacionem | bwb_S0-DFL-028=regnacionem | iohanniswyclifd00mattgoog=regnacionem		3	plate
+125	R2	latinworks06wycl=cum | bwb_S0-DFL-028=cum | iohanniswyclifd00mattgoog=y		3	accept
+126	R4	latinworks06wycl=noc | bwb_S0-DFL-028=hoc | iohanniswyclifd00mattgoog=yqq		3	plate
+290	EDGE	latinworks06wycl=ut | bwb_S0-DFL-028=ut		2	accept
+291	EDGE	latinworks06wycl=modo | bwb_S0-DFL-028=modo		2	accept

@@ -1,0 +1,32 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=est | bwb_S0-DFL-028=est		2	accept
+1	EDGE	latinworks06wycl=male | bwb_S0-DFL-028=male		2	accept
+2	EDGE	latinworks06wycl=possidet | bwb_S0-DFL-028=possidet		2	accept
+3	EDGE	latinworks06wycl=autem | bwb_S0-DFL-028=autem		2	accept
+4	EDGE	latinworks06wycl=qui | bwb_S0-DFL-028=qui		2	accept
+5	EDGE	latinworks06wycl=male | bwb_S0-DFL-028=male		2	accept
+6	EDGE	latinworks06wycl=utitur | bwb_S0-DFL-028=utitur		2	accept
+7	EDGE	latinworks06wycl=sed | bwb_S0-DFL-028=sed		2	accept
+8	THIN	latinworks06wycl=ciuis | bwb_S0-DFL-028=quis		2	plate
+26	R4	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=uy		3	plate
+33	R3	latinworks06wycl=redemptoris | bwb_S0-DFL-028=re5 | iohanniswyclifd00mattgoog=re		3	plate
+34	INS~	demptoris | Sdempioris	2	3	plate
+48	R3	latinworks06wycl=et | bwb_S0-DFL-028=et | iohanniswyclifd00mattgoog=ei		3	plate
+74	R2	latinworks06wycl=ut | bwb_S0-DFL-028=rout | iohanniswyclifd00mattgoog=ut		3	accept
+78	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate
+80	R3	latinworks06wycl=est | bwb_S0-DFL-028=est | iohanniswyclifd00mattgoog=esi		3	plate
+97	THIN	latinworks06wycl=et | bwb_S0-DFL-028=et		2	plate
+98	THIN	latinworks06wycl=qualiter | bwb_S0-DFL-028=∅		2	plate
+99	THIN	latinworks06wycl=detur | bwb_S0-DFL-028=detur		2	plate
+102	R3	latinworks06wycl=est | bwb_S0-DFL-028=est | iohanniswyclifd00mattgoog=esi		3	plate
+105	R3	latinworks06wycl=scriptum | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=scripium		3	plate
+106	R3	latinworks06wycl=est | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=esi		3	plate
+111	R3	latinworks06wycl=et | bwb_S0-DFL-028=et | iohanniswyclifd00mattgoog=ei		3	plate
+117	R3	latinworks06wycl=et | bwb_S0-DFL-028=et | iohanniswyclifd00mattgoog=ei		3	plate
+153	R3	latinworks06wycl=probat | bwb_S0-DFL-028=probat | iohanniswyclifd00mattgoog=probai		3	plate
+173	R3	latinworks06wycl=et | bwb_S0-DFL-028=et | iohanniswyclifd00mattgoog=ei		3	plate
+188	DEL	latinworks06wycl=2t | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+211	R3	latinworks06wycl=ciuilem | bwb_S0-DFL-028=ey | iohanniswyclifd00mattgoog=ciuilem		3	plate
+268	R5	latinworks06wycl=mercandia | bwb_S0-DFL-028=mercandia | iohanniswyclifd00mattgoog=mercandia		3	plate
+289	R2	latinworks06wycl=fuit | bwb_S0-DFL-028=fuit | iohanniswyclifd00mattgoog=fiiit		3	accept
+292	R2	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=i		3	accept

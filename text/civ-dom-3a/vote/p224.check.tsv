@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+9	R5	latinworks06wycl=christicolam | bwb_S0-DFL-028=christicolam | iohanniswyclifd00mattgoog=christicolam		3	plate
+10	R5	latinworks06wycl=deiformem | bwb_S0-DFL-028=deiformem | iohanniswyclifd00mattgoog=deiformem		3	plate
+43	R5	latinworks06wycl=uii | bwb_S0-DFL-028=uii | iohanniswyclifd00mattgoog=uii		3	plate
+116	R5	latinworks06wycl=inperfecius | bwb_S0-DFL-028=inperfecius | iohanniswyclifd00mattgoog=inperfecius		3	plate
+128	R2	latinworks06wycl=una | bwb_S0-DFL-028=uma | iohanniswyclifd00mattgoog=una		3	accept
+161	R5	latinworks06wycl=compossibilem | bwb_S0-DFL-028=compossibilem | iohanniswyclifd00mattgoog=compossibilem		3	plate
+197	R3	latinworks06wycl=tunc | bwb_S0-DFL-028=tune | iohanniswyclifd00mattgoog=tunc		3	plate
+212	R5	latinworks06wycl=iii | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=iii		3	plate
+273	EDGE	latinworks06wycl=2		1	accept
+274	EDGE	latinworks06wycl=placaret		1	accept
+275	THIN	latinworks06wycl=scil		1	plate
+276	EDGE	latinworks06wycl=glossa		1	accept
+277	THIN	latinworks06wycl=ib		1	plate
+278	EDGE	latinworks06wycl=cod		1	accept
+279	EDGE	latinworks06wycl=quamcunque		1	accept
+280	EDGE	latinworks06wycl=2		1	accept
+281	EDGE	latinworks06wycl=3		1	accept
+282	EDGE	latinworks06wycl=pacificaret		1	accept

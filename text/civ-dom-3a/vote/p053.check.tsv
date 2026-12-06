@@ -1,0 +1,14 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=item | bwb_S0-DFL-028=item		2	accept
+1	EDGE	latinworks06wycl=christus | bwb_S0-DFL-028=christus		2	accept
+24	R3	latinworks06wycl=illo | bwb_S0-DFL-028=illo | iohanniswyclifd00mattgoog=ilio		3	plate
+135	R5	latinworks06wycl=elizabeth | bwb_S0-DFL-028=elizabeth | iohanniswyclifd00mattgoog=elizabeth		3	plate
+186	R5	latinworks06wycl=pallacium | bwb_S0-DFL-028=pallacium | iohanniswyclifd00mattgoog=paliacium		3	plate
+251	R4	latinworks06wycl=cus | bwb_S0-DFL-028=locus | iohanniswyclifd00mattgoog=cus		3	plate
+260	R5	latinworks06wycl=marie | bwb_S0-DFL-028=marie | iohanniswyclifd00mattgoog=marie		3	plate
+262	R5	latinworks06wycl=iesus | bwb_S0-DFL-028=iesus | iohanniswyclifd00mattgoog=iesus		3	plate
+266	R5	latinworks06wycl=circumci | bwb_S0-DFL-028=circumci | iohanniswyclifd00mattgoog=circumci		3	plate
+292	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc		3	plate
+293	R3	latinworks06wycl=ii | bwb_S0-DFL-028=i | iohanniswyclifd00mattgoog=ii		3	plate
+294	R2	latinworks06wycl=24 | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=24		3	accept
+310	R5	latinworks06wycl=chaldea | bwb_S0-DFL-028=chaldea | iohanniswyclifd00mattgoog=chaldea		3	plate

@@ -1,0 +1,13 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=inquit | bwb_S0-DFL-028=inquit		2	accept
+1	EDGE	latinworks06wycl=ex | bwb_S0-DFL-028=ex		2	accept
+2	EDGE	latinworks06wycl=fratribus | bwb_S0-DFL-028=fratribus		2	accept
+26	R3	latinworks06wycl=nam | bwb_S0-DFL-028=nai | iohanniswyclifd00mattgoog=nam		3	plate
+45	R3	latinworks06wycl=alii | bwb_S0-DFL-028=ali | iohanniswyclifd00mattgoog=alii		3	plate
+51	R5	latinworks06wycl=macharius | bwb_S0-DFL-028=macharius | iohanniswyclifd00mattgoog=macharius		3	plate
+84	R5	latinworks06wycl=egyptum | bwb_S0-DFL-028=egyptum | iohanniswyclifd00mattgoog=egyptum		3	plate
+95	R3	latinworks06wycl=111 | bwb_S0-DFL-028=ili | iohanniswyclifd00mattgoog=iip		3	plate
+170	HEAD	CAPITULUM SEPTIMUM.			plate
+190	R5	latinworks06wycl=iesu | bwb_S0-DFL-028=iesu | iohanniswyclifd00mattgoog=iesu		3	plate
+225	R5	latinworks06wycl=quitquam | bwb_S0-DFL-028=quitquam | iohanniswyclifd00mattgoog=quitquam		3	plate
+231	R5	latinworks06wycl=quitquam | bwb_S0-DFL-028=quitquam | iohanniswyclifd00mattgoog=quitquam		3	plate

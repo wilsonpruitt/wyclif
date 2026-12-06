@@ -1,0 +1,25 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=quicquam		1	accept
+1	THIN	latinworks06wycl=crcature		1	plate
+2	THIN	latinworks06wycl=suc		1	plate
+14	R5	latinworks06wycl=uii | bwb_S0-DFL-028=uii | iohanniswyclifd00mattgoog=uii		3	plate
+19	R5	latinworks06wycl=romana | bwb_S0-DFL-028=romana | iohanniswyclifd00mattgoog=romana		3	plate
+29	R5	latinworks06wycl=romane | bwb_S0-DFL-028=romane | iohanniswyclifd00mattgoog=romane		3	plate
+105	R4	latinworks06wycl=i3approbat | bwb_S0-DFL-028=approbat | iohanniswyclifd00mattgoog=i3approbat		3	plate
+126	R5	latinworks06wycl=elemosinatus | bwb_S0-DFL-028=elemosinatus | iohanniswyclifd00mattgoog=elemosinatus		3	plate
+142	R3	latinworks06wycl=pau | bwb_S0-DFL-028=paulo | iohanniswyclifd00mattgoog=paulo		3	plate
+152	R5	latinworks06wycl=petrus | bwb_S0-DFL-028=petrus | iohanniswyclifd00mattgoog=petrus		3	plate
+265	EDGE	latinworks06wycl=tuis | bwb_S0-DFL-028=tuis		2	accept
+266	EDGE	latinworks06wycl=complicibus | bwb_S0-DFL-028=complicibus		2	accept
+267	EDGE	latinworks06wycl=patrimonium | bwb_S0-DFL-028=patrimonium		2	accept
+268	EDGE	latinworks06wycl=mei | bwb_S0-DFL-028=mei		2	accept
+269	EDGE	latinworks06wycl=generis | bwb_S0-DFL-028=generis		2	accept
+270	EDGE	latinworks06wycl=quomodocunque | bwb_S0-DFL-028=quomodocunque		2	accept
+271	EDGE	latinworks06wycl=uixeritis | bwb_S0-DFL-028=uixeritis		2	accept
+272	EDGE	latinworks06wycl=deus | bwb_S0-DFL-028=deus		2	accept
+273	EDGE	latinworks06wycl=enim | bwb_S0-DFL-028=enim		2	accept
+274	EDGE	latinworks06wycl=non | bwb_S0-DFL-028=non		2	accept
+275	EDGE	latinworks06wycl=potest | bwb_S0-DFL-028=potest		2	accept
+276	EDGE	latinworks06wycl=ad | bwb_S0-DFL-028=ad		2	accept
+277	EDGE	latinworks06wycl=tam | bwb_S0-DFL-028=tam		2	accept
+278	EDGE	latinworks06wycl=laxam | bwb_S0-DFL-028=laxam		2	accept

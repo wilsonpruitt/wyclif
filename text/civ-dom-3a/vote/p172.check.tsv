@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+25	R5	latinworks06wycl=petrus | bwb_S0-DFL-028=petrus | iohanniswyclifd00mattgoog=petrus		3	plate
+32	R2	latinworks06wycl=aurum | bwb_S0-DFL-028=aurum | iohanniswyclifd00mattgoog=auntm		3	accept
+62	R5	latinworks06wycl=petrus | bwb_S0-DFL-028=petrus | iohanniswyclifd00mattgoog=petrus		3	plate
+133	R5	latinworks06wycl=reductiua | bwb_S0-DFL-028=reductiua | iohanniswyclifd00mattgoog=reductiua		3	plate
+154	R3	latinworks06wycl=eius | bwb_S0-DFL-028=elus | iohanniswyclifd00mattgoog=eius		3	plate
+191	DEL	latinworks06wycl=of | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+251	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+252	R4	latinworks06wycl=ut | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate
+255	R3	latinworks06wycl=spiritu | bwb_S0-DFL-028=spiritu | iohanniswyclifd00mattgoog=spiritui		3	plate
+286	R5	latinworks06wycl=quietata | bwb_S0-DFL-028=quietata | iohanniswyclifd00mattgoog=quietata		3	plate
+297	R5	latinworks06wycl=usibilium | bwb_S0-DFL-028=usibilium | iohanniswyclifd00mattgoog=usibilium		3	plate
+298	R5	latinworks06wycl=moderanciam | bwb_S0-DFL-028=moderanciam | iohanniswyclifd00mattgoog=moderanciam		3	plate
+306	R2	latinworks06wycl=3 | bwb_S0-DFL-028=eh | iohanniswyclifd00mattgoog=3		3	accept
+310	R5	latinworks06wycl=uerecumdatur | bwb_S0-DFL-028=uerecumdatur | iohanniswyclifd00mattgoog=uerecumdatur		3	plate
+313	EDGE	latinworks06wycl=relinquimus		1	accept
+314	EDGE	latinworks06wycl=14		1	accept
+315	EDGE	latinworks06wycl=cod		1	accept
+316	THIN	latinworks06wycl=relinquerit		1	plate

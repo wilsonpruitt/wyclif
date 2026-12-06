@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+3	R3	latinworks06wycl=quos | bwb_S0-DFL-028=ques | iohanniswyclifd00mattgoog=quos		3	plate
+41	R3	latinworks06wycl=sicy | bwb_S0-DFL-028=sic | iohanniswyclifd00mattgoog=sicy		3	plate
+48	R4	latinworks06wycl=theauros | bwb_S0-DFL-028=thezauros | iohanniswyclifd00mattgoog=theifaurosy		3	plate
+104	DEL	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+127	R4	latinworks06wycl=regesi | bwb_S0-DFL-028=reges | iohanniswyclifd00mattgoog=regesi		3	plate
+132	DEL	latinworks06wycl=g | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+180	R5	latinworks06wycl=dominabili | bwb_S0-DFL-028=dominabili | iohanniswyclifd00mattgoog=dominabili		3	plate
+192	R5	latinworks06wycl=feodus | bwb_S0-DFL-028=feodus | iohanniswyclifd00mattgoog=feodus		3	plate
+193	R5	latinworks06wycl=baronia | bwb_S0-DFL-028=baronia | iohanniswyclifd00mattgoog=baronia		3	plate
+262	R2	latinworks06wycl=nec | bwb_S0-DFL-028=mec | iohanniswyclifd00mattgoog=nec		3	accept
+289	R4	latinworks06wycl=clericos | bwb_S0-DFL-028=cleri40cos | iohanniswyclifd00mattgoog=cleri40cos		3	plate

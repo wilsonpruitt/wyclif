@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=reprobus | bwb_S0-DFL-028=reprobus		2	accept
+7	R3	latinworks06wycl=iniuncta | bwb_S0-DFL-028=iniuncta | iohanniswyclifd00mattgoog=iuncta		3	plate
+34	R5	latinworks06wycl=sa | bwb_S0-DFL-028=sa | iohanniswyclifd00mattgoog=sa		3	plate
+181	R5	latinworks06wycl=uii | bwb_S0-DFL-028=uii | iohanniswyclifd00mattgoog=uii		3	plate
+198	R3	latinworks06wycl=seminat | bwb_S0-DFL-028=seminat | iohanniswyclifd00mattgoog=seminaty		3	plate
+207	DEL	latinworks06wycl=h | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+216	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+217	R5	latinworks06wycl=x | bwb_S0-DFL-028=x | iohanniswyclifd00mattgoog=x		3	plate
+218	R2	latinworks06wycl=10 | bwb_S0-DFL-028=10 | iohanniswyclifd00mattgoog=lo		3	accept
+219	R5	latinworks06wycl=marc | bwb_S0-DFL-028=marc | iohanniswyclifd00mattgoog=marc		3	plate
+223	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc		3	plate
+227	R2	latinworks06wycl=apostolis | bwb_S0-DFL-028=apostolis | iohanniswyclifd00mattgoog=apotakcnothing		3	accept
+242	R5	latinworks06wycl=onustatem | bwb_S0-DFL-028=onustatem | iohanniswyclifd00mattgoog=onustatem		3	plate
+244	R5	latinworks06wycl=promptitudinem | bwb_S0-DFL-028=promptitudinem | iohanniswyclifd00mattgoog=promptitudinem		3	plate

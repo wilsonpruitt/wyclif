@@ -1,0 +1,11 @@
+pos	rule	forms	support	voters	resolution
+50	R3	latinworks06wycl=ghristus | bwb_S0-DFL-028=christus | iohanniswyclifd00mattgoog=christus		3	plate
+56	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate
+61	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+68	R5	latinworks06wycl=petrus | bwb_S0-DFL-028=petrus | iohanniswyclifd00mattgoog=petrus		3	plate
+83	R5	latinworks06wycl=tirannis | bwb_S0-DFL-028=tirannis | iohanniswyclifd00mattgoog=tirannis		3	plate
+93	R3	latinworks06wycl=ex | bwb_S0-DFL-028=ex | iohanniswyclifd00mattgoog=ei		3	plate
+114	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+287	EDGE	latinworks06wycl=racionalis | bwb_S0-DFL-028=racionalis		2	accept
+288	EDGE	latinworks06wycl=quo | bwb_S0-DFL-028=quo		2	accept
+289	EDGE	latinworks06wycl=uoluntarie | bwb_S0-DFL-028=uoluntarie		2	accept

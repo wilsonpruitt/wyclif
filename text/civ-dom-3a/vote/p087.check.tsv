@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+176	R5	latinworks06wycl=abrenunciat | bwb_S0-DFL-028=abrenunciat | iohanniswyclifd00mattgoog=abrenunciat		3	plate
+234	R2	latinworks06wycl=non | bwb_S0-DFL-028=non | iohanniswyclifd00mattgoog=ndn		3	accept
+240	R5	latinworks06wycl=aput | bwb_S0-DFL-028=aput | iohanniswyclifd00mattgoog=aput		3	plate
+267	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+274	DEL	latinworks06wycl=36a | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+277	DEL	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+300	R5	latinworks06wycl=lxxxil | bwb_S0-DFL-028=lxxxi | iohanniswyclifd00mattgoog=lxxxil		3	plate
+312	R3	latinworks06wycl=uoco | bwb_S0-DFL-028=uoco | iohanniswyclifd00mattgoog=yoco		3	plate
+319	R3	latinworks06wycl=30 | bwb_S0-DFL-028=39 | iohanniswyclifd00mattgoog=30		3	plate
+321	R5	latinworks06wycl=hieronymi | bwb_S0-DFL-028=hieronymi | iohanniswyclifd00mattgoog=hieronumi		3	plate
+327	THIN	latinworks06wycl=i6q | bwb_S0-DFL-028=169		2	plate
+328	EDGE	latinworks06wycl=ed | bwb_S0-DFL-028=ed		2	accept
+329	THIN	latinworks06wycl=parisina | bwb_S0-DFL-028=parisina		2	plate
+330	EDGE	latinworks06wycl=1602 | bwb_S0-DFL-028=1602		2	accept
+331	EDGE	latinworks06wycl=pag | bwb_S0-DFL-028=pag		2	accept
+332	EDGE	latinworks06wycl=187 | bwb_S0-DFL-028=187		2	accept

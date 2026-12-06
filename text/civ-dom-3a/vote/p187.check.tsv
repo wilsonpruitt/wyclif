@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=contencionis | bwb_S0-DFL-028=contencionis		2	accept
+1	EDGE	latinworks06wycl=causam | bwb_S0-DFL-028=causam		2	accept
+13	R5	latinworks06wycl=petrum | bwb_S0-DFL-028=petrum | iohanniswyclifd00mattgoog=petrum		3	plate
+23	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+72	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+75	R5	latinworks06wycl=marc | bwb_S0-DFL-028=marc | iohanniswyclifd00mattgoog=marc		3	plate
+76	R5	latinworks06wycl=x | bwb_S0-DFL-028=x | iohanniswyclifd00mattgoog=x		3	plate
+77	DEL	latinworks06wycl=l | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+84	R5	latinworks06wycl=petrus | bwb_S0-DFL-028=petrus | iohanniswyclifd00mattgoog=petrus		3	plate
+86	R2	latinworks06wycl=eorum | bwb_S0-DFL-028=eorum | iohanniswyclifd00mattgoog=eonim		3	accept
+98	R5	latinworks06wycl=petrus | bwb_S0-DFL-028=petrus | iohanniswyclifd00mattgoog=petrus		3	plate
+140	R5	latinworks06wycl=compen | bwb_S0-DFL-028=compen | iohanniswyclifd00mattgoog=compen		3	plate
+141	R5	latinworks06wycl=diosam | bwb_S0-DFL-028=diosam | iohanniswyclifd00mattgoog=diosam		3	plate
+193	R2	latinworks06wycl=fuit | bwb_S0-DFL-028=fuit | iohanniswyclifd00mattgoog=fiiit		3	accept
+209	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc		3	plate
+219	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+288	DEL	latinworks06wycl=a | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+306	R5	latinworks06wycl=aput | bwb_S0-DFL-028=aput | iohanniswyclifd00mattgoog=aput		3	plate

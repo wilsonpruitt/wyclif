@@ -1,0 +1,21 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=secularis | bwb_S0-DFL-028=secularis		2	accept
+1	EDGE	latinworks06wycl=det | bwb_S0-DFL-028=det		2	accept
+2	EDGE	latinworks06wycl=fratribus | bwb_S0-DFL-028=fratribus		2	accept
+3	THIN	latinworks06wycl=llhs | bwb_S0-DFL-028=illis		2	plate
+4	EDGE	latinworks06wycl=temporalia | bwb_S0-DFL-028=temporalia		2	accept
+105	R4	latinworks06wycl=t5residuum | bwb_S0-DFL-028=t5residuum | iohanniswyclifd00mattgoog=residuum		3	plate
+134	R5	latinworks06wycl=marrantibus | bwb_S0-DFL-028=marrantibus | iohanniswyclifd00mattgoog=marrantibus		3	plate
+175	R5	latinworks06wycl=tyrrannice | bwb_S0-DFL-028=tyrrannice | iohanniswyclifd00mattgoog=tyrrahnice		3	plate
+215	R3	latinworks06wycl=illis | bwb_S0-DFL-028=illis | iohanniswyclifd00mattgoog=iliis		3	plate
+247	R3	latinworks06wycl=ghristi | bwb_S0-DFL-028=christi | iohanniswyclifd00mattgoog=christi		3	plate
+252	R3	latinworks06wycl=nec | bwb_S0-DFL-028=ec | iohanniswyclifd00mattgoog=ec		3	plate
+259	R3	latinworks06wycl=episcopi | bwb_S0-DFL-028=scopi | iohanniswyclifd00mattgoog=scopi		3	plate
+261	R3	latinworks06wycl=prelati | bwb_S0-DFL-028=predati | iohanniswyclifd00mattgoog=prelati		3	plate
+270	R5	latinworks06wycl=iuridiccionalis | bwb_S0-DFL-028=iuridiccionalis | iohanniswyclifd00mattgoog=iuridiccionalis		3	plate
+275	EDGE	latinworks06wycl=superior | bwb_S0-DFL-028=superior		2	accept
+276	EDGE	latinworks06wycl=in | bwb_S0-DFL-028=in		2	accept
+277	EDGE	latinworks06wycl=ordine | bwb_S0-DFL-028=ordine		2	accept
+278	THIN	latinworks06wycl=iurisdiccionali		1	plate
+279	EDGE	latinworks06wycl=cuius		1	accept
+280	EDGE	latinworks06wycl=iurisdiccioni		1	accept

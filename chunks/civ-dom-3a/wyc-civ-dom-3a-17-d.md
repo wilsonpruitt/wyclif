@@ -1,0 +1,59 @@
+---
+chunk_id: wyc-civ-dom-3a-17-d
+work_la: Tractatus de civili dominio, liber tercius
+work_en: On Civil Lordship, Book III
+volume_slug: civ-dom-3a
+editor: Johann Loserth
+year: 1903
+pages: "336.1–340.42"
+divisions: "cap. 17 (heading 'CAPITULUM SEPTIMUMDECIMUM.' at 324.0); part 4 of 7, split at the editor's ¶ (CONVENTIONS §1)"
+latin_source: B+ (blind transcription, checked against Fordham and the vote)
+witnesses: [bwb_S0-DFL-028, iohanniswyclifd00mattgoog, latinworks06wycl]
+check: "1537 words; 1531 confirmed by Fordham or the vote; 6 runs stood by rule (both witnesses garbled); 0 read on the plate (see Transcription notes)"
+italics: none
+plates: "archive.org latinworks06wycl, leaves n347–n351 (printed p. = leaf − 11)"
+status: draft
+---
+
+# *De civili dominio III*, chapter 17, part 4: [TITLE]
+
+## ¶1 · 336.1–337.25
+
+> [p. 336] Secunda apparencia repugnancie stat in isto, quod dominus papa Nicolaus in decretali sua Exiit, dicit quod abdicacio proprietatis omnium rerum tam in proprio quam in communi propter Deum meritoria est et sancta; quam Christus et sui apostoli cum ceteris fundabilibus ecclesie verbis docuerant et exemplis firmaverant. Unde pro declaracione illius distinguit inter dominium, proprietatem, possessionem, usumfructum, ius utendi et simplicem usum facti, declarans quod fratres oportet habere ultimum sine aliqua civilitate. Dominus autem Johannes, in constitucione sua secunda Cum inter nullos, ponit quod hereticum est affirmare de Christo et suis apostolis, quod non habuerunt aliquid in proprio vel communi et sic non ponit distinccionem inter usum rerum consumptibilium et earum dominium, ut patet in constitucione Ad conditorem et in tractatu suo Quoniam vir reprobus. Ista contrarietas potest solvi in ponendo quod Johannes intellexit nec ipsum nec suos apostolos quicquam habuisse in proprio vel communi civiliter, sicut Nicholaus intelligit, licet multa habuerunt tam in proprio quam communi quoad usum et ministerium cum dominio naturali. Unde dominus Johannes in tractatu suo Quoniam vir reprobus capitulo XLIII respondet obiectui Nicholai ministri de ordine Minorum fratrum obicientis contra hoc dictum. Ideo dicit quod falsum inponit sue constitucioni quod intellexit de iure dominii sive proprietatis, cum nulla habeatur ibi mencio de dominio. Unde duplex est proprietas, scilicet civilis et naturalis. Civilis triplex est, vel quoad usum solum, ut servus civilis, prestarius vel conductorius habet usum civilem usibilis sine eius civili dominio; secundo habet dominus civilis proprietatem civilem in suo dominabili secundum gradus multiplices; proprietas vero naturalis est vel ex titulo originalis iusticie vel ex titulo gracie post lapsum; primo modo ostendit dominus Johannes XXII, quod Adam habuit proprietatem dominii, ut patet capitulo XLIV tractatus sui Quoniam vir reprobus. Unde [p. 337] sicut Adam habuit proprietatem ex puro iure divino, antequam iura humana fuerant introducta, sic Christus habuit proprietatem usibilium ex iure innocencie sine civilitate usus sive dominii, ut dicit dominus Armachanus VI De Pauperie capitulis V et VIII. Unde in fine faciens suam confessionem invocat Deum in testem quod nichil amore vel odio favoris prelacionis status vel ordinis scienter adhibuit, nisi quod a Christo didicit; secundo confitetur de conversacione Christi sub hiis verbis: Tu dulcis Jesu, quem nisi omnium dominum nolens mortaliter in nostra via ditari, dives mundo non fueras, sed regulam paupertatis artissime, quam tu dulcis et rectus dominus in nostro peregrino tenebas, observandam tuis fratribus tradidisti, eos sic sue ingenuitati preferre ut sinunt leges huius exilii, ordinans conformari ut omnia bona tua cunctis prout sinit eorum infimitas vel esse communia. Unde tercio confitetur, quod sicut instruxit suos discipulos ut, quamdiu essent in isto exilio peregrino, se sue institucionis primarie operibus et sermonibus coaptarent, nichil in hoc mundo iure suo proprie sive communiter retinentes, sed imitatores Christi effecti in artissima paupertate, nulli fratrum suorum ius utendi aliquod adimentes, observarent illam regulam inspiratam apostolis: nullus illorum aliquid suum esse dicebat, sed erant illis omnia communia, sicut foret in eorum vicariis.
+
+[ENGLISH]
+
+## ¶2 · 337.26–338.28
+
+> [p. 337] Hii, inquit, tui fratres ac servi, cum aut devocione aut legacione aut mendicacione vel laboricio carnis sue aut cuiusquam devote concedentis licencia quicquam adquirunt, illud ius penitus mundanum admittunt sed renuunt sua libera voluntate, originali suo dominio a te non ab homine eis collato contenti, quod ex abdicacione civilis dominii eis concessum efficitur sufficiens ius utendi; sic, inquit, nos tui apostoli, ordinis successores indigni, quamvis super multarum diviciarum ad distribuendum sumus prepositi, pauperes sumus si vitam tibi similem transfigimus ut debemus. Unde dicit superius capitulo VI eiusdem septimi quod dominus noster Jesus Christus satagebat reducere ierarchiam ecclesiasticam ad conformitatem [p. 338] innocentis vite primitus institute in qua patet non fuisse civile dominium, sed pure necessarium in temporalium usu sine thezaurisacione vel proprietate usum debitum proximo excludente. Cum ergo dominus Johannes scivit illam legem Christi ex scripturis sacris per tot sanctos doctores elaboratam et (quod plus movet) per tot sanctorum vitas in opere exemplatam, sicut usque hodie religiosi relicti ad memoriam Christi in terris verbo et opere profitentur. Et credi potest quod dictus dominus non hereticavit sentenciam dicentem Christum tam pauperem quod non possedit quicquam civiliter, sed sicut habuit proprium caput et membra cetera, ita habuit proprietatem usus in necessariis pro suo itinere et quandam preeminenciam propriam originalis dominii, cum inpossibile fuit alium communicare secum ex equo quoad regaliam racione primogeniture ex multis fratribus. Et patet quod non convertuntur dominium proprietarium et civile. Adam enim habuit in statu innocencie dominium proprietarium super bonis fortune. Et intelligo proprium tercio modo dictum. Christus eciam sicut quiscunque in gracia habet dominium proprietarium super omnia membra sua, non tamen secundum dominacionem civilem. Quod autem proprietas gracia brevitatis et pertinencie locucionis dicit appropriate civile dominium est preter significacionem primariam contractum gracia brevitatis, sicut Ylias potest inponi ad significandum totum bellum Troyanum et nomen Apostoli contrahitur ad Paulum.
+
+[ENGLISH]
+
+## ¶3 · 338.29–340.12
+
+> [p. 338] Et patet quod dominus Nicolaus non intendebat dicere quod fratres habent simplicem usum facti sine naturali dominio, cum oportet omnem existentem in gracia habere illud dominium super omnibus bonis fortune et ius proporcionale illi dominio, quod quidam vocant ius poli, quia ex lege celesti iustum est quod cariores servi Dei habeant liberius usum bonorum suorum, que est eo usus fructus debitior, quo cum maiori caritate est moderacior; et sic habet pauper evangelicus dominium, proprietatem, possessionem, usumfructum et ius utendi evangelicum non civile. Patet ex scriptura sacra ponente iustos possidere omnia usibilia tanquam sua (ut patet I. Cor. III et II. Cor. VI). Et quoad usum fructus patet [p. 339] ad Thim. VI, 17, ubi Apostolus exprimens tytulum quo habemus hec temporalia dicit quod Deus prestat nobis habunde omnia ad fruendum, quod alias exposui de omnibus rebus citra hominem quod habet in hiis usumfructum, cum in eis modo suo quo singulariter vietur inperfecte fruitur Deo suo. Quomodo rogo potest negociator habere usumfructum plus utilem de aliquo temporali quam cum illo amicabiliter mercando cum domino emere beatitudinem, sicut facit omnis predestinatus pro tempore vie quo est in gracia cum cunctis que possidet, ut patet ex capitulo XV huius Vⁱ. Usum siquidem fructuosiorem nemo potest percipere; et talem usum oportet concedere iustum pauperem habere de omni thesauro vel bono temporalium dominorum in hoc quod caritative placet sibi illa bona proficere membris Christi, sic ut Deus eternaliter ordinavit. Et illum usum habet quicunque qui in gracia dicit Deo: Fiat voluntas tua sicut in celo et in terra. Celestis igitur usus est facillimus, fructuosissimus et delectabilissimus, de quo Tholomeus dicit in principio Quadripartiti: Ille est felicior inter homines qui non curat in cuius manu sit mundus. Et patet ille usus quo temporalia obiective terminant voluntatem quietam in ordinacione divina bene vocari ut dominus Nicolaus, non autem simplex usus, quia modo loquendi beati Bernhardi non habet angulum proprietatis civilis sed stat sine angulo peccati, modo quo evangelium loquitur Math. VI, 22: Si oculus tuus fuerit simplex, totum cor tuum lucidum erit, et Math. X, 16: Estote simplices sicut columbe. Ille ergo usus qui caret usu civili coniuncto et usu sensibili ethrogenio secundum fastum seculi (sed habet usum supranaturalem animi super bonis fortune et strictum usum sensibilem, ut patitur indigencia status vie) est usus simplex eo perfeccior quo est usui patrie similior. In patria quidem utuntur beati bonis Dei non ad consumpcionem, sed ad delectacionem. Ideo non habent necessitatem cum pecuniis negociari pro cibariis, apparatibus et aliis secularibus negociis, sicut faciunt mundiales. Et ista consideracio movet religiosos captare sibi usum simplicem, ut permittit vie infirmitas, cavendo ab implicacione in negociis [p. 340] secularibus; sic quod nisi secularis pompat in hoc quod expendendo consumit plus in se et suis de bonis domini; clericus religiosus in hoc prudenter et humiliter se commendat quod potest levius viam ad patriam transcurrere cum pauciori consumpcione bonorum ecclesie. In hoc enim usus temporalium usui status innocencie, usui Christi et usui patrie similior erit perfeccior. Et de tali usu potest dici dominum Johannem intelligere Christum habuisse plenissime et sic de proporcionabili proprietate possessionem iuris secundum quod potuit in suis apostolis emere et si oporteret possessa vendere; que omnia notum est posse inesse sine compossibili civilitate.
+
+[ENGLISH]
+
+## ¶4 · 340.13–340.26
+
+> [p. 340] Quantum ad distinccionem inter usum et dominium rerum usu consumptibilium, supponi potest dominum Johannem cum suo consilio non tam ignarum methaphisice, quin satis scivit distinguere inter earum usum atque dominium; cum enim omnia bona fortune vel corpora mixta sunt de necessitate corporalia, sicut sunt usibilia, sic sunt usu consumptibilia, in tantum quod lapides et metalla per frequenciam usus sensibilis ad finem periodi sue accelerant. Quod si intelligantur pro usu consumptibilia, vescibilia, certum est quod lapides et mixta quotlibet inanimata, herbe, semina et quotlibet vegetabilia sunt vescibilia, sicut bestie, pisces et volucres; in quibus omnibus notum est quod usus vescendi et dominium distinguuntur.
+
+[ENGLISH]
+
+## ¶5 · 340.27–340.35
+
+> [p. 340] Quod si tercio intelligatur per usum consumptibilis vescibilia artificialiter apparata ad cibarium, ut panis paratus atque edulium, notum est quod in illis est distinccio usus atque dominii; primo quia omnis usus talis vescibilis presupponit naturale dominium; aliter enim accipiens illud vescibile in facultatem abuteretur eo nisi prius haberet licenciam ad finem ut sibi serviat; ergo in omni tali est distinccio inter dominium et usum tanquam inter causam et causatum.
+
+[ENGLISH]
+
+## ¶6 · 340.36–340.42
+
+> [p. 340] Item, omne dominium formaliter dictum (de quo limitate fiat nobis sermo) est habitudo relativa secundum quam natura racionabilis dicitur dominari. Omnis usus est ministerium usibilis reciproceque notum est distingui quoad genus, ergo dominia et usus. Deus enim donat nobis hec temporalia ut utamur; nec licet nobis accipere de eis utile ministerium, nisi Deus prius nos eis prefecerit.
+
+[ENGLISH]
+
+## Notes
+
+## Transcription notes
+

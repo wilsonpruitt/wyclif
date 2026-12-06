@@ -1,0 +1,10 @@
+pos	rule	forms	support	voters	resolution
+15	R5	latinworks06wycl=gen | bwb_S0-DFL-028=gen | iohanniswyclifd00mattgoog=gen		3	plate
+23	R3	latinworks06wycl=1 | bwb_S0-DFL-028=i | iohanniswyclifd00mattgoog=p		3	plate
+92	R5	latinworks06wycl=spiritualitas | bwb_S0-DFL-028=spiritualitas | iohanniswyclifd00mattgoog=spiritualitas		3	plate
+194	R5	latinworks06wycl=quitquam | bwb_S0-DFL-028=quitquam | iohanniswyclifd00mattgoog=quitquam		3	plate
+269	EDGE	latinworks06wycl=ne | bwb_S0-DFL-028=ne		2	accept
+270	EDGE	latinworks06wycl=forte | bwb_S0-DFL-028=forte		2	accept
+271	EDGE	latinworks06wycl=qui | bwb_S0-DFL-028=qui		2	accept
+272	EDGE	latinworks06wycl=partem | bwb_S0-DFL-028=partem		2	accept
+273	EDGE	latinworks06wycl=habent | bwb_S0-DFL-028=habent		2	accept

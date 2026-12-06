@@ -1,0 +1,43 @@
+pos	rule	forms	support	voters	resolution
+5	R5	latinworks06wycl=arimathia | bwb_S0-DFL-028=arimathia | iohanniswyclifd00mattgoog=arimathia		3	plate
+10	R5	latinworks06wycl=iesu | bwb_S0-DFL-028=iesu | iohanniswyclifd00mattgoog=iesu		3	plate
+13	R5	latinworks06wycl=nicodemus | bwb_S0-DFL-028=nicodemus | iohanniswyclifd00mattgoog=nicodemus		3	plate
+17	R5	latinworks06wycl=iesum | bwb_S0-DFL-028=iesum | iohanniswyclifd00mattgoog=iesum		3	plate
+28	R5	latinworks06wycl=hii | bwb_S0-DFL-028=hii | iohanniswyclifd00mattgoog=hii		3	plate
+33	R5	latinworks06wycl=iesu | bwb_S0-DFL-028=iesu | iohanniswyclifd00mattgoog=biesu		3	plate
+57	R4	latinworks06wycl=iesinn | bwb_S0-DFL-028=iesum | iohanniswyclifd00mattgoog=iesum		3	plate
+72	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+91	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+128	DEL	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+143	R5	latinworks06wycl=condempnemur | bwb_S0-DFL-028=condempnemur | iohanniswyclifd00mattgoog=condempnemur		3	plate
+145	THIN	latinworks06wycl=dominus | bwb_S0-DFL-028=dominus		2	plate
+146	THIN	latinworks06wycl=qiii | bwb_S0-DFL-028=qui		2	plate
+211	R5	latinworks06wycl=hona | bwb_S0-DFL-028=hona | iohanniswyclifd00mattgoog=hona		3	plate
+277	R2	latinworks06wycl=non | bwb_S0-DFL-028=non | iohanniswyclifd00mattgoog=iuow		3	accept
+281	R5	latinworks06wycl=comitti | bwb_S0-DFL-028=comitti | iohanniswyclifd00mattgoog=comitti		3	plate
+314	R3	latinworks06wycl=23 | bwb_S0-DFL-028=23 | iohanniswyclifd00mattgoog=33		3	plate
+318	EDGE	latinworks06wycl=3i		1	accept
+319	EDGE	latinworks06wycl=38		1	accept
+320	EDGE	latinworks06wycl=cod		1	accept
+321	THIN	latinworks06wycl=susciperi		1	plate
+322	EDGE	latinworks06wycl=dignitas		1	accept
+323	EDGE	latinworks06wycl=1		1	accept
+324	EDGE	latinworks06wycl=ioh		1	accept
+325	EDGE	latinworks06wycl=xix		1	accept
+326	THIN	latinworks06wycl=3g		1	plate
+327	EDGE	latinworks06wycl=40		1	accept
+328	EDGE	latinworks06wycl=41		1	accept
+329	EDGE	latinworks06wycl=10		1	accept
+330	EDGE	latinworks06wycl=st		1	accept
+331	EDGE	latinworks06wycl=augustini		1	accept
+332	EDGE	latinworks06wycl=opp		1	accept
+333	EDGE	latinworks06wycl=tom		1	accept
+334	THIN	latinworks06wycl=iii		1	plate
+335	EDGE	latinworks06wycl=appendix		1	accept
+336	EDGE	latinworks06wycl=34		1	accept
+337	EDGE	latinworks06wycl=st		1	accept
+338	EDGE	latinworks06wycl=augustini		1	accept
+339	EDGE	latinworks06wycl=opp		1	accept
+340	EDGE	latinworks06wycl=tom		1	accept
+341	EDGE	latinworks06wycl=i		1	accept
+342	EDGE	latinworks06wycl=758		1	accept

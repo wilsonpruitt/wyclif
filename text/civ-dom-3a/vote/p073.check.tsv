@@ -1,0 +1,14 @@
+pos	rule	forms	support	voters	resolution
+9	R5	latinworks06wycl=iudas | bwb_S0-DFL-028=iudas | iohanniswyclifd00mattgoog=iudas		3	plate
+40	R3	latinworks06wycl=illum | bwb_S0-DFL-028=illum | iohanniswyclifd00mattgoog=ilium		3	plate
+50	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+81	R3	latinworks06wycl=illo | bwb_S0-DFL-028=illo | iohanniswyclifd00mattgoog=ilio		3	plate
+102	DEL	latinworks06wycl=m | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+135	R5	latinworks06wycl=foretdeo | bwb_S0-DFL-028=foretdeo | iohanniswyclifd00mattgoog=foretdeo		3	plate
+219	R5	latinworks06wycl=x | bwb_S0-DFL-028=x | iohanniswyclifd00mattgoog=x		3	plate
+244	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+250	R3	latinworks06wycl=plene | bwb_S0-DFL-028=plene | iohanniswyclifd00mattgoog=piene		3	plate
+259	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+293	EDGE	latinworks06wycl=celestia | bwb_S0-DFL-028=celestia		2	accept
+294	EDGE	latinworks06wycl=plene | bwb_S0-DFL-028=plene		2	accept
+295	EDGE	latinworks06wycl=secundum | bwb_S0-DFL-028=secundum		2	accept

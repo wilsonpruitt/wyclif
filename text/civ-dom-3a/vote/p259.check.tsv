@@ -1,0 +1,8 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=et | bwb_S0-DFL-028=et		2	accept
+1	EDGE	latinworks06wycl=elemosinis | bwb_S0-DFL-028=elemosinis		2	accept
+2	EDGE	latinworks06wycl=laycorum | bwb_S0-DFL-028=laycorum		2	accept
+32	R4	latinworks06wycl=euidencia | bwb_S0-DFL-028=seuidencia | iohanniswyclifd00mattgoog=seuidencia		3	plate
+161	R2	latinworks06wycl=unde | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=unde		3	accept
+233	R5	latinworks06wycl=correlarie | bwb_S0-DFL-028=correlarie | iohanniswyclifd00mattgoog=correlarie		3	plate
+266	R5	latinworks06wycl=augustino | bwb_S0-DFL-028=augustino | iohanniswyclifd00mattgoog=augustino		3	plate

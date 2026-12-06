@@ -1,0 +1,21 @@
+pos	rule	forms	support	voters	resolution
+21	R3	latinworks06wycl=et | bwb_S0-DFL-028=et | iohanniswyclifd00mattgoog=ei		3	plate
+27	THIN	latinworks06wycl=kbri | bwb_S0-DFL-028=libri		2	plate
+28	THIN	latinworks06wycl=ui | bwb_S0-DFL-028=ui		2	plate
+29	THIN	latinworks06wycl=de | bwb_S0-DFL-028=de		2	plate
+30	THIN	latinworks06wycl=pauperie | bwb_S0-DFL-028=pauperie		2	plate
+31	THIN	latinworks06wycl=apostoli | bwb_S0-DFL-028=apostoli		2	plate
+34	R2	latinworks06wycl=uellehant | bwb_S0-DFL-028=uellebant | iohanniswyclifd00mattgoog=uehehant		3	accept
+51	R3	latinworks06wycl=sta | bwb_S0-DFL-028=ista | iohanniswyclifd00mattgoog=y		3	plate
+111	R2	latinworks06wycl=ea | bwb_S0-DFL-028=ea | iohanniswyclifd00mattgoog=eaib		3	accept
+153	R5	latinworks06wycl=uiii | bwb_S0-DFL-028=uiii | iohanniswyclifd00mattgoog=uiii		3	plate
+156	R5	latinworks06wycl=macedonibus | bwb_S0-DFL-028=macedonibus | iohanniswyclifd00mattgoog=macedonibus		3	plate
+161	R5	latinworks06wycl=habundauit | bwb_S0-DFL-028=habundauit | iohanniswyclifd00mattgoog=habundauit		3	plate
+196	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate
+236	R5	latinworks06wycl=uii | bwb_S0-DFL-028=uii | iohanniswyclifd00mattgoog=uii		3	plate
+240	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+241	R5	latinworks06wycl=uiii | bwb_S0-DFL-028=uiii | iohanniswyclifd00mattgoog=uiii		3	plate
+250	R4	latinworks06wycl=rectnet | bwb_S0-DFL-028=reclnet | iohanniswyclifd00mattgoog=recllnet		3	plate
+267	R5	latinworks06wycl=gympnosophiste | bwb_S0-DFL-028=gympnosophiste | iohanniswyclifd00mattgoog=gympnosophiste		3	plate
+289	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc		3	plate
+300	EDGE	latinworks06wycl=in | bwb_S0-DFL-028=in		2	accept

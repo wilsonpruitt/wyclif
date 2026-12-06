@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=panis | iohanniswyclifd00mattgoog=panis		2	accept
+1	EDGE	latinworks06wycl=uel | iohanniswyclifd00mattgoog=uel		2	accept
+2	THIN	latinworks06wycl=aliui | iohanniswyclifd00mattgoog=aliui		2	plate
+3	R5	latinworks06wycl=conteribile | bwb_S0-DFL-028=conteribile | iohanniswyclifd00mattgoog=conteribile		3	plate
+13	R3	latinworks06wycl=subiectantes | bwb_S0-DFL-028=subiectantes | iohanniswyclifd00mattgoog=subiectanto		3	plate
+43	R4a	latinworks06wycl=ncutrum | bwb_S0-DFL-028=neutrum | iohanniswyclifd00mattgoog=ncutrum		3	accept
+85	R5	latinworks06wycl=ingluciacio | bwb_S0-DFL-028=ingluciacio | iohanniswyclifd00mattgoog=ingluciacio		3	plate
+99	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+115	R5	latinworks06wycl=cytarisacionem | bwb_S0-DFL-028=cytarisacionem | iohanniswyclifd00mattgoog=cytarisacionem		3	plate
+150	R5	latinworks06wycl=collegitur | bwb_S0-DFL-028=collegitur | iohanniswyclifd00mattgoog=coliegitur		3	plate
+179	R5	latinworks06wycl=dominabili | bwb_S0-DFL-028=dominabili | iohanniswyclifd00mattgoog=domiinabili		3	plate
+231	R5	latinworks06wycl=usibilis | bwb_S0-DFL-028=usibilis | iohanniswyclifd00mattgoog=usibilis		3	plate
+247	R5	latinworks06wycl=accomodo | bwb_S0-DFL-028=accomodo | iohanniswyclifd00mattgoog=accomodo		3	plate
+262	R5	latinworks06wycl=reseruacione | bwb_S0-DFL-028=reseruacione | iohanniswyclifd00mattgoog=reseruacione		3	plate
+277	R5	latinworks06wycl=romano | bwb_S0-DFL-028=romano | iohanniswyclifd00mattgoog=romano		3	plate

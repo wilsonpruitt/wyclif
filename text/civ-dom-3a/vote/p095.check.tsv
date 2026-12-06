@@ -1,0 +1,22 @@
+pos	rule	forms	support	voters	resolution
+10	R5	latinworks06wycl=usibilium | bwb_S0-DFL-028=usibilium | iohanniswyclifd00mattgoog=usibilium		3	plate
+23	R5	latinworks06wycl=lxxii | bwb_S0-DFL-028=lxxii | iohanniswyclifd00mattgoog=lxxii		3	plate
+41	R3	latinworks06wycl=conriuia | bwb_S0-DFL-028=conuiuia | iohanniswyclifd00mattgoog=con		3	plate
+51	R2	latinworks06wycl=cibiisy | bwb_S0-DFL-028=cibus | iohanniswyclifd00mattgoog=cibusy		3	accept
+56	R5	latinworks06wycl=pisciculos | bwb_S0-DFL-028=pisciculos | iohanniswyclifd00mattgoog=pisciculos		3	plate
+61	R2	latinworks06wycl=qtti | bwb_S0-DFL-028=qui | iohanniswyclifd00mattgoog=qui		3	accept
+64	R2	latinworks06wycl=et | bwb_S0-DFL-028=toet | iohanniswyclifd00mattgoog=et		3	accept
+77	DEL	latinworks06wycl=f | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+125	INS	i	2	3	accept
+134	THIN	latinworks06wycl=auamundi		1	plate
+135	THIN	latinworks06wycl=t		1	plate
+138	DEL	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+139	DEL	latinworks06wycl=nciam | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+140	DEL	latinworks06wycl=propter | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+141	DEL	latinworks06wycl=glonam | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+166	R5	latinworks06wycl=castrimargos | bwb_S0-DFL-028=castrimargos | iohanniswyclifd00mattgoog=castrimargos		3	plate
+230	R5	latinworks06wycl=lxxii | bwb_S0-DFL-028=lxxii | iohanniswyclifd00mattgoog=lxxii		3	plate
+251	R2	latinworks06wycl=que | bwb_S0-DFL-028=gue | iohanniswyclifd00mattgoog=que		3	accept
+255	R3	latinworks06wycl=dei | bwb_S0-DFL-028=dei | iohanniswyclifd00mattgoog=deiy		3	plate
+260	R2	latinworks06wycl=si | bwb_S0-DFL-028=si | iohanniswyclifd00mattgoog=∅		3	accept
+280	R3	latinworks06wycl=ponderay | bwb_S0-DFL-028=pondera | iohanniswyclifd00mattgoog=ponderay		3	plate

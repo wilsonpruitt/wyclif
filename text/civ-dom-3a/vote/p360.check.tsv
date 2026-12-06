@@ -1,0 +1,14 @@
+pos	rule	forms	support	voters	resolution
+28	R3	latinworks06wycl=ghristi | bwb_S0-DFL-028=christi | iohanniswyclifd00mattgoog=christi		3	plate
+87	R3	latinworks06wycl=siue | bwb_S0-DFL-028=siue | iohanniswyclifd00mattgoog=sire		3	plate
+95	R3	latinworks06wycl=ille | bwb_S0-DFL-028=ille | iohanniswyclifd00mattgoog=lue		3	plate
+119	R3	latinworks06wycl=beatitudinem | bwb_S0-DFL-028=beati | iohanniswyclifd00mattgoog=beatitudinem		3	plate
+126	R2	latinworks06wycl=i | bwb_S0-DFL-028=1cor | iohanniswyclifd00mattgoog=i		3	accept
+127	R2	latinworks06wycl=cor | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=cor		3	accept
+137	R3	latinworks06wycl=desperemus | bwb_S0-DFL-028=desperemus | iohanniswyclifd00mattgoog=ps		3	plate
+138	R2	latinworks06wycl=de | bwb_S0-DFL-028=de | iohanniswyclifd00mattgoog=∅		3	accept
+273	R5	latinworks06wycl=rom | bwb_S0-DFL-028=rom | iohanniswyclifd00mattgoog=rom		3	plate
+275	R3	latinworks06wycl=1 | bwb_S0-DFL-028=1 | iohanniswyclifd00mattgoog=i		3	plate
+297	R3	latinworks06wycl=tus | bwb_S0-DFL-028=ius | iohanniswyclifd00mattgoog=ius		3	plate
+333	EDGE	latinworks06wycl=differenter | bwb_S0-DFL-028=differenter		2	accept
+334	EDGE	latinworks06wycl=honore | bwb_S0-DFL-028=honore		2	accept

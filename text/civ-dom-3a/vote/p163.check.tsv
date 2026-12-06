@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+29	R5	latinworks06wycl=uolicionibus | bwb_S0-DFL-028=uolicionibus | iohanniswyclifd00mattgoog=uolicionibus		3	plate
+79	R5	latinworks06wycl=canonisat | bwb_S0-DFL-028=canonisat | iohanniswyclifd00mattgoog=canonisat		3	plate
+101	R3	latinworks06wycl=male | bwb_S0-DFL-028=male | iohanniswyclifd00mattgoog=maie		3	plate
+174	DEL	latinworks06wycl=m | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+185	R5	latinworks06wycl=cxui | bwb_S0-DFL-028=cxui | iohanniswyclifd00mattgoog=cxui		3	plate
+215	R5	latinworks06wycl=hii | bwb_S0-DFL-028=hii | iohanniswyclifd00mattgoog=hii		3	plate
+230	R2	latinworks06wycl=officii | bwb_S0-DFL-028=officii | iohanniswyclifd00mattgoog=ofbciiy		3	accept
+236	R5	latinworks06wycl=difformior | bwb_S0-DFL-028=difformior | iohanniswyclifd00mattgoog=dififormior		3	plate
+240	R5	latinworks06wycl=aput | bwb_S0-DFL-028=aput | iohanniswyclifd00mattgoog=aput		3	plate
+250	R5	latinworks06wycl=canonisacionem | bwb_S0-DFL-028=canonisacionem | iohanniswyclifd00mattgoog=canonisacionem		3	plate
+260	THIN	latinworks06wycl=sme		1	plate
+261	THIN	latinworks06wycl=maniiesta		1	plate
+262	THIN	latinworks06wycl=utsticia		1	plate
+263	TAIL	sine manifesta iusticia	2	3	plate

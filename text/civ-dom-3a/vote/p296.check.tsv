@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+6	R2	latinworks06wycl=in | bwb_S0-DFL-028=n | iohanniswyclifd00mattgoog=in		3	accept
+136	R3	latinworks06wycl=ei | bwb_S0-DFL-028=dei | iohanniswyclifd00mattgoog=i		3	plate
+139	R4	latinworks06wycl=irx | bwb_S0-DFL-028=ex | iohanniswyclifd00mattgoog=gx		3	plate
+141	R3	latinworks06wycl=colligitur | bwb_S0-DFL-028=colligitur | iohanniswyclifd00mattgoog=collicitur		3	plate
+147	R2	latinworks06wycl=lnnnitum | bwb_S0-DFL-028=infinitum | iohanniswyclifd00mattgoog=infinitum		3	accept
+203	HEAD	CAPITULUM SEXTUMDECIMUM.			plate
+205	DEL	latinworks06wycl=acts | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+213	R4a	latinworks06wycl=dommii | bwb_S0-DFL-028=dominii | iohanniswyclifd00mattgoog=dommii		3	accept
+219	THIN	latinworks06wycl=mperfecto | bwb_S0-DFL-028=inperfecto		2	plate
+220	THIN	latinworks06wycl=sciat | bwb_S0-DFL-028=sciat		2	plate
+221	THIN	latinworks06wycl=quid | bwb_S0-DFL-028=quid		2	plate
+222	THIN	latinworks06wycl=licet | bwb_S0-DFL-028=licet		2	plate
+229	R2	latinworks06wycl=conducere | bwb_S0-DFL-028=conautem | iohanniswyclifd00mattgoog=conducere		3	accept
+230	R2	latinworks06wycl=cum | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=cum		3	accept
+231	R2	latinworks06wycl=autem | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=autem		3	accept
+236	R3	latinworks06wycl=uendicioni | bwb_S0-DFL-028=dicioni | iohanniswyclifd00mattgoog=uendicioni		3	plate
+244	R2	latinworks06wycl=eius | bwb_S0-DFL-028=eius | iohanniswyclifd00mattgoog=giyg		3	accept

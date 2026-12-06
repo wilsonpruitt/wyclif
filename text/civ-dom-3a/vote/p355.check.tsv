@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=sicut		1	accept
+1	THIN	latinworks06wycl=cutn		1	plate
+5	R3	latinworks06wycl=sic | bwb_S0-DFL-028=sic | iohanniswyclifd00mattgoog=sicy		3	plate
+19	R3	latinworks06wycl=mais | bwb_S0-DFL-028=magis | iohanniswyclifd00mattgoog=masis		3	plate
+25	R4a	latinworks06wycl=gregonus | bwb_S0-DFL-028=gregorius | iohanniswyclifd00mattgoog=gregonus		3	accept
+34	R3	latinworks06wycl=solent | bwb_S0-DFL-028=solent | iohanniswyclifd00mattgoog=solenty		3	plate
+50	R4a	latinworks06wycl=iniirmorum | bwb_S0-DFL-028=infirmorum | iohanniswyclifd00mattgoog=iniirmorum		3	accept
+128	R3	latinworks06wycl=ghristus | bwb_S0-DFL-028=christus | iohanniswyclifd00mattgoog=christus		3	plate
+151	R5	latinworks06wycl=hugo | bwb_S0-DFL-028=hugo | iohanniswyclifd00mattgoog=hugo		3	plate
+161	R5	latinworks06wycl=iesus | bwb_S0-DFL-028=iesus | iohanniswyclifd00mattgoog=iesus		3	plate
+220	R5	latinworks06wycl=iii | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=iii		3	plate
+226	R3	latinworks06wycl=sic | bwb_S0-DFL-028=si | iohanniswyclifd00mattgoog=si		3	plate
+229	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+242	R4	latinworks06wycl=ipse | bwb_S0-DFL-028=ips | iohanniswyclifd00mattgoog=ips		3	plate

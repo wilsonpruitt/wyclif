@@ -1,0 +1,14 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=fundare		1	accept
+1	THIN	latinworks06wycl=lpsum		1	plate
+2	EDGE	latinworks06wycl=et		1	accept
+3	THIN	latinworks06wycl=dieere		1	plate
+9	R5	latinworks06wycl=renuncciacio | bwb_S0-DFL-028=renuncciacio | iohanniswyclifd00mattgoog=renuncciacio		3	plate
+20	R5	latinworks06wycl=determinatiua | bwb_S0-DFL-028=determinatiua | iohanniswyclifd00mattgoog=determinatiua		3	plate
+120	R6	latinworks06wycl=iii | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=∅		3	plate
+202	R2	latinworks06wycl=filius | bwb_S0-DFL-028=filius | iohanniswyclifd00mattgoog=∅		3	accept
+203	R2	latinworks06wycl=eius | bwb_S0-DFL-028=eius | iohanniswyclifd00mattgoog=∅		3	accept
+230	R2	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=i		3	accept
+300	R5	latinworks06wycl=40humanitus | bwb_S0-DFL-028=40humanitus | iohanniswyclifd00mattgoog=40humanitus		3	plate
+339	EDGE	latinworks06wycl=uel | bwb_S0-DFL-028=uel		2	accept
+340	EDGE	latinworks06wycl=minus | bwb_S0-DFL-028=minus		2	accept

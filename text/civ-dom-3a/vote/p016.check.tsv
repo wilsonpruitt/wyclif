@@ -1,0 +1,36 @@
+pos	rule	forms	support	voters	resolution
+3	R5	latinworks06wycl=buffonum | bwb_S0-DFL-028=buffonum | iohanniswyclifd00mattgoog=buffonum		3	plate
+29	R5	latinworks06wycl=frenesi | bwb_S0-DFL-028=frenesi | iohanniswyclifd00mattgoog=frenesi		3	plate
+32	R5	latinworks06wycl=accidie | bwb_S0-DFL-028=accidie | iohanniswyclifd00mattgoog=accidie		3	plate
+103	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+104	R5	latinworks06wycl=x | bwb_S0-DFL-028=x | iohanniswyclifd00mattgoog=x		3	plate
+117	DEL	latinworks06wycl=of | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+126	R2	latinworks06wycl=puta | bwb_S0-DFL-028=puta | iohanniswyclifd00mattgoog=p		3	accept
+135	R3	latinworks06wycl=aci | bwb_S0-DFL-028=ad | iohanniswyclifd00mattgoog=ad		3	plate
+156	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+256	R5	latinworks06wycl=oneracio | bwb_S0-DFL-028=oneracio | iohanniswyclifd00mattgoog=oneracio		3	plate
+261	R5	latinworks06wycl=quitquid | bwb_S0-DFL-028=quitquid | iohanniswyclifd00mattgoog=quitquid		3	plate
+276	R2	latinworks06wycl=a | bwb_S0-DFL-028=a | iohanniswyclifd00mattgoog=∅		3	accept
+290	EDGE	latinworks06wycl=religionem | bwb_S0-DFL-028=religionem		2	accept
+291	EDGE	latinworks06wycl=christi | bwb_S0-DFL-028=christi		2	accept
+292	EDGE	latinworks06wycl=9 | bwb_S0-DFL-028=9		2	accept
+293	EDGE	latinworks06wycl=fede | bwb_S0-DFL-028=fede		2	accept
+294	THIN	latinworks06wycl=hic | bwb_S0-DFL-028=∅		2	plate
+295	EDGE	latinworks06wycl=locus | bwb_S0-DFL-028=locus		2	accept
+296	EDGE	latinworks06wycl=corruptus | bwb_S0-DFL-028=corruptus		2	accept
+297	EDGE	latinworks06wycl=est | bwb_S0-DFL-028=est		2	accept
+298	EDGE	latinworks06wycl=18 | bwb_S0-DFL-028=18		2	accept
+299	THIN	latinworks06wycl=quis | bwb_S0-DFL-028=guis		2	plate
+300	EDGE	latinworks06wycl=gratis | bwb_S0-DFL-028=gratis		2	accept
+301	EDGE	latinworks06wycl=hic | bwb_S0-DFL-028=hic		2	accept
+302	THIN	latinworks06wycl=uerhum		1	plate
+303	THIN	latinworks06wycl=decst		1	plate
+304	THIN	latinworks06wycl=moramr		1	plate
+305	EDGE	latinworks06wycl=21		1	accept
+306	EDGE	latinworks06wycl=cod | bwb_S0-DFL-028=cod		2	accept
+307	EDGE	latinworks06wycl=superne | bwb_S0-DFL-028=superne		2	accept
+308	EDGE	latinworks06wycl=corripere | bwb_S0-DFL-028=corripere		2	accept
+309	THIN	latinworks06wycl=ib | bwb_S0-DFL-028=ib		2	plate
+310	EDGE	latinworks06wycl=peccata		1	accept
+311	EDGE	latinworks06wycl=cod		1	accept
+312	EDGE	latinworks06wycl=priuatas		1	accept

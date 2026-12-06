@@ -1,0 +1,10 @@
+pos	rule	forms	support	voters	resolution
+0	HEAD	CAPITULUM NONUM.			plate
+8	R5	latinworks06wycl=ardmachani | bwb_S0-DFL-028=ardmachani | iohanniswyclifd00mattgoog=ardmachani		3	plate
+180	R5	latinworks06wycl=aput | bwb_S0-DFL-028=aput | iohanniswyclifd00mattgoog=aput		3	plate
+186	R5	latinworks06wycl=miloni | bwb_S0-DFL-028=miloni | iohanniswyclifd00mattgoog=miloni		3	plate
+198	R5	latinworks06wycl=iuueni | bwb_S0-DFL-028=iuueni | iohanniswyclifd00mattgoog=iuueui		3	plate
+257	EDGE	latinworks06wycl=4 | bwb_S0-DFL-028=4		2	accept
+258	EDGE	latinworks06wycl=cod | bwb_S0-DFL-028=cod		2	accept
+259	EDGE	latinworks06wycl=propter | bwb_S0-DFL-028=propter		2	accept
+260	EDGE	latinworks06wycl=enim | bwb_S0-DFL-028=enim		2	accept

@@ -1,0 +1,9 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=existimet		1	accept
+1	EDGE	latinworks06wycl=homo		1	accept
+2	EDGE	latinworks06wycl=nt		1	accept
+8	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate
+29	R5	latinworks06wycl=diformiter | bwb_S0-DFL-028=diformiter | iohanniswyclifd00mattgoog=diformiter		3	plate
+105	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+135	R5	latinworks06wycl=tepuit | bwb_S0-DFL-028=tepuit | iohanniswyclifd00mattgoog=tepuit		3	plate
+235	R3	latinworks06wycl=qiii | bwb_S0-DFL-028=qui | iohanniswyclifd00mattgoog=qui		3	plate

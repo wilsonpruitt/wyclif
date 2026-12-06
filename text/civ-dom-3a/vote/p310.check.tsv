@@ -1,0 +1,11 @@
+pos	rule	forms	support	voters	resolution
+30	R3	latinworks06wycl=cleri | bwb_S0-DFL-028=cleri | iohanniswyclifd00mattgoog=cieri		3	plate
+80	R5	latinworks06wycl=usurarius | bwb_S0-DFL-028=usurarius | iohanniswyclifd00mattgoog=usurarius		3	plate
+121	DEL	latinworks06wycl=of | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+209	R5	latinworks06wycl=mercandiam | bwb_S0-DFL-028=mercandiam | iohanniswyclifd00mattgoog=mercandiam		3	plate
+282	THIN	latinworks06wycl=mta		1	plate
+283	THIN	latinworks06wycl=misericordiamentis		1	plate
+284	THIN	latinworks06wycl=pous | bwb_S0-DFL-028=pous		2	plate
+285	THIN	latinworks06wycl=posicionibus | bwb_S0-DFL-028=posicionibus		2	plate
+288	INS	dominus	2	3	accept
+291	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate

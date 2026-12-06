@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=act | bwb_S0-DFL-028=act		2	accept
+1	EDGE	latinworks06wycl=iu | bwb_S0-DFL-028=iu		2	accept
+35	R3	latinworks06wycl=noc | bwb_S0-DFL-028=hoc | iohanniswyclifd00mattgoog=quod		3	plate
+36	R2	latinworks06wycl=nuod | bwb_S0-DFL-028=quod | iohanniswyclifd00mattgoog=∅		3	accept
+48	DEL	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+59	R2	latinworks06wycl=dominium | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=dominium		3	accept
+76	R5	latinworks06wycl=fundanter | bwb_S0-DFL-028=fundanter | iohanniswyclifd00mattgoog=fundanter		3	plate
+89	R3	latinworks06wycl=tutulo | bwb_S0-DFL-028=tytulo | iohanniswyclifd00mattgoog=tytulo		3	plate
+165	R2	latinworks06wycl=dominans | bwb_S0-DFL-028=dominans | iohanniswyclifd00mattgoog=aumanyoiiis		3	accept
+195	R5	latinworks06wycl=dominabilium | bwb_S0-DFL-028=dominabilium | iohanniswyclifd00mattgoog=dominabilium		3	plate
+268	R5	latinworks06wycl=dominabilis | bwb_S0-DFL-028=dominabilis | iohanniswyclifd00mattgoog=dominabilis		3	plate

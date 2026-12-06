@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks06wycl=sold		1	plate
+8	R3	latinworks06wycl=mammone | bwb_S0-DFL-028=mammone | iohanniswyclifd00mattgoog=mammonei		3	plate
+10	R3	latinworks06wycl=est | bwb_S0-DFL-028=est | iohanniswyclifd00mattgoog=st		3	plate
+26	R4a	latinworks06wycl=hns | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	accept
+31	R3	latinworks06wycl=perfectus | bwb_S0-DFL-028=perfectus | iohanniswyclifd00mattgoog=perfectys		3	plate
+41	R3	latinworks06wycl=tunc | bwb_S0-DFL-028=tune | iohanniswyclifd00mattgoog=tunc		3	plate
+180	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+246	R3	latinworks06wycl=clero | bwb_S0-DFL-028=clero | iohanniswyclifd00mattgoog=ciero		3	plate
+274	EDGE	latinworks06wycl=i | iohanniswyclifd00mattgoog=i		2	accept
+275	EDGE	latinworks06wycl=cor | iohanniswyclifd00mattgoog=cor		2	accept
+276	EDGE	latinworks06wycl=iu | iohanniswyclifd00mattgoog=iu		2	accept
+277	EDGE	latinworks06wycl=i | iohanniswyclifd00mattgoog=i		2	accept
+278	EDGE	latinworks06wycl=sic | iohanniswyclifd00mattgoog=sic		2	accept
+279	EDGE	latinworks06wycl=nos | iohanniswyclifd00mattgoog=nos		2	accept

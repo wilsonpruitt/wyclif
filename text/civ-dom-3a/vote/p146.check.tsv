@@ -1,0 +1,21 @@
+pos	rule	forms	support	voters	resolution
+14	R3	latinworks06wycl=1 | bwb_S0-DFL-028=i | iohanniswyclifd00mattgoog=p		3	plate
+29	R2	latinworks06wycl=quottidianum | bwb_S0-DFL-028=quottidianum | iohanniswyclifd00mattgoog=quotii		3	accept
+36	R5	latinworks06wycl=gen | bwb_S0-DFL-028=gen | iohanniswyclifd00mattgoog=gen		3	plate
+37	R5	latinworks06wycl=iii | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=iii		3	plate
+38	R3	latinworks06wycl=10 | bwb_S0-DFL-028=19 | iohanniswyclifd00mattgoog=19		3	plate
+47	R2	latinworks06wycl=tuo | bwb_S0-DFL-028=tuo | iohanniswyclifd00mattgoog=∅		3	accept
+48	R2	latinworks06wycl=per | bwb_S0-DFL-028=per | iohanniswyclifd00mattgoog=∅		3	accept
+55	R5	latinworks06wycl=ade | bwb_S0-DFL-028=ade | iohanniswyclifd00mattgoog=ade		3	plate
+118	R5	latinworks06wycl=gen | bwb_S0-DFL-028=gen | iohanniswyclifd00mattgoog=gen		3	plate
+129	R5	latinworks06wycl=exod | bwb_S0-DFL-028=exod | iohanniswyclifd00mattgoog=exod		3	plate
+133	R5	latinworks06wycl=rom | bwb_S0-DFL-028=rom | iohanniswyclifd00mattgoog=rom		3	plate
+154	R5	latinworks06wycl=tollerabilis | bwb_S0-DFL-028=tollerabilis | iohanniswyclifd00mattgoog=toilerabilis		3	plate
+192	R5	latinworks06wycl=tollerabilis | bwb_S0-DFL-028=tollerabilis | iohanniswyclifd00mattgoog=tolierabilis		3	plate
+224	R3	latinworks06wycl=det | bwb_S0-DFL-028=dei | iohanniswyclifd00mattgoog=dei		3	plate
+229	R5	latinworks06wycl=uii | bwb_S0-DFL-028=uii | iohanniswyclifd00mattgoog=uii		3	plate
+251	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+277	R2	latinworks06wycl=cre | bwb_S0-DFL-028=credo | iohanniswyclifd00mattgoog=c		3	accept
+279	R2	latinworks06wycl=iuo | bwb_S0-DFL-028=quo | iohanniswyclifd00mattgoog=quo		3	accept
+293	R2	latinworks06wycl=indistincte | bwb_S0-DFL-028=indistincte | iohanniswyclifd00mattgoog=in40		3	accept
+299	THIN	latinworks06wycl=mtuicio		1	plate

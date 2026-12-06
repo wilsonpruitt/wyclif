@@ -29,3 +29,66 @@
 ## Next
 - Rest of Book III (chs. II–…, ≈ 21M est. for tome 1): its own "which model, and go?". Raise last_page in
   `catalog/plate_offsets.tsv`, fetch leaves, transcribe from p. 13 (chapter II opens at 13.15).
+
+## Rest of tome 1 — STARTED 2026-12-05 (Wilson: "Continue de civili opus go"; Opus coordinator, Sonnet transcribers)
+- Scope: pp. 14–378 (tome 1 ends inside ch. XVIII; tome 2 opens at p. 379). `plate_offsets.tsv` last_page → 378.
+  p. 200 = n0211 plate-checked (offset 11 holds).
+- Stage 1–2: vote re-run over pp. 1–378: plate queue 4,616 (42/1,000 words), THIN 1.5%; pp. 377–378 do not exist: the text
+  ends on p. 376 with a tailpiece (n0388 blank, n0389 binding); last_page → 376. Tome 2 opens at ch. XIX.
+- Stage 2B: leaves fetched pp. 14–378; Sonnet transcribers 10 pp. each, ~4 at a time. Reports below.
+- pp. 24–33 done: heading counted on p. 30 (ch. III = l. 22); markers absent where a siglum stands (p. 32 l. 15, p. 33
+  ll. 24–25); p. 25 *evangeliȝant* written with ȝ (tailed z? plate at bplus); p. 29/30 damaged letters normalised
+  (*ablacionem*, *potentes*); printed ". . ." kept.
+- pp. 14–23 done (≈121K): no marks; the print's z has a curled tail (p. 14 *zelus*, *baptizavit*) = plain z. p. 25's ȝ
+  normalised to z by the coordinator (same type). Agents ≈120K each (≈12K/page).
+- pp. 34–43 done: siglum/capital-letter margins (14ᵃ, D–K) replace numbers on some lines (pp. 34, 35, 37, 40); forms
+  *quoa*, *vecorditer*, *armonitatis*, *mititas*, *quitquam* kept. pp. 44–53 done: p. 48 the printed "0" for 10 →
+  `10|`; ch. IV heading p. 49 counted (l. 21); p. 45 a merged line split by the agent; p. 47 *Ex doctrina* not indented.
+- pp. 74–83 done: ch. VI heading p. 77 counted (l. 15); p. 75 stray "O" margin mark at l. 28 (no marker); right-margin
+  numbers on pp. 74, 76, 80–82 matched the count.
+- pp. 54–63 done: ch. V heading p. 60 written `25| # …` (parses); specks normalised (pp. 56, 57, 59: *mensis*, *cupimus*,
+  *sertim*, *elegit*, *sapiencia*: bplus checks); kept *lingwa* p. 59, *hereridatem* p. 61 (plate?), *Thim.* p. 63.
+- pp. 64–73 done: sigla in place of numbers p. 65 l. 15/40, p. 67 l. 10, p. 73 l. 15; p. 69 l. 4 *inquit. erat* (stop as
+  printed?); p. 71 l. 32 *dum . . . et isti* (lacuna, apparatus).
+- pp. 94–103 done: odd forms kept (*apporiamur* ×2, *usibilium*, *philocofinis*: plate?); p. 103 l. 35 siglum M.
+- pp. 84–93 done: ch. VII heading p. 88 l. 24 (counted); margin letters A–L and an "I" (p. 85 l. 36) left out as sigla.
+- pp. 104–113 done: ch. VIII heading p. 108 l. 19; *Ardmachanus* (110, 113) vs *Armachanus* (108) as printed; *in ordinata*
+  two words p. 110 l. 36 (plate?).
+- pp. 114–123 done: damaged type normalised (p. 115 *Christns*→*Christus*, p. 116 *ipsani*→*ipsam*: bplus checks); p. 122
+  l. 10 under siglum 50c. pp. 124–133 done: ch. IX heading p. 125 = l. 1; p. 128 *pre | stat* joined to *prestat* by the
+  coordinator (bar inside a word).
+- pp. 134–143 done: p. 135 *Geḑi* = *Gezi* (tailed z; coordinator); p. 142 centred verse *Cantabit vacuus coram latrone
+  viator*; p. 142 *pal-* read from worn *pai-*.
+- pp. 144–153 done: ch. X heading p. 148 = `35| #` (printed); sigla in place of numbers pp. 148–150, 153; p. 152 stray mark
+  after *victui* dropped.
+- pp. 154–163 done: p. 161 reported 44 lines (check line count at bplus); *mendicacionen* p. 158 l. 10 kept (plate?);
+  *Ardmacanus* (third spelling).
+- pp. 174–183 done: lacunae *tamquam . . .;* p. 179, *secundo . . . prima* p. 181; p. 183 stray mark after *quanto* dropped
+  (coordinator).
+- pp. 164–173 done: p. 164 l. 39 *preposituris* (or *prepositur is*? plate); ch. XI heading p. 173 l. 13; lacunae pp. 166–167.
+- pp. 194–203 done: lacunae p. 199 l. 12, p. 200 l. 35 (seven dots); p. 203 l. 15 under siglum 83ᵇ.
+- pp. 184–193 done: ch. XII heading p. 193 l. 21; agent removed three ¶ it had added (pp. 185–186: check ¶ at boundaries).
+- pp. 204–213 done: odd forms kept *mimina* p. 204, *neccessiatis* p. 205 (plate?), *leudes*; lacunae pp. 207–208.
+- pp. 214–223 done: ch. XIII heading p. 215 l. 11; *thezauros* p. 223.
+- pp. 234–243 done: ch. XIV heading p. 235 `20| #`; p. 238 l. 34 *I. Petri III, 115 parati* (= III, 15? plate); p. 238 l. 25
+  *iufluenciam* kept (misprint? plate).
+- pp. 224–233 done: damaged letters read by sense (p. 227 *sic*, *misit*; p. 231 *infirmo*): bplus checks.
+- pp. 244–253 done: p. 249 l. 2 *2ⁱ* (raised i, ordinal); p. 251 l. 38 printed *iᵃ* written *1ᵃ* (check); p. 250 *quo niam*
+  spacing joined.
+- pp. 254–263 done: p. 258 rewritten by Edit after a short first write (word count matches the vote); p. 261 l. 29
+  *ad | versacioni* joined to *adversacioni* (or *ad versacioni*? plate); ch. XV heading p. 263 l. 33; *seminandem* p. 262.
+- pp. 264–273 done: lacuna p. 272; *cathechisatur* p. 273; p. 272 raised f in *fratrem* normalised.
+- pp. 274–283 done: p. 278 margin "63" (siglum? misprint?) written `33|` (= count, harmless); p. 283 *cum plurimos...,*.
+- pp. 294–303 done: ch. XVI heading p. 296 l. 27; *libertatus* p. 298, *pecieritis* p. 299 kept (plate?).
+- pp. 284–293 done: p. 292 l. 10 *paupeitatem* (damaged r? plate); p. 293 l. 37 *sa | tu rabuntur* → *saturabuntur*.
+- pp. 304–313 done: figure 1 vs small-cap I judged in refs (p. 311 *XLV, 11*, *LXX, 15*); *rasio/rasionis* kept (plate?).
+- pp. 314–323 done: p. 322 l. 34 *ante | cedencia* joined → *antecedencia* (coordinator); *spente* p. 319 l. 3, *apostastancium*
+  p. 319 l. 30, *sopiendis* p. 322 kept (plate?); p. 319 l. 6 *3q* read 39.
+- pp. 324–333 done: ch. XVII heading p. 324 l. 9; one mark `[?magistratus]` p. 325 l. 23 (plate at bplus); damaged type read
+  by sense pp. 324–328 (*sic*, *di-*, *decimis*, *genti*).
+- pp. 344–353 done: ch. XVIII heading p. 351 l. 1 (ch. XVIII runs to the end of tome 1, p. 376; tome 2 opens with XIX).
+- pp. 354–363 done: *quam es in loculis* p. 359 (= *quam est*? plate); *epykeia* p. 363; lacuna p. 361.
+- pp. 334–343 done: markers recounted on pp. 334, 338, 340 (check at bplus); specks read as letters (*intellexit*, *aliud*).
+- bplus run 1 (pp. 1–363): 105,558 words, 105,047 supported, 366 ruled (303 runs), queue 135 (BT-ONLY 31, SUB 104). Count
+  mismatches = headings, plus pp. 116 and 266 where every right-margin marker from 20/30 down was one line late (even
+  pages; plate-checked) → re-placed by the coordinator.

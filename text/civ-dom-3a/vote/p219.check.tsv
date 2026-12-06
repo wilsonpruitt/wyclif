@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=uel | bwb_S0-DFL-028=uel		2	accept
+21	R3	latinworks06wycl=ghristi | bwb_S0-DFL-028=christi | iohanniswyclifd00mattgoog=christi		3	plate
+108	R5	latinworks06wycl=poletici | bwb_S0-DFL-028=poletici | iohanniswyclifd00mattgoog=poletici		3	plate
+129	R2	latinworks06wycl=ut | bwb_S0-DFL-028=ut | iohanniswyclifd00mattgoog=m		3	accept
+196	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+200	R5	latinworks06wycl=prestatarius | bwb_S0-DFL-028=prestatarius | iohanniswyclifd00mattgoog=prestatarius		3	plate
+260	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+302	EDGE	latinworks06wycl=alius | bwb_S0-DFL-028=alius		2	accept
+303	EDGE	latinworks06wycl=non | bwb_S0-DFL-028=non		2	accept
+304	EDGE	latinworks06wycl=comedit | bwb_S0-DFL-028=comedit		2	accept
+305	EDGE	latinworks06wycl=deest | bwb_S0-DFL-028=deest		2	accept
+306	EDGE	latinworks06wycl=29 | bwb_S0-DFL-028=29		2	accept
+307	EDGE	latinworks06wycl=cod | bwb_S0-DFL-028=cod		2	accept
+308	EDGE	latinworks06wycl=qui		1	accept
+309	EDGE	latinworks06wycl=possidebat		1	accept

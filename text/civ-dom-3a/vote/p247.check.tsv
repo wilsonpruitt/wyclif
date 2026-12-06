@@ -1,0 +1,9 @@
+pos	rule	forms	support	voters	resolution
+3	R5	latinworks06wycl=ccclesie | bwb_S0-DFL-028=ccclesie | iohanniswyclifd00mattgoog=ccclesie		3	plate
+6	R2	latinworks06wycl=contigerit | bwb_S0-DFL-028=contigerit | iohanniswyclifd00mattgoog=con		3	accept
+11	R5	latinworks06wycl=restauranda | bwb_S0-DFL-028=restauranda | iohanniswyclifd00mattgoog=restauranda		3	plate
+18	R2	latinworks06wycl=patet | bwb_S0-DFL-028=patet | iohanniswyclifd00mattgoog=psitei		3	accept
+210	R3	latinworks06wycl=i | bwb_S0-DFL-028=illi | iohanniswyclifd00mattgoog=illi		3	plate
+211	DEL	latinworks06wycl=111 | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+259	R3	latinworks06wycl=areuitur | bwb_S0-DFL-028=arguitur | iohanniswyclifd00mattgoog=arguitur		3	plate
+272	R3	latinworks06wycl=uel | bwb_S0-DFL-028=uel | iohanniswyclifd00mattgoog=ue		3	plate

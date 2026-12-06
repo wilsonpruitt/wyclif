@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+10	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+29	R2	latinworks06wycl=iu | bwb_S0-DFL-028=1u | iohanniswyclifd00mattgoog=iu		3	accept
+38	R4	latinworks06wycl=unanimesy | bwb_S0-DFL-028=unanimes | iohanniswyclifd00mattgoog=unanimesy		3	plate
+43	R5	latinworks06wycl=rom | bwb_S0-DFL-028=rom | iohanniswyclifd00mattgoog=rom		3	plate
+47	R2	latinworks06wycl=sic | bwb_S0-DFL-028=sic | iohanniswyclifd00mattgoog=stc		3	accept
+61	R5	latinworks06wycl=iii | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=iii		3	plate
+63	R3	latinworks06wycl=xliii | bwb_S0-DFL-028=xlii | iohanniswyclifd00mattgoog=xliii		3	plate
+87	R5	latinworks06wycl=mathaeum | bwb_S0-DFL-028=mathaeum | iohanniswyclifd00mattgoog=mathaeum		3	plate
+89	R5	latinworks06wycl=beda | bwb_S0-DFL-028=beda | iohanniswyclifd00mattgoog=beda		3	plate
+97	R5	latinworks06wycl=iii | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=iii		3	plate
+101	R5	latinworks06wycl=mathaeum | bwb_S0-DFL-028=mathaeum | iohanniswyclifd00mattgoog=mathaeum		3	plate
+103	R5	latinworks06wycl=iii | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=iii		3	plate
+137	R3	latinworks06wycl=40r | bwb_S0-DFL-028=4 | iohanniswyclifd00mattgoog=4		3	plate
+163	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc		3	plate
+228	R2	latinworks06wycl=uestimentorum | bwb_S0-DFL-028=uestimentorum | iohanniswyclifd00mattgoog=uestimen30		3	accept
+290	EDGE	latinworks06wycl=scilicet | bwb_S0-DFL-028=scilicet		2	accept

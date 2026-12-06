@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=et | bwb_S0-DFL-028=et		2	accept
+26	R5	latinworks06wycl=humiliari | bwb_S0-DFL-028=humiliari | iohanniswyclifd00mattgoog=humiliari		3	plate
+40	R2	latinworks06wycl=et | bwb_S0-DFL-028=et | iohanniswyclifd00mattgoog=t		3	accept
+87	R2	latinworks06wycl=ii | bwb_S0-DFL-028=ii | iohanniswyclifd00mattgoog=∅		3	accept
+97	R5	latinworks06wycl=exod | bwb_S0-DFL-028=exod | iohanniswyclifd00mattgoog=xod		3	plate
+134	R3	latinworks06wycl=ghristus | bwb_S0-DFL-028=christus | iohanniswyclifd00mattgoog=christus		3	plate
+159	R2	latinworks06wycl=doctor | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=doctor		3	accept
+166	R2	latinworks06wycl=apostoli | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=apostoli		3	accept
+167	R2	latinworks06wycl=habuerunt | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=habuerunt		3	accept
+182	R2	latinworks06wycl=in | bwb_S0-DFL-028=in | iohanniswyclifd00mattgoog=∅		3	accept
+183	R2	latinworks06wycl=eis | bwb_S0-DFL-028=eis | iohanniswyclifd00mattgoog=∅		3	accept
+184	R2	latinworks06wycl=ius | bwb_S0-DFL-028=ius | iohanniswyclifd00mattgoog=∅		3	accept
+224	R2	latinworks06wycl=et | bwb_S0-DFL-028=et | iohanniswyclifd00mattgoog=t		3	accept
+269	R5	latinworks06wycl=ti | bwb_S0-DFL-028=ti | iohanniswyclifd00mattgoog=ti		3	plate
+296	R3	latinworks06wycl=et40 | bwb_S0-DFL-028=et | iohanniswyclifd00mattgoog=eto		3	plate
+305	EDGE	latinworks06wycl=habitant | bwb_S0-DFL-028=habitant		2	accept

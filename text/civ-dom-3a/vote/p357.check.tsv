@@ -1,0 +1,23 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=se | bwb_S0-DFL-028=se		2	accept
+1	EDGE	latinworks06wycl=in | bwb_S0-DFL-028=in		2	accept
+2	EDGE	latinworks06wycl=specie | bwb_S0-DFL-028=specie		2	accept
+3	EDGE	latinworks06wycl=accionis | bwb_S0-DFL-028=accionis		2	accept
+4	EDGE	latinworks06wycl=ut | bwb_S0-DFL-028=ut		2	accept
+5	EDGE	latinworks06wycl=quilibet | bwb_S0-DFL-028=quilibet		2	accept
+6	EDGE	latinworks06wycl=homo | bwb_S0-DFL-028=homo		2	accept
+7	EDGE	latinworks06wycl=est | bwb_S0-DFL-028=est		2	accept
+8	EDGE	latinworks06wycl=per | bwb_S0-DFL-028=per		2	accept
+9	EDGE	latinworks06wycl=se | bwb_S0-DFL-028=se		2	accept
+19	R5	latinworks06wycl=uirtuosi | bwb_S0-DFL-028=uirtuosi | iohanniswyclifd00mattgoog=uirtuosi		3	plate
+47	R3	latinworks06wycl=chrie | bwb_S0-DFL-028=christus | iohanniswyclifd00mattgoog=christus		3	plate
+48	DEL	latinworks06wycl=stus | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+69	R4a	latinworks06wycl=mperfecte | bwb_S0-DFL-028=inperfecte | iohanniswyclifd00mattgoog=mperfecte		3	accept
+77	R5	latinworks06wycl=uirtuosissimo | bwb_S0-DFL-028=uirtuosissimo | iohanniswyclifd00mattgoog=uirtuosissimo		3	plate
+82	R3	latinworks06wycl=sic | bwb_S0-DFL-028=ir | iohanniswyclifd00mattgoog=∅		3	plate
+97	R3	latinworks06wycl=erarium | bwb_S0-DFL-028=erariam | iohanniswyclifd00mattgoog=errium		3	plate
+111	R5	latinworks06wycl=timorose | bwb_S0-DFL-028=timorose | iohanniswyclifd00mattgoog=timorose		3	plate
+129	R5	latinworks06wycl=gaudiose | bwb_S0-DFL-028=gaudiose | iohanniswyclifd00mattgoog=gaudiose		3	plate
+206	DEL	latinworks06wycl=in | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+215	R4	latinworks06wycl=quantum | bwb_S0-DFL-028=cuautnm | iohanniswyclifd00mattgoog=cucutnm		3	plate
+221	R3	latinworks06wycl=nostris | bwb_S0-DFL-028=nostris | iohanniswyclifd00mattgoog=nostri		3	plate

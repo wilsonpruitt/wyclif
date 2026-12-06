@@ -1,0 +1,11 @@
+pos	rule	forms	support	voters	resolution
+17	R3	latinworks06wycl=ghristi | bwb_S0-DFL-028=christi | iohanniswyclifd00mattgoog=christi		3	plate
+33	R5	latinworks06wycl=manuducens | bwb_S0-DFL-028=manuducens | iohanniswyclifd00mattgoog=manuducens		3	plate
+42	R3	latinworks06wycl=sicut | bwb_S0-DFL-028=sicut | iohanniswyclifd00mattgoog=sicuti		3	plate
+56	R3	latinworks06wycl=lutum | bwb_S0-DFL-028=lutum | iohanniswyclifd00mattgoog=iutum		3	plate
+67	R2	latinworks06wycl=sibi | bwb_S0-DFL-028=sibtsubditos | iohanniswyclifd00mattgoog=sibi		3	accept
+68	R2	latinworks06wycl=subditos | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=subditos		3	accept
+214	R5	latinworks06wycl=aput | bwb_S0-DFL-028=aput | iohanniswyclifd00mattgoog=aput		3	plate
+253	R2	latinworks06wycl=et | bwb_S0-DFL-028=et | iohanniswyclifd00mattgoog=t		3	accept
+257	R3	latinworks06wycl=tunc | bwb_S0-DFL-028=tune | iohanniswyclifd00mattgoog=tunc		3	plate
+279	EDGE	latinworks06wycl=uel | bwb_S0-DFL-028=uel		2	accept

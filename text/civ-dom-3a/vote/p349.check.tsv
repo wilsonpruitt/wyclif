@@ -1,0 +1,8 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=memoria | bwb_S0-DFL-028=memoria		2	accept
+1	EDGE	latinworks06wycl=nec | bwb_S0-DFL-028=nec		2	accept
+7	R2	latinworks06wycl=actus | bwb_S0-DFL-028=actus | iohanniswyclifd00mattgoog=actiis		3	accept
+10	R3	latinworks06wycl=in | bwb_S0-DFL-028=i | iohanniswyclifd00mattgoog=in		3	plate
+110	R2	latinworks06wycl=de | bwb_S0-DFL-028=de | iohanniswyclifd00mattgoog=i3de		3	accept
+134	DEL	latinworks06wycl=ia | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+185	R4a	latinworks06wycl=iii | bwb_S0-DFL-028=hi | iohanniswyclifd00mattgoog=iii		3	accept

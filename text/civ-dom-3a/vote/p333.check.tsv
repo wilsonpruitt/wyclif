@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=ad		1	accept
+1	THIN	latinworks06wycl=deterioracioncm		1	plate
+34	R3	latinworks06wycl=in | bwb_S0-DFL-028=sin | iohanniswyclifd00mattgoog=in		3	plate
+153	DEL	latinworks06wycl=h | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+163	R4a	latinworks06wycl=hns | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	accept
+176	INS	a	2	3	accept
+220	R5	latinworks06wycl=licenciacio | bwb_S0-DFL-028=licenciacio | iohanniswyclifd00mattgoog=licenciacio		3	plate
+228	R5	latinworks06wycl=licenciacione | bwb_S0-DFL-028=licenciacione | iohanniswyclifd00mattgoog=licenciacione		3	plate
+231	R5	latinworks06wycl=dispensarius | bwb_S0-DFL-028=dispensarius | iohanniswyclifd00mattgoog=dispensarius		3	plate
+287	THIN	latinworks06wycl=bonapauperum | iohanniswyclifd00mattgoog=bonapauperum		2	plate
+288	EDGE	latinworks06wycl=et | iohanniswyclifd00mattgoog=et		2	accept
+289	EDGE	latinworks06wycl=custodiendum | iohanniswyclifd00mattgoog=custodiendum		2	accept
+290	THIN	latinworks06wycl=solhcite		1	plate
+291	EDGE	latinworks06wycl=bona		1	accept
+292	THIN	latinworks06wycl=ecclesiei		1	plate
+293	EDGE	latinworks06wycl=si		1	accept
+294	EDGE	latinworks06wycl=exoneraret		1	accept

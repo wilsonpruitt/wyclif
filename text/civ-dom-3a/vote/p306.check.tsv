@@ -1,0 +1,7 @@
+pos	rule	forms	support	voters	resolution
+58	R3	latinworks06wycl=sei | bwb_S0-DFL-028=sed | iohanniswyclifd00mattgoog=sed		3	plate
+73	R2	latinworks06wycl=est | bwb_S0-DFL-028=est | iohanniswyclifd00mattgoog=∅		3	accept
+95	R5	latinworks06wycl=inmeritorie | bwb_S0-DFL-028=inmeritorie | iohanniswyclifd00mattgoog=inmeritorie		3	plate
+110	R3	latinworks06wycl=dei | bwb_S0-DFL-028=det | iohanniswyclifd00mattgoog=dei		3	plate
+143	DEL	latinworks06wycl=for | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+213	R5	latinworks06wycl=pamachium | bwb_S0-DFL-028=pamachium | iohanniswyclifd00mattgoog=pamachium		3	plate

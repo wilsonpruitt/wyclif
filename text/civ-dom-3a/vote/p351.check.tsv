@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+1	R5	latinworks06wycl=octauumdecimum | bwb_S0-DFL-028=octauumdecimum | iohanniswyclifd00mattgoog=octauumdecimum		3	plate
+3	R5	latinworks06wycl=incidentaliter | bwb_S0-DFL-028=incidentaliter | iohanniswyclifd00mattgoog=incidentaliter		3	plate
+13	R5	latinworks06wycl=wadford | bwb_S0-DFL-028=wadford | iohanniswyclifd00mattgoog=wadford		3	plate
+24	R3	latinworks06wycl=dominn | bwb_S0-DFL-028=dominii | iohanniswyclifd00mattgoog=dominii		3	plate
+59	R4	latinworks06wycl=tomultas | bwb_S0-DFL-028=e | iohanniswyclifd00mattgoog=kmtiultas		3	plate
+82	DEL	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+105	INS	si	2	3	accept
+152	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc		3	plate
+153	R5	latinworks06wycl=uiii | bwb_S0-DFL-028=uiii | iohanniswyclifd00mattgoog=uiii		3	plate
+155	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+164	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate
+190	R5	latinworks06wycl=iudas | bwb_S0-DFL-028=iudas | iohanniswyclifd00mattgoog=iudas		3	plate
+213	R4	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=m		3	plate
+222	R5	latinworks06wycl=iudam | bwb_S0-DFL-028=iudam | iohanniswyclifd00mattgoog=iudam		3	plate
+230	R2	latinworks06wycl=quod | bwb_S0-DFL-028=giutod | iohanniswyclifd00mattgoog=quod		3	accept
+250	R5	latinworks06wycl=iudas | bwb_S0-DFL-028=iudas | iohanniswyclifd00mattgoog=iudas		3	plate

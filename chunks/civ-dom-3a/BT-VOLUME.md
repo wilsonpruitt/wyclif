@@ -1,8 +1,8 @@
 # B+ transcription: volume notes for *De civili dominio* III, tome 1 (ed. J. Loserth, 1903)
 
 Read with `scripts/w3/BT-BRIEF.md` (which governs). SLUG `civ-dom-3a`, OFFSET 11 (p. 1 = n0012; p. 13 = n0024,
-plate-checked 2026-12-01). Current scope: chapter I only, pp. 1–13 (chapter II opens on p. 13: transcribe the
-whole page anyway).
+plate-checked 2026-12-01). Scope (Wilson 2026-12-05, "continue de civili"): the whole of tome 1, pp. 14–376 (pp. 1–13 done; p. 200 =
+n0211 plate-checked 2026-12-05). Tome 1 ends at p. 376 (tailpiece; n0388 blank, n0389 binding).
 
 - **Margins, all OUT.** The English side-notes stand in the right margin (*Of orders.*, *Christ is the head of
   every order.*). The left margin carries the line numbers together with manuscript folio sigla (`Fol. 1ᵃ`, `1ᵇ`,

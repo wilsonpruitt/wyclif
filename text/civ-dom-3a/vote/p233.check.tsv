@@ -1,0 +1,9 @@
+pos	rule	forms	support	voters	resolution
+90	R5	latinworks06wycl=accidiam | bwb_S0-DFL-028=accidiam | iohanniswyclifd00mattgoog=accidiam		3	plate
+110	R4a	latinworks06wycl=supcreroganti | bwb_S0-DFL-028=supereroganti | iohanniswyclifd00mattgoog=supcreroganti		3	accept
+235	R5	latinworks06wycl=uiii | bwb_S0-DFL-028=uiii | iohanniswyclifd00mattgoog=uiii		3	plate
+241	THIN	latinworks06wycl=prosperi | bwb_S0-DFL-028=prosperi		2	plate
+242	THIN	latinworks06wycl=causa | bwb_S0-DFL-028=causa		2	plate
+243	THIN	latinworks06wycl=prima | bwb_S0-DFL-028=prima		2	plate
+245	R3	latinworks06wycl=ii | bwb_S0-DFL-028=ii | iohanniswyclifd00mattgoog=11		3	plate
+251	R2	latinworks06wycl=si | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=si		3	accept

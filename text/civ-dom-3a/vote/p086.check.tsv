@@ -1,0 +1,11 @@
+pos	rule	forms	support	voters	resolution
+9	R5	latinworks06wycl=abrenunciancium | bwb_S0-DFL-028=abrenunciancium | iohanniswyclifd00mattgoog=abrenunciancium		3	plate
+23	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+29	R5	latinworks06wycl=abrenunciare | bwb_S0-DFL-028=abrenunciare | iohanniswyclifd00mattgoog=abrenunciare		3	plate
+72	R4	latinworks06wycl=potesta | bwb_S0-DFL-028=potestatem | iohanniswyclifd00mattgoog=potesta		3	plate
+73	DEL	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+74	R6	latinworks06wycl=tem | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=tem		3	plate
+258	R5	latinworks06wycl=con | bwb_S0-DFL-028=con | iohanniswyclifd00mattgoog=con		3	plate
+261	R2	latinworks06wycl=qitia | bwb_S0-DFL-028=quia | iohanniswyclifd00mattgoog=quia		3	accept
+276	R3	latinworks06wycl=dei | bwb_S0-DFL-028=dei | iohanniswyclifd00mattgoog=deiy		3	plate
+280	R2	latinworks06wycl=xix | bwb_S0-DFL-028=xix | iohanniswyclifd00mattgoog=xlxy		3	accept

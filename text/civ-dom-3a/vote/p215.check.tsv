@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=septenarium | bwb_S0-DFL-028=septenarium		2	accept
+1	EDGE	latinworks06wycl=quoad | bwb_S0-DFL-028=quoad		2	accept
+2	EDGE	latinworks06wycl=affeccionem | bwb_S0-DFL-028=affeccionem		2	accept
+44	R3	latinworks06wycl=ghristus | bwb_S0-DFL-028=christus | iohanniswyclifd00mattgoog=christus		3	plate
+69	HEAD	CAPITULUM TERTIUMDECIMUM.			plate
+71	DEL	latinworks06wycl=3tt | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+99	R2	latinworks06wycl=fuit | bwb_S0-DFL-028=fuit | iohanniswyclifd00mattgoog=fiiit		3	accept
+103	R5	latinworks06wycl=cccxx | bwb_S0-DFL-028=cccxx | iohanniswyclifd00mattgoog=cccxxy		3	plate
+153	R5	latinworks06wycl=portatile | bwb_S0-DFL-028=portatile | iohanniswyclifd00mattgoog=portatile		3	plate
+172	R5	latinworks06wycl=iii | bwb_S0-DFL-028=iii | iohanniswyclifd00mattgoog=iii		3	plate
+206	R4	latinworks06wycl=soresidere | bwb_S0-DFL-028=residere | iohanniswyclifd00mattgoog=soresidere		3	plate
+215	R5	latinworks06wycl=semifidei | bwb_S0-DFL-028=semifidei | iohanniswyclifd00mattgoog=semifidei		3	plate
+222	R2	latinworks06wycl=et | bwb_S0-DFL-028=et | iohanniswyclifd00mattgoog=t		3	accept
+232	R5	latinworks06wycl=melchiades | bwb_S0-DFL-028=melchiades | iohanniswyclifd00mattgoog=melchiades		3	plate

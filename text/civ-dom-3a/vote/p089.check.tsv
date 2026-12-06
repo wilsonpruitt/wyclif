@@ -1,0 +1,14 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=cuius		1	accept
+1	THIN	latinworks06wycl=rcgulc		1	plate
+2	THIN	latinworks06wycl=rcctitudincm		1	plate
+8	R5	latinworks06wycl=quitquam | bwb_S0-DFL-028=quitquam | iohanniswyclifd00mattgoog=quitquam		3	plate
+12	R2	latinworks06wycl=communi | bwb_S0-DFL-028=cinema | iohanniswyclifd00mattgoog=communi		3	accept
+13	R2	latinworks06wycl=ciuiliter | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=ciuiliter		3	accept
+19	R3	latinworks06wycl=illius | bwb_S0-DFL-028=communi | iohanniswyclifd00mattgoog=illius		3	plate
+79	R5	latinworks06wycl=abrenunciat | bwb_S0-DFL-028=abrenunciat | iohanniswyclifd00mattgoog=abrenunciat		3	plate
+124	R5	latinworks06wycl=usibilium | bwb_S0-DFL-028=usibilium | iohanniswyclifd00mattgoog=usibilium		3	plate
+144	R3	latinworks06wycl=ummo | bwb_S0-DFL-028=ymmo | iohanniswyclifd00mattgoog=ymmo		3	plate
+202	R3	latinworks06wycl=11 | bwb_S0-DFL-028=ii | iohanniswyclifd00mattgoog=ip		3	plate
+251	R5	latinworks06wycl=superhabundancias | bwb_S0-DFL-028=superhabundancias | iohanniswyclifd00mattgoog=superhabundancias		3	plate
+259	R3	latinworks06wycl=11 | bwb_S0-DFL-028=ii | iohanniswyclifd00mattgoog=ip		3	plate

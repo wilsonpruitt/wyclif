@@ -1,0 +1,13 @@
+pos	rule	forms	support	voters	resolution
+19	THIN	latinworks06wycl=ga		1	plate
+20	THIN	latinworks06wycl=unus		1	plate
+21	THIN	latinworks06wycl=quisque		1	plate
+84	R5	latinworks06wycl=finees | bwb_S0-DFL-028=finees | iohanniswyclifd00mattgoog=finees		3	plate
+87	DEL	latinworks06wycl=k | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+89	R5	latinworks06wycl=exod | bwb_S0-DFL-028=exod | iohanniswyclifd00mattgoog=exod		3	plate
+95	R4	latinworks06wycl=elotes | bwb_S0-DFL-028=zelotes | iohanniswyclifd00mattgoog=elotes		3	plate
+102	R5	latinworks06wycl=lxuiii | bwb_S0-DFL-028=lxuiii | iohanniswyclifd00mattgoog=lxuiii		3	plate
+106	R3	latinworks06wycl=elus | bwb_S0-DFL-028=zelus | iohanniswyclifd00mattgoog=elus		3	plate
+132	R5	latinworks06wycl=commestio | bwb_S0-DFL-028=commestio | iohanniswyclifd00mattgoog=commestio		3	plate
+173	R2	latinworks06wycl=in | bwb_S0-DFL-028=im | iohanniswyclifd00mattgoog=in		3	accept
+185	DEL	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept

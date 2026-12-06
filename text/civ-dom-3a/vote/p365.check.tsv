@@ -1,0 +1,13 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=quod		1	accept
+1	THIN	latinworks06wycl=rcgula		1	plate
+2	INS	est eadem forma uiuendi persecucionis tempore et tempore pacis et consequenter ponit quod forma que fuit data luc ix fuit relaxata tempore mortis christi et tempore persecucionis per uerba christi data luce xxii ideo dicit consequenter quod regula	2	3	accept
+30	R2	latinworks06wycl=l | bwb_S0-DFL-028=in | iohanniswyclifd00mattgoog=in		3	accept
+31	DEL	latinworks06wycl=ln | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+46	R5	latinworks06wycl=katholicorum | bwb_S0-DFL-028=katholicorum | iohanniswyclifd00mattgoog=katholicorum		3	plate
+82	R4a	latinworks06wycl=cnim | bwb_S0-DFL-028=enim | iohanniswyclifd00mattgoog=cnim		3	accept
+131	R5	latinworks06wycl=bedam | bwb_S0-DFL-028=bedam | iohanniswyclifd00mattgoog=bedam		3	plate
+234	R5	latinworks06wycl=bede | bwb_S0-DFL-028=bede | iohanniswyclifd00mattgoog=bede		3	plate
+245	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc		3	plate
+260	R5	latinworks06wycl=caristie | bwb_S0-DFL-028=caristie | iohanniswyclifd00mattgoog=caristie		3	plate
+295	R4	latinworks06wycl=sunt | bwb_S0-DFL-028=40sunt | iohanniswyclifd00mattgoog=40sunt		3	plate

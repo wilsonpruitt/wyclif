@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks06wycl=to		1	plate
+31	R5	latinworks06wycl=confortati | bwb_S0-DFL-028=confortati | iohanniswyclifd00mattgoog=confortati		3	plate
+57	R3	latinworks06wycl=8 | bwb_S0-DFL-028=o | iohanniswyclifd00mattgoog=8		3	plate
+58	R3	latinworks06wycl=9 | bwb_S0-DFL-028=os | iohanniswyclifd00mattgoog=9		3	plate
+72	R5	latinworks06wycl=apporiamur | bwb_S0-DFL-028=apporiamur | iohanniswyclifd00mattgoog=apporiamur		3	plate
+81	R5	latinworks06wycl=humiliamur | bwb_S0-DFL-028=humiliamur | iohanniswyclifd00mattgoog=humiliamur		3	plate
+224	R2	latinworks06wycl=et | bwb_S0-DFL-028=et | iohanniswyclifd00mattgoog=t		3	accept
+231	R3	latinworks06wycl=ac | bwb_S0-DFL-028=ad | iohanniswyclifd00mattgoog=∅		3	plate
+233	R2	latinworks06wycl=qiiia | bwb_S0-DFL-028=quia | iohanniswyclifd00mattgoog=quiay		3	accept
+246	R3	latinworks06wycl=si | bwb_S0-DFL-028=si | iohanniswyclifd00mattgoog=officium		3	plate
+247	R2	latinworks06wycl=offcium | bwb_S0-DFL-028=officium | iohanniswyclifd00mattgoog=∅		3	accept

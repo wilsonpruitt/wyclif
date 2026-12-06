@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=eosdem | bwb_S0-DFL-028=eosdem		2	accept
+1	EDGE	latinworks06wycl=ab | bwb_S0-DFL-028=ab		2	accept
+2	EDGE	latinworks06wycl=illo | bwb_S0-DFL-028=illo		2	accept
+3	EDGE	latinworks06wycl=officio | bwb_S0-DFL-028=officio		2	accept
+72	R3	latinworks06wycl=perose | bwb_S0-DFL-028=operose | iohanniswyclifd00mattgoog=opse		3	plate
+85	R2	latinworks06wycl=cum | bwb_S0-DFL-028=cum | iohanniswyclifd00mattgoog=ciim		3	accept
+88	R4	latinworks06wycl=inprhnerey | bwb_S0-DFL-028=inprimere | iohanniswyclifd00mattgoog=tnpnmere		3	plate
+90	R3	latinworks06wycl=domimts | bwb_S0-DFL-028=dominus | iohanniswyclifd00mattgoog=dommus		3	plate
+98	R3	latinworks06wycl=et | bwb_S0-DFL-028=et | iohanniswyclifd00mattgoog=e		3	plate
+111	R5	latinworks06wycl=iureni | bwb_S0-DFL-028=iuueni | iohanniswyclifd00mattgoog=iuueni		3	plate
+117	R5	latinworks06wycl=reseruacionis | bwb_S0-DFL-028=reseruacionis | iohanniswyclifd00mattgoog=reseruacionis		3	plate
+125	R2	latinworks06wycl=mee | bwb_S0-DFL-028=mee | iohanniswyclifd00mattgoog=mecy		3	accept
+164	R5	latinworks06wycl=exal | bwb_S0-DFL-028=exal | iohanniswyclifd00mattgoog=exal		3	plate
+165	R5	latinworks06wycl=tando | bwb_S0-DFL-028=tando | iohanniswyclifd00mattgoog=tando		3	plate
+177	R4	latinworks06wycl=the | bwb_S0-DFL-028=to | iohanniswyclifd00mattgoog=∅		3	plate
+193	R2	latinworks06wycl=benec | bwb_S0-DFL-028=beneficio | iohanniswyclifd00mattgoog=bencflcio		3	accept
+199	R3	latinworks06wycl=et | bwb_S0-DFL-028=et | iohanniswyclifd00mattgoog=ei		3	plate
+207	R3	latinworks06wycl=officii | bwb_S0-DFL-028=officit | iohanniswyclifd00mattgoog=officii		3	plate
+265	R4a	latinworks06wycl=iii | bwb_S0-DFL-028=hi | iohanniswyclifd00mattgoog=iii		3	accept

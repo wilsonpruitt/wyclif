@@ -1,0 +1,11 @@
+pos	rule	forms	support	voters	resolution
+26	DEL	latinworks06wycl=of | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+33	R2	latinworks06wycl=ex | bwb_S0-DFL-028=ex | iohanniswyclifd00mattgoog=x		3	accept
+54	R2	latinworks06wycl=iu | bwb_S0-DFL-028=1u | iohanniswyclifd00mattgoog=iu		3	accept
+99	R5	latinworks06wycl=similata | bwb_S0-DFL-028=similata | iohanniswyclifd00mattgoog=simiiata		3	plate
+107	R2	latinworks06wycl=apostoi | bwb_S0-DFL-028=apostolorum | iohanniswyclifd00mattgoog=apostolorum		3	accept
+108	DEL	latinworks06wycl=lorum | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+162	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc		3	plate
+255	R5	latinworks06wycl=suntnec | bwb_S0-DFL-028=suntnec | iohanniswyclifd00mattgoog=suntnec		3	plate
+258	R3	latinworks06wycl=sio | bwb_S0-DFL-028=sic | iohanniswyclifd00mattgoog=sic		3	plate
+272	THIN	latinworks06wycl=consequcns		1	plate

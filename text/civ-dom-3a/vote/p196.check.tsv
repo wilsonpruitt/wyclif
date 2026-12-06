@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=sacrario | iohanniswyclifd00mattgoog=sacrario		2	accept
+1	THIN	latinworks06wycl=operanlur | iohanniswyclifd00mattgoog=operanlur		2	plate
+18	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+53	THIN	latinworks06wycl=iii | bwb_S0-DFL-028=10		2	plate
+54	THIN	latinworks06wycl=io | bwb_S0-DFL-028=∅		2	plate
+84	R3	latinworks06wycl=ghristi | bwb_S0-DFL-028=christi | iohanniswyclifd00mattgoog=christi		3	plate
+90	R5	latinworks06wycl=quitquam | bwb_S0-DFL-028=quitquam | iohanniswyclifd00mattgoog=quitquam		3	plate
+92	DEL	latinworks06wycl=his | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+117	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+118	R5	latinworks06wycl=x | bwb_S0-DFL-028=x | iohanniswyclifd00mattgoog=x		3	plate
+119	R2	latinworks06wycl=9 | bwb_S0-DFL-028=g | iohanniswyclifd00mattgoog=9		3	accept
+179	R5	latinworks06wycl=iudas | bwb_S0-DFL-028=iudas | iohanniswyclifd00mattgoog=iudas		3	plate
+198	R3	latinworks06wycl=ut | bwb_S0-DFL-028=ut | iohanniswyclifd00mattgoog=ui		3	plate
+207	R5	latinworks06wycl=marc | bwb_S0-DFL-028=marc | iohanniswyclifd00mattgoog=marc		3	plate
+260	R3	latinworks06wycl=nec | bwb_S0-DFL-028=nec | iohanniswyclifd00mattgoog=necy		3	plate
+284	R5	latinworks06wycl=quitquam | bwb_S0-DFL-028=quitquam | iohanniswyclifd00mattgoog=quitquam		3	plate
+288	R3	latinworks06wycl=ui | bwb_S0-DFL-028=ui | iohanniswyclifd00mattgoog=up		3	plate
+322	R5	latinworks06wycl=proprietaria | bwb_S0-DFL-028=proprietaria | iohanniswyclifd00mattgoog=proprietaria		3	plate

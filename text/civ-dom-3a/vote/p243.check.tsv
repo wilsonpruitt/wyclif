@@ -1,0 +1,5 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=de | bwb_S0-DFL-028=de		2	accept
+1	EDGE	latinworks06wycl=rebus | bwb_S0-DFL-028=rebus		2	accept
+35	R5	latinworks06wycl=proprietaria | bwb_S0-DFL-028=proprietaria | iohanniswyclifd00mattgoog=proprietaria		3	plate
+55	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate

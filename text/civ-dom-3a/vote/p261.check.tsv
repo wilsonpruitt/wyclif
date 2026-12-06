@@ -1,0 +1,14 @@
+pos	rule	forms	support	voters	resolution
+13	R3	latinworks06wycl=1 | bwb_S0-DFL-028=i | iohanniswyclifd00mattgoog=l		3	plate
+15	R6	latinworks06wycl=u | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=u		3	plate
+19	R2	latinworks06wycl=autem | bwb_S0-DFL-028=autem | iohanniswyclifd00mattgoog=autetn		3	accept
+27	R3	latinworks06wycl=iidem | bwb_S0-DFL-028=fidem | iohanniswyclifd00mattgoog=iidem		3	plate
+37	R2	latinworks06wycl=gor | bwb_S0-DFL-028=cor | iohanniswyclifd00mattgoog=cor		3	accept
+53	R5	latinworks06wycl=remetamus | bwb_S0-DFL-028=remetamus | iohanniswyclifd00mattgoog=remetamus		3	plate
+98	R5	latinworks06wycl=uii | bwb_S0-DFL-028=uii | iohanniswyclifd00mattgoog=uii		3	plate
+110	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc		3	plate
+171	R3	latinworks06wycl=iu | bwb_S0-DFL-028=in | iohanniswyclifd00mattgoog=in		3	plate
+195	THIN	latinworks06wycl=sanctorum | bwb_S0-DFL-028=sanctorum		2	plate
+196	THIN	latinworks06wycl=conuersancium | bwb_S0-DFL-028=conuersancium		2	plate
+233	R4a	latinworks06wycl=m | bwb_S0-DFL-028=in | iohanniswyclifd00mattgoog=m		3	accept
+238	R2	latinworks06wycl=dicentis | bwb_S0-DFL-028=dicentis | iohanniswyclifd00mattgoog=dicountcd		3	accept

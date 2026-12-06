@@ -1,0 +1,10 @@
+pos	rule	forms	support	voters	resolution
+3	R5	latinworks06wycl=similata | bwb_S0-DFL-028=similata | iohanniswyclifd00mattgoog=similata		3	plate
+45	R5	latinworks06wycl=placencius | bwb_S0-DFL-028=placencius | iohanniswyclifd00mattgoog=placencius		3	plate
+68	R5	latinworks06wycl=placencius | bwb_S0-DFL-028=placencius | iohanniswyclifd00mattgoog=placencius		3	plate
+95	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+97	R2	latinworks06wycl=10 | bwb_S0-DFL-028=10 | iohanniswyclifd00mattgoog=lo		3	accept
+205	R3	latinworks06wycl=ue | bwb_S0-DFL-028=uel | iohanniswyclifd00mattgoog=uel		3	plate
+207	R5	latinworks06wycl=proporcionabilitas | bwb_S0-DFL-028=proporcionabilitas | iohanniswyclifd00mattgoog=proporcionabilitas		3	plate
+244	R5	latinworks06wycl=permissiuam | bwb_S0-DFL-028=permissiuam | iohanniswyclifd00mattgoog=permissiuam		3	plate
+262	DEL	latinworks06wycl=of | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept

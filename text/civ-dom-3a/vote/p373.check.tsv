@@ -1,0 +1,13 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=supposito | iohanniswyclifd00mattgoog=supposito		2	accept
+1	EDGE	latinworks06wycl=sibi | iohanniswyclifd00mattgoog=sibi		2	accept
+2	THIN	latinworks06wycl=inexistenciam | iohanniswyclifd00mattgoog=inexistenciam		2	plate
+37	R2	latinworks06wycl=fuit | bwb_S0-DFL-028=fuit | iohanniswyclifd00mattgoog=fiiit		3	accept
+38	R5	latinworks06wycl=aliqualis | bwb_S0-DFL-028=aliqualis | iohanniswyclifd00mattgoog=aliquaiis		3	plate
+63	R3	latinworks06wycl=ghristus | bwb_S0-DFL-028=christus | iohanniswyclifd00mattgoog=christus		3	plate
+97	THIN	latinworks06wycl=illarum | iohanniswyclifd00mattgoog=illarum		2	plate
+98	THIN	latinworks06wycl=questionum | iohanniswyclifd00mattgoog=questionum		2	plate
+130	R2	latinworks06wycl=gum | bwb_S0-DFL-028=cum | iohanniswyclifd00mattgoog=cum		3	accept
+206	R5	latinworks06wycl=existenciam | bwb_S0-DFL-028=existenciam | iohanniswyclifd00mattgoog=existenciam		3	plate
+211	R5	latinworks06wycl=chnneram | bwb_S0-DFL-028=chimeram | iohanniswyclifd00mattgoog=chimeram		3	plate
+278	R4	latinworks06wycl=carencia | bwb_S0-DFL-028=40carencia | iohanniswyclifd00mattgoog=40carencia		3	plate

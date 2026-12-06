@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+26	R2	latinworks06wycl=eorum | bwb_S0-DFL-028=eorum | iohanniswyclifd00mattgoog=eonim		3	accept
+35	R4	latinworks06wycl=petrus | bwb_S0-DFL-028=petrus | iohanniswyclifd00mattgoog=petnis		3	plate
+44	R2	latinworks06wycl=gum | bwb_S0-DFL-028=cum | iohanniswyclifd00mattgoog=cum		3	accept
+99	R2	latinworks06wycl=supef | bwb_S0-DFL-028=super | iohanniswyclifd00mattgoog=siiper		3	accept
+163	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+172	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate
+193	R5	latinworks06wycl=uictulariis | bwb_S0-DFL-028=uictulariis | iohanniswyclifd00mattgoog=uictulariis		3	plate
+248	R5	latinworks06wycl=uictularius | bwb_S0-DFL-028=uictularius | iohanniswyclifd00mattgoog=uictularius		3	plate
+250	R5	latinworks06wycl=regraciandus | bwb_S0-DFL-028=regraciandus | iohanniswyclifd00mattgoog=regraciandus		3	plate
+293	R5	latinworks06wycl=uictularium | bwb_S0-DFL-028=uictularium | iohanniswyclifd00mattgoog=uictularium		3	plate
+309	DEL	latinworks06wycl=1 | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept

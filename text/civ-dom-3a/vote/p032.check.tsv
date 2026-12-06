@@ -1,0 +1,14 @@
+pos	rule	forms	support	voters	resolution
+35	R5	latinworks06wycl=presuppositam | bwb_S0-DFL-028=presuppo | iohanniswyclifd00mattgoog=presuppositam		3	plate
+38	DEL	latinworks06wycl=to | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+209	R5	latinworks06wycl=subprior | bwb_S0-DFL-028=subprior | iohanniswyclifd00mattgoog=subprior		3	plate
+213	R5	latinworks06wycl=subprior | bwb_S0-DFL-028=subprior | iohanniswyclifd00mattgoog=subprior		3	plate
+233	R5	latinworks06wycl=subpriori | bwb_S0-DFL-028=subpriori | iohanniswyclifd00mattgoog=subpriori		3	plate
+245	R5	latinworks06wycl=petrus | bwb_S0-DFL-028=petrus | iohanniswyclifd00mattgoog=petrus		3	plate
+246	R5	latinworks06wycl=subprior | bwb_S0-DFL-028=subprior | iohanniswyclifd00mattgoog=subprior		3	plate
+257	R3	latinworks06wycl=facere | bwb_S0-DFL-028=facere | iohanniswyclifd00mattgoog=cere		3	plate
+268	THIN	latinworks06wycl=pnori		1	plate
+269	THIN	latinworks06wycl=mcompossibile		1	plate
+270	THIN	latinworks06wycl=tuncuidetur		1	plate
+278	R2	latinworks06wycl=act | bwb_S0-DFL-028=act | iohanniswyclifd00mattgoog=acl		3	accept
+281	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate

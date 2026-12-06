@@ -1,0 +1,13 @@
+pos	rule	forms	support	voters	resolution
+31	R5	latinworks06wycl=thomam | bwb_S0-DFL-028=thomam | iohanniswyclifd00mattgoog=thomam		3	plate
+34	R2	latinworks06wycl=iudex | bwb_S0-DFL-028=iudex | iohanniswyclifd00mattgoog=imieiir		3	accept
+64	R3	latinworks06wycl=16 | bwb_S0-DFL-028=16 | iohanniswyclifd00mattgoog=i		3	plate
+79	R3	latinworks06wycl=locumque | bwb_S0-DFL-028=locumque | iohanniswyclifd00mattgoog=iocumque		3	plate
+84	DEL	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+100	R4	latinworks06wycl=i5f | bwb_S0-DFL-028=135in | iohanniswyclifd00mattgoog=f		3	plate
+118	R3	latinworks06wycl=1 | bwb_S0-DFL-028=1 | iohanniswyclifd00mattgoog=ii		3	plate
+119	R2	latinworks06wycl=1 | bwb_S0-DFL-028=1 | iohanniswyclifd00mattgoog=∅		3	accept
+125	R3	latinworks06wycl=ullam | bwb_S0-DFL-028=ullam | iohanniswyclifd00mattgoog=uuam		3	plate
+141	R5	latinworks06wycl=cesaris | bwb_S0-DFL-028=cesaris | iohanniswyclifd00mattgoog=cesaris		3	plate
+143	R3	latinworks06wycl=ne | bwb_S0-DFL-028=zone | iohanniswyclifd00mattgoog=sone		3	plate
+158	R3	latinworks06wycl=ultra | bwb_S0-DFL-028=ultra | iohanniswyclifd00mattgoog=uitra		3	plate

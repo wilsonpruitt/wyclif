@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+25	R5	latinworks06wycl=iocali | bwb_S0-DFL-028=iocali | iohanniswyclifd00mattgoog=iocali		3	plate
+136	R3	latinworks06wycl=ille | bwb_S0-DFL-028=ille | iohanniswyclifd00mattgoog=lue		3	plate
+190	R5	latinworks06wycl=uiii | bwb_S0-DFL-028=uiii | iohanniswyclifd00mattgoog=uiii		3	plate
+219	R5	latinworks06wycl=usibilis | bwb_S0-DFL-028=usibilis | iohanniswyclifd00mattgoog=usibilis		3	plate
+282	DEL	latinworks06wycl=1 | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+290	EDGE	latinworks06wycl=capitulo | bwb_S0-DFL-028=capitulo		2	accept
+291	EDGE	latinworks06wycl=quod | bwb_S0-DFL-028=quod		2	accept
+292	EDGE	latinworks06wycl=sicut | bwb_S0-DFL-028=sicut		2	accept
+293	EDGE	latinworks06wycl=christus | bwb_S0-DFL-028=christus		2	accept
+294	EDGE	latinworks06wycl=et | bwb_S0-DFL-028=et		2	accept
+295	EDGE	latinworks06wycl=sui | bwb_S0-DFL-028=sui		2	accept
+296	EDGE	latinworks06wycl=apostoli | bwb_S0-DFL-028=apostoli		2	accept
+297	EDGE	latinworks06wycl=non | bwb_S0-DFL-028=non		2	accept
+298	EDGE	latinworks06wycl=erant | bwb_S0-DFL-028=erant		2	accept
+299	EDGE	latinworks06wycl=proporcionaliter | bwb_S0-DFL-028=proporcionaliter		2	accept
+300	EDGE	latinworks06wycl=diciores | bwb_S0-DFL-028=diciores		2	accept

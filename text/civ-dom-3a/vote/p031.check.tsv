@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=sicut | bwb_S0-DFL-028=sicut		2	accept
+1	EDGE	latinworks06wycl=et | bwb_S0-DFL-028=et		2	accept
+2	EDGE	latinworks06wycl=ipsa | bwb_S0-DFL-028=ipsa		2	accept
+3	EDGE	latinworks06wycl=propter | bwb_S0-DFL-028=propter		2	accept
+4	EDGE	latinworks06wycl=sui | bwb_S0-DFL-028=sui		2	accept
+5	EDGE	latinworks06wycl=perfeccionem | bwb_S0-DFL-028=perfeccionem		2	accept
+6	EDGE	latinworks06wycl=regimen | bwb_S0-DFL-028=regimen		2	accept
+7	EDGE	latinworks06wycl=ingreditur | bwb_S0-DFL-028=ingreditur		2	accept
+8	EDGE	latinworks06wycl=nulli | bwb_S0-DFL-028=nulli		2	accept
+233	R5	latinworks06wycl=predisponens | bwb_S0-DFL-028=predisponens | iohanniswyclifd00mattgoog=predisponens		3	plate
+242	R5	latinworks06wycl=indefectibilis | bwb_S0-DFL-028=indefectibilis | iohanniswyclifd00mattgoog=indefectibilis		3	plate

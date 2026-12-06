@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=decimo | bwb_S0-DFL-028=decimo		2	accept
+10	R2	latinworks06wycl=qiiia | bwb_S0-DFL-028=quia | iohanniswyclifd00mattgoog=quia		3	accept
+48	R2	latinworks06wycl=contra | bwb_S0-DFL-028=contra | iohanniswyclifd00mattgoog=∅		3	accept
+49	R2	latinworks06wycl=ordinacionem | bwb_S0-DFL-028=ordinacionem | iohanniswyclifd00mattgoog=∅		3	accept
+50	R2	latinworks06wycl=patns | bwb_S0-DFL-028=patris | iohanniswyclifd00mattgoog=∅		3	accept
+51	R2	latinworks06wycl=recisset | bwb_S0-DFL-028=fecisset | iohanniswyclifd00mattgoog=∅		3	accept
+66	R3	latinworks06wycl=fructus | bwb_S0-DFL-028=fructus | iohanniswyclifd00mattgoog=tructus		3	plate
+71	R2	latinworks06wycl=erat | bwb_S0-DFL-028=erat | iohanniswyclifd00mattgoog=∅		3	accept
+163	R4a	latinworks06wycl=mtelligi | bwb_S0-DFL-028=intelligi | iohanniswyclifd00mattgoog=mtelligi		3	accept
+203	R4	latinworks06wycl=9 | bwb_S0-DFL-028=g | iohanniswyclifd00mattgoog=g		3	plate
+236	R4a	latinworks06wycl=col | bwb_S0-DFL-028=col | iohanniswyclifd00mattgoog=coi		3	accept

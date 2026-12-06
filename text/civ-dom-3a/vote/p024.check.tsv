@@ -1,0 +1,8 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=enim | bwb_S0-DFL-028=enim		2	accept
+1	EDGE	latinworks06wycl=inobediens | bwb_S0-DFL-028=inobediens		2	accept
+2	EDGE	latinworks06wycl=et | bwb_S0-DFL-028=et		2	accept
+41	R3	latinworks06wycl=dimidius | bwb_S0-DFL-028=di | iohanniswyclifd00mattgoog=dimidius		3	plate
+60	R5	latinworks06wycl=correlarie | bwb_S0-DFL-028=correlarie | iohanniswyclifd00mattgoog=correlarie		3	plate
+71	R5	latinworks06wycl=quitquid | bwb_S0-DFL-028=quitquid | iohanniswyclifd00mattgoog=quitquid		3	plate
+212	R5	latinworks06wycl=indispensabiliter | bwb_S0-DFL-028=indispensabiliter | iohanniswyclifd00mattgoog=indispensabiliter		3	plate

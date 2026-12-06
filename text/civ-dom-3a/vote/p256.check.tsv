@@ -1,0 +1,9 @@
+pos	rule	forms	support	voters	resolution
+34	R3	latinworks06wycl=castimoniam | bwb_S0-DFL-028=casti | iohanniswyclifd00mattgoog=castimoniam		3	plate
+52	DEL	latinworks06wycl=or | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+151	R5	latinworks06wycl=glossat | bwb_S0-DFL-028=glossat | iohanniswyclifd00mattgoog=glossat		3	plate
+289	R3	latinworks06wycl=si | bwb_S0-DFL-028=si | iohanniswyclifd00mattgoog=siy		3	plate
+293	EDGE	latinworks06wycl=beneficio | bwb_S0-DFL-028=beneficio		2	accept
+294	EDGE	latinworks06wycl=licet | bwb_S0-DFL-028=licet		2	accept
+295	EDGE	latinworks06wycl=iura | bwb_S0-DFL-028=iura		2	accept
+296	EDGE	latinworks06wycl=deficiant | bwb_S0-DFL-028=deficiant		2	accept

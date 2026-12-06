@@ -1,0 +1,13 @@
+pos	rule	forms	support	voters	resolution
+29	DEL	latinworks06wycl=of | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+38	R3	latinworks06wycl=mea | bwb_S0-DFL-028=nea | iohanniswyclifd00mattgoog=meay		3	plate
+68	R5	latinworks06wycl=thesaurisat | bwb_S0-DFL-028=thesaurisat | iohanniswyclifd00mattgoog=thesaurisat		3	plate
+74	R5	latinworks06wycl=hii | bwb_S0-DFL-028=hii | iohanniswyclifd00mattgoog=hii		3	plate
+78	R5	latinworks06wycl=hii | bwb_S0-DFL-028=hii | iohanniswyclifd00mattgoog=hii		3	plate
+199	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+211	R5	latinworks06wycl=iudas | bwb_S0-DFL-028=iudas | iohanniswyclifd00mattgoog=iudas		3	plate
+268	R3	latinworks06wycl=huic | bwb_S0-DFL-028=huic | iohanniswyclifd00mattgoog=huc		3	plate
+272	EDGE	latinworks06wycl=orna | iohanniswyclifd00mattgoog=orna		2	accept
+273	EDGE	latinworks06wycl=ienta		1	accept
+274	EDGE	latinworks06wycl=uel		1	accept
+275	EDGE	latinworks06wycl=ut		1	accept

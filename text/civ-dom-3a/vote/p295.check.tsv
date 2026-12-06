@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=sed | bwb_S0-DFL-028=sed		2	accept
+25	R3	latinworks06wycl=dei | bwb_S0-DFL-028=det | iohanniswyclifd00mattgoog=dei		3	plate
+27	R5	latinworks06wycl=licetenim | bwb_S0-DFL-028=licetenim | iohanniswyclifd00mattgoog=licetenim		3	plate
+39	DEL	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+47	R5	latinworks06wycl=inconuictus | bwb_S0-DFL-028=inconuictus | iohanniswyclifd00mattgoog=inconuictus		3	plate
+156	R5	latinworks06wycl=luc | bwb_S0-DFL-028=luc | iohanniswyclifd00mattgoog=luc		3	plate
+157	R3	latinworks06wycl=ii | bwb_S0-DFL-028=ii | iohanniswyclifd00mattgoog=11		3	plate
+177	R2	latinworks06wycl=et | bwb_S0-DFL-028=et | iohanniswyclifd00mattgoog=t		3	accept
+207	R5	latinworks06wycl=septuplex | bwb_S0-DFL-028=septuplex | iohanniswyclifd00mattgoog=septuplex		3	plate
+218	R5	latinworks06wycl=septuplicem | bwb_S0-DFL-028=septuplicem | iohanniswyclifd00mattgoog=septuplicem		3	plate
+220	R5	latinworks06wycl=septuplicem | bwb_S0-DFL-028=septuplicem | iohanniswyclifd00mattgoog=septuplicem		3	plate

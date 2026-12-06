@@ -1,0 +1,21 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=cum | bwb_S0-DFL-028=cum		2	accept
+1	EDGE	latinworks06wycl=fuit | bwb_S0-DFL-028=fuit		2	accept
+5	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+15	DEL	latinworks06wycl=ot | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+25	R3	latinworks06wycl=ghristus | bwb_S0-DFL-028=christus | iohanniswyclifd00mattgoog=christus		3	plate
+52	R5	latinworks06wycl=cesaris | bwb_S0-DFL-028=cesaris | iohanniswyclifd00mattgoog=cesaris		3	plate
+77	R5	latinworks06wycl=lucam | bwb_S0-DFL-028=lucam | iohanniswyclifd00mattgoog=lucam		3	plate
+81	R5	latinworks06wycl=x | bwb_S0-DFL-028=x | iohanniswyclifd00mattgoog=x		3	plate
+87	R5	latinworks06wycl=cesari | bwb_S0-DFL-028=cesari | iohanniswyclifd00mattgoog=cesari		3	plate
+98	R5	latinworks06wycl=cesari | bwb_S0-DFL-028=cesari | iohanniswyclifd00mattgoog=cesari		3	plate
+107	R3	latinworks06wycl=sif | bwb_S0-DFL-028=si | iohanniswyclifd00mattgoog=siy		3	plate
+138	R5	latinworks06wycl=cxi | bwb_S0-DFL-028=cxi | iohanniswyclifd00mattgoog=cxi		3	plate
+148	R5	latinworks06wycl=temet | bwb_S0-DFL-028=temet | iohanniswyclifd00mattgoog=temet		3	plate
+153	R3	latinworks06wycl=alii | bwb_S0-DFL-028=alti | iohanniswyclifd00mattgoog=alii		3	plate
+176	R5	latinworks06wycl=seriosis | bwb_S0-DFL-028=seriosis | iohanniswyclifd00mattgoog=seriosis		3	plate
+235	R5	latinworks06wycl=hii | bwb_S0-DFL-028=hii | iohanniswyclifd00mattgoog=hii		3	plate
+248	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+282	R5	latinworks06wycl=regnacione | bwb_S0-DFL-028=regnacione | iohanniswyclifd00mattgoog=regnacione		3	plate
+286	R5	latinworks06wycl=regnacioni | bwb_S0-DFL-028=regnacioni | iohanniswyclifd00mattgoog=regnacioni		3	plate
+287	R5	latinworks06wycl=cesars | bwb_S0-DFL-028=cesars | iohanniswyclifd00mattgoog=cesars		3	plate

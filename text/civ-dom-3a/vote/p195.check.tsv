@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks06wycl=suspcndimus		1	plate
+20	R5	latinworks06wycl=u | bwb_S0-DFL-028=u | iohanniswyclifd00mattgoog=u		3	plate
+26	R3	latinworks06wycl=tunc | bwb_S0-DFL-028=tune | iohanniswyclifd00mattgoog=tunc		3	plate
+32	R5	latinworks06wycl=exet | bwb_S0-DFL-028=exet | iohanniswyclifd00mattgoog=exet		3	plate
+38	R3	latinworks06wycl=reseruantes | bwb_S0-DFL-028=reseryantes | iohanniswyclifd00mattgoog=reserantes		3	plate
+102	R5	latinworks06wycl=pamachium | bwb_S0-DFL-028=pamachium | iohanniswyclifd00mattgoog=pamachium		3	plate
+106	R5	latinworks06wycl=zacheum | bwb_S0-DFL-028=zacheum | iohanniswyclifd00mattgoog=zacheum		3	plate
+157	R5	latinworks06wycl=uiii | bwb_S0-DFL-028=uiii | iohanniswyclifd00mattgoog=uiii		3	plate
+168	R5	latinworks06wycl=inydoneus | bwb_S0-DFL-028=inydoneus | iohanniswyclifd00mattgoog=inydoneus		3	plate
+177	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+178	R5	latinworks06wycl=uiii | bwb_S0-DFL-028=uiii | iohanniswyclifd00mattgoog=uiii		3	plate
+247	R5	latinworks06wycl=iudam | bwb_S0-DFL-028=iudam | iohanniswyclifd00mattgoog=iudam		3	plate
+282	EDGE	latinworks06wycl=qiii		1	accept
+283	EDGE	latinworks06wycl=in		1	accept

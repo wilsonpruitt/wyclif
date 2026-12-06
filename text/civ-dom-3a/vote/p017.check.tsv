@@ -1,0 +1,14 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=implicant		1	accept
+1	EDGE	latinworks06wycl=se		1	accept
+2	THIN	latinworks06wycl=essc		1	plate
+41	R2	latinworks06wycl=gum | bwb_S0-DFL-028=cum | iohanniswyclifd00mattgoog=cum		3	accept
+70	R5	latinworks06wycl=iurisdicionalem | bwb_S0-DFL-028=iurisdicioronalem | iohanniswyclifd00mattgoog=iurisdicionalem		3	plate
+71	R2	latinworks06wycl=sit | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=sit		3	accept
+100	R5	latinworks06wycl=inproporcione | bwb_S0-DFL-028=inproporcione | iohanniswyclifd00mattgoog=inproporcione		3	plate
+140	R5	latinworks06wycl=helisei | bwb_S0-DFL-028=helisei | iohanniswyclifd00mattgoog=helisei		3	plate
+153	R5	latinworks06wycl=x | bwb_S0-DFL-028=x | iohanniswyclifd00mattgoog=x		3	plate
+162	R5	latinworks06wycl=lxii | bwb_S0-DFL-028=lxii | iohanniswyclifd00mattgoog=lxii		3	plate
+168	R5	latinworks06wycl=essei | bwb_S0-DFL-028=essei | iohanniswyclifd00mattgoog=essei		3	plate
+190	R5	latinworks06wycl=nicodemo | bwb_S0-DFL-028=nicodemo | iohanniswyclifd00mattgoog=nicodemo		3	plate
+225	R5	latinworks06wycl=samaritana | bwb_S0-DFL-028=samaritana | iohanniswyclifd00mattgoog=samaritana		3	plate

@@ -1,0 +1,13 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=similes | bwb_S0-DFL-028=similes		2	accept
+1	EDGE	latinworks06wycl=sollicitari | bwb_S0-DFL-028=sollicitari		2	accept
+53	R3	latinworks06wycl=ii | bwb_S0-DFL-028=ii | iohanniswyclifd00mattgoog=11		3	plate
+66	R5	latinworks06wycl=thit | bwb_S0-DFL-028=thit | iohanniswyclifd00mattgoog=thit		3	plate
+127	R5	latinworks06wycl=petrus | bwb_S0-DFL-028=petrus | iohanniswyclifd00mattgoog=petrus		3	plate
+157	R2	latinworks06wycl=1 | bwb_S0-DFL-028=1 | iohanniswyclifd00mattgoog=p		3	accept
+158	R2	latinworks06wycl=28 | bwb_S0-DFL-028=28 | iohanniswyclifd00mattgoog=∅		3	accept
+192	R5	latinworks06wycl=rom | bwb_S0-DFL-028=rom | iohanniswyclifd00mattgoog=rom		3	plate
+193	R5	latinworks06wycl=uiii | bwb_S0-DFL-028=uiii | iohanniswyclifd00mattgoog=uiii		3	plate
+213	R5	latinworks06wycl=petrus | bwb_S0-DFL-028=petrus | iohanniswyclifd00mattgoog=petrus		3	plate
+238	R5	latinworks06wycl=petrus | bwb_S0-DFL-028=petrus | iohanniswyclifd00mattgoog=petrus		3	plate
+247	R3	latinworks06wycl=uilla | bwb_S0-DFL-028=uilla | iohanniswyclifd00mattgoog=uilia		3	plate

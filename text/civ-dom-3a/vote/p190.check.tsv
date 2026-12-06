@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+9	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+38	R3	latinworks06wycl=sequatur | bwb_S0-DFL-028=sequatur | iohanniswyclifd00mattgoog=sei		3	plate
+52	R2	latinworks06wycl=iam | bwb_S0-DFL-028=1am | iohanniswyclifd00mattgoog=iam		3	accept
+138	R5	latinworks06wycl=seruificent | bwb_S0-DFL-028=seruificent | iohanniswyclifd00mattgoog=seruificent		3	plate
+216	R5	latinworks06wycl=animabus | bwb_S0-DFL-028=animabus | iohanniswyclifd00mattgoog=animabus		3	plate
+239	DEL	latinworks06wycl=as | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+246	R5	latinworks06wycl=iesus | bwb_S0-DFL-028=iesus | iohanniswyclifd00mattgoog=iesus		3	plate
+251	R4a	latinworks06wycl=mquit | bwb_S0-DFL-028=inquit | iohanniswyclifd00mattgoog=mquit		3	accept
+254	R2	latinworks06wycl=qui | bwb_S0-DFL-028=qui | iohanniswyclifd00mattgoog=qut		3	accept
+289	R5	latinworks06wycl=ministracior | bwb_S0-DFL-028=ministracior | iohanniswyclifd00mattgoog=ministracior		3	plate
+290	EDGE	latinworks06wycl=est | bwb_S0-DFL-028=est		2	accept
+291	EDGE	latinworks06wycl=christo | bwb_S0-DFL-028=christo		2	accept
+292	EDGE	latinworks06wycl=similior | bwb_S0-DFL-028=similior		2	accept
+293	EDGE	latinworks06wycl=ergo | bwb_S0-DFL-028=ergo		2	accept

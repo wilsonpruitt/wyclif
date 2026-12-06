@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+26	R5	latinworks06wycl=subregulantes | bwb_S0-DFL-028=subregulantes | iohanniswyclifd00mattgoog=subregulantes		3	plate
+39	R5	latinworks06wycl=x | bwb_S0-DFL-028=x | iohanniswyclifd00mattgoog=x		3	plate
+60	R5	latinworks06wycl=iesu | bwb_S0-DFL-028=iesu | iohanniswyclifd00mattgoog=iesui		3	plate
+64	R5	latinworks06wycl=timotheum | bwb_S0-DFL-028=timotheum | iohanniswyclifd00mattgoog=timotheum		3	plate
+67	R2	latinworks06wycl=ii | bwb_S0-DFL-028=roll | iohanniswyclifd00mattgoog=ii		3	accept
+83	R5	latinworks06wycl=x | bwb_S0-DFL-028=x | iohanniswyclifd00mattgoog=x		3	plate
+104	R2	latinworks06wycl=non | bwb_S0-DFL-028=non | iohanniswyclifd00mattgoog=rton		3	accept
+117	R3	latinworks06wycl=i | bwb_S0-DFL-028=13 | iohanniswyclifd00mattgoog=i		3	plate
+243	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+305	EDGE	latinworks06wycl=inuita | iohanniswyclifd00mattgoog=inuita		2	accept
+306	EDGE	latinworks06wycl=sequencium | iohanniswyclifd00mattgoog=sequencium		2	accept

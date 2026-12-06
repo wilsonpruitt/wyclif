@@ -1,0 +1,11 @@
+pos	rule	forms	support	voters	resolution
+5	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+24	R5	latinworks06wycl=pericione | bwb_S0-DFL-028=pericione | iohanniswyclifd00mattgoog=pericione		3	plate
+52	DEL	latinworks06wycl=may | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+63	R2	latinworks06wycl=heresim | bwb_S0-DFL-028=b | iohanniswyclifd00mattgoog=heresim		3	accept
+67	R4a	latinworks06wycl=benencia | bwb_S0-DFL-028=beneficia | iohanniswyclifd00mattgoog=benencia		3	accept
+149	DEL	latinworks06wycl=not | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+158	R3	latinworks06wycl=ghristi | bwb_S0-DFL-028=christi | iohanniswyclifd00mattgoog=christi		3	plate
+165	R3	latinworks06wycl=quoi | bwb_S0-DFL-028=quod | iohanniswyclifd00mattgoog=quod		3	plate
+251	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+252	R2	latinworks06wycl=ui | bwb_S0-DFL-028=ui | iohanniswyclifd00mattgoog=f		3	accept

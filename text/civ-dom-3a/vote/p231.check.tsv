@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks06wycl=ad | bwb_S0-DFL-028=ad		2	accept
+1	EDGE	latinworks06wycl=minimam | bwb_S0-DFL-028=minimam		2	accept
+57	R5	latinworks06wycl=dominabilium | bwb_S0-DFL-028=dominabilium | iohanniswyclifd00mattgoog=dominabilium		3	plate
+62	R2	latinworks06wycl=ut | bwb_S0-DFL-028=rout | iohanniswyclifd00mattgoog=ut		3	accept
+90	R5	latinworks06wycl=obrisi | bwb_S0-DFL-028=obrisi | iohanniswyclifd00mattgoog=obrisi		3	plate
+161	R3	latinworks06wycl=infimo | bwb_S0-DFL-028=infirmo | iohanniswyclifd00mattgoog=infimo		3	plate
+185	R5	latinworks06wycl=dominabilis | bwb_S0-DFL-028=dominabilis | iohanniswyclifd00mattgoog=dominabilis		3	plate
+201	R2	latinworks06wycl=nec | bwb_S0-DFL-028=mec | iohanniswyclifd00mattgoog=nec		3	accept
+207	R5	latinworks06wycl=ditacione | bwb_S0-DFL-028=ditacione | iohanniswyclifd00mattgoog=ditacione		3	plate
+225	R5	latinworks06wycl=appreciabili | bwb_S0-DFL-028=appreciabili | iohanniswyclifd00mattgoog=appreciabili		3	plate
+234	R5	latinworks06wycl=proficiencibus | bwb_S0-DFL-028=proficiencibus | iohanniswyclifd00mattgoog=proficiencibus		3	plate
+244	R5	latinworks06wycl=b | bwb_S0-DFL-028=b | iohanniswyclifd00mattgoog=b		3	plate
+257	R5	latinworks06wycl=b | bwb_S0-DFL-028=b | iohanniswyclifd00mattgoog=b		3	plate
+271	R5	latinworks06wycl=b | bwb_S0-DFL-028=b | iohanniswyclifd00mattgoog=b		3	plate
+290	R5	latinworks06wycl=talliantes | bwb_S0-DFL-028=talliantes | iohanniswyclifd00mattgoog=talliantes		3	plate

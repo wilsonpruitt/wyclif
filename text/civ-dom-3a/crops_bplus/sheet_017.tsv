@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+17.1	355	19	SUB	bt=magis | fordham= | vote=mais
+17.2	355	226	SUB	bt=sic | fordham= | vote=si
+17.3	356	257	SUB	bt=ab habitu | fordham= | vote=a habita
+17.4	356	298	SUB	bt=per | fordham= | vote=pero
+17.5	357	205	BT-ONLY	bt=in | fordham= | vote=
+17.6	358	295	SUB	bt=et | fordham= | vote=eto
+17.7	362	270	SUB	bt=fuissent | fordham= | vote=uissent
+17.8	364	264	SUB	bt=peram. Ubi ponit quod | fordham= | vote=01 pornt iud

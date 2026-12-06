@@ -1,0 +1,14 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks06wycl=k		1	plate
+1	EDGE	latinworks06wycl=non		1	accept
+2	EDGE	latinworks06wycl=enim		1	accept
+3	THIN	latinworks06wycl=quilibct		1	plate
+4	EDGE	latinworks06wycl=modus | bwb_S0-DFL-028=modus		2	accept
+5	EDGE	latinworks06wycl=operandi | bwb_S0-DFL-028=operandi		2	accept
+68	R4	latinworks06wycl=r | bwb_S0-DFL-028=tocrucem | iohanniswyclifd00mattgoog=∅		3	plate
+69	DEL	latinworks06wycl=r | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+70	DEL	latinworks06wycl=r | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=∅		3	accept
+71	R2	latinworks06wycl=crucem | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=crucem		3	accept
+120	R5	latinworks06wycl=butirum | bwb_S0-DFL-028=butirum | iohanniswyclifd00mattgoog=butirum		3	plate
+122	R3	latinworks06wycl=mel | bwb_S0-DFL-028=mel | iohanniswyclifd00mattgoog=mely		3	plate
+245	R5	latinworks06wycl=perspectiuus | bwb_S0-DFL-028=perspectiuus | iohanniswyclifd00mattgoog=perspectiuus		3	plate

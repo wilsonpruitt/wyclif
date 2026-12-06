@@ -1,0 +1,6 @@
+pos	rule	forms	support	voters	resolution
+41	R5	latinworks06wycl=rechabite | bwb_S0-DFL-028=rechabite | iohanniswyclifd00mattgoog=rechabite		3	plate
+44	R5	latinworks06wycl=ierem | bwb_S0-DFL-028=ierem | iohanniswyclifd00mattgoog=ierem		3	plate
+185	R2	latinworks06wycl=rem | bwb_S0-DFL-028=rem | iohanniswyclifd00mattgoog=renii		3	accept
+230	R3	latinworks06wycl=qiiod | bwb_S0-DFL-028=quod | iohanniswyclifd00mattgoog=quod		3	plate
+277	EDGE	latinworks06wycl=celesti | bwb_S0-DFL-028=celesti		2	accept

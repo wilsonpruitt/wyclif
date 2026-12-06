@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+17	R5	latinworks06wycl=habunde | bwb_S0-DFL-028=habunde | iohanniswyclifd00mattgoog=habunde		3	plate
+32	R5	latinworks06wycl=hiis | bwb_S0-DFL-028=hiis | iohanniswyclifd00mattgoog=hiis		3	plate
+61	R3	latinworks06wycl=i | bwb_S0-DFL-028=∅ | iohanniswyclifd00mattgoog=1		3	plate
+88	R4	latinworks06wycl=u1 | bwb_S0-DFL-028=ui | iohanniswyclifd00mattgoog=u		3	plate
+151	R2	latinworks06wycl=et | bwb_S0-DFL-028=et | iohanniswyclifd00mattgoog=el		3	accept
+155	R5	latinworks06wycl=tholomeus | bwb_S0-DFL-028=tholomeus | iohanniswyclifd00mattgoog=tholomeus		3	plate
+160	R3	latinworks06wycl=ille | bwb_S0-DFL-028=ile | iohanniswyclifd00mattgoog=ille		3	plate
+214	R5	latinworks06wycl=math | bwb_S0-DFL-028=math | iohanniswyclifd00mattgoog=math		3	plate
+227	R5	latinworks06wycl=etmath | bwb_S0-DFL-028=etmath | iohanniswyclifd00mattgoog=etmath		3	plate
+228	R5	latinworks06wycl=x | bwb_S0-DFL-028=x | iohanniswyclifd00mattgoog=x		3	plate
+234	R3	latinworks06wycl=ille | bwb_S0-DFL-028=ille | iohanniswyclifd00mattgoog=iue		3	plate
+242	R4a	latinworks06wycl=et | bwb_S0-DFL-028=ct | iohanniswyclifd00mattgoog=ct		3	accept
+245	R5	latinworks06wycl=ethrogenio | bwb_S0-DFL-028=ethrogenio | iohanniswyclifd00mattgoog=ethrogenio		3	plate
+252	R5	latinworks06wycl=suprariaturalem | bwb_S0-DFL-028=supranaturalem | iohanniswyclifd00mattgoog=supranaturalem		3	plate
+276	R2	latinworks06wycl=in | bwb_S0-DFL-028=in | iohanniswyclifd00mattgoog=n		3	accept
