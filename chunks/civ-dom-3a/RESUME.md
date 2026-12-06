@@ -179,3 +179,6 @@
   10-d *dictus doctor* = FitzRalph. Aquinas II-II qq. 61–78 + Chrysostom hom. 88 saved in sources/aux.
 - W14 done (10-e–11-a, Opus ≈ 0.30M; 52 notes; 27 B rows; 25 glossary rows). Chapter X done. Apparatus OCR missing on
   pp. 164, 168–172, 177 (all plate-read). Accepted *semiviros* (editor's foot), print *dignatur* kept, supplies (ours).
+- W14 checks: connectives 39/0; ledger 27 rows (20 verified, 1 untraced, 4 editor), 25 note fixes. B10f-2 = ST II-II
+  q. 188 a. 7. 167.25 command to Nebuchadnezzar = *De civ. dom.* II c. 6 (note). ⭐ FitzRalph *DPS* V–VII found:
+  S. E. Lahey's transcription, sources/aux/fitzralph-dps-5-7-lahey.xml → a sweep of the earlier untraced FitzRalph rows.
