@@ -257,3 +257,6 @@
   *Apostoli* on C. 25 q. 1 c. 6. ⚠ Stage 9: 258 (14-f) printed *moraliter* looks like *melius* — check 14-f.
 - W28 done (17-e–18-a, Opus ≈ 0.34M; 58 notes; 36 B rows, 24 verified; 17 glossary rows). Ch. XVII done. Supply 350.1
   (ours). No bt slips. 343.28 *sermone IX De verbis Domini* = Aug. Sermo 70. 348.12 "Alexander" for Innocent V noted.
+- W28 checks: connectives 45/2; ledger 36/36 verified, note fixes. ⭐ 351.24 ff. is copied from ps.-Scotus *De
+  perfectione statuum* (Vivès 26, reply to arg. 22) — editor's italics stop short (editor's call; noted). 349.36 *IV* →
+  this book ch. 14 (254, 256); 352.19 *VIII* → ch. 9 (126). Both probable numeral slips, in notes.

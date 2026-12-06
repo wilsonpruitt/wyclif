@@ -1,0 +1,95 @@
+# RESULTS-28 (wave 28 rows, De civ. dom. III, ch. XVII e–g, XVIII a), 2026-12-06
+
+Sources, all read 2026-12-06:
+- Friedberg II (`sources/aux/BD1141952.txt`): *Exiit* (Sext 5.12.3), the five terms (OCR line ~135282; column 1113 by the OCR's column figures).
+- FitzRalph, *De pauperie* VII cc. 1, 4, 9 (Lahey, `sources/aux/fitzralph-dps-5-7-lahey.xml`).
+- Wyclif, *De dom. div.* (latinworks09wycl.txt), p. 272 (the appendix's table of FitzRalph's chapters).
+- *De civ. dom.* II (latinworks05wycl.txt): ch. 1 (p. 1), ch. 8 and ch. 18 (searched), ch. 14 (pp. 166–168, read) and the register (ch. 13–14 summaries).
+- *De civ. dom.* I chs. 8 and 18 (chunks `civ-dom-1`), searched.
+- This book: 04-c (56), 08-a (111), 08-d (120), 09-a (126), 09-e (142), 13-a (217), 13-b (222–223), 14-e (254), 14-f (256).
+- Aristotle, *Soph. el.* c. 5, Greek (`sources/aux/aristotle-soph-el-grc-first1k.xml`).
+- Loserth, *Studien* (on disk), pp. 37 and 99.
+- PL TEI spot checks: Augustine Sermo 70 cc. 2–3 (7334.xml); Gratian D. 41 c. 1 (21354.xml); Ambrose, *Expos. Luc.* X.56 (6965.xml).
+- Web:
+  - Benedict XII, *Benedictus Deus* (papalencyclicals.net).
+  - On John XXII's sermons: New Advent, *Catholic Encyclopedia* "Pope John XXII", and Wikipedia "Pope John XXII", which gives November 1331 to March 1332.
+  - scotists.org, the Vivès edition list.
+- **New downloads** (in `sources/aux`, README lines added):
+  - Ps.-Scotus, *Tractatus de perfectione statuum* (Vivès vol. 26, catholiclibrary.org).
+  - Chrysostom, Hom. in Matth. 84 and 27 (NPNF, newadvent.org).
+
+## The main findings
+
+- **B18a-4: the editor's untraced Scotus passage is found. It is the *Tractatus de perfectione statuum*, printed in Vivès's Scotus, vol. 26.** The source is the reply *Ad vigesimum secundum*, and Wyclif follows it nearly word for word from 351.24 to *alteram induisset* (352.16). The treatise reads:
+  - *De loculis potest dici quod non est verisimile quod ille qui caepit facere et docere, quod ille loculos haberet, et tamen hoc aliis inhiberet …*
+  - *non jussus, sed avaritia ductus, ille Judas Scariotis sub colore necessariae sustentationis Christi et discipulorum ejus providebat sibi loculos ad recipiendum illa, quae Christo pro necessitatibus suis et suorum offerebantur …*
+  - *De nullo autem alio legitur quod habuerit loculos, sed tantum forte tunc pro portandis necessariis ad praeparanda Pascha habuit aliquis peram et alius sacculum …*
+  - *Si enim in sacculis habuissent pecuniam, non fuit ita avarus Christus moriturus in proximo …*
+  - *Joannes evangelista, qui caeteris carior erat, vendidit tunicam suam, et emit gladium vel commutavit pro gladio, cum de eo postea dicatur quod vestitus erat sindone super nudo, cum tunc erat tempus valde frigidum …*
+  - *pro tempore necessitatis Judam habere loculos permisit.*
+
+  So the editor's italics, which end at *inhiberet*, stop short of the borrowing. That is the editor's call; it is tracked here, not changed. John 18:18 is Wyclif's own addition. On the attribution, the Vivès editors' *Censura* defends it, from late manuscripts (Merton 65, of 1456, is their text). scotists.org lists the work as spurious.
+- **B18a-6, *VIII huius*: the passage is not in ch. 8. It is at the opening of ch. 9**, 126 (09-a): *Et sic Apostolus nunc habuit pecunias quas portavit Jerusalem, ut patet Act. XI et XX*.
+  - This book's ch. 8 has Phil. 4:12 at 120 and Christ's money at 111, but not Paul carrying money.
+  - Book I chs. 8 and 18 and Book II chs. 8 and 18 were searched, with nothing. Book II ch. 18 treats a priest's defence against an armed enemy, not money.
+  - Since 351.20 numbers ch. 9 correctly (*nono*), *VIII* is probably a slip for *IX*.
+- **B17g-8, *XIV capitulo huius IV*: Book II ch. 14 was tested, and it is not the place.**
+  - Book II ch. 14 (pp. 166–168) treats whether clerics may sue in court for their goods. It touches patrimony only in an objection (*stat clericum habere quantamlibet hereditatem temporalem cum patrimonio Christi*), and its answer turns to suing.
+  - The place is this book's ch. 14:
+    - 254 (14-e): *licet cuicunque clerico seculari habere proprium, hoc est, ad debite ministrandum, non autem ad civiliter dominandum*. This is Wyclif's *proprietatem ministrandi*.
+    - 254 (14-e): clerics *dant in principio clericatus bona sue ecclesie, renunciando civilitati et reservando usum ac officium ministrandi pauperibus*.
+    - 256 (14-f): *potest clericus tenere patrimonium cum prebenda*.
+  - So *IV* is a slip for *V*.
+- **B17f-8 and B17g-2: both FitzRalph places are in *De pauperie* VII (Lahey).**
+  - **c. 1:** John's decretals and *Quoniam vir reprobus* contain *plurima nec diffinita nec approbata … sed posita sunt ibi arguendo, exponendo aut eciam confirmando, dumtaxat* (Lahey prints *argueudo*). The same chapter rules that decretals contrary in words only, not *ad sensum loquentis*, are not contrary. That is Wyclif's *equivocando*.
+  - **c. 4:** the *libellus … nichil habet penitus diffinitum*, and John admits some of its answers are *solum probabiles*.
+  - **c. 9 (end):** *esset fortassis expediens quod omnes decretales utriusque ipsorum … quoad omnia in eisdem decretalibus diffinita que repugnanciam nullam habent in unam summam auctoritate apostolica conflarentur*. Wyclif's *ex decreto universalis ecclesie* stands for FitzRalph's *auctoritate apostolica*.
+- **B18a-7, Chrysostom's knives: Hom. 84 on Matthew** (on Matt. 26:51, NPNF English, read): *But whence were the swords there? They had come forth from the supper, and from the table. It was likely also there should be swords because of the lamb*. The disciples then take them up for defence, so *non ad pugnandum* is Wyclif's.
+
+| id | status | how / source | note change (or —) |
+|---|---|---|---|
+| B17e-1 | verified (already) | Not re-read. | — |
+| B17e-2 | verified (already) | Not re-read. | — |
+| B17e-3 | verified | *Exiit*, Sext 5.12.3, Friedberg II (BD1141952.txt ~135282), read: *Nam quum in rebus temporalibus sit considerare praecipuum proprietatem, possessionem, usumfructum, ius utendi, et simplicem facti usum*. Five terms; Wyclif's sixth is lordship. | 17-e n5: "(17-d n. 2; LEDGER B17e-3)" → "(*Exiit*, Sext 5.12.3, Friedberg II col. 1113, read: *proprietatem, possessionem, usumfructum, ius utendi, et simplicem facti usum*; 17-d n. 2; LEDGER B17e-3, verified)" |
+| B17e-4 | verified (already) | Not re-read. | — |
+| B17e-5 | verified (already; spot-checked) | 7334.xml: *intuens interioribus et fidelibus oculis, quanto pretio temporalium emenda sit futura vita* confirmed. | — |
+| B17e-6 | verified (already) | Not re-read. | — |
+| B17f-1 | verified (already) | Not re-read. | — |
+| B17f-2 | verified (already; spot-checked) | As B17e-5. | — |
+| B17f-3 | verified (already; spot-checked) | 7334.xml: *Nihil enim tam facile est bonae voluntati, quam ipsa sibi: et haec sufficit Deo* confirmed. | — |
+| B17f-4 | verified (already) | Not re-read. | — |
+| B17f-5 | verified | *De dom. div.*, p. 272 (latinworks09wycl.txt), read. It is the appendix's table of FitzRalph's chapters, DPS VII c. 14: *dominus Nicholaus affirmat fratres iuste uti rebus durante licencia concedentis nullum ius habentes, et Iohannes probare conatur in libello Quoniam vir quod qui utitur licencia habet ius utendi per diversos licencie effectus, absolvit*. This agrees with B17f-4. | 17-f n9: "The editor's foot to 345.39 compares *De dominio divino*, p. 272 (LEDGER B17f-5)." → "The editor's foot to 345.39 compares *De dominio divino*, p. 272, read: the table of FitzRalph's chapters there gives VII c. 14 as resolving whether one who uses by licence *habet ius utendi per diversos licencie effectus* (LEDGER B17f-5, verified)." |
+| B17f-6 | verified (already) | Not re-read. | — |
+| B17f-7 | verified | *Soph. el.* c. 5, Greek, read: ἔλεγχος μὲν γὰρ ἀντίφασις τοῦ αὐτοῦ καὶ ἑνός, μὴ ὀνόματος ἀλλὰ πράγματος, καὶ ὀνόματος μὴ συνωνύμου ἀλλὰ τοῦ αὐτοῦ (*ignoratio elenchi*). | 17-f n13: "(Aristotle, *Soph. el.* c. 5; LEDGER B17f-7)" → "(Aristotle, *Soph. el.* c. 5, read in the Greek: a refutation is the contradiction of one and the same thing, not of the name but of the thing, and of a name not merely synonymous but the same; LEDGER B17f-7, verified)" |
+| B17f-8 | verified | DPS VII c. 1 and c. 4 (Lahey), read; see the main findings. Not verbatim: *disputative et opinative* is Wyclif's summary of FitzRalph's *arguendo, exponendo … dumtaxat* and *solum probabiles*. | 17-f n14: "FitzRalph's judgement that John there argues by disputation and opinion, not by definition, was not found in a search of *De pauperie* V–VII (Lahey's text) (LEDGER B17f-8)." → "FitzRalph's judgement is *De pauperie* VII c. 1 (Lahey's text, read): in John's decretals and in *Quoniam vir reprobus* there are *plurima nec diffinita nec approbata … sed posita sunt ibi arguendo, exponendo aut eciam confirmando, dumtaxat*; c. 4 adds that the treatise *nichil habet penitus diffinitum*, John himself calling some of its answers *solum probabiles*. The same c. 1 holds that decretals contrary in words but not in the sense of the one decreeing are not contrary, which is Wyclif's *equivocando* (LEDGER B17f-8, verified)." |
+| B17f-9 | verified (already) | Not re-read. | — |
+| B17g-1 | verified (already) | Not re-read. | — |
+| B17g-2 | verified (sense; FitzRalph adapted) | DPS VII c. 9, end (Lahey), read; see the main findings. FitzRalph has all the decretals of both popes fused *in unam summam auctoritate apostolica*; the universal church is Wyclif's. | 17-g n2: "for one decretal confirmed by the universal church was not traced in *De pauperie* V–VII (LEDGER B17g-2)." → "for one decretal confirmed by the universal church answers *De pauperie* VII c. 9 (Lahey's text, read), where FitzRalph, declining to charge either pope with ignorance, says it would perhaps be expedient that all the decretals of both, the needless matter removed, *quoad omnia in eisdem decretalibus diffinita que repugnanciam nullam habent in unam summam auctoritate apostolica conflarentur*; the confirmation by the universal church is Wyclif's (LEDGER B17g-2, verified)." |
+| B17g-3 | verified (already) | Not re-read. | — |
+| B17g-4 | verified (already) | Not re-read. | — |
+| B17g-5 | verified (already; spot-checked) | 21354.xml: *Fieri enim potest, ut sine aliquo vitio cupidinis vel voracitatis pretiosissimo cibo sapiens utatur* confirmed. | — |
+| B17g-6 | verified (already) | Not re-read. | — |
+| B17g-7 | verified | Benedict XII, *Benedictus Deus* (1336) (papalencyclicals.net, read): souls *have seen and see the divine essence with an intuitive vision … before the general judgment*. John XXII's view and his sermons are in the *Catholic Encyclopedia* ("Pope John XXII", New Advent) and Wikipedia, which dates the four sermons November 1331 to March 1332; his withdrawal of the view came before his death. Reference works, not the sermons themselves. | 17-g n8: "Benedict XII's *Benedictus Deus* (1336) (LEDGER B17g-7)" → "Benedict XII's *Benedictus Deus* (1336), which defined that the souls of the blessed see the divine essence before the general judgement (LEDGER B17g-7, verified)" |
+| B17g-8 | verified (numeral corrected) | Book II ch. 14 tested; the place is III ch. 14. See the main findings. | 17-g n9: "so the numeral may be a slip for *V*; Book II, chapter 14 has not been checked (LEDGER B17g-8)." → "so the numeral is probably a slip for *V*. Book II, chapter 14 (pp. 166–168, read) treats whether clerics may sue for their goods and touches patrimony only in an objection; the place is this book's 254 (14-e), *licet cuicunque clerico seculari habere proprium, hoc est, ad debite ministrandum, non autem ad civiliter dominandum*, where clerics give their goods to their church *renunciando civilitati et reservando usum ac officium ministrandi pauperibus*, and 256 (14-f), *potest clericus tenere patrimonium cum prebenda* (read; LEDGER B17g-8, verified)." |
+| B17g-9 | verified | 223 (13-b), read: *prelati et religiosi possessionati tenentur esse hospitales proporcionaliter ad suam dotacionem, cum ultra vite necessaria paupertatem artissimam sine avaricia non liceat eis occupare de temporalibus*. The context is FitzRalph's *thesauros servatos in usus pauperum*, 222. Also 217 (13-a): endowment lawful *ad distribuendum pauperibus ecclesie de bonis illis prudencius, servata in clericis regula stricti victus*. 350.6–8 (friars excused from hospitality) answers 223. | 17-g n10: "(13-a–13-c; LEDGER B17g-9)" → "(223, 13-b: *prelati et religiosi possessionati tenentur esse hospitales proporcionaliter ad suam dotacionem, cum ultra vite necessaria … non liceat eis occupare de temporalibus*; and 217, 13-a, endowment lawful *ad distribuendum pauperibus ecclesie de bonis illis prudencius*; read; LEDGER B17g-9, verified)" |
+| B17g-10 | verified (already) | Not re-read. | — |
+| B18a-1 | verified (editor's references read) | Loserth, *Studien* (on disk), p. 99, read: *William Wadford* is the Oxford opponent. His footnote quotes *De civ. dom.* II c. 1: *Et revera, sepe revolvi in animo, quid movebat illum dominum et socium de ordine sancti Benedicti*. That passage is found in latinworks05wycl.txt, p. 1. At p. 37 Loserth quotes this passage (*doctor meus reverendus magister Willelmus Wadford*). Book II does not name Woodford. | 18-a n1: "(LEDGER B18a-1)" → "(LEDGER B18a-1, verified: *Studien* p. 99, read, names William Wadford as the opponent whom Book II c. 1 calls *socium de ordine sancti Benedicti*; on p. 37 Loserth quotes this passage)" |
+| B18a-2 | verified (already) | Not re-read. | — |
+| B18a-3 | verified | Read: 56 (04-c), Judas *fur erat et loculos habens*; 126 (09-a), *nunc pecuniam in loculis habuit*; 142 (09-e), *nedum licet portare loculos*. | 18-a n3: "on the Apostle's collections (09-e) (LEDGER B18a-3)." → "on the Apostle's collections (09-e): 56 (04-c), Judas *loculos habens*; 126 (09-a), *nunc pecuniam in loculis habuit*; 142 (09-e), *licet portare loculos* (read; LEDGER B18a-3, verified)." |
+| B18a-4 | verified (source found) | Ps.-Scotus, *Tractatus de perfectione statuum*, Vivès vol. 26, *Ad vigesimum secundum* (catholiclibrary.org text, now in sources/aux), read; see the main findings. Spuriousness: scotists.org (Vivès list: *spurious*); the Vivès *Censura* defends it. | 18-a n4: "A question *De perfectione statuum* printed among Scotus's works is commonly judged not his (LEDGER B18a-4)." → "It is the *Tractatus de perfectione statuum* printed among Scotus's works (Wadding–Vivès vol. 26, from Merton College MS 65), in the reply to the twenty-second argument, read: *pro tempore necessitatis Judam habere loculos permisit … non est verisimile quod ille qui caepit facere et docere, quod ille loculos haberet, et tamen hoc aliis inhiberet … non jussus, sed avaritia ductus, ille Judas Scariotis sub colore necessariae sustentationis Christi et discipulorum ejus providebat sibi loculos*. The Vivès editors defend the attribution; the treatise is now generally held not to be Scotus's (LEDGER B18a-4, verified)." · and 18-a n4: "What follows sets out the same view in Wyclif's words, and his answer comes in the next paragraph." → "What follows, to *alteram induisset*, is still the treatise almost word for word (Luke 22:36, no money in the sacks, John's tunic changed for a sword, the linen cloth and the cold); the proof from John 18:18 is Wyclif's, and his answer comes in the next paragraph." |
+| B18a-5 | verified (already) | Not re-read. | — |
+| B18a-6 | verified (locus corrected) | See the main findings: 126 (09-a), read. | 18-a n7: "no passage on Paul carrying money was found in the Latin of chapter 8. The Apostle's collections are argued in chapter 9 (09-e) (LEDGER B18a-6)." → "no passage on Paul carrying money is in chapter 8 (it has Phil. 4:12 at 120 and Christ's money at 111), nor in chapters 8 or 18 of Books I and II (searched). The place is the opening of chapter 9, 126 (09-a): *Apostolus nunc habuit pecunias quas portavit Jerusalem, ut patet Act. XI et XX*, with the collections at 142 (09-e); *VIII* is probably a slip for *IX* (read; LEDGER B18a-6, verified)." |
+| B18a-7 | verified | Chrysostom, Hom. 84 on Matthew, on Matt. 26:51 (NPNF English, newadvent 200184, now in sources/aux), read. | 18-a n9: "(LEDGER B18a-7)" → "(LEDGER B18a-7, verified: the knives are Chrysostom's Hom. 84 on Matthew, on Matt. 26:51, read in the NPNF English: the disciples came from the supper, and *it was likely also there should be swords because of the lamb*; *non ad pugnandum* is Wyclif's, for Chrysostom has them take the swords up for defence)" |
+| B18a-8 | verified (already) | Not re-read. | — |
+| B18a-9 | verified (already; spot-checked) | 6965.xml: *56. Haerent plerique hoc loco, qui tristitiam Salutaris …* confirmed. | — |
+| B18a-10 | verified (wording read in translation) | Chrysostom, Hom. 27 on Matthew, on Matt. 8:20 (NPNF English, newadvent 200127, now in sources/aux), read: *Do you see what exact care goes along with His condescension? Even as when He eats and drinks, when He seems to be acting in an opposite way to John, this too He does for the sake of the Jews' salvation, or rather for that of the whole world*. This is Wyclif's 354.35–355.2 exactly in sense. Not read in Latin. | 18-a n14: "(LEDGER B18a-10)" → "(LEDGER B18a-10, verified: Hom. 27 on Matthew, on Matt. 8:20, read in the NPNF English: *what exact care goes along with His condescension … when He seems to be acting in an opposite way to John, this too He does for the sake of the Jews' salvation, or rather for that of the whole world*)" |
+| B18a-11 | verified (already) | Not re-read. | — |
+
+## For the coordinator
+
+- **B18a-4 (main find):** the *De perfectione statuum* passage runs from 351.24 to 352.16, well past the editor's closing italic at *inhiberet*. Where the quotation ends is the editor's call, tracked and not changed; the proposed n4 text says it in the note. The note's *Doctor Subtilis* gloss stands, since Wyclif believed it was Scotus. n6 (Mark 14:51, "John's reading") is covered by the n4 change. If you want n6 touched as well: 18-a n6: "That the young man was John is Wyclif's reading here." → "That the young man was John comes, with the cold, from the *Tractatus de perfectione statuum* (n. 4)."
+- **Numeral slips:** 349.36 *IV* is probably for *V*, and 352.19 *VIII* for *IX*. Keep the print; the notes flag both.
+- **B17g-2:** Wyclif's *ex quarto capitulo extravagantis Johannis* could also echo FitzRalph's own *capitulum quartum*, which treats the definition of *Quia quorundam*. Not pursued; 17-g n2's *Cum inter* reading stands.
+- **B17e-3:** the Friedberg column (1113) is read from the OCR's column figures near the passage. Check it on a plate if you need the column exactly.
+- **B17g-7:** the closing rests on reference works (New Advent, Wikipedia) and the text of *Benedictus Deus*. The sermons themselves were not read.
+- **Downloads:** Ps.-Scotus *De perf. statuum* (HTML), and Chrysostom Hom. in Matth. 84 and 27 (NPNF), with README lines. LEDGER.md and the chunks were not touched.
