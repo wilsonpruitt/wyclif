@@ -49,7 +49,7 @@ Hence Bernard, in the sermon which begins thus, *Super bono nuntio*, speaks thus
 
 ## Notes
 
-[^1]: **T/C/S.** The editor's foot (231.40): from here on *hic textus corruptus esse videtur*; we translate the print. *Talliantes terras suis heredibus*: "those who entail lands on their heirs" (cf. *hereditas talliata*, its row): by the entail the holder gives up, as such, the power to alienate, and so holds less. *Tenendi*: the manuscript *tendendi* (232.1). *Calculantes*: "the calculators", the logicians who worked out the measures of qualities and quantities by rule (LEDGER B13e-1, to-verify).
+[^1]: **T/C/S.** The editor's foot (231.40): from here on *hic textus corruptus esse videtur*; we translate the print. *Talliantes terras suis heredibus*: "those who entail lands on their heirs" (cf. *hereditas talliata*, its row): by the entail the holder gives up, as such, the power to alienate, and so holds less. *Tenendi*: the manuscript *tendendi* (232.1). *Calculantes*: "the calculators", the logicians who worked out the measures of qualities and quantities by rule, as in *De benedicta incarnacione*, where *potest calculator elicere quotlibet conclusiones nimis mirabiles, quia regularum de velocitate motuum destructivas* (LEDGER B13e-1, verified).
 
 [^2]: **C/G/T.** *Partes intensive*, *intendi*: their rows; *intensio*, "intension", the degree of a quality. The lordship of grace grows with the charity of its subject, civil lordship with its object. *Et sic de viatoribus*: the manuscript reads *ut sic* (232.11). *Maius dominium recte intensionis subiecti*: so printed (232.17); we take *recte* as "properly" and the genitive as describing the lordship; *racione intensionis*, "by reason of the intension", would read more easily (Latin doubt).
 
@@ -73,7 +73,7 @@ Hence Bernard, in the sermon which begins thus, *Super bono nuntio*, speaks thus
 
 [^12]: **S/T/G.** *Libro IV capitulo 14°*: *De civ. dom.* II, the fourth book of the *Summa* (the editor's foot 235.4: *De Civili Dominio* II, p. 166 ff.; LEDGER B13e-7, editor); the second chapter number is lost (the print's lacuna). *Repeticio*: "reclaiming", its row. John 2:15 (Douay "a scourge of little cords"). The manuscript reads *quantum* and *domino* (235.5), where the print has *tam* and *dominio*.
 
-[^13]: **S/T/G.** *Prepositis . . .*: the editor's foot (235.9): *sequitur lacuna*. *Reccius*: the manuscript *cecius* (235.10). *Ut dixi III° libro*: the third book of the *Summa*, *De civ. dom.* I, where the law of Christ is shown to suffice without civil law (LEDGER B13e-8, to-verify). *Desidia*: "slackness", its row; *practica*: "practice", its row. *Que detestatur securitatem*: the manuscript *qua detestatur securitate* (235.17). *Illa autem*: *autem* adversative, "but".
+[^13]: **S/T/G.** *Prepositis . . .*: the editor's foot (235.9): *sequitur lacuna*. *Reccius*: the manuscript *cecius* (235.10). *Ut dixi III° libro*: the third book of the *Summa*, *De civ. dom.* I, chapters 17–18, where the law of Christ suffices without human laws (17-a) and *si totum genus humanum perfecte observaverit regulam caritatis, superflue foret inniti dictis legibus* (128, 18-b) (LEDGER B13e-8, verified; the theologians' slackness is not named there). *Desidia*: "slackness", its row; *practica*: "practice", its row. *Que detestatur securitatem*: the manuscript *qua detestatur securitate* (235.17). *Illa autem*: *autem* adversative, "but".
 
 ## Transcription notes
 

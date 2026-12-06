@@ -208,3 +208,6 @@
   *II / secundi / primo* all seem to mean ch. XI (a new count from a section start?) — test across chs. XI–XVIII.
 - W19 done (13-d–14-a, Opus ≈ 0.29M; 43 notes; 27 B rows, 8 verified; 25 glossary rows). Chapter XIII done. Accepted
   four emendations + one supply (ours, T); 1 Pet. 3:15 *fide* kept in the quotation (S note). p. 238 foot absent from OCR.
+- W19 checks: connectives 31/0; ledger 27 rows (12+ verified, 4 untraced), note fixes. 228.26 *secundo huius* = ch. XI
+  (183.15–28; 13 + 3 = 16 acts). CARD rule added: in chs. XIII ff. "II" often = XI. ⚠ Stage 9: recheck chs. XII–XIII
+  notes that send *capitulo II* to ch. 2.

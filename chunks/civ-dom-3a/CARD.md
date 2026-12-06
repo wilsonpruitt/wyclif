@@ -298,6 +298,8 @@ set `status: translated`; lint; report.
 
 ## Scripture
 
+**Wyclif's internal chapter numbers (coordinator, 2026-12-06, from the W18–W19 ledger checks):** from ch. XIII on, *capitulo II / secundo huius* repeatedly means ch. **XI** of this book (an X lost: 219 → 11-b p. 180; 228.26 → 11-c 183.15–28; 264.16 → ch. XI). Before sending a reader to ch. 2, test ch. 11; say in the note which you chose and why. The same loss of an X runs through his FitzRalph *De pauperie* VI numerals (RESULTS-F).
+
 `python3 scripts/w3/bible.py "I Cor 10:16"` (Vulgate + Douay–Rheims; psalms in Vulgate numbering) or
 `python3 scripts/w3/bible.py --find "panis quem frangimus"`. Where Wyclif's Latin agrees with the
 Clementine Vulgate, use the **Douay–Rheims wording**. Where he departs, translate *his* Latin and write
