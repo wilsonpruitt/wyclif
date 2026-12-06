@@ -244,3 +244,6 @@
   secundi huius* = *De civ. dom.* I ch. 26, 189 (the king's fourfold office) — *huius* = this work, not this book.
   *Duo sunt* (C. 12 q. 1 c. 7) behind both "Jerome" tonsure places. ⭐ `sources/aux/pg56/patrologiaecurs76migngoog.txt`
   is a READABLE Latin PG 56 (Op. imp.) — stage 9: close earlier "pg56 unusable" rows against it.
+- W26 done (16-f–17-a, Opus ≈ 0.32M; 49 notes; 23 B rows; 18 glossary rows). Ch. XVI done. bt fixes: p. 319.3
+  *sponte* (was *spente*), p. 325.20 *dili-* (was *di-*), p. 325.26 *corruptusque* (bar split); chunks patched; queue 0.
+  Accepted 325.27 *honores* (ours), *deponere* CONTEXTUAL.
