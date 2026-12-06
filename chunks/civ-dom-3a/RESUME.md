@@ -135,3 +135,6 @@
   italics bounds departures noted. **Ruling (coordinator):** the card's "modern references" covers book names: 1–2 Sam.,
   1–2 Kgs, 1–2 Chr., Ezra/Neh.; psalms Vulgate numbering. Conformed 02-a, 03-d, 03-e, 05-b (11 lines); CARD updated.
   ⚠ Other volumes are mixed (civ-dom-1, off. reg. Douay+modern): a cross-volume conform is a separate decision.
+- W6 checks: connectives 49/1; ledger 14/14 verified, 16 note fixes (FitzRalph *Summa* IV.15 confirms the [not] at
+  61.2; Ambrose IX not X; Aug. tract. 115). Kept: FitzRalph quotation marks (editor's italics, tracked not verified);
+  05-c "made Christ" as printed (Augustine *homo factus est* in the note).
