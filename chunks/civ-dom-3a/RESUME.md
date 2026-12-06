@@ -138,3 +138,6 @@
 - W6 checks: connectives 49/1; ledger 14/14 verified, 16 note fixes (FitzRalph *Summa* IV.15 confirms the [not] at
   61.2; Ambrose IX not X; Aug. tract. 115). Kept: FitzRalph quotation marks (editor's italics, tracked not verified);
   05-c "made Christ" as printed (Augustine *homo factus est* in the note).
+- W7 done (05-d–06-b, Opus ≈ 0.24M; 48 notes; 20 B rows; 17 glossary rows). bt fix p. 83 *precio sum* → *preciosum*
+  (bar split between two REAL words: the join scan cannot see these; translators' plate checks are the net); 06-b Latin
+  patched by hand. Accepted: 82.6 *esce* (ours, after Augustine's Rule); editor's corrections 73.27, 80.23, 83.28 (T).
