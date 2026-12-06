@@ -174,3 +174,6 @@
   CONFIRMED from *De cons. ev.* II.30.73 (PL 34, 1113). "Marcus" 142.19 = Comestor (*Mag.*?), *Hist. schol.* Acts 95.
 - W13 done (10-b–10-d, Opus ≈ 0.28M; 50 notes; 32 B rows; 11 glossary rows). Accepted 162.8 Cod. *si quis* and
   162.16 *homo* (§ 5.2), *ex possessione* 160.22 and supply 162.38 (ours, T).
+- W13 checks: connectives 48/2; ledger 32 rows (27 verified, 3 untraced, 2 editor), 29 note fixes. 156.20 = Bede *In
+  Luc.* I (PL 92, 307), Cod. *ut in mirum* = Bede's *ut nimirum* (note); 154.19 Jerome Ep. 55; 159.18 Aug. tract. 116.
+  10-d *dictus doctor* = FitzRalph. Aquinas II-II qq. 61–78 + Chrysostom hom. 88 saved in sources/aux.
