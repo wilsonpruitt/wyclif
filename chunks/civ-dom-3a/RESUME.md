@@ -122,3 +122,7 @@
 - W4 done (03-c–03-e, Opus ≈ 0.26M; 39 notes; 15 B rows; 11 glossary rows). Accepted: 49.3 *perceperunt* (ours, MS
   *percepero*); raw margin-OCR scaffold line removed from 03-e; 41.9 supply "[last in] rest" after Grosseteste (ours);
   43.18–23 garbled clauses = print (plate n0054); 43.26 Loserth's *circa* in brackets.
+- W4 checks: connectives 35/0; ledger 15 rows (13 verified, 1 untraced B03c-1 Grosseteste *Beati pauperes*, B03e-4
+  *Claustonia* unidentified), 17 note fixes. Hugh = *Miscellanea* I tit. 185 (B03c-4) → 03-d 42.36–43.1 *igitur* ×2
+  emended to *cur* after the source (ours, coordinator); 43.14–22 garble left as printed, source scheme in the note.
+  "Bernard" on Advent = Hugh, *Misc.* I tit. 55 (B03d-2). 03-e *infra capitulo VIII* likely slip for IV (note only).
