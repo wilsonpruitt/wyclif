@@ -161,3 +161,6 @@
 - W10 checks: connectives 36/0; ledger 29 rows (21 verified, 6 untraced — FitzRalph DPS VI unprinted), 36 note fixes.
   B08c-3 = *Dictum* 94 (not 44). 119.5 English follows Cod. *minus* (§ 5.2, confirmed by *Opus imperfectum*; T).
   115.26 *doni* kept (construes; decretal *praecipue* in the note).
+- W11 done (09-a–09-c, Opus ≈ 0.28M; 50 notes; 27 B rows; 16 glossary rows). Accepted 137.36 *aperiens* (ours, T).
+  Apparatus OCR wrong/missing on pp. 127, 131, 133, 137 (plate-read). 133.9 *devincta* text / *divincta* foot lemma:
+  both on the OCR, bt correct.
