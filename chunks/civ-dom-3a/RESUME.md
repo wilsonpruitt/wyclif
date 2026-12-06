@@ -260,3 +260,6 @@
 - W28 checks: connectives 45/2; ledger 36/36 verified, note fixes. ⭐ 351.24 ff. is copied from ps.-Scotus *De
   perfectione statuum* (Vivès 26, reply to arg. 22) — editor's italics stop short (editor's call; noted). 349.36 *IV* →
   this book ch. 14 (254, 256); 352.19 *VIII* → ch. 9 (126). Both probable numeral slips, in notes.
+- W29 done (18-b–18-d, Opus ≈ 0.31M; 52 notes; 26 B rows; 18 glossary rows). No bt slips. Supply [not] 362.37 (ours).
+  *usurarius* row extended to the civil user of goods. ⚠ Stage 9: 16-d 310.12 T note calls *usuarius* "our emendation"
+  — with *usurarius* now ruled this book's form for "user", recast that note as a spelling, not an emendation.
