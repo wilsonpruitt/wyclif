@@ -172,3 +172,5 @@
   paraphrase was from memory: W12 ledger asked to verify), *decere* 142.15, *Indie* 143.35 (ours, T). Chapter IX done.
 - W12 checks: connectives 53/1; ledger 48 rows (38 verified, 6 editor, 4 untraced), 43 note fixes. 140.32 *voluit*
   CONFIRMED from *De cons. ev.* II.30.73 (PL 34, 1113). "Marcus" 142.19 = Comestor (*Mag.*?), *Hist. schol.* Acts 95.
+- W13 done (10-b–10-d, Opus ≈ 0.28M; 50 notes; 32 B rows; 11 glossary rows). Accepted 162.8 Cod. *si quis* and
+  162.16 *homo* (§ 5.2), *ex possessione* 160.22 and supply 162.38 (ours, T).
