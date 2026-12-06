@@ -238,3 +238,5 @@
   297.14 *conduccionem* (Matt. 20 proof), supplies 303.9, 304.16 (ours). No transcription slips.
 - W24 checks: connectives 53/1; ledger 8 to-verify → 5 verified, 3 untraced (seven sacks B15i-3; FitzRalph *Summa* VII
   B16b-9 — chs. 1–13 unread, ~6 pp. on the 1512 plates, stage 9 may close it; *primo huius capitulo* B16a-3).
+- W25 done (16-c–16-e, Opus ≈ 0.34M; 50 notes; 26 B rows, 13 verified; 10 glossary rows). 5 emendations accepted
+  (ours, T). Brief apparatus p. 310 was "(none)" — plate has three entries (translator added). No bt slips.
