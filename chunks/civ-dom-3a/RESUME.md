@@ -216,3 +216,6 @@
 - W20 checks: connectives 39/1; ledger 38 rows (3 untraced), note fixes. Ordinary glosses read on page images (Rome
   1582/1584; sources/aux/glossa-plates): 241.14 *Bernhardus* = Bernard of Parma on X 3.26.9; 248.10 gloss on C. 12 q. 1.
   Dig. 41.4.7.3, not 18.1.6.1. CARD: "II" = XI holds for Book I too.
+- W21 done (14-e–14-g, Opus ≈ 0.35M; 52 notes; 27 B rows; 9 glossary rows). Chapter XIV done. bt fix p. 255
+  *renuncciacio* (a crop-read decision had normalised it against all three OCR + plate); 14-e Latin patched; queue 0.
+  "Bernard" 14-f = Geoffrey of Auxerre; "Origen *De mendacio*" = Augustine *De mendacio* 15.30.
