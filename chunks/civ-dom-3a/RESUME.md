@@ -190,3 +190,5 @@
 - W15 checks: connectives 34/0; ledger 32 rows (24 verified, 2 part, 2 untraced, 4 editor), 30 note fixes. 13 civil acts
   = *De dom. div.* III c. 1, p. 198. *clarius* not in DMLBS/Du Cange (Logeion API works for both) → stays Latin.
   178.30 *a prophetis* kept (construes; Gratian *a philosophis* in note).
+- W16 done (11-e–12-b, Opus ≈ 0.33M; 60 notes; 38 B rows; 18 glossary rows). Chapter XI done. 11-e's "Chrysostom" =
+  *Opus imperfectum* hom. 35 (PG 56, 850–851), which fills the lacunae at 190.15, 192.19 (English, ours, T).
