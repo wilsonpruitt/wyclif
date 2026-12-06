@@ -206,3 +206,5 @@
 - W18 checks: connectives 44/0; ledger 27 rows (18 verified, 5 untraced), 10 note fixes. 224.35 *Dudum* = Clem. 3.7.2
   (Friedberg II 1161–64), not C. 18 q. 2 c. 27. "Ep. XXXIII" 216.30 = Aug. Ep. 153.26. ⚠ Stage 9: in ch. XIII Wyclif's
   *II / secundi / primo* all seem to mean ch. XI (a new count from a section start?) — test across chs. XI–XVIII.
+- W19 done (13-d–14-a, Opus ≈ 0.29M; 43 notes; 27 B rows, 8 verified; 25 glossary rows). Chapter XIII done. Accepted
+  four emendations + one supply (ours, T); 1 Pet. 3:15 *fide* kept in the quotation (S note). p. 238 foot absent from OCR.
