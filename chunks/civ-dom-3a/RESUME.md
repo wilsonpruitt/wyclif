@@ -128,3 +128,6 @@
   "Bernard" on Advent = Hugh, *Misc.* I tit. 55 (B03d-2). 03-e *infra capitulo VIII* likely slip for IV (note only).
 - W5 done (04-a–04-c, Opus ≈ 0.25M; 43 notes; 16 B rows; 14 glossary rows). Print misprints kept: 52.38 *cupitulo*,
   57.27 *hona* (all scans agree), 52.10 *patet..*. Ours: 57.12 *aut* = *autem*; supplies 51.5, 51.22, 52.10.
+- W5 checks: connectives 36/0; ledger 16 rows (15 verified), 19 note fixes. 04-a: MS *De speculo peccatorum* restored in
+  the English against Loserth's *monachorum* (= *Speculum peccatoris*, PL 40, 991; T note). Bede = *De mand. div.* c. 20
+  (body keeps the print's "2", note). *De vera rel.* "XXIX" = c. 16 throughout.
