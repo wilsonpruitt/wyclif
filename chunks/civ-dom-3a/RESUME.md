@@ -92,3 +92,17 @@
 - bplus run 1 (pp. 1–363): 105,558 words, 105,047 supported, 366 ruled (303 runs), queue 135 (BT-ONLY 31, SUB 104). Count
   mismatches = headings, plus pp. 116 and 266 where every right-margin marker from 20/30 down was one line late (even
   pages; plate-checked) → re-placed by the coordinator.
+
+## ✅ Stages 2B–6 DONE 2026-12-05 — Latin established, 96 new scaffolds
+- Transcription: 37 Sonnet agents ≈ 4.5M (≈ 122K each, ≈ 12K/page). bplus: 109,310 words, 108,759 supported, 329 ruled
+  runs (only 1 ≥ 6 words: OCR spacing), queue 143 → 18 crop sheets, 2 Sonnet readers ≈ 0.21M → **12 transcription
+  errors** (*ordini*, *afflicionis*, *pecunia* for *peccunia*, *appropient*, *capituli*, *sententiam*, *propriis*, *1ᵃ*,
+  *humimilitatis*, *maledicionis*, *digentissimus* …); queue 0. Chapter I Latin unchanged (relatin dry: 0).
+- Tome 1 = chapters I–XVIII, pp. 1–376; tailpiece on p. 376. Chapter openings: II 13, III 30, IV 49, V 60, VI 77,
+  VII 88, VIII 108, IX 125, X 148, XI 173, XII 193, XIII 215, XIV 235, XV 263, XVI 296, XVII 324, XVIII 351.
+- `chapters.py`: 96 chunks 02-a … 18-f (105,821 words); boundaries 0; italics 1,896 runs. CARD scope paragraph
+  updated (whole tome). `WAVES.md` (29 waves W2–W30) and `WAVE-PROMPTS.md` (adapted from *De apost.*) written.
+- ⬜ Close-out: 01-a headnote says only chapter I is translated: rewrite when the tome is done; site PARTIAL/home card.
+
+## Stage 7 (Opus translators; Sonnet connectives; Opus ledger) — plan `WAVES.md`
+- W2 translating (02-a–02-c).

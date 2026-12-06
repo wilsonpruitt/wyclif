@@ -23,9 +23,11 @@ images in `text/civ-dom-3a/raw/leaves/`). Book III of *De civili dominio* = the 
 theologie* (LEDGER E19a-1). Book I is already translated on this site (`chunks/civ-dom-1/`, ledger prefix `L`).
 No English translation of Book III is known (Society catalogue: "extracts only").
 
-**Scope (2026-12-01): chapter I only, pp. 1–13.13**, translated first because *De apostasia* c. 1 sends the reader
-to it for the definition of *religio* (LEDGER A01a-5: "ut alias diffuse exposui", Jas. 1:27). Chunk ids `01-a`,
-`01-b` … The chapter is headed `CAPITULUM PRIMUM.`; p. 13's running head already reads `CAP. II.]`.
+**Scope: the whole of tome 1, chapters I–XVIII, pp. 1–376** (chapter I done 2026-12-01, first because *De apostasia*
+c. 1 sends the reader to it for the definition of *religio*, LEDGER A01a-5; chapters II–XVIII from 2026-12-05,
+Wilson). Tome 1 ends at the end of chapter XVIII (p. 376, tailpiece); tome 2 (1904) opens with XIX. Chunk ids
+`02-a` … `18-f`; headings `CAPITULUM SECUNDUM.` … `CAPITULUM OCTAVUMDECIMUM.` (`TERCIUM`, `TERTIUMDECIMUM` as printed).
+Only `01-a` carries a `## Headnote`; every other chunk opens with its title line only.
 
 - **The treatise.** Book III turns from the law of Christ in general to religion: *religio* and *ordo*, Christ's
   religion as the one perfect order, and the "private religions" (possessioners, then the mendicants) measured
