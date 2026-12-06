@@ -165,3 +165,5 @@
   Apparatus OCR wrong/missing on pp. 127, 131, 133, 137 (plate-read). 133.9 *devincta* text / *divincta* foot lemma:
   both on the OCR, bt correct.
 - Downloaded checker sources now kept in sources/aux/ (gitignored; README there). Later ledger prompts point to it.
+- W11 checks: connectives 37/1; ledger 27 rows (17 verified, 4 untraced, 6 editor), 21 note fixes. B09c-4: the editor's
+  "not in Bede" is wrong: Bede *Ep. ad Ecgberctum*, PL 94, 668B. No English decisions raised.
