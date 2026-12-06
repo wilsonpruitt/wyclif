@@ -229,3 +229,8 @@
 - W23 done (15-e–15-h, Opus ≈ 0.10M reported; 53 notes; 24 B rows, 22 verified; 18 glossary rows). bt fix p. 285.34
   *hu-* (was *humi-* → joined *humimilitatis*); queue 0. Accepted 286.14 Cod. *Et credo*, 284.22 *hominem* (ours).
   ⚠ Stage 9: 284.36 print *opera Trinitatis non sunt indivisa ad extra* contradicts the axiom — check the plate/MS sense.
+- W23 checks: connectives 51/1; ledger 24/24 verified (B15h-3 probable: *De ente* II tr. 3 c. 16), 3 note fixes.
+  B15f-1 gloss signed *Ioan.* in Rome 1584 (Johannes Teutonicus). 282.33 = *De civ. dom.* I ch. 1 (01-b).
+  ⭐ WILSON'S CALL at stage 9: 284.36 *non sunt indivisa* — plate clear, apparatus silent; context (*tota Trinitas
+  solvit precium*) and Wyclif's own statements elsewhere (Eccl. 247, Dom. div. 57–58, Civ. dom. III 590) want
+  *sunt indivisa*. Kept as printed with the evidence in 15-g n6; an emendation would be doctrinal, so his decision.
