@@ -240,3 +240,7 @@
   B16b-9 — chs. 1–13 unread, ~6 pp. on the 1512 plates, stage 9 may close it; *primo huius capitulo* B16a-3).
 - W25 done (16-c–16-e, Opus ≈ 0.34M; 50 notes; 26 B rows, 13 verified; 10 glossary rows). 5 emendations accepted
   (ours, T). Brief apparatus p. 310 was "(none)" — plate has three entries (translator added). No bt slips.
+- W25 checks: connectives 29/0; ledger 26 rows (6 to-verify closed, 2 untraced), note fixes. 313.32 *capitulo
+  secundi huius* = *De civ. dom.* I ch. 26, 189 (the king's fourfold office) — *huius* = this work, not this book.
+  *Duo sunt* (C. 12 q. 1 c. 7) behind both "Jerome" tonsure places. ⭐ `sources/aux/pg56/patrologiaecurs76migngoog.txt`
+  is a READABLE Latin PG 56 (Op. imp.) — stage 9: close earlier "pg56 unusable" rows against it.
