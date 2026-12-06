@@ -144,3 +144,6 @@
 - W7 checks: connectives 54/7 (one applied by hand: tagged term); ledger 20/20 verified, 23 note fixes. B05e-2: editor's
   pp. 8/42 wrong → *De civ. dom.* I c. 27 (Hos. 13:9–11). B06b-8 Comestor *dispositissima* (English keeps the print).
   06-b n9: an unchecked Augustine quotation replaced by a description (PL 39 not on disk).
+- W8 done (06-c–07-c, Opus ≈ 0.29M; 53 notes; 30 B rows; 18 glossary rows). OCR apparatus incomplete on pp. 87, 96:
+  the translator read the plate feet. ⚠ 100.3–5 prints Wyclif calling his own reading "not catholic" (negative
+  likely lost); English keeps the print with a doubt note: a stage-9 review item. *persecucio consilii* = pursuing.
