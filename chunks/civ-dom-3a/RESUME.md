@@ -182,3 +182,5 @@
 - W14 checks: connectives 39/0; ledger 27 rows (20 verified, 1 untraced, 4 editor), 25 note fixes. B10f-2 = ST II-II
   q. 188 a. 7. 167.25 command to Nebuchadnezzar = *De civ. dom.* II c. 6 (note). ⭐ FitzRalph *DPS* V–VII found:
   S. E. Lahey's transcription, sources/aux/fitzralph-dps-5-7-lahey.xml → a sweep of the earlier untraced FitzRalph rows.
+- W15 done (11-b–11-d, Opus ≈ 0.30M; 50 notes; 32 B rows; 19 glossary rows). Accepted 182.29 *inedia*, 183.38
+  *seiungit* (ours), 182.29–30 as a question, quotation bounds 178.19–30 (noted departure). *clarius* stays Latin.
