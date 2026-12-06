@@ -247,3 +247,6 @@
 - W26 done (16-f–17-a, Opus ≈ 0.32M; 49 notes; 23 B rows; 18 glossary rows). Ch. XVI done. bt fixes: p. 319.3
   *sponte* (was *spente*), p. 325.20 *dili-* (was *di-*), p. 325.26 *corruptusque* (bar split); chunks patched; queue 0.
   Accepted 325.27 *honores* (ours), *deponere* CONTEXTUAL.
+- W26 checks: connectives 26/0; ledger 16 verified, 3 untraced, 1 in sense. 321.10 *III libro c. VII* = *De civ. dom.*
+  I ch. 5 (Summa book-count: Mand. div. = 1) — rule added to CARD. FitzRalph's eleven contradictions counted (DPS VII
+  cc. 5–17). Eve's debt = ps.-Aug. *Hypomnesticon* V.1.2.
