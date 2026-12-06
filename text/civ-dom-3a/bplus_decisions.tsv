@@ -142,5 +142,5 @@ page	pos	rule	forms	reading	note
 369	251	SUB	bt=Nec | fordham= | vote=ec	Nec	print = bt
 369	258	SUB	bt=episcopi | fordham= | vote=scopi	episcopi	print = bt
 374	0	SUB	bt=IVᵒ | fordham= | vote=iu	IVᵒ	print = bt
-374	20	SUB	bt=Christus | fordham= | vote=ghristus	Christus	print = bt
-374	304	SUB	bt=construi | fordham= | vote=con40 i potest cod ponit 34 cod deus deest	construi	con-/strui across p374-375; print = bt
+374	19	SUB	bt=Christus | fordham= | vote=ghristus	Christus	print = bt
+374	303	SUB	bt=construi | fordham= | vote=con40 i potest cod ponit 34 cod deus deest	construi	con-/strui across p374-375; print = bt

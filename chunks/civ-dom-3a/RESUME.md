@@ -110,3 +110,9 @@
   logical *specifice*, *stat* + inf. = it is possible). Doubts left as printed with notes: 15.2, 16.4 *mamona*, 17.5–6,
   18.30, 20.13–14, 21.18, 22.36. Editor's "p. 459" for Book I ch. 44 (13.25) ≠ Poole (p. 394): note cites 44-a.
 - W3 translating (02-d–03-b); W2 connectives (Sonnet) + ledger (Opus) running.
+- W2 checks: connectives 27/1 change; ledger 24 rows (22 verified, 2 editor), 23 note fixes (Gratian C. 3 q. 4 c. 2;
+  Aug. *Sermo* 355; Bernard *De praec.* 16.47). 25.24 *ac neutrum* plate = print (Bernard *actu neutrum*): note added.
+- W3 done (02-d–03-b, Opus ≈ 0.27M; 45 notes; 20 B rows; 20 glossary rows). bt fixes: p. 29 *cor-* (line-end split
+  without hyphen), p. 272 *allegata*, p. 374 *copulative* (bar splits; whole-volume join scan found no others; p. 290
+  *ex planacione* is two words in the print); p. 374 decisions re-keyed; queue 0; 2 draft chunks refreshed; 02-e
+  Latin + notes patched by hand.
