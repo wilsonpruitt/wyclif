@@ -250,3 +250,5 @@
 - W26 checks: connectives 26/0; ledger 16 verified, 3 untraced, 1 in sense. 321.10 *III libro c. VII* = *De civ. dom.*
   I ch. 5 (Summa book-count: Mand. div. = 1) — rule added to CARD. FitzRalph's eleven contradictions counted (DPS VII
   cc. 5–17). Eve's debt = ps.-Aug. *Hypomnesticon* V.1.2.
+- W27 done (17-b–17-d, Opus ≈ 0.34M; 60 notes; 34 B rows, 15 verified, 14 to-verify; 13 glossary rows). 4 emendations
+  + 1 supply accepted (ours). No bt slips. 332.12 Wyclif's *Non licet* vs Gratian's *Licet itaque* kept, noted.
