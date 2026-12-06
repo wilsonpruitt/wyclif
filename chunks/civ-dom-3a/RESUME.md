@@ -211,3 +211,5 @@
 - W19 checks: connectives 31/0; ledger 27 rows (12+ verified, 4 untraced), note fixes. 228.26 *secundo huius* = ch. XI
   (183.15–28; 13 + 3 = 16 acts). CARD rule added: in chs. XIII ff. "II" often = XI. ⚠ Stage 9: recheck chs. XII–XIII
   notes that send *capitulo II* to ch. 2.
+- W20 done (14-b–14-d, Opus ≈ 0.34M; 46 notes; 38 B rows, 26 verified; 7 glossary rows). 246.19 English emended after
+  Gratian *minime* (print makes nonsense; ours, T). Three passages the editor gives to canons are Gratian's dicta.
