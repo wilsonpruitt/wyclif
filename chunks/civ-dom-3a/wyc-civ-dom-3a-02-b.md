@@ -12,90 +12,116 @@ witnesses: [bwb_S0-DFL-028, iohanniswyclifd00mattgoog, latinworks06wycl]
 check: "1093 words; 1089 confirmed by Fordham or the vote; 1 runs stood by rule (both witnesses garbled); 3 read on the plate (see Transcription notes)"
 italics: none
 plates: "archive.org latinworks06wycl, leaves n28–n32 (printed p. = leaf − 11)"
-status: draft
+status: translated
 ---
 
-# *De civili dominio III*, chapter 2, part 2: [TITLE]
+# *De civili dominio III*, chapter 2, part 2: six conclusions: the private orders were needed only through the slackness of Christians; no private rite makes a new order worthy of praise, and the orders do not differ in species
 
 ## ¶1 · 17.38–18.2
 
 > [p. 17] Suppono ergo quod loquamur de istis privatis ordinibus et religione christiana ut supra; ponam sex conclusiones [p. 18] pro ista materia; prima: nisi fuisset christianorum desidia, non oportuisset sectas privatorum ordinum introduci.
 
-[ENGLISH]
+[17] I suppose, then, that we are speaking of these private [orders]{g:ordo} and of the Christian [religion]{g:religio} as above; I shall set down six conclusions [18] for this matter. The first: had it not been for the [slackness]{g:desidia} of Christians, it would not have been necessary for the [sects]{g:secta} of private orders to be introduced.[^1]
 
 ## ¶2 · 18.4–19.4
 
 > [p. 18] Patet ex hoc quod regula Christi secundum formam ab ipso traditam suffecisset; sic enim suffecit Christo et suis discipulis per trecentos nonaginta quinque annos usque ad tempus Augustini, post quem fluxerunt centum triginta quinque anni usque ad fundacionem ordinis beati Benedicti qui congregavit monachos prius in heremo secundum regulam Christi devocius contemplantes et peccata sua ac populi deplorantes. Nam tempore illo tepuit caritas multorum, ecclesia secundum plurimum secularibus desideriis involuta, ideo necesse fuit communitatem oriri que deserens mundum ut Christi discipuli animet residuum ecclesie ad observanciam legis Christi sed ipsis declinantibus a religione ad seculum infra sexcentos sexaginta octo annos necesse fuit Spiritum Sanctum fratres de ordine Dominici et Francisci statuere ad edificacionem ecclesie; quod si illi irreligiose declinent ad seculum, necesse est sponsum ecclesie suscitare catholicos qui servent legem evangelicam sicut prius; quod copiosius fiet post mortem Antichristi, ut elicitur ex Danielis XII capitulo. Nam cognita versucia Antichristi extincti redibunt superstites unanimiter ad ordinem Christi, ut videtur Augustinus sentire in epistola ad Hesichium. Unde Petrus Comestor magnus cronicator et profundus theologus in sermone de beato Augustino qui sic incipit: Filia, etsi oblita fuerit mater filii uteri sui, ego non obliviscar tui, sic loquitur canonicis regularibus: hec natura vobis bene conveniunt et Augustino vestro doctori et institutori; Vester, inquit, fuit institutor, sed non primarius doctor, apostoli namque vestri primitivi doctores fuerunt, qui fideles venientes perfeccione vestre regule docuerunt et quosdam clericos quos pauperes Jerusalem nominabant vestram regulam docuerunt, quibus nichil erat proprium sed erant illis omnia communia; post mortem vero apostolorum usque ad tempus sancti Augustini sopita fuit illa apostolorum regularis doctrina; [p. 19] quam ipse sicut secundarius instructor non sicut primarius doctor suscitavit, plures clericos sub eadem forma vivendi in uno monasterio instituens, quorum religionem proprio caractere a ceteris distinxit.
 
-[ENGLISH]
+It is clear from this, that the rule of Christ, according to the form handed down by him, would have sufficed; for so it sufficed Christ and his disciples for three hundred and ninety-five years, up to the time of Augustine; after whom a hundred and thirty-five years flowed by up to the foundation of the order of blessed Benedict, who gathered together monks who before had been in the desert, contemplating more devoutly according to the rule of Christ and lamenting their own sins and the people's. For at that time the [charity]{g:caritas} of many grew lukewarm, the [church]{g:ecclesia} for the most part being entangled in secular desires; therefore it was necessary that a community arise which, deserting the world as the disciples of Christ [did], might animate the remainder of the church to the observance of the [law of Christ]{g:lex-christi}. But when they declined from religion to the world, within six hundred and sixty-eight years it was necessary for the Holy Spirit to establish the [friars]{g:frater} of the order of Dominic and Francis for the [building up]{g:edificacio} of the church; and if they irreligiously decline to the world, it is necessary for the [bridegroom]{g:sponsus} of the church to raise up catholics who will keep the [gospel law]{g:lex-evangelica} as before; which will be done more copiously after the death of Antichrist, as is drawn from Daniel, chapter 12. For when the cunning of Antichrist, extinguished, is known, the survivors will return with one mind to the order of Christ, as Augustine seems to hold in the letter to Hesychius.[^2] Hence Peter Comestor, a great chronicler and a profound theologian, in a sermon on blessed Augustine which begins thus: "Daughter, even if the mother should forget the son of her womb, I will not forget thee", speaks thus to the canons regular: "These things suit you well by nature, and Augustine your doctor and founder. Your founder," he says, "he was, but not your first doctor; for the apostles were your earliest doctors, who taught the faithful who came [to them] in the perfection of your rule, and taught your rule to certain [clerics]{g:clericus} whom they named the poor of Jerusalem, to whom nothing was their own, but all things were common unto them. But after the death of the apostles, up to the time of saint Augustine, that rule-teaching of the apostles was laid asleep; [19] which he, as a secondary instructor, not as first doctor, roused up, establishing many clerics under the same form of living in one monastery, whose religion he distinguished from the rest by its own [character]{g:caracter}."[^3]
 
 ## ¶3 · 19.5–19.27
 
 > [p. 19] Ecce magnus doctor asserit quod eadem est regula atque religio secundum quam vivunt religiosi moderni et secundum quam vixerunt apostoli et sancti eis sociati. Cui sentencie si adiunxeris dictum beati Bernhardi IV huius capitulo VI recitatum, manifestum est quod canonici, monachi et similiter omnes clerici sunt eiusdem religionis sed distinguuntur secundum privatos ritus ad quos se obligant; quos doctor vocat caracteres. Sunt, inquit, quidam monachi, quidam heremite, quidam anachorete, quorum unusquisque habet caracterem proprium. Sed Augustinus canonicis dedit caracterem mediocritatis, qui distinguuntur a ceteris religiosis; hanc commendarunt plurimi gencium, dicentes mediocritatem esse auream, quia non habet austeritatem nec superfluitatem. Non enim nobis precipitur ut vilioribus pannis utamur, ut in lectis vilioribus cubemus, ut grossioribus cibis vescamur vel modum excedamus in capillorum tonsuris, ut ultra modum inmoremur officiis divinis; nec precipitur ut induamur nobilioribus et iaceamus in lectis mollioribus nec ut vescamur cibis delicacioribus, sed ut semper cum mediocritate incedamus. Nam nimia austeritas parit superbiam et intemperanciam, superfluitas luxuriam sed mediocritas perseveranciam.
 
-[ENGLISH]
+Behold, the great doctor asserts that the rule and religion according to which the modern [religious]{g:religiosi} live is the same as that according to which the apostles and the saints associated with them lived. If to this [teaching]{g:sentencia} you join the saying of blessed Bernard recited in [book] 4 of this [work], chapter 6, it is manifest that canons, monks and likewise all clerics are of the same religion, but are distinguished according to the private [rites]{g:ritus} to which they bind themselves; and these the doctor calls "characters".[^4] "There are," he says, "some monks, some hermits, some anchorites, each of whom has his own character. But Augustine gave the canons the character of the mean, [the canons] who are distinguished from the other religious. This most of the nations have commended, saying that the mean is golden, because it has neither austerity nor superfluity. For we are not commanded to use cheaper cloths, to lie in cheaper beds, to eat coarser foods, or to exceed measure in the tonsures of our hair, or to linger beyond measure at the divine offices; nor are we commanded to be clothed in nobler [cloths] and lie in softer beds, nor to eat more delicate foods; but always to go with the mean. For excessive austerity begets pride and intemperance, superfluity lechery, but the mean perseverance."[^5]
 
 ## ¶4 · 19.28–19.30
 
 > [p. 19] Ex istis colligitur dicta conclusio, cum ritus privati non habent excusacionem, nisi de quanto limitant ad observanciam ordinis christiani.
 
-[ENGLISH]
+From these [things] the said conclusion is gathered, since private rites have no excuse except in so far as they confine [their keepers] to the observance of the Christian order.
 
 ## ¶5 · 19.31–19.35
 
 > [p. 19] Et quantum ad obiectus factos non plus concluditur nisi quod non sunt indiscrete privati ordines statuendi et quod apostatantes a sanctis ordinibus possunt inficere ecclesiam stante regule sanctitate, ideo debent de numeratis periculis precavere diligencius.
 
-[ENGLISH]
+And as to the objections made, nothing more is [inferred]{g:concludere} than that private orders are not to be established indiscreetly, and that those [apostatizing]{g:apostasia} from holy orders can infect the church while the holiness of the rule stands; therefore they ought to guard more diligently against the perils enumerated.[^6]
 
 ## ¶6 · 19.36–20.2
 
 > [p. 19] Secunda conclusio: Nulli privati ritus preter ritus eos qui in evangelio fundantur implicite constituunt novum ordinem laude dignum. Probatur sic: Omnis lex humana [p. 20] laudabilis (ex ultimo tercii huius) fundatur in evangelio, ergo conclusio.
 
-[ENGLISH]
+The second [conclusion]{g:conclusio}: no private rites, except those rites which are founded implicitly in the gospel, constitute a new order worthy of praise. It is proved thus: every human law [20] that is praiseworthy (from the last [chapter] of the third [book] of this [work]) is founded in the gospel; therefore the conclusion.
 
 ## ¶7 · 20.3–20.6
 
 > [p. 20] Similiter, regula religionis quam Christus instituit est perfectissima possibilis, ergo si fuerit extranea superaddita, est prophana; non enim potest esse inpertinens ex XLII capitulo III huius.
 
-[ENGLISH]
+Likewise, the rule of religion that Christ instituted is the most perfect possible; therefore, if a foreign [rule] has been added over it, [that rule] is profane; for it cannot be [irrelevant]{g:inpertinens}, from chapter 42 of [book] 3 of this [work].[^7]
 
 ## ¶8 · 20.7–20.10
 
 > [p. 20] Similiter, nulla tradicio humana est licita, nisi de quanto facilitat ad observanciam legis Christi (ex XLII capitulo III huius); omnis lex vel ritus sic facilitans fundatur in evangelio, ergo conclusio.
 
-[ENGLISH]
+Likewise, no [human tradition]{g:tradiciones-humane} is lawful except in so far as it makes easier the observance of the law of Christ (from chapter 42 of [book] 3 of this [work]); every law or rite so making easier is founded in the gospel; therefore the conclusion.
 
 ## ¶9 · 20.11–20.14
 
 > [p. 20] Similiter, secundum beatum Bernhardum in fine libelli De Correccione Monachorum eadem est regula et religio monachorum et per idem omnium fratrum canonicorum et fratrum.
 
-[ENGLISH]
+Likewise, according to blessed Bernard at the end of the little book *On the Correction of Monks*, "the rule and religion of monks is the same", and by the same token [that] of all brothers, canons and friars.[^8]
 
 ## ¶10 · 20.15–20.25
 
 > [p. 20] Similiter, vel differunt isti ordines inter se specifice secundum observanciam legis Christi vel secundum observanciam tradicionis humane; primo modo, cum hoc sit commune cuilibet christiano; si secundo modo, tunc quilibet ritus humanitus adinventus a communitate acceptus statueret distinctum ordinem in specie et per consequens albi monachi et magistri causarent ordinem distinctum in specie, et (quod plus est) cum omnes abbathie nigrorum monachorum variant in modo celebrandi divinum officium et variis ritibus, sequeretur quod genus eorum contineret sub se quotlibet species.
 
-[ENGLISH]
+Likewise, either these orders differ among themselves specifically according to the observance of the law of Christ, or according to the observance of human tradition. [Not] in the first way, since this is common to every Christian; if in the second way, then any rite [humanly]{g:humanitus} invented and accepted by a community would establish an order distinct in species, and consequently the white monks and the masters would cause an order distinct in species; and (what is more), since all the abbeys of the black monks vary in the manner of celebrating the divine office and in various rites, it would follow that their genus would contain under itself any number of species.[^9]
 
 ## ¶11 · 20.26–21.4
 
 > [p. 20] Similiter, signo canonicorum regularium et monachorum per A et B, et pono quod papa tantum dispenset cum ipsis, reducendo ipsos ad concordanciam quantum potest et quero si in fine distinguantur in specie vel non. Si non, cum non possunt variari a specie in specie, oportet quod in principio erant eiusdem speciei, si sic, tunc differencia specifica, cum non potest capi ex lege Christi, caperetur ex ritu humanitus superaddito, et cum ultima forma sit perfeccior quam forma cui est superaddita, sequitur quod ordinacio humanitus adinventa sit perfeccior quam divina; consequens inpossibile, cum ergo stat papam dispensare cum omni voto [p. 21] vel ordinacione humana citra mandatum Dei, videtur quod stat papam dispensare cum A et B usque ad mandata Dei, potissime cum in illorum observancia stat tota religionis perfeccio.
 
-[ENGLISH]
+Likewise, I designate [the orders] of canons regular and of monks by A and B; and I posit that the [pope]{g:papa} dispenses with them so far, reducing them to agreement as far as he can; and I ask whether in the end they are distinguished in species or not. If not, since they cannot vary from species into species, it must be that in the beginning they were of the same species. If so, then the specific [difference]{g:differencia}, since it cannot be taken from the law of Christ, would be taken from a rite humanly added over; and since the last form is more perfect than the form to which it is added, it follows that an [ordinance]{g:ordinacio} humanly invented is more perfect than the divine; the [consequent]{g:consequens} is impossible. Since, then, it is possible for the pope to dispense with every vow [21] or human ordinance short of the command of God, it seems that it is possible for the pope to dispense with A and B down to the commands of God; above all since in the observance of these stands the whole perfection of religion.[^10]
 
 ## ¶12 · 21.5–21.25
 
 > [p. 21] Similiter, nec in vestimentorum varietate nec in corporali observancia nec in voto ad ista stat habitus religionis, cum sit subiective in anima, sed quoad cultum anime stat monachum et canonicum esse simillimos, ergo et totum ordinem. Si enim vestimentorum varietas facit monachos, tunc foret ordo Bernhardi alius in specie ab ordine beati Benedicti, ymmo depositis vel mutatis vestibus variaretur proporcionaliter ut periret ordo, et cum quantacunque irreligiositate cum habitis vestibus staret ordo, quod dementis est dicere. Et eadem est consideracio de esu et labore corporali et abstinencia a carnibus; manent perfecte in eodem ordine. Aliter enim religio que est virtus animi addi et auferri posset religioso invito quod est bonorum gracie. Et patet quod nullus ritus corporeus est religio vel pars eius, licet sit signum et causa per accidens. Et per idem sequitur quod votum sive professio ad illos ritus non est de esse illius ordinis, eo quod facta ex causa racionabili dispensacione illorum rituum, dispensari potest consequenter cum professione vel iuramento stante eodem ordine, si ordo non dicit aggregatum per accidens.
 
-[ENGLISH]
+Likewise, the [habit]{g:habitus} of religion stands neither in variety of garments, nor in bodily observance, nor in a vow to these, since it is [subjectively]{g:subiective} in the soul; now, [with respect to]{g:quoad} the worship of the soul, it is possible for a monk and a canon to be most alike; therefore also the whole order. For if variety of garments makes monks, then the order of Bernard would be other in species than the order of blessed Benedict; indeed, with garments laid aside or changed, [the order] would vary proportionally, so that the order would perish; and with any amount of [irreligion]{g:irreligiositas} whatever, so long as the garments were kept, the order would stand: which it is a madman's part to say. And the same is the consideration of eating and bodily labour and abstinence from meats: they remain perfectly in the same order. For otherwise religion, which is a [virtue]{g:virtus} of the mind, could be added to and taken from a religious against his will; which is of the [goods of grace]{g:bona-fortune}.[^11] And it is clear that no bodily rite is religion or a part of it, although it is a [sign]{g:signum} and a cause [by accident]{g:per-accidens}. And by the same token it follows that the vow or [profession]{g:professio} to those rites is not of the being of that order; because, when a [dispensation]{g:dispensacio} of those rites has been made for a reasonable cause, there can consequently be dispensation from the profession or oath, the same order standing, if the order does not signify an [aggregate]{g:aggregatum} by accident.[^12]
 
 ## ¶13 · 21.26–21.34
 
 > [p. 21] Similiter, plus differunt fratres et possessionati quam dicti possessionati sed ipsi non obstantibus illis differenciis possunt esse eiusdem ordinis, nedum in specie sed in numero, ergo multo magis et alii. Minor primo videtur ex hoc quod sicut omnes christiani sunt idem ordo in numero, sic eciam particulares religiones sunt eadem religio in numero; et cum religio consistit in anima, patet quod stat fratres et possessionatos esse religionis simillime.
 
-[ENGLISH]
+Likewise, friars and [possessioners]{g:possessionati} differ more than the said possessioners [differ among themselves]; now these [friars and possessioners], notwithstanding those differences, can be of the same order, not only in species but in number; therefore much more the others too. The minor appears, first, from this: that as all Christians are the same order in number, so also particular religions are the same religion in number; and since religion consists in the soul, it is clear that it is possible for friars and possessioners to be of a most similar religion.[^13]
 
 ## Notes
+
+[^1]: **C.** *Ut supra*: as at 13.17–24 (02-a), where the Christian religion is Christ's religion without human ceremony, and the private religions are his with the founders' rites added. *Sectas privatorum ordinum*: "sects", the row's word for the private religions. *Desidia*: "slackness", kept apart from *accidia*, sloth. The second conclusion opens at 19.36, the third at 23.11 (02-c).
+
+[^2]: **S/C.** Wyclif's reckoning: 395 years from Christ to Augustine, 135 more to Benedict's foundation, and within 668 more the friars (the figures are his). *Tepuit caritas multorum*: Matt. 24:12 (the editor's foot; Douay "the charity of many shall grow cold"); "grew lukewarm" is Wyclif's verb. Dan. 12. *Augustinus … in epistola ad Hesichium*: the editor's foot to 18.26 gives "Ep. LXXVIII de die supremo mundi non inquirendo deque hebdomadibus Danielis", Opp. II, 182; the letter to Hesychius on the end of the world is Ep. 199 in the modern numbering (LEDGER B02b-1, to-verify). *Antichristi extincti*: when Antichrist is dead and his cunning known.
+
+[^3]: **S/T/C.** Peter Comestor, *sermo de beato Augustino*, opening with a version of Isa. 49:15 (Douay "and if she should forget, yet will not I forget thee"). The editor's foot to 18.28: "I have not found this passage in Peter's sermons on the feast of St Augustine; cf. Wyclif, *De perfectione statuum*, *Polemical Works* II, 454" (LEDGER B02b-2, editor; the sermon untraced, to-verify). *Hec natura vobis bene conveniunt*: so the plate (n0029, 18.30). The next words set the two names "founder" and "doctor" against each other, and *nomina*, "these names", would give that sense (Latin doubt); we translate as printed. *Pauperes Jerusalem*: Rom. 15:26, "the poor of the saints that are in Jerusalem". *Quibus nichil erat proprium sed erant illis omnia communia*: Acts 4:32 (Douay "but all things were common unto them"). *Perfeccione vestre regule*: an ablative, the apostles taught the faithful in the rule's perfection. *Caracter*: the mark of a rule, by which each house is known.
+
+[^4]: **S/C.** *Sentencia* (CONTEXTUAL): here a teaching, Comestor's. *Dictum beati Bernhardi IV huius capitulo VI*: the fourth book of the *Summa* is *De civ. dom.* II, and the editor's foot to 19.8 points to its pp. 53–56 and to Bernard's *Apologia ad Guillelmum abbatem* (Opp. 1129; LEDGER B02b-3, editor). *Quos doctor vocat caracteres*: the doctor is Comestor, whose sermon goes on in what follows.
+
+[^5]: **T/S/C.** *Auream*: "golden"; the manuscript's margin corrects it to *amandam*, "to be loved" (the editor's foot to 19.17). The golden mean is Horace's commonplace, *auream … mediocritatem* (*Odes* II.10.5; LEDGER B02b-4, to-verify). *Nobilioribus*: so the manuscript (19.23); *iaceamus*: the manuscript reads *iacemus*. *Qui distinguuntur*: the canons. *Inmoremur officiis divinis*: "linger at the divine offices", prolong the hours beyond measure.
+
+[^6]: **C.** *Obiectus factos*: the arguments against the private orders at 13.27–17.15 (02-a). They prove only that orders must not be founded without discretion and that apostates from them can infect the church. *Limitant ad* (19.30): the rites are excused only so far as they confine their keepers to Christ's order. *Concludere*: "infer".
+
+[^7]: **S/C.** *Ex ultimo tercii huius*: *De civ. dom.* I ch. 44 (the editor's foot to 20.1: p. 394, where chapter 44 opens; on this site 44-a). *Ex XLII capitulo III huius*: chapter 42 (the foot to 20.8, "Ibidem p. 335", where chapter 42 opens). There Wyclif argues that no law can be *inpertinens*, "irrelevant", to the law of God (p. 347, 42-c), and that human laws bind only *de quanto ministracione facilitant ad observanciam legis Christi* (p. 350, 42-d), the words of 20.7–8 here (LEDGER B02b-5, verified). *Si fuerit extranea superaddita*: a rule added over Christ's is either within it or foreign to it, and a foreign one is profane, since none is indifferent.
+
+[^8]: **S/C.** The editor's foot to 20.12: Bernard, *De praecepto et dispensatione* c. 20, *Haec profecto huius temporis omnibus ferme monachis communis professio est*, Opp. p. 938; cf. Wyclif, *Polemical Works* II, 454 (LEDGER B02b-6, editor). Wyclif names the work *De correccione monachorum*. *Omnium fratrum canonicorum et fratrum* (20.13–14): *fratrum* stands twice; we take the first as "brothers" in general, the second as the friars, but a doubled word is possible (Latin doubt).
+
+[^9]: **G/C/T.** *Specifice*, *in specie*: in the logical sense, a difference of species within a genus, not the "outward form" of an order (*species*, its other row). *Primo modo*: "[not] in the first way"; *modo* is the editor's supply (20.17). *Albi monachi*: the Cistercians, white against the black monks, the Benedictines. *Magistri* (20.21): so printed; what order of "masters" is meant is not clear (Latin doubt).
+
+[^10]: **T/C.** *Signo*: the manuscript reads *signa*, and the editor would add *ordines* (20.26): "I designate [the orders] of canons regular and of monks". The case: let the pope dispense the two orders until their rites agree as far as he can. If they are then one species, they were one from the start; if not, their difference comes from a human rite, and since the last form added is the more perfect, a human ordinance would be more perfect than God's. *Stat papam dispensare*: "it is possible for the pope to dispense"; *stat* with an infinitive is "it is possible" throughout. *Citra mandatum Dei*: anything short of God's command.
+
+[^11]: **T/C.** From 21.23 the manuscript is damaged: "in columns a and b of folio 9 many letters are rubbed away and can hardly be read" (the editor's foot). *Ordo Bernhardi*: the Cistercians, against Benedict's black monks. *Cum habitis vestibus*: "so long as the garments were kept". *Quod est bonorum gracie* (21.18): religion is a good of grace, which is not given or taken against the will. If *quod* takes up the whole clause (being added and taken against the will), the sense would want "of fortune" (Latin doubt); we translate as printed.
+
+[^12]: **C.** *Facta … dispensacione illorum rituum*: once the rites have been dispensed for a reasonable cause, the vow to them can be dispensed too, and the order stands. *Aggregatum per accidens*: an order that is only a collection held together by its rites; were an order that, the vow to the rites would belong to its being. *De esse illius ordinis*: "of the being of that order".
+
+[^13]: **C.** *Ipsi*: the friars and the possessioners, who differ most and yet can be one order; *a fortiori* the possessioners among themselves, the canons and monks of 20.26. *Idem ordo in numero*: one order in number, as all Christians are, and not only one in species. *Religionis simillime*: "of a most similar religion".
 
 ## Transcription notes
 
@@ -103,3 +129,10 @@ status: draft
   - 20: *III* (print = bt) [SUB]
   - 20: *per A* (print = bt) [SUB]
   - 20: *B,* (print = bt) [BT-ONLY]
+  - 18.30 *hec natura vobis*: so the plate (n0029); see n. 3.
+  - Page feet of pp. 18, 19, 20 and 21 read on the plates (n0029–n0032) for the variants below.
+- **Margin matter not reproduced:** the editor's English abstract; the folio sigla (1ᵃ, 1ᵇ …) and section letters (A).
+- **Variants** (complete against the page-foot apparatus): 19.17 *auream*: corrected in the manuscript's margin to *amandam*; 19.23 *nobilioribus*: so Cod.; *iaceamus*: Cod. *iacemus*; 19.38 *sic*: om. Cod.; 20.17 *modo*: om. Cod.; 20.26 *signo*: Cod. *signa*, the editor adding "adde: *ordines*"; 21.23 the manuscript's folio 9, columns a and b, rubbed and hardly legible (the editor's foot). The foot's entries for 17.4 and 17.24 belong to 02-a, those for 21.35–36 to 02-c.
+- **Editor's source notes:** 18.12 Matt. 24:12; 18.26 Augustine, Ep. LXXVIII [so printed] *de die supremo mundi non inquirendo deque hebdomadibus Danielis*, Opp. II, 182; 18.28 the passage not found in Peter Comestor's sermons for the feast of St Augustine, cf. *De perfectione statuum*, *Pol. Works* II, 454; 19.8 *De civ. dom.* II, pp. 53–56, and Bernard, *Apologia ad Guillelmum abbatem*, Opp. 1129; 20.1 *De civ. dom.* I, p. 394; 20.8 Ibidem p. 335; 20.12 Bernard, *De praecepto et dispensatione* c. 20, Opp. p. 938, cf. *Pol. Works* II, 454. The foot's 17.11, 17.18 and 17.21 belong to 02-a.
+- **Stood by rule** (both OCR witnesses garbled; the transcription stands): p. 17 *esse* (in 02-a); p. 21 *vel*.
+- The editor's italics are followed: Comestor's sermon from its incipit to *distinxit* (18.28–19.4; seen on the plate, n0029) and Bernard's *eadem est regula et religio monachorum* (20.12–13; the OCR list prints it under p. 18, with words of the foot). The runs listed for pp. 20–21 belong to 02-c.
