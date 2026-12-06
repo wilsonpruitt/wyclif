@@ -170,3 +170,5 @@
 - W12 done (09-d–10-a, Opus ≈ 0.32M; 62 notes; 48 B rows; 16 glossary rows). bt fix p. 140 *inpertinencium fortitudine*
   (glued by transcription); 09-d Latin hand-patched; bplus queue 0. Accepted *voluit* 140.32 (⚠ the note's Augustine
   paraphrase was from memory: W12 ledger asked to verify), *decere* 142.15, *Indie* 143.35 (ours, T). Chapter IX done.
+- W12 checks: connectives 53/1; ledger 48 rows (38 verified, 6 editor, 4 untraced), 43 note fixes. 140.32 *voluit*
+  CONFIRMED from *De cons. ev.* II.30.73 (PL 34, 1113). "Marcus" 142.19 = Comestor (*Mag.*?), *Hist. schol.* Acts 95.
