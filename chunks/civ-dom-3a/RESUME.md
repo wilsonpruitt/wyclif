@@ -255,3 +255,5 @@
 - W27 checks: connectives 35/2; ledger 34/34 verified (B17b-8, B17b-10 as probable/nearest), 21 note fixes.
   336.18–337.6 is from FitzRalph DPS VII cc. 8–10 (incl. his *Quoniam vir reprobus* chapter numbers). B17b-3 gloss is
   *Apostoli* on C. 25 q. 1 c. 6. ⚠ Stage 9: 258 (14-f) printed *moraliter* looks like *melius* — check 14-f.
+- W28 done (17-e–18-a, Opus ≈ 0.34M; 58 notes; 36 B rows, 24 verified; 17 glossary rows). Ch. XVII done. Supply 350.1
+  (ours). No bt slips. 343.28 *sermone IX De verbis Domini* = Aug. Sermo 70. 348.12 "Alexander" for Innocent V noted.
