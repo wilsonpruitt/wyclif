@@ -219,3 +219,6 @@
 - W21 done (14-e–14-g, Opus ≈ 0.35M; 52 notes; 27 B rows; 9 glossary rows). Chapter XIV done. bt fix p. 255
   *renuncciacio* (a crop-read decision had normalised it against all three OCR + plate); 14-e Latin patched; queue 0.
   "Bernard" 14-f = Geoffrey of Auxerre; "Origen *De mendacio*" = Augustine *De mendacio* 15.30.
+- W21 checks: connectives 36/1; ledger to-verify rows closed (9 verified, 3 untraced), note fixes. 251.33 *Si quis* =
+  C. 1 q. 2 c. 8 (Pomerius); 259.11 *capitulo Consuevit* = a paragraph of Hostiensis *Summa* III *De decimis*, not a
+  decretal; Joachim *Concordia* II.1.2.
