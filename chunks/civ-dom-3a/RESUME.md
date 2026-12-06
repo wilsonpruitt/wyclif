@@ -274,3 +274,9 @@
   reprobus* (Bull. Franc. V no. 820, pp. 411–412; now in `sources/aux/`), so Wyclif's *Quia quorundam* there is a
   misnamed title. 375.21 *XXXIX* = Book I ch. 20 (p. 139), numeral unexplained. ⭐ STAGES 7–8 COMPLETE for tome 1.
   NEXT (stage 9, Wilson's scope call): the ⚠ items logged above, 01-a headnote, then stage 10 site.
+- ⭐ STAGE 9 DONE (2026-12-06, Wilson: "spot and items review, keep the print and note"). Spot four-class reading of
+  the 18 longest chunks (Sonnet ×3, 39 rows; Opus verify: 23 applied, 11 adjusted, 5 rejected; the one error row, 83.12
+  *Unde … testamentum*, now a question, plate's full stop noted). TODO sweep (Opus): 7 settled, 2 closed untraced;
+  6 protected-chunk changes applied by the coordinator. 284.36 kept as printed by Wilson's decision, evidence in 15-g n6.
+  01-a headnote rewritten (tome 1 scope). Stage 10: build.py PARTIAL cleared, lede/caption/card updated, n=99; build OK.
+  Pushed through 93881af2. DEPLOY awaits Wilson's per-deploy OK.
