@@ -57,7 +57,7 @@ Again, if he keeps charity toward himself and his neighbour, then no more is sou
 
 [^4]: **T.** *Omnibus iuvamentis possibilibus*: the editor's correction; the manuscript reads *mīa* (= *misericordia*) *mentis poᵇᵘˢ* (= *posicionibus*) (310.8; the foot read on the plate n0321; the OCR'd apparatus gives none for p. 310).
 
-[^5]: **T/G.** *Usurarius*: so printed; the sense wants *usuarius*, "user" (its row: those the church's goods serve), and we translate that (our emendation); cf. *usurario* at 302.38 (16-b). A usurer of the church's goods would contradict the whole argument.
+[^5]: **G.** *Usurarius*: so printed, and kept: this book's own form for the user (rows *usuarius*, those the church's goods serve, and *usurarius*), rendered "user"; not an emendation. So also *usurario* at 302.40 (16-b), *usurarium* at 332.27 (17-b), *usurario* at 361.20 and 362.4 (18-c), *usurarius* at 363.41 (18-d). A usurer of the church's goods would contradict the whole argument.
 
 [^6]: **G/C.** *Appropriacio*: a parish church annexed to a house, its row. *Solvatur*: the pact is "discharged" by excuses in place of the masses owed. *Oratores*: "bedesmen", its row. *Utrobique*: "in both cases" (CONTEXTUAL), whether the pact is kept or evaded. *Mercandia*: "trading", under the *mercacio* row.
 

@@ -81,7 +81,7 @@ Yet it seems that such [cases] are possible from a falling away (*declaracione*)
 
 [^19]: **S/T.** The words are Gratian's comment after C. 25 q. 1 c. 16 (§ 1), and Gratian says the opposite: *Licet itaque sibi contra generalia decreta specialia privilegia indulgere, et speciali beneficio concedere quod generali prohibetur decreto* (read in Friedberg; LEDGER B17b-11). The editor (332.13): not in the question cited; cf. C. 25 q. 2 c. 2 and q. 1 c. 16. *Non licet* is translated as printed.
 
-[^20]: **C/G.** *Nec … non exhinc dispensat contra*: the negative is doubled in the print, and we render one. *Usurarium*: "user", the one who uses the law, as the sense requires, not "usurer" (cf. *usuarius* at 310.12, 16-c). *Quia tunc*: "for then", if his dispensing were against the law's maker. *Raciones effectuum*: "the aspects of their effects".
+[^20]: **C/G.** *Nec … non exhinc dispensat contra*: the negative is doubled in the print, and we render one. *Usurarium*: "user", the one who uses the law, as the sense requires, not "usurer" (so printed, this book's form for the user; cf. *usurarius* at 310.12, 16-d). *Quia tunc*: "for then", if his dispensing were against the law's maker. *Raciones effectuum*: "the aspects of their effects".
 
 ## Transcription notes
 

@@ -2098,7 +2098,7 @@ otherwise.
 | posse in (aliquid) | have power over | the editor notes it as Wyclif's frequent phrase; not "be able into". Ruled 2026-12-06 (coordinator, delegated; *Civ. dom.* III wave 27, proposed by the translator). |
 | placencia (divina) | the divine pleasure | the implied condition si Deo placuerit of every vow. Ruled 2026-12-06 (coordinator, delegated; *Civ. dom.* III wave 27, proposed by the translator). |
 | futuricio | being future | the pair of the pretericio row (being past). Ruled 2026-12-06 (coordinator, delegated; *Civ. dom.* III wave 27, proposed by the translator). |
-| usurarius (of a law) | user | the one who uses the law beside its conditor; not usurer (cf. the emendation usuarius at 310.12). Ruled 2026-12-06 (coordinator, delegated; *Civ. dom.* III wave 27, proposed by the translator). |
+| usurarius (of a law) | user | the one who uses the law beside its conditor; not usurer: this book's own form for *usuarius*, also at 310.12 (no emendation; extended in wave 29 to the civil user of goods). Ruled 2026-12-06 (coordinator, delegated; *Civ. dom.* III wave 27, proposed by the translator). |
 | licenciacio | licensing | what a dispensation is (licence to a better work); beside the licencia row. Ruled 2026-12-06 (coordinator, delegated; *Civ. dom.* III wave 27, proposed by the translator). |
 | dispensarius | the one dispensed | the person a dispensation releases. Ruled 2026-12-06 (coordinator, delegated; *Civ. dom.* III wave 27, proposed by the translator). |
 | vacacio (libera, contemplacioni) | leisure (for) | extends the vacacio row (give time to) to the noun of free time given to contemplation. Ruled 2026-12-06 (coordinator, delegated; *Civ. dom.* III wave 27, proposed by the translator). |
