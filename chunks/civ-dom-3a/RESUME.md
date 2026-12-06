@@ -195,3 +195,5 @@
 - W16 checks: connectives 55/2; ledger 38 rows (35 verified incl. earlier, 3 untraced), note fixes applied. Wrong
   internal refs: 192.10 "V" = ch. 3 (40); 199.12 blank = ch. 2 (Comestor sermon on Augustine, 18–19); 201.7 "II" = 163.
   Jerome Ep. 52 quote bounds kept (editor's italics; note says Jerome's words end at *dominos*).
+- W17 done (12-c–12-e, Opus ≈ 0.36M; 45 notes; 21 B rows, 10 already verified; 15 glossary rows). Chapter XII done.
+  Accepted *hec* 203.15 (after Gratian), *deobligat* 204.29, *existo* 209.9 (print splits it), *lendes* 213.37 (ours).
