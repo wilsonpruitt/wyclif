@@ -12,86 +12,121 @@ witnesses: [bwb_S0-DFL-028, iohanniswyclifd00mattgoog, latinworks06wycl]
 check: "1051 words; 1049 confirmed by Fordham or the vote; 1 runs stood by rule (both witnesses garbled); 1 read on the plate (see Transcription notes)"
 italics: none
 plates: "archive.org latinworks06wycl, leaves n53–n57 (printed p. = leaf − 11)"
-status: draft
+status: translated
 ---
 
-# *De civili dominio III*, chapter 3, part 4: [TITLE]
+# *De civili dominio III*, chapter 3, part 4: Hugh of St Victor's precepts from, according to and beside reason; obedience in neutral acts needs a reason; resisting a superior, Bernard's five conditions, Grosseteste against the pope; the third objection: the merit of the vow (Anselm, Peter Comestor)
 
 ## ¶1 · 42.36–43.4
 
 > [p. 42] Ex racione vero precipiuntur quorum causa manifesta exstat, igitur precipi debeant et fieri; secundum racionem precipiuntur, que, si causam manifestam non habeant, igitur precipi debeant, habent tamen causam manifestam, [p. 43] cur bona et rationabilia sunt si fiant. Preter racionem precipiuntur in quibus causa non apparet aliqua cur precipi debeant, que tamen si fiant nec racio leditur nec iusticia violatur.
 
-[ENGLISH]
+"And those are commanded from reason whose cause stands manifest; therefore they ought to be commanded and done. Those are commanded according to reason which, if they do not have a manifest cause, therefore ought to be commanded, yet have a manifest [43] cause why they are good and reasonable if they are done. Those are commanded beside reason in which no cause appears why they ought to be commanded, which yet, if they are done, neither is reason injured nor [justice]{g:iusticia} violated.[^1]
 
 ## ¶2 · 43.5–43.13
 
 > [p. 43] Preceptum ex racione est ut cum criminosi abstinere iubentur; preceptum secundum racionem ut si quis ea que in hoc mundo licite possidet, cuncta pauperibus erogare precipitur; preceptum preter racionem est, sicut quosdam sanctorum patrum legimus multa dicta ab humana racione aliena ad experiendum obediencie virtutem subiectis precepisse, ut siccos stipites donec germina produxerunt irrigare, dura saxa aqua superflua mollire, feroces bestias verbo imperii domare.
 
-[ENGLISH]
+"A precept from reason is as when the criminous are bidden to abstain; a precept according to reason, as if someone is commanded to pay out to the poor all the things which he lawfully [possesses]{g:possidere} in this world; a precept beside reason is as we read that certain of the holy fathers commanded their subjects many things said that were alien to human reason, to try the [virtue]{g:virtus} of [obedience]{g:obediencia}: to water dry stocks until they put forth shoots, to soften hard rocks with water poured over them, to tame fierce beasts by a word of command.[^2]
 
 ## ¶3 · 43.14–43.22
 
 > [p. 43] In hiis ergo que ex racione precipiuntur obedire debitum est, non obedire pena vel culpa; in hiis que secundum racionem precipiuntur obedire meritum est, non obedire venialis infirmitas; in hiis que preter racionem precipiuntur non obedire obedienciam destruit; in hiis que secundum racionem vel preter racionem precipiuntur non obedire obedienciam destruit; in hiis que secundum racionem vel preter racionem precipiuntur non obedire obedienciam ledit.
 
-[ENGLISH]
+"In those things, therefore, which are commanded from reason, to obey is what is owed, not to obey is penalty or fault; in those which are commanded according to reason, to obey is merit, not to obey is venial infirmity; in those which are commanded beside reason, not to obey destroys obedience; in those which are commanded according to reason or beside reason, not to obey destroys obedience; in those which are commanded according to reason or beside reason, not to obey injures obedience."[^3]
 
 ## ¶4 · 43.23–43.28
 
 > [p. 43] Ista dicta huius doctoris oportet sane intelligi, quia si debent regulariter trahi in consequenciam, tunc perversis capitibus quarumcunque religionum ad tantum quod precipiant subditis in maiori parte solicitari esse actus neutros parendum foret illis, dimissa religione christiana; consequens inpossibile.
 
-[ENGLISH]
+These sayings of this doctor must be soundly understood; because, if they are to be drawn, [as a rule]{g:regulariter}, into an inference, then, should the perverse heads of any religions whatever go so far as to command their subjects to be busied for the most part [about] [neutral]{g:neutra} acts, they would have to be obeyed, the Christian [religion]{g:religio} being dismissed; the [consequent]{g:consequens} [is] impossible.[^4]
 
 ## ¶5 · 43.29–43.38
 
 > [p. 43] Item, in actibus bonis de genere ut sunt ieiunium et oracio, non est parendum preposito nisi in mensura librata racione, ergo multo magis in actibus neutris, et per consequens in omni obediencia racionali quoad precipientem et obedientem oportet nedum esse quoad Deum racionem excludentem indifferenciam sed utrobique aput homines. Et argumentum patet quod contingit subditum ad tantum continuare oracionem atque ieiunium quod deficiet nocendo sibi atque ecclesie, ergo multo magis in actibus neutris.
 
-[ENGLISH]
+Again, in acts [good in their kind]{g:bonum-de-genere}, such as fasting and prayer, the [superior]{g:prepositi} is not to be obeyed except in a measure weighed by reason; therefore much more in neutral acts; and consequently, in every reasonable obedience, with respect to the one commanding and the one obeying, there must be not only with respect to God a reason excluding indifference, but [on both sides]{g:utrobique} among men. And the argument is clear [from this], that it may happen that a subject continues prayer and fasting so far that he fails, harming himself and the [church]{g:ecclesia}; therefore much more in neutral acts.[^5]
 
 ## ¶6 · 43.39–44.4
 
 > [p. 43] Item, tenentur clerici subiecti obedire pape sicut religiosi suo preposito privato, sed contingit papam ad [p. 44] tantum onerare suos subditos in hiis que videntur sonare pietatem quod submissio tenderet ad ecclesie detrimentum, ergo a pari vel maiori convenit ex universali pericione privatis prepositis privatos ordines declinare.
 
-[ENGLISH]
+Again, the subject [clerics]{g:clericus} are bound to obey the [pope]{g:papa} as the [religious]{g:religiosi} [are bound to obey] their private superior; now it may happen that the pope [44] burdens his subjects so far, in things that seem to sound of [piety]{g:pietas}, that submission would tend to the detriment of the church; therefore by parity or by the stronger [reason] it is fitting, from universal trial, for the private [orders]{g:ordo} to turn aside from private superiors.[^6]
 
 ## ¶7 · 44.5–44.7
 
 > [p. 44] Argumentum patet ex hoc quod tam plenam potestatem habet papa in quoscunque suos subditos sicut privatus abbas seu prior in suos claustrales.
 
-[ENGLISH]
+The argument is clear from this, that the pope has as full a power over any subjects of his as a private abbot or prior over his [cloisterers]{g:claustrales}.
 
 ## ¶8 · 44.8–44.19
 
 > [p. 44] Et minor patet ex hoc quod papa potest cadere in heresim promovendo ineptos ad beneficia ecclesiastica, spoliare ecclesias de temporalibus et apparenter dispensare cum subditis, racione cuius scandalum oriretur. Sed quis dubitat quin tunc resistendum foret sicut Paulus resistit Petro in longe minoribus Gal. II? ergo per idem resisti debet inperitis prepositis. Nec hoc verti debet in dubium, cum ex ista desidia contingit totum malum ecclesie, quia cece creditur quod prelato precipiente quodcunque non est obedienti periculum sed meritum hoc implere; de meritis autem si quid accidit ut fingitur partim preceptori et sic paulative debilitantur ordines.
 
-[ENGLISH]
+And the minor is clear from this, that the pope can fall into heresy by promoting the unfit to [ecclesiastical benefices]{g:beneficium-ecclesiasticum}, despoil churches of their [temporal goods]{g:temporalia}, and dispense with his subjects in appearance, by reason of which scandal would arise. Now who doubts that then he would have to be resisted, as Paul resisted Peter in far lesser things, Gal. 2? Therefore by the same token unskilled superiors ought to be resisted. Nor ought this to be turned into doubt, since from this [slackness]{g:desidia} comes the whole evil of the church, because it is blindly believed that, whatever a [prelate]{g:prelatus} commands, it is no danger but merit for the one obeying to fulfil it; and of the merits, if anything befalls, it is feigned [to belong] in part to the one commanding; and so little by little the orders are weakened.[^7]
 
 ## ¶9 · 44.20–45.23
 
 > [p. 44] Ideo certum videtur quod non est obediendum contra Christi mandatum sive consilium. Nec fundari potest quod obediendum sit quibuscunque prepositis quicquid preceperint sed precipue de quanto preceperint legem Christi. Unde examinare debet subditus discretus preceptum prepositi, quando videtur declinare a lege Christi vel sua regula, quia aliter foret quilibet prepositus incorrigibilis. Et iste videtur michi sensus beati Bernhardi in sermone de adventu, ubi ponit quinque condiciones rectificantes obedienciam: prima cum opus est rectum, quia non est obediendum contra Deum, secunda cum est voluntarium, quia quod est ex necessitate non est meritorium, tercia cum est purum secundum intencionem sanctam iuxta doctrinam Salvatoris Math. VI, 22: Si oculus tuus fuerit simplex, totum corpus tuum lucidum erit; quarta cum est discretum, cum nimietas vel defectus inficiat, et quinta cum est firmum usque ad finem debitum perseverans; sed que discrecio in parendo precipienti quod est [p. 45] notum vel debet esse notum vergere ad terminum ecclesie? Conceditur ergo cum doctore quod meritorie potest quis obedire preposito in actibus vocatis neutris, salvo semper Christi consilio et precepto, ut quia contingit contemplari manualiter operando et inprudenter prepositi ignoranciam obmutescere faciendo. Ideo valde meritorium est cum dicta circumstancia in talibus obedire, sicut obedierunt sancti monachi suis prioribus; et ne detur scandalum prepositis et fratribus infirmis, non est disputanda racionabilitas precepti prepositi nisi cum maturo moderamine, quando scilicet preceptum non continetur expresse in lege Christi vel regula ordinis, sed distrahendo a cultu Dei non sonat in theosebiam, tunc enim secundum formam correpcionis evangelice debent subditi univoce prelatis resistere, et talis resistencia est vera obediencia nedum Deo quoad legem correpcionis fraterne, sed vocato preposito quia nullus prepositus quitquam precipit nisi bonum analogum precipiat, quia illud est quod omnia appetunt et per consequens cum bonum sit utrique parti fatuitati talis prelati resistere, patet quod resistendo sibi prudenter humiliter obeditur; et sic obedivit Lincolniensis resistendo Romano pontifici, ut patet III huius XL capitulo.
 
-[ENGLISH]
+Therefore it seems certain that there is no obeying against Christ's command or counsel. Nor can it be founded that any superiors whatever are to be obeyed in whatever they command, but especially in so far as they command the [law of Christ]{g:lex-christi}. Hence a discerning subject ought to examine his superior's precept when it seems to decline from the law of Christ or from his rule, because otherwise every superior would be incorrigible.[^8] And this seems to me the [meaning]{g:sensus} of blessed Bernard in the sermon on Advent, where he sets down five conditions rectifying obedience: "the first, when the work is right, because there is no obeying against God; the second, when it is voluntary, because what is from necessity is not meritorious; the third, when it is pure, according to a holy intention, after the teaching of the Saviour, Matt. 6:22: 'If thy eye be single, thy whole body shall be lightsome'; the fourth, when it is discreet, since excess or defect infects [it]; and the fifth, when it is firm, persevering to the due end." Now what discretion is there in obeying one who commands what is [45] known, or ought to be known, to tend to the end of the church?[^9] It is granted, then, with the doctor, that one can meritoriously obey a superior in acts called neutral, Christ's counsel and precept always saved: as, because it is possible to contemplate while working with the hands, and, by doing so, to put to silence the ignorance of a superior [who commands] imprudently. Therefore it is very meritorious, with the said circumstance, to obey in such things, as holy monks obeyed their priors.[^10] And, lest scandal be given to superiors and to weak [brethren]{g:frater}, the reasonableness of the superior's precept is not to be disputed except with ripe moderation, namely when the precept is not contained expressly in the law of Christ or the rule of the order, but, drawing away from the worship of God, does not sound toward *theosebia*; for then, according to the form of [evangelical reproof]{g:correpcio-evangelica}, subjects ought with one voice to resist prelates; and such resistance is true obedience, not only to God, with respect to the law of [fraternal correction]{g:correpcio-fraterna}, but to the so-called superior, because no superior commands anything unless he commands an [analogous]{g:analogum} good, because that is what all things desire. And consequently, since it is good for both parties to resist the folly of such a prelate, it is clear that by resisting him prudently he is humbly obeyed; and so Lincoln obeyed by resisting the Roman pontiff, as is clear from the third [book] of this [work], chapter 40.[^11]
 
 ## ¶10 · 45.24–45.32
 
 > [p. 45] Tercio argumentatur per hoc quod votum religionis est tam meritorium, ut deleat omne peccatum quod invenit in persona que religionem ingreditur et facit quod quitquid post fecerit in gracia sit magis meritorium quam opus factum extra ordinem privatum, licet fiat in gracia; et sic eque bonum de genere ymmo confratrum supportacio et speciale suffragium eorum cum aliis comodis que religiones privatas consecuntur docent religiosorum excellenciam super viventes in seculo.
 
-[ENGLISH]
+Thirdly, it is argued by this: that the [vow]{g:votum} of religion is so meritorious that it blots out every sin it finds in the person who enters religion, and makes whatever he does afterwards in grace more meritorious than a work done outside a private order, although it be done in grace; and so [where the work is] equally good in its kind; indeed, the support of the confreres and their special [suffrage]{g:suffragium}, with the other advantages that follow on private religions, show the excellence of the religious over those living in the [world]{g:seculum}.[^12]
 
 ## ¶11 · 45.34–46.7
 
 > [p. 45] Unde venerabilis Anselmus in De Similitudinibus docens quod opus religiosi ex prima obligacione voluntaria sit voluntarium dicit quod racione maioris fervoris est plus meritorium, ut si Petrus ex vehemencia amicicie obligat se ad dandum pannos singulos Paulo centum, [p. 46] Linus vero nolens se tantum obligare sibi promittit quod forte, si sibi placuerit, dabit sibi aliquid annuatim centum, adhuc Paulus est plus obligatus Petro ex magis grata obediencia quam Linus qui dominatus et insecurus donat tantum; quod ex hoc evidet quod utroque deficiente absolucione annuali Petrus plus peccaret et per consequens plus ex opposito mereretur.
 
-[ENGLISH]
+Hence the venerable Anselm, in *On Likenesses*, teaching that the work of a religious is voluntary from the first voluntary [obligation]{g:obligacio}, says that by reason of greater fervour it is more meritorious: as, if Peter, from vehemence of [friendship]{g:amicicia}, binds himself to give Paul cloths, a hundred, one at a time, [46] but Linus, unwilling to bind himself so far, promises him that perhaps, if it pleases him, he will give him something yearly, a hundred, still Paul is more obliged to Peter, for a more [pleasing]{g:gratus} obedience, than [to] Linus, who, keeping lordship [of his goods] and giving no security, [bestows]{g:donare} only so much; which is evident from this, that if both failed in the yearly discharge, Peter would sin more, and consequently, on the opposite side, would merit more.[^13]
 
 ## ¶12 · 46.8–46.22
 
 > [p. 46] Et eandem sentenciam docet Petrus Comestor in sermone ad religiosos qui sic incipit: Porcio mea domine: Quam salubris, inquit, est obligacio professionis, brevi exemplo perpendere poteris: pater filium habet egrotum qui sanari non potest absque incisione et cauterio. Consulit pater filium utrum ligari velit; ille sanitatem desiderans rogat se ligari et uri; ligatus autem cum ignem et ferrum incipit sentire, clamat, furit et solvi deposcit sed a patre non solvitur donec salvetur. In hunc modum monachus qui se regulari discipline sponte et scienter obligavit, si quid molestie et affliccionis senserit, pacienter sustinebit, qui post temptacionem sustinuisse gaudebit, paciencia enim est quasi farinula Elisei que tocius cibi amaritudinem dulcorabit, ne mors sit in olla; III. Reg. IV. patet historia.
 
-[ENGLISH]
+And Peter Comestor teaches the same [teaching]{g:sentencia} in a sermon to religious which begins thus, *Porcio mea domine*: "How wholesome," he says, "is the obligation of [profession]{g:professio} you can weigh by a short example. A father has a sick son who cannot be healed without cutting and cautery. The father asks the son whether he is willing to be bound; he, desiring health, asks to be bound and burned; and once bound, when he begins to feel the fire and the iron, he cries out, raves, and demands to be loosed; but he is not loosed by his father until he is healed. In this way the monk who has bound himself, of his own accord and knowingly, to the regular discipline, if he feels any trouble and affliction, will bear it patiently, and after the temptation he will rejoice to have borne it; for patience is as it were the little meal of Eliseus, which will sweeten the bitterness of the whole food, lest there be death in the pot." 3 Kings 4: the story is clear.[^14]
 
 ## Notes
+
+[^1]: **S/T.** Hugh of St Victor, continued from 42.18–35 (03-c; LEDGER B03c-4). *Igitur … igitur*: so the print, twice. The sense wants *cur*, "why", as at 43.1 (*cur bona et rationabilia sunt*), and the second clause hardly construes without it (Latin doubt); we translate the print.
+
+[^2]: **S/C.** *Criminosi abstinere iubentur*: those in grave sin bidden to abstain (from the sin, or from communion: the Latin does not say). The second kind is the counsel of Matt. 19:21, "go sell what thou hast, and give to the poor". The tests of obedience are those told of the desert fathers: the dry staff watered until it bore fruit is told of John the Dwarf (*Apophthegmata patrum*; Sulpicius Severus, *Dialogi* I.19) (LEDGER B03d-1, to-verify). *Multa dicta*: "many things said".
+
+[^3]: **T.** The editor's foot to 43.18–28: "hic locus haud dubio corruptus", "this place is without doubt corrupt". The plate (n0054) prints the clauses as transcribed: the third and fourth end alike, and the fourth and fifth begin alike, so Hugh's scheme (what obeying and not obeying are in each kind of command) has been garbled in copying. We translate as printed and do not restore it.
+
+[^4]: **C/T.** *Trahi in consequenciam*: "be drawn into an inference", the canonists' idiom for making a ruling a precedent. *Solicitari esse actus neutros*: so the print, which does not construe; the editor's foot (43.18–28) asks whether *circa actus neutros*, "about neutral acts", was meant, and we translate that reading in brackets. *Consequens inpossibile*: the consequent is impossible, so Hugh's words, taken without restriction, cannot stand.
+
+[^5]: **C.** The first proof that obedience in neutral acts needs a reason. *Utrobique* (CONTEXTUAL): "on both sides", in the one commanding and in the one obeying. *Racionem excludentem indifferenciam*: a reason that takes the act out of indifference, so that obedience is never blind. *Deficiet*: "fails", in body, by excess of prayer and fasting.
+
+[^6]: **C.** The second proof. *Sed contingit*: "now", the minor premiss before *ergo*. *A pari vel maiori*: "by parity or by the stronger [reason]". *Ex universali pericione*: so the print; *pericio*, "trial", is an uncommon word (perhaps for *periclitacione* or *experiencia*), and the phrase is doubtful (Latin doubt). *Declinare*: the private orders should turn aside from superiors who so burden them, as clerics from such a pope.
+
+[^7]: **S/C/T.** *Minor*: the minor premiss of 43.39–44.4, that the pope may so burden his subjects. *Apparenter dispensare*: to grant dispensations that only appear lawful. Gal. 2:11, "I withstood him to the face". *De meritis autem … partim preceptori*: the sense seems to be that blame for anything amiss is laid partly on the one who commands, so that the subject thinks himself safe. *Partim* is the editor's conjecture, with a query, for the manuscript's *palatie* (44.18); we translate it, and the clause stays doubtful (Latin doubt).
+
+[^8]: **C.** *De quanto preceperint legem Christi*: "in so far as they command the law of Christ", the measure of obedience. *Incorrigibilis*: a superior whose commands are never examined could never be reproved.
+
+[^9]: **S/C.** Bernard, "the sermon on Advent": the editor's foot to 44.27 did not find the passage in Bernard's works and compares the sermon *De virtute obedientiae et eius gradibus* (Opp. p. 1714) (LEDGER B03d-2, editor; to-verify). The editor's italics run on through *vergere ad terminum ecclesie?*; we close the quotation at *perseverans*, taking the question as Wyclif's own turn on the five conditions. Matt. 6:22. *Sed que discrecio*: "now", the step before *Conceditur ergo*. *Ad terminum ecclesie*: "to the end of the church", its undoing; perhaps *detrimentum*, as at 44.1 (Latin doubt).
+
+[^10]: **S/C.** *Cum doctore*: with Hugh (43.23). *Contemplari manualiter operando*: the monks' work with the hands, done in contemplation. *Inprudenter prepositi ignoranciam obmutescere faciendo*: after 1 Pet. 2:15, "that by doing well you may put to silence the ignorance of foolish men" (*imprudentium hominum ignorantiam*); the print's adverb *inprudenter* is taken with the superior's commanding.
+
+[^11]: **G/C/S.** *Theosebiam*: Greek θεοσέβεια, the worship of God, kept as Wyclif writes it. *Univoce*: "with one voice", the editor's correction of the manuscript's *vince* (45.15). *Frater* (CONTEXTUAL): "brethren", the weak members of the house. *Vocato preposito*: "the so-called superior". *Bonum analogum*: good taken analogically, the common object of every appetite: "the good is that which all things desire" (Aristotle, *Eth. Nic.* I.1, 1094a3; LEDGER B03d-3, to-verify). *III huius XL capitulo*: *De civ. dom.* I, ch. 40 (the editor's foot to 45.23, "De Civili Dominio I, 308"), on this site 40-c (Poole p. 308), where Grosseteste, summoned to the curia of Innocent IV, appeals from it (LEDGER B03d-4, verified against our chunk).
+
+[^12]: **C/S.** The third objection. The vow of religion that blots out every sin is the teaching that profession is like a second baptism (so Thomas, *ST* II-II q. 189 a. 3 ad 3; LEDGER B03d-5, to-verify). *Eque bonum de genere*: elliptical: of two works equally good in their kind, the religious' is the more meritorious. *Confratrum supportacio*: the support of the brethren of the house; *speciale suffragium*: their special prayers for one another.
+
+[^13]: **S/C.** Anselm, *De similitudinibus*: the editor's foot to 45.36, "I have not been able to find this place in the *Similitudines*" (LEDGER B03d-6, editor; to-verify). *Ex prima obligacione voluntaria*: the vow, once freely made, makes every later work under it voluntary. *Pannos singulos … centum*: "cloths, a hundred, one at a time"; the figures of the example are hard to follow, and we keep them as they stand. *Dominatus*: "keeping lordship", from *dominari*: Linus keeps his goods in his own power. *Absolucio annualis*: "the yearly discharge", the payment, not absolution.
+
+[^14]: **S/C/T.** Peter Comestor, a sermon to religious beginning *Porcio mea domine* (Ps. 118:57, "O Lord, my portion"): the editor's foot to 46.8, "Petri Comestoris Sermo L Synodicus", PL 198, 1842 (LEDGER B03d-7, editor; the wording to-verify). *Sentencia* (CONTEXTUAL): "teaching". The editor's foot to 46.14 reads "rightly: *se ligari, incidi et uri*", "to be bound, cut and burned"; the print lacks *incidi*. The little meal of Eliseus is 4 Kings 4:38–41 (Douay), "Death is in the pot … And there was now no bitterness in the pot"; the print's *III. Reg.* stands for the fourth book.
 
 ## Transcription notes
 
 - **Plate readings** (CONVENTIONS §3.4; page · reading · note):
   - 46: *affliccionis* (print affliccionis (fl lig + cc)) [SUB]
+  - 43.18–23: the repeated clauses stand so on the plate (n0054); see n. 3.
+  - The foot of p. 44 read on the plate (n0055): the source note to 44.27 ends "Opp. p. 1714"; 44.3 Cod. *mar* (abbreviated).
+- **Margin matter not reproduced:** the editor's English abstract; the folio sigla (1ᵃ, 1ᵇ …) and section letters (A).
+- **Variants** (complete against the page-foot apparatus): 43.15 Cod. *que*; Cod. *ergo* (the printed words not named); 43.18–28 "Hic locus haud dubio corruptus", and for *esse actus neutros* (43.26–27) "an *circa actus neutros*?" (n. 3, 4); 44.3 *maiori*: Cod. *mar*; 44.11 *oriretur*: Cod. *orietur*; 44.14 *Nec hoc verti debet in dubium*: Cod. *Nec habet verbi debet dubium*; 44.18 *partim* (?): Cod. *palatie* (n. 7); 45.8 *obedierunt*: Cod. *obediunt*; 45.15 *univoce*: Cod. *vince*; 46.14 "Recte: *se ligari, incidi et uri*" (n. 14); 46.15 *incipit*: Cod. *dicit*, "correxi"; *solvi*: Cod. *solvisse*, "correxi"; 46.19 *qui post*: Cod. *que post*; *gaudebit*: Cod. *gaudebat*. The foot to 46.24–25 belongs to 03-e.
+- **Editor's source notes:** 42.19 Hugh of St Victor (see 03-c); 44.27 not found in Bernard; cf. *Serm. de virtute obedientiae et eius gradibus*, Opp. p. 1714; 45.23 *De civ. dom.* I, 308; 45.36 not found in Anselm's *Similitudines*; 46.8 Peter Comestor, *Sermo L Synodicus*, PL 198, 1842.
+- **Stood by rule** (both OCR witnesses garbled; the transcription stands): p. 43 *aliena* (*ab humana racione aliena*). The run p. 42 *locuntur,* falls in 03-c.
+- The editor's italics on these pages are followed: Hugh of St Victor to *ledit* (43.22); Bernard's five conditions with Matt. 6:22 (closed at *perseverans*, n. 9); Peter Comestor from *Porcio mea domine* to *in olla*. Anselm's point, *quod racione maioris fervoris est plus meritorium* (45.37), is italicised but given in indirect speech, so it is not quoted.

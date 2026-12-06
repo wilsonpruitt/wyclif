@@ -119,3 +119,6 @@
 - W3 checks: connectives 36/0; ledger 20 rows (16 verified, 4 untraced: B02d-2, B02e-4, B03b-2, B03b-4), 20 note
   fixes. B02d-4 = Gratian's dictum after C. 17 q. 4 c. 43 → 02-d 27.14/27.18 emended after Gratian (*ab Apostolo …
   tempus redimere*; *non dico reddantur*), T note "our emendation" (coordinator). B03a-5 *IV huius* = Book II c. 13.
+- W4 done (03-c–03-e, Opus ≈ 0.26M; 39 notes; 15 B rows; 11 glossary rows). Accepted: 49.3 *perceperunt* (ours, MS
+  *percepero*); raw margin-OCR scaffold line removed from 03-e; 41.9 supply "[last in] rest" after Grosseteste (ours);
+  43.18–23 garbled clauses = print (plate n0054); 43.26 Loserth's *circa* in brackets.

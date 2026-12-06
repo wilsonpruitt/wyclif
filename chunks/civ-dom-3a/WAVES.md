@@ -3,7 +3,7 @@
 - [x] W1: 01-a 01-b 01-c (chapter I, 2026-12-01)
 - [x] W2: 02-a 02-b 02-c  (3515 words)
 - [x] W3: 02-d 02-e 03-a 03-b  (3702 words)
-- [ ] W4: 03-c 03-d 03-e  (3125 words)
+- [x] W4: 03-c 03-d 03-e  (3125 words)
 - [ ] W5: 04-a 04-b 04-c  (3329 words)
 - [ ] W6: 05-a 05-b 05-c  (3639 words)
 - [ ] W7: 05-d 05-e 06-a 06-b  (3906 words)
