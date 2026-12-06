@@ -197,3 +197,6 @@
   Jerome Ep. 52 quote bounds kept (editor's italics; note says Jerome's words end at *dominos*).
 - W17 done (12-c–12-e, Opus ≈ 0.36M; 45 notes; 21 B rows, 10 already verified; 15 glossary rows). Chapter XII done.
   Accepted *hec* 203.15 (after Gratian), *deobligat* 204.29, *existo* 209.9 (print splits it), *lendes* 213.37 (ours).
+- W17 checks: connectives 54/2; ledger 21 rows (1 untraced), note fixes. 205.38 FitzRalph "III c. 3" fits c. 13
+  (Poole 402). John's *Sol, luna* sermon = *Legenda aurea* c. 9 (saved). ⚠ Stage 9: B12a-5 Book I half (untraced in W16)
+  is probably *De civ. dom.* I c. 20, p. 142 (per RESULTS-17 B12d-1) — update 12-a's note then.
