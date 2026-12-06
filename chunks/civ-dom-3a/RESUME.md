@@ -154,3 +154,7 @@
   not] (ours, T). 110.36 *in ordinata* is two words on the plate = the print; bt untouched, English reads *inordinata* (note).
 - W10 done (08-c–08-e, Opus ≈ 0.25M; 38 notes; 29 B rows; 14 glossary rows). Accepted 120.6 *proporcionaliter* + five
   bracketed supplies (ours, T). Apparatus missing on pp. 118, 123 (plate-read). Chapter VIII complete.
+- W9 checks: connectives 43/1; ledger 49 rows (40 verified, 3 untraced), 50 note fixes. Grosseteste *Dictum* 94 is the
+  source of 08-a ¶¶2–6 and 112.33–113.4 (Westermann–Goering transcript, ordered-universe.com). **English emended after
+  it (§ 5, ours, T):** *minimus*→excessive, *moraliter*→materially (08-a); *auferre*→confer, *evidentes*→instructive
+  (08-b). Kept print: "Augustine" at 102.4 (= Gregory, note), Leo *operibus*, Maximus *Aliter*, Bede quote marks.
