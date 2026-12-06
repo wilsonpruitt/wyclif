@@ -213,3 +213,6 @@
   notes that send *capitulo II* to ch. 2.
 - W20 done (14-b–14-d, Opus ≈ 0.34M; 46 notes; 38 B rows, 26 verified; 7 glossary rows). 246.19 English emended after
   Gratian *minime* (print makes nonsense; ours, T). Three passages the editor gives to canons are Gratian's dicta.
+- W20 checks: connectives 39/1; ledger 38 rows (3 untraced), note fixes. Ordinary glosses read on page images (Rome
+  1582/1584; sources/aux/glossa-plates): 241.14 *Bernhardus* = Bernard of Parma on X 3.26.9; 248.10 gloss on C. 12 q. 1.
+  Dig. 41.4.7.3, not 18.1.6.1. CARD: "II" = XI holds for Book I too.
