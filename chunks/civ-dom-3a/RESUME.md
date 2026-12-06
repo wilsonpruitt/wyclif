@@ -106,3 +106,7 @@
 
 ## Stage 7 (Opus translators; Sonnet connectives; Opus ledger) — plan `WAVES.md`
 - W2 translating (02-a–02-c).
+- W2 done (02-a–02-c, Opus ≈ 0.30M; 46 notes; 24 B rows; 14 glossary rows ruled, incl. *seculum* vs cloister = the world,
+  logical *specifice*, *stat* + inf. = it is possible). Doubts left as printed with notes: 15.2, 16.4 *mamona*, 17.5–6,
+  18.30, 20.13–14, 21.18, 22.36. Editor's "p. 459" for Book I ch. 44 (13.25) ≠ Poole (p. 394): note cites 44-a.
+- W3 translating (02-d–03-b); W2 connectives (Sonnet) + ledger (Opus) running.

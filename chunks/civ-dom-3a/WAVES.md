@@ -1,7 +1,7 @@
 # Translation waves — *De civili dominio* III, tome 1 (stage 7; ≤4 chunks / ≤~4.3K Latin words per Opus agent)
 
 - [x] W1: 01-a 01-b 01-c (chapter I, 2026-12-01)
-- [ ] W2: 02-a 02-b 02-c  (3515 words)
+- [x] W2: 02-a 02-b 02-c  (3515 words)
 - [ ] W3: 02-d 02-e 03-a 03-b  (3702 words)
 - [ ] W4: 03-c 03-d 03-e  (3125 words)
 - [ ] W5: 04-a 04-b 04-c  (3329 words)
