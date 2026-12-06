@@ -177,3 +177,5 @@
 - W13 checks: connectives 48/2; ledger 32 rows (27 verified, 3 untraced, 2 editor), 29 note fixes. 156.20 = Bede *In
   Luc.* I (PL 92, 307), Cod. *ut in mirum* = Bede's *ut nimirum* (note); 154.19 Jerome Ep. 55; 159.18 Aug. tract. 116.
   10-d *dictus doctor* = FitzRalph. Aquinas II-II qq. 61–78 + Chrysostom hom. 88 saved in sources/aux.
+- W14 done (10-e–11-a, Opus ≈ 0.30M; 52 notes; 27 B rows; 25 glossary rows). Chapter X done. Apparatus OCR missing on
+  pp. 164, 168–172, 177 (all plate-read). Accepted *semiviros* (editor's foot), print *dignatur* kept, supplies (ours).
