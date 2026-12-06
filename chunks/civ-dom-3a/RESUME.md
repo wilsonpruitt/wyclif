@@ -131,3 +131,7 @@
 - W5 checks: connectives 36/0; ledger 16 rows (15 verified), 19 note fixes. 04-a: MS *De speculo peccatorum* restored in
   the English against Loserth's *monachorum* (= *Speculum peccatoris*, PL 40, 991; T note). Bede = *De mand. div.* c. 20
   (body keeps the print's "2", note). *De vera rel.* "XXIX" = c. 16 throughout.
+- W6 done (05-a–05-c, Opus ≈ 0.29M; 48 notes; 14 B rows; 13 glossary rows). Accepted: 61.2 supply [not] (ours);
+  italics bounds departures noted. **Ruling (coordinator):** the card's "modern references" covers book names: 1–2 Sam.,
+  1–2 Kgs, 1–2 Chr., Ezra/Neh.; psalms Vulgate numbering. Conformed 02-a, 03-d, 03-e, 05-b (11 lines); CARD updated.
+  ⚠ Other volumes are mixed (civ-dom-1, off. reg. Douay+modern): a cross-volume conform is a separate decision.
