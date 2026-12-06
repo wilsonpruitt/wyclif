@@ -226,3 +226,6 @@
   (stop → comma, plate); 15-a Latin patched; queue 0. Accepted 265.13 *enim dacio*, 276.12 *[in]conveniens* (ours).
 - W22 checks: connectives 41/0; ledger 32 rows, 9 note fixes. 276.7 English follows Cod. *II q. VII* (C. 2 q. 7, Paul
   of Dyaclina; Wyclif's own use in II c. 7) against the editor's conjectured *XXXII q. V, Ad Deum* (§ 5.2, T).
+- W23 done (15-e–15-h, Opus ≈ 0.10M reported; 53 notes; 24 B rows, 22 verified; 18 glossary rows). bt fix p. 285.34
+  *hu-* (was *humi-* → joined *humimilitatis*); queue 0. Accepted 286.14 Cod. *Et credo*, 284.22 *hominem* (ours).
+  ⚠ Stage 9: 284.36 print *opera Trinitatis non sunt indivisa ad extra* contradicts the axiom — check the plate/MS sense.
