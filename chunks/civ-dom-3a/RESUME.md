@@ -150,3 +150,5 @@
 - W8 checks: connectives 44/0; ledger 30 rows (20 verified, 3 untraced, rest editor), 31 note fixes. **100.3–5 emended
   in the English** ("to [deny]" for *asserere*; T note): context fixes the sense, plate has no help (CONVENTIONS § 5:
   makes Wyclif contradict himself). *Doctor solemnis* (B07a-3) left open: Wyclif's title for Henry of Ghent elsewhere.
+- W9 done (07-d–08-b, Opus ≈ 0.31M; 57 notes; 49 B rows; 30 glossary rows). Accepted 103.17 *pre inedia*, 113.11 [and
+  not] (ours, T). 110.36 *in ordinata* is two words on the plate = the print; bt untouched, English reads *inordinata* (note).
