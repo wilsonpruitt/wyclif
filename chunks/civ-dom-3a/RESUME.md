@@ -270,3 +270,7 @@
   p. 374.10 *contra* (no hyphen on the plate; was *contra-* → joined *contravenit*); bplus decision 374/303 re-keyed to
   304 (*con-/strui* across 374–375); queue 0. Open in W30 rows: *Quia quorundam* houses-and-fields; *Quia vir reprobus*
   (Raynaldus not on disk); 375.21 *XXXIX huius capitulo* (Summa count: *huius* may be I — test I ch. 39).
+- W30 checks: connectives 31/0; ledger 18/18 verified, note fixes. Houses-and-fields and Judea estates are in *Quia vir
+  reprobus* (Bull. Franc. V no. 820, pp. 411–412; now in `sources/aux/`), so Wyclif's *Quia quorundam* there is a
+  misnamed title. 375.21 *XXXIX* = Book I ch. 20 (p. 139), numeral unexplained. ⭐ STAGES 7–8 COMPLETE for tome 1.
+  NEXT (stage 9, Wilson's scope call): the ⚠ items logged above, 01-a headnote, then stage 10 site.
