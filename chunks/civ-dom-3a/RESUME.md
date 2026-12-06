@@ -152,3 +152,5 @@
   makes Wyclif contradict himself). *Doctor solemnis* (B07a-3) left open: Wyclif's title for Henry of Ghent elsewhere.
 - W9 done (07-d–08-b, Opus ≈ 0.31M; 57 notes; 49 B rows; 30 glossary rows). Accepted 103.17 *pre inedia*, 113.11 [and
   not] (ours, T). 110.36 *in ordinata* is two words on the plate = the print; bt untouched, English reads *inordinata* (note).
+- W10 done (08-c–08-e, Opus ≈ 0.25M; 38 notes; 29 B rows; 14 glossary rows). Accepted 120.6 *proporcionaliter* + five
+  bracketed supplies (ours, T). Apparatus missing on pp. 118, 123 (plate-read). Chapter VIII complete.
