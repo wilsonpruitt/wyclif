@@ -236,3 +236,5 @@
   *sunt indivisa*. Kept as printed with the evidence in 15-g n6; an emendation would be doctrinal, so his decision.
 - W24 done (15-i–16-b, Opus ≈ 0.34M; 62 notes; 21 B rows, 12 verified; 15 glossary rows). Chapter XV done. Accepted
   297.14 *conduccionem* (Matt. 20 proof), supplies 303.9, 304.16 (ours). No transcription slips.
+- W24 checks: connectives 53/1; ledger 8 to-verify → 5 verified, 3 untraced (seven sacks B15i-3; FitzRalph *Summa* VII
+  B16b-9 — chs. 1–13 unread, ~6 pp. on the 1512 plates, stage 9 may close it; *primo huius capitulo* B16a-3).
