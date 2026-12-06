@@ -29,6 +29,6 @@
 - [x] W27: 17-b 17-c 17-d  (3752 words)
 - [x] W28: 17-e 17-f 17-g 18-a  (4209 words)
 - [x] W29: 18-b 18-c 18-d  (3688 words)
-- [ ] W30: 18-e 18-f  (2659 words)
+- [x] W30: 18-e 18-f  (2659 words)
 
 Per wave (WORKFLOW stage 8): ledger check (Opus, § C2) + connectives (Sonnet, § B2) + glossary conform + lint, then commit.

@@ -265,3 +265,8 @@
   — with *usurarius* now ruled this book's form for "user", recast that note as a spelling, not an emendation.
 - W29 checks: connectives 41/0; ledger 26/26 verified, 13 note fixes + 17-g n9 page (251). All four "unfound" Augustine
   places found (Wyclif's *Contra Donatistas* = *Contra Adimantum* 20.1). 361.6 blank = ch. 13 (230, 232).
+- W30 done (18-e–18-f, Opus ≈ 0.27M; 36 notes; 18 B rows; 19 glossary rows). ⭐ STAGE 7 COMPLETE: all 99 chunks
+  translated, lint clean, tome 1 ends at 376.26 with ch. XVIII. 369.6 follows Cod. *sequitur* (§ 5.2, T). bt fix
+  p. 374.10 *contra* (no hyphen on the plate; was *contra-* → joined *contravenit*); bplus decision 374/303 re-keyed to
+  304 (*con-/strui* across 374–375); queue 0. Open in W30 rows: *Quia quorundam* houses-and-fields; *Quia vir reprobus*
+  (Raynaldus not on disk); 375.21 *XXXIX huius capitulo* (Summa count: *huius* may be I — test I ch. 39).

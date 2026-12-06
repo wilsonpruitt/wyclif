@@ -261,6 +261,7 @@ set `status: translated`; lint; report.
    Wave 27 (17-b–17-d): emendations ours: *declinacione* 331.27, *quamvis* 337.10 and *transigimus* 337.36 (after FitzRalph), *utitur* 339.5; supply 331.6 · 1 Tim. 6:17 *prestat* = giveth where the argument rests on *ad fruendum* (the lending sense only where Wyclif argues from lending) · full list in GLOSSARY.
    Wave 28 (17-e–18-a): *prefeccio* (God's setting man over things) setting-over, untagged · *victularius* victualler · *celeste commercium* heavenly commerce · *usus iuris / facti* use of right / of fact · *gladius bis acutus* two-edged sword · supply 350.1 (ours) · full list in GLOSSARY.
    Wave 29 (18-b–18-d): *usurarius* = user (of a law, or the civil user of goods beside the civil lord), never usurer: this book's form of *usuarius* · supply [not] 362.37 (ours; the proof at 362.41 requires it) · full list in GLOSSARY.
+   Wave 30 (18-e–18-f): *predia* estates · *proprietas evangelica* evangelical property · *potestas civiliter / evangelice coactiva* power coercive civilly / evangelically · *tradicio sathane* delivering to Satan · 369.6 follows Cod. *sequitur* against the editor's supplied *non* (§ 5.2, T) · full list in GLOSSARY.
    Expected and without rows yet (render sensibly, untagged, propose): *possidere / possessio*, *proprietas*
    (ownership), *usus / usufructus*, *communicacio bonorum*, *tyrannus*, *servitus*, *excommunicacio*,
    *dotacio*. The argument turns on **who holds what *iuste simpliciter* and who *civiliter* or
