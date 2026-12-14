@@ -1,0 +1,319 @@
+from	cue	to_as_printed	to	kind	status	note	comment	chunk
+wyclif.eucharistia:1.2–2.5	a miracle Gregory himself relates (*narratum a beato Gregorio*), presumably *Dialogues* IV (the Latin makes him the narrator, not the subject, so not the matron story told of him by his biographers)	Gregory		source	editor	4	ledger Kprola-1; author gregory; author only	wyc-eucharistia-prol-a
+wyclif.eucharistia:1.2–2.5	decree on spilt blood = *De cons.* D. 2 c. 27 *Si per negligenciam*	D. 2 c. 27	gratian.decretum:D. 2 c. 27	source	verified	6	ledger Kprola-2; author gratian	wyc-eucharistia-prol-a
+wyclif.eucharistia:1.2–2.5	*Ego Berengarius* = *De cons.* D. 2 c. 42	D. 2 c. 42	gratian.decretum:D. 2 c. 42	source	verified	7	ledger Kprola-3; author gratian	wyc-eucharistia-prol-a
+wyclif.eucharistia:1.2–2.5	Jerome's decree = *De cons.* D. 2 c. 49 *Dupliciter*	Jerome		source	verified	8	ledger Kprola-4; author jerome; author only	wyc-eucharistia-prol-a
+wyclif.eucharistia:1.2–2.5	Jerome's decree = *De cons.* D. 2 c. 49 *Dupliciter*	D. 2 c. 49	gratian.decretum:D. 2 c. 49	source	verified	8	ledger Kprola-4; author gratian	wyc-eucharistia-prol-a
+wyclif.eucharistia:2.6–3.5	Bernard: the hands that formed heaven and earth were crucified	Bernard		source	verified	13	ledger Kprola-5; author bernard; author only	wyc-eucharistia-prol-a
+wyclif.eucharistia:3.7–3.24	Augustine on "no accident without a subject"	Augustine		source	verified	15	ledger Kprola-7; author augustine; author only	wyc-eucharistia-prol-a
+wyclif.eucharistia:3.7–3.24	Hugh of St Victor, presumably *De sacramentis* II.8	Hugh of St Victor		source	verified	16	ledger Kprola-8; author hugh; author only	wyc-eucharistia-prol-a
+wyclif.eucharistia:3.25–4.25	III Decretals = X 3.41.6 *Cum Marthe*, three opinions on the water in the chalice	X 3.41.6	decretals.x:3.41.6	source	verified	19	ledger Kprola-9; author decretals	wyc-eucharistia-prol-a
+wyclif.eucharistia:3.25–4.25	the order of knowing = Aristotle *Post. An.* II.1	Aristotle Post. An. II.1	aristotle.post-an:II.1	source	verified	21	ledger Kprola-10; author aristotle	wyc-eucharistia-prol-a
+wyclif.eucharistia:4.26–6.2	Scotus, Henry (of Ghent?) and FitzRalph hold *Ego Berengarius* not abrogated (ch. 5)	Scotus		adversary	verified	1	ledger Kprolb-1; author scotus; author only	wyc-eucharistia-prol-b
+wyclif.eucharistia:4.26–6.2	Scotus, Henry (of Ghent?) and FitzRalph hold *Ego Berengarius* not abrogated (ch. 5)	FitzRalph		adversary	verified	1	ledger Kprolb-1; author fitzralph; author only, work not named	wyc-eucharistia-prol-b
+wyclif.eucharistia:4.26–6.2	*Ego Berengarius* = *De cons.* D. 2 c. 42	D. 2 c. 42	gratian.decretum:D. 2 c. 42	source	verified	1	ledger Kprolb-2; author gratian	wyc-eucharistia-prol-b
+wyclif.eucharistia:4.26–6.2	Lombard *Sent.* IV; Bonaventure *In IV Sent.*	Lombard Sent. IV	lombard.sent:IV	source	verified	4	ledger Kprolb-3; author lombard	wyc-eucharistia-prol-b
+wyclif.eucharistia:4.26–6.2	Lombard *Sent.* IV; Bonaventure *In IV Sent.*	Bonaventure In IV Sent.	bonaventure.in-iv-sent	adversary	verified	4	ledger Kprolb-3; author bonaventure	wyc-eucharistia-prol-b
+wyclif.eucharistia:4.26–6.2	Anselm: an accident cannot be without a subject	Anselm		source	verified	5	ledger Kprolb-4; author anselm; author only	wyc-eucharistia-prol-b
+wyclif.eucharistia:4.26–6.2	Augustine on quantity	Augustine		source	verified	5	ledger Kprolb-5; author augustine; author only	wyc-eucharistia-prol-b
+wyclif.eucharistia:4.26–6.2	Thomas *ST* III q. 75 a. 2 (three-membered argument, porism, "heretical")	Thomas ST III q. 75 a. 2	thomas.st:III.q75a2	adversary	verified	7	ledger Kprolb-6; author thomas	wyc-eucharistia-prol-b
+wyclif.eucharistia:4.26–6.2	Innocent III's decretal = *Firmiter* (Lateran IV c. 1; X 1.1.1)	X 1.1.1	decretals.x:1.1.1	source	verified	9	ledger Kprolb-7; author decretals	wyc-eucharistia-prol-b
+wyclif.eucharistia:6.3–6.29	Gregory on the paschal lamb = *Hom. in Evang.* 22	Gregory Hom. in Evang. 22	gregory.hom-in-evang:22	source	verified	10	ledger Kprolb-8; author gregory	wyc-eucharistia-prol-b
+wyclif.eucharistia:6.3–6.29	Rabanus	Rabanus		source	verified	14	ledger Kprolb-9; author rabanus; author only	wyc-eucharistia-prol-b
+wyclif.eucharistia:7.1–8.3	Augustine, "the bread is the body of Christ"	Augustine		source	verified	18	ledger Kprolb-10; author augustine; author only	wyc-eucharistia-prol-b
+wyclif.eucharistia:8.4–8.29	a miracle of Ambrose	Ambrose		source	verified	22	ledger Kprolb-11; author ambrose; author only	wyc-eucharistia-prol-b
+wyclif.eucharistia:8.4–8.29	Thomas on discrete angelic time = *ST* I q. 53 a. 3	Thomas ST I q. 53 a. 3	thomas.st:I.q53a3	adversary	verified	24	ledger Kprolb-12; author thomas	wyc-eucharistia-prol-b
+wyclif.eucharistia:8.30–10.18	the decree of Nicholas = *Ego Berengarius*, *De cons.* D. 2 c. 42	D. 2 c. 42	gratian.decretum:D. 2 c. 42	source	verified	2	ledger Kprolc-2; author gratian	wyc-eucharistia-prol-c
+wyclif.eucharistia:8.30–10.18	Augustine against the Donatists	Augustine		source	verified	3	ledger Kprolc-3; author augustine; author only	wyc-eucharistia-prol-c
+wyclif.eucharistia:8.30–10.18	Damascene = *De fide orthodoxa* IV.13	Damascene		source	verified	7	ledger Kprolc-5; author damascene; author only	wyc-eucharistia-prol-c
+wyclif.eucharistia:11.2–11.16	the three-membered distinction from Lombard *Sent.* IV d. 8	Lombard Sent. IV d. 8	lombard.sent:IV d. 8	source	verified	1	ledger K01a-2; author lombard	wyc-eucharistia-01-a
+wyclif.eucharistia:17.23–17.30	17.23–30 quotes Augustine, *In Ioh. tract.* 26	Augustine In Ioh. tract. 26	augustine.in-ioh-tract:26	source	verified	9	ledger K01b-1; author augustine	wyc-eucharistia-01-b
+wyclif.eucharistia:18.14–18.20	the eaten one changing the eater: Augustine, *Conf.* VII.10	Augustine Conf. VII.10	augustine.confessiones:VII.10	source	verified	13	ledger K01b-3; author augustine	wyc-eucharistia-01-b
+wyclif.eucharistia:19.19–20.17	Gregory relates a host miracle	Gregory		source	editor	4	ledger K01c-1; author gregory; author only	wyc-eucharistia-01-c
+wyclif.eucharistia:20.18–20.28	no bodily eye, even glorified or Christ's own, sees Christ's body in the host: Thomas *ST* III q. 76 a. 7	Thomas ST III q. 76 a. 7	thomas.st:III.q76a7	adversary	verified	7	ledger K01c-2; author thomas	wyc-eucharistia-01-c
+wyclif.eucharistia:22.21–24.9	*Nos autem sub specie* = *De cons.* D. 2 c. 41, under Augustine's name	D. 2 c. 41	gratian.decretum:D. 2 c. 41	source	verified	4	ledger K01d-1; author gratian	wyc-eucharistia-01-d
+wyclif.eucharistia:22.21–24.9	*Nos autem sub specie* = *De cons.* D. 2 c. 41, under Augustine's name	Augustine		source	verified	4	ledger K01d-1; author augustine; author only	wyc-eucharistia-01-d
+wyclif.eucharistia:22.21–24.9	*Forte dicis* = *De cons.* D. 2 c. 43, under Ambrose's name	D. 2 c. 43	gratian.decretum:D. 2 c. 43	source	verified	5	ledger K01d-2; author gratian	wyc-eucharistia-01-d
+wyclif.eucharistia:22.21–24.9	*Forte dicis* = *De cons.* D. 2 c. 43, under Ambrose's name	Ambrose		source	verified	5	ledger K01d-2; author ambrose; author only	wyc-eucharistia-01-d
+wyclif.eucharistia:22.21–24.9	*Prima quidem* = *De cons.* D. 2 c. 44	D. 2 c. 44	gratian.decretum:D. 2 c. 44	source	verified	6	ledger K01d-3; author gratian	wyc-eucharistia-01-d
+wyclif.eucharistia:22.21–24.9	*Non hoc corpus* = *De cons.* D. 2 c. 45 (plate), from Augustine *Enarr. in Ps.* 98	D. 2 c. 45	gratian.decretum:D. 2 c. 45	source	verified	7	ledger K01d-4; author gratian	wyc-eucharistia-01-d
+wyclif.eucharistia:22.21–24.9	*Non hoc corpus* = *De cons.* D. 2 c. 45 (plate), from Augustine *Enarr. in Ps.* 98	Augustine Enarr. in Ps. 98	augustine.enarr-in-ps:98	source	verified	7	ledger K01d-4; author augustine	wyc-eucharistia-01-d
+wyclif.eucharistia:24.10–24.18	Pius on spilled blood = *De cons.* D. 2 c. 27	D. 2 c. 27	gratian.decretum:D. 2 c. 27	source	verified	8	ledger K01d-5; author gratian	wyc-eucharistia-01-d
+wyclif.eucharistia:25.19–27.19	*Ego Berengarius* = *De cons.* D. 2 c. 42	D. 2 c. 42	gratian.decretum:D. 2 c. 42	source	verified	1	ledger K01e-1; author gratian	wyc-eucharistia-01-e
+wyclif.eucharistia:25.19–27.19	Gregory text = *De cons.* D. 2 c. 34	Gregory		source	verified	5	ledger K01e-3; author gregory; author only	wyc-eucharistia-01-e
+wyclif.eucharistia:25.19–27.19	Gregory text = *De cons.* D. 2 c. 34	D. 2 c. 34	gratian.decretum:D. 2 c. 34	source	verified	5	ledger K01e-3; author gratian	wyc-eucharistia-01-e
+wyclif.eucharistia:25.19–27.19	*Ecce ego dico* = *Decr.* I D. 95 c. 6 (Jerome)	D. 95 c. 6	gratian.decretum:D. 95 c. 6	source	verified	9	ledger K01e-5; author gratian	wyc-eucharistia-01-e
+wyclif.eucharistia:25.19–27.19	*Ecce ego dico* = *Decr.* I D. 95 c. 6 (Jerome)	Jerome		source	verified	9	ledger K01e-5; author jerome; author only	wyc-eucharistia-01-e
+wyclif.eucharistia:28.22–29.9	Jerome, *ad Hedibiam*, *Opp.* II, 824	Jerome		source	editor	22	ledger K01e-7; author jerome; author only	wyc-eucharistia-01-e
+wyclif.eucharistia:29.10–29.24	*Cum Marthe* = X 3.41.6	X 3.41.6	decretals.x:3.41.6	source	verified	25	ledger K01e-8; author decretals	wyc-eucharistia-01-e
+wyclif.eucharistia:29.25–30.5	Thomas *ST* III q. 77; *In IV Sent.* d. 10 q. 1 a. 2	Thomas ST III q. 77	thomas.st:III.q77	adversary	verified	2	ledger K02a-1; author thomas	wyc-eucharistia-02-a
+wyclif.eucharistia:30.6–31.20	Scotus, *De Eucharistia* (Lyon 1639), scholium III	Scotus De Eucharistia	scotus.de-eucharistia	adversary	editor	3	ledger K02a-2; author scotus	wyc-eucharistia-02-a
+wyclif.eucharistia:30.6–31.20	*De cons.* D. 2 c. 42	D. 2 c. 42	gratian.decretum:D. 2 c. 42	source	verified	6	ledger K02a-3; author gratian	wyc-eucharistia-02-a
+wyclif.eucharistia:33.1–33.8	*Omnia quecunque* = *De cons.* D. 2 c. 74; *De apost.* p. 64	D. 2 c. 74	gratian.decretum:D. 2 c. 74	source	verified	16	ledger K02a-7; author gratian	wyc-eucharistia-02-a
+wyclif.eucharistia:33.9–33.19	*Qui manducant* = *De cons.* D. 2 c. 58	D. 2 c. 58	gratian.decretum:D. 2 c. 58	source	verified	17	ledger K02a-8; author gratian	wyc-eucharistia-02-a
+wyclif.eucharistia:33.9–33.19	source of c. 58 = Augustine, *Sermo* 272	Augustine Sermo 272	augustine.sermo:272	source	verified	17	ledger K02a-9; author augustine	wyc-eucharistia-02-a
+wyclif.eucharistia:33.20–33.26	Hilary = *De cons.* D. 2 c. 79	Hilary		source	verified	18	ledger K02a-10; author hilary; author only	wyc-eucharistia-02-a
+wyclif.eucharistia:33.20–33.26	Hilary = *De cons.* D. 2 c. 79	D. 2 c. 79	gratian.decretum:D. 2 c. 79	source	verified	18	ledger K02a-10; author gratian	wyc-eucharistia-02-a
+wyclif.eucharistia:36.24–38.21	*in Beringario* = *Ego Berengarius*, *De cons.* D. 2 c. 42	D. 2 c. 42	gratian.decretum:D. 2 c. 42	source	verified	8	ledger K02c-2; author gratian	wyc-eucharistia-02-c
+wyclif.eucharistia:38.30–40.3	Bernard, sermon on the Exaltation of the Cross, inc. *De virga Jesse*; Loserth: rather *De duobus discipulis euntibus in Emaus* (*Opp.* p. 1555)	Bernard		source	verified	11	ledger K02c-3; author bernard; author only	wyc-eucharistia-02-c
+wyclif.eucharistia:40.27–41.16	Augustine, *De doctrina christiana* IV (*Opp.* III.1, p. 70)	Augustine De doctrina christiana IV	augustine.de-doctr-chr:IV	source	verified	4	ledger K02d-1; author augustine	wyc-eucharistia-02-d
+wyclif.eucharistia:45.30–46.12	Augustine: God just by justice, not by quality (*Opp.* V, 144)	Augustine		source	editor	16	ledger K02e-1; author augustine; author only	wyc-eucharistia-02-e
+wyclif.eucharistia:46.13–47.9	Gratian D. 9 c. 10; *De apostasia* p. 66	D. 9 c. 10	gratian.decretum:D. 9 c. 10	source	verified	18	ledger K02e-2; author gratian	wyc-eucharistia-02-e
+wyclif.eucharistia:46.13–47.9	Augustine forbids his writings be held except as they accord with scripture	Augustine		source	verified	19	ledger K02e-3; author augustine; author only	wyc-eucharistia-02-e
+wyclif.eucharistia:47.10–47.27	*De cons.* D. 2 c. 44 *Prima quidem heresis*	D. 2 c. 44	gratian.decretum:D. 2 c. 44	source	verified	23	ledger K02e-4; author gratian	wyc-eucharistia-02-e
+wyclif.eucharistia:47.28–48.7	X 1.1.1 *Firmiter*, § *Una vero*	X 1.1.1	decretals.x:1.1.1	source	verified	24	ledger K02e-5; author decretals	wyc-eucharistia-02-e
+wyclif.eucharistia:55.9–56.14	*Dogma datur christianis* = *Lauda Sion*, attr. Thomas; Daniel, *Thes. hymn.* II, 97	Thomas		adversary	verified	6	ledger K03a-1; author thomas; author only	wyc-eucharistia-03-a
+wyclif.eucharistia:56.26–57.27	Augustine, *In Ioh.* tr. 26 (*Opp.* III/2, 500); section 26.17 ours	Augustine In Ioh. tr. 26	augustine.in-ioh:tr. 26	source	verified	11	ledger K03a-2; author augustine	wyc-eucharistia-03-a
+wyclif.eucharistia:58.8–59.3	Thomas, *In IV Sent.* d. 11, "art. 2" (*Opp.* X, 167)	Thomas In IV Sent. d. 11	thomas.in-iv-sent:d. 11	adversary	verified	3	ledger K03b-1; author thomas	wyc-eucharistia-03-b
+wyclif.eucharistia:58.8–59.3	Ambrose, *De sacramentis* IV (the bread passage)	Ambrose De sacramentis IV	ambrose.de-sacramentis:IV	source	verified	3	ledger K03b-2; author ambrose	wyc-eucharistia-03-b
+wyclif.eucharistia:58.8–59.3	Gratian, *De cons.* D. 2 c. 55 *Panis est in altari*	Gratian De cons.	gratian.de-cons	source	verified	3	ledger K03b-3; author gratian	wyc-eucharistia-03-b
+wyclif.eucharistia:58.8–59.3	Gratian, *De cons.* D. 2 c. 55 *Panis est in altari*	D. 2 c. 55	gratian.decretum:D. 2 c. 55	source	verified	3	ledger K03b-3; author gratian	wyc-eucharistia-03-b
+wyclif.eucharistia:58.8–59.3	Lombard, *Sent.* IV d. 10 (Wyclif "c. 3")	Lombard Sent. IV d. 10	lombard.sent:IV d. 10	source	verified	4	ledger K03b-4; author lombard	wyc-eucharistia-03-b
+wyclif.eucharistia:61.14–62.10	Augustine, *De doctr. chr.* (*Opp.* III/1, 63); *De bapt.* (*Opp.* IX, 98); *Trialogus* p. 240	Augustine De doctr. chr.	augustine.de-doctr-chr	source	verified	1	ledger K03c-1; author augustine	wyc-eucharistia-03-c
+wyclif.eucharistia:61.14–62.10	*Firmiter* = X 1.1.1	X 1.1.1	decretals.x:1.1.1	source	verified	2	ledger K03c-3; author decretals	wyc-eucharistia-03-c
+wyclif.eucharistia:61.14–62.10	the synod of *Ego Berengarius*, *De cons.* D. 2 c. 42	D. 2 c. 42	gratian.decretum:D. 2 c. 42	source	verified	2	ledger K03c-4; author gratian	wyc-eucharistia-03-c
+wyclif.eucharistia:65.18–65.28	Thomas: quantity the subject of the other accidents, *ST* III q. 77 a. 2	Thomas ST III q. 77 a. 2	thomas.st:III.q77a2	adversary	verified	17	ledger K03c-6; author thomas	wyc-eucharistia-03-c
+wyclif.eucharistia:67.1–67.15	substance quantified without a distinct quantity = Ockham's view	Ockham		adversary	verified	5	ledger K03d-1; author ockham; author only	wyc-eucharistia-03-d
+wyclif.eucharistia:67.1–67.15	*decretum Romane ecclesie* = *Ego Berengarius*, *De cons.* D. 2 c. 42	D. 2 c. 42	gratian.decretum:D. 2 c. 42	source	verified	6	ledger K03d-2; author gratian	wyc-eucharistia-03-d
+wyclif.eucharistia:67.25–68.11	the species of quality (3rd passions, 4th figure) = Aristotle *Cat.* 8	Aristotle Cat. 8	aristotle.cat:8	source	verified	9	ledger K03d-3; author aristotle	wyc-eucharistia-03-d
+wyclif.eucharistia:69.22–71.3	the worm generated from the host = Thomas *ST* III q. 77 a. 5	Thomas ST III q. 77 a. 5	thomas.st:III.q77a5	adversary	verified	4	ledger K03e-1; author thomas	wyc-eucharistia-03-e
+wyclif.eucharistia:71.31–72.2	the decretal = *Firmiter*, X 1.1.1	X 1.1.1	decretals.x:1.1.1	source	verified	9	ledger K03e-3; author decretals	wyc-eucharistia-03-e
+wyclif.eucharistia:71.31–72.2	Gratian: Nicholas II with 113 bishops (Wyclif 114)	Gratian		source	verified	9	ledger K03e-4; author gratian; author only	wyc-eucharistia-03-e
+wyclif.eucharistia:73.19–75.4	Thomas's gloss on Augustine's powers of the soul = *ST* I q. 77 a. 1 ad 1	Thomas		adversary	verified	1	ledger K03f-1; author thomas; author only	wyc-eucharistia-03-f
+wyclif.eucharistia:73.19–75.4	Thomas's gloss on Augustine's powers of the soul = *ST* I q. 77 a. 1 ad 1	Augustine ST I q. 77 a. 1	augustine.st:I q. 77 a. 1	source	verified	1	ledger K03f-1; author augustine	wyc-eucharistia-03-f
+wyclif.eucharistia:73.19–75.4	Hugh of St Victor, *De sacramentis* II.8.9	Hugh of St Victor De sacramentis II.8.9	hugh.de-sacramentis:II.8.9	source	verified	2	ledger K03f-2; author hugh	wyc-eucharistia-03-f
+wyclif.eucharistia:77.29–78.8	every natural agent is acted on in acting (*repatitur*): Aristotle *De gen. et corr.* I.7	Aristotle De gen. et corr. I.7	aristotle.de-gen-et-corr:I.7	source	verified	2	ledger K03g-1; author aristotle	wyc-eucharistia-03-g
+wyclif.eucharistia:78.27–79.9	the ancient erring = the Academics (via Augustine *Contra academicos*?)	Augustine Contra academicos	augustine.contra-academicos	source	verified	7	ledger K03g-3; author augustine	wyc-eucharistia-03-g
+wyclif.eucharistia:78.27–79.9	no one may lie to save the world: Augustine *De mendacio* / *Enchiridion* 22	Augustine De mendacio	augustine.de-mendacio	source	verified	8	ledger K03g-4; author augustine	wyc-eucharistia-03-g
+wyclif.eucharistia:80.11–82.8	a host consecrated in the three days: Thomas *ST* III q. 81 a. 4; Lombard *Sent.* IV d. 11	Thomas ST III q. 81 a. 4	thomas.st:III.q81a4	adversary	verified	3	ledger K03h-1; author thomas	wyc-eucharistia-03-h
+wyclif.eucharistia:80.11–82.8	a host consecrated in the three days: Thomas *ST* III q. 81 a. 4; Lombard *Sent.* IV d. 11	Lombard Sent. IV d. 11	lombard.sent:IV d. 11	source	verified	3	ledger K03h-1; author lombard	wyc-eucharistia-03-h
+wyclif.eucharistia:80.11–82.8	Hugh *De sacr.* II.8.9: transitory conversion vs conversion of union	Hugh De sacr. II.8.9	hugh.de-sacramentis:II.8.9	source	verified	4	ledger K03h-2; author hugh	wyc-eucharistia-03-h
+wyclif.eucharistia:80.11–82.8	no motion to a relation: Aristotle *Phys.* V.2	Aristotle Phys. V.2	aristotle.physics:V.2	source	verified	7	ledger K03h-3; author aristotle	wyc-eucharistia-03-h
+wyclif.eucharistia:84.7–86.20	the saints on Christ's body in one place in heaven: Augustine *Ep.* 187; *In Ioh.* tr. 30	Augustine Ep. 187	augustine.ep:187	source	verified	7	ledger K04a-1; author augustine	wyc-eucharistia-04-a
+wyclif.eucharistia:88.9–88.26	Augustine *In Ioh. tr.* 26 (paraphrased)	Augustine In Ioh. tr. 26	augustine.in-ioh:26	source	verified	4	ledger K04b-1; author augustine	wyc-eucharistia-04-b
+wyclif.eucharistia:89.21–90.3	Augustine *In Ioh. tr.* 13, granting *hoc est Christus*	Augustine In Ioh. tr. 13	augustine.in-ioh:13	source	verified	9	ledger K04b-3; author augustine	wyc-eucharistia-04-b
+wyclif.eucharistia:90.4–90.12	FitzRalph *Summa de quaestionibus Armenorum* IX on no required form of words	FitzRalph Summa de quaestionibus Armenorum IX	fitzralph.summa:9	adversary	verified	12	ledger K04b-4; author fitzralph	wyc-eucharistia-04-b
+wyclif.eucharistia:90.23–93.20	*Cum Marthe*, X 3.41.6	X 3.41.6	decretals.x:3.41.6	source	verified	4	ledger K04c-1; author decretals	wyc-eucharistia-04-c
+wyclif.eucharistia:90.23–93.20	Augustine *De consensu evangelistarum* (Wyclif *De concordia*)	Augustine De consensu evangelistarum	augustine.de-consensu-evangelistarum	source	verified	5	ledger K04c-2; author augustine	wyc-eucharistia-04-c
+wyclif.eucharistia:90.23–93.20	D. 16 c. 6 *Habeo librum* (how *Sinodus* relates)	D. 16 c. 6	gratian.decretum:D. 16 c. 6	source	verified	6	ledger K04c-3; author gratian	wyc-eucharistia-04-c
+wyclif.eucharistia:90.23–93.20	*De pen.* D. 1 c. 1	D. 1 c. 1	gratian.decretum:D. 1 c. 1	source	verified	6	ledger K04c-4; author gratian	wyc-eucharistia-04-c
+wyclif.eucharistia:90.23–93.20	the unnamed *doctor* probably FitzRalph	FitzRalph		adversary	verified	8	ledger K04c-5; author fitzralph; author only, work not named	wyc-eucharistia-04-c
+wyclif.eucharistia:90.23–93.20	Gregory *Reg. past.* I.3	Gregory		source	verified	11	ledger K04c-6; author gregory; author only	wyc-eucharistia-04-c
+wyclif.eucharistia:95.15–97.28	(ps.-)Chrysostom *Opus imperf. in Matth.* hom. 7 (ABCD hom. 28)	Chrysostom Opus imperf. in Matth.	chrysostom.opus-imperf-in-matth	source	verified	7	ledger K04d-1; author chrysostom	wyc-eucharistia-04-d
+wyclif.eucharistia:97.29–98.14	*Cum Marthe*, X 3.41.6, on truth and figure	X 3.41.6	decretals.x:3.41.6	source	verified	15	ledger K04d-2; author decretals	wyc-eucharistia-04-d
+wyclif.eucharistia:98.15–99.22	Augustine and Chrysostom: every predestinate layman a priest; cf. Wyclif *De eccl.* p. 457	Augustine		source	verified	4	ledger K04e-1; author augustine; author only	wyc-eucharistia-04-e
+wyclif.eucharistia:98.15–99.22	Augustine and Chrysostom: every predestinate layman a priest; cf. Wyclif *De eccl.* p. 457	Chrysostom		source	verified	4	ledger K04e-1; author chrysostom; author only	wyc-eucharistia-04-e
+wyclif.eucharistia:98.15–99.22	Augustine *In Ioh.* tr. 25.12 *crede et manducasti*	Augustine In Ioh. tr. 25	augustine.in-ioh:tr. 25	source	verified	7	ledger K04e-2; author augustine	wyc-eucharistia-04-e
+wyclif.eucharistia:99.23–100.10	*De cons.* D. 2 c. 55 *Panis est*	D. 2 c. 55	gratian.decretum:D. 2 c. 55	source	verified	8	ledger K04e-4; author gratian	wyc-eucharistia-04-e
+wyclif.eucharistia:99.23–100.10	which Ambrose work *Forte dicis* is from (Latin: *De officiis*)	Ambrose		source	verified	8	ledger K04e-5; author ambrose; author only	wyc-eucharistia-04-e
+wyclif.eucharistia:99.23–100.10	*De cons.* D. 2 c. 69 *Revera*	D. 2 c. 69	gratian.decretum:D. 2 c. 69	source	verified	10	ledger K04e-6; author gratian	wyc-eucharistia-04-e
+wyclif.eucharistia:101.8–101.19	Ambrose *De sacr.* IV.4	Ambrose De sacr. IV.4	ambrose.de-sacramentis:IV.4	source	verified	15	ledger K04e-7; author ambrose	wyc-eucharistia-04-e
+wyclif.eucharistia:101.20–102.14	FitzRalph *De quest. Armenorum* IX.5	FitzRalph De quest. Armenorum IX.5	fitzralph.summa:9.5	adversary	verified	18	ledger K04e-8; author fitzralph	wyc-eucharistia-04-e
+wyclif.eucharistia:102.29–104.12	Pope Alexander, *De cons.* D. 2 c. 1	D. 2 c. 1	gratian.decretum:D. 2 c. 1	source	verified	2	ledger K04f-1; author gratian	wyc-eucharistia-04-f
+wyclif.eucharistia:102.29–104.12	X 3.41.6 *Cum Marthe* (Innocent III)	X 3.41.6	decretals.x:3.41.6	source	verified	4	ledger K04f-2; author decretals	wyc-eucharistia-04-f
+wyclif.eucharistia:107.5–107.22	Higden *Polychronicon* VI.35	Higden Polychronicon VI.35	higden.polychronicon:VI.35	source	verified	4	ledger K04g-1; author higden	wyc-eucharistia-04-g
+wyclif.eucharistia:107.5–107.22	*Ego Berengarius*, *De cons.* D. 2 c. 42	D. 2 c. 42	gratian.decretum:D. 2 c. 42	source	verified	4	ledger K04g-2; author gratian	wyc-eucharistia-04-g
+wyclif.eucharistia:107.5–107.22	whether the *De cons.* cross-reference in the quotation is Higden's or Wyclif's	Higden		source	verified	4	ledger K04g-4; author higden; author only	wyc-eucharistia-04-g
+wyclif.eucharistia:107.23–108.22	Glossa ord. on *De cons.* D. 2 c. 1	D. 2 c. 1	gratian.decretum:D. 2 c. 1	source	untraced	6	ledger K04g-6; author gratian	wyc-eucharistia-04-g
+wyclif.eucharistia:111.4–112.3	*Ego Berengarius* = *De cons.* D. 2 c. 42	D. 2 c. 42	gratian.decretum:D. 2 c. 42	source	verified	4	ledger K04h-3; author gratian	wyc-eucharistia-04-h
+wyclif.eucharistia:113.11–113.21	decrees against hearing a notorious fornicator's mass, e.g. *Nullus missam audiat* (D. 32 c. 5)	D. 32 c. 5	gratian.decretum:D. 32 c. 5	source	verified	11	ledger K04h-4; author gratian	wyc-eucharistia-04-h
+wyclif.eucharistia:115.6–115.22	Scotus *Reportata* IV d. 10 q. 1 schol. 1 (*Opera* XI.1, 632)	Scotus		adversary	verified	3	ledger K05a-1; author scotus; author only	wyc-eucharistia-05-a
+wyclif.eucharistia:115.6–115.22	Augustine *De div. quaest. 83* q. 69 (*Opera* VI, 55–60)	Augustine De div. quaest. 83 q. 69	augustine.de-div-qq-83:q. 69	source	verified	3	ledger K05a-2; author augustine	wyc-eucharistia-05-a
+wyclif.eucharistia:115.23–117.8	Henry of Ghent *Quodl.* IX q. 9 (cf. *De eccl.* 317)	Henry of Ghent		adversary	editor	7	ledger K05a-4; author henry; author only	wyc-eucharistia-05-a
+wyclif.eucharistia:115.23–117.8	Augustine: John 6 figurative (*De doctr. chr.* III.16?)	Augustine De doctr. chr. III.16	augustine.de-doctr-chr:III.16	source	verified	7	ledger K05a-5; author augustine	wyc-eucharistia-05-a
+wyclif.eucharistia:115.23–117.8	*Ego Berengarius* = *De cons.* D. 2 c. 42	D. 2 c. 42	gratian.decretum:D. 2 c. 42	source	verified	9	ledger K05a-6; author gratian	wyc-eucharistia-05-a
+wyclif.eucharistia:117.9–118.12	X 5.38.1 *Manifesta peccata*	X 5.38.1	decretals.x:5.38.1	source	verified	10	ledger K05a-8; author decretals	wyc-eucharistia-05-a
+wyclif.eucharistia:118.23–119.9	Augustine: the bread of the breaking (Luke 24:35) is the sacrament	Augustine		source	verified	15	ledger K05a-10; author augustine; author only	wyc-eucharistia-05-a
+wyclif.eucharistia:118.23–119.9	FitzRalph *Summa* IX (chapter blank in the print)	FitzRalph Summa IX	fitzralph.summa:9	adversary	verified	15	ledger K05a-11; author fitzralph	wyc-eucharistia-05-a
+wyclif.eucharistia:119.27–120.28	Lombard *Sent.* IV d. 10 c. 1 (print *mecientes*, codd. *mencientes*)	Lombard Sent. IV d. 10 c. 1	lombard.sent:IV d. 10 c. 1	source	verified	2	ledger K05b-1; author lombard	wyc-eucharistia-05-b
+wyclif.eucharistia:119.27–120.28	Thomas and Bonaventure on IV d. 10 call it heresy	Thomas		adversary	verified	3	ledger K05b-2; author thomas; author only	wyc-eucharistia-05-b
+wyclif.eucharistia:119.27–120.28	Thomas and Bonaventure on IV d. 10 call it heresy	Bonaventure		adversary	verified	3	ledger K05b-2; author bonaventure; author only	wyc-eucharistia-05-b
+wyclif.eucharistia:121.9–121.24	Augustine *Enchiridion* 52 (or 53) on death, resurrection, ascension as figures	Augustine Enchiridion 52	augustine.enchiridion:52	source	verified	8	ledger K05b-3; author augustine	wyc-eucharistia-05-b
+wyclif.eucharistia:122.9–123.28	FitzRalph *Summa* IX.5	FitzRalph Summa IX.5	fitzralph.summa:9.5	adversary	verified	13	ledger K05b-5; author fitzralph	wyc-eucharistia-05-b
+wyclif.eucharistia:125.3–125.9	*Qui manducant*, *De cons.* D. 2 c. 58, from Augustine *Sermo* 272	D. 2 c. 58	gratian.decretum:D. 2 c. 58	source	verified	7	ledger K05c-1; author gratian	wyc-eucharistia-05-c
+wyclif.eucharistia:125.3–125.9	*Qui manducant*, *De cons.* D. 2 c. 58, from Augustine *Sermo* 272	Augustine Sermo 272	augustine.sermo:272	source	verified	7	ledger K05c-1; author augustine	wyc-eucharistia-05-c
+wyclif.eucharistia:125.10–125.14	Hilary, *De cons.* D. 2 c. 79	Hilary De cons.	hilary.de-cons	source	verified	8	ledger K05c-2; author hilary	wyc-eucharistia-05-c
+wyclif.eucharistia:125.10–125.14	Hilary, *De cons.* D. 2 c. 79	D. 2 c. 79	gratian.decretum:D. 2 c. 79	source	verified	8	ledger K05c-2; author gratian	wyc-eucharistia-05-c
+wyclif.eucharistia:125.15–127.14	Jerome, C. 24 q. 3 c. 27	Jerome		source	verified	15	ledger K05c-6; author jerome; author only	wyc-eucharistia-05-c
+wyclif.eucharistia:125.15–127.14	Jerome, C. 24 q. 3 c. 27	C. 24 q. 3 c. 27	gratian.decretum:C. 24 q. 3 c. 27	source	verified	15	ledger K05c-6; author gratian	wyc-eucharistia-05-c
+wyclif.eucharistia:125.15–127.14	Augustine: an accident cannot be without a subject	Augustine		source	verified	16	ledger K05c-7; author augustine; author only	wyc-eucharistia-05-c
+wyclif.eucharistia:128.5–129.11	Wyclif's *Sermo LV* = Augustine *Sermo* 227; *De cons.* D. 2 c. 36	Augustine Sermo 227	augustine.sermo:227	source	verified	4	ledger K05d-2; author augustine	wyc-eucharistia-05-d
+wyclif.eucharistia:128.5–129.11	Wyclif's *Sermo LV* = Augustine *Sermo* 227; *De cons.* D. 2 c. 36	D. 2 c. 36	gratian.decretum:D. 2 c. 36	source	verified	4	ledger K05d-2; author gratian	wyc-eucharistia-05-d
+wyclif.eucharistia:129.12–130.2	*Hoc est*, *De cons.* D. 2 c. 48	D. 2 c. 48	gratian.decretum:D. 2 c. 48	source	verified	9	ledger K05d-3; author gratian	wyc-eucharistia-05-d
+wyclif.eucharistia:130.3–130.21	Anselm *Ep.* IV.107 *De corpore Christi*	Anselm Ep. IV.107	anselm.ep:IV.107	source	editor	11	ledger K05d-4; author anselm	wyc-eucharistia-05-d
+wyclif.eucharistia:131.14–133.11	Ambrose: bread made the body by Christ's word (*De sacr.* IV.4? *De myst.* 9?)	Ambrose		source	verified	2	ledger K05e-1; author ambrose; author only	wyc-eucharistia-05-e
+wyclif.eucharistia:131.14–133.11	Hugh of St Victor, place unnamed	Hugh of St Victor		source	verified	2	ledger K05e-2; author hugh; author only	wyc-eucharistia-05-e
+wyclif.eucharistia:131.14–133.11	Anselm *quoad figuracionem convertitur*	Anselm		source	editor	2	ledger K05e-3; author anselm; author only	wyc-eucharistia-05-e
+wyclif.eucharistia:131.14–133.11	Aristotle *De anima* III.2; *Phys.* IV.14	Aristotle De anima III.2	aristotle.de-anima:III.2	source	verified	3	ledger K05e-4; author aristotle	wyc-eucharistia-05-e
+wyclif.eucharistia:131.14–133.11	Anselm *De veritate* 13, colour and body	Anselm De veritate 13	anselm.de-veritate:13	source	verified	5	ledger K05e-5; author anselm	wyc-eucharistia-05-e
+wyclif.eucharistia:131.14–133.11	Augustine above, in a dialogue (*Soliloquia*?)	Augustine		source	verified	6	ledger K05e-6; author augustine; author only	wyc-eucharistia-05-e
+wyclif.eucharistia:133.12–135.2	Ockham: quantity not distinct from substance	Ockham		adversary	verified	11	ledger K05e-9; author ockham; author only	wyc-eucharistia-05-e
+wyclif.eucharistia:135.3–136.11	Bonaventure: for the honour of the sacrament	Bonaventure		adversary	untraced	1	ledger K05f-1; author bonaventure; author only	wyc-eucharistia-05-f
+wyclif.eucharistia:137.7–138.4	Thomas *Super IV Sent.* d. 11 q. 1 a. 1; cf. *ST* III q. 75 a. 2	Thomas Super IV Sent. d. 11 q. 1 a. 1	thomas.super-iv-sent:d. 11 q. 1 a. 1	adversary	verified	11	ledger K05f-5; author thomas	wyc-eucharistia-05-f
+wyclif.eucharistia:138.9–138.21	Origen: punishment not everlasting	Origen		source	verified	16	ledger K05f-6; author origen; author only	wyc-eucharistia-05-f
+wyclif.eucharistia:138.22–138.28	Jerome and Augustine on Gal 2:11 (*Epp.* 28, 40, 82)	Jerome		source	verified	17	ledger K05f-7; author jerome; author only	wyc-eucharistia-05-f
+wyclif.eucharistia:138.22–138.28	Jerome and Augustine on Gal 2:11 (*Epp.* 28, 40, 82)	Augustine Epp. 28	augustine.ep:28	source	verified	17	ledger K05f-7; author augustine	wyc-eucharistia-05-f
+wyclif.eucharistia:138.29–139.8	Bernard *Ep.* 174	Bernard Ep. 174	bernard.ep:174	source	verified	18	ledger K05f-8; author bernard	wyc-eucharistia-05-f
+wyclif.eucharistia:140.18–141.10	Higden *Polychronicon* bk 7	Higden Polychronicon	higden.polychronicon	source	verified	8	ledger K05g-4; author higden	wyc-eucharistia-05-g
+wyclif.eucharistia:141.11–142.21	Lateran IV c. 1 *Firmiter* (X 1.1.1)	X 1.1.1	decretals.x:1.1.1	source	verified	11	ledger K05g-5; author decretals	wyc-eucharistia-05-g
+wyclif.eucharistia:141.11–142.21	Hugh and Ambrose on conversion	Hugh		source	verified	12	ledger K05g-6; author hugh; author only	wyc-eucharistia-05-g
+wyclif.eucharistia:141.11–142.21	Hugh and Ambrose on conversion	Ambrose		source	verified	12	ledger K05g-6; author ambrose; author only	wyc-eucharistia-05-g
+wyclif.eucharistia:141.11–142.21	decretals equal to the canons (D. 19 c. 1?)	D. 19 c. 1	gratian.decretum:D. 19 c. 1	source	verified	17	ledger K05g-8; author gratian	wyc-eucharistia-05-g
+wyclif.eucharistia:143.4–143.26	the earlier place where Scotus is brought against the idolatry argument	Scotus		adversary	verified	20	ledger K05g-9; author scotus; author only	wyc-eucharistia-05-g
+wyclif.eucharistia:143.4–143.26	Augustine: the three dimensions cannot be without a subject	Augustine		source	verified	23	ledger K05g-10; author augustine; author only	wyc-eucharistia-05-g
+wyclif.eucharistia:143.27–144.7	Thomas: the remaining accidents signify bread naturally (*ST* III q. 80 a. 3 ad 3 / q. 75 a. 5?)	Thomas ST III q. 80 a. 3	thomas.st:III.q80a3	adversary	verified	3	ledger K05h-2; author thomas	wyc-eucharistia-05-h
+wyclif.eucharistia:144.8–144.26	Augustine above (manna, lamb, rock = Christ)	Augustine		source	verified	5	ledger K05h-3; author augustine; author only	wyc-eucharistia-05-h
+wyclif.eucharistia:148.30–150.2	the Subtle Doctor on multiplying one body (*Ord.* IV d. 10?)	Subtle Doctor Ord. IV d. 10	scotus.ord:IV d. 10	adversary	verified	11	ledger K05i-1; author scotus	wyc-eucharistia-05-i
+wyclif.eucharistia:148.30–150.2	Augustine on quantity distinct from its subject, recited above	Augustine		source	verified	14	ledger K05i-2; author augustine; author only	wyc-eucharistia-05-i
+wyclif.eucharistia:148.30–150.2	Thomas *In III Sent.* d. 2 q. 3 a. 3	Thomas In III Sent. d. 2 q. 3 a. 3	thomas.in-iii-sent:d. 2 q. 3 a. 3	adversary	editor	15	ledger K05i-3; author thomas	wyc-eucharistia-05-i
+wyclif.eucharistia:150.3–150.17	Augustine: quantity and quality not without a subject (*Soliloquia* II?)	Augustine		source	verified	18	ledger K05i-4; author augustine; author only	wyc-eucharistia-05-i
+wyclif.eucharistia:150.18–151.23	Damascene *De fide orth.* IV.13	Damascene De fide orth. IV.13	damascene.de-fide-orth:IV.13	source	verified	25	ledger K05i-7; author damascene	wyc-eucharistia-05-i
+wyclif.eucharistia:150.18–151.23	Thomas *In IV Sent.* d. 11 q. 1 a. 1	Thomas In IV Sent. d. 11 q. 1 a. 1	thomas.in-iv-sent:d. 11 q. 1 a. 1	adversary	verified	25	ledger K05i-8; author thomas	wyc-eucharistia-05-i
+wyclif.eucharistia:150.18–151.23	Ambrose = *De cons.* D. 2 c. 55; Thomas *IV Sent.* d. 11 q. 4	Ambrose		source	verified	29	ledger K05i-10; author ambrose; author only	wyc-eucharistia-05-i
+wyclif.eucharistia:150.18–151.23	Ambrose = *De cons.* D. 2 c. 55; Thomas *IV Sent.* d. 11 q. 4	D. 2 c. 55	gratian.decretum:D. 2 c. 55	source	verified	29	ledger K05i-10; author gratian	wyc-eucharistia-05-i
+wyclif.eucharistia:150.18–151.23	Ambrose = *De cons.* D. 2 c. 55; Thomas *IV Sent.* d. 11 q. 4	Thomas Sent. d. 11 q. 4	thomas.sent:d. 11 q. 4	adversary	verified	29	ledger K05i-10; author thomas	wyc-eucharistia-05-i
+wyclif.eucharistia:151.24–152.30	*De cons.* D. 2 c. 55 *Panis est in altari*	D. 2 c. 55	gratian.decretum:D. 2 c. 55	source	verified	1	ledger K05j-1; author gratian	wyc-eucharistia-05-j
+wyclif.eucharistia:154.9–154.27	*De cons.* D. 2 c. 48 *Hoc est*	D. 2 c. 48	gratian.decretum:D. 2 c. 48	source	verified	16	ledger K05j-4; author gratian	wyc-eucharistia-05-j
+wyclif.eucharistia:155.16–157.14	the *katholicacio* of all Thomas wrote: which curial act (the 1323 canonization?)	Thomas		adversary	untraced	10	ledger K05k-3; author thomas; author only	wyc-eucharistia-05-k
+wyclif.eucharistia:155.16–157.14	*Roberti discipuli*: which Robert (Grosseteste?)	Grosseteste		source	verified	14	ledger K05k-4; author grosseteste; author only	wyc-eucharistia-05-k
+wyclif.eucharistia:157.15–158.10	Thomas *ST* II-II q. 67 a. 2	Thomas ST II-II q. 67 a. 2	thomas.st:II-II.q67a2	adversary	verified	17	ledger K05k-5; author thomas	wyc-eucharistia-05-k
+wyclif.eucharistia:157.15–158.10	Scotus exposes Thomas's errors in many places	Scotus		adversary	untraced	19	ledger K05k-6; author scotus; author only	wyc-eucharistia-05-k
+wyclif.eucharistia:157.15–158.10	Scotus exposes Thomas's errors in many places	Thomas		adversary	untraced	19	ledger K05k-6; author thomas; author only	wyc-eucharistia-05-k
+wyclif.eucharistia:159.12–160.14	Augustine *Enchiridion* 53 (Loserth's correction)	Augustine Enchiridion 53	augustine.enchiridion:53	source	verified	7	ledger K06a-1; author augustine	wyc-eucharistia-06-a
+wyclif.eucharistia:161.14–163.12	*De cons.* D. 2 c. 50 (plate), Ambrosiaster on 1 Cor 11; Decretum lacks *nobis obligaciores*	D. 2 c. 50	gratian.decretum:D. 2 c. 50	source	verified	14	ledger K06b-1; author gratian	wyc-eucharistia-06-b
+wyclif.eucharistia:164.4–165.16	Gregory *Hom. in Evang.* II.22 (Wyclif XII)	Gregory Hom. in Evang. II.22	gregory.hom-in-evang:II.22	source	verified	20	ledger K06b-2; author gregory	wyc-eucharistia-06-b
+wyclif.eucharistia:165.17–168.8	the whole part = Gregory *Hom. in Evang.* II.22 §§7–9 on Exod 12	Gregory Hom. in Evang. II.22 §§7–9	gregory.hom-in-evang:II.22 §§7–9	source	verified	1	ledger K06c-1; author gregory	wyc-eucharistia-06-c
+wyclif.eucharistia:171.12–171.19	*Cum Marthe* = X 3.41.6	X 3.41.6	decretals.x:3.41.6	source	verified	6	ledger K06d-1; author decretals	wyc-eucharistia-06-d
+wyclif.eucharistia:171.20–172.7	Augustine *De serm. Dom.* I.20.65, the Thomas story	Augustine De serm. Dom. I.20.65	augustine.de-sermone-domini:I.20.65	source	verified	8	ledger K06d-3; author augustine	wyc-eucharistia-06-d
+wyclif.eucharistia:171.20–172.7	Augustine *De serm. Dom.* I.20.65, the Thomas story	Thomas		adversary	verified	8	ledger K06d-3; author thomas; author only	wyc-eucharistia-06-d
+wyclif.eucharistia:171.20–172.7	who Augustine's adversaries are	Augustine		source	verified	8	ledger K06d-4; author augustine; author only	wyc-eucharistia-06-d
+wyclif.eucharistia:172.14–173.29	*De cons.* D. 2 c. 55 *Panis est*	D. 2 c. 55	gratian.decretum:D. 2 c. 55	source	verified	12	ledger K06d-5; author gratian	wyc-eucharistia-06-d
+wyclif.eucharistia:172.14–173.29	*De cons.* D. 2 cc. 48, 63 *Hoc est*; *Sermon 26* = *In Ioh.* tr. 26	D. 2 cc. 48	gratian.decretum:D. 2 cc. 48	source	verified	12	ledger K06d-6; author gratian	wyc-eucharistia-06-d
+wyclif.eucharistia:172.14–173.29	Augustine: no accident or dimension by itself	Augustine		source	verified	13	ledger K06d-7; author augustine; author only	wyc-eucharistia-06-d
+wyclif.eucharistia:172.14–173.29	Augustine: only the canonical authors held as faith	Augustine		source	verified	14	ledger K06d-8; author augustine; author only	wyc-eucharistia-06-d
+wyclif.eucharistia:174.1–174.32	Augustine's definition of quantity	Augustine		source	untraced	4	ledger K06e-2; author augustine; author only	wyc-eucharistia-06-e
+wyclif.eucharistia:175.11–175.24	Augustine *Contra Maximinum* II: the Son could, but it was not fitting (*Maximinum* our emendation)	Augustine Contra Maximinum II	augustine.contra-maximinum:II	source	verified	8	ledger K06e-3; author augustine	wyc-eucharistia-06-e
+wyclif.eucharistia:176.23–178.30	Augustine *In Ioh.* tr. 56.4	Augustine In Ioh. tr. 56	augustine.in-ioh:tr. 56	source	verified	17	ledger K06e-4; author augustine	wyc-eucharistia-06-e
+wyclif.eucharistia:183.4–184.15	the gloss = *De cons.* D. 2 c. 27 *Si per negligenciam*, ad v. *In terram*	D. 2 c. 27	gratian.decretum:D. 2 c. 27	source	editor	5	ledger K06g-2; author gratian	wyc-eucharistia-06-g
+wyclif.eucharistia:185.18–186.19	*Cum Marthe* = X 3.41.4 per Loserth? (verified elsewhere as c. 6)	X 3.41.4	decretals.x:3.41.4	source	verified	11	ledger K06g-3; author decretals	wyc-eucharistia-06-g
+wyclif.eucharistia:187.1–188.23	Rabanus *De universo* V.11; cf. *De apostasia* c. 16 p. 207	Rabanus De universo V.11	rabanus.de-universo:V.11	source	verified	2	ledger K06h-1; author rabanus	wyc-eucharistia-06-h
+wyclif.eucharistia:187.1–188.23	which work Wyclif means by Rabanus's *De corpore et sanguine Domini*	Rabanus De corpore et sanguine Domini	rabanus.de-corpore-et-sanguine-domini	source	untraced	4	ledger K06h-2; author rabanus	wyc-eucharistia-06-h
+wyclif.eucharistia:187.1–188.23	Augustine in *De cons.* D. 2 c. 60 *Corpus*	Augustine		source	verified	5	ledger K06h-4; author augustine; author only	wyc-eucharistia-06-h
+wyclif.eucharistia:187.1–188.23	Augustine in *De cons.* D. 2 c. 60 *Corpus*	D. 2 c. 60	gratian.decretum:D. 2 c. 60	source	verified	5	ledger K06h-4; author gratian	wyc-eucharistia-06-h
+wyclif.eucharistia:187.1–188.23	Damascene *De fide orth.* IV.13	Damascene De fide orth. IV.13	damascene.de-fide-orth:IV.13	source	verified	5	ledger K06h-5; author damascene	wyc-eucharistia-06-h
+wyclif.eucharistia:189.29–190.12	Lombard *Sent.* IV d. 11 c. 1	Lombard Sent. IV d. 11 c. 1	lombard.sent:IV d. 11 c. 1	source	verified	4	ledger K07a-1; author lombard	wyc-eucharistia-07-a
+wyclif.eucharistia:189.29–190.12	Thomas *Super IV Sent.* printed "dist. XL, q. I, art. I", probably d. 11	Thomas Super IV Sent.	thomas.super-iv-sent	adversary	verified	4	ledger K07a-2; author thomas	wyc-eucharistia-07-a
+wyclif.eucharistia:197.23–198.13	Averroes: heaviness a substantial form, or nearest to it	Averroes		source	untraced	2	ledger K07c-1; author averroes; author only	wyc-eucharistia-07-c
+wyclif.eucharistia:197.23–198.13	colour as light incorporated in the diaphanous: Aristotle *De sensu* 3, 439b	Aristotle De sensu 3	aristotle.de-sensu:3	source	verified	3	ledger K07c-2; author aristotle	wyc-eucharistia-07-c
+wyclif.eucharistia:199.19–199.33	Augustine: an accident cannot be of itself	Augustine		source	verified	11	ledger K07c-4; author augustine; author only	wyc-eucharistia-07-c
+wyclif.eucharistia:200.1–202.8	Jerome *Ep.* 120 ad Hedibiam q. 2	Jerome Ep. 120	jerome.ep:120	source	verified	2	ledger K07d-1; author jerome	wyc-eucharistia-07-d
+wyclif.eucharistia:200.1–202.8	Augustine *Ep.* 98 ad Bonifacium (Wyclif XII)	Augustine Ep. 98	augustine.ep:98	source	verified	4	ledger K07d-2; author augustine	wyc-eucharistia-07-d
+wyclif.eucharistia:202.31–203.17	Augustine *De Trin.* V.16	Augustine De Trin. V.16	augustine.de-trinitate:V.16	source	verified	12	ledger K07d-5; author augustine	wyc-eucharistia-07-d
+wyclif.eucharistia:202.31–203.17	Anselm *Monologion* 28 (Wyclif 27)	Anselm Monologion 28	anselm.monologion:28	source	verified	12	ledger K07d-6; author anselm	wyc-eucharistia-07-d
+wyclif.eucharistia:206.3–207.10	Doctor Sollempnis = Henry of Ghent *Quodl.* I q. 6	Henry of Ghent		adversary	editor	5	ledger K07e-1; author henry; author only	wyc-eucharistia-07-e
+wyclif.eucharistia:206.3–207.10	*Cum Marthe* = X 3.41.6	X 3.41.6	decretals.x:3.41.6	source	verified	6	ledger K07e-2; author decretals	wyc-eucharistia-07-e
+wyclif.eucharistia:212.29–213.16	Augustine *Opp.* V, 34, 313; VIII, 866	Augustine		source	editor	13	ledger K07f-4; author augustine; author only	wyc-eucharistia-07-f
+wyclif.eucharistia:213.21–214.3	Augustine: God appears to bodily eyes in this flesh (Loserth 213.3: *Opp.* V, 34, 313; VIII, 866)	Augustine		source	verified	1	ledger K07g-1; author augustine; author only	wyc-eucharistia-07-g
+wyclif.eucharistia:215.25–216.7	Gregory *Hom. in Evang.* X (*Opp.* I, 1468)	Gregory Hom. in Evang. X	gregory.hom-in-evang:X	source	verified	12	ledger K07g-2; author gregory	wyc-eucharistia-07-g
+wyclif.eucharistia:216.12–216.20	Lombard *Sent.* IV d. 21 (plate: *dist. XXI*), or d. 11?	Lombard Sent. IV d. 21	lombard.sent:IV d. 21	source	verified	15	ledger K07g-3; author lombard	wyc-eucharistia-07-g
+wyclif.eucharistia:218.32–219.26	Ambrose on the conversion (*De sacr.* IV / *De myst.* 9)	Ambrose		source	verified	7	ledger K07h-1; author ambrose; author only	wyc-eucharistia-07-h
+wyclif.eucharistia:218.32–219.26	Thomas *ST* III q. 75 aa. 2–4, presence *per conversionem*	Thomas ST III q. 75 aa. 2–4	thomas.st:III.q75	adversary	verified	8	ledger K07h-2; author thomas	wyc-eucharistia-07-h
+wyclif.eucharistia:219.27–220.7	Ambrose *De paen.* II (Loserth: c. VII?)	Ambrose De paen. II	ambrose.de-paen:II	source	editor	13	ledger K07h-3; author ambrose	wyc-eucharistia-07-h
+wyclif.eucharistia:220.8–220.12	Augustine *De paenitentia*, *Opp.* V, 2, 1363	Augustine De paenitentia	augustine.de-paenitentia	source	verified	15	ledger K07h-4; author augustine	wyc-eucharistia-07-h
+wyclif.eucharistia:220.29–221.9	the unnamed decretal = *Cum Marthe* (X 3.41.6)	X 3.41.6	decretals.x:3.41.6	source	verified	20	ledger K07h-5; author decretals	wyc-eucharistia-07-h
+wyclif.eucharistia:220.29–221.9	Augustine's determination: no accident without a subject	Augustine		source	verified	21	ledger K07h-6; author augustine; author only	wyc-eucharistia-07-h
+wyclif.eucharistia:221.19–221.30	*De cons.* D. 2 c. 48 *Hoc est*	D. 2 c. 48	gratian.decretum:D. 2 c. 48	source	verified	26	ledger K07h-8; author gratian	wyc-eucharistia-07-h
+wyclif.eucharistia:221.31–222.17	Lombard *Sent.* IV d. 11 c. 1, the three opinions	Lombard Sent. IV d. 11 c. 1	lombard.sent:IV d. 11 c. 1	source	verified	2	ledger K07i-1; author lombard	wyc-eucharistia-07-i
+wyclif.eucharistia:222.18–223.14	Higden *Polychronicon* VII c. 34	Higden Polychronicon VII c. 34	higden.polychronicon:VII c. 34	source	verified	5	ledger K07i-4; author higden	wyc-eucharistia-07-i
+wyclif.eucharistia:224.7–225.6	*De cons.* D. 2 c. 48	D. 2 c. 48	gratian.decretum:D. 2 c. 48	source	verified	12	ledger K07i-6; author gratian	wyc-eucharistia-07-i
+wyclif.eucharistia:224.7–225.6	*sacramentum fidei fides est*: Augustine *Ep.* 98	Augustine Ep. 98	augustine.ep:98	source	verified	17	ledger K07i-9; author augustine	wyc-eucharistia-07-i
+wyclif.eucharistia:226.1–226.16	*caro carnis … sacramentum*, *celestem panem* = *De cons.* D. 2 c. 48 *Hoc est*	D. 2 c. 48	gratian.decretum:D. 2 c. 48	source	verified	2	ledger K07j-1; author gratian	wyc-eucharistia-07-j
+wyclif.eucharistia:226.1–226.16	Augustine: an accident cannot be of itself	Augustine		source	verified	4	ledger K07j-2; author augustine; author only	wyc-eucharistia-07-j
+wyclif.eucharistia:226.17–227.4	*Panis est in altari* = c. 55 (Ambrose)	Ambrose		source	verified	5	ledger K07j-3; author ambrose; author only	wyc-eucharistia-07-j
+wyclif.eucharistia:227.5–227.25	Augustine *Sermo* 234 (Wyclif 61) in c. 61	Augustine Sermo 234	augustine.sermo:234	source	verified	10	ledger K07j-6; author augustine	wyc-eucharistia-07-j
+wyclif.eucharistia:230.32–231.9	the decree of Jerome on the twofold body; Loserth: rather Augustine's, D. 2 c. 62 (scan)	Jerome		source	verified	2	ledger K07k-1; author jerome; author only	wyc-eucharistia-07-k
+wyclif.eucharistia:230.32–231.9	the decree of Jerome on the twofold body; Loserth: rather Augustine's, D. 2 c. 62 (scan)	Augustine		source	verified	2	ledger K07k-1; author augustine; author only	wyc-eucharistia-07-k
+wyclif.eucharistia:230.32–231.9	the decree of Jerome on the twofold body; Loserth: rather Augustine's, D. 2 c. 62 (scan)	D. 2 c. 62	gratian.decretum:D. 2 c. 62	source	verified	2	ledger K07k-1; author gratian	wyc-eucharistia-07-k
+wyclif.eucharistia:232.18–233.8	Scotus *In IV Sent.* d. 10 q. 3	Scotus In IV Sent. d. 10 q. 3	scotus.in-iv-sent:d. 10 q. 3	adversary	editor	3	ledger K08a-1; author scotus	wyc-eucharistia-08-a
+wyclif.eucharistia:232.18–233.8	Thomas l. c. (*ST* III q. 76 a. 5?)	Thomas ST III q. 76 a. 5	thomas.st:III.q76a5	adversary	verified	4	ledger K08a-2; author thomas	wyc-eucharistia-08-a
+wyclif.eucharistia:236.5–236.30	all man's essential matter in Adam, food adds nothing (Lombard *Sent.* II d. 30?)	Lombard Sent. II d. 30	lombard.sent:II d. 30	source	verified	18	ledger K08a-3; author lombard	wyc-eucharistia-08-a
+wyclif.eucharistia:241.23–243.7	Aristotle *Ethics* I on the ancient opinions (every man knows nothing but opines)	Aristotle Ethics I	aristotle.ethics:I	source	to-verify		ledger K08c-2; author aristotle	wyc-eucharistia-08-c
+wyclif.eucharistia:243.32–244.6	Ambrose in two places: Loserth's Paulinus c. 49 does not fit; Gregory of Tours *Mirac. Martini* I.5	Ambrose		source	verified	13	ledger K08c-3; author ambrose; author only	wyc-eucharistia-08-c
+wyclif.eucharistia:247.13–247.28	the teachings of the saints on the loaves: Augustine *In Ioh.* tract. 24?	Augustine In Ioh.	augustine.in-ioh	source	verified	12	ledger K08d-1; author augustine	wyc-eucharistia-08-d
+wyclif.eucharistia:247.29–249.11	Augustine *Contra Faustum* (Loserth *Opp.* VIII, 207, 210; book VI ours)	Augustine Contra Faustum	augustine.contra-faustum	source	verified	6	ledger K08e-2; author augustine	wyc-eucharistia-08-e
+wyclif.eucharistia:250.21–251.21	Thomas *In II Sent.* (print d. 3 q. 25; Loserth d. 2 q. 2)	Thomas In II Sent.	thomas.in-ii-sent	adversary	verified	14	ledger K08e-3; author thomas	wyc-eucharistia-08-e
+wyclif.eucharistia:251.22–252.6	Aristotle: number the genus of time (*Phys.* IV.11 219b?)	Aristotle Phys. IV.11	aristotle.physics:IV.11	source	verified	2	ledger K08f-1; author aristotle	wyc-eucharistia-08-f
+wyclif.eucharistia:253.23–254.21	Plato, Augustine, Grosseteste on a continuum of indivisibles	Augustine		source	verified	9	ledger K08f-2; author augustine; author only	wyc-eucharistia-08-f
+wyclif.eucharistia:253.23–254.21	Plato, Augustine, Grosseteste on a continuum of indivisibles	Grosseteste		source	verified	9	ledger K08f-2; author grosseteste; author only	wyc-eucharistia-08-f
+wyclif.eucharistia:254.26–254.32	Thomas on the treasury of merit (*In IV Sent.* d. 20?)	Thomas In IV Sent. d. 20	thomas.in-iv-sent:d. 20	adversary	verified	12	ledger K08f-5; author thomas	wyc-eucharistia-08-f
+wyclif.eucharistia:255.1–255.23	Thomas *In II Sent.* (print d. 2 q. 13; Loserth d. 2 q. 1)	Thomas In II Sent.	thomas.in-ii-sent	adversary	verified	14	ledger K08f-6; author thomas	wyc-eucharistia-08-f
+wyclif.eucharistia:256.22–257.14	Thomas *In IV Sent.* d. 11 q. 1 a. 3 (Wyclif's *forma panis* not in Loserth's quotation)	Thomas In IV Sent. d. 11 q. 1 a. 3	thomas.in-iv-sent:d. 11 q. 1 a. 3	adversary	verified	5	ledger K08g-1; author thomas	wyc-eucharistia-08-g
+wyclif.eucharistia:258.22–259.18	Scotus against discrete angelic time (*Ord.* II d. 2 p. 1 q. 4?)	Scotus Ord. II d. 2	scotus.ord:II d. 2	adversary	verified	12	ledger K08g-3; author scotus	wyc-eucharistia-08-g
+wyclif.eucharistia:259.19–260.7	*in verbo / in proprio genere* = Augustine's morning and evening knowledge, *De Gen. ad litt.* IV	Augustine		source	verified	1	ledger K08h-1; author augustine; author only	wyc-eucharistia-08-h
+wyclif.eucharistia:260.19–262.3	time follows the first movable: *Phys.* IV.14 223b18–21, with Averroes	Averroes		source	verified	8	ledger K08h-2; author averroes; author only	wyc-eucharistia-08-h
+wyclif.eucharistia:260.19–262.3	Aristotle and Averroes deny a beginning of time: *Phys.* VIII.1	Aristotle		source	verified	10	ledger K08h-3; author aristotle; author only	wyc-eucharistia-08-h
+wyclif.eucharistia:260.19–262.3	Aristotle and Averroes deny a beginning of time: *Phys.* VIII.1	Averroes Phys. VIII.1	averroes.physics:VIII.1	source	verified	10	ledger K08h-3; author averroes	wyc-eucharistia-08-h
+wyclif.eucharistia:260.19–262.3	Augustine *Conf.*, *Opp.* I p. 210	Augustine Conf.	augustine.confessiones	source	editor	12	ledger K08h-4; author augustine	wyc-eucharistia-08-h
+wyclif.eucharistia:266.5–266.14	Boethius *Consol.* V pr. 6	Boethius		source	editor	13	ledger K08i-2; author boethius; author only	wyc-eucharistia-08-i
+wyclif.eucharistia:266.5–266.14	Boethius has *tota simul et perfecta possessio*; Wyclif lacks *et perfecta*	Boethius		source	verified	13	ledger K08i-3; author boethius; author only	wyc-eucharistia-08-i
+wyclif.eucharistia:272.12–272.22	the decretal = Lateran IV c. 1 *Firmiter* (X 1.1.1)	X 1.1.1	decretals.x:1.1.1	source	verified	1	ledger K09a-1; author decretals	wyc-eucharistia-09-a
+wyclif.eucharistia:272.12–272.22	Augustine, *C. ep. fund.* 5.6 (no faith in the gospel without the church)	Augustine C. ep. fund. 5.6	augustine.c-ep-fund:5.6	source	verified	2	ledger K09a-3; author augustine	wyc-eucharistia-09-a
+wyclif.eucharistia:274.5–276.8	Scotus IV d. 8 q. 2	Scotus		adversary	verified	13	ledger K09a-5; author scotus; author only	wyc-eucharistia-09-a
+wyclif.eucharistia:274.5–276.8	Scotus IV d. 11 q. 3 is the passage	Scotus		adversary	verified	13	ledger K09a-6; author scotus; author only	wyc-eucharistia-09-a
+wyclif.eucharistia:274.5–276.8	X 1.33.6 *Solitae*	X 1.33.6	decretals.x:1.33.6	source	verified	16	ledger K09a-8; author decretals	wyc-eucharistia-09-a
+wyclif.eucharistia:274.5–276.8	C. 11 q. 1 cc. 27–28; C. 23 q. 8	C. 11 q. 1 cc. 27	gratian.decretum:C. 11 q. 1 cc. 27	source	verified	19	ledger K09a-10; author gratian	wyc-eucharistia-09-a
+wyclif.eucharistia:274.5–276.8	C. 11 q. 1 cc. 27–28; C. 23 q. 8	C. 23 q. 8	gratian.decretum:C. 23 q. 8	source	verified	19	ledger K09a-10; author gratian	wyc-eucharistia-09-a
+wyclif.eucharistia:274.5–276.8	the Ambrose passage within c. 28	Ambrose		source	verified	21	ledger K09a-12; author ambrose; author only	wyc-eucharistia-09-a
+wyclif.eucharistia:277.15–277.29	Augustine: scripture speaks so, therefore he speaks so	Augustine		source	verified	5	ledger K09b-2; author augustine; author only	wyc-eucharistia-09-b
+wyclif.eucharistia:278.1–278.24	Higden, *Polychronicon* VII.24	Higden Polychronicon VII.24	higden.polychronicon:VII.24	source	verified	9	ledger K09b-4; author higden	wyc-eucharistia-09-b
+wyclif.eucharistia:278.25–279.10	*De cons.* D. 2 c. 42	D. 2 c. 42	gratian.decretum:D. 2 c. 42	source	verified	15	ledger K09b-10; author gratian	wyc-eucharistia-09-b
+wyclif.eucharistia:279.31–280.16	Jerome, Ep. 53.7 / Horace, *Ep.* II.1.115–16	Jerome Ep. 53.7	jerome.ep:53.7	source	verified	20	ledger K09b-12; author jerome	wyc-eucharistia-09-b
+wyclif.eucharistia:279.31–280.16	Augustine, *In Ioh.* 26.2	Augustine In Ioh. 26.2	augustine.in-ioh:26.2	source	verified	25	ledger K09b-15; author augustine	wyc-eucharistia-09-b
+wyclif.eucharistia:281.18–281.30	Augustine against rebaptism, *De baptismo*	Augustine		source	untraced	6	ledger K09c-1; author augustine; author only	wyc-eucharistia-09-c
+wyclif.eucharistia:285.1–285.19	Ephesus condemnation: *De cons.* D. 2 c. 80 *Necessario igitur*; Harduin I 1194	D. 2 c. 80	gratian.decretum:D. 2 c. 80	source	verified	3	ledger K09d-2; author gratian	wyc-eucharistia-09-d
+wyclif.eucharistia:285.1–285.19	Gregory on the four councils = D. 15 c. 2 *Sicut sancti evangelii*	Gregory		source	verified	4	ledger K09d-4; author gregory; author only	wyc-eucharistia-09-d
+wyclif.eucharistia:285.1–285.19	Gregory on the four councils = D. 15 c. 2 *Sicut sancti evangelii*	D. 15 c. 2	gratian.decretum:D. 15 c. 2	source	verified	4	ledger K09d-4; author gratian	wyc-eucharistia-09-d
+wyclif.eucharistia:285.21–287.12	D. 9 cc. 3, 4, 5 (*Noli meis*, *Negare non possum*, *Ego solis*)	D. 9 cc. 3	gratian.decretum:D. 9 cc. 3	source	verified	10	ledger K09d-6; author gratian	wyc-eucharistia-09-d
+wyclif.eucharistia:290.4–291.2	D. 20 c. 1; words lost; cf. the ordinary gloss on D. 20	D. 20 c. 1	gratian.decretum:D. 20 c. 1	source	editor	11	ledger K09e-2; author gratian	wyc-eucharistia-09-e
+wyclif.eucharistia:290.4–291.2	the thought matches Gratian's D. 20 d.a.c. 1 (expositors above popes in exegesis, popes above in causes)	Gratian		source	verified	11	ledger K09e-3; author gratian; author only	wyc-eucharistia-09-e
+wyclif.eucharistia:290.4–291.2	C. 25 q. 1 c. 16, very loosely quoted	C. 25 q. 1 c. 16	gratian.decretum:C. 25 q. 1 c. 16	source	verified	12	ledger K09e-4; author gratian	wyc-eucharistia-09-e
+wyclif.eucharistia:291.24–292.14	Rabanus, *De sacramento altaris* (Wyclif's attribution)	Rabanus De sacramento altaris	rabanus.de-sacramento-altaris	source	verified	16	ledger K09e-5; author rabanus	wyc-eucharistia-09-e
+wyclif.eucharistia:292.15–293.32	Thomas, *In IV Sent.* d. 11 q. 3 (*Opera* X 174)	Thomas In IV Sent. d. 11 q. 3	thomas.in-iv-sent:d. 11 q. 3	adversary	verified	1	ledger K09f-1; author thomas	wyc-eucharistia-09-f
+wyclif.eucharistia:292.15–293.32	Scotus on IV d. 8, l.c. p. 80	Scotus		adversary	verified	3	ledger K09f-2; author scotus; author only	wyc-eucharistia-09-f
+wyclif.eucharistia:292.15–293.32	*sanctus Richardus, Armachanus* = FitzRalph; the place not given	Armachanus		adversary	verified	5	ledger K09f-4; author fitzralph; author only, work not named	wyc-eucharistia-09-f
+wyclif.eucharistia:293.33–296.22	Thomas, *In IV Sent.* d. 8 q. 1, l.c. p. 118	Thomas In IV Sent. d. 8 q. 1	thomas.in-iv-sent:d. 8 q. 1	adversary	verified	15	ledger K09f-5; author thomas	wyc-eucharistia-09-f
+wyclif.eucharistia:293.33–296.22	C. 24 q. 3 c. 27 *Heresis* (Jerome)	C. 24 q. 3 c. 27	gratian.decretum:C. 24 q. 3 c. 27	source	verified	18	ledger K09f-6; author gratian	wyc-eucharistia-09-f
+wyclif.eucharistia:293.33–296.22	C. 24 q. 3 c. 27 *Heresis* (Jerome)	Jerome		source	verified	18	ledger K09f-6; author jerome; author only	wyc-eucharistia-09-f
+wyclif.eucharistia:296.23–298.4	Augustine, *De haeresibus* (Loserth *Opp.* VIII 8, queried); which heresy	Augustine De haeresibus	augustine.de-haeresibus	source	editor	3	ledger K09g-1; author augustine	wyc-eucharistia-09-g
+wyclif.eucharistia:296.23–298.4	Jerome, *Ep.* 15 to Damasus: *hypostasis*, poison under honey	Jerome Ep. 15	jerome.ep:15	source	verified	6	ledger K09g-2; author jerome	wyc-eucharistia-09-g
+wyclif.eucharistia:304.15–305.9	*in pocioribus donis Dei* glosses the right hand of God (Augustine on the creed)	Augustine		source	verified	1	ledger K09i-1; author augustine; author only	wyc-eucharistia-09-i
+wyclif.eucharistia:304.15–305.9	Jerome: the body of Christ understood in two ways (*In Eph.*; *De cons.* D. 2)	Jerome		source	verified	2	ledger K09i-2; author jerome; author only	wyc-eucharistia-09-i
+wyclif.eucharistia:305.10–307.17	ps.-Augustine, *De cognitione verae vitae*, *Opp.* VI Append. p. 171	Augustine De cognitione verae vitae	augustine.de-cognitione-verae-vitae	source	verified	4	ledger K09i-4; author augustine	wyc-eucharistia-09-i
+wyclif.eucharistia:307.18–307.23	the mouse eating the host: Lombard *Sent.* IV d. 13	Lombard Sent. IV d. 13	lombard.sent:IV d. 13	source	verified	13	ledger K09i-9; author lombard	wyc-eucharistia-09-i
+wyclif.eucharistia:307.24–309.16	*De cons.* D. 2 c. 42 *Ego Berengarius*	D. 2 c. 42	gratian.decretum:D. 2 c. 42	source	verified	1	ledger K09j-1; author gratian	wyc-eucharistia-09-j
+wyclif.eucharistia:307.24–309.16	Thomas, *In IV Sent.* d. 9 q. 1 a. 2	Thomas In IV Sent. d. 9 q. 1 a. 2	thomas.in-iv-sent:d. 9 q. 1 a. 2	adversary	verified	5	ledger K09j-2; author thomas	wyc-eucharistia-09-j
+wyclif.eucharistia:309.17–311.15	*De cons.* D. 2 c. 56 *Non iste panis* + ordinary gloss	D. 2 c. 56	gratian.decretum:D. 2 c. 56	source	verified	8	ledger K09j-4; author gratian	wyc-eucharistia-09-j
+wyclif.eucharistia:309.17–311.15	Augustine, *panis celestis* (Loserth: *Opp.* III.2 494, V 326 ff.)	Augustine		source	verified	9	ledger K09j-5; author augustine; author only	wyc-eucharistia-09-j
+wyclif.eucharistia:309.17–311.15	Damascene, *De fide orth.* IV.13; James of Mies	Damascene De fide orth. IV.13	damascene.de-fide-orth:IV.13	source	verified	11	ledger K09j-6; author damascene	wyc-eucharistia-09-j
+wyclif.eucharistia:309.17–311.15	Scotus, *Rep. Par.* III d. 24 schol. 4	Scotus Rep. Par. III d. 24	scotus.rep-par:III d. 24	adversary	editor	12	ledger K09j-7; author scotus	wyc-eucharistia-09-j
+wyclif.eucharistia:309.17–311.15	C. 25 q. 1 c. 6 *Sunt quidam* (Urban)	C. 25 q. 1 c. 6	gratian.decretum:C. 25 q. 1 c. 6	source	verified	14	ledger K09j-8; author gratian	wyc-eucharistia-09-j
+wyclif.eucharistia:312.18–313.17	Gregory, *Hom. in Ev.* I.17; Gregory reads *oblacionibus*	Gregory Hom. in Ev. I.17	gregory.hom-in-ev:I.17	source	verified	6	ledger K09k-1; author gregory	wyc-eucharistia-09-k
+wyclif.eucharistia:314.4–316.9	Augustine on the members as Christ (Loserth: *Opp.* V 1346 ff.)	Augustine		source	editor	13	ledger K09k-2; author augustine; author only	wyc-eucharistia-09-k
+wyclif.eucharistia:314.4–316.9	Grosseteste (Lincoln), the same claim	Grosseteste		source	untraced	13	ledger K09k-3; author grosseteste; author only	wyc-eucharistia-09-k
+wyclif.eucharistia:321.19–322.7	*Aurum habet ecclesia* = C. 12 q. 2 c. 70	C. 12 q. 2 c. 70	gratian.decretum:C. 12 q. 2 c. 70	source	verified	6	ledger K09m-1; author gratian	wyc-eucharistia-09-m
+wyclif.eucharistia:321.19–322.7	the canon is Ambrose, *De officiis* II.28	Ambrose De officiis II.28	ambrose.de-officiis:II.28	source	verified	6	ledger K09m-2; author ambrose	wyc-eucharistia-09-m
+wyclif.eucharistia:321.19–322.7	Ambrose: the temple gold the cause of Nebuchadnezzar's destruction of Jerusalem	Ambrose		source	verified	8	ledger K09m-4; author ambrose; author only	wyc-eucharistia-09-m
+wyclif.eucharistia:322.8–324.3	Gregory, *Registrum* III.29: sin among Christians springs from the clergy	Gregory Registrum III.29	gregory.registrum:III.29	source	verified	9	ledger K09m-5; author gregory	wyc-eucharistia-09-m
+wyclif.eucharistia:330.19–331.22	*Omnis utriusque sexus* = X 5.38.12 = Lateran IV c. 21; Wyclif echoes *annos discretionis*, *proprio sacerdoti*	X 5.38.12	decretals.x:5.38.12	source	verified	12	ledger Kpen01-3; author decretals	wyc-eucharistia-pen01
+wyclif.eucharistia:332.1–332.27	*De visitacione infirmorum*, cited as Augustine's, is pseudonymous	Augustine		source	verified	4	ledger Kpen02-1; author augustine; author only	wyc-eucharistia-pen02
+wyclif.eucharistia:332.1–332.27	*Omnis utriusque sexus* = X 5.38.12	X 5.38.12	decretals.x:5.38.12	source	verified	5	ledger Kpen02-2; author decretals	wyc-eucharistia-pen02
+wyclif.eucharistia:334.2–335.11	334.11–13 echoes *Omnis utriusque sexus* (X 5.38.12)	X 5.38.12	decretals.x:5.38.12	source	verified	2	ledger Kpen03-1; author decretals	wyc-eucharistia-pen03
+wyclif.eucharistia:336.18–338.18	Augustine: later writers bind only as far as scripture or reason grounds them	Augustine		source	verified	9	ledger Kpen04-1; author augustine; author only	wyc-eucharistia-pen04
+wyclif.eucharistia:340.29–342.10	Augustine: the literal sense has the highest authority (cf. Ep. 93?)	Augustine Ep. 93	augustine.ep:93	source	verified	5	ledger Kpen06-1; author augustine	wyc-eucharistia-pen06
+wyclif.eucharistia:48.23–50.27	the decree *in persona Beringarii* = *Ego Berengarius*, *De cons.* D. 2 c. 42	D. 2 c. 42	gratian.decretum:D. 2 c. 42	source	verified	2	ledger K02f-1; author gratian	wyc-eucharistia-02-f
+wyclif.eucharistia:48.23–50.27	114 (CXIV) bishops in Gratian's text	Gratian		source	verified	8	ledger K02f-6; author gratian; author only	wyc-eucharistia-02-f
+wyclif.eucharistia:48.23–50.27	Gratian's *De cons.* D. 2 glosses bread as the sign (*explanat decretum multociens*)	Gratian De cons.	gratian.de-cons	source	verified	10	ledger K02f-7; author gratian	wyc-eucharistia-02-f
+wyclif.eucharistia:50.28–51.17	*Prima quidem* = *De cons.* D. 2 c. 44	D. 2 c. 44	gratian.decretum:D. 2 c. 44	source	verified	12	ledger K02f-8; author gratian	wyc-eucharistia-02-f
+wyclif.eucharistia:50.28–51.17	*Spiritualiter intelligite* = Augustine, *Enarr. in Ps.* 98.9	Augustine Enarr. in Ps. 98.9	augustine.enarr-in-ps:98.9	source	verified	12	ledger K02f-9; author augustine	wyc-eucharistia-02-f
+wyclif.eucharistia:50.28–51.17	D. 50 c. 28 *Domino sancto*, under Isidore's name	D. 50 c. 28	gratian.decretum:D. 50 c. 28	source	verified	13	ledger K02f-11; author gratian	wyc-eucharistia-02-f
+wyclif.eucharistia:50.28–51.17	D. 50 c. 28 *Domino sancto*, under Isidore's name	Isidore		source	verified	13	ledger K02f-11; author isidore; author only	wyc-eucharistia-02-f

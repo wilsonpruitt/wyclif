@@ -3,6 +3,13 @@
 Written 2026-12-14 (Sonnet, main session) at Wilson's ask. **Not launched.** Needs "which model,
 and go?" first. Sonnet; guess **150–250K tokens** (state the actual afterwards).
 
+✅ **RUN 2026-12-14 (Sonnet).** `python3 scripts/xrefs.py` → 4,666 ledger rows, 2,069 not citations,
+**2,929 places** (1,808 with a work/locus target; the rest name an author only), review 0.
+FitzRalph 98: *De pauperie* 50, *Summa* 25, *Defensio* 3, sermon 1, no work named 19. All 16
+*Summa* refs with book and chapter exist in the `~/fitzralph` site (11 distinct chapters). Addresses:
+all but 2 rows carry page.line, none outside its chunk's pages. No chunk or ledger row was changed.
+Not checked: most author rows were only sampled; "author only" rows may hide a work the parser missed.
+
 ## Read first (only these)
 1. This file.
 2. `~/scotus/STUDIUM-RETROFIT.md` (top "RUN" note) and `~/scotus/scripts/xrefs.py`: the finished

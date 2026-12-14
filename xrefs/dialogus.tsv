@@ -1,0 +1,24 @@
+from	cue	to_as_printed	to	kind	status	note	comment	chunk
+wyclif.dialogus:2.12–3.13	"Augustine" on the king as vicar of the Godhead (also *Off. reg.* 13)	Augustine		source	verified (corrected)	7	ledger V-13; author augustine; author only	wyc-dialogus-01
+wyclif.dialogus:2.12–3.13	Lombard, *Sent.* I d.17: charity = the Holy Spirit	Lombard Sent. I d.17	lombard.sent:I d.17	source	verified	10	ledger V-14; author lombard	wyc-dialogus-01
+wyclif.dialogus:4.8–5.11	Augustine reads the Psalms' *montes* as the great men of the church (apostles, preachers): *En. in Ps.* 71.5, 120.4	Augustine		source	verified	3	ledger D02-2; author augustine; author only	wyc-dialogus-02
+wyclif.dialogus:13.2–14.21	*pertinaciter*: pertinacity makes error heresy in the canonists' definition (Gratian C.24 q.3 c.31, from Augustine)	C.24 q.3 c.31	gratian.decretum:C.24 q.3 c.31	source	verified (corrected)	4	ledger D07-1; author gratian	wyc-dialogus-07
+wyclif.dialogus:13.2–14.21	*pertinaciter*: pertinacity makes error heresy in the canonists' definition (Gratian C.24 q.3 c.31, from Augustine)	Augustine		source	verified (corrected)	4	ledger D07-1; author augustine; author only	wyc-dialogus-07
+wyclif.dialogus:20.15–21.11	Augustine: "Si Christus hoc asserit ve illi qui non credit" (20.17)	Augustine		source	verified (corrected)	6	ledger D10-1; author augustine; author only	wyc-dialogus-10
+wyclif.dialogus:23.2–25.3	Boethius, "whatever opinion anyone holds is faith to him"	Boethius		source	untraced	4	ledger D12-2; author boethius; author only	wyc-dialogus-12
+wyclif.dialogus:26.28–28.30	Aug., *De serm. Dom. in monte* I.20.65: the apocryphal story of Thomas, the servant and the dog	Aug. De serm. Dom. in monte I.20.65	augustine.de-sermone-domini:I.20.65	source	verified	8	ledger D14-2; author augustine	wyc-dialogus-14
+wyclif.dialogus:26.28–28.30	Aug., *De serm. Dom. in monte* I.20.65: the apocryphal story of Thomas, the servant and the dog	Thomas		adversary	verified	8	ledger D14-2; author thomas; author only	wyc-dialogus-14
+wyclif.dialogus:29.11–31.9	Cyprian "si solus Christus" = *Ad Caecilium* §14 (Ep. 63), cited through Gratian D.8 (B, B¹, C "decimo capitulo")	Cyprian Ep. 63	cyprian.ep:63	source	verified	8	ledger D15-1; author cyprian	wyc-dialogus-15
+wyclif.dialogus:29.11–31.9	Cyprian "si solus Christus" = *Ad Caecilium* §14 (Ep. 63), cited through Gratian D.8 (B, B¹, C "decimo capitulo")	Gratian		source	verified	8	ledger D15-1; author gratian; author only	wyc-dialogus-15
+wyclif.dialogus:29.11–31.9	Possidius, *Vita Augustini*: Augustine willing to give Hippo's possessions back to its citizens	Augustine		source	verified (corrected)	10	ledger D15-2; author augustine; author only	wyc-dialogus-15
+wyclif.dialogus:29.11–31.9	Jerome refusing possessions, life outside the cloister, clerical estates	Jerome		source	untraced	10	ledger D15-3; author jerome; author only	wyc-dialogus-15
+wyclif.dialogus:41.14–43.19	*Regula quam fecit papa gregorius*: Gregory I (Dial. II, life of Benedict), credited by Wyclif with the monks' rule	Gregory		source	verified (corrected)	1	ledger D21-1; author gregory; author only	wyc-dialogus-21
+wyclif.dialogus:47.13–48.11	*justorum sunt omnia* ← Augustine, Ep. 93	Augustine Ep. 93	augustine.ep:93	source	verified (corrected)	9	ledger D23-1; author augustine	wyc-dialogus-23
+wyclif.dialogus:47.13–48.11	Gregory, *Reg. past.* I.10	Gregory		source	editor	11	ledger D23-3; author gregory; author only	wyc-dialogus-23
+wyclif.dialogus:47.13–48.11	Gratian C.3 q.7, *Si quis in gravibus*	C.3 q.7	gratian.decretum:C.3 q.7	source	verified (corrected)	11	ledger D23-4; author gratian	wyc-dialogus-23
+wyclif.dialogus:47.13–48.11	Augustine, *En. in Ps.* 148.2 (paraphrase + *vinolencia*)	Augustine En. in Ps. 148.2	augustine.enarr-in-ps:148.2	source	verified (corrected)	12	ledger D23-5; author augustine	wyc-dialogus-23
+wyclif.dialogus:70.14–73.25	"Augustine": king = vicar of the Godhead, priest = vicar of Christ's humanity	Augustine		source	verified (corrected)	12	ledger D31-2; author augustine; author only	wyc-dialogus-31
+wyclif.dialogus:74.11–78.9	Augustine asks Hippo to take back estates: Possidius, *Vita Aug.* 23	Augustine		source	editor	7	ledger D32-1; author augustine; author only	wyc-dialogus-32
+wyclif.dialogus:74.11–78.9	*clerus* from κλῆρος "lot" (Jerome, Ep. 52.5)	Jerome Ep. 52.5	jerome.ep:52.5	source	verified	15	ledger D32-2; author jerome	wyc-dialogus-32
+wyclif.dialogus:88.7–88.27	Aristotle, *Eth.* VI.2, Agathon	Aristotle Eth. VI.2	aristotle.ethics:VI.2	source	verified	12	ledger DEA-3; author aristotle	wyc-dialogus-epil-a
+wyclif.dialogus:90.5–92.30	Averroes: truth self-consonant; truth rubbed, fragrant	Averroes		source	untraced	32	ledger DEA-8; author averroes; author only	wyc-dialogus-epil-a

@@ -1,0 +1,542 @@
+from	cue	to_as_printed	to	kind	status	note	comment	chunk
+wyclif.ecclesia:2.25–3.13	Augustine, *Enchiridion* 56	Augustine Enchiridion 56	augustine.enchiridion:56	source	verified	13	ledger V-02; author augustine	wyc-ecclesia-01-a
+wyclif.ecclesia:01-a	"Augustine": the church as *summa creatura*	Augustine		source	untraced	18	ledger V-06; author augustine; author only	wyc-ecclesia-01-a
+wyclif.ecclesia:3.14–6.15	Augustine, *De doctrina christiana* III.31.44, III.32.45 (*erit*, *simulato*)	Augustine De doctrina christiana III.31.44	augustine.de-doctr-chr:III.31.44	source	verified	6	ledger V-08; author augustine	wyc-ecclesia-01-b
+wyclif.ecclesia:3.14–6.15	Augustine, *Enarr. in Ps.* 131 (Maurist *Opp.* IV.2, 1477)	Augustine Enarr. in Ps. 131	augustine.enarr-in-ps:131	source	verified	20	ledger E01b-1; author augustine	wyc-ecclesia-01-b
+wyclif.ecclesia:3.14–6.15	Augustine, *Enarr. in Ps.* 131 (*Itaque … domus Dei*; *Ne aliquis minaretur*)	Augustine Enarr. in Ps. 131	augustine.enarr-in-ps:131	source	verified	23	ledger E01b-2; author augustine	wyc-ecclesia-01-b
+wyclif.ecclesia:6.16–10.15	David = "strong of hand" (Jerome, *Liber interpretationis hebraicorum nominum*)	Jerome Liber interpretationis hebraicorum nominum	jerome.liber-interpretationis-hebraicorum-nominum	source	verified	1	ledger E01c-1; author jerome	wyc-ecclesia-01-c
+wyclif.ecclesia:6.16–10.15	*Tota ecclesia una vidua est*: Augustine on Ps. 131:15	Augustine		source	verified	3	ledger E01c-2; author augustine; author only	wyc-ecclesia-01-c
+wyclif.ecclesia:6.16–10.15	Augustine, *Enarr. in Ps.* 120 (Maurist *Opp.* IV, 1381)	Augustine Enarr. in Ps. 120	augustine.enarr-in-ps:120	source	verified	4	ledger E01c-3; author augustine	wyc-ecclesia-01-c
+wyclif.ecclesia:6.16–10.15	*Ipsa caro Christi est caput ecclesie*: Augustine	Augustine		source	verified	6	ledger E01c-4; author augustine; author only	wyc-ecclesia-01-c
+wyclif.ecclesia:6.16–10.15	Aristotle, *De caelo* I.1, 268a ("all" of three)	Aristotle De caelo I.1	aristotle.de-caelo:I.1	source	editor	9	ledger E01c-6; author aristotle	wyc-ecclesia-01-c
+wyclif.ecclesia:6.16–10.15	triple fraction: Amalarius; Gratian, *De cons.* D.2 c.22 *Triforme*	Gratian De cons.	gratian.de-cons	source	verified	10	ledger E01c-7; author gratian	wyc-ecclesia-01-c
+wyclif.ecclesia:6.16–10.15	triple fraction: Amalarius; Gratian, *De cons.* D.2 c.22 *Triforme*	D.2 c.22	gratian.decretum:D.2 c.22	source	verified	10	ledger E01c-7; author gratian	wyc-ecclesia-01-c
+wyclif.ecclesia:6.16–10.15	Decr. C.24 q.1 c.5; Leo I, *Serm.* 4.3	C.24 q.1 c.5	gratian.decretum:C.24 q.1 c.5	source	verified	16	ledger E01c-8; author gratian	wyc-ecclesia-01-c
+wyclif.ecclesia:6.16–10.15	Augustine, *Enarr.* II in Ps. 21 (Maurist *Opp.* IV, 98)	Augustine Enarr. II	augustine.enarr-in-ps:II	source	verified	19	ledger E01c-9; author augustine	wyc-ecclesia-01-c
+wyclif.ecclesia:12.8–12.17	Decr. C.23 q.7 c.4, from Augustine, *De correctione Donatistarum* (*Ep.* 185) 9.42 (the agent had *Ep.* 93)	C.23 q.7 c.4	gratian.decretum:C.23 q.7 c.4	source	verified	12	ledger E01d-1; author gratian	wyc-ecclesia-01-d
+wyclif.ecclesia:12.8–12.17	Decr. C.23 q.7 c.4, from Augustine, *De correctione Donatistarum* (*Ep.* 185) 9.42 (the agent had *Ep.* 93)	Augustine De correctione Donatistarum	augustine.de-correctione-donatistarum	source	verified	12	ledger E01d-1; author augustine	wyc-ecclesia-01-d
+wyclif.ecclesia:12.18–14.16	Decr. C.24 q.1 c.27, Bede homily on Matt. 16	C.24 q.1 c.27	gratian.decretum:C.24 q.1 c.27	source	verified	13	ledger E01d-2; author gratian	wyc-ecclesia-01-d
+wyclif.ecclesia:12.18–14.16	Decr. C.24 q.1 c.27, Bede homily on Matt. 16	Bede		source	verified	13	ledger E01d-2; author bede; author only	wyc-ecclesia-01-d
+wyclif.ecclesia:12.18–14.16	Decr. C.24 q.1 c.24; the words are 2 John 9	C.24 q.1 c.24	gratian.decretum:C.24 q.1 c.24	source	verified	14	ledger E01d-3; author gratian	wyc-ecclesia-01-d
+wyclif.ecclesia:12.18–14.16	Bernard, *De consideratione* IV.3.7 (Wyclif says book II)	Bernard De consideratione IV.3.7	bernard.de-consideratione:IV.3.7	source	verified	19	ledger E01d-4; author bernard	wyc-ecclesia-01-d
+wyclif.ecclesia:12.18–14.16	Decr. C.23 q.5 c.20 *Principes*; Isidore, *Sententiae* III.51.4	C.23 q.5 c.20	gratian.decretum:C.23 q.5 c.20	source	verified	20	ledger E01d-5; author gratian	wyc-ecclesia-01-d
+wyclif.ecclesia:12.18–14.16	Decr. C.23 q.5 c.20 *Principes*; Isidore, *Sententiae* III.51.4	Isidore Sententiae III.51.4	isidore.sententiae:III.51.4	source	verified	20	ledger E01d-5; author isidore	wyc-ecclesia-01-d
+wyclif.ecclesia:14.17–15.16	Gratian D.22 c.2 *Sacrosancta*	D.22 c.2	gratian.decretum:D.22 c.2	source	verified	6	ledger E01e-3; author gratian	wyc-ecclesia-01-e
+wyclif.ecclesia:17.1–19.9	Augustine, *Sermo* 9, §§3 and 11 (Loserth's "9" = §11)	Augustine Sermo 9, §§3	augustine.sermo:9, §§3	source	verified	9	ledger E01f-1; author augustine	wyc-ecclesia-01-f
+wyclif.ecclesia:20.18–22.5	Gregory, *Moralia* XXIII.1.2	Gregory Moralia XXIII.1.2	gregory.moralia:XXIII.1.2	source	verified	4	ledger E01g-1; author gregory	wyc-ecclesia-01-g
+wyclif.ecclesia:20.18–22.5	quotation wording; Gregory *cum sancta Ecclesia*	Gregory		source	verified	4	ledger E01g-2; author gregory; author only	wyc-ecclesia-01-g
+wyclif.ecclesia:20.18–22.5	FitzRalph, *Summa de quaestionibus Armenorum* VII.6	FitzRalph Summa de quaestionibus Armenorum VII.6	fitzralph.summa:7.6	adversary	editor	8	ledger E01g-5; author fitzralph	wyc-ecclesia-01-g
+wyclif.ecclesia:22.6–25.22	Gregory, *Hom. in Ev.* I.19 (vineyard, Matt. 20); the "mouth" = *Mor.* XVIII.35.56	Gregory Hom. in Ev. I.19	gregory.hom-in-ev:I.19	source	verified	9	ledger E01h-4; author gregory	wyc-ecclesia-01-h
+wyclif.ecclesia:28.8–30.11	Gregory, *Hom. in Ev.* 19.1, *ab Abel … usque ad ultimum electum* (MSS *XXIII Moral. cap. I*; Loserth corrects to *XIX Homiliarum*)	Gregory Hom. in Ev. 19.1	gregory.hom-in-ev:19.1	source	verified	5	ledger E02b-1; author gregory	wyc-ecclesia-02-b
+wyclif.ecclesia:32.9–36.4	the apostle Thomas evangelized India	Thomas		adversary	verified	3	ledger E02c-2; author thomas; author only	wyc-ecclesia-02-c
+wyclif.ecclesia:36.25–38.24	Augustine on Matt. 24:5: *Sermo* 292, *in natali Ioannis Baptistae* (Opp. V.2, 1172)	Augustine Sermo 292	augustine.sermo:292	source	verified	1	ledger E02d-1; author augustine	wyc-ecclesia-02-d
+wyclif.ecclesia:38.25–41.6	Jerome, *Comm. in Michaeam* II on Mic. 7:5–7	Jerome Comm. in Michaeam II	jerome.comm-in-michaeam:II	source	verified	6	ledger E02e-2; author jerome	wyc-ecclesia-02-e
+wyclif.ecclesia:38.25–41.6	*Tulit me mater mea …* = Gospel of the Hebrews in Jerome on Mic. 7:6	Jerome		source	verified	8	ledger E02e-4; author jerome; author only	wyc-ecclesia-02-e
+wyclif.ecclesia:42.10–43.23	Augustine, *De Trin.* XIII.2.5–3.6	Augustine De Trin. XIII.2.5–3.6	augustine.de-trinitate:XIII.2.5–3.6	source	verified	2	ledger E02f-1; author augustine	wyc-ecclesia-02-f
+wyclif.ecclesia:47.14–48.22	*Decretum* C.8 q.1 c.19 (form ours)	C.8 q.1 c.19	gratian.decretum:C.8 q.1 c.19	source	editor	3	ledger E03a-2; author gratian	wyc-ecclesia-03-a
+wyclif.ecclesia:47.14–48.22	Augustine, *In Ioh. tr.* 46.5 on John 10:12	Augustine In Ioh. tr. 46.5	augustine.in-ioh:46.5	source	verified	3	ledger E03a-3; author augustine	wyc-ecclesia-03-a
+wyclif.ecclesia:47.14–48.22	Gregory, *Moralia* XXXI	Gregory Moralia XXXI	gregory.moralia:XXXI	source	verified	5	ledger E03a-4; author gregory	wyc-ecclesia-03-a
+wyclif.ecclesia:48.23–50.7	Augustine, *Conf.* XIII.9.10, *pondus meum amor meus*	Augustine Conf. XIII.9.10	augustine.confessiones:XIII.9.10	source	verified	9	ledger E03a-5; author augustine	wyc-ecclesia-03-a
+wyclif.ecclesia:51.8–52.9	Gregory, *Moralia* XXXI.12–13 §§20–23 (Wyclif "cap. X" = Migne *Vet. X*)	Gregory Moralia XXXI.12–13 §§20–23	gregory.moralia:XXXI.12–13 §§20–23	source	verified	2	ledger E03b-1; author gregory	wyc-ecclesia-03-b
+wyclif.ecclesia:51.8–52.9	Augustine, *In Ioh. tr.* 6: goods left for Christ still had	Augustine In Ioh. tr. 6	augustine.in-ioh:6	source	untraced	3	ledger E03b-2; author augustine	wyc-ecclesia-03-b
+wyclif.ecclesia:54.23–58.16	Gregory, *Moralia* XXXI.13 §24	Gregory Moralia XXXI.13 §24	gregory.moralia:XXXI.13 §24	source	verified	1	ledger E03c-1; author gregory	wyc-ecclesia-03-c
+wyclif.ecclesia:54.23–58.16	Gregory on the fifth penitential psalm	Gregory		source	untraced	6	ledger E03c-2; author gregory; author only	wyc-ecclesia-03-c
+wyclif.ecclesia:54.23–58.16	Gregory, *Reg. past.* I.2; *Decretum* D.83 c.2	Gregory		source	verified	8	ledger E03c-3; author gregory; author only	wyc-ecclesia-03-c
+wyclif.ecclesia:54.23–58.16	Gregory, *Reg. past.* I.2; *Decretum* D.83 c.2	D.83 c.2	gratian.decretum:D.83 c.2	source	verified	8	ledger E03c-3; author gratian	wyc-ecclesia-03-c
+wyclif.ecclesia:54.23–58.16	Aquinas, *ST* III q.8 a.3 (Venice 1774, V, 51)	Aquinas ST III q.8 a.3	thomas.st:III.q8a3	adversary	editor	9	ledger E03c-4; author thomas	wyc-ecclesia-03-c
+wyclif.ecclesia:58.17–60.4	Thomas: Christ head "even of the devil" as to natural being (cf. q.8 aa.7–8)	Thomas		adversary	untraced	4	ledger E03d-2; author thomas; author only	wyc-ecclesia-03-d
+wyclif.ecclesia:58.17–60.4	Augustine, *In Ioh. tr.* 12.8–9 (John 3:13)	Augustine In Ioh. tr. 12.8–9	augustine.in-ioh:12.8–9	source	verified	5	ledger E03d-3; author augustine	wyc-ecclesia-03-d
+wyclif.ecclesia:60.11–63.21	Aristotle, *Meteor.* I.12, 348b: hot water freezes faster (Wyclif "I, cap. VI")	Aristotle Meteor. I.12	aristotle.meteor:I.12	source	editor	6	ledger E03e-1; author aristotle	wyc-ecclesia-03-e
+wyclif.ecclesia:60.11–63.21	Augustine: those excluded are not members (*proporcionalia*)	Augustine		source	untraced	11	ledger E03e-2; author augustine; author only	wyc-ecclesia-03-e
+wyclif.ecclesia:63.22–64.10	John Damascene, *De fide orth.* (Loserth 4.11): natural knowledge of God	John Damascene De fide orth.	damascene.de-fide-orth	source	editor	12	ledger E03e-3; author damascene	wyc-ecclesia-03-e
+wyclif.ecclesia:63.22–64.10	Augustine: *credere in* = believing by loving	Augustine		source	verified	13	ledger E03e-4; author augustine; author only	wyc-ecclesia-03-e
+wyclif.ecclesia:63.22–64.10	Augustine, *In Ioh. tr.* 12.12, *Novit dominus …*	Augustine In Ioh. tr. 12.12	augustine.in-ioh:12.12	source	verified	14	ledger E03e-5; author augustine	wyc-ecclesia-03-e
+wyclif.ecclesia:64.11–66.2	Augustine, *In Ioh. tr.* 5.7 (power of baptism: *potuit … et noluit*; Wyclif *non potuit*) and 6.4 (*oscula columbarum*)	Augustine In Ioh. tr. 5.7	augustine.in-ioh:5.7	source	verified	1	ledger E03f-1; author augustine	wyc-ecclesia-03-f
+wyclif.ecclesia:66.3–69.3	Bernard, *Super Cant.* 12.11, 13.9 (*minime audet*)	Bernard Super Cant. 12.11	bernard.super-cant:12.11	source	verified	2	ledger E03g-2; author bernard	wyc-ecclesia-03-g
+wyclif.ecclesia:66.3–69.3	*Decretum* C.8 q.1 c.19 *Sunt in ecclesia* (form ours); "allegatum … in principio huius capituli"	C.8 q.1 c.19	gratian.decretum:C.8 q.1 c.19	source	editor	8	ledger E03g-4; author gratian	wyc-ecclesia-03-g
+wyclif.ecclesia:66.3–69.3	Augustine, *Civ. Dei* XIX.19, *nomen est operis, non honoris*	Augustine		source	verified	9	ledger E03g-5; author augustine; author only	wyc-ecclesia-03-g
+wyclif.ecclesia:69.5–69.29	Augustine, *Enchiridion* 29	Augustine Enchiridion 29	augustine.enchiridion:29	source	verified	3	ledger E04a-1; author augustine	wyc-ecclesia-04-a
+wyclif.ecclesia:69.30–71.28	Aquinas, *ST* III q.8 a.3 (Wyclif "conclusione octava")	Aquinas ST III q.8 a.3	thomas.st:III.q8a3	adversary	editor	5	ledger E04a-2; author thomas	wyc-ecclesia-04-a
+wyclif.ecclesia:69.30–71.28	the two cities: Augustine, *Civ. Dei* XIV.28 (also I.35); Gregory untraced	Augustine		source	verified	8	ledger E04a-4; author augustine; author only	wyc-ecclesia-04-a
+wyclif.ecclesia:69.30–71.28	the two cities: Augustine, *Civ. Dei* XIV.28 (also I.35); Gregory untraced	Gregory		source	verified	8	ledger E04a-4; author gregory; author only	wyc-ecclesia-04-a
+wyclif.ecclesia:72.11–75.15	Augustine, *De doctr. christ.* III.32.45, the *Ypocrite* sentence	Augustine De doctr. christ. III.32.45	augustine.de-doctr-chr:III.32.45	source	verified	7	ledger E04b-2; author augustine	wyc-ecclesia-04-b
+wyclif.ecclesia:77.9–78.11	Thomas and Richard at 77.11 (Loserth "loc. cit."): *ST* III q.8 a.3; Richard, *De pot. lig. et solv.*	Thomas		adversary	verified	4	ledger E04c-1; author thomas; author only	wyc-ecclesia-04-c
+wyclif.ecclesia:78.12–79.3	*ST* III q.8 a.3 ad 2 (Wyclif "concl. VIII, art. III"); Thomas *perducimur*	Thomas		adversary	editor	10	ledger E04c-2; author thomas; author only	wyc-ecclesia-04-c
+wyclif.ecclesia:79.4–79.29	Augustine, *De Trin.* (Wyclif "VI, 27"; Loserth XIV.18)	Augustine De Trin.	augustine.de-trinitate	source	untraced	13	ledger E04c-3; author augustine	wyc-ecclesia-04-c
+wyclif.ecclesia:79.4–79.29	Bradwardine, *De causa Dei* I.23, corollary	Bradwardine De causa Dei I.23	bradwardine.de-causa-dei:I.23	adversary	verified	14	ledger E04c-4; author bradwardine	wyc-ecclesia-04-c
+wyclif.ecclesia:81.11–82.10	Augustine, *Enarr. in Ps.* 142.3	Augustine Enarr. in Ps. 142.3	augustine.enarr-in-ps:142.3	source	verified	3	ledger E04d-2; author augustine	wyc-ecclesia-04-d
+wyclif.ecclesia:82.11–83.5	*Decretum* C.32 q.4 c.2 *Recurrat*, inscribed Augustine, *In Ioh. tr.* XI	C.32 q.4 c.2	gratian.decretum:C.32 q.4 c.2	source	verified	8	ledger E04d-4; author gratian	wyc-ecclesia-04-d
+wyclif.ecclesia:82.11–83.5	*Decretum* C.32 q.4 c.2 *Recurrat*, inscribed Augustine, *In Ioh. tr.* XI	Augustine In Ioh. tr. XI	augustine.in-ioh:XI	source	verified	8	ledger E04d-4; author augustine	wyc-ecclesia-04-d
+wyclif.ecclesia:84.15–84.22	*Unam sanctam*; C.24 q.1 c.18 *Loquitur* (Cyprian, *De unit.*)	C.24 q.1 c.18	gratian.decretum:C.24 q.1 c.18	source	verified	16	ledger E04d-6; author gratian	wyc-ecclesia-04-d
+wyclif.ecclesia:84.15–84.22	*Unam sanctam*; C.24 q.1 c.18 *Loquitur* (Cyprian, *De unit.*)	Cyprian De unit.	cyprian.de-unit	source	verified	16	ledger E04d-6; author cyprian	wyc-ecclesia-04-d
+wyclif.ecclesia:84.23–86.2	"cap. III … Gregory" = this work's ch. 3	Gregory		source	verified	3	ledger E04e-1; author gregory; author only	wyc-ecclesia-04-e
+wyclif.ecclesia:84.23–86.2	Augustine, *Ep.* 187 (Wyclif cap. XI)	Augustine Ep. 187	augustine.ep:187	source	verified	5	ledger E04e-2; author augustine	wyc-ecclesia-04-e
+wyclif.ecclesia:86.3–88.19	Isidore, *Sent.* I.16.6 (MSS XVI; Loserth XIX wrong); Hugh, *De sacr.* II.2.2	Isidore Sent. I.16.6	isidore.sent:I.16.6	source	verified	6	ledger E04e-3; author isidore	wyc-ecclesia-04-e
+wyclif.ecclesia:86.3–88.19	D.21 c.3 *Quamvis* reads *nullis synodicis constitutis*; Wyclif *multis*	D.21 c.3	gratian.decretum:D.21 c.3	source	verified	7	ledger E04e-4; author gratian	wyc-ecclesia-04-e
+wyclif.ecclesia:86.3–88.19	ordinary gloss to D.21 c.3 and C.24 q.1 c.9	D.21 c.3	gratian.decretum:D.21 c.3	source	verified	8	ledger E04e-5; author gratian	wyc-ecclesia-04-e
+wyclif.ecclesia:86.3–88.19	ordinary gloss to D.21 c.3 and C.24 q.1 c.9	C.24 q.1 c.9	gratian.decretum:C.24 q.1 c.9	source	verified	8	ledger E04e-5; author gratian	wyc-ecclesia-04-e
+wyclif.ecclesia:86.3–88.19	C.24 q.1 cc.6, 9, 14; C.7 q.1 c.7; D.19 c.9; D.40 c.6; *De cons.* D.1 c.8 *Ecclesia*	C.24 q.1 cc.6	gratian.decretum:C.24 q.1 cc.6	source	editor	9	ledger E04e-6; author gratian	wyc-ecclesia-04-e
+wyclif.ecclesia:86.3–88.19	C.24 q.1 cc.6, 9, 14; C.7 q.1 c.7; D.19 c.9; D.40 c.6; *De cons.* D.1 c.8 *Ecclesia*	C.7 q.1 c.7	gratian.decretum:C.7 q.1 c.7	source	editor	9	ledger E04e-6; author gratian	wyc-ecclesia-04-e
+wyclif.ecclesia:86.3–88.19	C.24 q.1 cc.6, 9, 14; C.7 q.1 c.7; D.19 c.9; D.40 c.6; *De cons.* D.1 c.8 *Ecclesia*	D.19 c.9	gratian.decretum:D.19 c.9	source	editor	9	ledger E04e-6; author gratian	wyc-ecclesia-04-e
+wyclif.ecclesia:86.3–88.19	C.24 q.1 cc.6, 9, 14; C.7 q.1 c.7; D.19 c.9; D.40 c.6; *De cons.* D.1 c.8 *Ecclesia*	D.40 c.6	gratian.decretum:D.40 c.6	source	editor	9	ledger E04e-6; author gratian	wyc-ecclesia-04-e
+wyclif.ecclesia:86.3–88.19	C.24 q.1 cc.6, 9, 14; C.7 q.1 c.7; D.19 c.9; D.40 c.6; *De cons.* D.1 c.8 *Ecclesia*	D.1 c.8	gratian.decretum:D.1 c.8	source	editor	9	ledger E04e-6; author gratian	wyc-ecclesia-04-e
+wyclif.ecclesia:86.3–88.19	D.22 c.1 *Omnes* (Nicholas II); *Liber Sextus* 5.2	D.22 c.1	gratian.decretum:D.22 c.1	source	verified	13	ledger E04e-7; author gratian	wyc-ecclesia-04-e
+wyclif.ecclesia:88.20–88.30	*De pen.* D.1 c.70 and its gloss	D.1 c.70	gratian.decretum:D.1 c.70	source	editor	17	ledger E04e-9; author gratian	wyc-ecclesia-04-e
+wyclif.ecclesia:88.31–90.8	*Forte*, *Hec autem vita* = C.23 q.4 cc.11, 15	C.23 q.4 cc.11	gratian.decretum:C.23 q.4 cc.11	source	verified	1	ledger E04f-1; author gratian	wyc-ecclesia-04-f
+wyclif.ecclesia:88.31–90.8	*Recurrat* = C.32 q.4 c.2	C.32 q.4 c.2	gratian.decretum:C.32 q.4 c.2	source	verified	2	ledger E04f-2; author gratian	wyc-ecclesia-04-f
+wyclif.ecclesia:88.31–90.8	*Vasis ire* = C.23 q.4 c.23	C.23 q.4 c.23	gratian.decretum:C.23 q.4 c.23	source	verified	3	ledger E04f-4; author gratian	wyc-ecclesia-04-f
+wyclif.ecclesia:92.7–92.18	*Ardmacanus* = FitzRalph, *De pauperie Salvatoris*, to Innocent VI (MS note: *ad instanciam Clementis VI*)	Ardmacanus De pauperie Salvatoris	fitzralph.pauperie	adversary	editor	1	ledger E05a-1; author fitzralph	wyc-ecclesia-05-a
+wyclif.ecclesia:94.10–94.15	Augustine, *Ep.* 187 §§20, 37	Augustine Ep. 187 §§20	augustine.ep:187 §§20	source	verified	7	ledger E05a-2; author augustine	wyc-ecclesia-05-a
+wyclif.ecclesia:94.10–94.15	FitzRalph's emperor/pope two-heads example	FitzRalph		adversary	untraced	7	ledger E05a-3; author fitzralph; author only, work not named	wyc-ecclesia-05-a
+wyclif.ecclesia:95.2–95.29	Gregory, *Reg. past.* II.6, wine and oil	Gregory		source	verified	10	ledger E05a-4; author gregory; author only	wyc-ecclesia-05-a
+wyclif.ecclesia:95.2–95.29	the Commentator = Averroes, *Phys.* III prologue (poison simile)	Averroes Phys. III	averroes.physics:III	source	editor	10	ledger E05a-5; author averroes	wyc-ecclesia-05-a
+wyclif.ecclesia:100.1–100.12	Grosseteste on Micah 7	Grosseteste		source	verified	10	ledger E05b-3; author grosseteste; author only	wyc-ecclesia-05-b
+wyclif.ecclesia:100.1–100.12	Bernard "above": *Super Cant.* 12 (*ubera … vino*), quoted in 03-g	Bernard		source	verified	11	ledger E05b-4; author bernard; author only	wyc-ecclesia-05-b
+wyclif.ecclesia:100.13–102.6	Aristotle, *Cat.* 7: squaring the circle knowable, not yet known	Aristotle Cat. 7	aristotle.cat:7	source	verified	1	ledger E05c-1; author aristotle	wyc-ecclesia-05-c
+wyclif.ecclesia:102.13–104.17	Augustine, *De natura boni*: passage not extant there (lacuna in codd.)	Augustine De natura boni	augustine.de-natura-boni	source	editor	12	ledger E05c-4; author augustine	wyc-ecclesia-05-c
+wyclif.ecclesia:102.13–104.17	Gregory, *Moralia* IV.11 (codd. IX)	Gregory Moralia IV.11	gregory.moralia:IV.11	source	verified	18	ledger E05c-8; author gregory	wyc-ecclesia-05-c
+wyclif.ecclesia:108.18–110.8	Bernard, *De consid.* V.8.18: the eight unities	Bernard De consid. V.8.18	bernard.de-consid:V.8.18	source	verified	4	ledger E05e-2; author bernard	wyc-ecclesia-05-e
+wyclif.ecclesia:108.18–110.8	Bernard, *Serm. de div.* 80, *unitas principalis*	Bernard Serm. de div. 80	bernard.serm-de-div:80	source	verified	6	ledger E05e-3; author bernard	wyc-ecclesia-05-e
+wyclif.ecclesia:110.18–112.9	Augustine to Boniface: David and Peter = *Ep.* 185.45–46	Augustine Ep. 185.45–46	augustine.ep:185.45–46	source	verified	12	ledger E05e-4; author augustine	wyc-ecclesia-05-e
+wyclif.ecclesia:110.18–112.9	Isidore, *Sent.* I.19 (codd. XVI)	Isidore Sent. I.19	isidore.sent:I.19	source	verified	15	ledger E05e-6; author isidore	wyc-ecclesia-05-e
+wyclif.ecclesia:116.2–118.5	"head" a relative term: Aristotle, *Cat.* 7	Aristotle Cat. 7	aristotle.cat:7	source	verified	3	ledger E06a-1; author aristotle	wyc-ecclesia-06-a
+wyclif.ecclesia:120.14–121.28	*De cons.* D.2 c.63 *Hoc sacramentum pietatis* (Aug. *In Ioh.* 26); *Hunc itaque cibum* is its § 1	D.2 c.63	gratian.decretum:D.2 c.63	source	verified	4	ledger E06b-5; author gratian	wyc-ecclesia-06-b
+wyclif.ecclesia:120.14–121.28	*De cons.* D.2 c.63 *Hoc sacramentum pietatis* (Aug. *In Ioh.* 26); *Hunc itaque cibum* is its § 1	Aug. In Ioh. 26	augustine.in-ioh:26	source	verified	4	ledger E06b-5; author augustine	wyc-ecclesia-06-b
+wyclif.ecclesia:120.14–121.28	*De pen.* D.4 c.8 *Si ex bono in malum deficiente* (Aug. *De corr. et gr.* 8–9)	D.4 c.8	gratian.decretum:D.4 c.8	source	verified	5	ledger E06b-6; author gratian	wyc-ecclesia-06-b
+wyclif.ecclesia:120.14–121.28	*De pen.* D.4 c.8 *Si ex bono in malum deficiente* (Aug. *De corr. et gr.* 8–9)	Aug. De corr. et gr. 8	augustine.de-corr-et-gr:8	source	verified	5	ledger E06b-6; author augustine	wyc-ecclesia-06-b
+wyclif.ecclesia:122.7–123.10	heresy = understanding scripture otherwise than the Spirit demands: C.24 q.3 c.27 (Jerome)	C.24 q.3 c.27	gratian.decretum:C.24 q.3 c.27	source	verified	12	ledger E06b-8; author gratian	wyc-ecclesia-06-b
+wyclif.ecclesia:122.7–123.10	heresy = understanding scripture otherwise than the Spirit demands: C.24 q.3 c.27 (Jerome)	Jerome		source	verified	12	ledger E06b-8; author jerome; author only	wyc-ecclesia-06-b
+wyclif.ecclesia:122.7–123.10	heresy to impute vice to the Roman church: perhaps D.22 c.1	D.22 c.1	gratian.decretum:D.22 c.1	source	untraced	12	ledger E06b-9; author gratian	wyc-ecclesia-06-b
+wyclif.ecclesia:126.14–128.9	consecrating during the triduum (cf. Aquinas *ST* III q.81 a.4)	Aquinas ST III q.81 a.4	thomas.st:III.q81a4	adversary	verified	3	ledger E06d-1; author thomas	wyc-ecclesia-06-d
+wyclif.ecclesia:126.14–128.9	Jerome to Paula and Eustochium	Jerome		source	verified	4	ledger E06d-3; author jerome; author only	wyc-ecclesia-06-d
+wyclif.ecclesia:126.14–128.9	Augustine, *De Gen. ad litt.* X.19.34: Christ not in Abraham's loins as to soul	Augustine De Gen. ad litt. X.19.34	augustine.de-gen-ad-litteram:X.19.34	source	verified	7	ledger E06d-4; author augustine	wyc-ecclesia-06-d
+wyclif.ecclesia:126.14–128.9	Anselm, *De conceptu virginali* 11 (Loserth)	Anselm De conceptu virginali 11	anselm.de-conceptu-virginali:11	source	untraced	7	ledger E06d-5; author anselm	wyc-ecclesia-06-d
+wyclif.ecclesia:129.18–130.17	*De vita christiana* not Augustine's	Augustine		source	verified	19	ledger E06d-7; author augustine; author only	wyc-ecclesia-06-d
+wyclif.ecclesia:130.18–131.28	*Decretum* D.40 c.2 *Non est facile* (Jerome to Heliodorus)	D.40 c.2	gratian.decretum:D.40 c.2	source	verified	2	ledger E06e-2; author gratian	wyc-ecclesia-06-e
+wyclif.ecclesia:130.18–131.28	*Decretum* D.40 c.2 *Non est facile* (Jerome to Heliodorus)	Jerome		source	verified	2	ledger E06e-2; author jerome; author only	wyc-ecclesia-06-e
+wyclif.ecclesia:132.30–133.25	C.27 q.1 c.41 *Nuptiarum*, from Augustine *De bono viduitatis* 10.13	C.27 q.1 c.41	gratian.decretum:C.27 q.1 c.41	source	verified	17	ledger E06e-6; author gratian	wyc-ecclesia-06-e
+wyclif.ecclesia:132.30–133.25	C.27 q.1 c.41 *Nuptiarum*, from Augustine *De bono viduitatis* 10.13	Augustine De bono viduitatis 10.13	augustine.de-bono-viduitatis:10.13	source	verified	17	ledger E06e-6; author augustine	wyc-ecclesia-06-e
+wyclif.ecclesia:133.26–136.8	Bernard's eight unities = *De consid.* V.8.18	Bernard's		source	verified	4	ledger E06f-1; author bernard; author only	wyc-ecclesia-06-f
+wyclif.ecclesia:133.26–136.8	C.24 q.1 c.6 *Quodcumque* (Aug. *In Ioh.* 50: Peter signifies the church); C.7 q.1 c.7 *Scire debes* (Cyprian)	C.24 q.1 c.6	gratian.decretum:C.24 q.1 c.6	source	verified	6	ledger E06f-2; author gratian	wyc-ecclesia-06-f
+wyclif.ecclesia:133.26–136.8	C.24 q.1 c.6 *Quodcumque* (Aug. *In Ioh.* 50: Peter signifies the church); C.7 q.1 c.7 *Scire debes* (Cyprian)	Aug. In Ioh. 50	augustine.in-ioh:50	source	verified	6	ledger E06f-2; author augustine	wyc-ecclesia-06-f
+wyclif.ecclesia:133.26–136.8	C.24 q.1 c.6 *Quodcumque* (Aug. *In Ioh.* 50: Peter signifies the church); C.7 q.1 c.7 *Scire debes* (Cyprian)	C.7 q.1 c.7	gratian.decretum:C.7 q.1 c.7	source	verified	6	ledger E06f-2; author gratian	wyc-ecclesia-06-f
+wyclif.ecclesia:133.26–136.8	C.24 q.1 c.6 *Quodcumque* (Aug. *In Ioh.* 50: Peter signifies the church); C.7 q.1 c.7 *Scire debes* (Cyprian)	Cyprian		source	verified	6	ledger E06f-2; author cyprian; author only	wyc-ecclesia-06-f
+wyclif.ecclesia:136.9–136.30	Augustine, *De vera religione* §91 (Wyclif "XCI")	Augustine De vera religione §91	augustine.de-vera-religione:§91	source	verified	11	ledger E06f-3; author augustine	wyc-ecclesia-06-f
+wyclif.ecclesia:137.12–138.8	*De cons.* D.2 c.36 *Quia passus*, inscribed *Item Augustinus*	D.2 c.36	gratian.decretum:D.2 c.36	source	verified	1	ledger E06g-1; author gratian	wyc-ecclesia-06-g
+wyclif.ecclesia:137.12–138.8	Augustine, *In Ioh.* tract. 26	Augustine In Ioh.	augustine.in-ioh	source	verified	1	ledger E06g-2; author augustine	wyc-ecclesia-06-g
+wyclif.ecclesia:138.17–138.23	doctor profundus = Bradwardine, *De causa Dei* I.23 corollary (MSS XXXII)	Bradwardine De causa Dei I.23	bradwardine.de-causa-dei:I.23	adversary	editor	6	ledger E06g-5; author bradwardine	wyc-ecclesia-06-g
+wyclif.ecclesia:138.24–141.31	C.23 q.4 c.23 *Vasis ire* (print *XXXIIIª*)	C.23 q.4 c.23	gratian.decretum:C.23 q.4 c.23	source	verified	9	ledger E06g-6; author gratian	wyc-ecclesia-06-g
+wyclif.ecclesia:138.24–141.31	*De cons.* D.1 c.8 *Ecclesia*	D.1 c.8	gratian.decretum:D.1 c.8	source	verified	15	ledger E06g-8; author gratian	wyc-ecclesia-06-g
+wyclif.ecclesia:147.25–148.24	he who can amend and neglects shares the crime = Gratian D.86 c.3 (John VIII)	D.86 c.3	gratian.decretum:D.86 c.3	source	verified	7	ledger E07b-2; author gratian	wyc-ecclesia-07-b
+wyclif.ecclesia:148.25–151.33	Augustine, *Ep.* 153.20: *non remittetur peccatum nisi restituatur ablatum*	Augustine Ep. 153.20	augustine.ep:153.20	source	verified	1	ledger E07c-1; author augustine	wyc-ecclesia-07-c
+wyclif.ecclesia:148.25–151.33	Augustine: the adversary = God's word/law: *Sermo* 9.3; *Sermo* 251.8	Augustine Sermo 9.3	augustine.sermo:9.3	source	verified	5	ledger E07c-3; author augustine	wyc-ecclesia-07-c
+wyclif.ecclesia:148.25–151.33	Gregory: whoever loves the king loves his law	Gregory		source	untraced	10	ledger E07c-5; author gregory; author only	wyc-ecclesia-07-c
+wyclif.ecclesia:156.3–156.14	*Privilegium omnino meretur amittere …* = C.11 q.3 c.63 (Gregory)	C.11 q.3 c.63	gratian.decretum:C.11 q.3 c.63	source	verified	14	ledger E07d-5; author gratian	wyc-ecclesia-07-d
+wyclif.ecclesia:156.3–156.14	*Privilegium omnino meretur amittere …* = C.11 q.3 c.63 (Gregory)	Gregory		source	verified	14	ledger E07d-5; author gregory; author only	wyc-ecclesia-07-d
+wyclif.ecclesia:157.26–160.12	the *infamis casus* = the Westminster sanctuary violation, Aug. 1378	Aug.		source	verified	1	ledger E08a-1; author augustine; author only	wyc-ecclesia-08-a
+wyclif.ecclesia:157.26–160.12	*tractatus De mendacio*: Augustine's or Wyclif's	Augustine		source	verified	9	ledger E08a-6; author augustine; author only	wyc-ecclesia-08-a
+wyclif.ecclesia:160.13–160.24	Augustine, *De lib. arb.* II.19.50 (virtues, great goods), quoted in *Retract.*	Augustine De lib. arb. II.19.50	augustine.de-lib-arb:II.19.50	source	verified	12	ledger E08a-9; author augustine	wyc-ecclesia-08-a
+wyclif.ecclesia:162.6–163.27	Augustine, *Enarr. in Ps.* 5: *non re, sed indole laudantur*	Augustine Enarr. in Ps. 5	augustine.enarr-in-ps:5	source	verified	10	ledger E08b-2; author augustine	wyc-ecclesia-08-b
+wyclif.ecclesia:162.6–163.27	Augustine on the midwives' lie	Augustine		source	verified	11	ledger E08b-3; author augustine; author only	wyc-ecclesia-08-b
+wyclif.ecclesia:162.6–163.27	Gregory, *Moralia* XVIII.3, the midwives	Gregory Moralia XVIII.3	gregory.moralia:XVIII.3	source	verified	12	ledger E08b-5; author gregory	wyc-ecclesia-08-b
+wyclif.ecclesia:164.1–166.15	Aquinas, *ST* II-II q.110 (article; *indole*?)	Aquinas ST II-II q.110	thomas.st:II-II.q110	adversary	editor	2	ledger E08c-1; author thomas	wyc-ecclesia-08-c
+wyclif.ecclesia:164.1–166.15	gloss *indolem vocat profectum* in Wyclif's Augustine	Augustine		source	untraced	4	ledger E08c-2; author augustine; author only	wyc-ecclesia-08-c
+wyclif.ecclesia:164.1–166.15	*necessarium atque felix* (Gregory) = the Exsultet	Gregory		source	verified	5	ledger E08c-3; author gregory; author only	wyc-ecclesia-08-c
+wyclif.ecclesia:164.1–166.15	Augustine calls Adam's sin *expediens*	Augustine		source	untraced	5	ledger E08c-4; author augustine; author only	wyc-ecclesia-08-c
+wyclif.ecclesia:166.16–168.3	privilege = private law: Isidore, *Etym.* V.18 / D.3 c.3	Isidore Etym. V.18	isidore.etym:V.18	source	verified	13	ledger E08c-6; author isidore	wyc-ecclesia-08-c
+wyclif.ecclesia:166.16–168.3	privilege = private law: Isidore, *Etym.* V.18 / D.3 c.3	D.3 c.3	gratian.decretum:D.3 c.3	source	verified	13	ledger E08c-6; author gratian	wyc-ecclesia-08-c
+wyclif.ecclesia:170.5–170.20	Ps.-Chrysostom, *Opus imperf.* hom. 35 (Montfaucon CLII E)	Ps.-Chrysostom Opus imperf.	chrysostom.opus-imperf	source	editor	11	ledger E08d-1; author chrysostom; attributed (pseudonymous)	wyc-ecclesia-08-d
+wyclif.ecclesia:170.5–170.20	FitzRalph, *Defensio curatorum* (Goldast, *Monarchia* II.ii, 1403)	FitzRalph Defensio curatorum	fitzralph.defensio	adversary	editor	11	ledger E08d-2; author fitzralph	wyc-ecclesia-08-d
+wyclif.ecclesia:172.25–177.30	Augustine, *De doctr. chr.* II.42.63	Augustine De doctr. chr. II.42.63	augustine.de-doctr-chr:II.42.63	source	verified	4	ledger E08e-2; author augustine	wyc-ecclesia-08-e
+wyclif.ecclesia:172.25–177.30	Augustine's "fourth letter to Volusianus"	Augustine		source	untraced	4	ledger E08e-3; author augustine; author only	wyc-ecclesia-08-e
+wyclif.ecclesia:172.25–177.30	*Decretum* C.11 q.3 c.63	C.11 q.3 c.63	gratian.decretum:C.11 q.3 c.63	source	verified	8	ledger E08e-4; author gratian	wyc-ecclesia-08-e
+wyclif.ecclesia:172.25–177.30	Gregory, *Moralia* XXXI.13 (Loserth "ch. 12" for ch. 3)	Gregory Moralia XXXI.13	gregory.moralia:XXXI.13	source	verified	21	ledger E08e-7; author gregory	wyc-ecclesia-08-e
+wyclif.ecclesia:178.31–182.5	Gregory passage cited at pp. 52–54 = *Moralia* XXXI	Gregory Moralia XXXI	gregory.moralia:XXXI	source	verified	16	ledger E08f-2; author gregory	wyc-ecclesia-08-f
+wyclif.ecclesia:184.1–186.13	*Lincolniensis* (Grosseteste) on exemptions	Lincolniensis		source	verified	10	ledger E09a-2; author grosseteste; author only	wyc-ecclesia-09-a
+wyclif.ecclesia:184.1–186.13	Augustine, *De ordine* II ("cap. XVIII (?)")	Augustine De ordine II	augustine.de-ordine:II	source	untraced	12	ledger E09a-3; author augustine	wyc-ecclesia-09-a
+wyclif.ecclesia:184.1–186.13	Augustine, *De agone christiano* 7 (Loserth "IV")	Augustine De agone christiano 7	augustine.de-agone-christiano:7	source	verified	14	ledger E09a-4; author augustine	wyc-ecclesia-09-a
+wyclif.ecclesia:184.1–186.13	C.24 q.1 c.33 *Pudenda* (Pelagius)	C.24 q.1 c.33	gratian.decretum:C.24 q.1 c.33	source	verified	16	ledger E09a-6; author gratian	wyc-ecclesia-09-a
+wyclif.ecclesia:184.1–186.13	the Augustine inside c.33	Augustine		source	untraced	16	ledger E09a-7; author augustine; author only	wyc-ecclesia-09-a
+wyclif.ecclesia:186.14–186.31	*Non est facile* = D.40 c.2	D.40 c.2	gratian.decretum:D.40 c.2	source	verified	18	ledger E09a-9; author gratian	wyc-ecclesia-09-a
+wyclif.ecclesia:186.32–187.15	*De cons.* D.5 c.24 *Non mediocriter* (Jerome)	D.5 c.24	gratian.decretum:D.5 c.24	source	verified	2	ledger E09b-2; author gratian	wyc-ecclesia-09-b
+wyclif.ecclesia:186.32–187.15	*De cons.* D.5 c.24 *Non mediocriter* (Jerome)	Jerome		source	verified	2	ledger E09b-2; author jerome; author only	wyc-ecclesia-09-b
+wyclif.ecclesia:188.14–190.12	C.11 q.1 c.29 *Te quidem*, from Clement to James	C.11 q.1 c.29	gratian.decretum:C.11 q.1 c.29	source	verified	7	ledger E09b-5; author gratian	wyc-ecclesia-09-b
+wyclif.ecclesia:190.17–194.12	C.25 q.2 c.2, Leo to Marcian	C.25 q.2 c.2	gratian.decretum:C.25 q.2 c.2	source	verified	3	ledger E09c-1; author gratian	wyc-ecclesia-09-c
+wyclif.ecclesia:190.17–194.12	C.25 q.1 c.3, Leo to Anatolius	C.25 q.1 c.3	gratian.decretum:C.25 q.1 c.3	source	verified	4	ledger E09c-2; author gratian	wyc-ecclesia-09-c
+wyclif.ecclesia:190.17–194.12	Aristotle, *Ethics* I.2–3	Aristotle Ethics I.2–3	aristotle.ethics:I.2–3	source	editor	10	ledger E09c-4; author aristotle	wyc-ecclesia-09-c
+wyclif.ecclesia:195.23–198.24	Augustine, *Enarr. in Ps.* 36 s.1, *olera prati*	Augustine Enarr. in Ps. 36	augustine.enarr-in-ps:36	source	verified	13	ledger E09d-2; author augustine	wyc-ecclesia-09-d
+wyclif.ecclesia:198.25–199.10	Bede on James 1:10–11: Naboth's vineyard	Bede		source	verified	2	ledger E09e-1; author bede; author only	wyc-ecclesia-09-e
+wyclif.ecclesia:198.25–199.10	Sarum antiphon, St Thomas (Procter–Wordsworth I, ccli)	St Thomas		adversary	editor	4	ledger E09e-3; author thomas; author only	wyc-ecclesia-09-e
+wyclif.ecclesia:199.28–202.29	Gregory, *Privilegium omnino meretur amittere* = C.11 q.3 c.63	Gregory		source	verified	9	ledger E09e-5; author gregory; author only	wyc-ecclesia-09-e
+wyclif.ecclesia:199.28–202.29	Gregory, *Privilegium omnino meretur amittere* = C.11 q.3 c.63	C.11 q.3 c.63	gratian.decretum:C.11 q.3 c.63	source	verified	9	ledger E09e-5; author gratian	wyc-ecclesia-09-e
+wyclif.ecclesia:199.28–202.29	C.23 q.4 c.15 (Gregory, *Hec autem vita*)	C.23 q.4 c.15	gratian.decretum:C.23 q.4 c.15	source	verified	12	ledger E09e-6; author gratian	wyc-ecclesia-09-e
+wyclif.ecclesia:199.28–202.29	C.23 q.4 c.15 (Gregory, *Hec autem vita*)	Gregory		source	verified	12	ledger E09e-6; author gregory; author only	wyc-ecclesia-09-e
+wyclif.ecclesia:199.28–202.29	*Omnis iniquus bonorum est inimicus* = Gratian, d.p.c.15, C.23 q.4	C.23 q.4	gratian.decretum:C.23 q.4	source	verified	13	ledger E09e-7; author gratian	wyc-ecclesia-09-e
+wyclif.ecclesia:199.28–202.29	Augustine, *Enarr.* 36 s.1, field / mill / bed	Augustine Enarr. 36	augustine.enarr-in-ps:36	source	verified	15	ledger E09e-8; author augustine	wyc-ecclesia-09-e
+wyclif.ecclesia:202.30–204.26	*Quantus arrogancie tumor* = C.23 q.4 c.14 (Aug. *De bapt.* IV.12, quoting Cyprian *Ep.* 55), not Loserth's c.15	C.23 q.4 c.14	gratian.decretum:C.23 q.4 c.14	source	verified	3	ledger E09f-1; author gratian	wyc-ecclesia-09-f
+wyclif.ecclesia:202.30–204.26	*Quantus arrogancie tumor* = C.23 q.4 c.14 (Aug. *De bapt.* IV.12, quoting Cyprian *Ep.* 55), not Loserth's c.15	Aug. De bapt. IV.12	augustine.de-bapt:IV.12	source	verified	3	ledger E09f-1; author augustine	wyc-ecclesia-09-f
+wyclif.ecclesia:202.30–204.26	*Quantus arrogancie tumor* = C.23 q.4 c.14 (Aug. *De bapt.* IV.12, quoting Cyprian *Ep.* 55), not Loserth's c.15	Cyprian Ep. 55	cyprian.ep:55	source	verified	3	ledger E09f-1; author cyprian	wyc-ecclesia-09-f
+wyclif.ecclesia:204.28–206.10	the *contencio* = the Westminster sanctuary violation, Aug. 1378	Aug.		source	verified	1	ledger E10a-5; author augustine; author only	wyc-ecclesia-10-a
+wyclif.ecclesia:207.1–210.10	Gregory, *Hom. in Ev.* 38 = C.23 q.4 c.16 (Gratian *in ore*, Gregory *iure gladii*)	Gregory Hom. in Ev. 38	gregory.hom-in-ev:38	source	verified	7	ledger E10b-1; author gregory	wyc-ecclesia-10-b
+wyclif.ecclesia:207.1–210.10	Gregory, *Hom. in Ev.* 38 = C.23 q.4 c.16 (Gratian *in ore*, Gregory *iure gladii*)	C.23 q.4 c.16	gratian.decretum:C.23 q.4 c.16	source	verified	7	ledger E10b-1; author gratian	wyc-ecclesia-10-b
+wyclif.ecclesia:207.1–210.10	*a terrenis desideriis innitentes* (Gregory *enitentes*, Gratian *innitentes*)	Gregory		source	verified	8	ledger E10b-2; author gregory; author only	wyc-ecclesia-10-b
+wyclif.ecclesia:207.1–210.10	*a terrenis desideriis innitentes* (Gregory *enitentes*, Gratian *innitentes*)	Gratian		source	verified	8	ledger E10b-2; author gratian; author only	wyc-ecclesia-10-b
+wyclif.ecclesia:210.11–211.3	C.23 q.4 *Hec autem*	C.23 q.4	gratian.decretum:C.23 q.4	source	verified	15	ledger E10b-3; author gratian	wyc-ecclesia-10-b
+wyclif.ecclesia:212.1–212.19	*Excommunicatorum* = C.23 q.5 c.47 (Urban II)	C.23 q.5 c.47	gratian.decretum:C.23 q.5 c.47	source	verified	2	ledger E10c-2; author gratian	wyc-ecclesia-10-c
+wyclif.ecclesia:212.20–214.3	Augustine, *De serm. Dom.* II.8.28 (Wyclif "c. 10")	Augustine De serm. Dom. II.8.28	augustine.de-sermone-domini:II.8.28	source	verified	4	ledger E10c-3; author augustine	wyc-ecclesia-10-c
+wyclif.ecclesia:215.11–216.11	Gregory, *Moralia* XXI.4.8	Gregory Moralia XXI.4.8	gregory.moralia:XXI.4.8	source	verified	15	ledger E10c-6; author gregory	wyc-ecclesia-10-c
+wyclif.ecclesia:224.14–226.11	C.17 q.4 c.9 *Reum ad ecclesiam fugientem*	C.17 q.4 c.9	gratian.decretum:C.17 q.4 c.9	source	verified	2	ledger E10f-3; author gratian	wyc-ecclesia-10-f
+wyclif.ecclesia:224.14–226.11	D.38 c.10 *Qui ea* (Gregory, *Moralia*)	D.38 c.10	gratian.decretum:D.38 c.10	source	verified	5	ledger E10f-6; author gratian	wyc-ecclesia-10-f
+wyclif.ecclesia:224.14–226.11	D.38 c.10 *Qui ea* (Gregory, *Moralia*)	Gregory Moralia	gregory.moralia	source	verified	5	ledger E10f-6; author gregory	wyc-ecclesia-10-f
+wyclif.ecclesia:224.14–226.11	C.23 q.4 = p. 201	C.23 q.4	gratian.decretum:C.23 q.4	source	editor	6	ledger E10f-8; author gratian	wyc-ecclesia-10-f
+wyclif.ecclesia:227.20–232.33	C.25 q.1 c.16 (Leo) and Gratian's dictum after it (§§1–4); *X* 5.39.31	C.25 q.1 c.16	gratian.decretum:C.25 q.1 c.16	source	verified	2	ledger E11a-1; author gratian	wyc-ecclesia-11-a
+wyclif.ecclesia:227.20–232.33	D.20 c.3; C.25 q.1 c.6 *Sunt quidam* (Urban)	D.20 c.3	gratian.decretum:D.20 c.3	source	verified	4	ledger E11a-2; author gratian	wyc-ecclesia-11-a
+wyclif.ecclesia:227.20–232.33	D.20 c.3; C.25 q.1 c.6 *Sunt quidam* (Urban)	C.25 q.1 c.6	gratian.decretum:C.25 q.1 c.6	source	verified	4	ledger E11a-2; author gratian	wyc-ecclesia-11-a
+wyclif.ecclesia:227.20–232.33	Aristotle, *Phys.* II.3	Aristotle Phys. II.3	aristotle.physics:II.3	source	editor	5	ledger E11a-4; author aristotle	wyc-ecclesia-11-a
+wyclif.ecclesia:227.20–232.33	Gregory: more benefits, greater obligation	Gregory		source	verified	7	ledger E11a-6; author gregory; author only	wyc-ecclesia-11-a
+wyclif.ecclesia:227.20–232.33	C.25 q.2 c.10 (Gregory): *consacerdotibus* / editions *cum sacerdotibus*	C.25 q.2 c.10	gratian.decretum:C.25 q.2 c.10	source	verified	11	ledger E11a-8; author gratian	wyc-ecclesia-11-a
+wyclif.ecclesia:227.20–232.33	C.25 q.2 c.10 (Gregory): *consacerdotibus* / editions *cum sacerdotibus*	Gregory		source	verified	11	ledger E11a-8; author gregory; author only	wyc-ecclesia-11-a
+wyclif.ecclesia:227.20–232.33	C.25 q.1 c.8 *Omne quod*; Wyclif quotes §1	C.25 q.1 c.8	gratian.decretum:C.25 q.1 c.8	source	verified	14	ledger E11a-9; author gratian	wyc-ecclesia-11-a
+wyclif.ecclesia:233.1–237.33	D.83 c.3 *Error cui non resistitur*	D.83 c.3	gratian.decretum:D.83 c.3	source	verified	6	ledger E11b-2; author gratian	wyc-ecclesia-11-b
+wyclif.ecclesia:238.1–238.27	Gregory, *Moralia* XXI.4.8	Gregory Moralia XXI.4.8	gregory.moralia:XXI.4.8	source	verified	1	ledger E11c-1; author gregory	wyc-ecclesia-11-c
+wyclif.ecclesia:238.1–238.27	C.23 q.4 c.24 *Ipsa pietas* (Augustine to Boniface)	C.23 q.4 c.24	gratian.decretum:C.23 q.4 c.24	source	verified	2	ledger E11c-2; author gratian	wyc-ecclesia-11-c
+wyclif.ecclesia:238.1–238.27	C.23 q.4 c.24 *Ipsa pietas* (Augustine to Boniface)	Augustine		source	verified	2	ledger E11c-2; author augustine; author only	wyc-ecclesia-11-c
+wyclif.ecclesia:238.1–238.27	C.5 q.5 cc.1–2 (print q.4 wrong)	C.5 q.5 cc.1	gratian.decretum:C.5 q.5 cc.1	source	verified	2	ledger E11c-3; author gratian	wyc-ecclesia-11-c
+wyclif.ecclesia:238.1–238.27	C.23 q.4 c.25 *Quid faciet*	C.23 q.4 c.25	gratian.decretum:C.23 q.4 c.25	source	verified	4	ledger E11c-4; author gratian	wyc-ecclesia-11-c
+wyclif.ecclesia:238.28–239.31	*immunis* (Isidore)	Isidore		source	verified	8	ledger E11c-6; author isidore; author only	wyc-ecclesia-11-c
+wyclif.ecclesia:240.23–242.3	C.23 q.4 c.50	C.23 q.4 c.50	gratian.decretum:C.23 q.4 c.50	source	verified	13	ledger E11c-8; author gratian	wyc-ecclesia-11-c
+wyclif.ecclesia:240.23–242.3	C.23 q.4 c.52: *non* = pre-Correctores reading	C.23 q.4 c.52	gratian.decretum:C.23 q.4 c.52	source	verified	17	ledger E11c-10; author gratian	wyc-ecclesia-11-c
+wyclif.ecclesia:243.11–245.25	C.11 q.3 c.100 (Isidore), *Qui consentit*	C.11 q.3 c.100	gratian.decretum:C.11 q.3 c.100	source	verified	6	ledger E11d-2; author gratian	wyc-ecclesia-11-d
+wyclif.ecclesia:243.11–245.25	C.11 q.3 c.100 (Isidore), *Qui consentit*	Isidore		source	verified	6	ledger E11d-2; author isidore; author only	wyc-ecclesia-11-d
+wyclif.ecclesia:246.1–246.25	C.25 q.1 c.16 *Ideo permittente*	C.25 q.1 c.16	gratian.decretum:C.25 q.1 c.16	source	verified	13	ledger E11d-5; author gratian	wyc-ecclesia-11-d
+wyclif.ecclesia:246.1–246.25	*privilegia quasi privatae leges* = Isidore, *Etym.* V.18	Isidore Etym. V.18	isidore.etym:V.18	source	verified	13	ledger E11d-6; author isidore	wyc-ecclesia-11-d
+wyclif.ecclesia:246.1–246.25	Gregory *Si hoc neque consuetudine generali* = Gratian d.p.c.16 §2, C.25 q.1	Gregory		source	verified	13	ledger E11d-7; author gregory; author only	wyc-ecclesia-11-d
+wyclif.ecclesia:246.1–246.25	Gregory *Si hoc neque consuetudine generali* = Gratian d.p.c.16 §2, C.25 q.1	C.25 q.1	gratian.decretum:C.25 q.1	source	verified	13	ledger E11d-7; author gratian	wyc-ecclesia-11-d
+wyclif.ecclesia:246.1–246.25	C.19 q.2 c.2 *Due sunt*	C.19 q.2 c.2	gratian.decretum:C.19 q.2 c.2	source	verified	14	ledger E11d-8; author gratian	wyc-ecclesia-11-d
+wyclif.ecclesia:246.26–248.20	public law *a sanctis Patribus scriptis … confirmata* = C.19 q.2 c.2	C.19 q.2 c.2	gratian.decretum:C.19 q.2 c.2	source	verified	3	ledger E11e-1; author gratian	wyc-ecclesia-11-e
+wyclif.ecclesia:246.26–248.20	*opera trinitatis ad extra indivisa* (Augustine)	Augustine		source	verified	5	ledger E11e-2; author augustine; author only	wyc-ecclesia-11-e
+wyclif.ecclesia:250.18–252.25	C.22 q.5 c.20 (Ambrose)	C.22 q.5 c.20	gratian.decretum:C.22 q.5 c.20	source	verified	2	ledger E12a-1; author gratian	wyc-ecclesia-12-a
+wyclif.ecclesia:250.18–252.25	C.22 q.5 c.20 (Ambrose)	Ambrose		source	verified	2	ledger E12a-1; author ambrose; author only	wyc-ecclesia-12-a
+wyclif.ecclesia:250.18–252.25	Isidore, *Sent.* III.42.3 *servum se esse plebis*	Isidore Sent. III.42.3	isidore.sent:III.42.3	source	verified	3	ledger E12a-2; author isidore	wyc-ecclesia-12-a
+wyclif.ecclesia:250.18–252.25	C.16 q.1 c.68 (Jerome to Damasus)	C.16 q.1 c.68	gratian.decretum:C.16 q.1 c.68	source	verified	4	ledger E12a-3; author gratian	wyc-ecclesia-12-a
+wyclif.ecclesia:250.18–252.25	C.16 q.1 c.68 (Jerome to Damasus)	Jerome		source	verified	4	ledger E12a-3; author jerome; author only	wyc-ecclesia-12-a
+wyclif.ecclesia:250.18–252.25	C.11 q.3 c.55 (Gregory, *Ep.* XI.2; Jaffé 4351)	C.11 q.3 c.55	gratian.decretum:C.11 q.3 c.55	source	verified	5	ledger E12a-4; author gratian	wyc-ecclesia-12-a
+wyclif.ecclesia:250.18–252.25	C.11 q.3 c.55 (Gregory, *Ep.* XI.2; Jaffé 4351)	Gregory Ep. XI.2	gregory.ep:XI.2	source	verified	5	ledger E12a-4; author gregory	wyc-ecclesia-12-a
+wyclif.ecclesia:254.24–258.7	Augustine, *De vera rel.* 14.27 (sin voluntary)	Augustine De vera rel. 14.27	augustine.de-vera-rel:14.27	source	verified	9	ledger E12b-2; author augustine	wyc-ecclesia-12-b
+wyclif.ecclesia:254.24–258.7	C.25 q.1 c.16 *Ideo permittente*	C.25 q.1 c.16	gratian.decretum:C.25 q.1 c.16	source	verified	11	ledger E12b-4; author gratian	wyc-ecclesia-12-b
+wyclif.ecclesia:258.23–263.26	Anselm, *Cur Deus homo* I.21	Anselm Cur Deus homo I.21	anselm.cur-deus-homo:I.21	source	verified	3	ledger E12c-1; author anselm	wyc-ecclesia-12-c
+wyclif.ecclesia:258.23–263.26	C.23 q.4 c.22 *Nabuchodonosor penitenciam*	C.23 q.4 c.22	gratian.decretum:C.23 q.4 c.22	source	verified	9	ledger E12c-2; author gratian	wyc-ecclesia-12-c
+wyclif.ecclesia:258.23–263.26	ascribed to Aug. *De praedest. et gratia* 15 (not Augustine's)	Aug. De praedest. et gratia 15	augustine.de-praedest-et-gratia:15	source	verified	9	ledger E12c-3; author augustine	wyc-ecclesia-12-c
+wyclif.ecclesia:258.23–263.26	C.23 q.4 c.33 *Est iniusta misericordia* = Ambrose, *In Ps. 118* s. 8.25	C.23 q.4 c.33	gratian.decretum:C.23 q.4 c.33	source	verified	13	ledger E12c-5; author gratian	wyc-ecclesia-12-c
+wyclif.ecclesia:258.23–263.26	C.23 q.4 c.33 *Est iniusta misericordia* = Ambrose, *In Ps. 118* s. 8.25	Ambrose In Ps. 118	ambrose.in-ps-118	source	verified	13	ledger E12c-5; author ambrose	wyc-ecclesia-12-c
+wyclif.ecclesia:268.1–268.19	D.8 c.3: Friedberg *celerrime*, MSS F G *celeberrime*	D.8 c.3	gratian.decretum:D.8 c.3	source	verified	1	ledger E12e-1; author gratian	wyc-ecclesia-12-e
+wyclif.ecclesia:268.1–268.19	D.8 c.4 *Veritate manifestata* = Libosus of Vaga, quoted in Aug. *De bapt.* III	D.8 c.4	gratian.decretum:D.8 c.4	source	verified	2	ledger E12e-2; author gratian	wyc-ecclesia-12-e
+wyclif.ecclesia:268.1–268.19	D.8 c.4 *Veritate manifestata* = Libosus of Vaga, quoted in Aug. *De bapt.* III	Aug. De bapt. III	augustine.de-bapt:III	source	verified	2	ledger E12e-2; author augustine	wyc-ecclesia-12-e
+wyclif.ecclesia:269.12–270.15	C.14 q.6 c.1 (Aug. to Macedonius)	C.14 q.6 c.1	gratian.decretum:C.14 q.6 c.1	source	verified	10	ledger E12e-4; author gratian	wyc-ecclesia-12-e
+wyclif.ecclesia:269.12–270.15	C.14 q.6 c.1 (Aug. to Macedonius)	Aug.		source	verified	10	ledger E12e-4; author augustine; author only	wyc-ecclesia-12-e
+wyclif.ecclesia:273.4–274.4	C.23 q.1 c.1 *Nisi bella* (Gratian "Gregorius"; = Origen, *Hom. in Ios.* 16.1)	C.23 q.1 c.1	gratian.decretum:C.23 q.1 c.1	source	verified	7	ledger E12f-1; author gratian	wyc-ecclesia-12-f
+wyclif.ecclesia:273.4–274.4	C.23 q.1 c.1 *Nisi bella* (Gratian "Gregorius"; = Origen, *Hom. in Ios.* 16.1)	Origen Hom. in Ios. 16.1	origen.hom-in-ios:16.1	source	verified	7	ledger E12f-1; author origen	wyc-ecclesia-12-f
+wyclif.ecclesia:278.33–279.27	Gratian D.83 c.3 (Loserth; cf. p. 235)	D.83 c.3	gratian.decretum:D.83 c.3	source	verified	3	ledger E13b-1; author gratian	wyc-ecclesia-13-b
+wyclif.ecclesia:281.1–281.28	Augustine, *Enarr. in Ps.* 148 (*In tuo arbitrio Deus te esse voluit*)	Augustine Enarr. in Ps. 148	augustine.enarr-in-ps:148	source	verified	11	ledger E13b-3; author augustine	wyc-ecclesia-13-b
+wyclif.ecclesia:283.1–283.10	Henry of Ghent (p. 317) and Thomas on tithes	Henry of Ghent		adversary	verified	1	ledger E13c-6; author henry; author only	wyc-ecclesia-13-c
+wyclif.ecclesia:283.1–283.10	Henry of Ghent (p. 317) and Thomas on tithes	Thomas		adversary	verified	1	ledger E13c-6; author thomas; author only	wyc-ecclesia-13-c
+wyclif.ecclesia:288.9–289.15	Gratian D.22 c.1 applied to Christ's privilege of poverty	D.22 c.1	gratian.decretum:D.22 c.1	source	verified	6	ledger E13d-1; author gratian	wyc-ecclesia-13-d
+wyclif.ecclesia:292.2–292.17	the Commentator (Averroes), star added to the heaven (*De caelo* II?)	Averroes De caelo II	averroes.de-caelo:II	source	untraced	10	ledger E13e-1; author averroes	wyc-ecclesia-13-e
+wyclif.ecclesia:295.9–296.6	C.1 q.1 c.28 *Fertur* (Gregory I)	C.1 q.1 c.28	gratian.decretum:C.1 q.1 c.28	source	editor	9	ledger E13f-1; author gratian	wyc-ecclesia-13-f
+wyclif.ecclesia:295.9–296.6	C.1 q.1 c.28 *Fertur* (Gregory I)	Gregory		source	editor	9	ledger E13f-1; author gregory; author only	wyc-ecclesia-13-f
+wyclif.ecclesia:295.9–296.6	C.1 q.1 c.5 *Quisquis*	C.1 q.1 c.5	gratian.decretum:C.1 q.1 c.5	source	editor	10	ledger E13f-2; author gratian	wyc-ecclesia-13-f
+wyclif.ecclesia:296.7–298.24	X 3.24.2 *Fraternitatem*	X 3.24.2	decretals.x:3.24.2	source	editor	11	ledger E13f-3; author decretals	wyc-ecclesia-13-f
+wyclif.ecclesia:296.7–298.24	C.16 q.7 c.3 *Pervenit ad nos* (Gregory VII, not I)	C.16 q.7 c.3	gratian.decretum:C.16 q.7 c.3	source	verified	12	ledger E13f-4; author gratian	wyc-ecclesia-13-f
+wyclif.ecclesia:296.7–298.24	C.4 q.1 c.2 *Quod autem* (Nicholas I)	C.4 q.1 c.2	gratian.decretum:C.4 q.1 c.2	source	editor	16	ledger E13f-7; author gratian	wyc-ecclesia-13-f
+wyclif.ecclesia:296.7–298.24	gloss on C.4 q.1 c.2: every excommunicate a heretic	C.4 q.1 c.2	gratian.decretum:C.4 q.1 c.2	source	verified	17	ledger E13f-8; author gratian	wyc-ecclesia-13-f
+wyclif.ecclesia:296.7–298.24	*Ipsa pietas* (C.23 q.4), *Illi* (C.24 q.3): capitula	C.23 q.4	gratian.decretum:C.23 q.4	source	verified	17	ledger E13f-9; author gratian	wyc-ecclesia-13-f
+wyclif.ecclesia:296.7–298.24	*Ipsa pietas* (C.23 q.4), *Illi* (C.24 q.3): capitula	C.24 q.3	gratian.decretum:C.24 q.3	source	verified	17	ledger E13f-9; author gratian	wyc-ecclesia-13-f
+wyclif.ecclesia:296.7–298.24	Roman church's privilege, cf. D.22 c.1 *Omnes*	D.22 c.1	gratian.decretum:D.22 c.1	source	verified	19	ledger E13f-10; author gratian	wyc-ecclesia-13-f
+wyclif.ecclesia:298.25–299.8	X 2.24.4 *Ego episcopus* (Wyclif: book III)	X 2.24.4	decretals.x:2.24.4	source	editor	21	ledger E13f-11; author decretals	wyc-ecclesia-13-f
+wyclif.ecclesia:300.7–300.17	*ius poli* / *ius fori*, Augustine's pair	Augustine		source	verified	5	ledger E14a-1; author augustine; author only	wyc-ecclesia-14-a
+wyclif.ecclesia:300.18–302.2	Bede, *In Lucam* II (*Quid me propter divicias*)	Bede In Lucam II	bede.in-lucam:II	source	verified	7	ledger E14a-2; author bede	wyc-ecclesia-14-a
+wyclif.ecclesia:300.18–302.2	Jerome on Matt. 8:20	Jerome		source	verified	8	ledger E14a-3; author jerome; author only	wyc-ecclesia-14-a
+wyclif.ecclesia:300.18–302.2	D.8 c.1 *Quo iure* = Aug. *Tract. in Ioh.* 6.25	D.8 c.1	gratian.decretum:D.8 c.1	source	verified	11	ledger E14a-5; author gratian	wyc-ecclesia-14-a
+wyclif.ecclesia:300.18–302.2	D.8 c.1 *Quo iure* = Aug. *Tract. in Ioh.* 6.25	Aug. Tract. in Ioh. 6.25	augustine.in-ioh:6.25	source	verified	11	ledger E14a-5; author augustine	wyc-ecclesia-14-a
+wyclif.ecclesia:300.18–302.2	D.96 c.14 *Constantinus*	D.96 c.14	gratian.decretum:D.96 c.14	source	editor	12	ledger E14a-7; author gratian	wyc-ecclesia-14-a
+wyclif.ecclesia:302.3–305.28	*dominus Ardmacanus* = FitzRalph, *De pauperie Salvatoris*	Ardmacanus De pauperie Salvatoris	fitzralph.pauperie	adversary	verified	3	ledger E14b-1; author fitzralph	wyc-ecclesia-14-b
+wyclif.ecclesia:302.3–305.28	Aug. *De doctr. christ.* IV: necessary things said more plainly	Aug. De doctr. christ. IV	augustine.de-doctr-chr:IV	source	untraced	4	ledger E14b-2; author augustine	wyc-ecclesia-14-b
+wyclif.ecclesia:302.3–305.28	Gregory, *Moralia* XXIII.1.2 (print XXXIII)	Gregory Moralia XXIII.1.2	gregory.moralia:XXIII.1.2	source	verified	7	ledger E14b-3; author gregory	wyc-ecclesia-14-b
+wyclif.ecclesia:302.3–305.28	Aug. Ep. 153.6.20 *non remittitur peccatum nisi restituatur ablatum*	Aug. Ep. 153.6.20	augustine.ep:153.6.20	source	verified	15	ledger E14b-4; author augustine	wyc-ecclesia-14-b
+wyclif.ecclesia:302.3–305.28	Westminster sanctuary affair, Aug. 1378	Aug.		source	verified	18	ledger E14b-7; author augustine; author only	wyc-ecclesia-14-b
+wyclif.ecclesia:310.30–312.13	Aug. Ep. 153 quoting Prov. 17:6 LXX	Aug. Ep. 153	augustine.ep:153	source	verified	2	ledger E14d-1; author augustine	wyc-ecclesia-14-d
+wyclif.ecclesia:313.1–314.9	C.12 q.1 c.5 *Clericus*	C.12 q.1 c.5	gratian.decretum:C.12 q.1 c.5	source	verified	12	ledger E14d-4; author gratian	wyc-ecclesia-14-d
+wyclif.ecclesia:313.1–314.9	Bernard, *De consid.* IV.3.7, two swords	Bernard De consid. IV.3.7	bernard.de-consid:IV.3.7	source	verified	16	ledger E14d-5; author bernard	wyc-ecclesia-14-d
+wyclif.ecclesia:314.10–314.21	Aug. *In Ioh.* tr. 5, power of baptism	Aug. In Ioh. tr. 5	augustine.in-ioh:tr. 5	source	verified	19	ledger E14d-7; author augustine	wyc-ecclesia-14-d
+wyclif.ecclesia:314.28–316.10	Bernard, *De consid.* IV.3.7	Bernard De consid. IV.3.7	bernard.de-consid:IV.3.7	source	verified	6	ledger E14e-1; author bernard	wyc-ecclesia-14-e
+wyclif.ecclesia:316.11–316.29	Aug. *De doctr. christ.* 2.42.63 *si utile est, ibi invenitur*	Aug. De doctr. christ. 2.42.63	augustine.de-doctr-chr:2.42.63	source	verified	8	ledger E14e-2; author augustine	wyc-ecclesia-14-e
+wyclif.ecclesia:317.1–318.3	Bernard, *De consid.* 2.6.10–11, apostles forbidden lordship	Bernard De consid. 2.6.10–11	bernard.de-consid:2.6.10–11	source	verified	11	ledger E14e-3; author bernard	wyc-ecclesia-14-e
+wyclif.ecclesia:317.1–318.3	Henry of Ghent, *Quodl.* 6 q. 23	Henry of Ghent		adversary	verified	16	ledger E14e-4; author henry; author only	wyc-ecclesia-14-e
+wyclif.ecclesia:318.4–318.26	Hugh of St Victor, *De sacr.* 2.2.3, 2.2.7	Hugh of St Victor De sacr. 2.2.3	hugh.de-sacramentis:2.2.3	source	verified	18	ledger E14e-6; author hugh	wyc-ecclesia-14-e
+wyclif.ecclesia:320.28–322.4	Aug. *In Ioh.* 6.25–26, *iure imperatoris*	Aug. In Ioh. 6.25–26	augustine.in-ioh:6.25–26	source	verified	15	ledger E14f-2; author augustine	wyc-ecclesia-14-f
+wyclif.ecclesia:320.28–322.4	Aug. "Ep. 37" = Ep. 153.26	Aug. Ep. 37	augustine.ep:37	source	verified	16	ledger E14f-3; author augustine	wyc-ecclesia-14-f
+wyclif.ecclesia:322.5–323.10	D.96 c.14 *Constantinus*	D.96 c.14	gratian.decretum:D.96 c.14	source	verified	1	ledger E14g-1; author gratian	wyc-ecclesia-14-g
+wyclif.ecclesia:323.11–324.16	*XCVIª d.* at 323.27 = D.96 c.14	D.96 c.14	gratian.decretum:D.96 c.14	source	verified	6	ledger E14g-2; author gratian	wyc-ecclesia-14-g
+wyclif.ecclesia:322.5–323.10	Augustine, *si sit utilis, in scriptura sacra invenitur* (322.18–19) = *De doctrina christiana* II.42.63	Augustine De doctrina christiana II.42.63	augustine.de-doctr-chr:II.42.63	source	verified	1	ledger E14g-5; author augustine	wyc-ecclesia-14-g
+wyclif.ecclesia:326.32–328.6	D.96 c.14 *Constantinus*	D.96 c.14	gratian.decretum:D.96 c.14	source	verified	3	ledger E14h-2; author gratian	wyc-ecclesia-14-h
+wyclif.ecclesia:328.7–328.25	Aug. *In Ioh.* 6 (*Quo iure*)	Aug. In Ioh. 6	augustine.in-ioh:6	source	verified	8	ledger E14h-3; author augustine	wyc-ecclesia-14-h
+wyclif.ecclesia:328.7–328.25	D.8 c.1 *Quo iure*	D.8 c.1	gratian.decretum:D.8 c.1	source	verified	8	ledger E14h-4; author gratian	wyc-ecclesia-14-h
+wyclif.ecclesia:328.7–328.25	Bernard, *De consid.* II, *Esto ut alia ratione*	Bernard De consid. II	bernard.de-consid:II	source	verified	8	ledger E14h-5; author bernard	wyc-ecclesia-14-h
+wyclif.ecclesia:328.27–330.12	C.23 q.4 c.22 *Nabuchodonosor*	C.23 q.4 c.22	gratian.decretum:C.23 q.4 c.22	source	verified	2	ledger E15a-1; author gratian	wyc-ecclesia-15-a
+wyclif.ecclesia:330.31–331.16	*Error cui non resistitur approbatur* = D.83 c.3	D.83 c.3	gratian.decretum:D.83 c.3	source	verified	7	ledger E15a-3; author gratian	wyc-ecclesia-15-a
+wyclif.ecclesia:331.17–332.19	Thomas de Lisle, Ely (Walsingham I, 285)	Thomas		adversary	editor	11	ledger E15a-6; author thomas; author only	wyc-ecclesia-15-a
+wyclif.ecclesia:332.20–334.3	D.40 c.12 from *Opus imperfectum in Matth.* hom. 43	D.40 c.12	gratian.decretum:D.40 c.12	source	verified	2	ledger E15b-1; author gratian	wyc-ecclesia-15-b
+wyclif.ecclesia:340.17–342.12	*Qui emendare potest et negligit* ~ D.86 c.3	D.86 c.3	gratian.decretum:D.86 c.3	source	verified	5	ledger E15d-2; author gratian	wyc-ecclesia-15-d
+wyclif.ecclesia:340.17–342.12	Gregory, *Registrum* XI.29 (Wyclif's numbering); the earlier citation	Gregory Registrum XI.29	gregory.registrum:XI.29	source	verified	6	ledger E15d-3; author gregory	wyc-ecclesia-15-d
+wyclif.ecclesia:340.17–342.12	*Privilegium* = C.11 q.3 c.63 (Gregory), *meretur amittere*	C.11 q.3 c.63	gratian.decretum:C.11 q.3 c.63	source	verified	7	ledger E15d-4; author gratian	wyc-ecclesia-15-d
+wyclif.ecclesia:340.17–342.12	*Privilegium* = C.11 q.3 c.63 (Gregory), *meretur amittere*	Gregory		source	verified	7	ledger E15d-4; author gregory; author only	wyc-ecclesia-15-d
+wyclif.ecclesia:342.13–348.23	Bernard: Abelard's sin uncertain until his followers are known	Bernard		source	untraced	10	ledger E15e-4; author bernard; author only	wyc-ecclesia-15-e
+wyclif.ecclesia:342.13–348.23	C.23 q.4 *Nimium*, *Ipsa pietas*, *Quid faciet*; ch. 11 cross-ref (B XX)	C.23 q.4	gratian.decretum:C.23 q.4	source	verified	19	ledger E15e-7; author gratian	wyc-ecclesia-15-e
+wyclif.ecclesia:342.13–348.23	C.5 q.5 c.1–2 (Augustine); Augustine reads *innocentes non estis, si*	C.5 q.5 c.1	gratian.decretum:C.5 q.5 c.1	source	verified	20	ledger E15e-8; author gratian	wyc-ecclesia-15-e
+wyclif.ecclesia:342.13–348.23	C.5 q.5 c.1–2 (Augustine); Augustine reads *innocentes non estis, si*	Augustine		source	verified	20	ledger E15e-8; author augustine; author only	wyc-ecclesia-15-e
+wyclif.ecclesia:342.13–348.23	Augustine to Macedonius (Loserth Opp. II 532; Wyclif "37") = Ep. 153	Augustine		source	verified	24	ledger E15e-9; author augustine; author only	wyc-ecclesia-15-e
+wyclif.ecclesia:342.13–348.23	D.83 c.2	D.83 c.2	gratian.decretum:D.83 c.2	source	editor	27	ledger E15e-10; author gratian	wyc-ecclesia-15-e
+wyclif.ecclesia:342.13–348.23	C.5 q.5 c.5 *Qui ambulat*	C.5 q.5 c.5	gratian.decretum:C.5 q.5 c.5	source	editor	29	ledger E15e-11; author gratian	wyc-ecclesia-15-e
+wyclif.ecclesia:348.24–349.16	ordinary gloss on D.96 c.10 *Duo sunt*	D.96 c.10	gratian.decretum:D.96 c.10	source	editor	2	ledger E15f-1; author gratian	wyc-ecclesia-15-f
+wyclif.ecclesia:348.24–349.16	D.40 c.6 *Si papa* (OCR "Cap. tUtt")	D.40 c.6	gratian.decretum:D.40 c.6	source	verified	3	ledger E15f-2; author gratian	wyc-ecclesia-15-f
+wyclif.ecclesia:348.24–349.16	C.23 q.5 c.43 *De Liguribus*	C.23 q.5 c.43	gratian.decretum:C.23 q.5 c.43	source	editor	3	ledger E15f-3; author gratian	wyc-ecclesia-15-f
+wyclif.ecclesia:348.24–349.16	C.23 q.5 c.20 *Principes*	C.23 q.5 c.20	gratian.decretum:C.23 q.5 c.20	source	verified	4	ledger E15f-4; author gratian	wyc-ecclesia-15-f
+wyclif.ecclesia:349.17–350.11	Ps.-Dionysius, *Cel. Hier.* 3: purging and illuminating	Ps.-Dionysius		source	verified	5	ledger E15f-5; author dionysius; author only; attributed (pseudonymous)	wyc-ecclesia-15-f
+wyclif.ecclesia:349.17–350.11	Grosseteste: higher angel illuminated by a lower	Grosseteste		source	untraced	7	ledger E15f-6; author grosseteste; author only	wyc-ecclesia-15-f
+wyclif.ecclesia:351.20–352.16	D.96 c.14 *Constantinus*	D.96 c.14	gratian.decretum:D.96 c.14	source	verified	18	ledger E15f-7; author gratian	wyc-ecclesia-15-f
+wyclif.ecclesia:352.17–354.19	Ambrose "epistola XXXVIII" on Gal. 3:13	Ambrose		source	untraced	5	ledger E15g-3; author ambrose; author only	wyc-ecclesia-15-g
+wyclif.ecclesia:352.17–354.19	"papal laws" that Peter's successors could err (D.40 c.6?)	D.40 c.6	gratian.decretum:D.40 c.6	source	verified	7	ledger E15g-5; author gratian	wyc-ecclesia-15-g
+wyclif.ecclesia:354.20–356.16	C.23 q.4 *Due sunt* (or D.96 c.10 *Duo sunt*?)	C.23 q.4	gratian.decretum:C.23 q.4	source	verified	17	ledger E15g-11; author gratian	wyc-ecclesia-15-g
+wyclif.ecclesia:354.20–356.16	C.23 q.4 *Due sunt* (or D.96 c.10 *Duo sunt*?)	D.96 c.10	gratian.decretum:D.96 c.10	source	verified	17	ledger E15g-11; author gratian	wyc-ecclesia-15-g
+wyclif.ecclesia:358.19–359.4	eleven generations transgressing the decalogue: Aug. *De civ. Dei* 15.20	Aug. De civ. Dei 15.20	augustine.de-civ-dei:15.20	source	verified	10	ledger E15h-3; author augustine	wyc-ecclesia-15-h
+wyclif.ecclesia:360.3–362.27	D.96 c.14 *Constantinus*	D.96 c.14	gratian.decretum:D.96 c.14	source	verified	11	ledger E16a-1; author gratian	wyc-ecclesia-16-a
+wyclif.ecclesia:360.3–362.27	D.95 c.5 *Olim*	D.95 c.5	gratian.decretum:D.95 c.5	source	verified	13	ledger E16a-2; author gratian	wyc-ecclesia-16-a
+wyclif.ecclesia:360.3–362.27	the *Olim* saying is Jerome on Titus 1:5	Jerome		source	verified	13	ledger E16a-3; author jerome; author only	wyc-ecclesia-16-a
+wyclif.ecclesia:360.3–362.27	*si quid utile est, in scriptura sacra invenitur* ≈ Aug. *De doctr. christ.* 2.42.63	Aug. De doctr. christ. 2.42.63	augustine.de-doctr-chr:2.42.63	source	verified	15	ledger E16a-5; author augustine	wyc-ecclesia-16-a
+wyclif.ecclesia:362.28–363.12	"epistola VIII ad Jeronymum" = Aug. Ep. 82 (codd. *nona*)	Aug. Ep. 82	augustine.ep:82	source	verified	16	ledger E16a-6; author augustine	wyc-ecclesia-16-a
+wyclif.ecclesia:365.7–368.28	*clerus*/*sors* pun = Jerome Ep. 52.5	Jerome Ep. 52.5	jerome.ep:52.5	source	verified	2	ledger E16c-2; author jerome	wyc-ecclesia-16-c
+wyclif.ecclesia:365.7–368.28	Aug. Sermo 9 *De decem chordis*	Aug. Sermo 9	augustine.sermo:9	source	editor	6	ledger E16c-4; author augustine	wyc-ecclesia-16-c
+wyclif.ecclesia:365.7–368.28	Aug. *De natura et gratia* 66	Aug. De natura et gratia 66	augustine.de-natura-et-gratia:66	source	editor	8	ledger E16c-5; author augustine	wyc-ecclesia-16-c
+wyclif.ecclesia:365.7–368.28	Aug. *De perfectione iustitiae hominis*	Aug. De perfectione iustitiae hominis	augustine.de-perfectione-iustitiae-hominis	source	editor	8	ledger E16c-6; author augustine	wyc-ecclesia-16-c
+wyclif.ecclesia:368.29–370.14	Decree "with Augustine" on Nebuchadnezzar's salvation = C.23 q.4 c.22	Augustine		source	verified	3	ledger E16d-3; author augustine; author only	wyc-ecclesia-16-d
+wyclif.ecclesia:368.29–370.14	Decree "with Augustine" on Nebuchadnezzar's salvation = C.23 q.4 c.22	C.23 q.4 c.22	gratian.decretum:C.23 q.4 c.22	source	verified	3	ledger E16d-3; author gratian	wyc-ecclesia-16-d
+wyclif.ecclesia:368.29–370.14	Thomas the apostle gave the king's money to the poor (*Acts of Thomas*)	Thomas		adversary	verified	5	ledger E16d-4; author thomas; author only	wyc-ecclesia-16-d
+wyclif.ecclesia:368.29–370.14	Laurence distributed the church's treasure (Ambrose, *De off.* 2.28)	Ambrose De off. 2.28	ambrose.de-officiis:2.28	source	verified	5	ledger E16d-5; author ambrose	wyc-ecclesia-16-d
+wyclif.ecclesia:370.30–372.1	*Gloria episcopi* = C.12 q.2 c.71, from Jerome	C.12 q.2 c.71	gratian.decretum:C.12 q.2 c.71	source	verified	10	ledger E16d-8; author gratian	wyc-ecclesia-16-d
+wyclif.ecclesia:370.30–372.1	*Gloria episcopi* = C.12 q.2 c.71, from Jerome	Jerome		source	verified	10	ledger E16d-8; author jerome; author only	wyc-ecclesia-16-d
+wyclif.ecclesia:372.2–375.2	Aug. *De doctr. christ.* 2.42.63	Aug. De doctr. christ. 2.42.63	augustine.de-doctr-chr:2.42.63	source	verified	2	ledger E16e-1; author augustine	wyc-ecclesia-16-e
+wyclif.ecclesia:372.2–375.2	FitzRalph, *Defensio curatorum*, numbers at Oxford	FitzRalph Defensio curatorum	fitzralph.defensio	adversary	editor	8	ledger E16e-2; author fitzralph	wyc-ecclesia-16-e
+wyclif.ecclesia:376.1–376.25	Ambrose, *De off.* 2.28 = C.12 q.2 c.70	Ambrose De off. 2.28	ambrose.de-officiis:2.28	source	verified	13	ledger E16e-3; author ambrose	wyc-ecclesia-16-e
+wyclif.ecclesia:376.1–376.25	Ambrose, *De off.* 2.28 = C.12 q.2 c.70	C.12 q.2 c.70	gratian.decretum:C.12 q.2 c.70	source	verified	13	ledger E16e-3; author gratian	wyc-ecclesia-16-e
+wyclif.ecclesia:378.16–380.5	Hugh of St Victor, *De sacr.* 2.2.3 and 2.2.7	Hugh of St Victor De sacr. 2.2.3	hugh.de-sacramentis:2.2.3	source	verified	8	ledger E16f-2; author hugh	wyc-ecclesia-16-f
+wyclif.ecclesia:380.6–380.16	Augustine asked his citizens to take back possessions given him	Augustine		source	verified	10	ledger E16f-3; author augustine; author only	wyc-ecclesia-16-f
+wyclif.ecclesia:385.7–386.14	Augustine's "37th" letter to Macedonius = Ep. 153.6.20	Augustine Ep. 153.6.20	augustine.ep:153.6.20	source	verified	4	ledger E16h-1; author augustine	wyc-ecclesia-16-h
+wyclif.ecclesia:385.7–386.14	*Si res* = C.14 q.6 c.1	C.14 q.6 c.1	gratian.decretum:C.14 q.6 c.1	source	verified	4	ledger E16h-2; author gratian	wyc-ecclesia-16-h
+wyclif.ecclesia:385.7–386.14	*Commentator* = Averroes on those who deny that creatures act	Averroes		source	verified	5	ledger E16h-3; author averroes; author only	wyc-ecclesia-16-h
+wyclif.ecclesia:388.11–390.11	Aug. *De doctr. christ.* 3.6.10	Aug. De doctr. christ. 3.6.10	augustine.de-doctr-chr:3.6.10	source	verified	6	ledger E17a-2; author augustine	wyc-ecclesia-17-a
+wyclif.ecclesia:388.11–390.11	Aug. *Retract.* 1.13.3, on *De vera religione* 10.19	Aug. Retract. 1.13.3	augustine.retractationes:1.13.3	source	verified	8	ledger E17a-3; author augustine	wyc-ecclesia-17-a
+wyclif.ecclesia:390.12–394.23	Augustine's text in C.32 q.4 c.2	Augustine		source	verified	1	ledger E17b-1; author augustine; author only	wyc-ecclesia-17-b
+wyclif.ecclesia:390.12–394.23	Augustine's text in C.32 q.4 c.2	C.32 q.4 c.2	gratian.decretum:C.32 q.4 c.2	source	verified	1	ledger E17b-1; author gratian	wyc-ecclesia-17-b
+wyclif.ecclesia:390.12–394.23	Chrysostom: the church was from the beginning of the world	Chrysostom		source	untraced	1	ledger E17b-2; author chrysostom; author only	wyc-ecclesia-17-b
+wyclif.ecclesia:390.12–394.23	Aug. on Ps. 142: *Ecclesia que est mulier antiqua … ab Abel*	Aug.		source	verified	3	ledger E17b-3; author augustine; author only	wyc-ecclesia-17-b
+wyclif.ecclesia:390.12–394.23	Gregory, *Hom. in evang.* 1.19, the vineyard	Gregory Hom. in evang. 1.19	gregory.hom-in-evang:1.19	source	verified	8	ledger E17b-7; author gregory	wyc-ecclesia-17-b
+wyclif.ecclesia:390.12–394.23	Gregory's hours = ages of the world	Gregory		source	verified	8	ledger E17b-8; author gregory; author only	wyc-ecclesia-17-b
+wyclif.ecclesia:390.12–394.23	*ecclesia* = convocation, *synagoga* = congregation (Augustine, Isidore)	Augustine		source	verified	11	ledger E17b-9; author augustine; author only	wyc-ecclesia-17-b
+wyclif.ecclesia:390.12–394.23	*ecclesia* = convocation, *synagoga* = congregation (Augustine, Isidore)	Isidore		source	verified	11	ledger E17b-9; author isidore; author only	wyc-ecclesia-17-b
+wyclif.ecclesia:394.24–398.1	Ps.-Aug. *Quaest. vet. et novi test.* 47 on Isa. 4:1	Ps.-Aug. Quaest. vet. et novi test. 47	augustine.quaest-vet-et-novi-test:47	source	verified	1	ledger E17c-1; author augustine; attributed (pseudonymous)	wyc-ecclesia-17-c
+wyclif.ecclesia:398.27–400.14	Grammarians derive *Christus* from *chrisma* (Isidore)	Isidore		source	verified	4	ledger E17d-3; author isidore; author only	wyc-ecclesia-17-d
+wyclif.ecclesia:400.24–402.4	*lapis quasi ledens pedem*: Isidore, *Etym.* 16.3.1	Isidore Etym. 16.3.1	isidore.etym:16.3.1	source	verified	8	ledger E17d-4; author isidore	wyc-ecclesia-17-d
+wyclif.ecclesia:400.24–402.4	Israel = *vir videns Deum* (Jerome)	Jerome		source	verified	10	ledger E17d-5; author jerome; author only	wyc-ecclesia-17-d
+wyclif.ecclesia:400.24–402.4	Aug. *In Ioh.* tract. 124, the last homily	Aug. In Ioh.	augustine.in-ioh	source	editor	11	ledger E17d-6; author augustine	wyc-ecclesia-17-d
+wyclif.ecclesia:400.24–402.4	*Opus imperfectum* is not Chrysostom's	Chrysostom		source	verified	12	ledger E17d-8; author chrysostom; author only	wyc-ecclesia-17-d
+wyclif.ecclesia:402.25–404.26	Ep. "XLII" = Aug. ad Asellicum (Opp. II 734)	Aug.		source	editor	2	ledger E17e-1; author augustine; author only	wyc-ecclesia-17-e
+wyclif.ecclesia:407.1–408.25	"Firmiter" = X 1.1.1, not Clementines	X 1.1.1	decretals.x:1.1.1	source	verified	9	ledger E17f-1; author decretals	wyc-ecclesia-17-f
+wyclif.ecclesia:410.3–410.29	Aug. "super Johannis Omelia XLIX" (Tract. 45.12?)	Aug.		source	verified	18	ledger E17f-6; author augustine; author only	wyc-ecclesia-17-f
+wyclif.ecclesia:410.30–412.14	four councils as four gospels = D.15 c.2 *Sicut sancti evangelii*	D.15 c.2	gratian.decretum:D.15 c.2	source	verified	6	ledger E17g-3; author gratian	wyc-ecclesia-17-g
+wyclif.ecclesia:412.15–415.7	Aug. *Enchiridion* "64", Loserth corrects to 57 (church in the angels)	Aug. Enchiridion	augustine.enchiridion	source	verified	6	ledger E17h-1; author augustine	wyc-ecclesia-17-h
+wyclif.ecclesia:415.9–418.1	Aquinas, *In III Sent.* d.13 q.2, solutio	Aquinas In III Sent. d.13 q.2	thomas.in-iii-sent:d.13 q.2	adversary	verified	3	ledger E18a-2; author thomas	wyc-ecclesia-18-a
+wyclif.ecclesia:415.9–418.1	Aquinas, same place, ad 3 (hand to be cut off)	Aquinas		adversary	verified	5	ledger E18a-3; author thomas; author only	wyc-ecclesia-18-a
+wyclif.ecclesia:415.9–418.1	Aug. *De doctr. christ.* 3.32.45	Aug. De doctr. christ. 3.32.45	augustine.de-doctr-chr:3.32.45	source	verified	6	ledger E18a-4; author augustine	wyc-ecclesia-18-a
+wyclif.ecclesia:415.9–418.1	Aug. *Tract. in Ioh.* 45 (codd. 49), *secundum predestinationem dicta sunt*	Aug. Tract. in Ioh. 45	augustine.in-ioh:45	source	verified	7	ledger E18a-7; author augustine	wyc-ecclesia-18-a
+wyclif.ecclesia:415.9–418.1	Aug. to Boniface, *sine macula vel ruga*	Aug.		source	verified	11	ledger E18a-10; author augustine; author only	wyc-ecclesia-18-a
+wyclif.ecclesia:418.2–420.18	Aug. *Ench.* 64, 65, 69	Aug.		source	verified	1	ledger E18b-1; author augustine; author only	wyc-ecclesia-18-b
+wyclif.ecclesia:418.2–420.18	Johannes Monachus, gloss on VI 1.6.17 *Fundamenta*	VI 1.6.17	decretals.vi:1.6.17	source	editor	6	ledger E18b-3; author decretals	wyc-ecclesia-18-b
+wyclif.ecclesia:418.2–420.18	Aug. *Tract. in Ioh.* 124.5 *in aeternitate mansionis* (grounds for emendation)	Aug. Tract. in Ioh. 124.5	augustine.in-ioh:124.5	source	verified	8	ledger E18b-5; author augustine	wyc-ecclesia-18-b
+wyclif.ecclesia:420.27–422.18	Anselm, *Ep. de incarn. Verbi* c. 7	Anselm Ep. de incarn. Verbi c. 7	anselm.ep-de-incarn-verbi:c. 7	source	verified	18	ledger E18b-10; author anselm	wyc-ecclesia-18-b
+wyclif.ecclesia:420.27–422.18	Bernard, *In vig. Nat. Dom.* serm. 3	Bernard In vig. Nat. Dom.	bernard.in-vig-nat-dom	source	verified	18	ledger E18b-11; author bernard	wyc-ecclesia-18-b
+wyclif.ecclesia:422.19–424.10	Aug. *De civ. Dei* 18.50 and 22.28	Aug. De civ. Dei 18.50	augustine.de-civ-dei:18.50	source	verified	1	ledger E18c-1; author augustine	wyc-ecclesia-18-c
+wyclif.ecclesia:422.19–424.10	Aug. *Enchiridion* 64	Aug. Enchiridion 64	augustine.enchiridion:64	source	verified	3	ledger E18c-2; author augustine	wyc-ecclesia-18-c
+wyclif.ecclesia:424.11–426.30	Gregory, *Hom. in Ev.* 1.16.1	Gregory Hom. in Ev. 1.16.1	gregory.hom-in-ev:1.16.1	source	verified	7	ledger E18c-4; author gregory	wyc-ecclesia-18-c
+wyclif.ecclesia:424.11–426.30	Aug. *Tract. in Ioh.* 49.27	Aug. Tract. in Ioh. 49.27	augustine.in-ioh:49.27	source	verified	11	ledger E18c-5; author augustine	wyc-ecclesia-18-c
+wyclif.ecclesia:426.31–428.7	Jerome, *In Osee* 2, on 9:14	Jerome In Osee 2	jerome.in-osee:2	source	verified	6	ledger E18d-1; author jerome	wyc-ecclesia-18-d
+wyclif.ecclesia:428.8–430.31	Jerome, *In Ioelem* on 1:5	Jerome In Ioelem	jerome.in-ioelem	source	verified	9	ledger E18d-3; author jerome	wyc-ecclesia-18-d
+wyclif.ecclesia:428.8–430.31	Aug. *Enarr. in Ps.* 30, II, s. 3	Aug. Enarr. in Ps. 30	augustine.enarr-in-ps:30	source	verified	11	ledger E18d-5; author augustine	wyc-ecclesia-18-d
+wyclif.ecclesia:428.8–430.31	Gregory, *Reg. past.* 1.2	Gregory		source	editor	12	ledger E18d-6; author gregory; author only	wyc-ecclesia-18-d
+wyclif.ecclesia:428.8–430.31	Gregory, *Hom. in Ev.* 1.17.14	Gregory Hom. in Ev. 1.17.14	gregory.hom-in-ev:1.17.14	source	editor	12	ledger E18d-7; author gregory	wyc-ecclesia-18-d
+wyclif.ecclesia:428.8–430.31	C.11 q.3 c.86	C.11 q.3 c.86	gratian.decretum:C.11 q.3 c.86	source	verified	13	ledger E18d-10; author gratian	wyc-ecclesia-18-d
+wyclif.ecclesia:428.8–430.31	Aug. *Tract. in Ioh.* 27	Aug. Tract. in Ioh. 27	augustine.in-ioh:27	source	verified	16	ledger E18d-11; author augustine	wyc-ecclesia-18-d
+wyclif.ecclesia:431.1–433.23	Aug. *Tract. in Ioh.* 27 (cont.)	Aug. Tract. in Ioh. 27	augustine.in-ioh:27	source	verified	1	ledger E18e-1; author augustine	wyc-ecclesia-18-e
+wyclif.ecclesia:431.1–433.23	Gregory, *Hom. in Ev.* 1.18.5	Gregory Hom. in Ev. 1.18.5	gregory.hom-in-ev:1.18.5	source	editor	3	ledger E18e-2; author gregory	wyc-ecclesia-18-e
+wyclif.ecclesia:431.1–433.23	Aug. *De verbis Domini*, serm. 50	Aug. De verbis Domini	augustine.de-verbis-domini	source	verified	6	ledger E18e-3; author augustine	wyc-ecclesia-18-e
+wyclif.ecclesia:431.1–433.23	Jerome, *In Osee* 1, on 2:19	Jerome In Osee 1	jerome.in-osee:1	source	verified	7	ledger E18e-4; author jerome	wyc-ecclesia-18-e
+wyclif.ecclesia:436.19–438.18	Person = *racionalis nature individua substancia*, Boethius *Contra Eutychen* 3	Boethius Contra Eutychen 3	boethius.contra-eutychen:3	source	verified	6	ledger E18f-1; author boethius	wyc-ecclesia-18-f
+wyclif.ecclesia:436.19–438.18	Aug. *Ench.* 15.56; Loserth's corrections (LXIV→LVI, *conditori*, *persistit*)	Aug.		source	verified	8	ledger E18f-2; author augustine; author only	wyc-ecclesia-18-f
+wyclif.ecclesia:438.27–440.4	Aug. *Ench.* 15.61 (codd. LXIX, Loserth LXI)	Aug.		source	verified	3	ledger E18g-1; author augustine; author only	wyc-ecclesia-18-g
+wyclif.ecclesia:438.27–440.4	Aug. *De dono perseverantiae* 6	Aug. De dono perseverantiae 6	augustine.de-dono-perseverantiae:6	source	editor	4	ledger E18g-2; author augustine	wyc-ecclesia-18-g
+wyclif.ecclesia:441.27–442.25	C.11 q.3 c.60 (OCR "I.X")	C.11 q.3 c.60	gratian.decretum:C.11 q.3 c.60	source	verified	3	ledger E19a-2; author gratian	wyc-ecclesia-19-a
+wyclif.ecclesia:441.27–442.25	Canon from Gregory, *Hom. in Ev.* 26.5	Gregory Hom. in Ev. 26.5	gregory.hom-in-ev:26.5	source	verified	3	ledger E19a-3; author gregory	wyc-ecclesia-19-a
+wyclif.ecclesia:442.26–444.5	Aug. *Tract. in Ioh.* 27.10 (Wyclif "Omelia XXV")	Aug. Tract. in Ioh. 27.10	augustine.in-ioh:27.10	source	verified	5	ledger E19a-4; author augustine	wyc-ecclesia-19-a
+wyclif.ecclesia:442.26–444.5	Second species of quality = natural capacity, Arist. *Cat.* 8	Arist. Cat. 8	aristotle.cat:8	source	verified	8	ledger E19a-6; author aristotle	wyc-ecclesia-19-a
+wyclif.ecclesia:445.31–448.13	Gregory, *Hom. in Ev.* 17, on Luke 10:1	Gregory Hom. in Ev. 17	gregory.hom-in-ev:17	source	verified	3	ledger E19b-1; author gregory	wyc-ecclesia-19-b
+wyclif.ecclesia:445.31–448.13	*Opus imperfectum* hom. 34 (Ps.-Chrysostom)	Ps.-Chrysostom		source	editor	4	ledger E19b-2; author chrysostom; author only; attributed (pseudonymous)	wyc-ecclesia-19-b
+wyclif.ecclesia:445.31–448.13	"Augustine" on Abel, Zacharias and Jesse	Augustine		source	verified	7	ledger E19b-5; author augustine; author only	wyc-ecclesia-19-b
+wyclif.ecclesia:448.14–449.3	Decretum C.1 q.1 c.30	C.1 q.1 c.30	gratian.decretum:C.1 q.1 c.30	source	editor	14	ledger E19b-7; author gratian	wyc-ecclesia-19-b
+wyclif.ecclesia:448.14–449.3	Decretum C.15 q.8 c.5	C.15 q.8 c.5	gratian.decretum:C.15 q.8 c.5	source	editor	14	ledger E19b-8; author gratian	wyc-ecclesia-19-b
+wyclif.ecclesia:448.14–449.3	X 3.2.7	X 3.2.7	decretals.x:3.2.7	source	editor	14	ledger E19b-9; author decretals	wyc-ecclesia-19-b
+wyclif.ecclesia:449.4–449.15	Gregory, *Hom. in Ev.* 17.4	Gregory Hom. in Ev. 17.4	gregory.hom-in-ev:17.4	source	editor	17	ledger E19b-10; author gregory	wyc-ecclesia-19-b
+wyclif.ecclesia:450.5–450.16	Gregory, *Hom. in Ev.* 17.5	Gregory Hom. in Ev. 17.5	gregory.hom-in-ev:17.5	source	editor	4	ledger E19c-1; author gregory	wyc-ecclesia-19-c
+wyclif.ecclesia:451.4–453.8	Gregory, *Hom.* 17 (codd. "Omelia nona"; Loserth XVII)	Gregory Hom. 17	gregory.hom:17	source	editor	10	ledger E19c-3; author gregory	wyc-ecclesia-19-c
+wyclif.ecclesia:451.4–453.8	Decretals bk 3, *Fraternitatem* (Loserth X 3.28.3)	X 3.28.3	decretals.x:3.28.3	source	verified	11	ledger E19c-4; author decretals	wyc-ecclesia-19-c
+wyclif.ecclesia:451.4–453.8	Decretum C.12 q.2 c.72	C.12 q.2 c.72	gratian.decretum:C.12 q.2 c.72	source	verified	15	ledger E19c-5; author gratian	wyc-ecclesia-19-c
+wyclif.ecclesia:453.9–453.28	Decretum C.11 q.3 c.44	C.11 q.3 c.44	gratian.decretum:C.11 q.3 c.44	source	verified	17	ledger E19c-7; author gratian	wyc-ecclesia-19-c
+wyclif.ecclesia:453.29–454.8	Augustine to Macedonius, "Ep. XXXVIII"	Augustine Ep. XXXVIII	augustine.ep:XXXVIII	source	verified	2	ledger E19d-1; author augustine	wyc-ecclesia-19-d
+wyclif.ecclesia:454.15–456.19	Decretum C.1 q.1 c.12	C.1 q.1 c.12	gratian.decretum:C.1 q.1 c.12	source	verified	9	ledger E19d-2; author gratian	wyc-ecclesia-19-d
+wyclif.ecclesia:454.15–456.19	Decretum C.9 q.1 c.3 *Sed excommunicati*	C.9 q.1 c.3	gratian.decretum:C.9 q.1 c.3	source	verified	10	ledger E19d-3; author gratian	wyc-ecclesia-19-d
+wyclif.ecclesia:456.20–457.29	Decretum C.1 q.1 c.84	C.1 q.1 c.84	gratian.decretum:C.1 q.1 c.84	source	verified	14	ledger E19d-4; author gratian	wyc-ecclesia-19-d
+wyclif.ecclesia:456.20–457.29	Decretum C.1 q.1 c.78	C.1 q.1 c.78	gratian.decretum:C.1 q.1 c.78	source	verified	14	ledger E19d-5; author gratian	wyc-ecclesia-19-d
+wyclif.ecclesia:456.20–457.29	Decretum C.1 q.1 c.83 (Ambrose)	C.1 q.1 c.83	gratian.decretum:C.1 q.1 c.83	source	verified	15	ledger E19d-6; author gratian	wyc-ecclesia-19-d
+wyclif.ecclesia:456.20–457.29	Decretum C.1 q.1 c.83 (Ambrose)	Ambrose		source	verified	15	ledger E19d-6; author ambrose; author only	wyc-ecclesia-19-d
+wyclif.ecclesia:457.30–460.25	Augustine, *Enchiridion* 60 (codd. "l.XVIII", Loserth recte LX)	Augustine Enchiridion 60	augustine.enchiridion:60	source	verified	2	ledger E19e-1; author augustine	wyc-ecclesia-19-e
+wyclif.ecclesia:463.32–464.30	Decretum De cons. D.4, canon *Quomodo ipsum caracterem multi lupi*	De cons. D.4	gratian.decretum:De cons. D.4	source	verified	16	ledger E19f-2; author gratian	wyc-ecclesia-19-f
+wyclif.ecclesia:465.14–468.31	Chrysostom on the members of the body	Chrysostom		source	untraced	12	ledger E19g-3; author chrysostom; author only	wyc-ecclesia-19-g
+wyclif.ecclesia:465.14–468.31	Grosseteste: the sins redeemed are defects, not acts	Grosseteste		source	untraced	16	ledger E19g-6; author grosseteste; author only	wyc-ecclesia-19-g
+wyclif.ecclesia:469.1–471.12	Augustine, In Ioh. tr. 11, on John 3:1	Augustine In Ioh. tr. 11	augustine.in-ioh:11	source	verified	6	ledger E19h-3; author augustine	wyc-ecclesia-19-h
+wyclif.ecclesia:472.26–475.31	"in omni genere … primum" as measure: Aristotle, Metaph. X.1	Aristotle Metaph. X.1	aristotle.metaphysics:X.1	source	verified	6	ledger E20a-1; author aristotle	wyc-ecclesia-20-a
+wyclif.ecclesia:472.26–475.31	*raciones exemplares / seminales* are Augustine's terms	Augustine		source	verified	8	ledger E20a-2; author augustine; author only	wyc-ecclesia-20-a
+wyclif.ecclesia:472.26–475.31	Augustine, Sermo 37 on Prov. 31	Augustine Sermo 37	augustine.sermo:37	source	verified	9	ledger E20a-3; author augustine	wyc-ecclesia-20-a
+wyclif.ecclesia:472.26–475.31	Augustine's Old Latin Prov. 31:10 *preciosior … que eiuscemodi est*	Augustine		source	verified	12	ledger E20a-4; author augustine; author only	wyc-ecclesia-20-a
+wyclif.ecclesia:472.26–475.31	Augustine *Prescius confidit, falli non potest qui confidit*	Augustine		source	verified	15	ledger E20a-6; author augustine; author only	wyc-ecclesia-20-a
+wyclif.ecclesia:476.1–476.11	Augustine, Sermo 37 on Prov. 31:11–12; Loserth corrected to *quia non querit*	Augustine Sermo 37	augustine.sermo:37	source	verified	2	ledger E20b-1; author augustine	wyc-ecclesia-20-b
+wyclif.ecclesia:477.26–478.18	Augustine l.c. on wool and flax (*Quidquid carne operamur …*)	Augustine		source	verified	9	ledger E20b-3; author augustine; author only	wyc-ecclesia-20-b
+wyclif.ecclesia:477.26–478.18	Aristotle NE I.8, X.6–7, VI.13	Aristotle		source	verified	11	ledger E20b-4; author aristotle; author only	wyc-ecclesia-20-b
+wyclif.ecclesia:478.19–480.15	Augustine on riches as praises (Ps. 112)	Augustine		source	verified	14	ledger E20b-5; author augustine; author only	wyc-ecclesia-20-b
+wyclif.ecclesia:478.19–480.15	Augustine on night as the time of persecution	Augustine		source	verified	15	ledger E20b-6; author augustine; author only	wyc-ecclesia-20-b
+wyclif.ecclesia:478.19–480.15	Augustine, *Non timeat … condicionem*	Augustine		source	verified	19	ledger E20b-7; author augustine; author only	wyc-ecclesia-20-b
+wyclif.ecclesia:480.16–484.28	From 481.10 the text follows Augustine, Sermo 37 on Prov. 31	Augustine Sermo 37	augustine.sermo:37	source	verified	4	ledger E20c-1; author augustine	wyc-ecclesia-20-c
+wyclif.ecclesia:480.16–484.28	Augustine: the field is the kingdom of heaven (480.18)	Augustine		source	verified	2	ledger E20c-2; author augustine; author only	wyc-ecclesia-20-c
+wyclif.ecclesia:480.16–484.28	Augustine, *Quibus … est palatum … non est celum carum* (481.25)	Augustine		source	verified	6	ledger E20c-3; author augustine; author only	wyc-ecclesia-20-c
+wyclif.ecclesia:480.16–484.28	Augustine on the spindle (482.17–483.6)	Augustine		source	verified	10	ledger E20c-4; author augustine; author only	wyc-ecclesia-20-c
+wyclif.ecclesia:480.16–484.28	Augustine, *Da domine, quia dedi* (483.25)	Augustine		source	verified	13	ledger E20c-5; author augustine; author only	wyc-ecclesia-20-c
+wyclif.ecclesia:480.16–484.28	Augustine, *Habens plenum sacellum* (483.29)	Augustine		source	verified	13	ledger E20c-6; author augustine; author only	wyc-ecclesia-20-c
+wyclif.ecclesia:480.16–484.28	Augustine, *Quomodo timeret dominus* (484.5); quotation closed at *matrone*	Augustine		source	verified	14	ledger E20c-7; author augustine; author only	wyc-ecclesia-20-c
+wyclif.ecclesia:480.16–484.28	Augustine: the wicked put on Christ by sacrament only (De bapt. 5.24.34?)	Augustine		source	verified	16	ledger E20c-9; author augustine; author only	wyc-ecclesia-20-c
+wyclif.ecclesia:484.29–490.4	Augustine, *Non decebat matronam tanti viri* (484.31)	Augustine		source	verified	2	ledger E20d-1; author augustine; author only	wyc-ecclesia-20-d
+wyclif.ecclesia:484.29–490.4	*civitatem duplicem*: Augustine's two cities	Augustine		source	verified	3	ledger E20d-2; author augustine; author only	wyc-ecclesia-20-d
+wyclif.ecclesia:484.29–490.4	Augustine: strength = martyrdom, beauty = virginity (487.9–11)	Augustine		source	verified	10	ledger E20d-4; author augustine; author only	wyc-ecclesia-20-d
+wyclif.ecclesia:484.29–490.4	Augustine, *Prestet nobis … aperiamus os nostrum* (487.30–34)	Augustine		source	verified	13	ledger E20d-5; author augustine; author only	wyc-ecclesia-20-d
+wyclif.ecclesia:484.29–490.4	Augustine, *Ordinem posuit lingue sue*; closed at *in suo ordine*	Augustine		source	verified	14	ledger E20d-6; author augustine; author only	wyc-ecclesia-20-d
+wyclif.ecclesia:484.29–490.4	Augustine, *Et modo … in paupertate vivimus*	Augustine		source	verified	17	ledger E20d-7; author augustine; author only	wyc-ecclesia-20-d
+wyclif.ecclesia:484.29–490.4	Augustine: daughters = foreknown heretics; *spine habent florem sine fructu*	Augustine		source	verified	19	ledger E20d-8; author augustine; author only	wyc-ecclesia-20-d
+wyclif.ecclesia:484.29–490.4	*cap. Multe* = Decretum C.1 q.1 c.38	C.1 q.1 c.38	gratian.decretum:C.1 q.1 c.38	source	verified	21	ledger E20d-9; author gratian	wyc-ecclesia-20-d
+wyclif.ecclesia:492.11–494.12	Bonaventure, *In IV Sent.* d. 46	Bonaventure In IV Sent. d. 46	bonaventure.in-iv-sent:d. 46	adversary	editor	10	ledger E21a-5; author bonaventure	wyc-ecclesia-21-a
+wyclif.ecclesia:494.13–496.12	Bonaventure, *In IV Sent.* d. 46 a. 1 q. 1	Bonaventure In IV Sent. d. 46 a. 1 q. 1	bonaventure.in-iv-sent:d. 46 a. 1 q. 1	adversary	editor	1	ledger E21b-1; author bonaventure	wyc-ecclesia-21-b
+wyclif.ecclesia:494.13–496.12	Augustine, *Enchiridion* 110 (codd. CXII)	Augustine Enchiridion 110	augustine.enchiridion:110	source	verified	6	ledger E21b-2; author augustine	wyc-ecclesia-21-b
+wyclif.ecclesia:494.13–496.12	Bonaventure, ibid., p. 1019	Bonaventure		adversary	editor	6	ledger E21b-3; author bonaventure; author only	wyc-ecclesia-21-b
+wyclif.ecclesia:494.13–496.12	Thomas, *In IV Sent.* d. 46 q. 2, p. 707 (Wyclif: *questione prima*)	Thomas In IV Sent. d. 46 q. 2	thomas.in-iv-sent:d. 46 q. 2	adversary	verified	7	ledger E21b-5; author thomas	wyc-ecclesia-21-b
+wyclif.ecclesia:494.13–496.12	Decretum C.13 q.2 c.23 *Tempus*	C.13 q.2 c.23	gratian.decretum:C.13 q.2 c.23	source	verified	8	ledger E21b-7; author gratian	wyc-ecclesia-21-b
+wyclif.ecclesia:496.13–498.7	Augustine on Arius's punishment growing with his followers	Augustine		source	untraced	9	ledger E21b-9; author augustine; author only	wyc-ecclesia-21-b
+wyclif.ecclesia:496.13–498.7	Bonaventure, ibid., p. 1021	Bonaventure		adversary	editor	11	ledger E21b-11; author bonaventure; author only	wyc-ecclesia-21-b
+wyclif.ecclesia:496.13–498.7	Bonaventure's second question, pp. 1021–1022	Bonaventure		adversary	editor	13	ledger E21b-13; author bonaventure; author only	wyc-ecclesia-21-b
+wyclif.ecclesia:498.8–498.29	Thomas assigns the third opinion to William of Auxerre	Thomas		adversary	verified	15	ledger E21b-14; author thomas; author only	wyc-ecclesia-21-b
+wyclif.ecclesia:498.30–500.2	Bonaventure, *In IV Sent.* d. 24 p. 2 a. 1 q. 1 (Opp. IV 650)	Bonaventure In IV Sent. d. 24	bonaventure.in-iv-sent:d. 24	adversary	editor	6	ledger E21c-3; author bonaventure	wyc-ecclesia-21-c
+wyclif.ecclesia:500.26–502.9	*magister … in litera* = Lombard, *Sent.* IV d. 24	Lombard Sent. IV d. 24	lombard.sent:IV d. 24	source	verified	12	ledger E21c-5; author lombard	wyc-ecclesia-21-c
+wyclif.ecclesia:502.10–503.31	Bonaventure, *In IV Sent.* d. 24 p. 2 a. 1 q. 2 (foot 503.23 "pag. 602"? vs 650)	Bonaventure In IV Sent. d. 24	bonaventure.in-iv-sent:d. 24	adversary	verified	2	ledger E21d-1; author bonaventure	wyc-ecclesia-21-d
+wyclif.ecclesia:506.21–506.30	Anselm, *Cur Deus homo* I.12 (codd. X); Anselm reads *deum illum*	Anselm Cur Deus homo I.12	anselm.cur-deus-homo:I.12	source	verified	16	ledger E21d-2; author anselm	wyc-ecclesia-21-d
+wyclif.ecclesia:506.31–510.8	Thomas, *In IV Sent.* d. 24 (Wyclif q. 2 a. 3)	Thomas In IV Sent. d. 24	thomas.in-iv-sent:d. 24	adversary	verified	1	ledger E21e-1; author thomas	wyc-ecclesia-21-e
+wyclif.ecclesia:506.31–510.8	Bonaventure IV d. 24: characters as potestative parts	Bonaventure		adversary	verified	10	ledger E21e-4; author bonaventure; author only	wyc-ecclesia-21-e
+wyclif.ecclesia:506.31–510.8	cf. Thomas l. c. p. 424 (vs p. 442)	Thomas		adversary	verified	10	ledger E21e-5; author thomas; author only	wyc-ecclesia-21-e
+wyclif.ecclesia:513.22–514.20	Chrysostom, "Omelia prima", on the seven churches	Chrysostom		source	verified	13	ledger E21f-1; author chrysostom; author only	wyc-ecclesia-21-f
+wyclif.ecclesia:516.13–517.26	Hugh of St Victor, *De sacramentis* II "parte septima" (clergy/laity as opposites)	Hugh of St Victor De sacramentis II	hugh.de-sacramentis:II	source	verified	7	ledger E21g-1; author hugh	wyc-ecclesia-21-g
+wyclif.ecclesia:516.13–517.26	Decretum C.12 q.1 c.5 *Clericus* (Jerome)	C.12 q.1 c.5	gratian.decretum:C.12 q.1 c.5	source	verified	8	ledger E21g-2; author gratian	wyc-ecclesia-21-g
+wyclif.ecclesia:516.13–517.26	Decretum C.12 q.1 c.5 *Clericus* (Jerome)	Jerome		source	verified	8	ledger E21g-2; author jerome; author only	wyc-ecclesia-21-g
+wyclif.ecclesia:516.13–517.26	Decretum C.1 q.2 cc.8–9 *Si quis*, *Sacerdos*	C.1 q.2 cc.8	gratian.decretum:C.1 q.2 cc.8	source	verified	8	ledger E21g-3; author gratian	wyc-ecclesia-21-g
+wyclif.ecclesia:516.13–517.26	Bernard, *De consideratione* (clerical poverty)	Bernard De consideratione	bernard.de-consideratione	source	verified	8	ledger E21g-4; author bernard	wyc-ecclesia-21-g
+wyclif.ecclesia:517.28–519.13	Decretum C.13 q.2 c.22 *Animae*	C.13 q.2 c.22	gratian.decretum:C.13 q.2 c.22	source	verified	2	ledger E22a-2; author gratian	wyc-ecclesia-22-a
+wyclif.ecclesia:517.28–519.13	Augustine, Ench. "cap. CIX" (Opp. VI p. 238)	Augustine		source	verified	3	ledger E22a-3; author augustine; author only	wyc-ecclesia-22-a
+wyclif.ecclesia:517.28–519.13	Decretum C.13 q.2 c.23 *Tempus*	C.13 q.2 c.23	gratian.decretum:C.13 q.2 c.23	source	verified	3	ledger E22a-4; author gratian	wyc-ecclesia-22-a
+wyclif.ecclesia:517.28–519.13	Innocent III, *Cum Marthe*, X 3.41.6	X 3.41.6	decretals.x:3.41.6	source	verified	7	ledger E22a-7; author decretals	wyc-ecclesia-22-a
+wyclif.ecclesia:520.15–522.31	Augustine, Ench. 4.14 (codd. XVII); print "17°" unexplained	Augustine		source	verified	7	ledger E22b-2; author augustine; author only	wyc-ecclesia-22-b
+wyclif.ecclesia:520.15–522.31	Augustine names the Manichees here	Augustine		source	verified	7	ledger E22b-3; author augustine; author only	wyc-ecclesia-22-b
+wyclif.ecclesia:520.15–522.31	Decretum C.24 q.2 c.6 *Sane*	C.24 q.2 c.6	gratian.decretum:C.24 q.2 c.6	source	verified	10	ledger E22b-5; author gratian	wyc-ecclesia-22-b
+wyclif.ecclesia:520.15–522.31	*A nobis*, X 5.39.28	X 5.39.28	decretals.x:5.39.28	source	verified	10	ledger E22b-7; author decretals	wyc-ecclesia-22-b
+wyclif.ecclesia:523.1–524.17	Augustine, Ench. 29.110 (codd. CXXIV)	Augustine		source	verified	12	ledger E22b-8; author augustine; author only	wyc-ecclesia-22-b
+wyclif.ecclesia:523.1–524.17	Glossa ordinaria on C.13 q.2 (fourfold division)	C.13 q.2	gratian.decretum:C.13 q.2	source	verified	12	ledger E22b-9; author gratian	wyc-ecclesia-22-b
+wyclif.ecclesia:523.1–524.17	*Cum Marthe*, X 3.41.6	X 3.41.6	decretals.x:3.41.6	source	verified	12	ledger E22b-10; author decretals	wyc-ecclesia-22-b
+wyclif.ecclesia:523.1–524.17	Decretum C.13 q.2 c.21 *Pro obeuntibus*	C.13 q.2 c.21	gratian.decretum:C.13 q.2 c.21	source	verified	14	ledger E22b-12; author gratian	wyc-ecclesia-22-b
+wyclif.ecclesia:523.1–524.17	*Pro obeuntibus* ascribed to Gregory	Gregory		source	verified	14	ledger E22b-13; author gregory; author only	wyc-ecclesia-22-b
+wyclif.ecclesia:523.1–524.17	Decretum C.23 q.5 c.12 *Placuit*	C.23 q.5 c.12	gratian.decretum:C.23 q.5 c.12	source	verified	14	ledger E22b-15; author gratian	wyc-ecclesia-22-b
+wyclif.ecclesia:523.1–524.17	Decretum C.23 q.8 *Quicunque clericus*	C.23 q.8	gratian.decretum:C.23 q.8	source	verified	14	ledger E22b-16; author gratian	wyc-ecclesia-22-b
+wyclif.ecclesia:523.1–524.17	X 3.45.1 *Audivimus*	X 3.45.1	decretals.x:3.45.1	source	verified	14	ledger E22b-17; author decretals	wyc-ecclesia-22-b
+wyclif.ecclesia:524.18–526.31	Augustine, De civ. Dei 21.24 (the codices give XXII.23; Loserth corrected it)	Augustine De civ. Dei 21.24	augustine.de-civ-dei:21.24	source	verified	1	ledger E22c-1; author augustine	wyc-ecclesia-22-c
+wyclif.ecclesia:524.18–526.31	Gregory, Moralia 34.19 (old 13), on Job 41	Gregory Moralia 34.19	gregory.moralia:34.19	source	verified	5	ledger E22c-4; author gregory	wyc-ecclesia-22-c
+wyclif.ecclesia:524.18–526.31	Gregory's own ending (eternal fire; the devil's angels), which Wyclif adapts	Gregory		source	verified	5	ledger E22c-5; author gregory; author only	wyc-ecclesia-22-c
+wyclif.ecclesia:526.32–528.17	Decretum C.21 q.3 c.4 *Ciprianus*	C.21 q.3 c.4	gratian.decretum:C.21 q.3 c.4	source	verified	12	ledger E22c-6; author gratian	wyc-ecclesia-22-c
+wyclif.ecclesia:526.32–528.17	the canon comes from Cyprian, Ep. 1 (a priest named guardian in a will)	Cyprian Ep. 1	cyprian.ep:1	source	verified	12	ledger E22c-7; author cyprian	wyc-ecclesia-22-c
+wyclif.ecclesia:526.32–528.17	Decretum C.13 q.2 c.20 *In presenti seculo*	C.13 q.2 c.20	gratian.decretum:C.13 q.2 c.20	source	verified	14	ledger E22c-9; author gratian	wyc-ecclesia-22-c
+wyclif.ecclesia:526.32–528.17	Jerome is the author of that canon	Jerome		source	verified	14	ledger E22c-10; author jerome; author only	wyc-ecclesia-22-c
+wyclif.ecclesia:528.18–530.1	*Quia ecclesia de nullo certa est, orat pro omnibus* is Augustine's wording	Augustine		source	verified	4	ledger E22d-2; author augustine; author only	wyc-ecclesia-22-d
+wyclif.ecclesia:530.2–532.20	De cons. D.5 c.24 *Non mediocriter*	De cons. D.5 c.24	gratian.decretum:De cons. D.5 c.24	source	verified	10	ledger E22d-4; author gratian	wyc-ecclesia-22-d
+wyclif.ecclesia:530.2–532.20	Gregory and Trajan: John the Deacon, Vita Gregorii 2.44; Legenda aurea	Gregory		source	verified	14	ledger E22d-6; author gregory; author only	wyc-ecclesia-22-d
+wyclif.ecclesia:533.24–534.9	the decree of Jerome (C.13 q.2 c.20) says the saints cannot change God's counsel	Jerome		source	verified	7	ledger E22e-1; author jerome; author only	wyc-ecclesia-22-e
+wyclif.ecclesia:533.24–534.9	the decree of Jerome (C.13 q.2 c.20) says the saints cannot change God's counsel	C.13 q.2 c.20	gratian.decretum:C.13 q.2 c.20	source	verified	7	ledger E22e-1; author gratian	wyc-ecclesia-22-e
+wyclif.ecclesia:534.10–535.2	Gregory's temporal punishment for the Trajan prayer (Legenda aurea)	Gregory		source	verified	9	ledger E22e-2; author gregory; author only	wyc-ecclesia-22-e
+wyclif.ecclesia:534.10–535.2	Augustine, De civ. Dei 22.2	Augustine De civ. Dei 22.2	augustine.de-civ-dei:22.2	source	verified	11	ledger E22e-3; author augustine	wyc-ecclesia-22-e
+wyclif.ecclesia:535.3–538.2	Augustine, De civ. Dei 21.24 (God does not shut up his mercies toward the damned)	Augustine De civ. Dei 21.24	augustine.de-civ-dei:21.24	source	verified	3	ledger E22f-1; author augustine	wyc-ecclesia-22-f
+wyclif.ecclesia:535.3–538.2	Enchiridion 110 = Decretum C.13 q.2 c.23 Tempus	C.13 q.2 c.23	gratian.decretum:C.13 q.2 c.23	source	verified	8	ledger E22f-7; author gratian	wyc-ecclesia-22-f
+wyclif.ecclesia:538.14–540.16	Augustine, De cura pro mortuis 18.22 "Non estimemus …" = Decretum C.13 q.2 c.19	Augustine		source	verified	3	ledger E22g-1; author augustine; author only	wyc-ecclesia-22-g
+wyclif.ecclesia:538.14–540.16	Augustine, De cura pro mortuis 18.22 "Non estimemus …" = Decretum C.13 q.2 c.19	C.13 q.2 c.19	gratian.decretum:C.13 q.2 c.19	source	verified	3	ledger E22g-1; author gratian	wyc-ecclesia-22-g
+wyclif.ecclesia:538.14–540.16	Decretum C.13 q.2 c.22 Anime defunctorum (Gregory)	C.13 q.2 c.22	gratian.decretum:C.13 q.2 c.22	source	verified	5	ledger E22g-3; author gratian	wyc-ecclesia-22-g
+wyclif.ecclesia:538.14–540.16	Decretum C.13 q.2 c.22 Anime defunctorum (Gregory)	Gregory		source	verified	5	ledger E22g-3; author gregory; author only	wyc-ecclesia-22-g
+wyclif.ecclesia:538.14–540.16	"Curacio … nulla" is Augustine, De cura cap. 2	Augustine		source	verified	5	ledger E22g-4; author augustine; author only	wyc-ecclesia-22-g
+wyclif.ecclesia:538.14–540.16	Chrysostom on Hebrews = Decretum C.13 q.2 c.26	Chrysostom		source	verified	6	ledger E22g-5; author chrysostom; author only	wyc-ecclesia-22-g
+wyclif.ecclesia:538.14–540.16	Chrysostom on Hebrews = Decretum C.13 q.2 c.26	C.13 q.2 c.26	gratian.decretum:C.13 q.2 c.26	source	verified	6	ledger E22g-5; author gratian	wyc-ecclesia-22-g
+wyclif.ecclesia:538.14–540.16	Cyprian = Decretum C.13 q.2 c.25	Cyprian		source	verified	8	ledger E22g-7; author cyprian; author only	wyc-ecclesia-22-g
+wyclif.ecclesia:538.14–540.16	Cyprian = Decretum C.13 q.2 c.25	C.13 q.2 c.25	gratian.decretum:C.13 q.2 c.25	source	verified	8	ledger E22g-7; author gratian	wyc-ecclesia-22-g
+wyclif.ecclesia:538.14–540.16	the words are Cyprian, De mortalitate 18 and 20	Cyprian		source	verified	8	ledger E22g-8; author cyprian; author only	wyc-ecclesia-22-g
+wyclif.ecclesia:540.17–542.18	Augustine, De cura 18.22 "Quamvis cure …" = Decretum C.13 q.2 c.19	Augustine		source	verified	11	ledger E22g-9; author augustine; author only	wyc-ecclesia-22-g
+wyclif.ecclesia:540.17–542.18	Augustine, De cura 18.22 "Quamvis cure …" = Decretum C.13 q.2 c.19	C.13 q.2 c.19	gratian.decretum:C.13 q.2 c.19	source	verified	11	ledger E22g-9; author gratian	wyc-ecclesia-22-g
+wyclif.ecclesia:542.20–548.35	"Nec ideo tamen contempnenda …" = Decretum C.13 q.2 c.22	C.13 q.2 c.22	gratian.decretum:C.13 q.2 c.22	source	verified	1	ledger E22h-1; author gratian	wyc-ecclesia-22-h
+wyclif.ecclesia:542.20–548.35	the words are Augustine, De cura 3.5, which reads *exanimis*	Augustine		source	verified	1	ledger E22h-2; author augustine; author only	wyc-ecclesia-22-h
+wyclif.ecclesia:542.20–548.35	Chrysostom "Pietatis namque affectu …" = Decretum C.13 q.2 c.26	Chrysostom		source	verified	3	ledger E22h-3; author chrysostom; author only	wyc-ecclesia-22-h
+wyclif.ecclesia:542.20–548.35	Chrysostom "Pietatis namque affectu …" = Decretum C.13 q.2 c.26	C.13 q.2 c.26	gratian.decretum:C.13 q.2 c.26	source	verified	3	ledger E22h-3; author gratian	wyc-ecclesia-22-h
+wyclif.ecclesia:542.20–548.35	"Quibus peccata dimissa non sunt …" and "Cum gravia peccata …" = Decretum C.13 q.2 cc.16–17	C.13 q.2 cc.16	gratian.decretum:C.13 q.2 cc.16	source	verified	4	ledger E22h-4; author gratian	wyc-ecclesia-22-h
+wyclif.ecclesia:542.20–548.35	Council of Toledo "Qui divina" = Decretum C.13 q.2 c.28	C.13 q.2 c.28	gratian.decretum:C.13 q.2 c.28	source	verified	8	ledger E22h-5; author gratian	wyc-ecclesia-22-h
+wyclif.ecclesia:542.20–548.35	the four ways = Decretum C.13 q.2 c.22 Anime defunctorum; *vel stipendiis annalibus* is Wyclif's addition	C.13 q.2 c.22	gratian.decretum:C.13 q.2 c.22	source	verified	12	ledger E22h-8; author gratian	wyc-ecclesia-22-h
+wyclif.ecclesia:542.20–548.35	Ambrose "Quia alii …" = Decretum C.13 q.2 c.24	Ambrose		source	verified	14	ledger E22h-9; author ambrose; author only	wyc-ecclesia-22-h
+wyclif.ecclesia:542.20–548.35	Ambrose "Quia alii …" = Decretum C.13 q.2 c.24	C.13 q.2 c.24	gratian.decretum:C.13 q.2 c.24	source	verified	14	ledger E22h-9; author gratian	wyc-ecclesia-22-h
+wyclif.ecclesia:542.20–548.35	the words are from Ambrose, De obitu Theodosii (Wyclif: "De officiis")	Ambrose		source	verified	14	ledger E22h-10; author ambrose; author only	wyc-ecclesia-22-h
+wyclif.ecclesia:549.2–550.23	Wyclif's *secunda questione tercio capitulo Indulgencie* = VI 5.10.3, with the Archdeacon's gloss (Loserth's correction)	VI 5.10.3	decretals.vi:5.10.3	source	verified	5	ledger E23a-4; author decretals	wyc-ecclesia-23-a
+wyclif.ecclesia:549.2–550.23	Decretum C.33 q.2 c.5 *Interfectores*	C.33 q.2 c.5	gratian.decretum:C.33 q.2 c.5	source	verified	5	ledger E23a-5; author gratian	wyc-ecclesia-23-a
+wyclif.ecclesia:549.2–550.23	a year for a dedication, 40 days otherwise = Lateran IV c.62, X 5.38.14 *Cum ex eo*	X 5.38.14	decretals.x:5.38.14	source	verified	6	ledger E23a-7; author decretals	wyc-ecclesia-23-a
+wyclif.ecclesia:549.2–550.23	Innocent IV and the Archdeacon on *conceduntur* in *Indulgentiae*; Innocent's gloss may instead be on X 5.38.14	X 5.38.14	decretals.x:5.38.14	source	untraced	7	ledger E23a-8; author decretals	wyc-ecclesia-23-a
+wyclif.ecclesia:550.24–554.4	X 5.38.4 *Quod autem*	X 5.38.4	decretals.x:5.38.4	source	verified	1	ledger E23b-1; author decretals	wyc-ecclesia-23-b
+wyclif.ecclesia:550.24–554.4	Thomas, *In IV Sent.* d.20 (*Opp.* IX, 374)	Thomas In IV Sent. d.20	thomas.in-iv-sent:d.20	adversary	editor	5	ledger E23b-2; author thomas	wyc-ecclesia-23-b
+wyclif.ecclesia:554.6–554.22	Bonaventure, *In IV Sent.* d.20 p.2 a.1 q.2 (*Opp.* IV, 556, Venice 1734)	Bonaventure In IV Sent. d.20	bonaventure.in-iv-sent:d.20	adversary	editor	9	ledger E23b-4; author bonaventure	wyc-ecclesia-23-b
+wyclif.ecclesia:554.23–555.15	Bonaventure, *In IV Sent.* d.20 p.2 q.3 (*Opp.* IV, 558)	Bonaventure In IV Sent. d.20	bonaventure.in-iv-sent:d.20	adversary	editor	3	ledger E23c-1; author bonaventure	wyc-ecclesia-23-c
+wyclif.ecclesia:561.19–563.6	*quadragesima distinccione* = Decretum D.40 cc.6–7	D.40 cc.6	gratian.decretum:D.40 cc.6	source	verified	3	ledger E23e-2; author gratian	wyc-ecclesia-23-e
+wyclif.ecclesia:563.7–564.6	Augustine, *De doctrina christiana* 2.42.63 (end of bk 2)	Augustine De doctrina christiana 2.42.63	augustine.de-doctr-chr:2.42.63	source	verified	9	ledger E23e-3; author augustine	wyc-ecclesia-23-e
+wyclif.ecclesia:563.7–564.6	the "three doctors" = Thomas, Bonaventure, William (*De reliquiis*)	Thomas		adversary	editor	10	ledger E23e-4; author thomas; author only	wyc-ecclesia-23-e
+wyclif.ecclesia:563.7–564.6	the "three doctors" = Thomas, Bonaventure, William (*De reliquiis*)	Bonaventure		adversary	editor	10	ledger E23e-4; author bonaventure; author only	wyc-ecclesia-23-e
+wyclif.ecclesia:564.7–564.22	the teaching "imputed to St Thomas" = Aquinas, In IV Sent. d.20 (Suppl. q.25)	Aquinas In IV Sent. d.20	thomas.in-iv-sent:d.20	adversary	verified	12	ledger E23e-5; author thomas	wyc-ecclesia-23-e
+wyclif.ecclesia:564.32–566.25	Thomas: *bona communia multitudinis distribuuntur singulis … secundum arbitrium eius qui illi multitudini preest* (In IV Sent. d.20 / Suppl. q.25 a.1)	Thomas		adversary	verified	7	ledger E23f-1; author thomas; author only	wyc-ecclesia-23-f
+wyclif.ecclesia:566.34–567.13	*par in parem non habet imperium*: the canon-law maxim (X 1.6.20 *Innotuit*?)	X 1.6.20	decretals.x:1.6.20	source	verified	10	ledger E23f-3; author decretals	wyc-ecclesia-23-f
+wyclif.ecclesia:568.5–568.24	Thomas: the blessed did not do superabundant works *determinate* for this or that person (Suppl. q.25 a.1)	Thomas		adversary	verified	15	ledger E23f-5; author thomas; author only	wyc-ecclesia-23-f
+wyclif.ecclesia:568.25–570.27	*doctor* = St Thomas, who leaves as absurd the two conclusions (remission without the indulgence for one worthy before God; indulgences made for the whole church): In IV Sent. d. 20 (Suppl. q. 25 a. 2)?	St Thomas		adversary	verified	6	ledger E23g-2; author thomas; author only	wyc-ecclesia-23-g
+wyclif.ecclesia:570.28–574.22	gloss on Decretum C. 13 q. 2 c. 23 *Tempus* (form ours)	C. 13 q. 2 c. 23	gratian.decretum:C. 13 q. 2 c. 23	source	verified	9	ledger E23h-4; author gratian	wyc-ecclesia-23-h
+wyclif.ecclesia:576.3–580.9	Thomas, *In IV Sent.* d.20 q.1 a.3 qc.2 = *ST* Suppl. q.25 a.2 (Loserth prints "Supplem. questio XXVII", which does not match)	Thomas In IV Sent. d.20 q.1 a.3	thomas.in-iv-sent:d.20 q.1 a.3	adversary	editor	14	ledger E23j-1; author thomas	wyc-ecclesia-23-j
+wyclif.ecclesia:576.3–580.9	the pious fraud and the mother promising an apple are Thomas's first opinion	Thomas		adversary	verified	15	ledger E23j-2; author thomas; author only	wyc-ecclesia-23-j
+wyclif.ecclesia:576.3–580.9	Augustine, Ep. 82 (formerly 19) to Jerome; the MSS read *nona*, and Loserth corrected it to *decima nona*	Augustine Ep. 82	augustine.ep:82	source	verified	16	ledger E23j-4; author augustine	wyc-ecclesia-23-j
+wyclif.ecclesia:576.3–580.9	Augustine, Ep. 82 (formerly 19) to Jerome; the MSS read *nona*, and Loserth corrected it to *decima nona*	Jerome		source	verified	16	ledger E23j-4; author jerome; author only	wyc-ecclesia-23-j
+wyclif.ecclesia:580.10–584.22	Thomas's three other opinions and his own conditions (*auctoritas / caritas / pietas*), Suppl. q.25 a.2	Thomas		adversary	verified	1	ledger E23k-1; author thomas; author only	wyc-ecclesia-23-k
+wyclif.ecclesia:580.10–584.22	canons limiting a bishop's indulgence to 40 days and to his own subjects: X 5.38.14 *Cum ex eo*, X 5.38.4 *Quod autem*	X 5.38.14	decretals.x:5.38.14	source	verified	10	ledger E23k-4; author decretals	wyc-ecclesia-23-k
+wyclif.ecclesia:580.10–584.22	canons limiting a bishop's indulgence to 40 days and to his own subjects: X 5.38.14 *Cum ex eo*, X 5.38.4 *Quod autem*	X 5.38.4	decretals.x:5.38.4	source	verified	10	ledger E23k-4; author decretals	wyc-ecclesia-23-k

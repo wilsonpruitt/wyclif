@@ -330,6 +330,13 @@ note.** Never a note keyed by catchword, and never "markers later" (Wilson's sta
   identification from memory is `to-verify` until checked against a text. The editor's own
   identifications are `editor`.
 
+### Studium capture (Wilson, 2026-12-14): how to write a ledger claim
+`scripts/xrefs.py` turns `LEDGER.md` into `xrefs/<work>.tsv` for Studium (`~/studium`). So each
+source claim begins `Author, *Work* locus`, one authority per row where possible; canon law as
+`C. 12 q. 1 c. 2`, `D. 8 c. 4`, `X 2.24.4`; FitzRalph's works with book and chapter. Never italicise
+quoted Latin in the position of a title. The ledger's `chunk / note` cell is `12-c n. 4`. Run the
+script when a work closes and commit the TSVs; never edit a TSV by hand.
+
 ## 12. Headnote: one per work, four movements, ~200 words
 
 It sits in the work's first chunk only, in this order:
