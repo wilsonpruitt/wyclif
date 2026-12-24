@@ -75,7 +75,7 @@ And it is clear that Christ did not redeem all men from [damnation]{g:dampnacio}
 
 [^1]: **S/G.** *In principio XXIII huius quinti*: the opening of ch. 23 (23-a, 485: *omnes hic viantes peccamus continue*); *quintus* is this book, the fifth of the *Summa* (LEDGER B26a-1). *Servicium* "service", *obliquare* "swerve", *viantes* "those on the road" (their rows); *status innocencie* "the state of innocence" (its row, untagged). Lev. 11:44 (Douay "Be holy because I am holy"), in indirect speech.
 
-[^2]: **S.** Bernard, *De praecepto et dispensatione*; the editor's foot (603.17): not ch. 8 but ch. 14 (LEDGER B26a-2). Matt. 22:37 (the editor's foot, 603.20; Douay); the quotation stops at *etc.*
+[^2]: **S.** Bernard, *De praecepto et dispensatione*; the editor's foot (603.17): not ch. 8 but ch. 14 (LEDGER B26a-2), as Wyclif himself cites it at 533 (24-g ¶1); in the Maurist numbering c. XI §§25–26 (PL 182, 875D–876A), *porro omne peccatum contra Dei mandatum praesumitur … Peccata quippe sunt, et Deus prohibet omne peccatum: et tamen venialia*. Matt. 22:37 (the editor's foot, 603.20; Douay); the quotation stops at *etc.*
 
 [^3]: **S/C.** 1 John 5:21 (the editor's foot, 603.22; Douay "keep yourselves from idols"); Matt. 7:12 in Wyclif's form (*racionabiliter* and *proximis* are his; Douay "All things therefore whatsoever you would that men should do to you, do you also to them"). Both hang on *docet nos debere*; the editor's italics mark them, but quoting would garble the sentence, so they stand without quotation marks. *Simulacrum* "idol" (its row).
 
@@ -83,7 +83,7 @@ And it is clear that Christ did not redeem all men from [damnation]{g:dampnacio}
 
 [^5]: **T/S/G.** *Debet omnis homo peccare simpliciter*: so the print and the plate (n0248, 603.37); the law of the state of innocence, and the *quia* clause (no licence to sin can come from God), require the negative: [not] is our supply. *Qui venit implere legem*: Matt. 5:17 (Douay "I am not come to destroy, but to fulfil"). *Licencia* "licence" (its row).
 
-[^6]: **S/G.** Gal. 6:5 (the editor's foot, 604.6; Douay). Augustine, *Sermo VI de verbis Domini* (the editor's foot, 604.8, in the old numbering; LEDGER B26a-3); the quotation runs to *amittas*, as the editor's italics, with *inquit* outside. *Merces* "hire" (its row). *Contricio* "contrition", *satisfactor* "satisfier" (their rows).
+[^6]: **S/G.** Gal. 6:5 (the editor's foot, 604.6; Douay). Augustine, *Sermo VI de verbis Domini* (the editor's foot, 604.8, in the old numbering; LEDGER B26a-3), now *Sermo* 62 c. 11 §16 (PL 38, 422), on Matt. 8; Wyclif has *aurum* for Augustine's *argentum* and *merces* for *illa*; the quotation runs to *amittas*, as the editor's italics, with *inquit* outside. *Merces* "hire" (its row). *Contricio* "contrition", *satisfactor* "satisfier" (their rows).
 
 [^7]: **S.** *Violentare nos ad rapiendum illud regnum*: cf. Matt. 11:12 (Douay "the kingdom of heaven suffereth violence, and the violent bear it away"). *In illo homo debuit operari*: cf. Gen. 2:15 (Douay "to dress it").
 

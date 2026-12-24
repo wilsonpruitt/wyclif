@@ -250,3 +250,5 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
 - W50 done (26-b–26-e, Opus ≈ 0.25M; 52 notes; 26 B rows; 12 glossary rows). 608.7, 608.13 emendations ours accepted.
   *adopcio* ruled CONTEXTUAL. Apparatus OCR scars at 610.33, 616.6 (to ledger). Open: 608.18 *capitulo primo huius* (will of
   sign; lost X?), 608.21 John de Deo as glossator of *Non mediocriter*.
+- W49 ledger (Opus): 15 verified, 5 untraced; note changes applied. 604.22 *capitulo proximo* = matter of ch. 24 (note).
+  603.5 *theologus vel Trayanus* unsettled (Theophilus conjectured in n12, no English change). 596.34 print order kept.
