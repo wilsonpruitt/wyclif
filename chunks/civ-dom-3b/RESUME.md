@@ -220,3 +220,7 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
 - W45 done (24-k–24-n, Opus ≈ 0.24M; 60 notes; 17 B rows; 14 glossary rows). Ch. XXIV ends 562.2. Emendations ours:
   557.11 *convenit* (MS), 558.13 *severitatem*. 561.14 *misercordie* print misprint kept. Plate-read feet 560.40, 561.20.
   Open: 554.29 Bradwardine *Correlario 23 capituli primi libri*.
+- W45 connectives: 38 checked, 1 change (24-l p554 and → but). Applied.
+- W45 ledger (Opus): 12 verified, 3 editor, 2 untraced; 18 note changes + 2 hand edits applied. 554.29 = Bradwardine's
+  corollary of I.23 (English fixed in 24-l). First evidence at 559 = Thomas I-II q. 87 a. 4 arg. 2 (n16). *decor vindicte*
+  is Augustine's (*De lib. arb.* III.15.44). No corrupt word settled by a source this wave.
