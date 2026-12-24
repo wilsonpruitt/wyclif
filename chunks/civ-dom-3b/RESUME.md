@@ -120,3 +120,8 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
   changes applied. *Si tabes* = Augustine's *Si habes* (C. 24 q. 3 c. 1; print kept, noted); Samuel from Comestor *Hist.
   schol.*; Augustine's clerics sermons = Sermo 355/356 (*muto consilium*); *Novit* is X book II. Notes carry the doubts;
   no extra flags.
+- W33 done (19-g–20-b, Opus ≈ 0.30M; 46 notes; 28 B rows; 17 glossary rows). Ch. XIX ends 405.18; ch. XX (the second
+  fox) 405.19. *inpossessionatus* = possessioned (coordinator confirmed from 405.25 *ipsi possessionati*). Emendations ours:
+  407.33 *subiectum*, 408.27 *autem*, 411.1 *quos*; supplies 407.34, 409.34 (editor). 412.31 *eoram* = print's misprint for
+  *coram* (Latin kept, T note). Apparatus OCR fixes on the plate: 403.22 Cod. *quisquam* (missing from OCR), 402.13, 402.26,
+  405.3, 409.6, 410.37. Open for the ledger: 411.13 Book I ch. 27 vs editor's p. 143 (= ch. 20); 410.26 *capitulo proximo*.
