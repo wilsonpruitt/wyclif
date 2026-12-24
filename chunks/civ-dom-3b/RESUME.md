@@ -246,3 +246,7 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
 - W49 done (25-j–26-a, Opus ≈ 0.27M; 47 notes; 21 B rows; 16 glossary rows). Ch. XXV ends 603.8; XXVI opens 603.9.
   603.37 [not] (coordinator checked: *licencia ad peccandum non potest a Deo procedere*). 607.17 editor's lacuna. Open:
   604.22 *capitulo proximo* (ch. 25 by count, matter in 24; B26a-5); 603.5 *theologus vel Trayanus*.
+- W49 connectives: 36 checked, 0 changes.
+- W50 done (26-b–26-e, Opus ≈ 0.25M; 52 notes; 26 B rows; 12 glossary rows). 608.7, 608.13 emendations ours accepted.
+  *adopcio* ruled CONTEXTUAL. Apparatus OCR scars at 610.33, 616.6 (to ledger). Open: 608.18 *capitulo primo huius* (will of
+  sign; lost X?), 608.21 John de Deo as glossator of *Non mediocriter*.
