@@ -151,3 +151,8 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
   p. 440 apparatus gap (OCR missed 440.14, 440.33 feet; added from the plate) → CLOSEOUT foot-count check.
   442.31 *Licet sacerdoti … habere uxorem* translated plainly (Wyclif: marriage lawful, civil property not; C note).
   Supplies 440.6, 447.26 [not]; 450.2 *procurare* ours. 449.27 *triplex glosa* (editor *duplex*) → 21-h may settle.
+- W36 connectives: 56 checked, 0 changes.
+- W37 done (21-h–22-b, Opus ≈ 0.22M; 59 notes; 34 B rows; 10 glossary rows). Ch. XXI ends 453.41; XXII opens 454.
+  bt fix 460.15 *racionabilem* (split; relatin 22-b; two p460 decision rows re-keyed 184→183, 186→185 after the join).
+  Split-word scan of all 286 bt pages (joined form ≥3× in corpus, one part rare): only 460 was real (394 *constitui te*,
+  471 *pro genitoribus* construe). 456.27 MS *volo*; 455.6 II→XX in a note; 459.39 *abrogate*, 461.9 supply (ours).
