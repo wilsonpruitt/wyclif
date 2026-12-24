@@ -138,3 +138,7 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
   *quoniam et non possidere licet* (editor's correction set aside); 414.34 *sordes* for *sortes* after the Hildebert-ascribed
   sermon *Ad monachos* (PL 171 s. 119) — both ours, T notes (fix agent on 20-c). 417.32 *reddo* (Aug. Sermo 123.5) noted only.
   422.16 *VI°*: fits neither ch. 6 nor 16; note points to chs. 11 and 13.
+- W35 done (21-a–21-c, Opus ≈ 0.28M; 45 notes; 34 B rows; 14 glossary rows). Ch. XXI opens 425 (the error: "civilly" not
+  a term of law). bt fix 427.4 *alicui* (folio bar; relatin 21-a). Supplies 428.32 [not] (ours), 428.4 [folly] (editor);
+  425.32 *una civitas* (editor's proposal); 433.33 MS *ut plures*. *ius nature* split ruled by sense (card W35).
+  Open: 435.28 blank chapter no. (→ ch. 19?), 435.5 *decretum IIᵃ* (= D. 3?), 432.33 "Opp. I, 217" for Enchiridion.
