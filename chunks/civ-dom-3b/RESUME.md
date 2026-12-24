@@ -202,3 +202,6 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
 - W42 ledger (Opus): 9 verified, 8 editor, 3 untraced; 32 note changes applied. Grosseteste *Dicta* 4 verified (local
   transcript): *dissuasa venialia* confirms 520.6. *Enchiridion* 81 → 514.1 *ignorancie* and 513.36 *nondum videndo*
   rendered (ours, after Augustine; coordinator edited 24-a). 518.29 *affirmantur / sine discrimine* kept as printed (construes).
+- W43 done (24-d–24-g, Opus ≈ 0.25M; 57 notes; 32 B rows; 15 glossary rows). bt fix 530.4 *aliquo* (split; relatin 24-e;
+  p530 decisions re-keyed 200→199, 302→301). 535 *Christis* = print misprint, kept. Bernard *languor inercie* inertness,
+  *transgressio* breach (vs *prevaricacio*). bible.py Douay 1 Sam. 15:22 has "fat or rams" (source typo) → CLOSEOUT.

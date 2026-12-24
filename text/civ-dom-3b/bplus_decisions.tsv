@@ -132,8 +132,8 @@ page	pos	rule	forms	reading	note
 527	139	BT-ONLY	bt=59: | fordham= | vote=	59:	print = bt
 528	246	SUB	bt=indebitam | fordham= | vote=tn debitam	indebitam	print in|debitam, one word
 529	218	BT-ONLY	bt=sit mortale. | fordham= | vote=	sit mortale.	print: sit mortale. next line
-530	200	SUB	bt=Sed arguitur | fordham= | vote=e areuitur	Sed arguitur	print = bt
-530	302	SUB	bt=Christi | fordham= | vote=ghristi	Christi	print = bt
+530	199	SUB	bt=Sed arguitur | fordham= | vote=e areuitur	Sed arguitur	print = bt
+530	301	SUB	bt=Christi | fordham= | vote=ghristi	Christi	print = bt
 532	133	SUB	bt=possunt | fordham= | vote=pos i sunt	possunt	print = bt
 532	138	SUB	bt=blasfeme | fordham= | vote=aseme	blasfeme	print = bt
 534	115	SUB	bt=nisi de quanto | fordham= | vote=ns e 11211110	nisi de quanto	print = bt
