@@ -191,3 +191,8 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
   own chapter counts off (Bernard VIII=XI, Conf. X.30=29, Anselm CLVI=128–9): notes.
 - W41 done (23-e–23-g, Opus ≈ 0.25M; 48 notes; 25 B rows; 14 glossary rows). Ch. XXIII ends 512.19. Ch. XXIV (512–562, 14
   chunks) next. Open: 504 "ch. 3 of this book" (Benedict as Eleazar; test ch. 13), 509.4 blank chapter (*huius secundi*).
+- W41 connectives: 35 checked, 0 changes.
+- W41 ledger (Opus): 19 verified, 1 editor, 4 untraced (504 "ch. 3" Benedict/Eleazar not found anywhere; FitzRalph *De paup.*
+  VI and *Summa Armenorum* unavailable); 29 note changes applied. 509.4 blank = ch. 3 (03-d/e). 507.8 Bernard: *invictum* →
+  *iniunctum* + [mind] (ours, after Bernard; coordinator rewrote the English). Isidore at 504.30 = Cyprian *De lapsis* 12.
+  23-f ¶¶1–2 are built on Thomas II-II q. 188 a. 8 → CLOSEOUT (mention in a note, not headnote).

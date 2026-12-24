@@ -49,19 +49,19 @@ Therefore one who resists for life or for some temporal [good] loves more that h
 
 ## Notes
 
-[^1]: **S/T.** Eccl. 5:1 and Matt. 26:35, Douay wording (Wyclif *Et si* for *Etiamsi*). *Nec valet totum*: "nor does the whole avail", the vow without devotion. *Capitulo . . . huius secundi*: the print leaves the chapter number blank; *huius secundi*, "of this second [book]", would send the reader to *De civ. dom.* II, and the place is to be found (LEDGER B23g-1).
+[^1]: **S/T.** Eccl. 5:1 and Matt. 26:35, Douay wording (Wyclif *Et si* for *Etiamsi*). *Nec valet totum*: "nor does the whole avail", the vow without devotion. *Capitulo . . . huius secundi*: the print leaves the chapter number blank; *huius secundi*, "of this second [book]", would send the reader to *De civ. dom.* II, but the place is ch. 3 of this book: at 45.34–46.7 (03-d) Anselm teaches that a work bound by a voluntary obligation is the more meritorious for the greater fervour, and at 47 (03-e) *votum religionis voluntarie assumptum facit opus meritorium religiosi*; Wyclif cites ch. 3 for the vow at 506.10, and *De statu innocencie*, the second book of the *Summa*, does not treat it (LEDGER B23g-1).
 
 [^2]: **C/G.** *Voventes … remissio inducitur vel simpliciter demerentur*: the participle has no verb of its own; construed with the two clauses that follow. *Remissio*: the remission (lessening) of merit, as under the *intendi / remitti* row, against demerit without qualification. *Simpliciter*: "without qualification", the loss of merit set against its lessening.
 
 [^3]: **S.** Eccl. 5:3–4, Douay wording, with Wyclif's *quia multo melius* ("for it is much better") where the Vulgate has a new clause (Douay "And it is much better"); the Vulgate's *sed quodcumque voveris redde* is omitted. Prov. 20:25 and Ps. 65:13–14, Douay wording.
 
-[^4]: **S/G.** *Est enim difficultas*: "For", as the connective is printed; the difficulty explains why the vow is raised here. *De quo dixi XIII capitulo huius V*: ch. 13 of this book, on the use of goods (to be checked, LEDGER B23g-2). *Insensibilis*: "imperceptible" (its row); *sensibilis* of the bodily use is "sensible", by the *usus sensibilis* row, which names the same thing. *Alius autem*: continuative, "And the other".
+[^4]: **S/G.** *Est enim difficultas*: "For", as the connective is printed; the difficulty explains why the vow is raised here. *De quo dixi XIII capitulo huius V*: ch. 13 of this book, 219.6–30 (13-a): what is the cleric's own for his special use (the food I eat no other eats) is common to all Christians by another mode of having, with the threefold property of ch. 11 (11-b, 180: civil lordship, civil use, spiritual use); the words *saciat vel terminat* are not used there (LEDGER B23g-2). *Insensibilis*: "imperceptible" (its row); *sensibilis* of the bodily use is "sensible", by the *usus sensibilis* row, which names the same thing. *Alius autem*: continuative, "And the other".
 
 [^5]: **T/C.** *Quia cuicunque indigenti assistente eius capacitate vel dignitate cognita*: there is no verb; we supply "[they are common]" (our supply), and the ablatives are construed as conditions: the giver's means at hand, the needy man's worth known. A word may be lost here (Latin doubt). *Dum sanctis viantibus complacet*: "since the holy who are on the road take pleasure" (*viantes* row).
 
 [^6]: **G/C.** *Dominium gracie*: its row, the foundation on which civil lordship is laid (*fundamentum*, as at 09-a ff.). *Abusus*: use without that prior use by grace is abuse.
 
-[^7]: **S/C.** The fourfold division of the clergy's goods (the cleric himself, his ministers, the poor, the fabric) follows the canons of C. 12 q. 2 cited below (to be checked, LEDGER B23g-3). *Non fiat ad hec omnia*: "is not equal to", taken as *non sufficiat* (Latin doubt). *Globus bonorum*: "mass"; *bonorum*: Cod. *beatorum* (510.12). *Fastus*: its row (pomp).
+[^7]: **S/C.** The fourfold division of the clergy's goods (the cleric himself, his ministers, the poor, the fabric) follows the canons of C. 12 q. 2 cited below: cc. 23, 26, 28, 30 (PL 187, 905C–909A; c. 30, Gregory to Augustine of Canterbury: *una videlicet episcopo et familiae ejus …, alia clero, tertia vero pauperibus, quarta ecclesiis reparandis*; LEDGER B23g-3). *Non fiat ad hec omnia*: "is not equal to", taken as *non sufficiat* (Latin doubt). *Globus bonorum*: "mass"; *bonorum*: Cod. *beatorum* (510.12). *Fastus*: its row (pomp).
 
 [^8]: **T/S.** Gratian, C. 12 q. 2, the canons on church goods and their division (form ours; LEDGER B23g-3). *Proferendus*: translated as *preferendus*, "to be preferred", as *preferendo alium* below requires (our emendation; the print stands). *Ius nature vel gracie*: the title of the just (the W33 row), not the law of nature. *Pociores*: "superior", the stronger claim.
 
@@ -77,7 +77,7 @@ Therefore one who resists for life or for some temporal [good] loves more that h
 
 [^14]: **C/T.** *Indigenciam*: Cod. *indigencia* (511.38). *Indigencia nostra sit nobis nocior quam aliena*: *nocior* read as *notior*, "better known" (the spelling of *c* for *t*), not "more harmful". *Licet enim … cum secura vita …*: the period has no main clause; "[yet]" marks where it turns (Latin doubt). *Qui debent*: "they ought", the others to whom distribution is left. *Invalitudine*: for *invaletudine*, "infirmity".
 
-[^15]: **S/T.** Acts 6:1 in Wyclif's words (Douay "there arose a murmuring of the Greeks against the Hebrews, for that their widows were neglected in the daily ministration"). FitzRalph, *Summa de questionibus Armenorum* II, c. 10 (not identified by the editor; to be checked, LEDGER B23g-4). *Apud*: supplied by the editor (Cod. lacks it, 512.18); *comitentur*: Cod. *comittentur* (512.19), and *dignitates* in a garbled form.
+[^15]: **S/T.** Acts 6:1 in Wyclif's words (Douay "there arose a murmuring of the Greeks against the Hebrews, for that their widows were neglected in the daily ministration"). FitzRalph, *Summa de questionibus Armenorum* II, c. 10 (not identified by the editor; the *Summa* was not available and the place is not checked; LEDGER B23g-4). *Apud*: supplied by the editor (Cod. lacks it, 512.18); *comitentur*: Cod. *comittentur* (512.19), and *dignitates* in a garbled form.
 
 ## Transcription notes
 

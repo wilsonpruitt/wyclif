@@ -4,3 +4,4 @@
 - Per wave: grep finished chunks for a term ruled later (first-chunk review: *cupiditas* "desire" in 19-a predated W31).
 - 20-b: print *consilia*, gloss *concilia*, English 'councils': check a T note says so.
 - Apparatus OCR dropped two feet on p. 440 (found on the plate by W36). Located cause: before close, compare each page's foot-note count (plate) against the brief's apparatus — mechanical check of the OCR foot, not a repass of translations.
+- 23-f ¶¶1–2 (504.33–505.35) are built almost wholly on Thomas, ST II-II q. 188 a. 8: say so once in 23-f n. 1 if not already.
