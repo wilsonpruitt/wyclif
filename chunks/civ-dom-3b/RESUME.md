@@ -184,3 +184,8 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
   Apparatus OCR truncations read on the plate: 488.37, 493.28. 492.8 *ingenuiatis* print misprint, kept. Stops 497/499 and
   490 *in proporcionabilibus* are in the print (both scans) — kept. Open: 488.1 XLII (Wyclif right? I 42-c), 496 *III
   decretalium tytulo ultimo* (X 3.50?), 497 *ex proximo capitulo*.
+- W40 connectives: 51 checked, 0 changes.
+- W40 ledger (Opus): 23 verified, 5 editor, 2 untraced (*Lata corona satis*; Wyclif's Origen); 29 note changes applied.
+  488.1 XLII right (I 42-c); 496.25 = X 3.50 (editor's De consecratione wrong); 497.4 *ex proximo* = ch. 22 (probable).
+  492.1 Augustine Sermo 61.12: [not] supplied after Augustine (coordinator; the next sentence needs it). Many of Wyclif's
+  own chapter counts off (Bernard VIII=XI, Conf. X.30=29, Anselm CLVI=128–9): notes.
