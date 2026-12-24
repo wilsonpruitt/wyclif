@@ -156,3 +156,8 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
   bt fix 460.15 *racionabilem* (split; relatin 22-b; two p460 decision rows re-keyed 184→183, 186→185 after the join).
   Split-word scan of all 286 bt pages (joined form ≥3× in corpus, one part rare): only 460 was real (394 *constitui te*,
   471 *pro genitoribus* construe). 456.27 MS *volo*; 455.6 II→XX in a note; 459.39 *abrogate*, 461.9 supply (ours).
+- W37 connectives: 28 checked, 1 change (22-b p460 minor premiss → Now). Applied.
+- W36 ledger (Opus): 47 verified, 2 editor (*Rosarium*), 1 untraced; 29 note changes applied. 441.22 *Bernhardus* = Bernard
+  of Parma's gloss on X 3.26.8 (editor's St Bernard wrong); 440.33 MS *Nicolao IV* right. 21-d n1 *Vᵗⁱ* ch. 14 = Book II
+  ch. 14 (slip for *IVᵗⁱ*; English keeps "fifth", note carries it). 441.21 Cod. *testamentacioni* (plate) fixed in variants.
+  NB: Book II is not in chunks/ — `sources/ia-ocr/latinworks05wycl.txt` (fix ledger prompts).
