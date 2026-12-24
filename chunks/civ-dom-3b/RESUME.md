@@ -243,3 +243,6 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
 - W48 ledger (Opus): 15 verified, 1 untraced (B25g-3); 19 note changes applied. B25h-6 "24th conclusion" traced via the
   MS table of chapters (reg-c 659.36–660.4: ch. 24 has 26 conclusions; the table says *vicesima*). Jac. I, X, XXI … = Jas. 1
   + 1 John 2–5 (note only). 25-h "blow of temptation" after William of St Thierry's *ictum* (ours).
+- W49 done (25-j–26-a, Opus ≈ 0.27M; 47 notes; 21 B rows; 16 glossary rows). Ch. XXV ends 603.8; XXVI opens 603.9.
+  603.37 [not] (coordinator checked: *licencia ad peccandum non potest a Deo procedere*). 607.17 editor's lacuna. Open:
+  604.22 *capitulo proximo* (ch. 25 by count, matter in 24; B26a-5); 603.5 *theologus vel Trayanus*.
