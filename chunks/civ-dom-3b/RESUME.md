@@ -189,3 +189,5 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
   488.1 XLII right (I 42-c); 496.25 = X 3.50 (editor's De consecratione wrong); 497.4 *ex proximo* = ch. 22 (probable).
   492.1 Augustine Sermo 61.12: [not] supplied after Augustine (coordinator; the next sentence needs it). Many of Wyclif's
   own chapter counts off (Bernard VIII=XI, Conf. X.30=29, Anselm CLVI=128–9): notes.
+- W41 done (23-e–23-g, Opus ≈ 0.25M; 48 notes; 25 B rows; 14 glossary rows). Ch. XXIII ends 512.19. Ch. XXIV (512–562, 14
+  chunks) next. Open: 504 "ch. 3 of this book" (Benedict as Eleazar; test ch. 13), 509.4 blank chapter (*huius secundi*).
