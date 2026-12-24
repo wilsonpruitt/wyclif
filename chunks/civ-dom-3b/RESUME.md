@@ -229,3 +229,7 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
 - W46 connectives: 52 checked, 0 changes.
 - W47 done (25-d–25-f, Opus ≈ 0.19M; 46 notes; 16 B rows; 17 glossary rows). 578.24 *carere* adopted by coordinator
   (MS *corrc.* no *se*; next sentence needs "lack"). Four supplies ours. Open: B25f-2 "Ezech. XXXIII" = 18:20?
+- W47 connectives: 51 checked, 4 changes (576 *autem* restored; 579 ×2, 581 minor premisses → Now). Applied.
+- W46 ledger (Opus): 6 verified, 9 editor (checked), 1 probable, 1 untraced; 21 note changes + 2 hand edits. *Sophisma
+  magistri* = Lombard (Wyclif names him, *Trialogus* III.26 p. 220). Scotus II d. 32 q. un. confirmed (*amissa*). 572.13
+  *componitur* → Hugh's *quaeritur* "sought" (ours, after Hugh). Editor's italics for the Scotus report left (editor's call).
