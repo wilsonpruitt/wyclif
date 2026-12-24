@@ -224,3 +224,5 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
 - W45 ledger (Opus): 12 verified, 3 editor, 2 untraced; 18 note changes + 2 hand edits applied. 554.29 = Bradwardine's
   corollary of I.23 (English fixed in 24-l). First evidence at 559 = Thomas I-II q. 87 a. 4 arg. 2 (n16). *decor vindicte*
   is Augustine's (*De lib. arb.* III.15.44). No corrupt word settled by a source this wave.
+- W46 done (25-a–25-c, Opus ≈ 0.27M; 46 notes; 17 B rows; 17 glossary rows). Ch. XXV opens 562.11 (sin as privation,
+  original sin). Emendations ours 564.13 *delecionem*, 565.1 *migraret*. Open: B25b-3 *sophisma magistri* = Lombard II d. 31?
