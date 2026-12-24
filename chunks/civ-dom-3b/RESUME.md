@@ -262,3 +262,8 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
   *Iuxuriam* 625, *Christana* 631, *proribus* 632 kept (ruled at stage 6). 627 *Joh. XV et quatuor sequentibus* (XIII?).
 - W52 (27-c–27-f) and W53 (reg-a–reg-d, the MS table of chapters 648–662) launched together (independent).
 - W51 connectives: 36 checked; 1 proposed (631.39 sed→now) rejected by coordinator (adversative; ideo answers its own quia). 0 changes.
+- W51 ledger (Opus): 15 verified, 2 editor, 4 untraced; 17 note changes + 4 hand edits (27-a n6, variants 627.10; 26-f n9;
+  27-b n5). 627 *Joh. XV* → XIII declined in English (note only, the tome's rule). B27a-3: the cross-testament is
+  *Manipulus florum* (Crux e, "Ambrose"), not Augustine.
+- W52 done (27-c–27-f, Opus ≈ 0.24M; 47 notes; 31 B rows; 9 glossary rows). Book III ends 647.31 *orare*, no explicit.
+  647.25–31 emendations ours accepted (after Gregory; *incupidos* doubtful).

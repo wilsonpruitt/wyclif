@@ -12,91 +12,114 @@ witnesses: [decivilidominio04wycl, latinworks07wycl]
 check: "1142 words; 1119 confirmed by the vote; 17 runs stood by rule (both witnesses garbled); 6 read on the plate (see Transcription notes)"
 italics: none
 plates: "archive.org latinworks07wycl, leaves n286–n290 (printed p. = leaf + 355)"
-status: draft
+status: translated
 ---
 
-# *De civili dominio III*, chapter 27, part 5: [TITLE]
+# *De civili dominio III*, chapter 27, part 5: against appropriated suffrages: the church's merit is shared by all in purgatory according to capacity
 
 ## ¶1 · 641.36–642.2
 
 > [p. 641] Item, tunc nulla proporcione racionali foret suffragium ex intencione generali procedens minus bonum quam suffragium ex intencione singulari, cum confusio intencionis [p. 642] generalis in nulla proporcione racionali se habet ad distinccionem intencionis singularis.
 
-[ENGLISH]
+Again, then a suffrage proceeding from a general intention would be less good, by no [rational proportion]{g:proporcio-racionalis}, than a suffrage from a singular intention, since the [indistinctness]{g:confusus} of a general [642] intention stands in no rational proportion to the distinctness of a singular intention.[^1]
 
 ## ¶2 · 642.3–642.8
 
 > [p. 642] Item, ad hoc quod quis mereatur sibi ipsi non oportet continue concomitari intencionem sic merendi, quia tunc oporteret semper actu intendere mereri, ergo multo magis hoc non sequitur ad hoc quod quis alteri mereatur. Nam mereri alteri est facilius, cum extra graciam positi merentur nobis licet non sibi ipsis essencialiter.
 
-[ENGLISH]
+Again, for someone to [merit]{g:mereri} for himself it is not necessary that the intention of so meriting continually accompany [the act], because then one would always have to intend actually to merit; therefore much more does this not follow for someone to merit for another. For to merit for another is easier, since those placed outside grace merit for us, although not [essentially]{g:essencialiter} for themselves.[^2]
 
 ## ¶3 · 642.9–642.11
 
 > [p. 642] Item, viator non inducit meritum in spiritum defuncti, sed accepcio divina, nec distribucio Dei requirit sic intencionem merentis, ergo nec suffragium expurgandi.
 
-[ENGLISH]
+Again, the wayfarer does not induce merit into the spirit of the dead, but the divine [acceptance]{g:accepcio} [does], nor does God's distribution require the intention of the one meriting in this way; therefore neither does the suffrage of the one to be purged.
 
 ## ¶4 · 642.12–642.21
 
 > [p. 642] Item, posito quod Petrus promerens spiritibus expurgandis remittatur in intencione meriti usque ad non gradum et intendatur in caritate quousque habuerit gradum caritatis sine intencione merendi spiritibus, tunc cum ecclesia sit unum corpus, cuius caput incorrigibiliter intendit suffragium purgandi secundum eius dignitatem, et ecclesia militans iam plus meretur quam meruit, quando datus promovens singulariter intendebat purgati suffragium; videtur quod ecclesia non plus meretur dormientibus in purgatorio quam tunc meruit.
 
-[ENGLISH]
+Again, suppose that Peter, meriting for the spirits to be purged, [is remitted]{g:intendi} in the intention of merit down to no degree, and is intensified in [charity]{g:caritas} until he has a degree of charity without the intention of meriting for the spirits; then, since the [church]{g:ecclesia} is one body, whose [head]{g:caput} unerringly intends the suffrage of the one to be purged according to his worthiness, and the church militant now merits more than it merited when the said promoter singularly intended the suffrage of the purged, it seems that the church does not merit more for those sleeping in purgatory than it then merited.[^3]
 
 ## ¶5 · 642.22–642.33
 
 > [p. 642] Item, aliter sequeretur inconveniens multiplex, ut puta, quod Petrus pauper quantumlibet Deo accepcior ex paupertate sua, oblitus in oracione ecclesie non participet suffragiorum ecclesie, vel quantumlibet remisse, ubi Paulus mundo dives aput Deum indignior ex speciali clamore ad Deum quantumlibet amplius mereretur; scimus tamen quod non est Dei sic partiri merita qui non potest moveri vel flecti vocibus. Ideo credibile videtur quod multi pauperes mundo incogniti magis participabunt suffragiis ecclesie post hanc vitam quam dati potentatus secundum elemosinas perpetuas, quantumlibet solemniter declamati.
 
-[ENGLISH]
+Again, otherwise a manifold [absurdity]{g:inconveniens} would follow: for instance, that Peter, a poor man, however much more acceptable to God from his poverty, being forgotten in the church's prayer, would not share in the [suffrages]{g:suffragia} of the church, or [would share] however slightly, whereas Paul, [rich to the world]{g:mundo-dives}, more unworthy before God, would merit however much more by a special clamour to God; yet we know that it is not God's way to divide merits thus, who cannot be moved or bent by voices. Therefore it seems credible that many poor men unknown to the world will share more in the suffrages of the church after this life than the said [potentates]{g:potentatus} by [perpetual alms]{g:elemosina-perpetua}, however solemnly proclaimed.[^4]
 
 ## ¶6 · 642.34–643.5
 
 > [p. 642] Item, esto quod ista ecclesia militans non credat explicite quod nunc sit purgatorium, cum non videtur aliquis articulorum fidei, vel aliter credat quod omnes anime in purgatorio sunt plene purgate faciendo multa opera meritoria pro se ipsis, tunc videtur, cum multe anime in purgatorio meruerunt suffragari per opera meritoria, que antecedenter causarunt hic in via, quod non abstraherent eorum determinatum suffragium propter [p. 643] negligenciam vel errorem superstitum; aliter enim foret indeterminate verum, quod mortui taliter meruerunt; cum hoc dependeret ab intencione vivencium et tunc non bona opera sequerentur promerentem orando pro eo, licet non ponat obicem.
 
-[ENGLISH]
+Again, suppose that this church militant does not believe explicitly that there is now a purgatory, since it does not seem to be any of the [articles of faith]{g:articulus-fidei}, or else believes that all souls in purgatory are fully purged, doing many meritorious works for themselves; then it seems, since many souls in purgatory merited to be aided by intercession through meritorious works which they previously caused here on the way, that they would not withdraw their determined suffrage because of the [643] negligence or error of the survivors; for otherwise it would be indeterminately true that the dead merited thus, since this would depend on the intention of the living; and then good works would not follow the one meriting, by praying for him, although he puts no obstacle.[^5]
 
 ## ¶7 · 643.6–643.24
 
 > [p. 643] Item, maior est communicacio felicititatorum in purgatorio et maior conveniencia cum statu innocencie et beatitudinis quam est purgandorum superstitum, sed ex vi communionis membrorum ecclesie omnia hic participant merita singulorum, igitur multo magis in purgatorio dormientes. Non igitur unum membrum ecclesie militantis prodest privatim uni dormiencium in purgatorio et reliquum incommunicative et appropriate alteri, quin pocius singulum membrum ecclesie militantis prodest communiter singulo dormiencium; sic enim illi superstites singulis fratribus secundum suam capacitatem spiritualiter profuerunt; non igitur distribuit Deus unam partem operis meritorii uni appropriate et aliam alteri, sed cum racio meriti sit quoddam spirituale quod non minuitur ex vi communionis, patet quod gracia communicatur singulis secundum suam capacitatem; aliter enim laborarent dormientes invidia propter subtraccionem elemosine, ut accidit in mendicis.
 
-[ENGLISH]
+Again, greater is the [sharing]{g:communicacio} of those made happy in purgatory, and greater their agreement with the [state of innocence]{g:status-innocencie} and of blessedness, than is that of the survivors to be purged; now, by force of the [communion]{g:communio} of the [members]{g:membrum} of the church, all here share in the merits of each; therefore much more those sleeping in purgatory. Not, then, does one member of the church militant profit privately one of those sleeping in purgatory, and another unsharingly and [appropriately]{g:appropriare} another, but rather each member of the church militant profits each of the sleepers in common; for so those survivors profited each of their brothers spiritually according to their capacity. God, then, does not distribute one part of a meritorious work to one appropriately and another to another; but, since the [ground of merit]{g:racio-meriti} is something spiritual which is not diminished by force of the communion, it is clear that grace is shared to each according to his capacity; for otherwise the sleepers would labour with [ill-will]{g:invidia} because of the withdrawal of alms, as happens among beggars.[^6]
 
 ## ¶8 · 643.25–644.3
 
 > [p. 643] Item, ad meritum viatoris requiritur quod habeat ordinatam caritatem, sed potentatus ementes in hac vita appropriata suffragia intendentes alios postponi deficiunt ab ordine caritatis, igitur non ut sic merentur post mortem suffragium sed pocius demerentur. Minor patet ex hoc quod secundum legem caritatis maius bonum debet plus appeti. Cum igitur profectus communitatis sit prestancior bono eius privato, videtur quod debet plus appeti. Videtur igitur quod fundantes tales elemosinas privatas ymaginantur quod post mortem erunt proprietates civiles correspondenter ad questum civilem in via; sed quomodo participabunt Christus, apostoli et alii sequaces eorum qui reliquerant omnem possessionem huius mundi propter Christum, cum in via non inpetraverant suffragia illo modo; deliramenta sunt ista et opinionibus puerorum similia, cum viator meretur communicando bona ecclesie; et orando pro communitate et non providendo taliter annonam in temporalibus pro [p. 644] vita futura; omnis providencia stat in bono virtutis tanquam per se, tam quod bonum virtutis tollit talem affeccionem ad temporalia et innititur lege Christi.
 
-[ENGLISH]
+Again, for the merit of a wayfarer it is required that he have ordered charity; now potentates buying in this life appropriated suffrages, intending that others be set behind, fall short of the order of charity; therefore they do not as such merit suffrage after death, but rather [demerit]{g:demereri}. The minor is clear from this, that according to the [law of charity]{g:lex-caritatis} a greater good ought to be desired more. Since, then, the profit of the community is more excellent than its private good, it seems that it ought to be desired more. It seems, then, that those founding such private alms imagine that after death there will be civil [ownerships]{g:proprietas} corresponding to civil [gain]{g:questus} on the way; but how will Christ, the apostles and their other followers share, who had left every possession of this world for Christ, since on the way they had not obtained suffrages in that manner? These are [ravings]{g:deliramenta}, and like the opinions of boys, since the wayfarer merits by sharing the goods of the church, and by praying for the community, and not by providing thus a store of corn in temporal things for [644] the future life; all providence stands in the good of virtue as of itself, so much so that the good of virtue takes away such affection toward temporal goods and rests on the law of Christ.[^7]
 
 ## ¶9 · 644.4–644.12
 
 > [p. 644] Item, impetrans suffragium per elemosinam vie debet cognoscere quod non minor procuranti ymmo utilior foret elemosinarii oracio; quodcunque profuerit igitur hoc homo debet appetere subducta affeccione inordinata commodi personalis. Antecedens probatur primo ex hoc quod in quantum meritum hominis prodest pluribus in tantum habet promerens maiorem laudem a Deo et singulis fratribus quibus prodest, cum de tanto sit meritum suum extensius.
 
-[ENGLISH]
+Again, one who obtains suffrage by alms of the way ought to know that the [almsman's]{g:elemosinarius} prayer would be not less to the one procuring it, indeed more useful; whatever it may profit, then, this a man ought to desire, the inordinate affection for personal advantage being withdrawn. The antecedent is proved, first, from this, that in so far as a man's merit profits more people, so far does the one meriting have greater praise from God and from each of the brothers whom it profits, since by so much is his merit more extensive.[^8]
 
 ## ¶10 · 644.13–644.22
 
 > [p. 644] Ex quo videtur quod utilius foret sibi quod plures merito oratoris sui participent, cum de tanto non arcius sed fecundius sibi prodesset. Secundo confirmatur ex hoc quod meritum Christi et cetera merita sanctorum prosunt posteris, ut patet ex fide ecclesie; et non ex hoc colligitur a Christo vel aliquo sanctorum merces pro merito quin non eo minus sed amplius premiatur, cum beati non errantes ad bonum suum hoc appetunt, ergo per idem quilibet in purgatorio conformiter appeteret de merito sui suffragatoris.
 
-[ENGLISH]
+From which it seems that it would be more useful to him that more should share in the merit of his [bedesman]{g:orator}, since by so much it would profit him not more narrowly but more fruitfully. Secondly, this is confirmed from this, that the merit of Christ and the other merits of the saints profit those who come after, as is clear from the faith of the church; and from this no hire for merit is gathered away from Christ or any of the saints, but that he is rewarded not the less but the more, since the blessed, not erring as to their good, desire this; therefore, [by the same token]{g:per-idem}, anyone in purgatory would conformably desire it of the merit of his intercessor.[^9]
 
 ## ¶11 · 644.23–644.38
 
 > [p. 644] Tercio confirmatur ex hoc quod ecclesia prius meretur quocunque merito partis sue quam aliquod eius membrum et per consequens prius distribuit meritum membris dignis, quam aliquod eius membrum et per consequens non oportet divitem aspirare pro primiciis meriti sui, cum exuens se illo errore amando communia participaret eis uberius. Non enim est meritum Christi vel beati exhaustum propter hoc quod plures ipso participant, cum non dirimitur instar pecunie solute, sed quelibet pars meriti predestinati prodest singulis a mundi principio, quia aliter beati non plene communicarent in gaudiis. Quid igitur valet procurare speciale suffragium pro loco et tempore, ubi de lege Dei invincibili erunt secundum capacitatem omnia bona communia singulorum? Ex istis videtur quod error latet in opinionibus indulgenciarum ecclesie.
 
-[ENGLISH]
+Thirdly, this is confirmed from this, that the church merits by any merit of its part sooner than any member of it, and consequently distributes merit to the worthy members sooner than any member of it [does]; and consequently the rich man need not aspire to the first fruits of his merit, since, stripping himself of that error, by loving [common things]{g:communia} he would share in them more abundantly. For the merit of Christ or of a blessed one is not exhausted because many share in it, since it is not divided like money paid out; but each part of the merit of a predestinate one profits each from the beginning of the world, since otherwise the blessed would not fully share in joys. What, then, does it avail to procure a special suffrage for place and time, where by God's invincible law all goods will be common to each according to capacity? From these it seems that error lurks in the opinions about the church's [indulgences]{g:indulgencie}.[^10]
 
 ## ¶12 · 644.39–645.29
 
 > [p. 644] In ista materia videtur michi probabile quod omnes in purgatorio comunicative participant meritis ecclesie militantis proporcionabiliter secundum suam capacitatem, sic quod ille qui decessit in maiori gracia magis participat [p. 645] et cicius liberatur. Ideo (ut dixi in fine XX capituli huius) multi divites mundi errant in isto, plurimum putantes quod ipsi singulariter habebunt de bonis ab executoribus suis distributis appropriate suffragium; contigit enim pauperes, quantumlibet illis incognitos, plus illis participare, ex quo fuerint aput Deum veriores domini et plus ad honorem Dei usi fuerant de dictis bonis, ut patet ex condicione dominii gracie exemplata... capitulo huius quinti. Ideo (ut tangitur isto capitulo) magna videtur stulticia quod divites superstites non distribuunt pauperibus bona sua, quod meminit beatus Gregorius IV Dyalogorum capitulo ultimo: Inter hec inquit, sciendum quod tucior via sit ut bonum quod quisque post mortem suam sperat agi per alios agat dum vivit ipse per se. Beacius est quippe liberum exire, quam post vincula libertatem querere; debemus itaque presens seculum vel quia iam conspicimus defluxisse tota mente contempnere, quotidiana Deo lacrimarum sacrificia quotidianas carnis eius et sanguinis hostias ymolare; hec namque singulariter victima ab eterno interitu animas salvat; sacerdoti autem prodest si se ipsum Deo in cordis contricione et corporis maceracione mactaverit, et specialiter si delicta in ipsum dimiserit. Qui, inquit Gregorius, passionis dominice misteria celebramus, debemus imitari, quod agimus. Et hec efficax memoria passionis et imitacionis passionis Christi est causa precipua ministracionis huius venerabilis sacramenti. Unde subdit Gregorius in fine fidenter dico quia salutari hostia non indigebimus, si ante mortem Deo hostia ipsi fuerimus.
 
-[ENGLISH]
+In this matter it seems probable to me that all in purgatory share in common in the merits of the church militant, proportionably according to their capacity, so that he who departed in greater grace shares more [645] and is freed sooner. Therefore (as I said at the end of chapter 20 of this [book]) many rich men of the world err in this, thinking above all that they themselves will singularly have appropriated suffrage from the goods distributed by their [executors]{g:executores}; for it happens that the poor, however unknown to them, share more than they, since they were truer lords before God and had used more of the said goods to God's honour, as is clear from the condition of [the lordship of grace]{g:dominium-gracie} exemplified ... in chapter [ ] of this fifth [book].[^11] Therefore (as is touched in this chapter) it seems great folly that the rich, while surviving, do not distribute their goods to the poor, which blessed Gregory recalls in *Dialogues* IV, last chapter: "Among these things," he says, "it is to be known that it is a safer way that the good which each hopes will be done by others after his death, he do himself, by himself, while he lives. For it is more blessed to go out free than to seek liberty after chains; we ought therefore to despise the present world with our whole mind, if only because we already see it to have flowed away, to offer to God daily sacrifices of tears, daily victims of his flesh and blood; for this victim singularly saves souls from eternal destruction"; but it profits the priest if he slay himself to God in contrition of heart and maceration of body, and especially if he has [forgiven]{g:dimittere} the offences against himself. "We who," says Gregory, "celebrate the [mysteries]{g:misterium} of the Lord's passion ought to imitate what we do." And this effectual memorial of the passion, and imitation of the passion of Christ, is the chief cause of the ministration of this venerable [sacrament]{g:sacramentum}. Hence Gregory adds at the end: "I say confidently that we shall not need the saving victim if before death we have ourselves been a victim to God."[^12]
 
 ## Notes
 
+[^1]: **C/G.** *Tunc*: if, as the opponents hold, the meriter's directed intention were needed. *Nulla proporcione racionali … minus bonum*: less good beyond any ratio, incommensurably less, because the indistinct general intention bears no ratio to the distinct singular one; the argument shows the opponents' view absurd. *Proporcio racionalis*, *confusus* "indistinct" (their rows).
+
+[^2]: **G.** *Extra graciam positi merentur nobis*: as at 27-d ¶4, the foreknown out of charity do works good in their kind which profit others. *Mereri* "merit", *essencialiter* (their rows).
+
+[^3]: **C/G.** *Remittatur … intendatur*: the degrees of a quality (the *intendi / remitti* row). *Incorrigibiliter*: without need of correction, unerringly. *Datus promovens*: the said promoter, Peter. *Videtur quod ecclesia non plus meretur*: the absurd consequence of the view attacked, set against *iam plus meretur quam meruit*. *Caput* "head", *caritas* (their rows).
+
+[^4]: **C/T/G.** *Inconveniens* CONTEXTUAL, here an absurdity in argument. *Quantumlibet* (642.27): Cod. *quamlibet*; *participabunt* (642.31): Cod. *participabant*. *Quantumlibet solemniter declamati*: however loudly the potentates' perpetual alms are proclaimed (*declamativus*, by outcry). *Suffragia*, *mundo dives*, *elemosina perpetua* (their rows); *potentatus* CONTEXTUAL, here the persons, potentates.
+
+[^5]: **S/C.** *Faciendo multa opera meritoria pro se ipsis*: the gerund may go with the church (doing works for the souls) or with the souls; translated with the souls. *Non abstraherent*: the souls would not lose (draw off) their determined suffrage. *Non bona opera sequerentur*: Apoc. 14:13 (Douay "for their works follow them"). *Articulus fidei* (its row).
+
+[^6]: **T/C/G.** *Felicititatorum* (643.6): so the print, for *felicitatorum*, those made happy (the souls assured of blessedness); the codex reads *cum spe felicitatorum*, "with the hope of those made happy". *Que* (643.37): Cod. *que* (the foot as read). *Communicacio* CONTEXTUAL (stage 9), here sharing in the merits of the church; *communio* "communion", *invidia* here ill-will (its row), *racio meriti* "the ground of merit", *status innocencie*, *membrum*, *appropriare* (their rows).
+
+[^7]: **C/T/G.** *Ordinata caritas … ordo caritatis*: the order of charity, which prefers the common good. *Bono eius privato*: *eius* may be the community's or the giver's. *Omnis* (644.1): Cod. *omni*. *Proprietates civiles*: civil ownerships, Wyclif's jibe that founders imagine heaven held by civil title. *Demereri*, *lex caritatis*, *proprietas* "ownership", *questus* "gain", *deliramenta* "ravings" (their rows).
+
+[^8]: **T/C/G.** *Vie* (644.4): the codex reads *vit g*, the editor suggesting *variter* (the foot as read); the print is translated. *Quod non minor … utilior foret elemosinarii oracio*: the almsman's prayer would be no less useful to its procurer if shared, indeed more. *Elemosinarius* "almsman" (its row).
+
+[^9]: **C/G.** *Orator* CONTEXTUAL, here bedesman, the almsman who prays for the founder. *Quin non eo minus sed amplius premiatur*: the saint loses nothing; he is rewarded the more. *Suffragator*: the one who aids by intercession (not Augustine's supporters of the *suffragatores* row); rendered intercessor, untagged. *Per idem* "by the same token" (its row).
+
+[^10]: **G/C.** *Primicie meriti sui*: the first fruits of his merit, the first claim on it. *Communia* "common [things]", *indulgencie* (their rows).
+
+[^11]: **S/T/G.** *In fine XX capituli huius*: the close of ch. 20 (20-e), on heirs and the goods of the dead (LEDGER B27e-1). *Exemplata … capitulo huius quinti*: the chapter number is lacking in the codex (the editor's foot, 645.9); the print's dots mark it, and nothing is supplied; the lordship of grace is set out in ch. 9 of this book (LEDGER B27e-2). *Ex quo fuerint aput Deum* (645.18): Cod. *quo Deo*. *Executores*, *dominium gracie* (their rows).
+
+[^12]: **S/G.** Gregory, *Dialogi* IV, *capitulo ultimo* by Wyclif's count; the editor's foot (645.12, 24, 28): chs. LVIII, LIX and LX, Opp. II, 471 (modern IV.60–62) (LEDGER B27e-3). *Sacerdoti autem prodest … dimiserit* is Wyclif's summary between the quotations. *Hostia* here victim (the eucharistic victim), untagged. *Dimittere* "forgive", *misterium*, *sacramentum* (their rows).
+
 ## Transcription notes
 
-- **Plate readings** (CONVENTIONS §3.4; page · reading · note):
-  - 642: *quod* (print = bt) [SUB]
-  - 643: *caritatis, igitur* (print = bt) [SUB]
-  - 644: *Christi.* (print = bt) [SUB]
-  - 644: *Christi* (print = bt) [SUB]
-  - 645: *fine* (print = bt) [SUB]
-  - 645: *Qui,* (print = bt) [SUB]
+- **Plate readings** (by the transcriber): 642 *quod*; 643 *caritatis, igitur*; 644 *Christi.*, *Christi*; 645 *fine*, *Qui,* (print = transcription).
+- **Variants** (complete against the page-foot apparatus for 641.36–645.29): 642.27 *quantumlibet*: Cod. *quamlibet* (n. 4); 642.31 *participabunt*: Cod. *participabant* (n. 4); 643.6 *felicititatorum*: Cod. *cum spe felicitatorum* (n. 6); 643.37 Cod. *que* (n. 6); 644.1 *omnis*: Cod. *omni* (n. 7); 644.4 *vie*: Cod. *vit g*, the editor proposing *variter* (n. 8); 645.9 the chapter number lacking in the codex (n. 11); 645.18 Cod. *quo Deo* (n. 11). Sources: 645.12, 24, 28 (n. 12). The p. 641 entries fall in 27-d.
+- **The print's own forms, kept:** 643.6 *felicititatorum* (n. 6).
+- **Margin matter not reproduced:** the editor's English abstract; the folio sigla and section letters.
+- **Stood by rule** (both OCR witnesses garbled; the transcription stands): p. 642 *alteri*, *suffragium;*, *aliquis*, *meritoria*, *ipsis,*, *in*, *non*; p. 643 *ecclesie*, *Cum*; p. 644 *Christo*, *in purgatorio*, *ille*, *in*; p. 645 *Ideo*, *suffragium;*, *magna*, *mortem*. The p. 641 runs *ecclesie*, *Quibus*, *videtur* fall in 27-d; p. 645 *generalis,*, *caritas* fall in 27-f.
+- The editor's italics are followed (Gregory, *Dialogi* IV).
