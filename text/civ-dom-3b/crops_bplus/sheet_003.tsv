@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+3.1	386	269	SUB	bt=alio; | fordham= | vote=ano 5
+3.2	387	72	SUB	bt=usque | fordham= | vote=misque
+3.3	387	87	BT-ONLY	bt=eo | fordham= | vote=
+3.4	387	90	BT-ONLY	bt=fallaciam | fordham= | vote=
+3.5	388	285	BT-ONLY	bt=illi | fordham= | vote=
+3.6	389	16	SUB	bt=Christi | fordham= | vote=ghristi i
+3.7	389	26	SUB	bt=ligaveris | fordham= | vote=ligareris
+3.8	392	50	SUB	bt=Romani pontificis, | fordham= | vote=romam pontiticis

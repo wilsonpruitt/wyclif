@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+26.1	627	22	SUB	bt=proposito. | fordham= | vote=propositum
+26.2	627	28	BT-ONLY	bt=metricus: | fordham= | vote=
+26.3	627	50	SUB	bt=Christus | fordham= | vote=ghristus
+26.4	628	247	SUB	bt=plurimum condere | fordham= | vote=plunmum conciere
+26.5	631	162	SUB	bt=celo | fordham= | vote=ce
+26.6	633	102	SUB	bt=secundum suum | fordham= | vote=secundiun situm
+26.7	636	236	SUB	bt=Christi | fordham= | vote=ghristi
+26.8	637	249	SUB	bt=salutis; | fordham= | vote=sa i lutis

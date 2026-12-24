@@ -1,0 +1,56 @@
+---
+chunk_id: wyc-civ-dom-3b-25-d
+work_la: Tractatus de civili dominio, liber tercius
+work_en: On Civil Lordship, Book III
+volume_slug: civ-dom-3b
+editor: Johann Loserth
+year: 1904
+pages: "574.1–578.29"
+divisions: "cap. 25 (heading 'CAPITULUM VICESIMUM QUINTUM.' at 562.0); part 4 of 11, split at the editor's ¶ (CONVENTIONS §1)"
+latin_source: B+ (blind transcription, checked against Fordham and the vote)
+witnesses: [decivilidominio04wycl, latinworks07wycl]
+check: "1518 words; 1487 confirmed by Fordham or the vote; 29 runs stood by rule (both witnesses garbled); 2 read on the plate (see Transcription notes)"
+italics: none
+plates: "archive.org latinworks07wycl, leaves n219–n223 (printed p. = leaf − -355)"
+status: draft
+---
+
+# *De civili dominio III*, chapter 25, part 4: [TITLE]
+
+## ¶1 · 574.1–576.4
+
+> [p. 574] Ex quibus patet quod primo deceptus fuerat intelligencia; et sic vere dicunt philosophi quod omnis malus ignorans. Sed est dare in homine ignoranciam negacionis in qua non est peccatum formaliter, et ignoranciam affectatam; primo sequitur ex natura creature intellectualis, qua Deus ordinavit tam angelum quam hominem in principio plurima ignorare, ut vel sic innitendo prime sapiencie usque ad summum in ipsa proficiat; quando igitur animus ociatur a colendo Deo, quando debuit in sapiencia profuisse ignorancia sequens ex illa omissione dicitur ignorancia affectata. Illa autem ignorancia culpabilis inseparabiliter consequitur ad peccatum. Et patet (ut sentenciat Augustinus I De Libero Arbitrio) quod omne malum culpe processit a natura bona et inculpabili ignorancia naturali et sic non habet per se causam efficientem sed deficientem, ut dicit Augustinus. Unde querenti que fuit causa primi peccati, dicitur quod primus angelus malus, quia Joh.... dicit Veritas, quod mendax est et pater eius; et si queritur quare pocius pro illo instanti quam antea dicitur quod quia ille vult tunc primo apostatare. Unde creditur quod Veritas in verbis istis innuit nobis quod causa prima illius mali sit natura creata bona, et reciproce illud peccatum facit naturam malam; et sic non est dare Deum malum ut sic sompniaverant Manichei sed naturam creatam bonam in qua sit de facto ex se; et sic dico non est causa illius mali, licet causa inter causam illius mali, quia causacio peccati est extra ordinem causandi qui potest Deo competere; nec sequitur: si Deus causat penam peccati et bonum quod convertitur, inde sequitur quod causat illud peccatum, quia tunc causaret illud quoad suum deesse quod Lyncolniensis vocat esse principium peccati et penas ac profectus convertibiliter ex peccato sequentes dicit placere Deo; et sic peccata secundum suum esse secundum; et iuxta illud esse est verum ipsa esse et per consequens bonum utile ac Deo placitum; et tamen Deus non est causa eorum, quia causare rei fertur super suum esse primum, sed velle fertur indifferenter super esse primum vel esse secundum. Unde Deus vult consequenciam in signo et [p. 575] suo signato esse bonam et vult antecedens et consequens converti et esse, et tamen non vult primum illius antecedentis, ut patet de ista consequencia: Petrus peccat, ergo punitur; Deus enim vult peccatum Petri quod est antecedens sed non vult Petrum peccare, licet velit peccatum suum esse et informare, quia quoad esse secundum, et sic hec proposicio: Deus vult peccatum Petri est equivoca ad istum sensum: Deus vult quod Petrum peccare sit bonum. Primus sensus est falsus, quia aliter Deus necessitaret totum corpus dyaboli ad peccandum et ordinaret eternaliter ut totus dyabolus sic peccaret, qui in quantum sic peccat non facit contra Dei beneplacitum vel preceptum, cum tunc preciperet et vellet contradiccionem; et sic de multis aliis inconvenientibus que reduxi contra opinionem quam videtur Doctorem Profundum debere. Secundus autem sensus est verus, cum Deus eternaliter ordinat omne peccatum proficere et sic esse; nec aliter posset hominem permittere peccare, nisi placuerit sibi peccatum esse, ymmo non foret verum vel a Deo cognitum quod quis peccat, nisi peccatum haberet esse secundum quod est proficere a Deo ordinatum eternaliter atque placens. Unde vani sunt casus quibus ponitur quod peccatum servetur in esse suo, primo quod est deficere sine esse suo, secundo quod est proficere, quia esse illud non est esse, sed peccatum esset et non esset, prevaleret eciam contra Deum. Unde logici contendunt circa dictum domini Lyncolniensis de esse primo peccati. Videtur enim quod non sit esse sed deesse et sic illud quod vocatur esse secundum peccati foret eius esse primum. Et iterum videtur utile fore peccatum deesse sive deficere. Tales sunt multi obiectus incertantes tam scolastice quam moraliter, quia materia peccati est magis insolubilis inter omnes. Dicitur igitur quod esset equivocum primum esse et deesse peccati; et sic illud primum esse peccati non est esse, sed deesse sive deficere, et ita est unum esse prius ante profectum peccati, de quo sine contradiccione conceditur quod est non esse; et sic deesse vel deficere peccati potest intelligi transitive ut est peccatum vel subiectum deficere vel a subiecto ordinem deesse, vel potest proposicio [p. 576] asserta intelligi transitive ut dicat subiecto deesse vel deficere peccatum, quod fit quando subiectum caret peccato; et sic ad utrumque sensum est utile peccatum deesse sive deficere.
+
+[ENGLISH]
+
+## ¶2 · 576.5–576.30
+
+> [p. 576] Sed licet sit utile quod quis peccet, tamen Deus non vult nec facit quod peccet sed facit illud expediens quod inde sequitur, et sic nec Deus nec raciones exemplares in Deo causant peccatum, cum nullas habeat; nec videtur quod veritates eterne ut futuricio peccati, possibilitas loyca ad peccandum et alie veritates consimiles causant peccatum, cum Deus non requirit ipsas ut homo peccet, sed bene causat cum Deo esse secundum peccati. Verum tamen natura culpabilis et omnia eius accidencia que inficit, ut pronitas ad peccandum, peccabilitas et similia fuerunt causa peccati non Deus, quia tunc posset licenciare hominem ad peccandum et beatificare eum quia peccavit. Mereri quidem potest homo in serviendo Deo et eius beneplacitum adimplendo. Dimissis autem istis dicitur utrumque parentem gravasse peccatum in hoc quod culpam suam nitebatur in Deum retorquere, quia Deus creavit eos liberos et potentes ad resistendum peccato cuilibet et temptacioni cuilibet ad hoc facto; non enim necessitat Deus hominem ad peccandum nec voluit quod serviret sibi secundum racionem qua peccat, licet voluit quod peccando serviret sibi paciendo quod debuit et peccanti atque ecclesie prodessendo. Oportet enim omnem hominem servire Deo vel agendo vel paciendo quod debet sed non in quantum peccat, licet eo ipso quo peccat secundum racionem aliam servit Deo.
+
+[ENGLISH]
+
+## ¶3 · 576.31–577.29
+
+> [p. 576] Sed quarto ulterius dubitatur, quis fiat primus actus peccati in quo Adam vel Eva peccaverat; ab actibus enim sumuntur species peccatorum, et videtur sapientem dicere Eccli. X, 15 quod sit actus superbiendi: Inicium, inquit, peccati omnis est superbia, sed videtur Apostolum I. Thim. VI, 10 dicere quod sit cupiditas: Radix, inquit, cupiditas est omnium malorum. Verumtamen ante istos actus peccabiles est apostasia, que est a bono aversio, quam oportet fieri omissione Deo debite adherendi. Ideo Eccli. X, 14 prius dicitur inicium superbie hominis est apostatare a Deo; et ista vocatur pes superbie. Psalmo [p. 577] XXXV, 12 petitur: Non veniat michi pes superbie. Generaliter ergo loquendo, quicunque actus quo quis primo criminaliter averterit a bono incommutabili ad bonum commutabile, est primus actus quo peccat mortaliter; et omnis talis actus potest vocari actus superbie atque cupiditatis; actus superbie, quia illo actu supergreditur limites creature que (in quantum huiusmodi) debet Deo servire ante omnia et sibi subici, finaliter pro se ipso in quo deficit quicunque in servicio vel affeccione preponit bonum aliquod ante Deum; et omnis talis actus potest vocari inordinata cupiditas. Sic igitur quicunque actus, quem primi parentes elicuerant deficiendo culpabiliter ab adhesione Deo suo fuit primus actus quo peccarunt mortaliter. Patet ex dicto sepe exposito quod existens in peccato mortali quodcunque cum hoc fecerit peccat mortaliter, quod peccatum per Augustinum super Joh. Omelia XXVII: Omnibus, inquit, bonis Dei ut per singula currere longum sit, male utitur malus et si male utitur substancia actus et quolibet alio bono quod cum malicia morali habuerit, tunc male et culpabiliter facit eciam quantumcunque bonum de genere. Et eadem est sentencia Augustini super Psalmum CXLVI satis diffuse, ubi postremo sic loquitur: Si modum nature debitum inmoderacione voracitatis excedis et vinolencia te ingurgitas, quantaslibet laudes de lingua tua sonat, vita blasfemat. Et racio sua est, quia omnis homo tenetur laudare Deum in perfecta caritate a qua omnis criminosus in quantum talis deficit, ideo oportet defectum huiusmodi esse crimen.
+
+[ENGLISH]
+
+## ¶4 · 577.30–578.2
+
+> [p. 577] Ex istis colligitur quod primi parentes primo peccaverant omni genere peccatorum; sicut enim est connexio virtutum, sic est connexio peccatorum. Ideo Jac. II, 10 dicitur: Qui offenderit in uno factus est omnium reus. Pro cuius declaracione suppono quod omnis virtus vel culpa sit originaliter in voluntate. Secundo suppono quod alia sit volucio confusa et inplicita, alia autem distincta et explicita, et patet tercio quod omnis criminosus est superbus, quia supergreditur limites suos per [p. 578] obedienciam Deo suo, et sic est invidus, quia nedum vult inordinate malum proximo sed eciam sibi ipsi.
+
+[ENGLISH]
+
+## ¶5 · 578.3–578.29
+
+> [p. 578] Ex quibus sequitur quod inordinata volucio sapit saltem implicite iracundiam; accidiam oportet necessario inesse, cum pro tempore peccati negligit in divino servicio mancipari. Inordinata vero affeccio boni commutabilis inducit avariciam; pastus eciam quo anima ingurgitatur circa temporalium amorem causat gulam ad quam oportet spiritualem luxuriam cum hoste sponsi ecclesie comitari et sic primi parentes erant omni genere peccatorum irretiti. Nec oportet nos solicitare quis actus anime fuit in eis primo illicitus, sed satis est generaliter opinari quod fuit quidam inordinatus amor ad bonum commutabile, ut puta ad sciendum vel placendum homini contra Deum. Credo tamen quod uterque parens habuit obiectum aut quod errando cepit occasionem ad peccandum, et quod illud obiectum cum vicit racionem clariorem in illis quam iam est in nobis multo forcius quam posteri sunt temptati; verumtamen ante illam temptacionem quoad ocium culpabile fuit eis facillimum declinare. Ideo necesse fuit eos primo peccasse mortaliter, cum declinando a mandato dominico necesse fuit quod defecissent a gracia. Ex quibus sequitur quod necessitati erant se corrigere divina influencia. Deus enim est lux que ex se non potest occidere, sed necessario irradiat omnem hominem secundum sui capacitatem; homo igitur aversus a Deo necessario indisponitur ad recipiendum ab eo influencias quoad animum et consequenter quoad omnes alias potencias animales.
+
+[ENGLISH]
+
+## Notes
+
+## Transcription notes
+
+- **Plate readings** (CONVENTIONS §3.4; page · reading · note):
+  - 576: *peccati in quo* (print = bt) [SUB]
+  - 577: *10* (print = bt) [SUB]

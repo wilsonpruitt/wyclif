@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+6.1	402	4	SUB	bt=patet | fordham= | vote=natet
+6.2	403	106	BT-ONLY	bt=I. | fordham= | vote=
+6.3	403	109	SUB	bt=11: | fordham= | vote=ii
+6.4	404	27	SUB	bt=scripturam | fordham= | vote=scnpturam i
+6.5	404	307	SUB	bt=dominacionem | fordham= | vote=dominacio40 7 cod huiusmodi i cd grammaticus 28 cod sponst 8 ib ii i5g
+6.6	414	122	SUB	bt=V° | fordham= | vote=ut
+6.7	414	206	SUB	bt=De | fordham= | vote=le
+6.8	415	64	SUB	bt=ut | fordham= | vote=out

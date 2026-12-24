@@ -1,0 +1,44 @@
+---
+chunk_id: wyc-civ-dom-3b-27-b
+work_la: Tractatus de civili dominio, liber tercius
+work_en: On Civil Lordship, Book III
+volume_slug: civ-dom-3b
+editor: Johann Loserth
+year: 1904
+pages: "630.13–633.38"
+divisions: "cap. 27 (heading 'CAPITULUM VICESIMUM SEPTIMUM.' at 626.0); part 2 of 6, split at the editor's ¶ (CONVENTIONS §1)"
+latin_source: B+ (blind transcription, checked against Fordham and the vote)
+witnesses: [decivilidominio04wycl, latinworks07wycl]
+check: "1096 words; 1080 confirmed by Fordham or the vote; 14 runs stood by rule (both witnesses garbled); 2 read on the plate (see Transcription notes)"
+italics: none
+plates: "archive.org latinworks07wycl, leaves n275–n278 (printed p. = leaf − -355)"
+status: draft
+---
+
+# *De civili dominio III*, chapter 27, part 2: [TITLE]
+
+## ¶1 · 630.13–632.10
+
+> [p. 630] Secundo accusando testantur quod defuncti erant perseveranter mundo dediti et quod est maximum periculum in articulo mortis secundum affectum in temporalibus instare. Qui enim non postponit omnia temporalia eciam usque ad contemptum in mortis articulo, dolens quod sic splendebat in seculo, ponendo principaliter et integraliter spem in Christo, non video, quomodo sit de numero salvandorum, quia iuxta dicta capitulo IV huius, oportet salvandum ad ultimum renunciare cunctis que possidet, et sic in pauperie sequi Christum, dicente Augustino in De verbis Domini Sermone XV: Si imitari patrem non vis, exheredari disponis, ideo dictum est in fine capituli proximi, quomodo omnes grati filii debent sequi patrem Christum. Unde Augustinus I De Civitate Dei capitulo V commemorans totam istam pompam gentilem postquam ostenderit quod mors Lazari mendici inter lingencium canum linguas famelici fuit preciosior in conspectu Domini quam mors divitis epulonis induti purpura et bysso et epulati quotidie splendide, ut dicitur Luc. XVI, 20; ex hoc quia concluserit quod mors media inter duas vitas non posset esse mala, si vita virtuosa precesserit et tantum alleviamen ac ministerium angelicum sequatur, sic concludit: curacio funeris, condicio sepulture, pompa exequiarum, magis sunt vivorum solacia quam subsidia mortuorum; aliter enim non preciosa sed abiecta foret in conspectu Domini mors sanctorum eius quorum carnes date sunt bestiis terre, nec ipse cum [p. 631] matre sua forent simpliciter funerati. Exemplum enim dedit nobis ut faciamus similiter. Ceca igitur adepcio et inexcusabilis christianum in mortis articulo pro bonis mundi sollicite disponere et vanam famam nominis in mundo relinquere; ubi facilius et meritorius posset omnem sollicitudinem suam in Christum proicere, temporalia contempta ne distrahant mundo relinquere, vel si facultas adiacet bona sua pure pro Christo absolute distribuere, ut sic exoneratus habendo meritum in disposito in quo posset spem suam infigere gaudeat in finali iudicio Christo obviam occurrere. Si igitur oportet in via continue penitere, quanto magis in mortis articulo, cum inpenitencia pro illa morula sit peccatum in Spiritum Sanctum irremissibile, ut dicit Christus Math. XII, 31. Et diffuse exponit Augustinus in De Verbis Domini Sermone XI. Est igitur signum inpenitencie de secularibus desideriis, quibus prius sumus implicati, per cartas notare quod adest voluntas nobis pro illa hora, si adesset possibilitas ulterius seculariter conversari. Ideo (si non fallor) quicunque non habuerit pro illa hora voluntatem eligendi appropinquare Christo in celo vel purgatorio dimissa conversacione seculi non video quod sit de numero salvandorum, quia aliter inpacienter et inpenitenter difformat scienter voluntatem suam voluntati divine eligendo irracionabile; quod ego nescio a peccato irremissibili excusare. Cum igitur tota doctrina vie tenderet ad finem ut sciamus bene mori, quante niteremur perfecte istam leccionem cognoscere. Ista autem leccio requirit pro tunc perfectam penitenciam de commissis et firmam spem in Domino de promissis, ideo tunc non superest tempus intendendi huic seculo, proponendi vindicari pro debito vel attendendi cuiquam nisi Christo, nec potest illa leccio cognosci sine previo exercicio virtuoso, quia vita viciosa necessitat ut plurimum, ut diligens mundum dampnabiliter moriatur; quo contra consuetudo virtuosa necessitat ut vita ista contempta cum sancto desiderio finiatur, quia secundum Augustinum in De Vita Christana non poterit male mori qui bene vixerit. In illo igitur articulo est periculosissimus triumphus milicie; sed quia gracia domini nostri Jesu [p. 632] Christi subito posset quoscunque peccatores pro quocunque instanti vie respicere, ideo de nullo viatore secundum Augustinum sermone XI super Math. est simpliciter desperandum nec temere iudicandum; concedat igitur nobis Deus ne ex eleccione tali fatua condempnemur nec ab eleccione felici propter mortem in peccatis et indisposicionem conversionis ad Dominum imminente mortis periculo perturbemur; et hec racio, quare Christus tam crebro mandat pro ista finali victoria vigilare.
+
+[ENGLISH]
+
+## ¶2 · 632.11–632.31
+
+> [p. 632] Habito sic superficialiter de efficacia testamenti restat videre de suffragiis factis a militantibus pro defunctis. In qua materia oportet primo ex fide supponere perpetuitatem humane anime, secundo remuneracionem eius secundum quod meruit in corpore. Ex quo videtur tercio quod anime defunctorum habent post exitum a corpore triplicem mansionem. Alique quidem ut anime sanctorum martirum et confessorum sic accenduntur in amore Christi pro mortis articulo, quod statim reponuntur in celesti paradiso, non relicta macula expurganda; secundi habentes amorem dispersum ad temporalia, licet amor Christi in eis preponderat, habent venialia expurganda; tercii vero, qui finaliter diligunt temporalia plus quam Christum, statim perpetuam dampnacionem recipiunt, cum extra statum merendi positi sunt peccato finalis inpenitencie pregravati. Prima supposicio patet per illud Math. X, 28: Nolite timere eos qui occidunt corpus, animam autem non possunt occidere sed pocius timete eum qui potest et corpus et animam perdere in gehennam; quod non foret dictum pertinens nisi homo haberet animam immortalem.
+
+[ENGLISH]
+
+## ¶3 · 632.32–633.38
+
+> [p. 632] Secunda supposicio patet per idem Hebr. XI, 6: Credere enim oportet attendentem ad Deum quia est et inquirentibus se remunerator sit; et Math. XXV patet idem cum quotlibet racionum testimoniis et scripture. Deus enim foret iniustus dominus, nisi daret mercedem hominibus correspondenter ad merita. Tercia vero supposicio sequitur ex duabus proribus, supposita forma peccandi hominum. Nam finaliter bonos et finaliter malos oportet in celo et inferno mercedem recipere, [p. 633] sed cum alii salvandi decedunt in peccatis qui non satisfecerant pro commissis, alii autem pleni purgati, et in utroque sunt quotlibet gradus, Deus aput quem non est personarum accepcio ordinat libramen iusticie pro utrisque; cum igitur non sit homini tempus merendi sibi post separacionem sui a corpore, eo quod oportet naturas conbeatificandas antea commereri. Et iterum cum non erit purgacio peccati in beatitudine, quia pena que est medicina peccati est illi opposita, patet quod oportet esse statum et locum medium inter beatitudinem et locum meriti quem purgatorium nominamus. Et istam sentenciam inculcat Apostolus I. Cor. III, 8: Unusquisque, inquit, propriam mercedem accipiet secundum suum laborem et quia Christus dominus noster est basis tocius meriti membrorum ecclesie, subiungit Apostolus, fundamentum aliud nemo potest ponere preter id quod est Christus Jesus. Si quis autem superedificat supra fundamentum hoc aurum, argentum, lapides preciosos, lignum, fenum, stipulam, uniuscuiusque opus manifestum erit; dies domini declarabit, quia in igne revelabitur; uniuscuiusque opus quale sit, ignis probabit. Si cuius opus manserit quod superedificavit mercedem accipiet, si cuius opus arserit detrimentum pacietur, ipse autem salvus erit, sic tamen quasi per ignem. Quem textum Augustinus frequenter et ceteri doctores concorditer exponunt. De purgatorio patet Enchiridion XII, super Psalmo LXXX, XXIII De Civitate Dei capitulo XXVII et alibi; vult enim sanctus Apostolus quod solus Christus est homo fundamentaliter promerens humano generi beatitudinem, sic quod nemo alius meretur nisi in virtute huius lapidis. Sed alii superedificantes ad utilitatem ecclesie tanquam Dei adiutores super hoc fundamentum sunt secundum Apostolum bipartiti, ut alii faciunt opus Dei tam pura intencione quod affeccio eorum in nullo affigitur citra Christum, sic quod nullius alterius adquisicio vel deperdicio perturbaret vel dirimeret affeccionem ad eum, cuiusmodi sunt speculativi omnem solicitudinem et affeccionem proicientes in ipsum.
+
+[ENGLISH]
+
+## Notes
+
+## Transcription notes
+
+- **Plate readings** (CONVENTIONS §3.4; page · reading · note):
+  - 631: *celo* (print = bt) [SUB]
+  - 633: *secundum suum* (print = bt) [SUB]

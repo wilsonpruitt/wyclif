@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+7.1	417	102	SUB	bt=Quamvis | fordham= | vote=quanuis
+7.2	418	50	BT-ONLY	bt=I | fordham= | vote=
+7.3	419	38	SUB	bt=IVᵒ | fordham= | vote=iu
+7.4	421	102	BT-ONLY	bt=Si | fordham= | vote=
+7.5	422	10	SUB	bt=VIᵒ, | fordham= | vote=ui
+7.6	422	112	SUB	bt=VIᵒ | fordham= | vote=ui
+7.7	426	335	SUB	bt=iubet | fordham= | vote=iubeto
+7.8	429	269	BT-ONLY	bt=26: | fordham= | vote=

@@ -1,0 +1,112 @@
+page	pos	rule	forms	reading	note
+506	294	BT-ONLY	bt=V, 34, 37 | fordham= | vote=	V, 34, 37	print: V, 34, 37 on next line
+508	202	SUB	bt=Deum, | fordham= | vote=reum	Deum,	print = bt
+510	13	SUB	bt=ad | fordham= | vote=ai	ad	print = bt
+510	238	SUB	bt=Timentibus | fordham= | vote=mentibus	Timentibus	print = bt
+512	90	SUB	bt=1: | fordham= | vote=i	1:	print = bt
+513	289	SUB	bt=secunda, | fordham= | vote=secunday	secunda,	print = bt
+514	36	SUB	bt=1: | fordham= | vote=i	1:	print = bt
+514	144	BT-ONLY	bt=a | fordham= | vote=	a	print = bt
+517	17	SUB	bt=ergo | fordham= | vote=ereo	ergo	print = bt
+518	85	SUB	bt=Qui, | fordham= | vote=qiii	Qui,	print = bt
+518	154	SUB	bt=volunt | fordham= | vote=olunt	volunt	print = bt
+518	284	SUB	bt=veniali | fordham= | vote=uenialia	venialia	print venialia (bt truncated)
+519	49	SUB	bt=Distinccione | fordham= | vote=i istinccione	Distinccione	print = bt
+519	262	SUB	bt=Quod | fordham= | vote=qiiod	Quod	print = bt
+520	68	SUB	bt=gracia, | fordham= | vote=eracia	gracia,	print = bt
+520	98	SUB	bt=Christi | fordham= | vote=ghristi	Christi	print = bt
+520	228	SUB	bt=Qui | fordham= | vote=oui	Qui	print = bt
+526	239	SUB	bt=quociescunque | fordham= | vote=quocienscunque	quocienscunque	print quocienscunque
+527	139	BT-ONLY	bt=59: | fordham= | vote=	59:	print = bt
+528	246	SUB	bt=indebitam | fordham= | vote=tn debitam	indebitam	print in|debitam, one word
+529	218	BT-ONLY	bt=sit mortale. | fordham= | vote=	sit mortale.	print: sit mortale. next line
+530	200	SUB	bt=Sed arguitur | fordham= | vote=e areuitur	Sed arguitur	print = bt
+530	302	SUB	bt=Christi | fordham= | vote=ghristi	Christi	print = bt
+532	133	SUB	bt=possunt | fordham= | vote=pos i sunt	possunt	print = bt
+532	138	SUB	bt=blasfeme | fordham= | vote=aseme	blasfeme	print = bt
+534	115	SUB	bt=nisi de quanto | fordham= | vote=ns e 11211110	nisi de quanto	print = bt
+535	219	SUB	bt=Quod | fordham= | vote=qiiod	Quod	print = bt
+535	238	BT-ONLY	bt=11, | fordham= | vote=	11,	print = bt
+536	217	SUB	bt=Christi | fordham= | vote=ghristi	Christi	print = bt
+537	203	SUB	bt=Qui | fordham= | vote=qiii	Qui	print = bt
+543	279	BT-ONLY	bt=a | fordham= | vote=	a	print = bt
+546	116	SUB	bt=sed gravat | fordham= | vote=se srauat	sed gravat	print = bt
+546	288	SUB	bt=Alia | fordham= | vote=na	Alia	print = bt
+548	75	SUB	bt=Sed | fordham= | vote=gei	Sed	print = bt
+548	234	BT-ONLY	bt=contra me est. | fordham= | vote=	contra me est.	print = bt
+549	47	SUB	bt=Christi | fordham= | vote=ghristi	Christi	print = bt
+550	184	SUB	bt=de Christi | fordham= | vote=e ghristi	de Christi	print = bt
+551	85	SUB	bt=Domini, | fordham= | vote=dominiy	Domini,	print = bt
+552	55	SUB	bt=consilia vel | fordham= | vote=consa ue	consilia vel	print = bt
+552	64	SUB	bt=quociescunque in | fordham= | vote=quocienscunque m	quocienscunque in	print quocienscunque
+552	308	SUB	bt=non | fordham= | vote=nono	non	print = bt
+553	196	SUB	bt=finaliter | fordham= | vote=nnahter	finaliter	print = bt
+553	307	SUB	bt=Christus | fordham= | vote=ghristus	Christus	print = bt
+554	98	SUB	bt=ipsum dignificat iudicando, sed | fordham= | vote=tpsum dignincat iuciicani0i sei	ipsum dignificat iudicando, sed	print = bt
+566	199	BT-ONLY	bt=Si | fordham= | vote=	Si	print = bt
+571	279	BT-ONLY	bt=14, | fordham= | vote=	14,	print = bt
+573	37	SUB	bt=ex | fordham= | vote=e	ex	print = bt
+576	241	SUB	bt=peccati in quo | fordham= | vote=peccat m m110	peccati in quo	print = bt
+577	250	SUB	bt=10 | fordham= | vote=io	10	print = bt
+578	294	BT-ONLY	bt=a | fordham= | vote=	a	print = bt
+579	200	SUB	bt=infirmaretur | fordham= | vote=innrma retur	infirmaretur	print = bt
+581	20	BT-ONLY	bt=illi | fordham= | vote=	illi	print = bt
+583	234	SUB	bt=genere | fordham= | vote=cenere	genere	print = bt
+584	75	SUB	bt=iniusticia | fordham= | vote=in u s t i oia	iniusticia	print = bt
+585	48	SUB	bt=Christi | fordham= | vote=ghristi	Christi	print = bt
+586	80	SUB	bt=de | fordham= | vote=ue	de	print = bt
+587	176	SUB	bt=Christus | fordham= | vote=ghristus	Christus	print = bt
+588	175	SUB	bt=legitime | fordham= | vote=legittime	legittime	print legittime
+589	143	SUB	bt=peccat, | fordham= | vote=peccaty	peccat,	print = bt
+590	15	SUB	bt=gracia | fordham= | vote=eracia	gracia	print = bt
+590	169	SUB	bt=quamlibet. | fordham= | vote=quam hbet	quamlibet.	print = bt
+593	67	SUB	bt=tolli cum | fordham= | vote=tolii cuni	tolli cum	print = bt
+598	305	SUB	bt=homines | fordham= | vote=homineso 35 36 premissum in coi	homines	print = bt
+599	308	BT-ONLY	bt=ampliatum. | fordham= | vote=	ampliatum.	print = bt
+600	203	SUB	bt=signata illa | fordham= | vote=sgnata a	signata illa	print = bt
+600	233	BT-ONLY	bt=Si | fordham= | vote=	Si	print = bt
+601	30	SUB	bt=ymmo | fordham= | vote=ummo	ymmo	print = bt
+602	251	SUB	bt=Christi | fordham= | vote=ghristi	Christi	print = bt
+606	114	SUB	bt=argumentum factum | fordham= | vote=argumentumi tactum	argumentum factum	print = bt
+607	284	SUB	bt=Alii namque | fordham= | vote=aih nanique	Alii namque	print = bt
+608	79	BT-ONLY	bt=a | fordham= | vote=	a	print = bt
+608	87	BT-ONLY	bt=a | fordham= | vote=	a	print = bt
+609	109	SUB	bt=in | fordham= | vote=i	in	print = bt
+611	155	SUB	bt=per | fordham= | vote=ner	per	print = bt
+612	307	SUB	bt=Gen. | fordham= | vote=genu	Gen.	print = bt
+612	309	BT-ONLY	bt=9: | fordham= | vote=	9:	print = bt
+615	36	SUB	bt=De | fordham= | vote=ee	De	print = bt
+615	48	SUB	bt=ex | fordham= | vote=eu	ex	print = bt
+615	245	BT-ONLY	bt=a | fordham= | vote=	a	print = bt
+615	289	SUB	bt=Quod | fordham= | vote=qiiod	Quod	print = bt
+616	224	SUB	bt=finaliter inpenitens, | fordham= | vote=nnahter mpenitens	finaliter inpenitens,	print = bt
+617	99	BT-ONLY	bt=suppositum nature humane lapse pure naturaliter propagatum originaliter non peccare; et videtur quod non: primo, quia post baptismum cuiuscunque christiani sicut remanet fomes peccati, sic peccatum omissionis veniale concomitans; quod non potest deleri baptismo; igitur multo magis originale est inevitabile. Confirmatur per illud Apostoli Rom. III, 23: Omnes peccaverunt et egent gloria Dei. Similiter, peccatum originale non ponit nisi descensum secundum naturalem propagacionem a stipite viciata; sed hoc est inevitabile in quolibet tali; ergo et peccatum originale. Confirmatur ex dictis Augustini, Bernhardi, sancti Thome et aliorum qui asserunt beatam virginem ex illa inpossibilitate esse conceptam in originali; quod stultum foret asserere sine scriptura autentica; scriptura igitur allegata ad illum sensum exposita per istos sanctos docet quod oportet de beata virgine quod fuit originaliter maculata, quia aliter cum paribus forent ipsi heretici. Similiter, per idem Deus posset preservasse quodlibet suppositum humani generis post primos parentes a mortali, nec dicetur ex scriptura vel experiencia quin sic fuit; igitur nullum esse peccatum originale est simpliciter asserendum, ymmo cum modus salvandi genus humanum per talem preservacionem fuisset conveniencior, compendiosior, obligacior atque perfeccior, videtur philosophicum et theologicum quod Deus qui semper agit melius ita fecit. | fordham= | vote=	suppositum nature humane lapse pure naturaliter propagatum originaliter non peccare; et videtur quod non: primo, quia post baptismum cuiuscunque christiani sicut remanet fomes peccati, sic peccatum omissionis veniale concomitans; quod non potest deleri baptismo; igitur multo magis originale est inevitabile. Confirmatur per illud Apostoli Rom. III, 23: Omnes peccaverunt et egent gloria Dei. Similiter, peccatum originale non ponit nisi descensum secundum naturalem propagacionem a stipite viciata; sed hoc est inevitabile in quolibet tali; ergo et peccatum originale. Confirmatur ex dictis Augustini, Bernhardi, sancti Thome et aliorum qui asserunt beatam virginem ex illa inpossibilitate esse conceptam in originali; quod stultum foret asserere sine scriptura autentica; scriptura igitur allegata ad illum sensum exposita per istos sanctos docet quod oportet de beata virgine quod fuit originaliter maculata, quia aliter cum paribus forent ipsi heretici. Similiter, per idem Deus posset preservasse quodlibet suppositum humani generis post primos parentes a mortali, nec dicetur ex scriptura vel experiencia quin sic fuit; igitur nullum esse peccatum originale est simpliciter asserendum, ymmo cum modus salvandi genus humanum per talem preservacionem fuisset conveniencior, compendiosior, obligacior atque perfeccior, videtur philosophicum et theologicum quod Deus qui semper agit melius ita fecit.	print = bt
+622	17	SUB	bt=quod | fordham= | vote=qiiod	quod	print = bt
+622	138	SUB	bt=per | fordham= | vote=p ir	per	print = bt
+625	254	BT-ONLY	bt=I. | fordham= | vote=	I.	print = bt
+626	68	SUB	bt=implebitur | fordham= | vote=inplebitur	implebitur	print = bt
+626	117	SUB	bt=Qui | fordham= | vote=qiii	Qui	print = bt
+626	242	SUB	bt=loquitur | fordham= | vote=quitur	loquitur	print = bt
+627	22	SUB	bt=proposito. | fordham= | vote=propositum	propositum	print propositum
+627	28	BT-ONLY	bt=metricus: | fordham= | vote=	metricus:	print = bt
+627	50	SUB	bt=Christus | fordham= | vote=ghristus	Christus	print = bt
+628	247	SUB	bt=plurimum condere | fordham= | vote=plunmum conciere	plurimum condere	print = bt
+631	162	SUB	bt=celo | fordham= | vote=ce	celo	print = bt
+633	102	SUB	bt=secundum suum | fordham= | vote=secundiun situm	secundum suum	print = bt
+636	236	SUB	bt=Christi | fordham= | vote=ghristi	Christi	print = bt
+637	249	SUB	bt=salutis; | fordham= | vote=sa i lutis	salutis;	print = bt
+638	294	SUB	bt=peccatore | fordham= | vote=pec18 cod cap p correxi 20 cod qfferunt	peccatore	print = bt
+639	83	SUB	bt=Christi | fordham= | vote=ghristi	Christi	print = bt
+639	259	BT-ONLY	bt=a | fordham= | vote=	a	print = bt
+639	296	SUB	bt=predictas, | fordham= | vote=pre9 cod temporalis	predictas,	print = bt
+640	128	SUB	bt=occasione | fordham= | vote=occasine	occasione	print = bt
+642	159	SUB	bt=quod | fordham= | vote=iud	quod	print = bt
+643	177	SUB	bt=caritatis, igitur | fordham= | vote=cantatis lgitur	caritatis, igitur	print = bt
+644	23	SUB	bt=Christi. | fordham= | vote=ghristi	Christi.	print = bt
+644	113	SUB	bt=Christi | fordham= | vote=ghristi	Christi	print = bt
+645	7	SUB	bt=fine | fordham= | vote=rtne	fine	print = bt
+645	179	SUB	bt=Qui, | fordham= | vote=qiii	Qui,	print = bt
+648	0	BT-ONLY	bt=INCIPIUNT CAPITULA LIBRI QUINTI. | fordham= | vote=	INCIPIUNT CAPITULA LIBRI QUINTI.	print = bt
+648	203	BT-ONLY	bt=a | fordham= | vote=	a	print = bt
+650	284	SUB	bt=ex | fordham= | vote=e	ex	print = bt
+657	64	SUB	bt=vicesimum | fordham= | vote=uii simum	vicesimum	print vicesimum, e faint/damaged

@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+19.1	546	288	SUB	bt=Alia | fordham= | vote=na
+19.2	548	75	SUB	bt=Sed | fordham= | vote=gei
+19.3	548	234	BT-ONLY	bt=contra me est. | fordham= | vote=
+19.4	549	47	SUB	bt=Christi | fordham= | vote=ghristi
+19.5	550	184	SUB	bt=de Christi | fordham= | vote=e ghristi
+19.6	551	85	SUB	bt=Domini, | fordham= | vote=dominiy
+19.7	552	55	SUB	bt=consilia vel | fordham= | vote=consa ue
+19.8	552	64	SUB	bt=quociescunque in | fordham= | vote=quocienscunque m

@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+4.1	392	112	SUB	bt=suffragium | fordham= | vote=sunragium
+4.2	394	31	BT-ONLY	bt=et | fordham= | vote=
+4.3	394	142	SUB	bt=Christi in | fordham= | vote=ghristi ln
+4.4	394	232	BT-ONLY	bt=3 | fordham= | vote=
+4.5	395	268	SUB	bt=ut | fordham= | vote=iit
+4.6	396	1	SUB	bt=[?niteremur] | fordham= | vote=niterem ar
+4.7	396	160	SUB	bt=qui | fordham= | vote=aui
+4.8	397	159	SUB	bt=vobis; | fordham= | vote=robis

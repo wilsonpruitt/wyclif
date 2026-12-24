@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+11.1	456	108	BT-ONLY	bt=I, | fordham= | vote=
+11.2	460	184	SUB	bt=Ista | fordham= | vote=sta
+11.3	460	186	SUB	bt=opera | fordham= | vote=pera
+11.4	461	88	BT-ONLY	bt=a | fordham= | vote=
+11.5	462	202	SUB	bt=fuerint iusti | fordham= | vote=iuerint msti
+11.6	466	78	SUB	bt=servus | fordham= | vote=seuus
+11.7	466	286	BT-ONLY	bt=Si | fordham= | vote=
+11.8	467	112	SUB	bt=Qui | fordham= | vote=qiii

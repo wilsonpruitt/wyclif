@@ -1,0 +1,94 @@
+# RESUME — *De civili dominio* III, tome 2 (ed. J. Loserth 1904; queue 15; B+; slug `civ-dom-3b`)
+
+*Wilson 2026-12-24: "yes. no need to stop before translation. i want to burn usage so only stop when finished" —
+the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connective checks as on tome 1); estimate given
+≈ 16–17M. Deploy still needs its own OK.*
+
+## Setup 2026-12-24
+- **Volume:** archive.org `latinworks07wycl`, **leaf = page − 355** (p. 377 = n0022 = ch. XIX opening, no printed
+  number; 378 = n0023; 415 = n0060; 598 = n0243; 647 = n0292; plate-checked). n0021 blank. Tome 1 ended at p. 376;
+  tome 2 opens at **p. 377** (not 379 as first assumed).
+- Scope pp. 377–661: chapters XIX–XXVII (pp. 377–647) + the MS's table of chapters *Incipiunt capitula libri quinti*
+  (p. 648 → 662.11, then the indexes). The table is translated (as *Civ. dom.* I's *registrum*).
+- Witnesses: 2 scans only (`latinworks07wycl`, `decivilidominio04wycl` = 1966 reprint vol. 4); no Fordham; no third scan
+  on archive.org (searched 2026-12-24). Vote: THIN 99.6% (two voters) — expected; B+ transcription is the text.
+- Ledger prefix stays **B** (chunk ids 19-a … 27-x don't collide with tome 1's 01–18). CARD = tome 1's reviewed card.
+- `BT-VOLUME.md` written (offset, table of chapters in, margins out).
+
+## Stage 2B (Sonnet transcribers, 10 pp. each)
+- pp. 377–386 done (≈123K): no marks; p. 380 l. 25 marker absent (siglum stands there); odd forms kept *Vicessimo* 382,
+  *eiugati*, *Thit.*, *loyce*, *frenofactivum*; p. 381 l. 14 *per* read from blurry *pei* (plate at bplus).
+- pp. 387–396 done (≈124K): p. 396 l. 1 `[?niteremur]` (damaged); p. 388 l. 20 margin "I" read as 20; p. 395 l. 1
+  *con | cludere* joined. Kept *ypocrisis*, *epylogatur*, *Lyncolniensis*, *regularie*.
+- pp. 397–406 done: no marks; ch. XX heading p. 405 (line 18 of the count, printed 20 fits); bars inside words joined
+  (p. 399 *consilia*, p. 400 *decretalis*). Kept *humanitus*, *aput*, *loycis*, *sompniaverint*, *cointelligere*.
+- pp. 417–426 done: no marks; ch. XXI heading p. 425 l. 1; markers omitted where sigla stand (pp. 417, 419–421, 423–424).
+  Kept *iura iura civilia* (dittography?), *cathegreumatice*, *Anshelmus*, *Hugucium*, *poletice*; p. 424 ll. 19–20 a
+  clause printed twice (check at bplus / note); p. 424's running head misprinted "324".
+- pp. 407–416 done: no marks; p. 407 *rronasterium* (printed "rr onasterium": plate at bplus), *Anuncciacione*, *inbellia*,
+  *eoram* kept; two Edit corrections after the write (pp. 415, 416).
+- pp. 427–436 done: no marks; markers omitted under sigla (433 l. 25, 435 l. 35, 436 l. 20); kept *poleticus*,
+  *Lacedonibus*, *regni.* (stray stop), *dyro*, *Cayn*.
+- pp. 447–456 done: no marks; ch. XXII heading p. 454 l. 1; markers omitted under sigla (447, 451, 453, 455); kept
+  *mahemii*, *Tribueriensi*, *praesidet*, *auctorisacionem*, *denunccient*, *illegittime*.
+- pp. 437–446 done: no marks; kept *loyca*, *apciorem*, *exproprietarie*, *scema*, *VIIᵐᵒ* 438; p. 446 l. 13 squeezed
+  print *quisecutusadiungit* spaced by the reader.
+- pp. 477–486 done: no marks; ch. XXIII heading p. 485 l. 23; p. 480 a wrong `10|` removed (margin "T" there); kept
+  *Coluulfo*, *sathalitibus*, *philargiria*, *lauciores*, *adminuta*.
+- pp. 457–466 done: no marks; p. 458 l. 18 *.enent* (damaged print: plate at bplus); kept *peiorat*, *Anshelmi*.
+- pp. 467–476 done: no marks; p. 470 *somp|num* joined; kept *tn bonum* 468, *es in* 475, *inpertinens*; p. 475
+  *gaʒofilacium / gaʒophilacium* (tailed z) normalised to z by the coordinator (as tome 1, p. 25).
+- pp. 487–496 done: p. 496 l. 3 `[?caligatis]` (print like *caliigatis*); kept *abrenuncciacionem*, *spissim.*; p. 494
+  verse lines plain.
+- pp. 497–506 done: no marks; kept *mititatem*, *fugibilem*, *Wlstano*.
+- pp. 507–516 done: no marks; ch. XXIV heading p. 512 l. 20; stray dots dropped (509, 513 *.et*); kept *ydolatricis*,
+  *nepharium*, *inperticionem*, *inpenitencie*.
+- pp. 517–526 done: no marks; kept *infinaliter*, *geneologiam*, *sepcies*, *convetitum*, *deceptacio*, *securiosus*;
+  p. 526 l. 14 printed ". . ." gap.
+- pp. 527–536 done: no marks; p. 533 l. 9 *inquit,* (or stop? plate); kept *Christis*, *bassiori*, *herinacio*.
+- Trial bplus on 179 pages: 52,790 words, 51,730 supported, 869 ruled (792 runs — more than tome 1 for want of a
+  third scan: audit the rules for real-word disputes), queue 156. Count mismatches = headings (print wins), as tome 1.
+- pp. 537–546 done: no marks; tailed z read as z (*zelum*); p. 541 damaged *contra*; kept *segniorem*, *inpertinenter*;
+  printed gaps p. 538 *capitulo . . . IV libri*, p. 540 *contempnere...*.
+- pp. 547–556 done: no marks; kept *datum Pauli* 553, *maneriem*, *gignicione*.
+- Rules audit (trial): 35 of 792 ruled runs have a real-word vote form; all OCR confusions (f/l, rn/m, i/l, d lost);
+  p. 385 *quod* ×4 plate-checked = *quod*. Transcription stands.
+- pp. 557–566 done: no marks; kept *excideret* 557 (self-corrected), *loycum*, *poleticis*, *Subtilis Doctor*; printed gaps.
+- pp. 567–576 done: no marks; p. 569 written three times (final full); kept *methaphysice*, *esum*, *quicia*,
+  *sancciorem*, *prodessendo*; p. 574 *Joh. . . . dicit*.
+- pp. 648–654 done (table of chapters): heading `INCIPIUNT CAPITULA LIBRI QUINTI.` p. 648 l. 1 (counted); no marks;
+  kept *yronica*, *canonisacio*. p. 654 ends mid-entry (ch. XV).
+- pp. 577–586 done: no marks; p. 582 stray `30|` removed; p. 578 *morta-* (dot for hyphen); kept *humanitus*.
+- pp. 587–596 done: p. 593 l. 3 `[?sopra]` (damaged; *supra*?); kept *gravedinem*, *faccio*, *Rom, IX*, *autonomatice*,
+  *saira*, *Bernhardum*; ⚠ *habere B premium* — a margin letter leaked into the text? (plate check).
+- pp. 655–662 done: the table of chapters ends **p. 662 l. 11** (*… magis attenditur etc.*); Index of Bible-Quotations
+  from p. 663 (n0308). last_page → 662; vote extended to p. 662. Kept *erisii* (Cod. too, per foot), *ymaginabili*,
+  *renitant*, *inpunitum*; p. 657 damaged *vicesimum*; dot-leaders copied.
+- pp. 627–636 done: no marks; kept *Christana*, *langwet*, *proribus*, *Quiscunque*, *ignum* (plate checks at bplus).
+- pp. 597–606 done: no marks; ch. XXVI heading p. 603 l. 8; p. 598 markers moved by script (check count at bplus); kept
+  *Primomodo*, *secundomodo*, *adnichiletur*, *blasfemiam*.
+- pp. 607–616 done: p. 607 *seculariter* (zoom); kept *vecorditer*, *Similiter, . . . beati*; specks *·faciat* 609,
+  *·gracia* 615 cleaned by the coordinator; p. 610 l. 7 *'egi* (damaged l?) to the plate.
+- pp. 617–626 done: ch. XXVII heading p. 626 l. 18; p. 625 three verse lines; kept *scriptvm*, *insticiam*, *Iuxuriam*,
+  *patriso*, *peripsima* (plate checks at bplus).
+- pp. 637–647 done: ch. XXVII ends p. 647 l. 31 *… sic orare.*; printed gaps 640 l. 20, 645 l. 9; *cupida* 647 per foot.
+- ✅ All 286 pages transcribed (pp. 377–662), 29 Sonnet agents ≈ 3.5M.
+
+## Stage 2B check (2026-12-24)
+- Full vote (pp. 377–662) then bplus: 85,281 words, 83,314 supported, 1,503 ruled (1,364 runs), queue 223 (BT-ONLY 46,
+  SUB 177) → 28 crop sheets, 2 Sonnet readers.
+- Rules audit (all 1,364): 60 with a real-word vote form, every one an OCR confusion; transcription stands.
+- Coordinator plate reads of the transcribers' own flags (not queued: stood by rule): p. 610 *'egi* → *legi* (broken l),
+  p. 593 `[?sopra]` → *sopita* (broken t), p. 496 `[?caligatis]` → *calligatis* (as printed), p. 407 *rronasterium* →
+  *monasterium* (broken m), p. 458 *.enent* → *tenent* (broken t; Gratian *culmina tenent*), p. 622 *insticiam* →
+  *iusticiam* (transcription error). Printed as such and KEPT (misprints for the T notes): 621 *scriptvm*, 625
+  *Iuxuriam*, 626 *patriso*, 631 *Christana*, 632 *proribus*, 636 *ignum*; 591 *B premium* (italic variable B, text).
+- Crop reads (2 Sonnet, 223 rows): 7 differ from bt (*niteremur*, *Vᵗᵒ*, *venialia*, *quocienscunque* ×2, *legittime*,
+  *propositum*); + the coordinator's 2 (458 *tenent*, 610 *legi*). bplus re-run: **queue 0**, 286 pages, 85,281 words.
+- italics.py: 1,040 runs on 225 pages.
+
+## ✅ Stages 2B–6 DONE 2026-12-24 — 77 scaffolds
+- chapters.py (new META `first_chapter=19`, `table_head='CAPITULA LIBRI'`): 19-a … 27-f (73 chunks) + reg-a … reg-d
+  (table of chapters, 648.1–662.11); 85,252 words. Chapter openings: XIX 377, XX 405, XXI 425, XXII 454, XXIII 485,
+  XXIV 512, XXV ~(see 25-a), XXVI 603, XXVII 626. Boundaries: 1 (507.27 *capiat*, no stop in the print: kept).
+- `WAVES.md`: 23 waves W31–W53.

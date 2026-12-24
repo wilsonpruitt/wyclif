@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+24.1	609	109	SUB	bt=in | fordham= | vote=i
+24.2	611	155	SUB	bt=per | fordham= | vote=ner
+24.3	612	307	SUB	bt=Gen. | fordham= | vote=genu
+24.4	612	309	BT-ONLY	bt=9: | fordham= | vote=
+24.5	615	36	SUB	bt=De | fordham= | vote=ee
+24.6	615	48	SUB	bt=ex | fordham= | vote=eu
+24.7	615	245	BT-ONLY	bt=a | fordham= | vote=
+24.8	615	289	SUB	bt=Quod | fordham= | vote=qiiod

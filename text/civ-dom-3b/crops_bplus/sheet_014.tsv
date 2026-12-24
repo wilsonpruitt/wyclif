@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+14.1	494	156	SUB	bt=rotunda, | fordham= | vote=rotunday
+14.2	495	266	BT-ONLY	bt=I. | fordham= | vote=
+14.3	497	26	SUB	bt=ergo | fordham= | vote=ereo
+14.4	497	44	BT-ONLY	bt=a | fordham= | vote=
+14.5	497	135	BT-ONLY	bt=2: | fordham= | vote=
+14.6	500	181	SUB	bt=contencionibus | fordham= | vote=con2r tencionibus
+14.7	500	276	SUB	bt=subintraturos | fordham= | vote=subintra18 cod prodeuntibus 20 cod uellerum in marg uiscerum
+14.8	502	250	SUB	bt=latere plus Deo | fordham= | vote=atere pus eo

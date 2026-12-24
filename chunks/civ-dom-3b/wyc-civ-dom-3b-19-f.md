@@ -1,0 +1,56 @@
+---
+chunk_id: wyc-civ-dom-3b-19-f
+work_la: Tractatus de civili dominio, liber tercius
+work_en: On Civil Lordship, Book III
+volume_slug: civ-dom-3b
+editor: Johann Loserth
+year: 1904
+pages: "397.14–401.39"
+divisions: "cap. 19 (heading 'CAPITULUM NONUMDECIMUM.' at 377.0); part 6 of 7, split at the editor's ¶ (CONVENTIONS §1)"
+latin_source: B+ (blind transcription, checked against Fordham and the vote)
+witnesses: [decivilidominio04wycl, latinworks07wycl]
+check: "1400 words; 1360 confirmed by Fordham or the vote; 32 runs stood by rule (both witnesses garbled); 8 read on the plate (see Transcription notes)"
+italics: none
+plates: "archive.org latinworks07wycl, leaves n42–n46 (printed p. = leaf − -355)"
+status: draft
+---
+
+# *De civili dominio III*, chapter 19, part 6: [TITLE]
+
+## ¶1 · 397.14–399.7
+
+> [p. 397] Nec moveat quod Christus dicit duos gladios apostolis suis sufficere Luc. XXII; per hoc innuens ad sensum misticum quod ecclesia habet utrumque gladium, ut exponit beatus Bernhardus ad Eugenium libro IV et dominus Lincolniensis epistola XXIII. Notaremus autem textum integrum, quomodo apostoli dixerunt: Ecce duo gladii hic, non dixerunt: quod nos habemus duos gladios, nec Christus dixit: satis est vobis; sed similiter: satis est. Notaremus secundo quomodo ille pusillus grex figuravit totam ecclesiam militantem, cum pauci tunc erant de ecclesia nisi illi. Et ex istis tercio convinceremus, quod gladius spiritualis et gladius materialis satis sunt totali ecclesie: per spiritualem partem spiritualis gladius exercendus, et materialis gladius dirigendus, nullomodo exercendus, cum Christus consequenter dicit Petro. Mitte gladium tuum in vaginam. Unde Bernhardus: Quid tu denuo usurpare gladium temptas quem semel es iussus reponere in vaginam? Quem tamen qui tuum negat non satis michi videtur attendere verbum Domini dicentis sic: convertere gladium tuum in vaginam; tuus igitur et ipse forsitan tuo nutu, et si non tua manu, evaginandus; alioquin si nullomodo ad te pertineret et is, dicentibus apostolis: Ecce duo gladii hic; non diceret Christus: satis est. Uterque igitur ecclesie spiritualis scilicet gladius et materialis, sed is quidem [p. 398] pro ecclesia, ille vero ab ecclesia exercendus respectu sacerdotis; is militis manu, sed sane ad nutum sacerdotis et iussum imperatoris. Volunt igitur sancti gladium materialem esse sacerdotum ecclesie, non ut ipsi sic pugnent vel in causa propria pugnare procurent, sed ad defensionem universalis ecclesie contra infideles (ut patet IV huius XVIII capitulo et patet inferius diffuse). In hoc igitur ceci glossatores iuris canonici omni ignorancia sensus scripture et legis Christi faciunt ambiciosos prepositos insanire putantes: si papa sit imperatore honorabilior, superior sive potencior, tunc est huiusmodi quoad mundum, cum formaliter sequitur oppositum; est enim quoad Deum honorabilior, qui est quoad mundum abieccior, in spiritualibus superior si sit Deo et membris suis obediencior tanquam servus communis ecclesie. Et tercio est tanquam anima corpore potencior, si relictis secularibus negociis in ambicione secularis honoris tanquam pauper et humilis Christi vicarius et Petri discipulus sollicitat se circa edificacionem ecclesie et in virtute; et contingente opposito est quocunque Christiano abieccior. Et sic intelligenda est decretalis In nocencii III primo libro de maioritate et obediencia capitulo Solite, et decretum distinccione XIX, capitulo: Ita dominus et XII questione III in multis capitulis cum omnibus eis similibus quod maioritas pape stat in paupertate, humilitate et spirituali ministracione, non in civilitate; sed si a sacerdocio suo degeneratur perversus ad seculum, pertinax defensor civilitatis sue, videtur michi quod sit heresiarcha et a cunctis fidelibus expellendus et tam dignitate clericatus quam ab occupacione terreni dominii deponendus. Cum enim defendit sentenciam scripture sacre contrariam tam verbo quam opere pertinaci, quis dubitat quin sit hereticus et eo capitalis in tali malicia, quo ducens subditos secundum legem Christi foret christicolis patriarcha. Pena autem heresis limitatur pape distinccione XL: Si papa et XXIV, questione I: Didicimus, inquit canon, omnes omnino hereticos et scismaticos nichil habere potestatis ac iuris. Et idem dicit Augustinus super Johanne Omelia VI, et [p. 399] quotlibet leges tam canonice quam civiles. Recognoscat ergo Romanus pontifex suum officium et condicionem tacite necessario subintelligendam de suo privilegio; et tunc stat honorabile caput ecclesie et tunc ungit reges per verba fidei racionem eorum mulcencia et sic specialiter adquirit Christo gentes et regna, habens utrumque gladium.
+
+[ENGLISH]
+
+## ¶2 · 399.8–399.21
+
+> [p. 399] Et ut videtur michi gladius materialis licet sit suus quia ad dirigendum, non tamen est gladius suus sed domini secularis. Sic enim potestas creature non est potestas Dei, licet illa potestas sit Dei. Sed absit quod ignorancia huius sophismatis cecaret Christi vicarium credentem, si potestas coniugati super uxore sua sit domini pape, tunc est potestas sua. Christus autem aliter quam papa operatur in membris suis, ideo habet maiorem potestatem humanitus quam ille papa potest suscipere; verumtamen in illa methaphisica non pono vim, sive dicatur, christianum habere potestatem Christi et cuiuslibet membri sui; non formaliter, sed gladium extrinsecum ad tutelam sive dicatur quod talis potestas est sua, sed non est potestas sua.
+
+[ENGLISH]
+
+## ¶3 · 399.22–400.22
+
+> [p. 399] Vicesimo nono sic arguitur. Si propter hoc quod Christus dixit: Nolite possidere aurum et argentum et propter hoc quod dixit: Nolite resistere malo et propter hoc quod dixit ei: qui vult tecum contendere et tunicam tuam tollere, dimitte ei et pallium; sequitur, quod non sit licitum clericis civiliter dominari, a pari propter illud quod Christus dixit: si quis percusserit te in una maxilla, prebe ei et alteram, foret illicitum clerico percusso in una maxilla, non prebere alteram, et a pari; si oculus tuus scandalisat te eruendus esset ad litteram et proiciendus abs te; quare igitur sunt aliqua consilia evangelica observanda ad litteram? hic dico ut sepe, quod tria moverent clericum exproprietarie, scilicet scriptura sacra per sanctos doctores ad illum sensum exposita, conversacio Christi et apostolorum secundum illam regulam exemplata et doctrina sanctorum doctorum ac religiosorum isti sentencie conformata. Scriptura sacra; patet per caput ecclesie: Reges gencium dominantur [p. 400] eorum, vos autem non sic Luc. XXII, 26; ex quo ceperunt et due columpne ecclesie dicta sua: Petrus I Petri V, 3: Neque dominantes in cleris, et Paulus I Thim. VI, 8: Habentes alimenta et quibus tegamur hiis contenti simus cum quotlibet similibus scripturis, ut patet superius; vita autem Christi et vita christianorum post missionem Spiritus Sancti confirmant eandem sentenciam, que duo movebant tercio beatos Clementem, Augustinum, Benedictum, Dominicum et Franciscum cum suis sanctis discipulis pro amore Christi dicentis: non est discipulus supra magistrum taliter conversari; et deficiente illa sentencia forent isti patriarche religionum et omnes eorum discipuli miserabiliores omnibus hominibus, quia deficientes in fidei fundamento; et super isto triplici funiculo fundantur quotlibet leges docentes clericos, ministros ac dispensatores bonorum ecclesie non dominos, ad quem sensum decretalis Nicolai III dicit Christum ac apostolos nichil habuisse in proprio vel communi, quem modum habendi ac dominandi clericis nostris prohibitum videtur michi cum aliis doctoribus specificari ad modum habendi ac dominandi civilem.
+
+[ENGLISH]
+
+## ¶4 · 400.23–401.39
+
+> [p. 400] Ille enim modus habendi foret a statu innocencie exorbitans clericis non minus superfluus quam onerosus et per consequens ex timore pene inobediencie tam legi nature quam evangelice fugiendus; nec cadit dispensacio sive revocacio super isto quoad clericum secularem cum non subsit racio; nec mediat illud Augustini Sermone II De Vita et Moribus Clericorum positum in decretis XII, questione I. Certe. Certe, inquit, ego sum qui statueram nullum ordinare clericum nisi qui mecum vellet manere aut si vellet a proposito discedere, recte illi tollerem clericatum. Ecce in conspectu Dei et vestro mitto consilium. Ex quo dicto videri potest Augustinum revocare quod illicitum est pure clericis esse proprietarii civiles; et inter omnes cecitates doctorum iuris canonici hec est stultissima, cum textus Augustini limitat quod fuit illud consilium, quod sic mittat; nam sanctus episcopus statuit, ne ordinaret aliquos in clericos nisi [p. 401] qui vellent manere secum collegialiter, ut sic posset diligenciorem curam suis filiis spiritualibus adhibere, et alii clerici qui nollent sic vivere ordinentur ab aliis episcopis. Sed stante descripcione clerici data ab ipso et beato Jeronimo mutavit ex causa racionabili illud consilium; descripcio quidem clerici non est humanum consilium sed diffinicio divina cum qua non licet homini dispensare. Voluit igitur iste sanctus post ordinare indifferenter clericos, sive vixerint vitam collegialem sive monasticam in paupertate evangelica habentes omnia in communi, sive post ordinem clericatus exciderint ypocritice ab ista regula; possunt enim homines apertissime esse exproprietarii in vita monastica, sicut patet de Baptista cum multis sanctis heremitis et monachis, sicut sunt rurales presbiteri et curati. Si autem voluerint habere propria quantum ad civilitatem, tunc non sunt pure clerici sed claudicantes partim mundani et ypocritice clerici; nec dubium respicienti dictum sermonem Augustini, quin sit intencionis sue confirmare descripcionem datam de clerico, cum consequenter eodem sermone vocat clericos volentes vivere sic proprietarie ypocritas, et per consequens cadentes a proposito vocate professionis sunt nimis apostate: Novi, inquit, quod si aliquem hoc facientem degradare voluero, non ei deerunt suffragatores et patroni eciam aput episcopos. Et sequitur: Clericus professus est sanctitatem, professus est communiter vivendi societatem. Si a secundo cecidit, dimidius cecidit, si autem a sanctitate, totus cecidit. Et sermone II post declaravit quod est de racione clerici habere omnia in communi ex scriptura Act. IV, 31; et concludit in fine: Qui voluerit habere, parum est ut dicam: non mecum manebit, sed clericus non erit. Ista non sunt verba revocatoria descripcionis date de clerico. Et in fine recitando quare inmutavit consilium sic concludit: Quisquis inventus fuerit habens proprium, non illi permitto ut inde faciat testamentum, sed delebo eum de tabula clericorum. Scivit enim iste sanctus quod Dominus auferret huiusmodi proprietario clericatum quicquid doctores canonum sompniaverint in hac parte.
+
+[ENGLISH]
+
+## Notes
+
+## Transcription notes
+
+- **Plate readings** (CONVENTIONS §3.4; page · reading · note):
+  - 397: *vobis;* (print = bt) [SUB]
+  - 397: *quidem* (print = bt; word completes on next page (qui-dem), not seen) [SUB]
+  - 398: *ad* (print = bt) [SUB]
+  - 398: *occupacione* (print = bt) [SUB]
+  - 399: *si* (print = bt) [SUB]
+  - 399: *Christi* (print = bt) [SUB]
+  - 399: *dominantur* (print = bt; domi- completes on next page, not seen) [SUB]
+  - 400: *III* (print = bt) [BT-ONLY]

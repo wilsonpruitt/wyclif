@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+21.1	577	250	SUB	bt=10 | fordham= | vote=io
+21.2	578	294	BT-ONLY	bt=a | fordham= | vote=
+21.3	579	200	SUB	bt=infirmaretur | fordham= | vote=innrma retur
+21.4	581	20	BT-ONLY	bt=illi | fordham= | vote=
+21.5	583	234	SUB	bt=genere | fordham= | vote=cenere
+21.6	584	75	SUB	bt=iniusticia | fordham= | vote=in u s t i oia
+21.7	585	48	SUB	bt=Christi | fordham= | vote=ghristi
+21.8	586	80	SUB	bt=de | fordham= | vote=ue

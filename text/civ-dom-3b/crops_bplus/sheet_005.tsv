@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+5.1	397	295	SUB	bt=quidem | fordham= | vote=qui2 supreserunt in cod
+5.2	398	40	SUB	bt=ad | fordham= | vote=a
+5.3	398	231	SUB	bt=occupacione | fordham= | vote=pceur pacione
+5.4	399	238	SUB	bt=si | fordham= | vote=st
+5.5	399	280	SUB	bt=Christi | fordham= | vote=ghristi
+5.6	399	304	SUB	bt=dominantur | fordham= | vote=domi cod se deest 34 exproprietarie adde uiuere
+5.7	400	128	BT-ONLY	bt=III | fordham= | vote=
+5.8	402	0	SUB	bt=Et | fordham= | vote=lt

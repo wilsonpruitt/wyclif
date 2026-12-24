@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+17.1	520	228	SUB	bt=Qui | fordham= | vote=oui
+17.2	526	239	SUB	bt=quociescunque | fordham= | vote=quocienscunque
+17.3	527	139	BT-ONLY	bt=59: | fordham= | vote=
+17.4	528	246	SUB	bt=indebitam | fordham= | vote=tn debitam
+17.5	529	218	BT-ONLY	bt=sit mortale. | fordham= | vote=
+17.6	530	200	SUB	bt=Sed arguitur | fordham= | vote=e areuitur
+17.7	530	302	SUB	bt=Christi | fordham= | vote=ghristi
+17.8	532	133	SUB	bt=possunt | fordham= | vote=pos i sunt

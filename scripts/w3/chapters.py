@@ -84,6 +84,15 @@ META = {  # per volume: what the scaffold cannot derive
                        # for De apostasia c. 1, A01a-5; the rest from 2026-12-05). Short English side-notes in the
                        # right margin: dropped here as on every B+ volume so far (reversible)
                        sidenotes=False),
+    'civ-dom-3b': dict(work_la='Tractatus de civili dominio, liber tercius', work_en='On Civil Lordship, Book III',
+                       short='De civ. dom. III', editor='Johann Loserth', year=1904, label='De civili dominio III',
+                       pilot='pilots/wyc-ecclesia-01a.md',
+                       # tome 2 of Book III (Wyclif Society 1904): chapters XIX-XXVII, pp. 377-647, then the MS's table of
+                       # chapters 'Incipiunt capitula libri quinti' (p. 648 to its end), translated as Civ. dom. I's registrum.
+                       # Chapter count continues tome 1's. Side-notes dropped as on every B+ volume (reversible)
+                       first_chapter=19,
+                       table_head='CAPITULA LIBRI',   # the split fires on CAPITULA; INCIPIUNT, a heading token before it, is dropped
+                       sidenotes=False),
 }
 TO_SUP = str.maketrans('0123456789', '⁰¹²³⁴⁵⁶⁷⁸⁹')
 MS_MARK = re.compile(r'^[A-D][¹1l]?\s*\.?\s*\d{1,3}\s*[a-d]\s*\.?$|^\d{2,3}\s*[a-d]?\s*\.$')
@@ -175,11 +184,15 @@ def main(slug, force=False):
         units.append(('prol', 'prologue', f"prologus (heading '{lead}' at {toks[0]['page']}.{toks[0]['ln']})", (lead, toks[0]), body))
     # a second work bound in the volume restarts the chapter count under its own id prefix (De euch.: De penitencia)
     parts_from = sorted(meta.get('parts', []))      # (first page, id prefix, label)
-    n, cur_part = 0, None
+    n, cur_part = meta.get('first_chapter', 1) - 1, None
     for head, body in chapters:
         pg0 = (head[1] if head else body[0])['page']
         part = next((p for p in reversed(parts_from) if pg0 >= p[0]), None)
-        n = 1 if part != cur_part else n + 1
+        if head and meta.get('table_head') and head[0].upper().startswith(meta['table_head']):
+            # a closing table of chapters printed under its own heading (Civ. dom. III t. 2: INCIPIUNT CAPITULA ...)
+            units.append(('reg', 'Capitula', f"capitula (heading '{head[0]}' at {head[1]['page']}.{head[1]['ln']})", head, body))
+            continue
+        n = meta.get('first_chapter', 1) if part != cur_part else n + 1      # a later tome continues the count (Civ. dom. III t. 2: XIX)
         cur_part = part
         pre, plab = (part[1], part[2] + ', chapter') if part else ('', 'chapter')
         units.append((f'{pre}{n:02d}', f'{plab} {n}',

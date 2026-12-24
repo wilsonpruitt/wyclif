@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+23.1	600	203	SUB	bt=signata illa | fordham= | vote=sgnata a
+23.2	600	233	BT-ONLY	bt=Si | fordham= | vote=
+23.3	601	30	SUB	bt=ymmo | fordham= | vote=ummo
+23.4	602	251	SUB	bt=Christi | fordham= | vote=ghristi
+23.5	606	114	SUB	bt=argumentum factum | fordham= | vote=argumentumi tactum
+23.6	607	284	SUB	bt=Alii namque | fordham= | vote=aih nanique
+23.7	608	79	BT-ONLY	bt=a | fordham= | vote=
+23.8	608	87	BT-ONLY	bt=a | fordham= | vote=

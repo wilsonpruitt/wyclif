@@ -1,0 +1,113 @@
+page	pos	rule	forms	reading	note
+377	0	BT-ONLY	bt=CAPITULUM NONUMDECIMUM. Decimo | fordham= | vote=	CAPITULUM NONUMDECIMUM. Decimo	print = bt
+380	70	SUB	bt=civilis dominii, | fordham= | vote=ciuihs dominn	civilis dominii,	print = bt
+380	229	SUB	bt=sic, | fordham= | vote=sicy	sic,	print = bt
+381	295	BT-ONLY	bt=a | fordham= | vote=	a	print = bt
+382	129	BT-ONLY	bt=Hic | fordham= | vote=	Hic	print = bt
+384	100	SUB	bt=renunciantes seculo | fordham= | vote=renuncarites secu	renunciantes seculo	print = bt
+384	108	BT-ONLY	bt=a | fordham= | vote=	a	print = bt
+385	31	SUB	bt=ad | fordham= | vote=a	ad	print = bt
+385	104	SUB	bt=Ideo dicit | fordham= | vote=iieo iicit	Ideo dicit	print = bt
+385	129	SUB	bt=doctores dicunt quod | fordham= | vote=ioctores iicunt quo	doctores dicunt quod	print = bt
+385	139	SUB	bt=docent | fordham= | vote=iocent	docent	print = bt
+385	162	SUB	bt=dicit | fordham= | vote=iicit	dicit	print = bt
+385	178	SUB	bt=quod abdicacio dominacionis | fordham= | vote=quo abiicacio iominacionis	quod abdicacio dominacionis	print = bt
+385	201	SUB	bt=sed | fordham= | vote=se	sed	print = bt
+385	269	SUB	bt=dispensare quod | fordham= | vote=iispensare quo	dispensare quod	print = bt
+385	280	SUB	bt=sacerdotem | fordham= | vote=sacer iotem	sacerdotem	print = bt
+386	269	SUB	bt=alio; | fordham= | vote=ano 5	alio;	print = bt
+387	72	SUB	bt=usque | fordham= | vote=misque	usque	print = bt
+387	87	BT-ONLY	bt=eo | fordham= | vote=	eo	print = bt
+387	90	BT-ONLY	bt=fallaciam | fordham= | vote=	fallaciam	print = bt
+388	285	BT-ONLY	bt=illi | fordham= | vote=	illi	print = bt
+389	16	SUB	bt=Christi | fordham= | vote=ghristi i	Christi	print = bt
+389	26	SUB	bt=ligaveris | fordham= | vote=ligareris	ligaveris	print = bt
+392	50	SUB	bt=Romani pontificis, | fordham= | vote=romam pontiticis	Romani pontificis,	print = bt
+392	112	SUB	bt=suffragium | fordham= | vote=sunragium	suffragium	print = bt
+394	31	BT-ONLY	bt=et | fordham= | vote=	et	print = bt
+394	142	SUB	bt=Christi in | fordham= | vote=ghristi ln	Christi in	print = bt
+394	232	BT-ONLY	bt=3 | fordham= | vote=	3	print = bt
+395	268	SUB	bt=ut | fordham= | vote=iit	ut	print = bt
+396	1	SUB	bt=[?niteremur] | fordham= | vote=niterem ar	niteremur	print has niteremur, u damaged; bt brackets dropped
+396	160	SUB	bt=qui | fordham= | vote=aui	qui	print = bt
+397	159	SUB	bt=vobis; | fordham= | vote=robis	vobis;	print = bt
+397	295	SUB	bt=quidem | fordham= | vote=qui2 supreserunt in cod	quidem	print = bt; word completes on next page (qui-dem), not seen
+398	40	SUB	bt=ad | fordham= | vote=a	ad	print = bt
+398	231	SUB	bt=occupacione | fordham= | vote=pceur pacione	occupacione	print = bt
+399	238	SUB	bt=si | fordham= | vote=st	si	print = bt
+399	280	SUB	bt=Christi | fordham= | vote=ghristi	Christi	print = bt
+399	304	SUB	bt=dominantur | fordham= | vote=domi cod se deest 34 exproprietarie adde uiuere	dominantur	print = bt; domi- completes on next page, not seen
+400	128	BT-ONLY	bt=III | fordham= | vote=	III	print = bt
+402	0	SUB	bt=Et | fordham= | vote=lt	Et	print = bt
+402	4	SUB	bt=patet | fordham= | vote=natet	patet	print = bt
+403	106	BT-ONLY	bt=I. | fordham= | vote=	I.	print = bt
+403	109	SUB	bt=11: | fordham= | vote=ii	11:	print = bt
+404	27	SUB	bt=scripturam | fordham= | vote=scnpturam i	scripturam	print = bt
+404	307	SUB	bt=dominacionem | fordham= | vote=dominacio40 7 cod huiusmodi i cd grammaticus 28 cod sponst 8 ib ii i5g	dominacionem	print = bt
+414	122	SUB	bt=V° | fordham= | vote=ut	Vᵗᵒ	print has V with superscript "to" (Vto Ethimol.), not V°
+414	206	SUB	bt=De | fordham= | vote=le	De	print = bt
+415	64	SUB	bt=ut | fordham= | vote=out	ut	print = bt
+417	102	SUB	bt=Quamvis | fordham= | vote=quanuis	Quamvis	print = bt
+418	50	BT-ONLY	bt=I | fordham= | vote=	I	print = bt
+419	38	SUB	bt=IVᵒ | fordham= | vote=iu	IVᵒ	print = bt
+421	102	BT-ONLY	bt=Si | fordham= | vote=	Si	print = bt
+422	10	SUB	bt=VIᵒ, | fordham= | vote=ui	VIᵒ,	print = bt
+422	112	SUB	bt=VIᵒ | fordham= | vote=ui	VIᵒ	print = bt
+426	335	SUB	bt=iubet | fordham= | vote=iubeto	iubet	print = bt
+429	269	BT-ONLY	bt=26: | fordham= | vote=	26:	print = bt
+430	86	SUB	bt=magis | fordham= | vote=mais	magis	print = bt
+431	22	SUB	bt=Lex, | fordham= | vote=lexy	Lex,	print = bt
+434	125	SUB	bt=Quicunque; | fordham= | vote=qwi cunque	Quicunque;	print = bt
+434	184	SUB	bt=Ex quotlibet | fordham= | vote=x quot udet	Ex quotlibet	print = bt
+435	112	SUB	bt=iura civilia, | fordham= | vote=uira ciuiha	iura civilia,	print = bt
+435	258	SUB	bt=fieri, | fordham= | vote=feri	fieri,	print = bt
+436	107	SUB	bt=Christi, | fordham= | vote=ghristi	Christi,	print = bt
+436	141	SUB	bt=etate, | fordham= | vote=eta i te	etate,	print = bt
+438	108	SUB	bt=Christi | fordham= | vote=ghristi	Christi	print = bt
+439	33	BT-ONLY	bt=25 | fordham= | vote=	25	Act. XXII, 25 is text (Paul verse), partly outside box
+442	131	SUB	bt=ut | fordham= | vote=ui	ut	print = bt
+442	307	SUB	bt=suppellectilem, | fordham= | vote=suppelleci4 cod uotis siuc uocis	suppellectilem,	print = bt; suppellec- completes on next line, not seen
+444	57	SUB	bt=te | fordham= | vote=le	te	print = bt
+444	228	SUB	bt=me, | fordham= | vote=ne	me,	print = bt
+445	61	SUB	bt=Quod | fordham= | vote=qiiod	Quod	print = bt
+445	311	SUB	bt=infert: | fordham= | vote=in18 cod dist ix 24 cod ad quos 32 cod facti gregorii	infert:	print = bt
+446	284	SUB	bt=ad | fordham= | vote=ai	ad	print = bt
+448	159	SUB	bt=Quod | fordham= | vote=qiiod	Quod	print = bt
+448	253	SUB	bt=Quod | fordham= | vote=qiiod	Quod	print = bt
+448	308	SUB	bt=cum pateretur | fordham= | vote=cmn pa1 cod repugnat 30 cod agitari	cum pateretur	print = bt; pa- completes on next line, not seen
+450	48	SUB	bt=vel | fordham= | vote=ue	vel	print = bt
+454	29	SUB	bt=tercii huius; | fordham= | vote=tercn hums	tercii huius;	print = bt
+454	48	SUB	bt=seculares | fordham= | vote=secu i lares	seculares	print = bt
+454	247	SUB	bt=Quod | fordham= | vote=qiiod	Quod	print = bt
+456	108	BT-ONLY	bt=I, | fordham= | vote=	I,	print = bt
+460	184	SUB	bt=Ista | fordham= | vote=sta	Ista	print = bt
+460	186	SUB	bt=opera | fordham= | vote=pera	opera	print = bt
+461	88	BT-ONLY	bt=a | fordham= | vote=	a	print = bt
+462	202	SUB	bt=fuerint iusti | fordham= | vote=iuerint msti	fuerint iusti	print = bt
+466	78	SUB	bt=servus | fordham= | vote=seuus	servus	print = bt
+466	286	BT-ONLY	bt=Si | fordham= | vote=	Si	print = bt
+467	112	SUB	bt=Qui | fordham= | vote=qiii	Qui	print = bt
+471	12	SUB	bt=sive in | fordham= | vote=stue m	sive in	print = bt
+472	40	SUB	bt=Ex quo | fordham= | vote=is x uo	Ex quo	print = bt
+472	309	SUB	bt=per | fordham= | vote=pero	per	print = bt
+479	79	SUB	bt=Dei | fordham= | vote=det	Dei	print = bt
+480	106	SUB	bt=paupertate. | fordham= | vote=paui pertate	paupertate.	print = bt
+480	277	BT-ONLY	bt=in | fordham= | vote=	in	print = bt
+482	265	SUB	bt=possessionem | fordham= | vote=poszb sessionem	possessionem	print = bt
+484	293	SUB	bt=petulantes | fordham= | vote=petu40 37 aurelius cod aurelefius 38 cod non reddendi	petulantes	print = bt
+485	168	SUB	bt=capitulo | fordham= | vote=car tulo	capitulo	print = bt
+488	92	SUB	bt=perfecte Deum | fordham= | vote=perrecte ueum	perfecte Deum	print = bt
+489	10	SUB	bt=meum proprium. Taliter | fordham= | vote=mcum proprmm i ahter	meum proprium. Taliter	print = bt
+489	23	SUB	bt=loquuntur | fordham= | vote=quuntur	loquuntur	print = bt
+489	214	BT-ONLY	bt=a | fordham= | vote=	a	print = bt
+489	334	SUB	bt=quicquid | fordham= | vote=quic16 17 cod deficit et peccat 25 cod patet qaod	quicquid	print = bt; quic- completes on next line, not seen
+490	128	SUB	bt=coniecturat | fordham= | vote=coniectu i rat	coniecturat	print = bt
+492	80	SUB	bt=Unde | fordham= | vote=not inde	Unde	print = bt
+494	156	SUB	bt=rotunda, | fordham= | vote=rotunday	rotunda,	print = bt
+495	266	BT-ONLY	bt=I. | fordham= | vote=	I.	print = bt
+497	26	SUB	bt=ergo | fordham= | vote=ereo	ergo	print = bt
+497	44	BT-ONLY	bt=a | fordham= | vote=	a	print = bt
+497	135	BT-ONLY	bt=2: | fordham= | vote=	2:	print = bt
+500	181	SUB	bt=contencionibus | fordham= | vote=con2r tencionibus	contencionibus	print = bt
+500	276	SUB	bt=subintraturos | fordham= | vote=subintra18 cod prodeuntibus 20 cod uellerum in marg uiscerum	subintraturos	print = bt; subintra- completes on next line, not seen
+502	250	SUB	bt=latere plus Deo | fordham= | vote=atere pus eo	latere plus Deo	print = bt
