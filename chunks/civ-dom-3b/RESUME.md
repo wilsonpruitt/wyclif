@@ -105,3 +105,8 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
 - First-chunk review of 19-a (fresh Opus, `_review/FIRST-CHUNK-19a.md`): 0 connective/sense/syntax errors; 2 tag fixes
   (*cupiditas* → cupidity, `argumentum-topicum`), *Magi*, headnote claim corrected + under 200 words. Applied. Template
   front-matter slip ("Fordham", "leaf − -355") fixed in 74 chunks. `CLOSEOUT-TODO.md` started.
+- W31 ledger (Opus ≈ 0.23M): 24 verified, 1 editor, 6 untraced; 22 note changes applied. 389.35–40 feet shifted a line
+  (c. 62 Gregory *Tunc vera* = Hom. in Ev. 26.6; c. 64 *Non debet*; 389.40 → 19-d's Gratian dictum). Gregory reads
+  *interni arbitrium*; we translate the print's *necessarium*, source reading in 19-c n21 (kept). Magi-as-bishops is not
+  in *Op. imp.* or the Clairvaux chronicle (John of Hildesheim? unread). Walsingham note narrowed. New: Ambrose *De interp.
+  Job* III.1.2 (Job's friends kings); *Collatio Alexandri et Dindimi* PL 101 (Brahmans).
