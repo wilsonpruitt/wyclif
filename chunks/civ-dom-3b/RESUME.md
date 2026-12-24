@@ -90,5 +90,8 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
 ## ✅ Stages 2B–6 DONE 2026-12-24 — 77 scaffolds
 - chapters.py (new META `first_chapter=19`, `table_head='CAPITULA LIBRI'`): 19-a … 27-f (73 chunks) + reg-a … reg-d
   (table of chapters, 648.1–662.11); 85,252 words. Chapter openings: XIX 377, XX 405, XXI 425, XXII 454, XXIII 485,
-  XXIV 512, XXV ~(see 25-a), XXVI 603, XXVII 626. Boundaries: 1 (507.27 *capiat*, no stop in the print: kept).
+  XXIV 512, XXV 562, XXVI 603, XXVII 626. Boundaries: 1 (507.27 *capiat*, no stop in the print: kept).
 - `WAVES.md`: 23 waves W31–W53.
+
+## Stage 7 (Opus translators; Sonnet connectives; Opus ledger) — plan `WAVES.md`
+- W31 translating (19-a–19-c), 2026-12-24.
