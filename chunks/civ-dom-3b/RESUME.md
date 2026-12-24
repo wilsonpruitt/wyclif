@@ -217,3 +217,6 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
 - W44 ledger (Opus): 16 verified/confirmed, 1 untraced (the *doctores moderni* on drunkenness); 22 note changes applied.
   538 blank *IV libri* = Book II ch. 13 (note); 539 *ex secunda conclusione* = 533.3 (note). 542.15 *odit* → Bernard's *agit*
   "does evil" (ours, after Bernard; coordinator edited 24-i). 548.1–3 habitual drunkenness "venial": left as printed.
+- W45 done (24-k–24-n, Opus ≈ 0.24M; 60 notes; 17 B rows; 14 glossary rows). Ch. XXIV ends 562.2. Emendations ours:
+  557.11 *convenit* (MS), 558.13 *severitatem*. 561.14 *misercordie* print misprint kept. Plate-read feet 560.40, 561.20.
+  Open: 554.29 Bradwardine *Correlario 23 capituli primi libri*.
