@@ -165,3 +165,6 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
   454.21 = Book II ch. 5 (editor right); 458.14 *et VI* = I ch. XXVI (26-b; note only). 452.16 the editor follows the
   Roman Decretum against Wyclif's (= Friedberg's MSS) *omnes*. Augustine = Sermo 355.4 (confirms MS *volo*).
   Rule kept: chapter-number slips are carried by notes, never by bracketed supplies in the English.
+- W38 done (22-c–22-e, Opus ≈ 0.30M; 72 notes, dense: many corrupt places; 19 B rows; 12 glossary rows). Plates: 463 foot
+  (OCR garbled; read), 468 foot (I p. 66), 468.8 *tn*. MS followed 470.23 *in sanis*. Open: 466.28 MS XXVIII vs editor
+  XVIII; 469.38 *libro proximo de excommunicacione* = Book II?
