@@ -176,3 +176,7 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
 - W39 done (22-f–23-a, Opus ≈ 0.28M; 45 notes; 25 B rows; 19 glossary rows). Ch. XXII ends ~484; XXIII opens 485.
   Emendations ours 476.25 *sub divo*, 483.34 *perceptum*. Open: 480.10 *primo libro capitulo XX* (De mand. div. or Civ. dom.
   I?), 484.27 *in primo capitulo*, 486.27 *mortale* vs the chapter's venial thesis, 486.39 *quartum signaculum* (*Christum*?).
+- W39 connectives: 22 checked, 0 changes.
+- W39 ledger (Opus): 21 verified, 2 editor, 1 untraced; 25 note changes applied. 480.10 = *De mand. div.* ch. 20 (prayer);
+  484.27 *in primo capitulo* = probably the opening of this chapter (Gregory/synod at II ch. 17, p. 246). Ep. 78.9 right
+  (editor wrong). 482.38 *patriam incurrunt* kept as printed ("fall upon the fatherland" construes); Bede's *relinquant* in note.
