@@ -226,3 +226,6 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
   is Augustine's (*De lib. arb.* III.15.44). No corrupt word settled by a source this wave.
 - W46 done (25-a–25-c, Opus ≈ 0.27M; 46 notes; 17 B rows; 17 glossary rows). Ch. XXV opens 562.11 (sin as privation,
   original sin). Emendations ours 564.13 *delecionem*, 565.1 *migraret*. Open: B25b-3 *sophisma magistri* = Lombard II d. 31?
+- W46 connectives: 52 checked, 0 changes.
+- W47 done (25-d–25-f, Opus ≈ 0.19M; 46 notes; 16 B rows; 17 glossary rows). 578.24 *carere* adopted by coordinator
+  (MS *corrc.* no *se*; next sentence needs "lack"). Four supplies ours. Open: B25f-2 "Ezech. XXXIII" = 18:20?
