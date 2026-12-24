@@ -161,3 +161,7 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
   of Parma's gloss on X 3.26.8 (editor's St Bernard wrong); 440.33 MS *Nicolao IV* right. 21-d n1 *Vᵗⁱ* ch. 14 = Book II
   ch. 14 (slip for *IVᵗⁱ*; English keeps "fifth", note carries it). 441.21 Cod. *testamentacioni* (plate) fixed in variants.
   NB: Book II is not in chunks/ — `sources/ia-ocr/latinworks05wycl.txt` (fix ledger prompts).
+- W37 ledger (Opus): 29 verified, 3 editor, 2 untraced; note changes applied. 455.5 *II* → XX holds (note only, no supply);
+  454.21 = Book II ch. 5 (editor right); 458.14 *et VI* = I ch. XXVI (26-b; note only). 452.16 the editor follows the
+  Roman Decretum against Wyclif's (= Friedberg's MSS) *omnes*. Augustine = Sermo 355.4 (confirms MS *volo*).
+  Rule kept: chapter-number slips are carried by notes, never by bracketed supplies in the English.
