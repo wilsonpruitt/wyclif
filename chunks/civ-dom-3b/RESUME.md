@@ -239,3 +239,7 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
   B25d-5 editor's foot wrong, Wyclif right (In Ioh. tr. 27.10).
 - W48 done (25-g–25-i, Opus ≈ 0.24M; 46 notes; 16 B rows; 25 glossary rows). Six emendations ours accepted (card W48;
   591.14 checked by coordinator: merit/reward context). Plates 587 *vescimento*, 588 *Cesar*, 596 *saira* confirmed (print).
+- W48 connectives: 60 checked, 0 changes (*Sed notandum* 588.23, 591.7 = But).
+- W48 ledger (Opus): 15 verified, 1 untraced (B25g-3); 19 note changes applied. B25h-6 "24th conclusion" traced via the
+  MS table of chapters (reg-c 659.36–660.4: ch. 24 has 26 conclusions; the table says *vicesima*). Jac. I, X, XXI … = Jas. 1
+  + 1 John 2–5 (note only). 25-h "blow of temptation" after William of St Thierry's *ictum* (ours).
