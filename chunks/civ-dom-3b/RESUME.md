@@ -173,3 +173,6 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
   (Anselm quoted at 421; note only); 469.38 *libro proximo* = probably Book I ch. 38 (note only). "Gregory" at 464 = Haymo
   hom. 122 → 464.13 *necaverit* rendered after Haymo's *negaverant* "had denied" (ours, coordinator; "slain the Father" is
   impossible). Editor's p. 267 at 471.8 wrong (ch. 36 p. 262): in the note.
+- W39 done (22-f–23-a, Opus ≈ 0.28M; 45 notes; 25 B rows; 19 glossary rows). Ch. XXII ends ~484; XXIII opens 485.
+  Emendations ours 476.25 *sub divo*, 483.34 *perceptum*. Open: 480.10 *primo libro capitulo XX* (De mand. div. or Civ. dom.
+  I?), 484.27 *in primo capitulo*, 486.27 *mortale* vs the chapter's venial thesis, 486.39 *quartum signaculum* (*Christum*?).
