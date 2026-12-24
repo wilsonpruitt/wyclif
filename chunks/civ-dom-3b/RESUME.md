@@ -208,3 +208,8 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
 - W43 connectives: 42 checked, 0 changes.
 - W44 done (24-h–24-j, Opus ≈ 0.31M; 53 notes; 17 B rows; 13 glossary rows). Sin/ignorance/anger section. No bt slips.
   548.11 "gap" in ¶ ranges = hyphen tail line (*conver-|tatur*), no text lost. B2 should look at 547.22 *sed … igitur*.
+- W43 ledger (Opus): 31 verified, 1 editor, 1 untraced (p. 531 *huius V*); 30 note changes applied. 536.8 *quinque
+  psalmorum* confirmed (Gratian De cons. D. 5 c. 24); coordinator also followed Gratian at 536.1 (*rationabilis homo*) and
+  536.6 (*indiscretam … decantationem*) and Gregory *Moralia* 33.29.53 at 531 (*unitas*, *qui enim*) — ours, after the
+  sources. 527.1 *Enchiridion III* = Luke 3 (Aug. Sermo 83.5): note only (title slips kept, like chapter slips).
+  526.12 blank = Book II ch. 13 (note only). Bernard's chapters given in PL (editor uses Basel 1640).

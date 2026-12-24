@@ -43,7 +43,7 @@ But it is argued against the first sense given for knowing whether a man has [ch
 
 ## Notes
 
-[^1]: **S/G/C.** Augustine, *Enchiridion* 94 (Wyclif "15"; the editor: the place is not in the chapter named, rectius ch. 94, Opp. VI 231; LEDGER B24e-1). *Indebitam*: one word across a line in the print (plate). *Oculus mentis*: the intention as the eye of Matt. 6:22 (24-d n. 3). *De condigno*: "by condignity" (its row): mercy is undue in that no one merits it by condignity. Ps. 100:1, Douay (the editor's foot, 528.36). *Conteri*: "be contrite". *Peccatum mortale* by its row.
+[^1]: **S/G/C.** Augustine, *Enchiridion* 94 (Wyclif "15"; the editor: the place is not in the chapter named, rectius ch. 94, Opp. VI 231; LEDGER B24e-1). *Indebitam*: one word across a line in the print (plate). *Oculus mentis*: the intention as the eye of Matt. 6:22 (24-d n. 3). *De condigno*: "by condignity" (its row): mercy is undue in that no one merits it by condignity. Ps. 100:1, Douay (the editor's foot, 528.36), which Augustine cites in the same chapter (PL 40, 275). *Conteri*: "be contrite". *Peccatum mortale* by its row.
 
 [^2]: **T/C.** *Quodlibet*: Cod. *sicut qua sicut quodlibet* (529.8), a doubled start. *Declinante a medio*: swerving from the mean (*medium* by its row, of virtue). *Potencia absoluta*: its row: not even by absolute power can God forgive a sin, however light, without contrition, since the unrepentant sinner would stay obstinate for ever. *Tale enim peccatum*: the venial sin of frailty just described.
 
@@ -53,7 +53,7 @@ But it is argued against the first sense given for knowing whether a man has [ch
 
 [^5]: **C/S/T.** *Ali quo*: so the transcription, one word split (*aliquo*). *Pro isto dando mortali*: "for any mortal [sin] one may assign" (*dando*: assignable). Iscariot's venial sin (he is foreknown) against Paul's blasphemy (he is predestinate): 1 Tim. 1:13, Douay "who before was a blasphemer". *Perpetuam*: the editor's foot glosses *i. e. penam* (530.8). *Reatus*: "liability" (its row). *Illud quod non est*: an infinite sin does not exist, so it is neither forgiven nor commuted.
 
-[^6]: **S/C/T.** Augustine, *Enchiridion* 93 (Wyclif "74"; the editor: recte XCIII, Opp. VI 231; LEDGER B24e-2). *Ad maximum*: not in Augustine's sentence as recalled (to be checked, same row); translated as printed, "toward the greatest" (Latin doubt). *Dampnacio*: "damnation" (CONTEXTUAL row; here the punishment of the damned, which Augustine grades). *Omne*: the foot at 530.15 reports Cod. *omnt*, apparently for *omne peccatum presciti*. *Vero*: "But".
+[^6]: **S/C/T.** Augustine, *Enchiridion* 93 (Wyclif "74"; the editor: recte XCIII, Opp. VI 231; LEDGER B24e-2). *Ad maximum*: not in Augustine, who has *tanto quisque tolerabiliorem ibi habebit damnationem, quanto hic minorem habuit iniquitatem* (PL 40, 275); Wyclif's addition or a corruption; translated as printed, "toward the greatest" (Latin doubt). *Dampnacio*: "damnation" (CONTEXTUAL row; here the punishment of the damned, which Augustine grades). *Omne*: the foot at 530.15 reports Cod. *omnt*, apparently for *omne peccatum presciti*. *Vero*: "But".
 
 [^7]: **C/S.** *Parumper discordetur in loyca*: the doctors differ in their way of speaking, not in sense. *In potencia propinqua*: in proximate potency, the forgiveness that would be owed. Luke 7:47, Douay (second half). *Vocali discrepancia*: "verbal discrepancy".
 
