@@ -180,3 +180,7 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
 - W39 ledger (Opus): 21 verified, 2 editor, 1 untraced; 25 note changes applied. 480.10 = *De mand. div.* ch. 20 (prayer);
   484.27 *in primo capitulo* = probably the opening of this chapter (Gregory/synod at II ch. 17, p. 246). Ep. 78.9 right
   (editor wrong). 482.38 *patriam incurrunt* kept as printed ("fall upon the fatherland" construes); Bede's *relinquant* in note.
+- W40 done (23-b–23-d, Opus ≈ 0.25M; 53 notes; 28 B rows; 15 glossary rows). Four emendations ours accepted (card W40).
+  Apparatus OCR truncations read on the plate: 488.37, 493.28. 492.8 *ingenuiatis* print misprint, kept. Stops 497/499 and
+  490 *in proporcionabilibus* are in the print (both scans) — kept. Open: 488.1 XLII (Wyclif right? I 42-c), 496 *III
+  decretalium tytulo ultimo* (X 3.50?), 497 *ex proximo capitulo*.
