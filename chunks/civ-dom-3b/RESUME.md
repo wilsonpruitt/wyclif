@@ -196,3 +196,5 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
   VI and *Summa Armenorum* unavailable); 29 note changes applied. 509.4 blank = ch. 3 (03-d/e). 507.8 Bernard: *invictum* →
   *iniunctum* + [mind] (ours, after Bernard; coordinator rewrote the English). Isidore at 504.30 = Cyprian *De lapsis* 12.
   23-f ¶¶1–2 are built on Thomas II-II q. 188 a. 8 → CLOSEOUT (mention in a note, not headnote).
+- W42 done (24-a–24-c, Opus ≈ 0.28M; 56 notes; 21 B rows; 15 glossary rows). Ch. XXIV opens 512.21 (review of opinions on
+  sin/penalty; Grosseteste *Dicta* 4). Four emendations ours accepted (card W42). 514.1 *ignominie* to the ledger.
