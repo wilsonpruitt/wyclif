@@ -252,3 +252,5 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
   sign; lost X?), 608.21 John de Deo as glossator of *Non mediocriter*.
 - W49 ledger (Opus): 15 verified, 5 untraced; note changes applied. 604.22 *capitulo proximo* = matter of ch. 24 (note).
   603.5 *theologus vel Trayanus* unsettled (Theophilus conjectured in n12, no English change). 596.34 print order kept.
+- W50 connectives: 38 checked, 1 change (26-c p612 minor premiss → now). Applied.
+- NB apply.py: a LEDGER row with an empty last cell written '| |' (one space) fails its regex; normalised to '|  |' (2 rows, B26a-4/7). W49 re-applied cleanly from pre-apply chunks.
