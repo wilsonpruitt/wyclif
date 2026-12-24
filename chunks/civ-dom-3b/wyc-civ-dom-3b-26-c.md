@@ -55,15 +55,15 @@ From which it is clear that it is not impossible without qualification for a way
 
 [^3]: **C/G.** *Patris sapiencia*: the Son, the wisdom of the Father (cf. *sapiencia incarnata*, 26-a n. 11). *Ex certa consciencia*: against conscience, knowingly (cf. the *ex certa sciencia* row). *Desidia* "slackness", *cultus Dei* "worship of God" (their rows).
 
-[^4]: **S.** *Ut dixi proximo capitulo*: by count ch. 25 (LEDGER B26c-1).
+[^4]: **S.** *Ut dixi proximo capitulo*: in fact ch. 24, 533–536 (24-g ¶1), where Bernard (*De praecepto et dispensatione*), Augustine (*De mendacio* 18, *in hoc errant homines, quod subdunt pretiosa vilioribus*) and Jerome (*Non mediocriter*) are alleged against choosing the lesser good (LEDGER B26c-1).
 
-[^5]: **S/G.** Bernard, *De praecepto et dispensatione* ch. 10 by Wyclif's number; the editor gives no foot (LEDGER B26c-2). The quotation follows the editor's italics. *Proprietarie* "proprietarily" (its row).
+[^5]: **S/G.** Bernard, *De praecepto et dispensatione* ch. 10 by Wyclif's number; the editor gives no foot (LEDGER B26c-2): PL ch. 13 n. 31 (PL 182, 878C), where Bernard quotes back the monks' own words, *Haeccine est illa eo securior, quo arctior; eo certior, quo magis ardua veniendi ad Deum via*. The quotation follows the editor's italics. *Proprietarie* "proprietarily" (its row).
 
 [^6]: **S/C/G.** Ps. 17:4 (Douay). *Damus locum dyabolo*: cf. Eph. 4:27 (Douay "Give not place to the devil"). *Ille autem non laudat … igitur*: the minor premiss, "now"; *non est autem ordo*: continuative, "and". *Ex toto mente* (612.22): so the print, for *tota*; kept. Cf. Matt. 22:37 (Douay "with thy whole mind"). *Gravedo* "gravity" (its row); *criminaliter* "criminally" (the *crimen* row).
 
 [^7]: **C/G.** *Argucia* "subtlety" (its row). *Falsum assumitur pro causa*: what is not a cause taken as a cause. *Deficere / deesse*: "fall short" against "lacking-being" (the *deesse* row): the innocent lacks a work not yet due, but does not fall short of the work due now.
 
-[^8]: **S/C/G.** Gen. 6:9 (Douay); Matt. 19:21 in Wyclif's form *omnia que habes* (Vulgate *quae habes*, Douay "what thou hast"). *Pro signo dato*: *signum* in the schools' sense of an instant, "at a given instant" (our construal). *Civile dominium non stat sine veniali*: argued earlier in the *Summa*, not traced here (LEDGER B26c-3). *Civilitas* "civil standing", *immediate* "without intermediary", *seculum* "the age" (their rows).
+[^8]: **S/C/G.** Gen. 6:9 (Douay); Matt. 19:21 in Wyclif's form *omnia que habes* (Vulgate *quae habes*, Douay "what thou hast"). *Pro signo dato*: *signum* in the schools' sense of an instant, "at a given instant" (our construal). *Civile dominium non stat sine veniali*: argued in this book, ch. 10 (167, *dominium civile sapit inseparabiliter peccatum veniale*) and ch. 8 (121, the poverty of secular lords *quem oportet in purgatorio consumari*); cf. 381 (19-b) and 485 (23-a) (LEDGER B26c-3). *Civilitas* "civil standing", *immediate* "without intermediary", *seculum* "the age" (their rows).
 
 [^9]: **S.** 1 Cor. 13:10 (Douay); Eph. 4:13 (Douay "Until we all meet … unto a perfect man"), with Wyclif's *occurremus* for the Vulgate's *occurramus*.
 
@@ -71,7 +71,7 @@ From which it is clear that it is not impossible without qualification for a way
 
 [^11]: **C/T/G.** *Posse loycum / naturale*: logical / natural possibility. *Potencia* is CONTEXTUAL: here "power". *Data sua* (613.39): so the MS (the editor's foot, *ita cod.*), "his gifts". *Pro tempore signato*: for the designated time.
 
-[^12]: **S/G.** The Beghards: the decree *Ad nostrum* of the Council of Vienne (Clem. 5.3.3; modern form ours) condemns as theirs the article that a man in this life can reach such perfection as to be impeccable and unable to advance further in grace (LEDGER B26c-4). *Tantum meretur pro toto tempore … et pro nulla eius parte*: as much as is possible over the whole time, not in each part. *Inpeccabilitas* "impeccability", *viacio* "wayfaring", *morula* "little while" (their rows).
+[^12]: **S/G.** The Beghards: the decree *Ad nostrum* of the Council of Vienne (Clem. 5.3.3; modern form ours) condemns as theirs the article that a man in this life can reach such perfection as to be impeccable and unable to advance further in grace (Friedberg II, 1184: *quod reddetur penitus impeccabilis, et amplius in gratia proficere non valebit*; LEDGER B26c-4). *Tantum meretur pro toto tempore … et pro nulla eius parte*: as much as is possible over the whole time, not in each part. *Inpeccabilitas* "impeccability", *viacio* "wayfaring", *morula* "little while" (their rows).
 
 [^13]: **C/G.** *Intencio* (*intencione*, *intencionem*): here intension, as *intensissimum* and *intensionem* show (the *intensio* row). *Utrobique* is CONTEXTUAL: here "in both cases", the instant and the little while. *Potencia ordinata / absoluta* (their rows).
 

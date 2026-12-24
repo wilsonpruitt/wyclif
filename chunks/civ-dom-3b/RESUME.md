@@ -254,3 +254,6 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
   603.5 *theologus vel Trayanus* unsettled (Theophilus conjectured in n12, no English change). 596.34 print order kept.
 - W50 connectives: 38 checked, 1 change (26-c p612 minor premiss → now). Applied.
 - NB apply.py: a LEDGER row with an empty last cell written '| |' (one space) fails its regex; normalised to '|  |' (2 rows, B26a-4/7). W49 re-applied cleanly from pre-apply chunks.
+- W50 ledger (Opus): 20 verified, 2 editor, 4 untraced; 27 note changes applied. Ch. 26's "last chapter" mostly = ch. 24
+  (notes corrected). 617.13 *veniali* → *originali* "original sin" (ours, coordinator; MS *capitula* 661). 616.3 → 616.8
+  line fix (n6 + variants). Apparatus: 610.33 plate *pag. 528*; 616.6 Loserth's own slip LIV for LXIV.
