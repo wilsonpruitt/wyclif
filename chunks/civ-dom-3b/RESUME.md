@@ -129,3 +129,8 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
 - W34 done (20-c–20-e, Opus ≈ 0.24M; 40 notes; 26 B rows; 9 glossary rows). Five emendations ours accepted (card W34
   line). Editor's corrupt places 415.29, 419.8 ff., 423.26 as printed + T. 424.18–20 a clause printed twice (dittography;
   translated as printed). Open: 422.16 *VI° capitulo* (6 or 16? lost-X test, B20e-3); 422.2 *Non est peccatum* Isidore?
+- W34 connectives: 26 checked, 0 changes.
+- W33 ledger (Opus): 26 verified, 2 editor, 1 untraced (B20a-1); 21 note changes applied. Thomas corrected: 402.13 =
+  II-II q. 184 a. 3 ad 2; Wyclif's "q. 188" = q. 185 a. 6 ad 3 (English keeps Wyclif's number, note corrects). Augustine
+  Sermo 152.10; lacuna sermon = Sermo 106.4. 411.13 Book I ch. 27 RIGHT (27-a p. 195), editor's p. 143 wrong. Gloss on
+  X 3.35.6 read on the 1582 plate (saved `sources/aux/glossa-plates/`).

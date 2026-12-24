@@ -87,7 +87,7 @@ The major is clear from this, that the civil exercise of lordship of a community
 
 [^1]: **S/C.** The little foxes that destroy the vines: Song 2:15 (Douay "Catch us the little foxes that destroy the vines"), the figure that opened chapter 15, whose *prima astucia* was the first fox (15-a, 263). *Inpossessionatus*: we take the *in-* as intensive, "put in possession", as in *inpropriare*, "appropriate" (its row), not privative: the second fox is the endowed clergy, who claim lordship in common. The two ways: (a) the community has civil lordship and no member has it, as a team carries a stone that no one of them carries; (b) each member has it, but only in common.
 
-[^2]: **S/C.** *Ut diffuse alias exposui*: not identified (no foot; LEDGER B20a-1). *Conferentes pondus cum aliis*: "who contribute to a weight with others", each bearing part of it, so each carries it.
+[^2]: **S/C.** *Ut diffuse alias exposui*: not identified (no foot; LEDGER B20a-1); the same claim is made in passing in the *Sermones* III, sermon 39 (Society ed. p. 325: *comportantes ferunt pondus levius, licet quilibet ferat totum*). *Conferentes pondus cum aliis*: "who contribute to a weight with others", each bearing part of it, so each carries it.
 
 [^3]: **C/G.** *Omne dominium sit dominum dominari*: lordship is nothing but a lord exercising it, so it needs a subject that is a lord. *Accidens non potest migrare de subiecto in subiectum*: the schoolmen's axiom; one accident cannot be shared among many subjects, so each member has his own lordship. *Denominaret formaliter quotlibet eorum*: one lordship would give the name "lord" to any number of them formally. *Dicuntur ad aliquid*: "are said relatively", servant and lord being correlatives in the category of relation.
 
@@ -97,7 +97,7 @@ The major is clear from this, that the civil exercise of lordship of a community
 
 [^6]: **S/C.** Acts 4:32 (Douay; the editor's foot, 406.39). *Alia est sua … alia est eis propria*: so printed; we render *alia* literally ("this other thing"), and the sense is that the religious refuse to call anything theirs in either form of words; *aliqua*, "anything", would be easier. *Habitudo* (CONTEXTUAL): here "respect", the relation by which one has a thing over another. *De iure nature et iure gracie*: *ius* here "right", the title by which head, members and works are one's own.
 
-[^7]: **T/S.** *Sed omne monasterium*: the editor's foot reads *sed omne (sic); hic aliquot verba desunt*, "some words are missing here" (407.12); we translate the print, which construes. *XI capitulo huius Vti et tribus consequentibus*: this book, chs. 11–14 (LEDGER B20a-2). *Sacerdos Christi precipuus*: "a leading priest of Christ", as the *precipui sacerdotes* row; the monastery is one priest as an aggregate person (¶6).
+[^7]: **T/S.** *Sed omne monasterium*: the editor's foot reads *sed omne (sic); hic aliquot verba desunt*, "some words are missing here" (407.12); we translate the print, which construes. *XI capitulo huius Vti et tribus consequentibus*: this book, chs. 11–14 (11-a to 14-g, pp. 173–263; the proof proper is ch. 12; LEDGER B20a-2). *Sacerdos Christi precipuus*: "a leading priest of Christ", as the *precipui sacerdotes* row; the monastery is one priest as an aggregate person (¶6).
 
 [^8]: **S/C/T.** *Methanomice*: "metonymically" (as the *methonomatice* row): house, church and kingdom stand for the persons in them. *III huius XLIII capitulo*: the third book of the *Summa*, *De civ. dom.* I ch. 43 (the editor's foot, 407.17: *De Civili Dominio* I, p. 358 seqq.; our 43-a; LEDGER B20a-3). *Proprietas*: here a property of the community, not ownership. *Communitatem subiecti tali forme*: so printed; *subiecti* does not construe, and we read *subiectum*, "as subject" (our emendation).
 
@@ -117,7 +117,7 @@ The major is clear from this, that the civil exercise of lordship of a community
 
 [^16]: **T/C.** *Minor autem ex hoc*: the editor's foot adds *patet* (409.34, *Adde: patet*), and we supply "[is clear]". *Partes integrales*: "integral parts" (the *pars integralis* row): the community's civil lordship is made up of the members' lordships, so each member has one. *Tribus primis racionibus*: the three arguments of ¶¶2–4. *Deterioracio*: "worsening" (its row): no dispensation can make a state worse.
 
-[^17]: **S/G.** *Capitulo VI huius V*: this book, ch. 6 (06-c, p. 87, on Jerome's Egyptian monk; LEDGER B20a-4). *Sentencia* (CONTEXTUAL): here "teaching". *Patriarche religionum*: the founders of the orders (its row). *Inficit*: "infects" (the *inficere* row).
+[^17]: **S/G.** *Capitulo VI huius V*: this book, ch. 6 (06-c, pp. 87–88: Jerome to Eustochium on the Egyptian monk buried with his money, and Gregory's Isaac; LEDGER B20a-4). *Sentencia* (CONTEXTUAL): here "teaching". *Patriarche religionum*: the founders of the orders (its row). *Inficit*: "infects" (the *inficere* row).
 
 ## Transcription notes
 
