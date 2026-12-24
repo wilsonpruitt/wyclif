@@ -205,3 +205,6 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
 - W43 done (24-d–24-g, Opus ≈ 0.25M; 57 notes; 32 B rows; 15 glossary rows). bt fix 530.4 *aliquo* (split; relatin 24-e;
   p530 decisions re-keyed 200→199, 302→301). 535 *Christis* = print misprint, kept. Bernard *languor inercie* inertness,
   *transgressio* breach (vs *prevaricacio*). bible.py Douay 1 Sam. 15:22 has "fat or rams" (source typo) → CLOSEOUT.
+- W43 connectives: 42 checked, 0 changes.
+- W44 done (24-h–24-j, Opus ≈ 0.31M; 53 notes; 17 B rows; 13 glossary rows). Sin/ignorance/anger section. No bt slips.
+  548.11 "gap" in ¶ ranges = hyphen tail line (*conver-|tatur*), no text lost. B2 should look at 547.22 *sed … igitur*.
