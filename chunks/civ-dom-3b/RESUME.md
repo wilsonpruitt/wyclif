@@ -233,3 +233,7 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
 - W46 ledger (Opus): 6 verified, 9 editor (checked), 1 probable, 1 untraced; 21 note changes + 2 hand edits. *Sophisma
   magistri* = Lombard (Wyclif names him, *Trialogus* III.26 p. 220). Scotus II d. 32 q. un. confirmed (*amissa*). 572.13
   *componitur* → Hugh's *quaeritur* "sought" (ours, after Hugh). Editor's italics for the Scotus report left (editor's call).
+- W47 ledger (Opus): 14 verified, 1 editor, 1 untraced (Grosseteste's work); note changes applied. "Ezech. XXXIII" =
+  Ezek. 18:20 (note only). Doctor Profundus = Bradwardine *De causa Dei* I.34; *reduxi* = *De ente* II tr. 3 ch. 15.
+  English fixed after sources: 25-d "first being" (Grosseteste's *esse primum*), 25-e "regeneration" (Augustine).
+  B25d-5 editor's foot wrong, Wyclif right (In Ioh. tr. 27.10).
