@@ -7,11 +7,11 @@ editor: Johann Loserth
 year: 1904
 pages: "621.23–625.3"
 divisions: "cap. 26 (heading 'CAPITULUM VICESIMUM SEXTUM.' at 603.0); part 6 of 7, split at the editor's ¶ (CONVENTIONS §1)"
-latin_source: B+ (blind transcription, checked against Fordham and the vote)
+latin_source: B+ (blind transcription, checked against the two-scan vote; no Fordham)
 witnesses: [decivilidominio04wycl, latinworks07wycl]
-check: "1106 words; 1041 confirmed by Fordham or the vote; 63 runs stood by rule (both witnesses garbled); 2 read on the plate (see Transcription notes)"
+check: "1106 words; 1041 confirmed by the vote; 63 runs stood by rule (both witnesses garbled); 2 read on the plate (see Transcription notes)"
 italics: none
-plates: "archive.org latinworks07wycl, leaves n266–n270 (printed p. = leaf − -355)"
+plates: "archive.org latinworks07wycl, leaves n266–n270 (printed p. = leaf + 355)"
 status: draft
 ---
 

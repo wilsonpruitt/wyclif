@@ -7,11 +7,11 @@ editor: Johann Loserth
 year: 1904
 pages: "385.1–389.38"
 divisions: "cap. 19 (heading 'CAPITULUM NONUMDECIMUM.' at 377.0); part 3 of 7, split at the editor's ¶ (CONVENTIONS §1)"
-latin_source: B+ (blind transcription, checked against Fordham and the vote)
+latin_source: B+ (blind transcription, checked against the two-scan vote; no Fordham)
 witnesses: [decivilidominio04wycl, latinworks07wycl]
-check: "1462 words; 1379 confirmed by Fordham or the vote; 67 runs stood by rule (both witnesses garbled); 16 read on the plate (see Transcription notes)"
+check: "1462 words; 1379 confirmed by the vote; 67 runs stood by rule (both witnesses garbled); 16 read on the plate (see Transcription notes)"
 italics: none
-plates: "archive.org latinworks07wycl, leaves n30–n34 (printed p. = leaf − -355)"
+plates: "archive.org latinworks07wycl, leaves n30–n34 (printed p. = leaf + 355)"
 status: translated
 ---
 

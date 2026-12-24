@@ -7,11 +7,11 @@ editor: Johann Loserth
 year: 1904
 pages: "574.1–578.29"
 divisions: "cap. 25 (heading 'CAPITULUM VICESIMUM QUINTUM.' at 562.0); part 4 of 11, split at the editor's ¶ (CONVENTIONS §1)"
-latin_source: B+ (blind transcription, checked against Fordham and the vote)
+latin_source: B+ (blind transcription, checked against the two-scan vote; no Fordham)
 witnesses: [decivilidominio04wycl, latinworks07wycl]
-check: "1518 words; 1487 confirmed by Fordham or the vote; 29 runs stood by rule (both witnesses garbled); 2 read on the plate (see Transcription notes)"
+check: "1518 words; 1487 confirmed by the vote; 29 runs stood by rule (both witnesses garbled); 2 read on the plate (see Transcription notes)"
 italics: none
-plates: "archive.org latinworks07wycl, leaves n219–n223 (printed p. = leaf − -355)"
+plates: "archive.org latinworks07wycl, leaves n219–n223 (printed p. = leaf + 355)"
 status: draft
 ---
 

@@ -95,3 +95,13 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
 
 ## Stage 7 (Opus translators; Sonnet connectives; Opus ledger) — plan `WAVES.md`
 - W31 translating (19-a–19-c), 2026-12-24.
+- W31 done (19-a–19-c, Opus ≈ 0.33M; 52 notes; 31 B rows, 15 editor / 16 to-verify; 23 glossary props → 22 rows, the
+  vice *cupiditas* conformed to the 2026-11-09 row "cupidity" (tag `cupido`) instead). Emendations ours: 382.23 *in
+  sufficienti*; 388.7 the editor's *se pro Christo ymmo ad [mortem]*. Doubts kept as printed: *contra tales* 379.4/384.19,
+  *notative* 385.16/26, *nostro dominio* 383.17. Apparatus OCR fixes: 380.22 Cod. *sed*; p. 382 foot "39" = l. 19.
+  Open: Gregory 389.37 *necessarium* vs *aeterni* (B19c-10); *Bertrandus* 377.10 (B19a-2).
+- W32 translating; W31 connectives (Sonnet) + ledger (Opus) + first-chunk review of 19-a (Opus) running.
+- W31 connectives: 38 checked, 2 changes (19-a 378 *nedum … sed* "but"; 19-b 383 *Dico autem* "And"). Applied.
+- First-chunk review of 19-a (fresh Opus, `_review/FIRST-CHUNK-19a.md`): 0 connective/sense/syntax errors; 2 tag fixes
+  (*cupiditas* → cupidity, `argumentum-topicum`), *Magi*, headnote claim corrected + under 200 words. Applied. Template
+  front-matter slip ("Fordham", "leaf − -355") fixed in 74 chunks. `CLOSEOUT-TODO.md` started.

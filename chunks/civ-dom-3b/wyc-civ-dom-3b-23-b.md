@@ -7,11 +7,11 @@ editor: Johann Loserth
 year: 1904
 pages: "487.30–491.37"
 divisions: "cap. 23 (heading 'CAPITULUM VICESIMUM TERTIUM.' at 485.0); part 2 of 7, split at the editor's ¶ (CONVENTIONS §1)"
-latin_source: B+ (blind transcription, checked against Fordham and the vote)
+latin_source: B+ (blind transcription, checked against the two-scan vote; no Fordham)
 witnesses: [decivilidominio04wycl, latinworks07wycl]
-check: "1261 words; 1239 confirmed by Fordham or the vote; 16 runs stood by rule (both witnesses garbled); 6 read on the plate (see Transcription notes)"
+check: "1261 words; 1239 confirmed by the vote; 16 runs stood by rule (both witnesses garbled); 6 read on the plate (see Transcription notes)"
 italics: none
-plates: "archive.org latinworks07wycl, leaves n132–n136 (printed p. = leaf − -355)"
+plates: "archive.org latinworks07wycl, leaves n132–n136 (printed p. = leaf + 355)"
 status: draft
 ---
 
