@@ -213,3 +213,7 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
   536.6 (*indiscretam … decantationem*) and Gregory *Moralia* 33.29.53 at 531 (*unitas*, *qui enim*) — ours, after the
   sources. 527.1 *Enchiridion III* = Luke 3 (Aug. Sermo 83.5): note only (title slips kept, like chapter slips).
   526.12 blank = Book II ch. 13 (note only). Bernard's chapters given in PL (editor uses Basel 1640).
+- W44 connectives: 45 checked, 0 changes (547.22 *sed* = but, confirmed).
+- W44 ledger (Opus): 16 verified/confirmed, 1 untraced (the *doctores moderni* on drunkenness); 22 note changes applied.
+  538 blank *IV libri* = Book II ch. 13 (note); 539 *ex secunda conclusione* = 533.3 (note). 542.15 *odit* → Bernard's *agit*
+  "does evil" (ours, after Bernard; coordinator edited 24-i). 548.1–3 habitual drunkenness "venial": left as printed.
