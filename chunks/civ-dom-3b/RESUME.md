@@ -261,3 +261,4 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
   opens 626. *testamentum* = testament throughout ch. 27 (card W51). *pompa*, *conveniencia* CONTEXTUAL. Print misprints
   *Iuxuriam* 625, *Christana* 631, *proribus* 632 kept (ruled at stage 6). 627 *Joh. XV et quatuor sequentibus* (XIII?).
 - W52 (27-c–27-f) and W53 (reg-a–reg-d, the MS table of chapters 648–662) launched together (independent).
+- W51 connectives: 36 checked; 1 proposed (631.39 sed→now) rejected by coordinator (adversative; ideo answers its own quia). 0 changes.
