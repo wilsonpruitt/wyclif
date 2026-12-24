@@ -39,11 +39,11 @@ Here it can be said that the assumption is true, but the conclusion does not fol
 
 [^1]: **C.** *Non secundo modo loquendo de veniali*: the foreknown man's venial sin is venial in the third sense only, and it is mortal in the third sense of mortal (520.39). *Nec non*: "and also". *Effective*: by what it brings about, death.
 
-[^2]: **S.** Ps. 31:1, Douay ("Blessed are they whose iniquities are forgiven, and whose sins are covered"), the second half. The gloss on the verse: the saying is to be found in the *Glossa* or Lombard on Ps. 31 (to be checked, LEDGER B24c-1). Grosseteste, *Dicta* 4 (LEDGER B24b-1).
+[^2]: **S.** Ps. 31:1, Douay ("Blessed are they whose iniquities are forgiven, and whose sins are covered"), the second half. The gloss on the verse: the saying is not in Lombard on Ps. 31:1, and the *Glossa* was not checked; it is Augustine's as Gratian gives it, D. 25 d.p. c. 3 § 4 (PL 187, 146B: *Nullum peccatum est adeo veniale, quod non fiat criminale, dum placet*), and Grosseteste quotes it in the same *Dictum* 4, *Nullum peccatum est ita veniale quin fiat mortale dum placet* (LEDGER B24c-1). Grosseteste, *Dicta* 4 (LEDGER B24b-1).
 
-[^3]: **S.** Augustine, *Tract. in Ioh.* 12 (the editor's place at 516.18; LEDGER B24a-6). *De decem chordis*: Augustine's Sermon 9 (the editor: Opp. V 53; LEDGER B24c-2); Wyclif's "chapter 6".
+[^3]: **S.** Augustine, *Tract. in Ioh.* 12 (the editor's place at 516.18; LEDGER B24a-6). *De decem chordis*: Augustine's Sermon 9 (the editor: Opp. V 53; LEDGER B24c-2), ch. 11 §17 in PL 38, 88, with the sands that sink the ship and the drops of rain; the words quoted, *minuta peccata plura si negligantur occidunt*, are those of *Tract. in Ioh.* 12.14 (PL 35, 1492); Wyclif's "chapter 6".
 
-[^4]: **C.** *Ideo dicit quod … sed quod …*: both clauses depend on *dicit*. *Complacencia*: "complacency", delight taken in the sin. *Nam omne … sed …*: the minor premiss, "now"; the conclusion, that the once venial sin is now mortal, is left to the reader.
+[^4]: **C.** *Ideo dicit quod … sed quod …*: both clauses depend on *dicit*. *Grandibus et letalibus*: Augustine's *lethalibus et grandibus peccatis*, *Tract. in Ioh.* 12.14. *Complacencia*: "complacency", delight taken in the sin. *Nam omne … sed …*: the minor premiss, "now"; the conclusion, that the once venial sin is now mortal, is left to the reader.
 
 [^5]: **C.** *Iuxta dicta*: cf. 23-a, that one in mortal sin sins in all he does. *Fingibile*: "conceivable". *Sed non est fingibile*: the minor premiss, "now".
 
@@ -65,9 +65,9 @@ Here it can be said that the assumption is true, but the conclusion does not fol
 
 [^14]: **T/C.** *Convetitum*: read as *in vetitum*, "to the forbidden [thing]" (Latin doubt; the print stands). *Quod foret omnino mortale*: "which would be altogether mortal". *Ex hoc enim excusat nos ignorancia quod in penam peccati ignoramus*: our ignorance excuses because it is itself a penalty of sin; Adam had none.
 
-[^15]: **S/C.** Thomas, *De malo*, as printed "part 2, question 3"; the question whether the first man could sin venially in the state of innocence is *De malo* q. 7 a. 7 (to be checked, LEDGER B24c-3). *Sentencia*: "teaching" (the CONTEXTUAL row: the position held, not a judicial sentence).
+[^15]: **S/C.** Thomas, *De malo*, as printed "part 2, question 3"; the question whether the first man could sin venially in the state of innocence is *De malo* q. 7 a. 7, where Thomas holds that while that state lasted Adam *nullo modo poterat peccatum veniale committere*, though he denies that our venial sins would have been mortal in him for the excellence of his state (LEDGER B24c-3). *Sentencia*: "teaching" (the CONTEXTUAL row: the position held, not a judicial sentence).
 
-[^16]: **T/S.** *Negandum esset*: the editor marks words missing here (524.32: *hic aliquot verba desunt*); translated as printed, the gap shown. *Gravabitur nomini genus peccati*: as printed, "the kind of sin will be aggravated in its name" (Latin doubt). Augustine, *Contra Faustum* XXII.26–27 (the editor: Opp. VIII 378; LEDGER B24c-4). *Citra mentis consensum*: "short of the mind's consent".
+[^16]: **T/S.** *Negandum esset*: the editor marks words missing here (524.32: *hic aliquot verba desunt*); translated as printed, the gap shown. *Gravabitur nomini genus peccati*: as printed, "the kind of sin will be aggravated in its name" (Latin doubt). Augustine, *Contra Faustum* XXII.26–27 (the editor: Opp. VIII 378; XXII.27, PL 42, 418: *peccatum est, factum vel dictum vel concupitum aliquid contra aeternam legem*; that one word or deed may be sin or not is Wyclif's inference; LEDGER B24c-4). *Citra mentis consensum*: "short of the mind's consent".
 
 ## Transcription notes
 

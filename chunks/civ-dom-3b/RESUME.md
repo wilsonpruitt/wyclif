@@ -198,3 +198,7 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
   23-f ¶¶1–2 are built on Thomas II-II q. 188 a. 8 → CLOSEOUT (mention in a note, not headnote).
 - W42 done (24-a–24-c, Opus ≈ 0.28M; 56 notes; 21 B rows; 15 glossary rows). Ch. XXIV opens 512.21 (review of opinions on
   sin/penalty; Grosseteste *Dicta* 4). Four emendations ours accepted (card W42). 514.1 *ignominie* to the ledger.
+- W42 connectives: 43 checked, 0 changes.
+- W42 ledger (Opus): 9 verified, 8 editor, 3 untraced; 32 note changes applied. Grosseteste *Dicta* 4 verified (local
+  transcript): *dissuasa venialia* confirms 520.6. *Enchiridion* 81 → 514.1 *ignorancie* and 513.36 *nondum videndo*
+  rendered (ours, after Augustine; coordinator edited 24-a). 518.29 *affirmantur / sine discrimine* kept as printed (construes).
