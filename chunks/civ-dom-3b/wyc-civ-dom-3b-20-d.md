@@ -49,7 +49,7 @@ The first part is clear from this, that every work of mercy is a work of relievi
 
 [^3]: **S/T.** 1 Thess. 5:17 and John 11:21 (Douay); the manuscript cites *Joh. X* (418.16). *Ille enim continue bene orat, qui continue bene vivit*: unattributed here, a commonplace of the expositors. *Insinuative*: "by suggestion" (the *insinuativus (peticio)* row), against the *insinuativus* row's "implied".
 
-[^4]: **S/C.** Hugh of St Victor, *De modo orandi* (the editor's foot, 418.18: Migne p. 980; LEDGER B20d-2): his third species of prayer, *insinuatio*. *Quam dividit in tria*: the three parts are not given; the text passes at once to direct begging, and words may have been lost. *Suffragium*: "aid" (its row), here the help a beggar asks; not the church's suffrages.
+[^4]: **S/C.** Hugh of St Victor, *De modo orandi* (the editor's foot, 418.18: Migne p. 980; LEDGER B20d-2): his third species of prayer, *insinuatio*, after *supplicatio* and *postulatio* (c. 2, PL 176, 979C). Chapter 3 divides it by fear, trust and contempt (*timore, fiducia, contemptu*), and its example of insinuation by fear is Martha's John 11:21 (PL 176, 980D–981A). *Quam dividit in tria*: the three parts are not given; the text passes at once to direct begging, and words may have been lost. *Suffragium*: "aid" (its row), here the help a beggar asks; not the church's suffrages.
 
 [^5]: **G/C.** *Distrahens*: "diminishing" (the row: a qualifier that takes away from what it qualifies, as "dead" from "man"). "God" is no such qualifier, so "a beggar with respect to God" yields "a beggar simply". *Spiritualiter autem*: the step that brings the new premiss to bear, "now".
 
@@ -57,7 +57,7 @@ The first part is clear from this, that every work of mercy is a work of relievi
 
 [^7]: **C.** *Servos languidos et merentes*: "servants, sick and mourning", taking *merentes* as *maerentes*; read as *merentes*, "earning", it would set the wage-earner beside the sick. *Abieccius*: "more abject" (cf. the *abieccio* row).
 
-[^8]: **S.** Bernard, sermon on All Saints (the editor's foot, 419.4: Opp. p. 281; LEDGER B20d-3); Augustine and Chrysostom are named without a place (LEDGER B20d-4). *IVᵒ capitulo huius Vᵗⁱ*: this book, ch. 4, Bernard on Christ's choice of the stable (04-c; LEDGER B20c-7); *iste*, "he", is Bernard.
+[^8]: **S.** Bernard, sermon 1 on All Saints, 2: *mendici sumus, in praebenda Dei viventes* (PL 183, 453D; the editor's foot, 419.4: Opp. p. 281; LEDGER B20d-3); Augustine and Chrysostom are named without a place (LEDGER B20d-4). For Augustine compare *Enarr. in Ps.* 39.28, where Christ's body is *unus mendicus, unus pauper*, with 2 Cor. 8:9 (PL 36, 451), and *Sermo* 83.2 (20-c n. 12); Chrysostom's place is not found. *IVᵒ capitulo huius Vᵗⁱ*: this book, ch. 4, Bernard on Christ's choice of the stable (04-c; LEDGER B20c-7); *iste*, "he", is Bernard.
 
 [^9]: **T/S.** The editor's foot (419.8) marks the text that follows *Jerusalem* as almost wholly corrupt; translated as printed. *Hic manentes civitati*: Heb. 13:14 (the editor's foot, 419.9), *non habemus hic manentem civitatem*, "we have not here a lasting city" (Douay); we construe *manenti*, "the city that abides here". Matt. 2:2 (Douay). *Deferentes*: so printed, "carrying down", which does not construe with *civitatem*; we read *deserentes*, "forsaking" (our emendation). *In oppido domus panis*: Bethlehem, "house of bread". *Satisfactorie*: "by satisfaction", the merit that pays for the race.
 
@@ -71,7 +71,7 @@ The first part is clear from this, that every work of mercy is a work of relievi
 
 [^14]: **S/C.** Augustine, *Sermones de verbis Domini* 3 (the editor's foot, 420.30: Opp. V, Appendix p. 441, among the sermons the editors set apart; LEDGER B20d-5). *Iure*: "right" (the *ius* row), the title to what he holds; *occupat*, "occupies" (its row), holding in fact. ¶4 proves the two parts of this corollary in turn.
 
-[^15]: **S/T.** The *De excellentia virginis Mariae* is Eadmer's, ascribed to Anselm, and the passage stands in ch. 7, not 8 (the editor's foot, 421.2: Migne PL 159, 569; LEDGER B20d-6). *Si episcopus*: C. 3 q. 2 c. 8 (the editor's foot, 421.13: *Cap. VIII*, Gratian; the modern form is ours; LEDGER B20d-7). *Tutorum et curatorum*: the Roman law's guardians and curators of wards. *Clericus*: the manuscript reads *clerico* (420.38). *Preposito*: "superior" (the *prepositus* row).
+[^15]: **S/T.** The *De excellentia virginis Mariae* is Eadmer's, ascribed to Anselm, and the passage stands in ch. 6 of Migne's text, *De gaudio resurrectionis*, not 8 (PL 159, 569C; the editor's foot, 421.2, gives ch. 7; LEDGER B20d-6). *Si episcopus*: C. 3 q. 2 c. 8 (the editor's foot, 421.13: *Cap. VIII*, Gratian; the modern form is ours; LEDGER B20d-7). The canon *Si episcopus* is Felix I's, and the words quoted are Gratian's second part of it (*II Pars. Gratian.*, Friedberg I, 610; PL 187, 671B). *Tutorum et curatorum*: the Roman law's guardians and curators of wards. *Clericus*: the manuscript reads *clerico* (420.38). *Preposito*: "superior" (the *prepositus* row).
 
 ## Transcription notes
 

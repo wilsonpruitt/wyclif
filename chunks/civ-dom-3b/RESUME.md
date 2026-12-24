@@ -134,3 +134,7 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
   II-II q. 184 a. 3 ad 2; Wyclif's "q. 188" = q. 185 a. 6 ad 3 (English keeps Wyclif's number, note corrects). Augustine
   Sermo 152.10; lacuna sermon = Sermo 106.4. 411.13 Book I ch. 27 RIGHT (27-a p. 195), editor's p. 143 wrong. Gloss on
   X 3.35.6 read on the 1582 plate (saved `sources/aux/glossa-plates/`).
+- W34 ledger (Opus): 22 verified, 1 editor, 3 untraced; 25 note changes applied. Rulings: 415.25–29 follow Bernard Ep. 7.4
+  *quoniam et non possidere licet* (editor's correction set aside); 414.34 *sordes* for *sortes* after the Hildebert-ascribed
+  sermon *Ad monachos* (PL 171 s. 119) — both ours, T notes (fix agent on 20-c). 417.32 *reddo* (Aug. Sermo 123.5) noted only.
+  422.16 *VI°*: fits neither ch. 6 nor 16; note points to chs. 11 and 13.
