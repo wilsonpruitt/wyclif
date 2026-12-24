@@ -237,3 +237,5 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
   Ezek. 18:20 (note only). Doctor Profundus = Bradwardine *De causa Dei* I.34; *reduxi* = *De ente* II tr. 3 ch. 15.
   English fixed after sources: 25-d "first being" (Grosseteste's *esse primum*), 25-e "regeneration" (Augustine).
   B25d-5 editor's foot wrong, Wyclif right (In Ioh. tr. 27.10).
+- W48 done (25-g–25-i, Opus ≈ 0.24M; 46 notes; 16 B rows; 25 glossary rows). Six emendations ours accepted (card W48;
+  591.14 checked by coordinator: merit/reward context). Plates 587 *vescimento*, 588 *Cesar*, 596 *saira* confirmed (print).
