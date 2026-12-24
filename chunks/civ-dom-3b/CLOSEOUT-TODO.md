@@ -3,3 +3,4 @@
 - 19-a headnote: rewrite the chs. XX–XXVII sentence from the translated chapters (first-chunk review, 2026-12-24).
 - Per wave: grep finished chunks for a term ruled later (first-chunk review: *cupiditas* "desire" in 19-a predated W31).
 - 20-b: print *consilia*, gloss *concilia*, English 'councils': check a T note says so.
+- Apparatus OCR dropped two feet on p. 440 (found on the plate by W36). Located cause: before close, compare each page's foot-note count (plate) against the brief's apparatus — mechanical check of the OCR foot, not a repass of translations.

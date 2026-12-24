@@ -147,3 +147,7 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
   29 note changes applied. 435.28 blank chapter = XIX (19-d p. 391, *Causam*/*Novit*); note carries it, no supply.
   Wyclif counts Gratian's D. 3 dictum as "D. 2" three times (430.33, 434.34 MS, 435.5): his count, not a lost stroke.
   *Neque enim* = Aug. *De bono coniugali* 14.16 (*ruri paterno*; Wyclif *iuri*). Civis etymology from the *Catholicon*.
+- W36 done (21-d–21-g, Opus ≈ 0.30M; 58 notes; 50 B rows; 18 glossary rows). bt fix 436.16 stray stop (relatin 21-d).
+  p. 440 apparatus gap (OCR missed 440.14, 440.33 feet; added from the plate) → CLOSEOUT foot-count check.
+  442.31 *Licet sacerdoti … habere uxorem* translated plainly (Wyclif: marriage lawful, civil property not; C note).
+  Supplies 440.6, 447.26 [not]; 450.2 *procurare* ours. 449.27 *triplex glosa* (editor *duplex*) → 21-h may settle.
