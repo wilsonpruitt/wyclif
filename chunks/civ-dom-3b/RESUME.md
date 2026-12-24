@@ -142,3 +142,8 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
   a term of law). bt fix 427.4 *alicui* (folio bar; relatin 21-a). Supplies 428.32 [not] (ours), 428.4 [folly] (editor);
   425.32 *una civitas* (editor's proposal); 433.33 MS *ut plures*. *ius nature* split ruled by sense (card W35).
   Open: 435.28 blank chapter no. (→ ch. 19?), 435.5 *decretum IIᵃ* (= D. 3?), 432.33 "Opp. I, 217" for Enchiridion.
+- W35 connectives: 35 checked, 0 changes.
+- W35 ledger (Opus): 25 verified, 5 editor, 4 untraced (the Archdeacon's *Rosarium* unavailable: B21b-3/5/6/8/10, B21c-11/12);
+  29 note changes applied. 435.28 blank chapter = XIX (19-d p. 391, *Causam*/*Novit*); note carries it, no supply.
+  Wyclif counts Gratian's D. 3 dictum as "D. 2" three times (430.33, 434.34 MS, 435.5): his count, not a lost stroke.
+  *Neque enim* = Aug. *De bono coniugali* 14.16 (*ruri paterno*; Wyclif *iuri*). Civis etymology from the *Catholicon*.
