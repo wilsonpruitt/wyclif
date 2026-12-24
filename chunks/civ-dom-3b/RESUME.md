@@ -257,3 +257,7 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
 - W50 ledger (Opus): 20 verified, 2 editor, 4 untraced; 27 note changes applied. Ch. 26's "last chapter" mostly = ch. 24
   (notes corrected). 617.13 *veniali* → *originali* "original sin" (ours, coordinator; MS *capitula* 661). 616.3 → 616.8
   line fix (n6 + variants). Apparatus: 610.33 plate *pag. 528*; 616.6 Loserth's own slip LIV for LXIV.
+- W51 done (26-f–27-b, Opus ≈ 0.29M; 48 notes; 21 B rows; 20 glossary rows). Ch. XXVI ends ~626; XXVII (testaments)
+  opens 626. *testamentum* = testament throughout ch. 27 (card W51). *pompa*, *conveniencia* CONTEXTUAL. Print misprints
+  *Iuxuriam* 625, *Christana* 631, *proribus* 632 kept (ruled at stage 6). 627 *Joh. XV et quatuor sequentibus* (XIII?).
+- W52 (27-c–27-f) and W53 (reg-a–reg-d, the MS table of chapters 648–662) launched together (independent).
