@@ -168,3 +168,8 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
 - W38 done (22-c–22-e, Opus ≈ 0.30M; 72 notes, dense: many corrupt places; 19 B rows; 12 glossary rows). Plates: 463 foot
   (OCR garbled; read), 468 foot (I p. 66), 468.8 *tn*. MS followed 470.23 *in sanis*. Open: 466.28 MS XXVIII vs editor
   XVIII; 469.38 *libro proximo de excommunicacione* = Book II?
+- W38 connectives: 43 checked, 0 changes.
+- W38 ledger (Opus): 17 verified, 1 editor, 1 untraced (Bernard on Abelard); 21 note changes applied. 466.28 XXVIII = ch. XX
+  (Anselm quoted at 421; note only); 469.38 *libro proximo* = probably Book I ch. 38 (note only). "Gregory" at 464 = Haymo
+  hom. 122 → 464.13 *necaverit* rendered after Haymo's *negaverant* "had denied" (ours, coordinator; "slain the Father" is
+  impossible). Editor's p. 267 at 471.8 wrong (ch. 36 p. 262): in the note.

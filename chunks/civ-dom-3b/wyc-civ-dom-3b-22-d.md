@@ -51,7 +51,7 @@ And it is likewise with the rich man who procures or maintains such an almsman b
 
 [^1]: **C/G.** *Nedum … verum*: "not only … but" (the *nedum* row). The harms: no merit for himself or for the one prayed for; the goods of grace withheld; or the other made worse. *Peiorare*: "make worse" (its row), kept apart from *deteriorare*, "worsen", below (the *peyoracio / deterioracio* ruling).
 
-[^2]: **S/C.** *XLII capitulo libri III*: *De civ. dom.* I ch. 42 (the editor's foot, 466.26: p. 335 ff.; our `civ-dom-1` 42; LEDGER B22d-1). *Primo libro*: by Wyclif's count *De mandatis divinis*; *XXVIII huius V*: so the manuscript, the editor's foot (466.28) proposing XVIII (*vide supra*); both to be checked, with Anselm's saying (perhaps *Cur Deus homo* I.11, sin as not rendering God his due) (LEDGER B22d-2). *Sed omnis peccator*: the minor, "now".
+[^2]: **S/C.** *XLII capitulo libri III*: *De civ. dom.* I ch. 42 (the editor's foot, 466.26: p. 335 ff.; our `civ-dom-1` 42, at 341–343: every work done in mortal sin swerves from justice; LEDGER B22d-1). *Primo libro*: by Wyclif's count *De mandatis divinis*; *XXVIII huius V*: so the manuscript, the editor's foot (466.28) proposing XVIII (*vide supra*); but the book has only 27 chapters, and ch. 18 (362) speaks of theft as a wrong to God and all his members without Anselm; Anselm's saying stands in ch. 20 (421, 20-d n. 15), that the sinner who keeps using God's creatures *iniusticiam Deo, et Dei creature violenciam intulit*, so XX is probably meant, the VIII perhaps from Anselm's chapter cited there (Latin doubt). The place in *De mandatis divinis* is not located (LEDGER B22d-2). *Sed omnis peccator*: the minor, "now".
 
 [^3]: **S/G.** Rom. 13:8 (Douay): the debt of love makes withheld help a wrong. *Pars integralis*: its row. *Prescitus*: "the foreknown", those God foreknows will be damned (its row). *Orator*: CONTEXTUAL, "bedesman", one who prays for another (its row); so through this chunk. *Si autem*: adversative, "but".
 
@@ -61,7 +61,7 @@ And it is likewise with the rich man who procures or maintains such an almsman b
 
 [^6]: **S/G.** Gregory, *Regula pastoralis* I.11 (the editor's foot, 467.17: *l. c. cap. XI*; LEDGER B22d-3). *Regimen*: "rule" (its row).
 
-[^7]: **S/G.** Gregory, *Registrum* I.25, the synodal letter to John of Constantinople, Eulogius of Alexandria and the other patriarchs (the editor's foot, 467.20: *Opp.* II, 507; 467.26: "loosely quoted"; LEDGER B22d-4); it repeats sentences of *Regula pastoralis* I.10. *Antistes*: "bishop" (its row). *Plebs fidelium*: "the people of the faithful" (the *plebs (fidelium)* row).
+[^7]: **S/G.** Gregory, *Registrum* I.25, the synodal letter to John of Constantinople, Eulogius of Alexandria and the other patriarchs (the editor's foot, 467.20: *Opp.* II, 507; 467.26: "loosely quoted"; PL 77, 468C–469A; LEDGER B22d-4); it repeats sentences of *Regula pastoralis* I.10. *Antistes*: "bishop" (its row). *Plebs fidelium*: "the people of the faithful" (the *plebs (fidelium)* row).
 
 [^8]: **C/G.** *Tercio*: the third of the three conclusions announced at 465.13, drawn as a corollary from Gregory. *Elemosinario oratore*: the endowed cleric as the lord's almsman bound to pray for him, "almsman" and "bedesman" by their rows. *Ministerium collatum*: the endowment conferred for his ministry (the *ministerium* row), to be turned to other pious uses. *Correlarium*: its row.
 
@@ -73,7 +73,7 @@ And it is likewise with the rich man who procures or maintains such an almsman b
 
 [^12]: **C/G.** *Racio*: "aspect" (its row). *Incomparabilem comparacione*: so printed, "incomparable by comparison": the harm and the profit cannot be measured against each other. *In genere*: "in kind". *Bonos exercitant*: the wicked exercise the good, as by trials.
 
-[^13]: **S/C.** *Capitulo X, tercii huius*: *De civ. dom.* I ch. 10 (the editor's foot, 468.27: p. 66 ff., read on the plate; our `civ-dom-1` 10; LEDGER B22d-5). *Ut est vera*: a part of the world profits the church in proportion as it is true, that is, as it has being. *Mixtim*, *simpliciter*: their rows.
+[^13]: **S/C.** *Capitulo X, tercii huius*: *De civ. dom.* I ch. 10 (the editor's foot, 468.27: p. 66 ff., read on the plate; our `civ-dom-1` 10, where by occasion of sin the realm of the universe is wider through the damned, whose life and death serve the saints; LEDGER B22d-5). *Ut est vera*: a part of the world profits the church in proportion as it is true, that is, as it has being. *Mixtim*, *simpliciter*: their rows.
 
 [^14]: **C/G.** The argument from the order of the universe: sin profits by occasion, as God draws good from it; so the existence of the wicked is good for the church, though not for them, and their sin is not to be willed. *Prelati reprobi*: "reprobate prelates" (the *prescitus* row keeps "reprobate" for *reprobi*). *Universam*: so printed, "the universe" (*universitatem* understood). *Dispendium*: "loss" (its row). *Prothoplasti*: its row.
 
@@ -83,11 +83,11 @@ And it is likewise with the rich man who procures or maintains such an almsman b
 
 [^17]: **C/G.** *Secundum Gregorium*: the drift of the passages just quoted. *Ut sepius dixi*: as in 22-a and 22-b. *In defectu aliorum*: when the bishops fail to correct. *Iniurians*, *facinus*: their rows.
 
-[^18]: **S/T.** Gregory, *Registrum* VII (no letter given, and no editor's foot); the sentence on the merits of rulers and peoples bound up together is close to Gregory's *Moralia* XXV.16 as we recall it; to be checked (LEDGER B22d-6). Matt. 23:13 (Douay; Wyclif's *vos non intratis* without the Vulgate's *enim*, Douay "for"). *Plebium*: "the peoples", the flocks. *Quod autem*: continuative, "and".
+[^18]: **S/T.** Gregory, *Registrum* VII.7 (Maurist numbering), to Peter, Domitian and Elpidius (PL 77, 862A: *ita sibi regentium merita connectuntur et plebium, ut saepe ex culpa praesidentium deterior fiat vita subjectorum, et saepe ex merito plebium delinquat vita pastorum*); Wyclif gives the book but not the letter, and reads *ex culpa plebium deficiat* (LEDGER B22d-6). Matt. 23:13 (Douay; Wyclif's *vos non intratis* without the Vulgate's *enim*, Douay "for"). *Plebium*: "the peoples", the flocks. *Quod autem*: continuative, "and".
 
 [^19]: **C/G.** *Cum bonis carere*: construed "to lack [him], [keeping] the good" (good superiors in his place; cf. 468.17–20); "to lack him together with [his] goods" is possible (alternative construal). *Peccansque*: "and he sins". *Bonum de genere*, *pompaticus*: their rows. *Lubrice*: "slipperily".
 
-[^20]: **S/C.** Num. 23:25 (Douay). *Ariolus*: "soothsayer" (its row). *Indigenis*: "to the people of the land". *Libro proximo de excommunicacione*: "the preceding book", taken as *De civ. dom.* II (book 4 of the *Summa*) and its treatment of excommunication; to be checked (LEDGER B22d-7). *Revera*, *in effectu*, *malediccio*: their rows.
+[^20]: **S/C.** Num. 23:25 (Douay). *Ariolus*: "soothsayer" (its row). *Indigenis*: "to the people of the land". *Libro proximo de excommunicacione*: "the preceding book", taken as *De civ. dom.* II (book 4 of the *Summa*), but that book has no treatment of excommunication; the doctrine, that no one is excommunicated or made worse unless first and principally by himself, opens Wyclif's chapters on excommunication in *De civ. dom.* I (ch. 38, 274.9–275.3; chs. 38–42), and II ch. 10 (p. 104) has the cleric who abuses the church's goods *excommunicat se ipsum* (LEDGER B22d-7). *Revera*, *in effectu*, *malediccio*: their rows.
 
 [^21]: **S/T.** Mal. 2:1–2 (Douay, without "saith the Lord of hosts" and the end of 2:2); the manuscript reads *in vobis* (470.2). Mal. 2:3 (the editor's foot, 470.6; Douay, without "Behold, I will cast the shoulder to you, and"). Mal. 2:7 (the editor's foot, 470.8; Douay); the manuscript reads *custodiunt*. *Vel ex lucro vel ecclesiastice ministracionis*: so printed, the second *vel* with a genitive; construed "or from the gain of ecclesiastical ministering". *Ministracio*: its row.
 

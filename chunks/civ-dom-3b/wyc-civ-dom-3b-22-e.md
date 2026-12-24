@@ -67,7 +67,7 @@ Third, the same is clear from the definitive sentence of the Saviour, Mark 12 an
 
 ## Notes
 
-[^1]: **S/C.** *Earum subtraccio*: the withdrawal of the alms (*elemosinis*). *Patet ex XXXVI capitulo libri III*: *De civ. dom.* I ch. 36 (the editor's foot, 471.8: p. 267 ff.; our `civ-dom-1` 36; LEDGER B22e-1), taken with what precedes, the accidental blessedness of the founders in heaven. *Progenitores*: the manuscript reads *progenitoris* (471.1). *Beatitudo accidentalis*: by its row.
+[^1]: **S/C.** *Earum subtraccio*: the withdrawal of the alms (*elemosinis*). *Patet ex XXXVI capitulo libri III*: *De civ. dom.* I ch. 36 (the editor's foot, 471.8: p. 267 ff., which is ch. 37; ch. 36 is 257–265, our `civ-dom-1` 36, and at 262 the holy fathers merit in their sons until the day of judgement; LEDGER B22e-1), taken with what precedes, the accidental blessedness of the founders in heaven. *Progenitores*: the manuscript reads *progenitoris* (471.1). *Beatitudo accidentalis*: by its row.
 
 [^2]: **S/T.** Job 19:21 (Douay, without "because the hand of the Lord hath touched me"). *Avara*: the manuscript reads *pro ava* (471.9). *Quod si*: "and if". *Ecclesia triumphancium militancium et dormiencium*: the church triumphant, militant and sleeping (the *ecclesia militans / triumphans / dormiens* row; the sleeping are the souls in purgatory).
 
@@ -85,13 +85,13 @@ Third, the same is clear from the definitive sentence of the Saviour, Mark 12 an
 
 [^9]: **T/C.** *Edificacionem*: written in the margin by another hand; the text has *fructificacionem* (472.31–32), and the editor prints the margin's word. *Invidia*: CONTEXTUAL; "envy" here, the vice that grieves at another's good (its row). *Procurantis pro ecclesia*: "who acts for the church". *Insensibilis*: its row.
 
-[^10]: **S/G.** Bernard on Abelard's punishment: no editor's note; Bernard's letters against Abelard are the obvious place; to be checked (LEDGER B22e-2). *Docma*: "dogma" (its row).
+[^10]: **S/G.** Bernard on Abelard's punishment: no editor's note; not found in Bernard's letters (PL 182) or his treatise against Abelard's chapters; Wyclif repeats the saying, without a place, in *De ecclesia*, *De veritate sacrae scripturae* (*ut innuit beatus Bernardus*) and *Sermones* IV (LEDGER B22e-2). *Docma*: "dogma" (its row).
 
 [^11]: **C.** *Interpellacio prosit implentibus*: so printed, construed as a purpose clause, "that it may profit those who fulfil"; *pro implentibus*, "for those who fulfil", may be meant (Latin doubt). *Placacio de rectificando suam elemosinam*: the appeasing of the fathers. The motives answer the three grounds of 465.9–12.
 
-[^12]: **S/C.** *Tercio colligitur*: the third ground of 465.9–12, the usefulness of the universal church. *XXXIX capitulo III huius*: *De civ. dom.* I ch. 39 (our `civ-dom-1` 39); to be checked (LEDGER B22e-3). *Intensive et extensive*: in depth and in breadth. *Respublica*: its row.
+[^12]: **S/C.** *Tercio colligitur*: the third ground of 465.9–12, the usefulness of the universal church. *XXXIX capitulo III huius*: *De civ. dom.* I ch. 39, 285.7 ff. (our `civ-dom-1` 39-a), where the building up of the church of Rom. 14:17–19 stands not in goods of fortune but in the accumulation of virtues (LEDGER B22e-3). *Intensive et extensive*: in depth and in breadth. *Respublica*: its row.
 
-[^13]: **S/G.** *XIII huius V*: ch. 13 of this book (`civ-dom-3a` ch. 13); to be checked (LEDGER B22e-3). *Vocata perpetuacio*: "so-called perpetuation" (the *vocatus* row), the perpetual foundation. *Per se*: CONTEXTUAL, "of itself" (its row).
+[^13]: **S/G.** *XIII huius V*: ch. 13 of this book, which answers the argument from the easier, more useful and more honourable possession (219.31 ff., `civ-dom-3a` 13-b) and shows the first state of the church safer and more perfect than endowment (231.40 ff., 13-e) (LEDGER B22e-3). *Vocata perpetuacio*: "so-called perpetuation" (the *vocatus* row), the perpetual foundation. *Per se*: CONTEXTUAL, "of itself" (its row).
 
 [^14]: **S/G.** Matt. 6:1 (Douay; Wyclif's *aput Patrem*, without *vestrum*: "the Father" for Douay "your Father"); the verse's *iusticiam*, Douay "justice", agrees with the book's *iusticia* row. *Mercedem*: Douay "reward" kept inside the verse, against the *merces* row, "hire". *Adiacencie*: "attachments" (the *adiacencia (civilis)* row), the goods annexed to the name. *Solemnisare*: "to make solemn".
 
@@ -99,7 +99,7 @@ Third, the same is clear from the definitive sentence of the Saviour, Mark 12 an
 
 [^16]: **S/G.** Matt. 6:3–4 (Douay; Wyclif's *qui videt eam*, "who seeth it", for the Vulgate's *qui videt*). *Oculus … simplex sed nequam*: Matt. 6:22–23 (Douay "single", "evil"); *oculus simplex* by its row. *Secularium*: lay founders.
 
-[^17]: **C/S.** *Ipsa accipiens*: *ipsa* taken as the goods (*bona*): "[the one] receiving them". *XV capitulo*: ch. 15 of this book (`civ-dom-3a` ch. 15), on giving and receiving, heavenly, evangelical and civil; to be checked (LEDGER B22e-4). *Bona fortune*, *dacio*: their rows.
+[^17]: **C/S.** *Ipsa accipiens*: *ipsa* taken as the goods (*bona*): "[the one] receiving them". *XV capitulo*: ch. 15 of this book (`civ-dom-3a` ch. 15), where giving is equivocal and civil and evangelical giving differ (15-a, 15-b), buying is threefold, heavenly, evangelical and civil (15-e), and God regards the giver before the gift (15-f) (LEDGER B22e-4). *Bona fortune*, *dacio*: their rows.
 
 [^18]: **G/C.** *Stat*: with an infinitive, "it is possible" (its row). *Omnis magnitudo ministrati et meriti correspondent*: so printed, the plural verb with the pair. *Dampnacio*: CONTEXTUAL, here "damnation" (its row).
 
@@ -115,9 +115,9 @@ Third, the same is clear from the definitive sentence of the Saviour, Mark 12 an
 
 [^24]: **S/T.** Mark 12:44 (the editor's foot, 475.24): Wyclif's *de penuria sua que habuit misit totum victum suum*, without the Vulgate's *omnia*, Douay "of her want cast in all she had, even her whole living"; translated from his Latin. *Signare*: "designate" (its row). *Que sit causaliter victus suus*: the money was the cause of her living. *Dileccio*: "love" (its row).
 
-[^25]: **S/C.** Gregory, *Homiliae in Evangelia* 30.2 (*operatur … magna, si est*), cited from memory; to be checked (LEDGER B22e-5). *Potuit illa sentencia derivari*: Christ's sentence may rest on this, that otherwise the poor could not buy the kingdom.
+[^25]: **S/C.** Gregory, *Homiliae in Evangelia* 30.2 (*operatur … magna, si est*), PL 76, 1221B: *Nunquam est Dei amor otiosus. Operatur etenim magna, si est* (LEDGER B22e-5). *Potuit illa sentencia derivari*: Christ's sentence may rest on this, that otherwise the poor could not buy the kingdom.
 
-[^26]: **S/G.** Augustine, *De verbis Domini*, sermon 25 (the editor's foot, 475.39: *Opp.* V, 1453, sermon 367; LEDGER B22e-6). *Necessitaret*: God would drive men to purchase riches. *Ex fide*, *perquirere*, *nimis*: their rows.
+[^26]: **S/G.** Augustine, *De verbis Domini*, sermon 25 (the editor's foot, 475.39: *Opp.* V, 1453, sermon 367, among the doubtful sermons, PL 39, 1651–1652; LEDGER B22e-6), which gives the sense, not the words: *Dives propter pauperem factus est, et pauper propter divitem*. *Necessitaret*: God would drive men to purchase riches. *Ex fide*, *perquirere*, *nimis*: their rows.
 
 ## Transcription notes
 
