@@ -110,3 +110,13 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
   *interni arbitrium*; we translate the print's *necessarium*, source reading in 19-c n21 (kept). Magi-as-bishops is not
   in *Op. imp.* or the Clairvaux chronicle (John of Hildesheim? unread). Walsingham note narrowed. New: Ambrose *De interp.
   Job* III.1.2 (Job's friends kings); *Collatio Alexandri et Dindimi* PL 101 (Brahmans).
+- W32 done (19-d–19-f, Opus ≈ 0.29M; 53 notes; 38 B rows; 21 glossary rows). Emendation ours accepted: 397.19
+  *simpliciter* for *similiter*. bt fix 398.22 *Innocencii* (folio bar split the word in both scans; relatin 19-f; notes
+  updated). Doubts noted: 392.22 *temporis* (*temporalis*?), 393.24 *quia*, 395.2 *fit*, 395.37 *regularie*, 396.27
+  *labellum*, 400.29 *mitto* (Aug. *muto*?), 398 *XII q. III* (C. 11 q. 3?). Front matter of 19-d–f fixed.
+- W33 translating; W32 connectives + ledger running.
+- W32 connectives: 45 checked, 0 changes.
+- W32 ledger (Opus): 34 verified, 2 editor, 2 untraced (Grosseteste's six offices of Jer. 1:10; *XII q. III*); 37 note
+  changes applied. *Si tabes* = Augustine's *Si habes* (C. 24 q. 3 c. 1; print kept, noted); Samuel from Comestor *Hist.
+  schol.*; Augustine's clerics sermons = Sermo 355/356 (*muto consilium*); *Novit* is X book II. Notes carry the doubts;
+  no extra flags.
