@@ -1,0 +1,8 @@
+# Wave 53 ledger rows (De civ. dom. III)
+
+| id | chunk / note | claim | status | how |
+|---|---|---|---|---|
+| Brega-1 | reg-a n. 12 | the table's ch. 8 summary names the lord Archdeacon (651.2, so the plate n0296), but ch. 8 reconciles FitzRalph (dominus Armachanus, 08-a p. 108) and its six conclusions are his (the second his marvel, 08-b p. 113) | verified | 2026-12-24, read 3a 08-a ¶1 and 08-b ¶2 Latin this session; Archidiaconus appears in 3a only at 14-c, 14-d |
+| Bregb-1 | reg-b n. 6 | ch. 14 announces seven conclusions (Ex istis colligo septem conclusiones, 14-f p. 256), against the table's quatuordecim; the fifth stands at 258.4 with moraliter for the table's melius; the heretic conclusion at 14-g 259.32 | verified | 2026-12-24, 3a 14-f Latin read this session (septem conclusiones; Quinta conclusio at 258); 259.32 from the 14-g page range only, to confirm the conclusion's number |
+| Bregb-2 | reg-b n. 12 | Wadford argued per triginta media (18-a p. 351); ch. 18 answers eighteen (Decimo octavo sic arguitur, 18-f) and the nineteenth opens ch. 19 (Decimo nono, 19-a): the table's undeviginti is one too many | verified | 2026-12-24, ordinals grepped across 3a 18-a–18-f and 3b 19-a this session |
+| Bregc-1 | reg-c n. 1 | ch. 19's numbered arguments run from the nineteenth (19-a) to the twenty-ninth (Vicesimo nono, 19-f); the table's fifth = twenty-third, sixth = twenty-fourth (19-b); no thirtieth is numbered | to-verify | ordinals grepped (Vicesimo, primo, secundo 19-a; quarto 19-b; quinto, sexto 19-c; septimo 19-d; octavo 19-e; nono 19-f); Vicesimo tercio not caught by the grep (19-b title has it); check whether an unnumbered thirtieth closes 19-f/19-g |

@@ -268,3 +268,6 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
 - W52 done (27-c–27-f, Opus ≈ 0.24M; 47 notes; 31 B rows; 9 glossary rows). Book III ends 647.31 *orare*, no explicit.
   647.25–31 emendations ours accepted (after Gregory; *incupidos* doubtful).
 - W52 connectives: 45 checked, 1 change (27-c 637 *Stat autem valor* → And). 641 *Sed consequens videtur erroneum* ruled "Now" (minor premiss of a modus tollens, conclusion unstated).
+- W53 done (reg-a–reg-d, the table of chapters, Opus ≈ 0.26M; 39 notes; 4 B rows; 8 glossary rows). Five emendations ours
+  accepted. Table vs chapters differences noted (ch. 8 Archdeacon/FitzRalph; ch. 14 fourteen vs seven; ch. 18 nineteen vs
+  eighteen; ch. 19 counted afresh; ch. 24 twentieth = twenty-fourth). ALL CHUNKS TRANSLATED.
