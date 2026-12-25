@@ -286,3 +286,6 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
   chunks; truncated and mis-keyed entries corrected (19-d, 21-c, 26-b keys; 21-d Comestor 454; 27-c 373, 635.39).
   23-e n14 recast to Eleazar son of Dodo (the editor's 2 Sam. 23:9–10). 430.15 *quamvis* kept (print construes; editor's
   *quam ius* in n7). ⭐ Page-foot apparatus now complete against the plates for pp. 377–662 (CLOSEOUT item 4 DONE).
+- ⚠ Tome 1 (civ-dom-3a, live) has the same OCR foot gap: 14 no-foot pages, 7 "no foot" claims. Sonnet plate scan of all 376 pages launched → chunks/civ-dom-3a/_closeout/feet-vs-ocr.tsv; then an Opus apply.
+- Spot review R02 (Sonnet): 26 rows, 2 errors (19-f ¶4 *aut si vellet* silently 'so that'; 27-d ¶3 *proposito* silently 'superior'). R02 row on 27-d *Sed consequens* → coordinator ruling (W52) stands: Now.
+- Spot review R03 (Sonnet): 26 rows, 1 error (25-a 566 *natura peccabili* 'sinful' vs row 'able to sin'). Confirms CLOSEOUT item 2: rows ruled W42–W47 untagged in earlier chunks → mechanical later-ruled-terms list for the apply pass.
