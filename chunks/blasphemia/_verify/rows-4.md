@@ -1,0 +1,17 @@
+# Wave 4 ledger rows (De blasph.)
+
+| id | chunk / note | claim | status | how |
+|---|---|---|---|---|
+| F02d-1 | 02-d n. 1 | pape Innocencii stulticiam de sacramento altaris = Innocent III's teaching on the sacrament (Firmiter, Lateran IV), attacked above at 23.16 ff. | to-verify | check 02-b (23.16 ff., F02b rows) and X 1.1.1 Firmiter |
+| F02d-2 | 02-d n. 6; 02-e n. 1 | Chrysostom, Opus imperfectum, homilia 31: mercantes iniuste non sunt Christiani; the trader who buys to sell whole and unchanged = Op. imp. hom. 38 on Matt. 21:12 = Gratian D. 88 c. 11 Eiciens | to-verify | editor's foot 33.17 speaks only to authorship (Arian, not Chrysostom); read PG 56 hom. 38 and Gratian 21354.xml D. 88 c. 11; look for the swearing traders and Wyclif's hom. 31 |
+| F02d-3 | 02-d n. 8 | Augustine, De verbis Domini sermo 5: the rich need the poor for merit more than the reverse | editor | foot 34.9, plate n0077: Aug. (Migne XXXVII, 215) seems to be the passage alluded to; vol. XXXVII as numbered starts near col. 1033, so the locus is perhaps PL 38: check |
+| F02d-4 | 02-d n. 9 | sub Greg. 10 tithes lately acquired by the clergy, ut narravi superius = De simonia (B's margin: scilicet in tractatu de simonia) | to-verify | find the place in De simonia (Society ed. 1898, sources/ia-ocr) on tithes and Gregory X |
+| F02d-5 | 02-d n. 11 | Augustine, the letter beginning Propicio Cristo on tithes (Decime, fratres, tributa sunt egencium animarum …) | editor | foot 35.2, plate n0078: Aug. (Migne, XXXVI, p. 1911); col. 1911 cannot be in PL 36; probably the spurious sermon on tithes (Ps.-Aug. serm. 277, PL 39; Caesarius serm. 33): check |
+| F02e-1 | 02-e n. 5 | Jerome, Comm. in Matth. III on 16:19: priests take on the haughtiness of the Pharisees | editor | foot 37.14: Jer. Comment. in Matth. l. III, c. XVI (Migne, t. 26, p. 122; p. 124 of Ben. edition) |
+| F02e-2 | 02-e n. 9 | Origen on Matt. 16:18-19: the bishop bound by his sins has not the power of loosing; the fourteen further marks of 1 Tim. 3 | editor | foot 38.29: Origenes, Comment. in Matth. (Migne, t. XIII, series Graeca, p. 1010; ed. Ben., p. 529), quoted probably from memory |
+| F02e-3 | 02-e n. 11 | the pope unable to hold his own lands against those persecuting him, and the kinglet he would promote to a region of his full lordship = Urban VI in the Schism and the kingdom of Naples | to-verify | historical context 1378-81 (Urban VI, Charles of Durazzo, Naples as papal fief) |
+| F03a-1 | 03-a n. 3 | qui elegit Silvestrum: the Roman people elected Silvester, probably Silvester I | to-verify | Wyclif's other mentions of Silvester's election (De pot. pape, De eccl.) |
+| F03a-2 | 03-a n. 3 | ut dicetur posterius: the fruit of Judas's election treated later in De blasphemia | to-verify | find the later place in this volume's chunks |
+| F03a-3 | 03-a n. 4 | ut patet in tractatu de papa: the city of Rome irrelevant to holiness = De potestate pape | to-verify | find the place in De potestate pape (chunks/potestate-pape, Loserth) |
+| F03a-4 | 03-a n. 12 | in omni genere est unum principium quod est metrum et mensura omnium aliorum = Aristotle | editor | foot 44.32, plate n0087: Arist. ed. Did. tome II, p. 307, l. 1 (probably Metaph. X.1, the one as first measure of each genus: check) |
+| F03a-5 | 03-a n. 12 | Augustine, De doctrina christiana II, end: all truth is in scripture | editor | foot 44.37, plate n0087: Quidquid homo extra didicerit, si noxium est, ibi damnatur; si utile, ibi invenitur (Migne, CXXIV, p. 65: misprint for XXXIV; II.42.63) |
