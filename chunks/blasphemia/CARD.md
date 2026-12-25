@@ -257,6 +257,7 @@ set `status: translated`; lint; report.
    Wave 4 (02-d–03-a): *blaterator* babbler · *tradicio cesarea* the Caesarean tradition (endowment) · *defalcare* cut down · emendation *Cristus* 42.13 (ours) · editor's readings against all MSS kept (36.1, 38.10, 39.21, 45.8; T notes) · full list in GLOSSARY.
    Wave 5 (03-b–04-b): *refuga* deserter · *affidacio* pledge · *patrimonium crucifixi* the patrimony of the Crucified · *calende diaboli* the devil's calends · 51.9 *directicare* = set straight (our conjecture, T note) · 49.24–25 Jerome without *non facit* in the print (plate), translated as printed · full list in GLOSSARY.
    Wave 6 (04-c–05-b): *coniugacio* coupling · *interpellacio* plea · *vocatus* so-called · *archicristiani* arch-Christians · *maioritas* greatness (row; wave 5's 'caesarean superiority' a contextual exception) · 71.10 B *6°* = the Sext read (T note) · full list in GLOSSARY.
+   Wave 7 (05-c–06-b): *tortor* torturer · *simialis* apish · *angariare* compel (Douay 'force') · emendation *abbatis* 78.35 (ours; editor's margin, cf. 88.2) · 82.33 *elacionem* kept (BC *eleccionem*, T note) · full list in GLOSSARY.
    Expected and without rows yet (render sensibly, untagged, propose): *possidere / possessio*, *proprietas*
    (ownership), *usus / usufructus*, *communicacio bonorum*, *tyrannus*, *servitus*, *excommunicacio*,
    *dotacio*. The argument turns on **who holds what *iuste simpliciter* and who *civiliter* or
