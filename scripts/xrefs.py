@@ -276,6 +276,9 @@ def main():
             skipped += 1
             continue
         work = next((w for p, w in PREFIX if rid.startswith(p)), None)
+        mb = re.match(r"B(\d\d)", rid)                    # B ids span both tomes of De civ. dom. III
+        if work == "civ-dom-3a" and (rid.startswith("Breg") or (mb and int(mb.group(1)) >= 19)):
+            work = "civ-dom-3b"
         refs = chunk_refs(ref, work)
         if not refs:
             review.append((rid, ref, "chunk not found", claim))
