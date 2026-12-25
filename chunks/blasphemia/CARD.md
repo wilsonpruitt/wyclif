@@ -255,6 +255,7 @@ set `status: translated`; lint; report.
    Wave 2 (01-b–01-e): *fideles fratres* faithful friars (C note: brethren) · *Ecclesiastici 5* = Eccles. 5:3 (English keeps Wyclif's title, note) · 16.8 stray ‘ removed (ink fleck, plate) · full list in GLOSSARY.
    Wave 3 (02-a–02-c): *grossus decretista* crude decretist · *logica baptiste* (see GLOSSARY) · *cantus novellus* new chant · editor's emendations *numinis* 25.31, *obiurgavit* 23.18 kept as printed (T notes) · full list in GLOSSARY.
    Wave 4 (02-d–03-a): *blaterator* babbler · *tradicio cesarea* the Caesarean tradition (endowment) · *defalcare* cut down · emendation *Cristus* 42.13 (ours) · editor's readings against all MSS kept (36.1, 38.10, 39.21, 45.8; T notes) · full list in GLOSSARY.
+   Wave 5 (03-b–04-b): *refuga* deserter · *affidacio* pledge · *patrimonium crucifixi* the patrimony of the Crucified · *calende diaboli* the devil's calends · 51.9 *directicare* = set straight (our conjecture, T note) · 49.24–25 Jerome without *non facit* in the print (plate), translated as printed · full list in GLOSSARY.
    Expected and without rows yet (render sensibly, untagged, propose): *possidere / possessio*, *proprietas*
    (ownership), *usus / usufructus*, *communicacio bonorum*, *tyrannus*, *servitus*, *excommunicacio*,
    *dotacio*. The argument turns on **who holds what *iuste simpliciter* and who *civiliter* or
