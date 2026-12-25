@@ -71,7 +71,7 @@ And it is clear that [the school of Christ]{g:scola-cristi}, the [meaning]{g:sen
 
 [^5]: **S/G.** Jas. 2:4 again, as at 243.8–9, in Douay's words. *Iniquarum … iniquum*: Douay's "unjust" stands inside the verse; Wyclif's own *iniquum* takes the *iniquus* row, "wicked". *Prima iusticia*: God's justice, from which their judgement differs. A reads *blasfema* (244.25).
 
-[^6]: **T/C.** *Dominarum*: the editor's correction for *dominorum* of all the MSS: "See, to justify the correction, Eng. Works of W. p. 246" (LEDGER F16b-1, editor). *Gracias*: university graces, dispensations toward a degree. *Doctoretur*: takes the doctorate. *Cameram … perpetuatam*: a room his for life. A omits *vel … vel* (244.36–37). B's margin here: *notentur hic fructus fratris pilliati*.
+[^6]: **T/C.** *Dominarum*: the editor's correction for *dominorum* of all the MSS: "See, to justify the correction, Eng. Works of W. p. 246" (Matthew, EETS 74, 1880, p. 246, *Why Poor Priests have no Benefice*, ch. I, where *summe ladies ben menys* to get unfit men presented to benefices; LEDGER F16b-1, verified). *Gracias*: university graces, dispensations toward a degree. *Doctoretur*: takes the doctorate. *Cameram … perpetuatam*: a room his for life. A omits *vel … vel* (244.36–37). B's margin here: *notentur hic fructus fratris pilliati*.
 
 [^7]: **C/T.** *In nostro ordine*: our order, Wyclif's own, the secular clergy; we take *nostro* so. *Graduatum … laborare*: once graded, to labour for exemption from the perfection they praise. *Pilliacionem*: C reads *palliacionem*, "cloaking" (245.20), and AC *signis* for *singulis*. For *tum*, A reads *cum*, C *tantum* (245.11); A reads *humilior* for *habilior* (245.3).
 
@@ -81,7 +81,7 @@ And it is clear that [the school of Christ]{g:scola-cristi}, the [meaning]{g:sen
 
 [^10]: **S/T.** Matt. 23:8–9 (the editor's margin); *rabi* and *patres* are italicized. *Obligatur* is the editor's correction for *obligantur* of all the MSS (246.5–6). *Frontose*: AC read *fructuose*, "fruitfully" (246.6). *Sophisticat*: counterfeits, by the row.
 
-[^11]: **S/C/T.** *Incepcione*: the inception of a master. The editor: "In munimenta Academica (Anstey) we find an Austin Friar paying £10 as a composition, instead of feasting the Regent Masters on his inception. P. 564" (LEDGER F16b-2, editor). *Periurium*: against the vow of poverty. *Turonensium grossorum*: groats of Tours. *Sed* is the editor's for *sic* of all the MSS (246.11), and *domine* for *domini* (246.13). A reads *accio* (246.5), *periurius* (246.9).
+[^11]: **S/C/T.** *Incepcione*: the inception of a master. The editor: "In munimenta Academica (Anstey) we find an Austin Friar paying £10 as a composition, instead of feasting the Regent Masters on his inception. P. 564" (*Munimenta Academica* II, pp. 564–565: John Gudwyn, prior of the Austin friars at Oxford, ten pounds *vice convivii sui*, 16 June 1447. The record is two generations after Wyclif and illustrates the custom only; LEDGER F16b-2, verified). *Periurium*: against the vow of poverty. *Turonensium grossorum*: groats of Tours. *Sed* is the editor's for *sic* of all the MSS (246.11), and *domine* for *domini* (246.13). A reads *accio* (246.5), *periurius* (246.9).
 
 [^12]: **S/G/T.** Luke 22:25–26 (the editor's margin), in Douay's words; *dominantur* is "lord it", the pejorative of the *dominari* row. *Capitaneus*: the head of the order. *Pro culice … cameli*: Matt. 23:24. B reads *12* (246.16), A *arena* for *aranea*; A reads *celatur*, C *illaqueet* (246.21).
 

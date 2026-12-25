@@ -85,7 +85,7 @@ As to the first, the [faithful friars]{g:fratres}, poor and abject, know how muc
 
 [^6]: **G/T.** *Militarent*: Christians serving as soldiers of Christ, by the row. *Capitale eius officium*: the pope's chief office. A reads *quia* (240.34) and *accidencia* for *accidia* (241.4).
 
-[^7]: **S/T.** Jerome: cf.; the maxim is given as his and was not traced (LEDGER F16a-2, to-verify). 2 Cor. 6:1, in Douay's words. The print sets no stop after *cristiana* (241.14; plate n0284), and the English begins a new sentence there. AB omit *ex hoc* (241.10), and C *perfeccionem* (241.12); BC read *perfecciori religione* (241.14). For *sed*, A reads *quod* (241.16), and A omits *est … dispenset* (241.16–17); C reads *igitur* for *Ergo* (241.17), A *remittente* for *renitente* (241.21).
+[^7]: **S/T.** Jerome: Gratian, *De cons.* D. 5 c. 24, under Jerome's name (PL 187, 1862A: *Non mediocriter errant qui bono magno praeferunt mediocre bonum*). The wording is Wyclif's, and he quotes the canon in the same form in *De potestate pape* (*Non mediocriter peccat, qui maiori bono postposito eligit minus bonum*; LEDGER F16a-2, verified). 2 Cor. 6:1, in Douay's words. The print sets no stop after *cristiana* (241.14; plate n0284), and the English begins a new sentence there. AB omit *ex hoc* (241.10), and C *perfeccionem* (241.12); BC read *perfecciori religione* (241.14). For *sed*, A reads *quod* (241.16), and A omits *est … dispenset* (241.16–17); C reads *igitur* for *Ergo* (241.17), A *remittente* for *renitente* (241.21).
 
 [^8]: **C/T.** *Nec movet*: nor is it an argument that the subtle men of the orders persevere. *Veterata malicia … inveteracione*: the devils' malice grown old; Wyclif's word plays on it. A omits *ita* (241.23).
 
