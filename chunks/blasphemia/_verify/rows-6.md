@@ -1,0 +1,15 @@
+# Wave 6 ledger rows (De blasph.)
+
+| id | chunk / note | claim | status | how |
+|---|---|---|---|---|
+| F04c-1 | 04-c n. 6 | De apostasia ch. I, p. 14: Silvester sinned in receiving the church's endowment and was afterwards penitent | verified | 2026-12-24. Editor's foot 61.26 (cap. I, p. 14, l. 18). Read text/apostasia/bt/p014.txt l. 16 and chunks/apostasia/wyc-apostasia-01-d.md: Sed sicut Silvester peccavit in recipiendo dotacionem ecclesie, et tamen postmodum penitens fuit factus; link /apostasia/cap/1/d/ |
+| F04c-2 | 04-c n. 8 | anguli is the editor's conjecture for all MSS angeli; astrological reading, cf. Sermones II, 126 | editor | editor's foot 62.2, quoted; check Wyclif, Sermones II, p. 126 (Loserth) for the angle or radii figure |
+| F04c-3 | 04-c n. 14 | the heart primo et ultimo vivit (first to live and last to die) = Aristotle | to-verify | from memory: De generatione animalium II (heart first formed) and the commonplace primum vivens et ultimum moriens; find the locus. The quidam of the king-as-heart figure not identified |
+| F05a-1 | 05-a n. 2 | describunt quidam: the acrostics CARior DIaboli NAtus, LIcium Seminator and Custos Apostotarum Regni Diaboli … | to-verify | untraced; see P09a-3 (Society OCR searched for the cardo etymology without result); try Lollard and anti-curial tracts, PL with a narrow pattern |
+| F05a-2 | 05-a n. 10 | Jerome, epist. 18 ad Evandrum = Ep. 146 ad Evangelum: presbyter and bishop the same, from the apostle | editor | editor's foot 66.34 (Ad Evangelum, ubi supra = his 49.12, F03c-1: PL 22, 1194); Wyclif's number 18 to be checked against a medieval ordering |
+| F05a-3 | 05-a n. 10 | archidiaconus = Guido de Baysio: in the apostles' time only two orders, deacon and priest | editor | editor's foot 67.2 names Guido; the place in the Rosarium to be found (perhaps on D. 60 c. 4 or D. 21) |
+| F05a-4 | 05-a n. 10 | Gratian D. 60 c. 4: the primitive church had only the diaconate and presbyterate as sacred orders | to-verify | from memory (Urban II, Nullus in episcopum: hos solos primitiva legitur ecclesia habuisse); read 21354.xml |
+| F05b-1 | 05-b n. 1 | Isidore: Satan is called adversator | to-verify | from memory: Etymologiae VIII.11.19 (Satanas in Latino sonat adversarius); PL 82 |
+| F05b-2 | 05-b n. 4 | dictum est diffuse de excommunicacione pro temporalibus, quomodo est iniusta: where | to-verify | not named; try De civ. dom. I (excommunication chapters) and the earlier chapters of this book |
+| F05b-3 | 05-b n. 8 | VI 5.9.5 Felicis recordationis (Boniface VIII): penalties on one who attacks a cardinal (infamy, diffidatio, intestability, no free action in court; confiscation, razing of houses) | editor | editor's foot 71.10 (Sexti Decr. l. V, tit. 9, cap. V); check the wording and the penalty on heirs in Friedberg II (BD1141952) |
+| F05b-4 | 05-b n. 15 | bishops who tolerate heretics to be deposed: Lateran IV c. 3 = X 5.7.13 Excommunicamus | to-verify | from memory; read Friedberg II; perhaps rather the inquisitors' procedure |
