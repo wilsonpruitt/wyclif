@@ -860,7 +860,7 @@ otherwise.
 | sensibilis | perceptible | "sensible" (T. p. 362) |
 | insensibilis | imperceptible; of a thing that cannot feel, without sensation | Two senses by referent: what cannot be perceived / what cannot perceive (*lapis insensibilis*, *Dial.* 56.3). Kept visibly paired with *sensibilis*. Ruled 2026-09-28 (3 sites). |
 | zizania | cockle | Douay–Rheims (Matt. 13:25). Ruled 2026-09-28. |
-| cautela | wile | Not "caution"; *cautela diaboli*, the devil's wile. Ruled 2026-09-28 (8 sites). |
+| cautela | wile (CONTEXTUAL: "safeguard" where it is a defence against evil, *Blasph.* 173.6 *triplex cautela contra istud demonium*) | Not "caution"; *cautela diaboli*, the devil's wile. Ruled 2026-09-28 (8 sites); CONTEXTUAL added 2026-12-25 (coordinator). |
 | apostema | abscess | A recurring medical figure. Ruled 2026-09-28 (3 sites). |
 | illabi | to flow into | Ruled 2026-09-28. |
 | sub divo | in the open air | The refrain of cap. 21. Ruled 2026-09-28 (10 sites). |
@@ -2678,6 +2678,17 @@ otherwise.
 | paternitas spiritualis / affinitas spiritualis | spiritual paternity / spiritual affinity | the canonists' impediment, asked of confessor and penitent. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 13, proposed by the translator). |
 | idem in numero | the same in number | whether forgiven sins return; kept apart from the same in kind. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 13, proposed by the translator). |
 | dies cene / dies parasceves | the day of the Supper (Maundy Thursday) / Good Friday | the days of the yearly communion argued over against Easter. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 13, proposed by the translator). |
+| decanus ruralis | rural dean | the sixth torturer; decani untagged in 04-a, 08-a, 08-d; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 14, proposed by the translator). |
+| decanus monasterialis | dean of a monastery | set against the rural dean; dean of a minster possible (C note); no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 14, proposed by the translator). |
+| sequestrator | sequestrator | the court officer who sequestered goods, beside decanus; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 14, proposed by the translator). |
+| vindicacio | avenging | the noun beside the vindicare / vindicta row (A reads benediccio at 181.16); kept apart from vendicacio claim. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 14, proposed by the translator). |
+| redempcio culpe | redemption of fault | buying off the fault by money; under the redempcio (of a sentence) row or its own line. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 14, proposed by the translator). |
+| indictare | indict | the lay people indicting the dean before the king's justice; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 14, proposed by the translator). |
+| breve regium | the king's writ | the writ that should run against the dean as a robber; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 14, proposed by the translator). |
+| lex debiti | the law of debt | the rector's claim that the proceeds are owed him as a debt for service; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 14, proposed by the translator). |
+| lex elemosine | the law of alms | tithes owed only as alms, the chapter's thesis; beside lex caritatis. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 14, proposed by the translator). |
+| garulus | chatterer | the opponent who says tithes are owed by title of justice; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 14, proposed by the translator). |
+| fuscinula (tridens) | fleshhook (of three teeth) | Douay's word in 1 Kgs 2:13, then allegorized as the papal and caesarean tradition; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 14, proposed by the translator). |
 | inercia | ineptitude | Want of skill (*in-ars*), of an argument (*patet inercia … concludere*, "it is plainly inept to conclude"); not *accidia* "sloth". Ruled 2026-12-01 (coordinator, delegated; *Apost.* stage 9, R04). |
 | emuli (Scripture's) | opponents | The opponents of Scripture (44-h). Ruled 2026-11-24 (coordinator, stage 9). |
 | perplexus | perplexed | The moral-theology sense: bound to sin whichever way one turns. Ruled 2026-09-28. |

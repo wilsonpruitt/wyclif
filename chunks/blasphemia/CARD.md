@@ -264,6 +264,7 @@ set `status: translated`; lint; report.
    Wave 11 (09-a–09-c): *coaccio / cogere* compulsion / compel · *de bene esse* of well-being · *parificacio* putting on a level · Ps. 36:5 *revela* = Reveal (against Douay, the argument turns on it; G note) · 131.33 BC *22°* read · full list in GLOSSARY.
    Wave 12 (10-a–10-d): *descriptibilis* definable · *propositi* provosts · *generacio localis* local generation · *penitere* repent (merged row) · 149.1 *penitenciarius* (ours), 147.5 B *dolere*, 156.4 BC *123* read (T notes) · full list in GLOSSARY.
    Wave 13 (11-a–11-c): *sigillum confessionis* the seal of confession · *veritas connexionis* the truth of the connexion · *arrare* pledge · *paternitas / affinitas spiritualis* spiritual fatherhood / affinity · 164.2 *demeneia* = *demencia* (printer's slip; Fordham the same) · full list in GLOSSARY.
+   Wave 14 (12-a–12-c): *decanus ruralis* rural dean · *sequestrator* sequestrator · *breve regium* the king's writ · *cautela* safeguard where a defence (173.6; row CONTEXTUAL) · bt folio-bar splits fixed 175.28 *prelatorum*, 249.29 *substancia* (volume scan: 13 candidates, 2 real) · 183.25 AB without *qui* read (T note) · full list in GLOSSARY.
    Expected and without rows yet (render sensibly, untagged, propose): *possidere / possessio*, *proprietas*
    (ownership), *usus / usufructus*, *communicacio bonorum*, *tyrannus*, *servitus*, *excommunicacio*,
    *dotacio*. The argument turns on **who holds what *iuste simpliciter* and who *civiliter* or
