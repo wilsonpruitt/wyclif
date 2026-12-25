@@ -124,6 +124,16 @@ Opus waves 1–3; ledger Opus ≈ 4.8M) ≈ 7.3M; close-out (TODO sweep 0.4M; So
 (stages 2B–6, ≈ 5M). Per-wave checks found real errors throughout; the full close-out reading found ~25 error rows and
 ~250 weak rows across the volume (most of them early-wave renderings that later glossary rulings superseded).
 
+**Measured on *De civili dominio* III tome 2 (2026-12-24, in session):** 286 pp. (377–662), ~85k Latin words, 77 chunks
+(chs. XIX–XXVII and the MS table of chapters). Agent tokens, approximate, coordinator not counted: translation (23 waves,
+Opus, 3–4 chunks each) ≈ 6.0M; per-wave checks (ledger Opus ≈ 5.5M, connectives Sonnet ≈ 2.1M) ≈ 7.6M; close-out ≈ 3.9M
+(page-foot completion from the plates ≈ 1.5M, after the OCR was found to have missed whole feet on 29 pages and dropped
+59 entries elsewhere; spot four-class reading of the 18 longest chunks, Sonnet ≈ 1.0M + Opus verify ≈ 0.7M; later-ruled
+terms sweep ≈ 0.7M). **Total ≈ 17.5M ≈ 61k per page ≈ 205 per Latin word**, B+ Latin (stages 2B–6) not counted. The
+same foot check on tome 1 (live) cost ≈ 0.7M and found the translators' plate reads had already caught most of it.
+⭐ Lesson: the OCR apparatus must be checked against the plates page by page BEFORE briefs are cut (a 900-px contact-sheet
+scan by Sonnet costs ≈ 0.3M per 300 pp.); a brief with no foot reads as "this page has no foot".
+
 At that rate: **Tier 1 (~4,400 pp.) ≈ 215M; whole corpus (~12,000 pp.) ≈ 590M.** That is ~10× the
 estimate below. Why it is higher:
 - NOT the context files: measured 2026-09-29, card ~2k + glossary ~6k + scaffold 3–9k = ~11–17k tokens per
