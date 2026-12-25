@@ -2601,6 +2601,20 @@ otherwise.
 | exalacio | exhalation | the freezing exhalations of the hot-water figure. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 7, proposed by the translator). |
 | obiective (pati) | as the object | suffer as the object of the stoning; A abiective. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 7, proposed by the translator). |
 | servitus (deo) | servitude | the secular lord's principal service owed to God. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 7, proposed by the translator). |
+| accidentaliter | accidentally | set against substancialiter in the account of the Oxford condemnation. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 8, proposed by the translator). |
+| peripsimata | offscourings | 1 Cor. 4:13 peripsema; the despised expositors of the faith. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 8, proposed by the translator). |
+| contrapaccio | suffering in return | the rebound on the one who stumbles; beside the repati row. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 8, proposed by the translator). |
+| superintendens | superintendent | the bishop as overseer (episkopos). Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 8, proposed by the translator). |
+| castitas (spiritualis) | chastity; spiritual chastity | first of the three laws of religion. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 8, proposed by the translator). |
+| fornicacio spiritualis | spiritual fornication | the love of temporal goods brought in above Christ. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 8, proposed by the translator). |
+| archidiaconus | archdeacon | the fourth torturer; punned on archidiabolus arch-devil. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 8, proposed by the translator). |
+| amerciamentum | amercement | the noun, tagged under the amerciare row. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 8, proposed by the translator). |
+| legius | liege man | the tyrant's proscribed liege; kept apart from homo legalis. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 8, proposed by the translator). |
+| funis (rostratus) | barbed cord | excommunication and absolution as the devil's two cords; B rastrati. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 8, proposed by the translator). |
+| visitacio | visitation | the prelate's visitation of the parishes. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 8, proposed by the translator). |
+| consensus sextuplex | the six kinds of consent | beside consensus quintuplex. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 8, proposed by the translator). |
+| privilegialia | privilege-grants | C privilegiaciones. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 8, proposed by the translator). |
+| venalis; venalitas | saleable; venality | the sale of absolution and benefices. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 8, proposed by the translator). |
 | inercia | ineptitude | Want of skill (*in-ars*), of an argument (*patet inercia … concludere*, "it is plainly inept to conclude"); not *accidia* "sloth". Ruled 2026-12-01 (coordinator, delegated; *Apost.* stage 9, R04). |
 | emuli (Scripture's) | opponents | The opponents of Scripture (44-h). Ruled 2026-11-24 (coordinator, stage 9). |
 | perplexus | perplexed | The moral-theology sense: bound to sin whichever way one turns. Ruled 2026-09-28. |
