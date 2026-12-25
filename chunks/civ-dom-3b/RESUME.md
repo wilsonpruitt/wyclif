@@ -271,3 +271,4 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
 - W53 done (reg-a–reg-d, the table of chapters, Opus ≈ 0.26M; 39 notes; 4 B rows; 8 glossary rows). Five emendations ours
   accepted. Table vs chapters differences noted (ch. 8 Archdeacon/FitzRalph; ch. 14 fourteen vs seven; ch. 18 nineteen vs
   eighteen; ch. 19 counted afresh; ch. 24 twentieth = twenty-fourth). ALL CHUNKS TRANSLATED.
+- W53 connectives: 11 checked, 1 change (reg-b 655 *Sed sexto* → And, by hand; the check's But rejected).
