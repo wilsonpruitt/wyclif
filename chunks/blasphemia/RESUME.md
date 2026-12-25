@@ -131,3 +131,7 @@ connective checks as on earlier volumes). Push to `main` and the deploy each sti
 - ⚑ CLOSE-OUT: 156.29 editor's note points to Despenser's crusade (1383) against his 1381 dating — headnote must account
   (with the two [verify] in 01-a). Italics: scaffolds say "none" on most pages (italics.py read 73 of 348 heads);
   translators follow the plates.
+- Wave 12 ledger: Despenser (156.29) need not be 1383 — present tense, pope urging; fits bulls (Mar. 1381) and 1382
+  preaching; 10-d n13 now says so (editor: allusions written shortly before or added). ⚑ CLOSE-OUT: Grosseteste *Dictum*
+  108 (the source of 145–146) supports A *quibus decet* (10-b n3), *quem* (n4), BC *reduccio* (n9), and reads *terminata …
+  voluptas* for the print's *creata … voluntas* (n5): consider one line in those notes ("so Grosseteste").
