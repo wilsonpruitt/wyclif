@@ -262,6 +262,7 @@ set `status: translated`; lint; report.
    Wave 9 (07-c–08-a): *penitencia* penance throughout chs. VIII–XI (sacrament and sorrow alike; C note at 111.6) · *auriculacio* whispering in the ear · bt slips fixed on the plate 106.11, 107.30 *seduccione*, 107.31 *maledicciones* · full list in GLOSSARY.
    Wave 10 (08-b–08-d): *penitenciarius* penitentiary · *penitencia pecuniaria* money penance · *discolus* froward (Douay) · emendation *ecclesia* 126.32 (ours) · 122.5 BC *5°* read (T note) · full list in GLOSSARY.
    Wave 11 (09-a–09-c): *coaccio / cogere* compulsion / compel · *de bene esse* of well-being · *parificacio* putting on a level · Ps. 36:5 *revela* = Reveal (against Douay, the argument turns on it; G note) · 131.33 BC *22°* read · full list in GLOSSARY.
+   Wave 12 (10-a–10-d): *descriptibilis* definable · *propositi* provosts · *generacio localis* local generation · *penitere* repent (merged row) · 149.1 *penitenciarius* (ours), 147.5 B *dolere*, 156.4 BC *123* read (T notes) · full list in GLOSSARY.
    Expected and without rows yet (render sensibly, untagged, propose): *possidere / possessio*, *proprietas*
    (ownership), *usus / usufructus*, *communicacio bonorum*, *tyrannus*, *servitus*, *excommunicacio*,
    *dotacio*. The argument turns on **who holds what *iuste simpliciter* and who *civiliter* or

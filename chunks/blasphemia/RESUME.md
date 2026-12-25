@@ -120,3 +120,14 @@ connective checks as on earlier volumes). Push to `main` and the deploy each sti
 - `chapters.py` META entry added; 71 chunks (eighteen chapters). `italics.py`: 716 runs on 135 pages. `boundaries.py`: 2
   ¶ ends without a stop (131.20 *Levit. 16*; 257.27 *sit parata*): plate = no stop printed, genuine ¶s, kept.
 - CARD written (from *De apostasia*'s; sigla, foot rule, F prefix); LEDGER prefix **F** (`F01a-1`).
+
+## Stage 7 log (2026-12-24/25)
+- Waves 1–11 done (01-a … 09-c), each with Sonnet connective + Opus ledger check applied. Wave 9 connectives: first
+  pass skipped 4 ¶ silently → supplement; B2 prompt now demands Totals = extract count (waves 1–8 re-counted: all match).
+- bt fixes from translators' plate reads: 016.8 stray ‘ (ink fleck); 106.11, 107.30 *seduccione* (folio bar), 107.31
+  *maledicciones* (crop reader had ruled wrong).
+- GLOSSARY: duplicate *penitere* rows (waves 9, 11) merged → "repent" (CONTEXTUAL "do penance"); coord.py now refuses a
+  term already ruled.
+- ⚑ CLOSE-OUT: 156.29 editor's note points to Despenser's crusade (1383) against his 1381 dating — headnote must account
+  (with the two [verify] in 01-a). Italics: scaffolds say "none" on most pages (italics.py read 73 of 348 heads);
+  translators follow the plates.

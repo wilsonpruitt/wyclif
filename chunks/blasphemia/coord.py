@@ -13,10 +13,12 @@ i = max(k for k, l in enumerate(L) if l.startswith(f'| {prev}'))
 L[i+1:i+1] = rows; open('LEDGER.md', 'w').write('\n'.join(L))
 import datetime
 R = f"Ruled {datetime.date.today()} (coordinator, delegated; *Blasph.* wave {W}, proposed by the translator)."
-new = []
+g0 = open('GLOSSARY.md').read()
+new, dup = [], []
 for l in open(f'{D}_glossary/props-{W}.md').read().split('\n'):
     p = [x.strip() for x in l.split(' — ')]
     if len(p) < 4 or p[0] in skip: continue
+    if f'\n| {p[0]} |' in g0: dup.append(p[0]); continue
     why = ' — '.join(p[3:])[:170].rstrip('.').replace('|', '/')
     new.append(f"| {p[0]} | {p[1]} | {why}. {R} |")
 g = open('GLOSSARY.md').read().split('\n')
@@ -28,3 +30,4 @@ k = c.index('\n', c.rindex('   Wave '))      # end of the last Wave line
 c = c[:k] + '\n   ' + cardline + c[k:]
 open(f'{D}CARD.md', 'w').write(c)
 print(len(rows), 'ledger rows;', len(new), 'glossary rows; card line added')
+if dup: print('ALREADY RULED (not added; check the chunk used the row):', '; '.join(dup))
