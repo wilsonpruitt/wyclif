@@ -263,6 +263,7 @@ set `status: translated`; lint; report.
    Wave 10 (08-b–08-d): *penitenciarius* penitentiary · *penitencia pecuniaria* money penance · *discolus* froward (Douay) · emendation *ecclesia* 126.32 (ours) · 122.5 BC *5°* read (T note) · full list in GLOSSARY.
    Wave 11 (09-a–09-c): *coaccio / cogere* compulsion / compel · *de bene esse* of well-being · *parificacio* putting on a level · Ps. 36:5 *revela* = Reveal (against Douay, the argument turns on it; G note) · 131.33 BC *22°* read · full list in GLOSSARY.
    Wave 12 (10-a–10-d): *descriptibilis* definable · *propositi* provosts · *generacio localis* local generation · *penitere* repent (merged row) · 149.1 *penitenciarius* (ours), 147.5 B *dolere*, 156.4 BC *123* read (T notes) · full list in GLOSSARY.
+   Wave 13 (11-a–11-c): *sigillum confessionis* the seal of confession · *veritas connexionis* the truth of the connexion · *arrare* pledge · *paternitas / affinitas spiritualis* spiritual fatherhood / affinity · 164.2 *demeneia* = *demencia* (printer's slip; Fordham the same) · full list in GLOSSARY.
    Expected and without rows yet (render sensibly, untagged, propose): *possidere / possessio*, *proprietas*
    (ownership), *usus / usufructus*, *communicacio bonorum*, *tyrannus*, *servitus*, *excommunicacio*,
    *dotacio*. The argument turns on **who holds what *iuste simpliciter* and who *civiliter* or

@@ -2670,6 +2670,14 @@ otherwise.
 | ydolatria practica | practical idolatry | avarice as idolatry, against idolatry of doctrine. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 12, proposed by the translator). |
 | propositi (with episcopi, rectores, abbates) | provosts | heads of collegiate churches; not the prepositi row (superiors). Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 12, proposed by the translator). |
 | viscus / nexus / clavus | birdlime / knot / nail | Ambrose's figures, recurring in the quotation. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 12, proposed by the translator). |
+| sigillum confessionis | the seal of confession | the subject of the chapter's second part; recurs with sigillare 157.12 (11-a). Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 13, proposed by the translator). |
+| illiberare | rob of liberty | the verb beside the illibertare row (illibertans 164.3, illibertando 164.23); could be added to that row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 13, proposed by the translator). |
+| veritas connexionis | truth of connexion | the truth of a conditional law (if he changes his habit, he sins), on which the argument against statutes turns. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 13, proposed by the translator). |
+| confitibile | what is confessable | beside detegendum; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 13, proposed by the translator). |
+| arrare | give an earnest | the verb of the arra row (earnest); B's subarrandi 168.26. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 13, proposed by the translator). |
+| paternitas spiritualis / affinitas spiritualis | spiritual paternity / spiritual affinity | the canonists' impediment, asked of confessor and penitent. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 13, proposed by the translator). |
+| idem in numero | the same in number | whether forgiven sins return; kept apart from the same in kind. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 13, proposed by the translator). |
+| dies cene / dies parasceves | the day of the Supper (Maundy Thursday) / Good Friday | the days of the yearly communion argued over against Easter. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 13, proposed by the translator). |
 | inercia | ineptitude | Want of skill (*in-ars*), of an argument (*patet inercia … concludere*, "it is plainly inept to conclude"); not *accidia* "sloth". Ruled 2026-12-01 (coordinator, delegated; *Apost.* stage 9, R04). |
 | emuli (Scripture's) | opponents | The opponents of Scripture (44-h). Ruled 2026-11-24 (coordinator, stage 9). |
 | perplexus | perplexed | The moral-theology sense: bound to sin whichever way one turns. Ruled 2026-09-28. |
