@@ -2524,6 +2524,20 @@ otherwise.
 | allegorice / tropologice | allegorically / tropologically | the senses of scripture; tropologicus has a row, allegorice none. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | effeminati / effeminare | the effeminate / make effeminate | Douay of Isa. 3:4, the chapter's governing figure for the curia. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | pedum oscula beatorum | the kisses of the blessed feet | the curial formula Wyclif turns against the pope; recurs in ch. 1. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
+| cena novissima | the last supper | the marriage supper of Apoc. 19:9, playing on locus novissimus the lowest place; kept apart from the Lord's Supper by a C note. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 2, proposed by the translator). |
+| posicio (at table) | position | the place taken at the wedding and a position held; the logic row's English fits both, untagged here. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 2, proposed by the translator). |
+| stilus (curial) | style | the curial forms of address (most holy father, blessed feet). Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 2, proposed by the translator). |
+| ius vicarium | the vicarial right | beside honor vicarius vicarial honour; the claim of the pope's place. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 2, proposed by the translator). |
+| fratres (fideles fratres) | friars | the frater row by context; set beside cum aliis, with amor privatus as love of their orders; C note gives brethren. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 2, proposed by the translator). |
+| inveteracio | inveteracy | the third support of Antichrist's party, the custom's age (vetustas, 9.12). Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 2, proposed by the translator). |
+| vecorditer | in cowardice | keeping silent about the truth; classically senselessly. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 2, proposed by the translator). |
+| practisare | reckon with | literally put into practice; C note. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 2, proposed by the translator). |
+| monachatus (bare) | monkhood | Anselm's word for the monastic state beside discipulatus discipleship; the ruled row gives the rank of a monk (gradus monachatus). Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 2, proposed by the translator). |
+| discipulatus | discipleship | Anselm's pair with monachatus. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 2, proposed by the translator). |
+| laxare (potestatem) | let loose | the pope should use his claimed power to release religious from vows. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 2, proposed by the translator). |
+| claves sciencie | the keys of knowledge | under the claves row; Luke 11:52 the key of knowledge. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 2, proposed by the translator). |
+| detinens | the one who withholds | withholder of what the pope claims, beside subtrahens 17.24. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 2, proposed by the translator). |
+| minera (blasfemie) | the mine (of blasphemy) | the vein where blasphemy lies, answering radix 2.28. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 2, proposed by the translator). |
 | inercia | ineptitude | Want of skill (*in-ars*), of an argument (*patet inercia … concludere*, "it is plainly inept to conclude"); not *accidia* "sloth". Ruled 2026-12-01 (coordinator, delegated; *Apost.* stage 9, R04). |
 | emuli (Scripture's) | opponents | The opponents of Scripture (44-h). Ruled 2026-11-24 (coordinator, stage 9). |
 | perplexus | perplexed | The moral-theology sense: bound to sin whichever way one turns. Ruled 2026-09-28. |
