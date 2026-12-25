@@ -83,7 +83,7 @@ Second, Chrysostom gives the example of the stomach, which, being the universal 
 
 [^14]: **S/C.** Gratian's dictum after C. 16 q. 7 c. 30, §1 (Friedberg I, 810; the editor's foot, 456.31; LEDGER B22a-16). *Verumtamen*: "nevertheless". *Inprovida*: taking-away without forethought; the next ¶ draws the founders' right of use in need.
 
-[^15]: **S/C.** *Secundo*: the second motive for kings; the first is the founders' right above. *Proximo capitulo*: chapter 21. *Capitulo XVII IV huius*: *De civ. dom.* II ch. 17, pp. 245–246, where Gregory's letters to Brunhild and to Theoderic (*Reg.* XI.69 and IX.59 by the editor's count there) make wicked priests the cause of the people's ruin and their correction the kingdom's peace (LEDGER B22a-17). *Ordinare de*: "make ordinance concerning".
+[^15]: **S/C.** *Secundo*: the second motive for kings; the first is the founders' right above. *Proximo capitulo*: chapter 21. *Capitulo XVII IV huius*: *De civ. dom.* II ch. 17, pp. 245–246, where Gregory's letters to Brunhild and to Theoderic (*Reg.* XI.69 and IX.59 by the editor's count there) make wicked priests the cause of the people's ruin and their correction the kingdom's peace (LEDGER B22a-17); the editor's foot gives p. 238. *Ordinare de*: "make ordinance concerning".
 
 [^16]: **S.** *Opus imperfectum in Matthaeum*, homily 31 by Wyclif's count (homily 38 in Migne, PG 56, about cols. 839–840), on Matt. 21:12–13 (Douay, "cast out all them that sold and bought in the temple") (LEDGER B22a-18). Rom. 13:1–4. *Ut sepe exposui*: his preaching, not located.
 

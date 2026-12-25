@@ -87,7 +87,7 @@ Chapter twenty-five premises how sin is taken in three ways, and what sin formal
   - 657: *vicesimum* (print vicesimum, e faint/damaged) [SUB]
   - 660.34 *grano*: so the plate (n0305); see n. 9.
 - **Margin matter not reproduced:** the editor's chapter numbers (Chap. XIX … Chap. XXV).
-- **Variants** (complete against the page-foot apparatus): 658.3 *renitant*: so Cod. (the editor's "ita cod."; n. 4); 659.36 Cod. *infert erisii* (the editor's *sic*). The foot of p. 656 belongs to reg-b. The OCR line at the foot of p. 657 ("De Civili Dominio. II 42") is the sheet signature, not a reading.
+- **Variants** (complete against the page-foot apparatus): 658.3 *renitant*: so Cod. (the editor's "ita cod."; n. 4); 657.37 *quod*: Cod. *quid*; 659.36 Cod. *infert erisii* (the editor's *sic*). The foot of p. 656 belongs to reg-b. The OCR line at the foot of p. 657 ("De Civili Dominio. II 42") is the sheet signature, not a reading.
 - **Editor's source notes:** none on these pages.
 - **Stood by rule** (B+): p. 656 *ille*; *concludens ex*; *correlarium.*; *Quoniam* (these in reg-b, named in both); p. 657 *luxuria,*; p. 658 *rectificacio*; *oracio*; *bona*; p. 659 *finaliter*; *omne*; *idem*; p. 660 *inficitur*; *quod* (the last two named in reg-d too).
 - The editor's italics on p. 659 (Luke 14:26, Matt. 6:22) are followed; the p. 656 run belongs to reg-b.

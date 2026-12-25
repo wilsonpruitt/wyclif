@@ -80,7 +80,7 @@ From which it is clear that it is not impossible without qualification for a way
 - **Plate readings** (CONVENTIONS §3.4; page · reading · note):
   - 612: *Gen.* (print = bt) [SUB]
   - 612: *9:* (print = bt) [BT-ONLY]
-- **Variants** (complete against the page-foot apparatus for 611.25–614.30): 612.24 *obicitur*: Cod. *abicitur*; 612.31 *debet*: Cod. *debent*; 613.26 *diucius*: Cod. *dicimus* (n. 10); 613.39 *data*: so the MS (*ita cod.*; n. 11). P. 611 (Bernard, 611.5) has no entries in this range; source note 612.8 Bernard, not ch. X but XV, *Opp.* p. 933 (n. 5); the p. 614 entry 35 (Augustine) falls in 26-d.
+- **Variants** (complete against the page-foot apparatus for 611.25–614.30): 611.28 *sit*: Cod. *sint*; 612.24 *obicitur*: Cod. *abicitur*; 612.31 *debet*: Cod. *debent*; 613.26 *diucius*: Cod. *dicimus* (n. 10); 613.39 *data*: so the MS (*ita cod.*; n. 11). The p. 611 source note (Bernard, 611.9) falls in 26-b; source note 612.8 Bernard, not ch. X but XV, *Opp.* p. 933 (n. 5); the p. 614 entry 35 (Augustine) falls in 26-d.
 - **Margin matter not reproduced:** the editor's English abstract; the folio sigla and section letters.
 - **Stood by rule** (both OCR witnesses garbled; the transcription stands): p. 612 *quia*, *quia*, *deficientis*; p. 613 *perfectus*, *meretur;*, *Deum*; p. 614 *possibilem*, *Quandocunque* (614.29, or 26-d 614.38). The p. 611 runs (*ampliora*, *continue*, *necesse est*, *deficere,*) fall in 26-b; the p. 614 runs *post*, *infans*, *deberet* fall in 26-d.
 - The editor's italics are followed for Bernard, Ps. 17:4, Gen. 6:9, Matt. 19:21 and 1 Cor. 13:10; *in virum perfectum* (Eph. 4:13) stands inside Wyclif's sentence, quotation marks omitted.

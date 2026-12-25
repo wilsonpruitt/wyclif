@@ -282,3 +282,7 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
 - Feet pass 1 (Opus): 27 chunks, notes only, ~50 entries; false "no foot" claims removed. Committed.
 - W52 ledger applied (32 note changes; two old phrases re-keyed to the feet pass's text). W53 ledger applied (5 changes;
   the optional *Ardmachani* conjecture not taken).
+- Feet pass 2 (Opus): all 59 OCR-dropped rows checked on the plates at full resolution; ~45 entries added across 33
+  chunks; truncated and mis-keyed entries corrected (19-d, 21-c, 26-b keys; 21-d Comestor 454; 27-c 373, 635.39).
+  23-e n14 recast to Eleazar son of Dodo (the editor's 2 Sam. 23:9–10). 430.15 *quamvis* kept (print construes; editor's
+  *quam ius* in n7). ⭐ Page-foot apparatus now complete against the plates for pp. 377–662 (CLOSEOUT item 4 DONE).

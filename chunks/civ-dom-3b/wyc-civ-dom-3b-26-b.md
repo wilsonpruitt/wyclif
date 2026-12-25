@@ -103,7 +103,7 @@ Again, every Christian is bound to advance in virtue, and consequently in charit
 
 [^12]: **C/G.** *Carismata* is CONTEXTUAL: here "charisms", gifts. *Discolaret*: "would be froward" (the *discoli* row). *Sed nimis discolaret*: adversative, "but".
 
-[^13]: **S.** Bernard to Garinus, abbot of the Alps (Aulps); the editor's foot (611.5): *in epistola CCLIII … hic locus non extat*, the editor did not find the passage in Letter 253; the passage is Letter 254 (PL 182, 461A–C): §5, *quomodo ipsum corpus nostrum continue aut crescere constat, aut decrescere, sic necesse sit et spiritum aut proficere semper, aut deficere*; §4, *nec pejor fieri patior, nec melior cupio. Hoc ergo vis quod esse non potest*; Wyclif has *deficere* for *decrescere* (LEDGER B26b-10). The quotations follow the editor's italics; *inquit* outside.
+[^13]: **S.** Bernard to Garinus, abbot of the Alps (Aulps); the editor's foot (611.9): *in epistola CCLIII … hic locus non extat*, the editor did not find the passage in Letter 253; the passage is Letter 254 (PL 182, 461A–C): §5, *quomodo ipsum corpus nostrum continue aut crescere constat, aut decrescere, sic necesse sit et spiritum aut proficere semper, aut deficere*; §4, *nec pejor fieri patior, nec melior cupio. Hoc ergo vis quod esse non potest*; Wyclif has *deficere* for *decrescere* (LEDGER B26b-10). The quotations follow the editor's italics; *inquit* outside.
 
 [^14]: **C/G.** *Pro quolibet instanti vie quo est gracia; quantum ad racionem meriti*: the print's semicolon is read as a comma, *quantum ad racionem meriti* qualifying *intenditur* (our construal). *Intendi / remitti* "be intensified / be remitted" (its row); *gracia perseverancie* "the grace of perseverance" (untagged); *status vie* "the state of the way".
 
@@ -118,7 +118,7 @@ Again, every Christian is bound to advance in virtue, and consequently in charit
   - 610: *legi* (coordinator plate read: broken l) [SUB]
   - 608.7 *iudicabunt* and 608.13 *renerant*: so the plate (n0253); see n. 3.
 - **Variants** (complete against the page-foot apparatus for 607.33–611.24): 608.13 *renerant*: Cod. *remunerant* (n. 3); 608.20 after *est* the editor: *sequitur lacuna* (n. 4); 608.33 after *Nam* the editor: *hic verbum deest* (n. 6); 608.38 after *Similiter* the editor: *et hic verbum deest* (n. 7); 609.10 *bene dicit*: Cod. *unde dicit*. The p. 607 entries 3, 17, 22 and the source note 26 fall in 26-a.
-- **Editor's source notes:** 607.34 Ps. 1:5 (n. 1); 607.35 Gregory, *Opp.* I, 835 (n. 2); 608.24 *De cons.* D. 5 c. 24 (n. 5); 608.26 the Gloss on *Non mediocriter* (n. 5); 609.10 Guido de Baysio, *Rosarium* (n. 8); 610.20 *Serm.* C, *Opp.* V, 527 and 610.33 *l. c. pag.* 328 (n. 11); 611.5 not in Letter 253 (n. 13).
+- **Editor's source notes:** 607.34 Ps. 1:5 (n. 1); 607.35 Gregory, *Opp.* I, 835 (n. 2); 608.24 *De cons.* D. 5 c. 24 (n. 5); 608.26 the Gloss on *Non mediocriter* (n. 5); 609.10 Guido de Baysio, *Rosarium* (n. 8); 610.20 *Serm.* C, *Opp.* V, 527 and 610.33 *l. c. pag.* 328 (n. 11); 611.9 not in Letter 253 (n. 13).
 - **Our emendations:** 608.7 passive for *iudicabunt*; 608.13 *renuerant* for *renerant* (n. 3). **Our supply:** 608.38 [the words] (n. 7).
 - **Omitted per §3.5 / kept in the English** (margin matter): reference Danger of F (610.9).
 - **Margin matter not reproduced:** the editor's English abstract; the folio sigla (246ᵈ …) and section letters (E, F).

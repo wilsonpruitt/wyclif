@@ -79,7 +79,7 @@ And the second part of the [conclusion]{g:conclusio} is clear of the man Christ,
   - 598: *homines* (print = bt) [SUB]
   - 599: *ampliatum.* (print = bt) [BT-ONLY]
   - 599.36 *in potente*: so the plate (n0244), two words; see n. 13.
-- **Variants** (complete against the page-foot apparatus for 596.33–600.24): 597.20 *dimittat*: Cod. *dimitas*; 597.29 *efuget fictum*: the editor, *Hic locus corruptus esse …* (n. 5); 599.5 *eiusmodi*: Cod. lacks *modi* (n. 12). Pp. 596 and 600 have no entries in this range.
+- **Variants** (complete against the page-foot apparatus for 596.33–600.24): 597.20 *dimittat*: Cod. *dimitas*; 597.29 *efuget fictum*: the editor, *Hic locus corruptus esse …* (n. 5); 598.35–36 *permissum*: *premissum* in Cod.; 599.5 *eiusmodi*: Cod. lacks *modi* (n. 12). Pp. 596 and 600 have no entries in this range.
 - **Editor's source notes:** 598.11 *De ecclesia* cap. XXIII (n. 8).
 - **Our readings:** 599.30 *moveat* read *maneat* (our emendation, n. 13); 599.36 *in potente* read *inpotente* (n. 13).
 - **Print slips, Latin kept:** 598.17 *dimittur* for *dimittitur* (n. 9).
