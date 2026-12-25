@@ -2726,6 +2726,16 @@ otherwise.
 | fruicio (temporalium) | enjoyment | the fruicio row (beatific fruition) does not fit; untagged. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 16, proposed by the translator). |
 | induicio / induccio (habitus) | putting on | the induicio row (clothing, a work of mercy) does not fit; untagged. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 16, proposed by the translator). |
 | temptativus (presumpcio) | that tempts God | beside temptare Deum; the argumentum temptativum row is the logical sense. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 16, proposed by the translator). |
+| subdefalcare | dock underhand | the friars' hidden draining of the kingdom; the defalcare row (dock) with sub-, untagged. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 17, proposed by the translator). |
+| febris ethica / effimera | hectic fever / ephemeral fever | the physicians' pair in Wyclif's simile; may recur. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 17, proposed by the translator). |
+| convians (conviantes) | fellow wayfarers | beside viator (wayfarer) and viantes; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 17, proposed by the translator). |
+| plebs extraordinaria | the extraordinary commons | the commons outside the order of the estates (the friars); no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 17, proposed by the translator). |
+| deordinacio | disordering | set against ordinacio (ordinance); the play needs one rendering. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 17, proposed by the translator). |
+| religio simplex cristiana | the simple Christian religion | Christ's religion without the orders' additions; beside religio communis and religio primeva. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 17, proposed by the translator). |
+| membrum spermaticum | spermatic member | the physicians' term for members formed from the seed; C note. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 17, proposed by the translator). |
+| institucio prima (primeva) / secunda | first / second institution | Christ's institution of bishops against the founding of the orders. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 17, proposed by the translator). |
+| persona collecta / globata / conglobata | the collective person / the person massed together | the order as one aggregate person; beside the aggregatus row (aggregate person). Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 17, proposed by the translator). |
+| sacratores accidencium | hallowers of accidents | Wyclif's name for the priests of Baal; beside consecratores accidentis and the sacrare row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 17, proposed by the translator). |
 | inercia | ineptitude | Want of skill (*in-ars*), of an argument (*patet inercia … concludere*, "it is plainly inept to conclude"); not *accidia* "sloth". Ruled 2026-12-01 (coordinator, delegated; *Apost.* stage 9, R04). |
 | emuli (Scripture's) | opponents | The opponents of Scripture (44-h). Ruled 2026-11-24 (coordinator, stage 9). |
 | perplexus | perplexed | The moral-theology sense: bound to sin whichever way one turns. Ruled 2026-09-28. |
