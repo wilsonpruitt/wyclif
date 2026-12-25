@@ -278,3 +278,7 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
   scanning the other 253 pages' feet vs the OCR for dropped entries (p. 440 pattern) → `_closeout/feet-dropped-by-ocr.tsv`.
 - W53 ledger (Opus): 4/4 verified; ch. 19 has an unnumbered 30th argument (404.19), so the table's twelve is right (18+12=30); reg-b n6 pointers wrong (257.5; seventh at 261.8). APPLY after the feet agent finishes (reg-b shared).
 - Foot scan of the other pages (Sonnet): 59 entries dropped by the OCR on 33 pages; 29 already in the chunks (plate reads), 30 to add → second pass for the applier, with 7 truncated entries (463.6, 419.8, 419.34, 493.28, 558.4, 604.8, 402.26).
+- W52 ledger (Opus): 21 verified, 1 editor, 8 untraced; 32 note changes. Coordinator: all English changes DECLINED (27-c/27-e ch. numerals 23, 20 → 22 and 639.22 IV → XIV note-only; 637.17 *gracie*/*iusticie* and 647.21 *cruciatus*/*circuitus* no witness). 645.9 no number supplied. APPLY after the feet agent (27-c/27-d shared).
+- Feet pass 1 (Opus): 27 chunks, notes only, ~50 entries; false "no foot" claims removed. Committed.
+- W52 ledger applied (32 note changes; two old phrases re-keyed to the feet pass's text). W53 ledger applied (5 changes;
+  the optional *Ardmachani* conjecture not taken).

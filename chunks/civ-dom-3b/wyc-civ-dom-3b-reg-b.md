@@ -83,7 +83,7 @@ Chapter eighteen answers nineteen masterly arguments, of which the first touches
 
 [^5]: **S/C.** Ch. 13 = 13-a–13-e, pp. 215–235: the objection from Silvester's endowment (13-a), the lord of Armagh's precious goods and the prelates' lordships held without exercising civil lordship (13-b–13-c), Augustine and Bernard (13-c), the seven differences (13-d), the first state (13-e). *Utrobique* (CONTEXTUAL): "in every case".
 
-[^6]: **S/C.** Ch. 14 = 14-a–14-g, pp. 235–263: grants in perpetual alms under English law and the *Institutes* on sacred things (14-a), patrimony and benefice (14-d). The table says "fourteen" conclusions; the chapter announces seven (*Ex istis colligo septem conclusiones*, 14-f, p. 256; LEDGER Bregb-1). Its fifth (258.4) reads *moraliter* where the table has *melius*; the conclusion on the heretic stands at 14-g (259.32). *Redargui*: of persons, "rebuked".
+[^6]: **S/C.** Ch. 14 = 14-a–14-g, pp. 235–263: grants in perpetual alms under English law and the *Institutes* on sacred things (14-a), patrimony and benefice (14-d). The table says "fourteen" conclusions; the chapter announces seven (*Ex istis colligo septem conclusiones*, 14-f, p. 257; LEDGER Bregb-1). Its fifth (258.4) reads *moraliter* where the table has *melius*; the conclusion on the heretic is the seventh (*Septima ergo*, 261.8, 14-g), and the corollary the table draws from it, that the lords may take the goods away, is the chapter's sixth, which stands before it (259.32, 14-g). *Redargui*: of persons, "rebuked".
 
 [^7]: **S.** Ch. 15 = 15-a–15-j, pp. 263–296. The first little fox (Song 2:15) opens the chapter (15-a). The pope's dispensing against the Apostle is 15-c–15-d; remitting sins is redeeming them with alms (15-g); Bernard's sacks of the beatitudes are 15-i–15-j. The table passes from *tercium* to *quinto*.
 
@@ -95,7 +95,7 @@ Chapter eighteen answers nineteen masterly arguments, of which the first touches
 
 [^11]: **T.** The editor's foot at 656.24–25: *Index secundi et quarti usque ad duodecimum argumentum excidit*, "the summary of the second, and of the fourth to the twelfth argument, has fallen out". The fourth is in fact begun; *supra de furto Jude* may be what is left of a lost summary (Judas's theft is answered at 18-c).
 
-[^12]: **S.** Ch. 18 = 18-a–18-f, pp. 351–376. The masterly arguments are master William Wadford's, who argued against the clergy's civil lordship *per triginta media* (18-a). The chapter answers eighteen (the eighteenth at 18-f), and the nineteenth opens ch. 19 (*Decimo nono*, 19-a): the table's "nineteen" is one more than the chapter has (LEDGER Bregb-2). The thirteenth: John XXII in *Quia vir reprobus* (LEDGER B18e-4); the seventeenth, his four articles (18-f; LEDGER B18f-1).
+[^12]: **S.** Ch. 18 = 18-a–18-f, pp. 351–376. The masterly arguments are master William Wadford's, who argued against the clergy's civil lordship *per triginta media* (18-a). The chapter answers eighteen (the eighteenth at 18-f), and the nineteenth opens ch. 19 (*Decimo nono*, 19-a): the table's "nineteen" is one more than the chapter has (LEDGER Bregb-2): its eighteen and ch. 19's twelve (the nineteenth to the twenty-ninth, and an unnumbered last at 404.19) make up Wadford's thirty. The thirteenth: John XXII in *Quia vir reprobus* (LEDGER B18e-4); the seventeenth, his four articles (18-f; LEDGER B18f-1).
 
 ## Transcription notes
 
