@@ -156,6 +156,10 @@ errors, among them lost foot lines and lost line openings that no scan has. For 
     ⛔ Every deploy is Wilson's per-deploy OK.
 
 ## Standing traps (all met on the Dialogus)
+- ⛔ The page-foot apparatus from OCR (`apparatus.json`) misses whole feet and drops single entries (*De civ. dom.* III
+  tome 2: no foot on 29 pages, 59 entries dropped on 33 more). Before cutting briefs, compare every page's plate foot with
+  the OCR on 900-px contact sheets (Sonnet, ≈ 0.3M per 300 pp.) and fix `apparatus.json`; a brief with no foot is read as
+  "this page has no foot". Tools and precedent: `chunks/civ-dom-3b/_closeout/`.
 - `bible.py` book aliases: check a new abbreviation resolves to the right book (Isaiah once returned 1 Samuel).
 - Speaker and chapter structure comes from the Latin; data shown on the site must be computed, not written
   from expectation (the home-page caption was wrong once).
