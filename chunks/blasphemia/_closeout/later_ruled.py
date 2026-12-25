@@ -33,7 +33,7 @@ for f in sorted(C.glob('wyc-blasphemia-*.md')):
     if w is None: continue
     t = f.read_text(); lat = ' '.join(x[1:].lower() for x in t.splitlines() if x.startswith('>'))
     for rw, lemma, eng, key, pats in rows:
-        if rw <= w or f'{{g:{key}' in t: continue
+        if rw <= w or f'{{g:{key}}}' in t: continue
         hits = 0
         for p in pats:
             if len(p) == 1: hits += len(re.findall(r'\b' + re.escape(p[0]), lat))
