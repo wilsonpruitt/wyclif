@@ -276,3 +276,5 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
   plates (30 have feet; 629, 651, 662 none): 76 entries, ~50 absent from the chunks (19-e said "Page 396 has no foot").
   Transcription `_closeout/feet-missing-from-ocr.tsv`; an Opus agent is adding them to the notes. A Sonnet agent is
   scanning the other 253 pages' feet vs the OCR for dropped entries (p. 440 pattern) → `_closeout/feet-dropped-by-ocr.tsv`.
+- W53 ledger (Opus): 4/4 verified; ch. 19 has an unnumbered 30th argument (404.19), so the table's twelve is right (18+12=30); reg-b n6 pointers wrong (257.5; seventh at 261.8). APPLY after the feet agent finishes (reg-b shared).
+- Foot scan of the other pages (Sonnet): 59 entries dropped by the OCR on 33 pages; 29 already in the chunks (plate reads), 30 to add → second pass for the applier, with 7 truncated entries (463.6, 419.8, 419.34, 493.28, 558.4, 604.8, 402.26).
