@@ -1,0 +1,74 @@
+page	pos	rule	forms	reading	note
+148	133	SUB	bt=[?reducio].” | fordham=redicio 338109148no | vote=exiiio reuicio	redicio.”	plate (coordinator): broken d then -icio = redicio (= reditio), as Fordham
+150	296	SUB	bt=iniungitur | fordham=in | vote=miungitur	iniungitur	print = bt
+151	6	AGREE	bt=iciunium | fordham=ieiunium | vote=ieiunium	ieiunium	print ieiunium (Fordham/vote right)
+151	86	AGREE	bt=sufferre | fordham=suffere | vote=suffere	suffere	print suffere, single r (bt sufferre wrong)
+157	0	BT-ONLY	bt=CAPITULUM UNDECIMUM. | fordham= | vote=	CAPITULUM UNDECIMUM.	printed heading
+157	183	SUB	bt=1° | fordham=io | vote=nunc	1°	print "Thymoth. 1° ... p°" line; print = bt
+157	185	SUB	bt=p°. | fordham=po | vote=nunc	p°.	print = bt
+160	186	SUB	bt=facere | fordham=peccator | vote=racere	facere	print = bt ("vel facere opus")
+160	204	SUB	bt=in | fordham=peccator | vote=m	in	print = bt
+160	236	SUB	bt=allegatur | fordham=peccator | vote=aliegatur	allegatur	print = bt
+163	125	SUB	bt=licet | fordham=libet | vote=	libet	print libet (zoomed); bt licet wrong
+172	0	BT-ONLY	bt=CAPITULUM DUODECIMUM. | fordham= | vote=	CAPITULUM DUODECIMUM.	printed heading
+179	223	SUB	bt=1ᵃ | fordham=ia | vote=i	1ᵃ	print = bt
+185	23	AGREE	bt=Iudeis. | fordham=ludeis | vote=ludeis	Iudeis.	print capital I, = bt
+187	16	AGREE	bt=eum | fordham=cum | vote=cum	eum	print eum (line start "eum multis modis")
+188	0	BT-ONLY	bt=CAPITULUM TREDECIMUM. | fordham= | vote=	CAPITULUM TREDECIMUM.	printed heading
+198	23	AGREE	bt=redituum, | fordham=reddituum | vote=reddituum	reddituum,	print reddituum (double d); bt wrong
+203	0	BT-ONLY	bt=CAPITULUM QUARTUMDECIMUM. | fordham= | vote=	CAPITULUM QUARTUMDECIMUM.	printed heading
+207	31	AGREE	bt=I. | fordham=1 | vote=1	I.	print = bt (I. Joh. 3)
+209	255	AGREE	bt=quorumdem | fordham=quorumdam | vote=quorumdam	quorumdam	print quorumdam; bt quorumdem wrong
+219	0	BT-ONLY	bt=CAPITULUM QUINTUMDECIMUM. | fordham= | vote=	CAPITULUM QUINTUMDECIMUM.	printed heading (checked full page)
+220	117	SUB	bt=13. | fordham= | vote=i	13.	print "Jo. 13." = bt
+220	151	SUB	bt=est | fordham= | vote=gg	est	print = bt
+220	259	BT-ONLY	bt=sunt, | fordham= | vote=	sunt,	print italic sunt, = bt
+221	53	AGREE	bt=1. | fordham=i | vote=i	1.	print "ut 1. Reg. 12" = bt
+223	24	SUB	bt=1 | fordham=i | vote=	1	print "1 Corinth." = bt
+224	180	BT-ONLY	bt=14° | fordham= | vote=	14°	print = bt
+224	225	SUB	bt=sed | fordham= | vote=sei	sed	print = bt
+225	223	SUB	bt=verborum | fordham= | vote=not to be	verborum	print = bt
+225	236	SUB	bt=tantum | fordham= | vote=christs body	tantum	print = bt
+225	242	SUB	bt=cum ubique | fordham= | vote=imagine it there	cum ubique	print = bt
+225	257	SUB	bt=habet ad | fordham= | vote=the diuine	habet ad	print = bt
+225	282	SUB	bt=per se. | fordham= | vote=creature is	per se.	print = bt
+225	291	BT-ONLY	bt=ydolatrando | fordham= | vote=	ydolatrando	print = bt
+225	296	SUB	bt=veneremini | fordham= | vote=uenere christ in the	veneremini	venere- / mini (next page); print = bt
+227	270	AGREE	bt=pululaverunt. | fordham=pulularunt | vote=pulularunt	pulularunt.	print pulularunt; bt pululaverunt wrong
+229	215	SUB	bt=[ordinis] | fordham=ordines | vote=ordinisi	[ordinis]	print has square brackets round ordinis = bt
+232	155	BT-ONLY	bt=ad 3ᵃᵐ | fordham= | vote=	ad 3ᵃᵐ	print = bt
+233	263	SUB	bt=sacerdotes | fordham=f | vote=sa uery reuerse of	sacerdotes	sa- / cerdotes, whole word; print = bt
+233	279	SUB	bt=honorare | fordham=f | vote=spirit as	honorare	print = bt
+234	36	AGREE	bt=5 | fordham=3 | vote=3	3	print old-style 3 (descending), not 5; bt wrong
+234	75	SUB	bt=(16 | fordham= | vote=i	(16	print = bt
+234	77	SUB	bt=1ᵃ | fordham= | vote=i	1ᵃ	print = bt
+234	88	SUB	bt=1ᵃ | fordham= | vote=i	1ᵃ	print = bt
+235	159	SUB	bt=pecunia | fordham=peccunia | vote=	peccunia	print peccunia (zoomed); bt pecunia wrong
+238	147	SUB	bt=in | fordham= | vote=is ii	in	print = bt
+239	0	BT-ONLY	bt=CAPITULUM SEXTUMDECIMUM. | fordham= | vote=	CAPITULUM SEXTUMDECIMUM.	printed heading
+239	161	SUB	bt=1ᵃ: | fordham=ia | vote=i	1ᵃ:	print = bt
+242	301	AGREE	bt=ironice) | fordham=irronice | vote=irronice	irronice)	print irronice (double r); bt wrong
+244	198	AGREE	bt=implicite | fordham=inplicite | vote=inplicite	inplicite	print inplicite (zoomed); bt implicite wrong
+249	85	SUB	bt=sicud | fordham=pan | vote=is	sicud	print = bt
+249	105	SUB	bt=panis materialis, | fordham=pan | vote=as he is a 1 lt not he matenahs	panis materialis,	print = bt
+249	236	SUB	bt=debent | fordham= | vote=is material	debent	print = bt
+249	243	BT-ONLY	bt=materialis. | fordham= | vote=	materialis.	print = bt
+249	251	BT-ONLY	bt=accidens | fordham= | vote=	accidens	print = bt
+249	259	BT-ONLY	bt=sit corpus | fordham= | vote=	sit corpus	print = bt
+249	289	BT-ONLY	bt=sanctificatores | fordham= | vote=	sanctificatores	print = bt
+249	296	BT-ONLY	bt=doctorum | fordham= | vote=	doctorum	print = bt
+251	147	AGREE	bt=corporis | fordham=corpus | vote=corpus	corpus	print corpus; bt corporis wrong
+252	256	AGREE	bt=diaboio | fordham=diabolo | vote=diabolo	diabolo	dia- / bolo, whole word; bt diaboio wrong
+252	280	AGREE	bt=iuriam, | fordham=iniuriam | vote=iniuriam	iniuriam,	print iniuriam; bt iuriam wrong
+253	42	SUB	bt=11°: | fordham=iio | vote=ii qiiis	11°:	print = bt
+253	264	AGREE	bt=beneddiccionem | fordham=benediccionem | vote=benediccionem	benediccionem	print benediccionem; bt beneddiccionem wrong
+255	0	BT-ONLY	bt=CAPITULUM SEPTIMUMDECIMUM. | fordham= | vote=	CAPITULUM SEPTIMUMDECIMUM.	printed heading
+260	141	AGREE	bt=providere. | fordham=prouideri | vote=prouideri	provideri.	print provideri (v, i); bt providere wrong
+260	157	AGREE	bt=1ᵃ | fordham=ia | vote=ia	1ᵃ	print = bt
+261	259	AGREE	bt=1ᵃ | fordham=ia | vote=ia	1ᵃ	print = bt
+264	21	SUB	bt=secularis | fordham=seculares | vote=seculans	secularis	print = bt
+265	157	SUB	bt=15 | fordham=6221716265top | vote=i	15	print = bt
+272	0	BT-ONLY	bt=CAPITULUM OCTAVUMDECIMUM. | fordham= | vote=	CAPITULUM OCTAVUMDECIMUM.	printed heading
+273	93	SUB	bt=modum | fordham=morum | vote=	modum	print "2ᵐ modum suum" = bt (full page 273; Fordham morum is a different line)
+281	235	SUB	bt=perfracta | fordham=perforata | vote=which often	perfracta	print "perforata vel perfracta cum maleo" = bt (full page 281)
+287	249	SUB	bt=aliis | fordham=alias | vote=f irist and	aliis	print "aliis scolasticis" (full page 287); bt right

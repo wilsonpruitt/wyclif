@@ -77,6 +77,13 @@ META = {  # per volume: what the scaffold cannot derive
                       # the margin is a running English abstract (10,137 OCR lines): NOT reproduced (as De incarn.,
                       # De civ. dom., De off. reg.; default taken 2026-12-01, reversible)
                       sidenotes=False),
+    'blasphemia': dict(work_la='Tractatus de blasfemia', work_en='On Blasphemy',
+                       short='De blasph.', editor='Michael Henry Dziewicki', year=1893,
+                       label='De blasphemia', pilot='pilots/wyc-ecclesia-01a.md',
+                       # eighteen chapters, CAPITULUM PRIMUM. … OCTAVUMDECIMUM.; p. 270 an italic in-column rubric
+                       # (Septem inprecaciones …) as a sub-heading inside its chapter; p. 288 the scribe's colophon.
+                       # The margin is a running English abstract (11,676 OCR lines): NOT reproduced (as De apost.)
+                       sidenotes=False),
     'civ-dom-3a': dict(work_la='Tractatus de civili dominio, liber tercius', work_en='On Civil Lordship, Book III',
                        short='De civ. dom. III', editor='Johann Loserth', year=1903, label='De civili dominio III',
                        pilot='pilots/wyc-ecclesia-01a.md',

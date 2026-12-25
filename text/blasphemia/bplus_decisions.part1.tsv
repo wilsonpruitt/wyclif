@@ -1,0 +1,89 @@
+page	pos	rule	forms	reading	note
+1	0	BT-ONLY	bt=CAPITULUM PRIMUM. | fordham= | vote=	CAPITULUM PRIMUM.	print = bt
+4	165	SUB	bt=fingentibus | fordham=scr | vote=fineentibus	fingentibus	print = bt
+5	207	SUB	bt=effeminatos | fordham= | vote=enemmatos	effeminatos	print = bt
+14	97	SUB	bt=debet | fordham= | vote=et	debet	print = bt
+16	218	AGREE	bt=ipsum | fordham=ipsam | vote=ipsam	ipsum	print = bt
+19	79	AGREE	bt=1. | fordham=i | vote=i	1.	print = bt (old-style 1.)
+19	96	AGREE	bt=1. | fordham=i | vote=i	1.	print = bt (old-style 1.)
+36	90	AGREE	bt=laïci | fordham=laici | vote=laici	laïci	print = bt, diaeresis visible
+38	184	SUB	bt=14ᶜⁱᵐ | fordham=be | vote=14	14ᶜⁱᵐ	print = bt
+39	220	AGREE	bt=laïcus | fordham=laicus | vote=laicus	laïcus	print = bt, diaeresis visible
+41	0	BT-ONLY	bt=CAPITULUM TERCIUM. | fordham= | vote=	CAPITULUM TERCIUM.	print = bt
+42	188	BT-ONLY	bt=5°. | fordham= | vote=	5°.	print = bt
+42	244	SUB	bt=13°), | fordham=130 | vote=i	13°),	print = bt
+44	279	AGREE	bt=2ᵒ | fordham=2 | vote=2	2ᵒ	print = bt
+50	177	SUB	bt=est | fordham= | vote=gg	est	print = bt
+50	206	SUB	bt=1°. | fordham= | vote=i	1°.	print = bt
+50	226	BT-ONLY	bt=a | fordham= | vote=	a	print = bt
+50	240	SUB	bt=1°. | fordham= | vote=i	1°.	print = bt
+52	0	BT-ONLY	bt=CAPITULUM QUARTUM. | fordham= | vote=	CAPITULUM QUARTUM.	print = bt
+55	7	SUB	bt=est | fordham=es | vote=	est	print = bt
+55	107	BT-ONLY	bt=putaverit, sed quid qui | fordham= | vote=	putaverit, sed quid qui	print = bt
+55	118	BT-ONLY	bt=Et idem sentenciat | fordham= | vote=	Et idem sentenciat	print = bt
+55	143	BT-ONLY	bt=querat alium | fordham= | vote=	querat alium	print = bt
+55	150	BT-ONLY	bt=deo propicio, | fordham= | vote=	deo propicio,	print = bt
+55	155	BT-ONLY	bt=laudabile fuit factum | fordham= | vote=	laudabile fuit factum	print = bt
+55	162	BT-ONLY	bt=Quidam enim, dum | fordham= | vote=	Quidam enim, dum	print = bt
+61	94	SUB	bt=1ᵃ | fordham=e | vote=	1ᵃ	print = bt
+61	96	SUB	bt=ultimo: Si quis | fordham=e | vote=umo fus	ultimo: Si quis	print = bt
+61	119	SUB	bt=Ex | fordham=e | vote=i	Ex	print = bt
+61	135	SUB	bt=graciis | fordham=e | vote=do	graciis	print = bt
+61	145	SUB	bt=2ᵃ | fordham=e | vote=2	2ᵃ	print = bt
+61	171	SUB	bt=thyt. | fordham=e | vote=thut	thyt.	print = bt
+61	193	SUB	bt=Cristum. | fordham=e | vote=	Cristum.	print = bt
+65	0	BT-ONLY	bt=CAPITULUM QUINTUM. | fordham= | vote=	CAPITULUM QUINTUM.	print = bt
+66	112	SUB	bt=1°. | fordham=io | vote=i	1°.	print = bt
+68	216	SUB	bt=1ᵃ | fordham=ia | vote=1 a	1ᵃ	print = bt
+72	15	AGREE	bt=inhabitatur | fordham=inhabitabitur | vote=inhabitabitur	inhabitabitur	print has inhabitabitur
+80	0	BT-ONLY	bt=CAPITULUM SEXTUM. | fordham= | vote=	CAPITULUM SEXTUM.	print = bt
+85	46	SUB	bt=2ᵃ cap. | fordham=12cf 2acap | vote=2 a the argument	2ᵃ cap.	print = bt
+90	96	SUB	bt=fide | fordham= | vote=nae	fide	print = bt
+90	110	SUB	bt=exposite | fordham= | vote=exposte	exposite	print = bt
+90	240	SUB	bt=1ᵃ | fordham= | vote=ia	1ᵃ	print = bt
+93	211	AGREE	bt=eficaciter | fordham=efficaciter | vote=efficaciter	efficaciter	print has efficaciter (ffi)
+95	0	SUB	bt=CAPITULUM SEPTIMUM. | fordham= | vote=scquitur tus	CAPITULUM SEPTIMUM.	print = bt
+100	301	SUB	bt=comunicare | fordham=comu nicare | vote=comuo nicare	comunicare	print = bt
+102	88	AGREE	bt=nulia | fordham=nulla | vote=nulla	nulia	print reads nulia (dotted i after l; kept as printed, probable misprint); fordham/vote say nulla - low doubt on ink, real doubt whether it is damaged type
+102	251	AGREE	bt=ironice | fordham=irronice | vote=irronice	irronice	print irronice, two r
+106	79	AGREE	bt=maledicciones | fordham=malediccionem | vote=malediccionem	malediccionem	print malediccionem
+107	209	SUB	bt=malediccones | fordham=maledicciones | vote=notwitlsta15ing	malediccionem	print malediccionem
+111	0	BT-ONLY	bt=CAPITULUM OCTAVUM. | fordham= | vote=	CAPITULUM OCTAVUM.	print = bt
+112	175	SUB	bt=ad | fordham= | vote=ac	ad	print = bt
+113	265	SUB	bt=consequens | fordham=con | vote=li uses	consequens	strip box on wrong line; consequens is on p113 line 17 ("per consequens non est")
+117	194	SUB	bt=populo: | fordham= | vote=therefore	populo:	print = bt
+117	209	SUB	bt=quod | fordham= | vote=doctrine	quod	print = bt
+117	217	SUB	bt=curreret | fordham= | vote=be	curreret	print = bt
+125	75	SUB	bt=absolventibus | fordham= | vote=and it may	absolventibus	print = bt
+125	84	SUB	bt=forte a | fordham= | vote=the pope	forte a	print = bt
+125	100	SUB	bt=artem medendi | fordham= | vote=such a case	artem medendi	print = bt
+125	108	SUB	bt=potestate. | fordham= | vote=toprefer to	potestate.	print = bt
+125	122	SUB	bt=dimissis | fordham= | vote=laity	dimissis	print = bt
+125	130	BT-ONLY	bt=Cristum in | fordham= | vote=	Cristum in	print = bt
+125	139	BT-ONLY	bt=habentes | fordham= | vote=	habentes	print = bt
+125	146	BT-ONLY	bt=nulli sunt | fordham= | vote=	nulli sunt	print = bt
+125	154	BT-ONLY	bt=vero nomine | fordham= | vote=	vero nomine	print = bt
+125	229	SUB	bt=iudicio, | fordham=negle | vote=iu no longer	iudicio,	print = bt
+125	249	SUB	bt=preponderanciori | fordham=negle | vote=therefore no	preponderanciori	print = bt
+128	0	BT-ONLY	bt=CAPITULUM NONUM. | fordham= | vote=	CAPITULUM NONUM.	print = bt
+128	97	SUB	bt=4°, | fordham=4o | vote=o	4°,	print = bt
+128	119	SUB	bt=fiendam | fordham=i | vote=nendam	fiendam	print = bt
+128	121	SUB	bt=3ᵃ | fordham=i | vote=	3ᵃ	print = bt
+128	129	SUB	bt=7°, | fordham=i | vote=it	7°,	print = bt
+128	138	SUB	bt=et | fordham=i | vote=	et	print = bt
+128	153	SUB	bt=4ᵃ | fordham=i | vote=4	4ᵃ	print = bt
+128	171	SUB	bt=pro | fordham=i | vote=po	pro	print = bt
+128	181	SUB	bt=in | fordham=i | vote=ii	in	print = bt
+133	100	BT-ONLY	bt=a | fordham= | vote=	a	print = bt
+134	234	SUB	bt=ad | fordham= | vote=ac	ad	print = bt
+134	254	SUB	bt=fundabantur in lege | fordham= | vote=tundabantur n ee	fundabantur in lege	print = bt
+137	64	SUB	bt=inquit, | fordham=inquitqui | vote=14 hn mquit	inquit,	print = bt
+139	120	SUB	bt=inquit, “semel | fordham= | vote=in lakeplacefor	inquit, “semel	print = bt
+139	141	SUB	bt=penes nos | fordham= | vote=and if we had n no uisible sign	penes nos	print = bt
+141	83	BT-ONLY	bt=confiteri | fordham= | vote=	confiteri	print = bt
+141	102	SUB	bt=sacerdotis | fordham=sacerdotes | vote=con speaks inthe	sacerdotis	print = bt
+143	0	BT-ONLY	bt=CAPITULUM DECIMUM. | fordham= | vote=	CAPITULUM DECIMUM.	print = bt
+145	147	SUB	bt=Cristus, | fordham=e | vote=cnstus	Cristus,	print = bt
+145	178	SUB	bt=Cristus, | fordham=e | vote=cnstus	Cristus,	print = bt
+146	83	SUB	bt=odit | fordham=ite | vote=qiii	odit	print = bt
+146	138	SUB	bt=in | fordham=ite | vote=ni	in	print = bt

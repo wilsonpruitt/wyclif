@@ -105,3 +105,18 @@ connective checks as on earlier volumes). Push to `main` and the deploy each sti
   243, 271, 273, 281, 287. `_feet/merge.py` appends them per page to `apparatus.json` under a "[Read from the plate …]"
   line (OCR kept in `apparatus.ocr.json`; re-run merge.py after any feet-*.tsv fix). brief.py then carries them.
 - Crop read running: 21 sheets, 2 Sonnet readers → `bplus_decisions.part1–2.tsv`.
+- Crop read (2 Sonnet ≈ 0.25M): 161 rows, **20 transcription errors** (*inhabitabitur*, *efficaciter*, *irronice* ×2,
+  *malediccionem* ×2, *ieiunium*, *suffere*, *libet*, *reddituum*, *quorumdam*, *pulularunt*, old-style 3 read as 5,
+  *peccunia*, *inplicite*, *corpus*, *diabolo*, *iniuriam*, *benediccionem*, *provideri*); *nulia* 102.12 a printed
+  misprint (kept). 148.18 coordinator plate: *redicio* (broken d), as Fordham. `[?…]` marks on pp. 57, 148, 236, 276
+  survived into la.txt (bplus kept the brackets though the word was supported): cleared in bt, all = Fordham.
+- Rules audit (105 runs): OCR noise against a right transcription, except: **p. 139 ll. 24–31 (132 words, *Sicut enim
+  generacio adultera …*) are missing from Fordham** and garbled in every scan: plate = bt. Real-word disagreements read on
+  the plate, all print = bt: 271.5 *reconpense*, 287.21 *alius* (Fordham *alias*), 233.31 *vivunt*, 232.16 *6°*, 286.12
+  *6°*. 101.12 *Oʒias* → *Ozias* (font's z form; Fordham *ozias*).
+- **bplus final: queue 0.** Stage 2B DONE.
+
+## ✅ Stage 5 DONE 2026-12-24 — 71 scaffolds `01-a … 18-d`
+- `chapters.py` META entry added; 71 chunks (eighteen chapters). `italics.py`: 716 runs on 135 pages. `boundaries.py`: 2
+  ¶ ends without a stop (131.20 *Levit. 16*; 257.27 *sit parata*): plate = no stop printed, genuine ¶s, kept.
+- CARD written (from *De apostasia*'s; sigla, foot rule, F prefix); LEDGER prefix **F** (`F01a-1`).
