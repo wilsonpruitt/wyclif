@@ -28,7 +28,9 @@ EVERY bold occurrence decide: (a) minor premiss / next step → "now"; (b) adver
 *sed/autem* is an error unless the English construction carries it (say how). Do NOT edit chunks. Write ONE file
 `chunks/blasphemia/_connectives/RESULTS-W.md`: ## Changes (table: chunk | page | Latin phrase | was | now | reason —
 "was"/"now" exact English strings, each occurring once in the chunk; no `"` characters inside them) · ## Doubtful, left
-as they are · ## Totals. Changes only where the card decides it. Reply in under 60 words.
+as they are · ## Totals. Changes only where the card decides it. ⛔ Cover EVERY ### paragraph of body-W.md: its
+first line gives the number of paragraphs and occurrences (`grep -c '^### '`, and count the bold words); your Totals must
+equal that count (wave 9's first pass silently skipped 4 paragraphs). Reply in under 60 words.
 
 ### § C2. Ledger check (Opus)
 Your rows: `chunks/blasphemia/_verify/rows-W.md`; worked example `chunks/civ-dom-1/_verify/RESULTS-10.md` (other volume, same format). For each row
