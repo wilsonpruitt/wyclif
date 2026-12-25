@@ -44,4 +44,38 @@ Four-class reading (Sonnet), 2026-12-24. Method as tome 1's REVIEW-R01: sentence
 
 ## Disposition
 
-(To be filled in when the rows are applied.)
+Verified and applied 2026-12-24 (Opus, stage 9). Each row read against the Latin and the English in the chunk; edits by exact replacement (each old string once); `>` Latin untouched (checked against a pre-edit copy). Lint after: the 6 chunks, 0 problems. Coordinator rulings followed: the "now" rule (with the 27-d exception, which belongs to R02), tag rows for common terms done where cheap. **33 rows: 26 applied, 4 adjusted, 3 rejected.**
+
+1. 24-g — **applied**: "through [contempt]{g:contemptus}".
+2. 24-g — **applied**: "sins [mortally]{g:peccatum-mortale}".
+3. 24-g — **applied**: untagged (the row says "recurring; untagged").
+4. 24-g — **adjusted**: English kept. Augustine, *Enchiridion* 78 (PL 40, 269, read this session), has *Quis autem jam esse peccatum neget*, so *omne* stands where Augustine has *esse*. n. 17 (now G/S/T) says the print's *omne* is not rendered and the English follows Augustine.
+5. 24-g — **applied**: "a [cleric]{g:clericus} [reclaims]".
+6. 22-e — **applied**: "the blessed in heaven, indeed, though necessarily".
+7. 22-e — **applied**: "the whole [church]{g:ecclesia} of the [triumphant]".
+8. 22-e — **applied**: "and what greater work of mercy". n. 6 changed to match: a question that carries the point on, with no *ergo* concluding from it.
+9. 22-e — **rejected**: *tali dampnatorum opere … pena* is a hyperbaton. *Dampnatorum* goes with *pena*: the work is the heirs' setting right of the alms, not something the damned do, and *eorum pena* then takes up *dampnatorum*. The English stands.
+10. 22-e — **applied**: the relative clause moved onto "charity". n. 19 adds that *que* (feminine) takes up *caritas*.
+11. 26-a — **applied**: "at least [venially]{g:peccatum-veniale}". The later tag in ¶2 was removed so that only the first occurrence is tagged.
+12. 26-a — **adjusted**: the English now carries n. 10's own construal: "by the continuance of [final impenitence] [the taking-away] is made impossible as to many perpetual sins".
+13. 26-a — **applied**: "but this God alone can do". n. 12 changed to match: "but", with the conclusion left unstated.
+14. 26-a — **adjusted**: "our penitence", untagged. The only "penitence" row is *penitencia (Adam's, in Hugh)*, and the key `penitencia` also matches the sacrament row, so a G note in n. 11 explains instead: the sinner's repenting, not the sacrament.
+15. 22-f — **rejected**: GLOSSARY has the row *secularis (noun)* "a secular" (layman or secular cleric; line 192), which fits here. The reviewer found only *ecclesia laycalis / secularis*. The tag stands.
+16. 23-d — **applied**: "and the crown of the senses signifies".
+17. 23-d — **applied**: "and the enclosed cloister signifies". n. 1 notes that *vero* is continuative, "and".
+18. 23-d — **applied**: "secular [clerics]{g:clericus}".
+19. 23-d — **applied**: "hypocrisy of [priests]{g:sacerdos}".
+20. 23-d — **applied**: "And the knowledge". The *ideo* answers the reason inside the same sentence (*propter sophisticacionem*), so this is no minor premiss.
+21. 23-d — **applied**: "And because man does not behold the heart" (an *ideo* answering its own *quia*).
+22. 23-d — **adjusted**: "specifically to be guarded against". There is no row for *precise*. "Specifically" keeps it apart from *maxime* "most" in the next sentence, which "strictly" would also do, but awkwardly.
+23. 23-d — **applied**: "And the fruits of such pseudo-doctors".
+24. 23-d — **applied**: "[mortally]{g:peccatum-mortale}".
+25. 23-d — **applied**: untagged. n. 8 already glosses the phrase.
+26. 22-c — **rejected**: the adverb *plurimum* also means "for the most part, mostly", so "for the most part unjust" is a sound rendering of it. The English stands.
+27. 22-c — **applied**: "But since we offend against God". n. 8 changed to match: adversative, the *ideo* answering its own *quia*.
+28. 22-c — **applied**: "Abiathar the [highest pontiff]{g:summus-pontifex}". n. 12 names the row.
+29. 22-c — **applied**: "[lordship]{g:dominium}".
+30. 22-c — **applied**: the `temporalia` tag moved to its first occurrence (¶3); ¶4 untagged.
+31. 22-c — **applied**: "best goods, because [they are] in the suffrages".
+32. 22-c (error) — **applied**: "as is clear in chapter 16 of the first [book] of this [work]" restored. n. 18 already explains the reference.
+33. 22-c — **applied**: "And so it is with everyone". n. 19 changed to match: continuative, with no *ergo* following.

@@ -294,3 +294,8 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
 - R03 verify-and-apply (Opus): 26 rows → 17 applied, 7 adjusted, 2 rejected (connective ruling); later-ruled V2: 1 English change, 14 tags, 30 false positives. 25-d *actus peccabiles* 'sinful acts' kept against the row (said of acts; coordinator confirms).
 - Tome 1 feet pp. 1–188 (Opus): 12 chunks; whole foot of p. 57 added; 08-c 116.24–25 corrected (*Ne sedem apostolicam contra*, the editor's correction); false 'no foot' claims on 16, 29, 57 removed. Tome 1 page feet now complete against the plates.
 - Later-ruled sweep B (Opus): 133 candidates → 8 English changes (delictum offence, dimittere forgive, peccabilis, maioritas, datis paribus, fugibilis, inesse), 33 tags, 92 skipped. 25-j n2 *adopcio* note updated (three senses share one key; left untagged).
+- R01+R02 verify-and-apply (Opus): R01 33 rows → 26 applied, 4 adjusted, 3 rejected; R02 26 → 22, 3, 1 (27-d *Sed
+  consequens* stays Now). Errors: 19-f *aut si vellet* now translated as printed (Gratian on disk reads the same); 27-d
+  639.6 [superior] with *preposito* ours (plate n0284 reads *proposito*); 22-c ¶5 clause restored. Later-ruled V1: 1
+  English change, 25 tags. ⭐ STAGE 9 DONE (spot review 85 rows, 4 errors fixed; page feet complete; later-ruled sweep
+  ~12 English changes, ~93 tags).

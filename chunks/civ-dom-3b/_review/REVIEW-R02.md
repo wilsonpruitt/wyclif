@@ -56,3 +56,35 @@ No error. *Per idem* "by the same token", *cum quia … tum eciam* "both … and
 ## 27-d (637.23–641.35)
 
 Counts: class 1 ×2 (rows 22, 23), class 2 ×1 (row 24), class 4 ×2 (rows 21 error, 25); weak ×4, **error ×1** (row 21).
+
+
+## Disposition
+
+Verified and applied 2026-12-24 (Opus, stage 9). Each row read against the Latin and the English in the chunk; edits by exact replacement; `>` Latin untouched. Lint after: the 6 chunks, 0 problems. **26 rows: 22 applied, 3 adjusted, 1 rejected.**
+
+1. 19-c — **applied**: untagged.
+2. 19-c — **applied**: untagged.
+3. 19-c — **applied**: "civil [propertylessness]{g:exproprietas}".
+4. 19-c — **applied**: untagged.
+5. 19-c — **applied**: "And it is the same to love Christ". n. 15 changed to match.
+6. 19-c — **applied** (note only): n. 15 (now S/C) records that the print has no comma and gives "of earthly parents" as the other construal. The English stands.
+7. 19-f — **applied**: "[so say] any number of laws".
+8. 19-f — **applied**: untagged.
+9. 19-f (error) — **adjusted**: the reviewer's premise is wrong. Gratian, C. 12 q. 1 c. 18 (PL 187, read this session), reads *aut si vellet recedere a proposito*, the same as the print, so no source on disk supports "so that". The English now translates the print: "or, if he wished to depart from the purpose, [that] I would rightly take the clerical state from him". n. 17 (now S/C/T) records this.
+10. 19-f — **adjusted**: "it belongs to the notion of a cleric" (the proposal without "very").
+11. 22-d — **applied**: "because [they profit] to the total good".
+12. 22-d — **applied**: "and the sinner". The later *Quis igitur* concludes the messenger point, not this comparison. n. 22 changed to match.
+13. 22-d — **applied**: "[insofar as]{g:in-quantum}".
+14. 25-b — **applied**: "the blind [objections]{g:instancia}". n. 1 now says that the objection here is a counter-case (the W50 C note).
+15. 25-b — **applied**: "the ministry of the blood".
+16. 25-b — **applied**: "innocent [without qualification]{g:simpliciter}". n. 7 changed to match.
+17. 25-b — **applied**: "[commits forfeiture]{g:forisfacere}" and "committing forfeiture". n. 12 changed to match.
+18. 25-b — **applied**: "without qualification, convertibility".
+19. 25-h — **applied**: "[perceptible]{g:sensibilis} signs".
+20. 25-h — **applied**: "other moral evils".
+21. 27-d (error) — **adjusted**: the plate is n0284 (leaf = 639 − 355; not n0283). At 639.6 it reads *in suo proposito*, which the masculine *qui … procurator* does not allow. The English is now "[superior]", in brackets, and n. 6 (now S/C/G/T) records the reading *preposito* as our emendation.
+22. 27-d — **applied**: "[by occasion]{g:occasionaliter}".
+23. 27-d — **applied**: "take by occasion".
+24. 27-d — **rejected** by coordinator ruling: *Sed consequens videtur erroneum* is the minor premiss of a modus tollens whose conclusion is unstated. "Now" and n. 14 stand.
+25. 27-d — **applied**: "that [suffrages] avail".
+26. 25-b — **applied**: untagged.
