@@ -287,7 +287,7 @@ def inline(s, gl, lang='en'):
         row = gl.get(key)
         if not row:
             return text
-        tip = f'<span class="gl-tip" role="tooltip"><i>{html.escape(row["la"])}</i>: {html.escape(re.sub(r"^CONTEXTUAL:\s*", "", row["en"]))}</span>'
+        tip = f'<span class="gl-tip" role="tooltip"><i>{html.escape(row["la"])}</i>: {html.escape(re.sub(r"\bCONTEXTUAL\b:?\s*", "", re.sub(r"^CONTEXTUAL:\s*", "", row["en"])))}</span>'
         return f'<span class="gl" tabindex="0">{text}{tip}</span>'
     s = re.sub(r'\[([^\]\[]+)\]\{g:([a-z-]+)\}', tag, s)
     s = re.sub(r'\[([^\]\[]+)\]\((/[a-z0-9/#-]*)\)', r'<a href="\2">\1</a>', s)   # a link to another page of this site
