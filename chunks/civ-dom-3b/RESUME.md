@@ -272,3 +272,7 @@ the whole tome, stages 1–9 in one run on Opus (Sonnet transcribers / connectiv
   accepted. Table vs chapters differences noted (ch. 8 Archdeacon/FitzRalph; ch. 14 fourteen vs seven; ch. 18 nineteen vs
   eighteen; ch. 19 counted afresh; ch. 24 twentieth = twenty-fourth). ALL CHUNKS TRANSLATED.
 - W53 connectives: 11 checked, 1 change (reg-b 655 *Sed sexto* → And, by hand; the check's But rejected).
+- CLOSE-OUT foot check (CLOSEOUT item 4): 33 pages have NO OCR foot in apparatus.json; coordinator read all 33 on the
+  plates (30 have feet; 629, 651, 662 none): 76 entries, ~50 absent from the chunks (19-e said "Page 396 has no foot").
+  Transcription `_closeout/feet-missing-from-ocr.tsv`; an Opus agent is adding them to the notes. A Sonnet agent is
+  scanning the other 253 pages' feet vs the OCR for dropped entries (p. 440 pattern) → `_closeout/feet-dropped-by-ocr.tsv`.
