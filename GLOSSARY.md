@@ -2736,6 +2736,18 @@ otherwise.
 | institucio prima (primeva) / secunda | first / second institution | Christ's institution of bishops against the founding of the orders. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 17, proposed by the translator). |
 | persona collecta / globata / conglobata | the collective person / the person massed together | the order as one aggregate person; beside the aggregatus row (aggregate person). Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 17, proposed by the translator). |
 | sacratores accidencium | hallowers of accidents | Wyclif's name for the priests of Baal; beside consecratores accidentis and the sacrare row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 17, proposed by the translator). |
+| iudicium topicum / infallibile | topical / infallible judgement | beside argumentum topicum and signum topicum; untagged. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 18, proposed by the translator). |
+| paganismus | paganism | the gentilitas row gives paganism; one English for both, or keep apart?. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 18, proposed by the translator). |
+| interregna | interregnums | among the signs of Matt. 24; untagged. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 18, proposed by the translator). |
+| carnaliter | carnally | a mode adverb beside the ruled substancialiter and corporaliter; one word. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 18, proposed by the translator). |
+| deteccio (sensus doctorum) | laying open | the deteccio row (predicacionis formalis, stripping bare) does not fit. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 18, proposed by the translator). |
+| minister generalis | minister general | the Franciscan office; kept apart from the minister row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 18, proposed by the translator). |
+| graduare | grade (confer degrees) | beside the graduacio row; with sophista, baccalaureus, doctor. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 18, proposed by the translator). |
+| baccalaureus | bachelor | the university degree; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 18, proposed by the translator). |
+| presbiteratus | presbyterate | the state of presbiter (row presbyter), kept apart from sacerdocium. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 18, proposed by the translator). |
+| sensualitas | sensuality | Augustine's lower appetite set beside racio; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 18, proposed by the translator). |
+| eticus (noun) | the hectic | the consumptive of the febris ethica row; A ethnici. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 18, proposed by the translator). |
+| substernere | prop up | the curia's exaltation underlaid by the friars; doubtful (C note). Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 18, proposed by the translator). |
 | inercia | ineptitude | Want of skill (*in-ars*), of an argument (*patet inercia … concludere*, "it is plainly inept to conclude"); not *accidia* "sloth". Ruled 2026-12-01 (coordinator, delegated; *Apost.* stage 9, R04). |
 | emuli (Scripture's) | opponents | The opponents of Scripture (44-h). Ruled 2026-11-24 (coordinator, stage 9). |
 | perplexus | perplexed | The moral-theology sense: bound to sin whichever way one turns. Ruled 2026-09-28. |

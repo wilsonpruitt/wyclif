@@ -268,6 +268,7 @@ set `status: translated`; lint; report.
    Wave 15 (12-d–13-c): *questor* pardoner · *tirriaca* treacle (theriac) · *cristicole* Christ-worshippers · *regnicola* subject of the realm · *tradicio principum* the princes' endowing · 190.12 *augmentande* (ours, T note) · Luke for the editor's Matt. at 196.12, 197.6 (notes) · full list in GLOSSARY.
    Wave 16 (13-d–14-b): *sortilegium* sorcery · *fratrifaccio / fratrifactor* friar-making / friar-maker · *malum de genere* evil in its kind · *strictitas* strictness · 208.25 *delecionis* for the print's *dileccionis* (ours, T note; Fordham = print) · full list in GLOSSARY.
    Wave 17 (14-c–15-b): *subdefalcare* cut down · *febris ethica / effimera* hectic / ephemeral fever · *plebs extraordinaria* the irregular folk · *membrum spermaticum* seminal member · *persona collecta* corporate person · readings against the print 212.9, 219.28, 221.7, 217.27 (T notes) · full list in GLOSSARY.
+   Wave 18 (15-c–15-e): *iudicium topicum* probable judgement · *paganismus* paganism · *minister generalis* minister general · *graduare* take a degree · *perquirere* acquire (CONTEXTUAL, not land-law 'purchase') · *mortificacio* mortification (CONTEXTUAL) · 234.5 B *93* read (T note) · full list in GLOSSARY.
    Expected and without rows yet (render sensibly, untagged, propose): *possidere / possessio*, *proprietas*
    (ownership), *usus / usufructus*, *communicacio bonorum*, *tyrannus*, *servitus*, *excommunicacio*,
    *dotacio*. The argument turns on **who holds what *iuste simpliciter* and who *civiliter* or
