@@ -1,0 +1,22 @@
+pos	rule	forms	support	voters	resolution
+10	R3a	latinworks02wycl=symonie | fordham=symonie | iohanniswyclift01wyclgoog=sym | iohanniswycliftr13wycl=symonie | tractatusdeblasp00wycl=symonie		5	accept
+15	R2	latinworks02wycl=radix | fordham=radix | iohanniswyclift01wyclgoog=raiiix | iohanniswycliftr13wycl=radix | tractatusdeblasp00wycl=radix		5	accept
+17	R3a	latinworks02wycl=et | fordham=et | iohanniswyclift01wyclgoog=e | iohanniswycliftr13wycl=et | tractatusdeblasp00wycl=et		5	accept
+23	R3a	latinworks02wycl=illa | fordham=illa | iohanniswyclift01wyclgoog=silla | iohanniswycliftr13wycl=ilia | tractatusdeblasp00wycl=illa		5	accept
+26	R3a	latinworks02wycl=magis | fordham=magis | iohanniswyclift01wyclgoog=i | iohanniswycliftr13wycl=magis | tractatusdeblasp00wycl=magis		5	accept
+30	R2	latinworks02wycl=cristi | fordham=cristi | iohanniswyclift01wyclgoog=ciisii | iohanniswycliftr13wycl=cristi | tractatusdeblasp00wycl=cristi		5	accept
+31	R2	latinworks02wycl=sunt | fordham=sunt | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=sunt | tractatusdeblasp00wycl=sunt		5	accept
+39	R2	latinworks02wycl=conclusiones | fordham=conclusiones | iohanniswyclift01wyclgoog=isiones | iohanniswycliftr13wycl=conclusiones | tractatusdeblasp00wycl=conclusiones		5	accept
+46	R2	latinworks02wycl=primum | fordham=primum | iohanniswyclift01wyclgoog=lcn | iohanniswycliftr13wycl=fnmum | tractatusdeblasp00wycl=primum		5	accept
+62	R2	latinworks02wycl=mihtantis | fordham=militantis | iohanniswyclift01wyclgoog=tnilimmus | iohanniswycliftr13wycl=militantis | tractatusdeblasp00wycl=militantis		5	accept
+63	R2	latinworks02wycl=et | fordham=et | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=et | tractatusdeblasp00wycl=et		5	accept
+64	R2	latinworks02wycl=summus | fordham=summus | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=summus | tractatusdeblasp00wycl=summus		5	accept
+76	R2	latinworks02wycl=ipsum | fordham=ipsum | iohanniswyclift01wyclgoog=ipsum | iohanniswycliftr13wycl=ipsuro | tractatusdeblasp00wycl=ipsum		5	accept
+82	R3	latinworks02wycl=3m | fordham=3m | iohanniswyclift01wyclgoog=5 | iohanniswycliftr13wycl=5 | tractatusdeblasp00wycl=3		5	plate
+118	R3	latinworks02wycl=illa | fordham=illa | iohanniswyclift01wyclgoog=ilia | iohanniswycliftr13wycl=ilia | tractatusdeblasp00wycl=illa		5	plate
+130	R3a	latinworks02wycl=multos | fordham=multos | iohanniswyclift01wyclgoog=mullos | iohanniswycliftr13wycl=multos | tractatusdeblasp00wycl=multos		5	accept
+148	R2	latinworks02wycl=ut | fordham=ut | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=ut | tractatusdeblasp00wycl=ut		5	accept
+149	R2	latinworks02wycl=sit | fordham=sit | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=sit | tractatusdeblasp00wycl=sit		5	accept
+169	THIN	latinworks02wycl=blasremum		1	plate
+170	THIN	latinworks02wycl=esr		1	plate
+171	EDGE	latinworks02wycl=dicere		1	accept

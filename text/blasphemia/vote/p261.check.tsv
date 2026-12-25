@@ -1,0 +1,31 @@
+pos	rule	forms	support	voters	resolution
+7	R2	latinworks02wycl=confidendum | fordham=confidendum | iohanniswyclift01wyclgoog=confiiieaduin | tractatusdeblasp00wycl=confidendum		4	accept
+17	R3a	latinworks02wycl=sunt | fordham=sunt | iohanniswyclift01wyclgoog=sum | tractatusdeblasp00wycl=sunt		4	accept
+27	R2	latinworks02wycl=quot | fordham=quot | iohanniswyclift01wyclgoog=ilot | tractatusdeblasp00wycl=quot		4	accept
+51	R3a	latinworks02wycl=et | fordham=et | iohanniswyclift01wyclgoog=ec | tractatusdeblasp00wycl=et		4	accept
+56	R3a	latinworks02wycl=paruo | fordham=paruo | iohanniswyclift01wyclgoog=pai | tractatusdeblasp00wycl=paruo		4	accept
+60	R2	latinworks02wycl=infinita | fordham=infinita | iohanniswyclift01wyclgoog=iniiaita | tractatusdeblasp00wycl=infinita		4	accept
+63	R4	latinworks02wycl=u | fordham=∅ | iohanniswyclift01wyclgoog=ii | tractatusdeblasp00wycl=∅		4	plate
+67	R2	latinworks02wycl=et | fordham=et | iohanniswyclift01wyclgoog=et | tractatusdeblasp00wycl=ht		4	accept
+80	R2	latinworks02wycl=uicecomitem | fordham=uicecomitem | iohanniswyclift01wyclgoog=m | tractatusdeblasp00wycl=uicecomitem		4	accept
+81	R2	latinworks02wycl=et | fordham=et | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=et		4	accept
+82	R2	latinworks02wycl=iusticiarium | fordham=iusticiarium | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=iusticiarium		4	accept
+89	R3a	latinworks02wycl=nec | fordham=nec | iohanniswyclift01wyclgoog=nee | tractatusdeblasp00wycl=nec		4	accept
+101	R3a	latinworks02wycl=oquam | fordham=quam | iohanniswyclift01wyclgoog=5 | tractatusdeblasp00wycl=quam		4	accept
+108	R2	latinworks02wycl=iterum | fordham=iterum | iohanniswyclift01wyclgoog=iteri | tractatusdeblasp00wycl=iterum		4	accept
+109	R3a	latinworks02wycl=certum | fordham=certum | iohanniswyclift01wyclgoog=cerium | tractatusdeblasp00wycl=certum		4	accept
+118	R5	latinworks02wycl=clericorumutsic | fordham=clericorumutsic | tractatusdeblasp00wycl=clericorumutsic		3	plate
+145	R3a	latinworks02wycl=ministrorum | fordham=ministrorum | iohanniswyclift01wyclgoog=lus | tractatusdeblasp00wycl=ministrorum		4	accept
+146	R2	latinworks02wycl=domus | fordham=domus | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=domus		4	accept
+177	R2	latinworks02wycl=occupantur | fordham=occupantur | iohanniswyclift01wyclgoog=occui | tractatusdeblasp00wycl=occupantur		4	accept
+207	R5a	latinworks02wycl=ca | fordham=cao | iohanniswyclift01wyclgoog=ca | tractatusdeblasp00wycl=ca		4	accept
+213	R3a	latinworks02wycl=statuta | fordham=statuta | iohanniswyclift01wyclgoog=statute | tractatusdeblasp00wycl=statuta		4	accept
+236	R2	latinworks02wycl=et | fordham=et | iohanniswyclift01wyclgoog=kt | tractatusdeblasp00wycl=et		4	accept
+238	R3	latinworks02wycl=uclerici | fordham=clerici | iohanniswyclift01wyclgoog=i | tractatusdeblasp00wycl=i		4	plate
+239	INS?	clerici	2	4	plate
+252	R3a	latinworks02wycl=allegat | fordham=allegat | iohanniswyclift01wyclgoog=allegai | tractatusdeblasp00wycl=allegat		4	accept
+256	R3	latinworks02wycl=ia | fordham=ia | iohanniswyclift01wyclgoog=1 | tractatusdeblasp00wycl=i		4	plate
+261	R2	latinworks02wycl=implicat | fordham=implicat | iohanniswyclift01wyclgoog=trnplicat | tractatusdeblasp00wycl=implicat		4	accept
+283	R2	latinworks02wycl=in | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=in		3	accept
+284	R2	latinworks02wycl=nomine | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=nomine		3	accept
+286	R5	latinworks02wycl=eugenii | iohanniswyclift01wyclgoog=eugenii | tractatusdeblasp00wycl=eueenii		3	plate

@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks02wycl=to | tractatusdeblasp00wycl=to		2	plate
+11	R3	latinworks02wycl=n | fordham=in | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=religiosis | tractatusdeblasp00wycl=religiosis		5	plate
+12	DEL	latinworks02wycl=rengiosis | fordham=religiosis | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=∅		5	plate
+18	R2	latinworks02wycl=blasfeme | fordham=blasfeme | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=blasfeme | tractatusdeblasp00wycl=blasfeme		5	accept
+24	R2	latinworks02wycl=ewangelicam | fordham=ewangelicam | iohanniswyclift01wyclgoog=ewaninstant | iohanniswycliftr13wycl=ewangelicam | tractatusdeblasp00wycl=ewangelicam		5	accept
+25	R3	latinworks02wycl=mstant | fordham=instant | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=i | tractatusdeblasp00wycl=mstant		5	plate
+29	R5a	latinworks02wycl=persecuntur | fordham=persecuntur | iohanniswyclift01wyclgoog=persecuntur | iohanniswycliftr13wycl=persecuntur | tractatusdeblasp00wycl=persecuntur		5	accept
+31	R2	latinworks02wycl=quod | fordham=quod | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=quod | tractatusdeblasp00wycl=quod		5	accept
+38	R2	latinworks02wycl=blasfemia | fordham=blasfemia | iohanniswyclift01wyclgoog=biasnam | iohanniswycliftr13wycl=biasfemia | tractatusdeblasp00wycl=blasfemia		5	accept
+39	R2	latinworks02wycl=nam | fordham=nam | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=nam | tractatusdeblasp00wycl=nam		5	accept
+46	R2	latinworks02wycl=celo | fordham=celo | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=celo | tractatusdeblasp00wycl=celo		5	accept
+53	R2	latinworks02wycl=tacendo | fordham=tacendo | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=tacendo | tractatusdeblasp00wycl=tacendo		5	accept
+59	R3	latinworks02wycl=ledeat | fordham=redeat | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=ledeat | tractatusdeblasp00wycl=i		5	plate
+60	R2	latinworks02wycl=ad | fordham=ad | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=ad | tractatusdeblasp00wycl=ad		5	accept

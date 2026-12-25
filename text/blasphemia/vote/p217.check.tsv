@@ -1,0 +1,6 @@
+pos	rule	forms	support	voters	resolution
+6	R4	latinworks02wycl=becomc | fordham=sicud | iohanniswycliftr13wycl=become		3	plate
+7	R6	latinworks02wycl=richer | fordham=∅ | iohanniswycliftr13wycl=richer		3	plate
+15	EDGE	latinworks02wycl=1		1	accept
+16	EDGE	latinworks02wycl=yt		1	accept
+17	THIN	latinworks02wycl=heywiir		1	plate

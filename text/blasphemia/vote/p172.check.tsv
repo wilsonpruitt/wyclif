@@ -1,0 +1,28 @@
+pos	rule	forms	support	voters	resolution
+9	R2	latinworks02wycl=ne | fordham=ne | iohanniswyclift01wyclgoog=n | iohanniswycliftr13wycl=ne | tractatusdeblasp00wycl=ne		5	accept
+10	R3a	latinworks02wycl=lsti | fordham=isti | iohanniswyclift01wyclgoog=isti | iohanniswycliftr13wycl=isti | tractatusdeblasp00wycl=isti		5	accept
+13	R3a	latinworks02wycl=rune | fordham=fune | iohanniswycliftr13wycl=fune | tractatusdeblasp00wycl=fune		4	accept
+30	R2	latinworks02wycl=6 | fordham=6 | iohanniswyclift01wyclgoog=6 | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=6		5	accept
+44	R5a	latinworks02wycl=comune | fordham=comune | iohanniswyclift01wyclgoog=comuoe | iohanniswycliftr13wycl=comune | tractatusdeblasp00wycl=comune		5	accept
+48	R3a	latinworks02wycl=lstis | fordham=istis | iohanniswyclift01wyclgoog=istis | iohanniswycliftr13wycl=istis | tractatusdeblasp00wycl=istis		5	accept
+63	R3a	latinworks02wycl=genere | fordham=genere | iohanniswyclift01wyclgoog=genere | iohanniswycliftr13wycl=genera | tractatusdeblasp00wycl=genere		5	accept
+73	R2	latinworks02wycl=clerum | fordham=clerum | iohanniswyclift01wyclgoog=curum | iohanniswycliftr13wycl=clerum | tractatusdeblasp00wycl=clerum		5	accept
+78	THIN	latinworks02wycl=iu		1	plate
+79	THIN	latinworks02wycl=peccat		1	plate
+83	R3a	latinworks02wycl=maxime | fordham=maxime | iohanniswyclift01wyclgoog=maxima | iohanniswycliftr13wycl=maxime | tractatusdeblasp00wycl=maxime		5	accept
+88	R3a	latinworks02wycl=illa | fordham=illa | iohanniswyclift01wyclgoog=lua | iohanniswycliftr13wycl=ilia | tractatusdeblasp00wycl=illa		5	accept
+95	R3a	latinworks02wycl=filiorum | fordham=filiorum | iohanniswyclift01wyclgoog=fitiorum | iohanniswycliftr13wycl=tiliorum | tractatusdeblasp00wycl=liliorum		5	accept
+102	INS?	illo	2	5	plate
+103	R3a	latinworks02wycl=iu | fordham=quo | iohanniswyclift01wyclgoog=quo | iohanniswycliftr13wycl=quo | tractatusdeblasp00wycl=quo		5	accept
+104	R2	latinworks02wycl=est | fordham=est | iohanniswyclift01wyclgoog=esc | iohanniswycliftr13wycl=est | tractatusdeblasp00wycl=est		5	accept
+110	R3a	latinworks02wycl=diaboli | fordham=diaboli | iohanniswyclift01wyclgoog=rem | iohanniswycliftr13wycl=diaboli | tractatusdeblasp00wycl=diaboli		5	accept
+111	R2	latinworks02wycl=habent | fordham=habent | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=habent | tractatusdeblasp00wycl=habent		5	accept
+112	R2	latinworks02wycl=maiorem | fordham=maiorem | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=maiorem | tractatusdeblasp00wycl=maiorem		5	accept
+114	R2	latinworks02wycl=ut | fordham=ut | iohanniswyclift01wyclgoog=uc | iohanniswycliftr13wycl=ut | tractatusdeblasp00wycl=ut		5	accept
+123	R3	latinworks02wycl=superires | fordham=superiores | iohanniswyclift01wyclgoog=superiores | iohanniswycliftr13wycl=supeiqig | tractatusdeblasp00wycl=supedecanis		5	plate
+124	R2	latinworks02wycl=decanis | fordham=decanis | iohanniswyclift01wyclgoog=decanis | iohanniswycliftr13wycl=decanis | tractatusdeblasp00wycl=∅		5	accept
+141	R2	latinworks02wycl=plus | fordham=plus | iohanniswyclift01wyclgoog=pli3s | iohanniswycliftr13wycl=plus | tractatusdeblasp00wycl=plus		5	accept
+147	R3a	latinworks02wycl=a | fordham=a | iohanniswyclift01wyclgoog=a | iohanniswycliftr13wycl=populo | tractatusdeblasp00wycl=ot		5	accept
+148	R2	latinworks02wycl=ppu1 | fordham=populo | iohanniswyclift01wyclgoog=populo | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=populo		5	accept
+180	R5a	latinworks02wycl=odiunt | fordham=odiunt | iohanniswyclift01wyclgoog=odiunt | iohanniswycliftr13wycl=odiunt | tractatusdeblasp00wycl=odiunt		5	accept
+198	EDGE	latinworks02wycl=procuratores | tractatusdeblasp00wycl=procuratores		2	accept

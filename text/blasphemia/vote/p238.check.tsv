@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+21	R5a	latinworks02wycl=aput | fordham=aput | iohanniswyclift01wyclgoog=aput | iohanniswycliftr13wycl=aput | tractatusdeblasp00wycl=aput		5	accept
+22	R3a	latinworks02wycl=eorum | fordham=eorum | iohanniswyclift01wyclgoog=corum | iohanniswycliftr13wycl=eorum | tractatusdeblasp00wycl=eorum		5	accept
+28	R3a	latinworks02wycl=electhere | fordham=electam | iohanniswyclift01wyclgoog=electarn | iohanniswycliftr13wycl=electam | tractatusdeblasp00wycl=elec		5	accept
+45	R5a	latinworks02wycl=aput | fordham=aput | iohanniswyclift01wyclgoog=aput | iohanniswycliftr13wycl=aput | tractatusdeblasp00wycl=aput		5	accept
+55	R3a	latinworks02wycl=uel | fordham=uel | iohanniswyclift01wyclgoog=ue | iohanniswycliftr13wycl=uel | tractatusdeblasp00wycl=uel		5	accept
+80	R3a	latinworks02wycl=nec | fordham=nec | iohanniswyclift01wyclgoog=nee | iohanniswycliftr13wycl=nec | tractatusdeblasp00wycl=nec		5	accept
+96	R2	latinworks02wycl=personarum | fordham=personarum | iohanniswyclift01wyclgoog=p | iohanniswycliftr13wycl=pgi5qiiiyi | tractatusdeblasp00wycl=pigqiaii		5	accept
+97	R3	latinworks02wycl=ic | fordham=sic | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=gi | tractatusdeblasp00wycl=sic		5	plate
+117	R3	latinworks02wycl=illa | fordham=illa | iohanniswyclift01wyclgoog=ilia | iohanniswycliftr13wycl=ilia | tractatusdeblasp00wycl=illa		5	plate
+136	R2	latinworks02wycl=aut | iohanniswyclift01wyclgoog=auc | iohanniswycliftr13wycl=aut | tractatusdeblasp00wycl=aut		4	accept
+140	R3a	latinworks02wycl=glossas | iohanniswyclift01wyclgoog=glossas | iohanniswycliftr13wycl=glossa | tractatusdeblasp00wycl=glossas		4	accept
+145	R3	latinworks02wycl=illa | iohanniswyclift01wyclgoog=ilia | iohanniswycliftr13wycl=ilia | tractatusdeblasp00wycl=illa		4	plate
+147	R2	latinworks02wycl=is | iohanniswyclift01wyclgoog=cleraentinis | iohanniswycliftr13wycl=iii | tractatusdeblasp00wycl=is		4	accept
+148	R4	latinworks02wycl=m | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=ii		4	plate
+149	R2	latinworks02wycl=clementinis | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=clementinis | tractatusdeblasp00wycl=clemeiitinis		4	accept
+156	R2	latinworks02wycl=sapientibus | iohanniswyclift01wyclgoog=san | iohanniswycliftr13wycl=sapientibus | tractatusdeblasp00wycl=sapientibus		4	accept
+165	R3	latinworks02wycl=e | iohanniswyclift01wyclgoog=de | iohanniswycliftr13wycl=quanto | tractatusdeblasp00wycl=de		4	plate
+166	R2	latinworks02wycl=qnanto | iohanniswyclift01wyclgoog=quaato | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=quanto		4	accept
+191	EDGE	latinworks02wycl=paruipendunt | iohanniswycliftr13wycl=paruipendunt		2	accept

@@ -1,0 +1,21 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks02wycl=in | tractatusdeblasp00wycl=in		2	accept
+1	THIN	latinworks02wycl=cristum | tractatusdeblasp00wycl=cristum		2	plate
+14	R3a	latinworks02wycl=uocant | iohanniswyclift01wyclgoog=uocaui | iohanniswycliftr13wycl=uocant | tractatusdeblasp00wycl=uocant		4	accept
+22	R3a	latinworks02wycl=de | iohanniswyclift01wyclgoog=ile | iohanniswycliftr13wycl=de | tractatusdeblasp00wycl=de		4	accept
+36	R6	latinworks02wycl=to | iohanniswyclift01wyclgoog=to | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=∅		4	plate
+39	R3a	latinworks02wycl=tercio | iohanniswyclift01wyclgoog=cercio | iohanniswycliftr13wycl=tercio | tractatusdeblasp00wycl=tercio		4	accept
+44	R2	latinworks02wycl=spiritualem | iohanniswyclift01wyclgoog=spiritualem | iohanniswycliftr13wycl=gpiiiiugien | tractatusdeblasp00wycl=spiritualem		4	accept
+66	R5a	latinworks02wycl=cristo | iohanniswyclift01wyclgoog=cristo | iohanniswycliftr13wycl=cristo | tractatusdeblasp00wycl=cristo		4	accept
+79	R4a	latinworks02wycl=mramento | iohanniswyclift01wyclgoog=iuramento | iohanniswycliftr13wycl=luramento | tractatusdeblasp00wycl=luramento		4	accept
+136	R2	latinworks02wycl=enim | iohanniswyclift01wyclgoog=enim | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=enim		4	accept
+154	R3a	latinworks02wycl=filiorum | iohanniswyclift01wyclgoog=liliorum | iohanniswycliftr13wycl=filiorum | tractatusdeblasp00wycl=filiorum		4	accept
+175	NW	latinworks02wycl=atten | iohanniswyclift01wyclgoog=atten | iohanniswycliftr13wycl=atten | tractatusdeblasp00wycl=atten		4	plate
+176	NW	latinworks02wycl=dunt | iohanniswyclift01wyclgoog=dunt | iohanniswycliftr13wycl=dunt | tractatusdeblasp00wycl=dunt		4	plate
+207	R5a	latinworks02wycl=iesum | iohanniswyclift01wyclgoog=iesum | iohanniswycliftr13wycl=iesum | tractatusdeblasp00wycl=iesum		4	accept
+208	R5a	latinworks02wycl=cristum | iohanniswyclift01wyclgoog=cristum | iohanniswycliftr13wycl=cristum | tractatusdeblasp00wycl=cristum		4	accept
+222	R5a	latinworks02wycl=cristus | iohanniswyclift01wyclgoog=cristus | iohanniswycliftr13wycl=cristus | tractatusdeblasp00wycl=cristus		4	accept
+225	R3	latinworks02wycl=nec | iohanniswyclift01wyclgoog=nee | iohanniswycliftr13wycl=nee | tractatusdeblasp00wycl=nec		4	plate
+228	R3	latinworks02wycl=nec | iohanniswyclift01wyclgoog=nee | iohanniswycliftr13wycl=nee | tractatusdeblasp00wycl=nec		4	plate
+237	R3a	latinworks02wycl=nam | iohanniswyclift01wyclgoog=nam | iohanniswycliftr13wycl=nam | tractatusdeblasp00wycl=inam		4	accept
+242	R2	latinworks02wycl=omnis | iohanniswyclift01wyclgoog=omnis | iohanniswycliftr13wycl=oinius | tractatusdeblasp00wycl=omnis		4	accept

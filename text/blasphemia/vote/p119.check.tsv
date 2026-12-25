@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+6	R4	latinworks02wycl=go | fordham=ideo | iohanniswycliftr13wycl=ideo | tractatusdeblasp00wycl=go		4	plate
+7	R6	latinworks02wycl=to | fordham=∅ | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=to		4	plate
+8	R4	latinworks02wycl=hcii | fordham=∅ | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=hell		4	plate
+9	R2	latinworks02wycl=temerarium | fordham=temerarium | iohanniswycliftr13wycl=temerarium | tractatusdeblasp00wycl=∅		4	accept
+14	R3	latinworks02wycl=1 | fordham=indiscrete | iohanniswycliftr13wycl=indiscrete | tractatusdeblasp00wycl=pifrgatory		4	plate
+15	DEL	latinworks02wycl=pusroyb | fordham=∅ | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=∅		4	accept
+21	THIN	latinworks02wycl=pur | tractatusdeblasp00wycl=pur		2	plate
+22	THIN	latinworks02wycl=and | tractatusdeblasp00wycl=and		2	plate
+23	THIN	latinworks02wycl=the | tractatusdeblasp00wycl=the		2	plate
+24	THIN	latinworks02wycl=pains | tractatusdeblasp00wycl=pains		2	plate
+30	R3	latinworks02wycl=peni | fordham=penitencia | iohanniswycliftr13wycl=penitencia | tractatusdeblasp00wycl=peni		4	plate
+31	R2	latinworks02wycl=bcingomuch | fordham=hic | iohanniswycliftr13wycl=hie | tractatusdeblasp00wycl=bcingsfmuch		4	accept
+39	R2	latinworks02wycl=greaterthan | fordham=et | iohanniswycliftr13wycl=et		3	accept
+45	R3	latinworks02wycl=it | fordham=indiscrete | iohanniswycliftr13wycl=indiscrete | tractatusdeblasp00wycl=it		4	plate
+46	R2	latinworks02wycl=is | fordham=∅ | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=is		4	accept
+47	R2	latinworks02wycl=a | fordham=∅ | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=a		4	accept
+48	R4	latinworks02wycl=greatcr | fordham=∅ | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=greater		4	plate
+56	THIN	latinworks02wycl=xpose		1	plate
+57	EDGE	latinworks02wycl=a		1	accept

@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+8	THIN	latinworks02wycl=put		1	plate
+9	THIN	latinworks02wycl=a		1	plate
+10	THIN	latinworks02wycl=stop		1	plate
+11	THIN	latinworks02wycl=to		1	plate
+13	R2	latinworks02wycl=continetur | fordham=continetur | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=continetur | tractatusdeblasp00wycl=continetur		5	accept
+14	R2	latinworks02wycl=populo | fordham=populo | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=populo | tractatusdeblasp00wycl=populo		5	accept
+16	R3	latinworks02wycl=nec | fordham=nec | iohanniswyclift01wyclgoog=nee | iohanniswycliftr13wycl=nee | tractatusdeblasp00wycl=nec		5	plate
+18	R2	latinworks02wycl=mshereforc | fordham=morum | iohanniswyclift01wyclgoog=morum | iohanniswycliftr13wycl=morum | tractatusdeblasp00wycl=morum		5	accept
+21	R3a	latinworks02wycl=est | fordham=est | iohanniswyclift01wyclgoog=st | iohanniswycliftr13wycl=est | tractatusdeblasp00wycl=est		5	accept
+26	R3a	latinworks02wycl=ex | fordham=excedit | iohanniswyclift01wyclgoog=e | iohanniswycliftr13wycl=excedit | tractatusdeblasp00wycl=excedit		5	accept
+27	DEL	latinworks02wycl=bf | fordham=∅ | iohanniswyclift01wyclgoog=cedit | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=∅		5	accept
+29	R2	latinworks02wycl=pape | fordham=pape | iohanniswyclift01wyclgoog=paf | iohanniswycliftr13wycl=pape | tractatusdeblasp00wycl=pape		5	accept
+33	R3	latinworks02wycl=epis | fordham=episicopi | iohanniswyclift01wyclgoog=ep | iohanniswycliftr13wycl=epis | tractatusdeblasp00wycl=episcopi		5	plate
+34	R4	latinworks02wycl=secuiar | fordham=∅ | iohanniswyclift01wyclgoog=5 | iohanniswycliftr13wycl=secular | tractatusdeblasp00wycl=∅		5	plate
+35	R2	latinworks02wycl=powers | fordham=∅ | iohanniswyclift01wyclgoog=copi | iohanniswycliftr13wycl=copi | tractatusdeblasp00wycl=∅		5	accept
+43	INS	symoniacam	3	5	accept
+49	INS	superfluis	4	5	accept
+50	R4a	latinworks02wycl=intidelibus | fordham=infidelibus | iohanniswyclift01wyclgoog=intidelibus | iohanniswycliftr13wycl=intidelibus | tractatusdeblasp00wycl=infidelibus		5	accept
+57	INS	temporales	3	5	accept

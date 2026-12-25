@@ -1,0 +1,29 @@
+pos	rule	forms	support	voters	resolution
+10	R2	latinworks02wycl=tercius | fordham=tercius | iohanniswyclift01wyclgoog=lercius | iohanniswycliftr13wycl=tercius | tractatusdeblasp00wycl=teixius		5	accept
+11	R2	latinworks02wycl=i | fordham=∅ | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=i | tractatusdeblasp00wycl=i		5	accept
+12	R3a	latinworks02wycl=statuerit | fordham=statuerit | iohanniswyclift01wyclgoog=statuerit | iohanniswycliftr13wycl=statuent | tractatusdeblasp00wycl=statuerit		5	accept
+24	DEL	latinworks02wycl=on | fordham=∅ | iohanniswyclift01wyclgoog=mortauter | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=∅		5	accept
+25	R2	latinworks02wycl=mortaliter | fordham=mortaliter | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=mortaliter | tractatusdeblasp00wycl=mortaliter		5	accept
+32	NW	latinworks02wycl=nereticans | fordham=hereticans | iohanniswyclift01wyclgoog=hereticans | iohanniswycliftr13wycl=hereticans | tractatusdeblasp00wycl=hereticans		5	plate
+37	R2	latinworks02wycl=hoc | fordham=hoc | iohanniswyclift01wyclgoog=scclesia | iohanniswycliftr13wycl=hoc | tractatusdeblasp00wycl=hoc		5	accept
+38	R2	latinworks02wycl=non | fordham=non | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=non | tractatusdeblasp00wycl=non		5	accept
+39	R2	latinworks02wycl=seruarunt | fordham=seruarunt | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=seruarunt | tractatusdeblasp00wycl=seruarunt		5	accept
+40	R2	latinworks02wycl=in | fordham=in | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=in | tractatusdeblasp00wycl=mo		5	accept
+41	R2	latinworks02wycl=eccesia | fordham=ecclesia | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=scclesia | tractatusdeblasp00wycl=gcclesia		5	accept
+69	DEL	latinworks02wycl=that | fordham=∅ | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=∅		5	accept
+77	R2	latinworks02wycl=talem | fordham=talem | iohanniswyclift01wyclgoog=talera | iohanniswycliftr13wycl=talem | tractatusdeblasp00wycl=talem		5	accept
+79	R3	latinworks02wycl=roret | fordham=foret | iohanniswyclift01wyclgoog=foret | iohanniswycliftr13wycl=loret | tractatusdeblasp00wycl=roret		5	plate
+86	R3	latinworks02wycl=erum | fordham=liberum | iohanniswyclift01wyclgoog=atquc | iohanniswycliftr13wycl=iigim | tractatusdeblasp00wycl=iiigim		5	plate
+87	R3	latinworks02wycl=atclue | fordham=atque | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=itque | tractatusdeblasp00wycl=atque		5	plate
+133	R2	latinworks02wycl=esse | fordham=esse | iohanniswyclift01wyclgoog=esse | iohanniswycliftr13wycl=sse | tractatusdeblasp00wycl=sse		5	accept
+147	R3a	latinworks02wycl=ex | fordham=ex | iohanniswyclift01wyclgoog=ei | iohanniswycliftr13wycl=ex | tractatusdeblasp00wycl=ex		5	accept
+149	R3a	latinworks02wycl=seruih | fordham=seruili | iohanniswyclift01wyclgoog=seruili | iohanniswycliftr13wycl=seruiu | tractatusdeblasp00wycl=seruili		5	accept
+192	R3	latinworks02wycl=ul | fordham=uolo | iohanniswyclift01wyclgoog=i | tractatusdeblasp00wycl=meo		4	plate
+193	R2	latinworks02wycl=sc | fordham=sic | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=∅		4	accept
+194	R2	latinworks02wycl=iubeo | fordham=iubeo | iohanniswyclift01wyclgoog=iubeo | tractatusdeblasp00wycl=∅		4	accept
+195	R3a	latinworks02wycl=sit | fordham=sit | iohanniswyclift01wyclgoog=sil | iohanniswycliftr13wycl=sit | tractatusdeblasp00wycl=sit		5	accept
+196	R3a	latinworks02wycl=pro | fordham=pro | iohanniswyclift01wyclgoog=pro | iohanniswycliftr13wycl=pio | tractatusdeblasp00wycl=pro		5	accept
+209	R3a	latinworks02wycl=contrane | fordham=contrarie | iohanniswyclift01wyclgoog=contrarie | iohanniswycliftr13wycl=contrarie | tractatusdeblasp00wycl=coiitrarie		5	accept
+210	R3	latinworks02wycl=nec | fordham=nec | iohanniswyclift01wyclgoog=nee | iohanniswycliftr13wycl=nee | tractatusdeblasp00wycl=nec		5	plate
+219	DEL	latinworks02wycl=mmti | fordham=inniti | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=∅		5	accept
+237	R3a	latinworks02wycl=foret | fordham=foret | iohanniswyclift01wyclgoog=foret | iohanniswycliftr13wycl=roret | tractatusdeblasp00wycl=toret		5	accept

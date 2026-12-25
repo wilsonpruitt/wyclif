@@ -1,0 +1,49 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks02wycl=quia		1	accept
+1	THIN	latinworks02wycl=difticile		1	plate
+8	R5	latinworks02wycl=this | iohanniswycliftr13wycl=this | tractatusdeblasp00wycl=this		3	plate
+10	R4	latinworks02wycl=inadmissible | iohanniswycliftr13wycl=inadmissible | tractatusdeblasp00wycl=necessarium		3	plate
+11	R2	latinworks02wycl=necessanum | iohanniswycliftr13wycl=necessarium | tractatusdeblasp00wycl=∅		3	accept
+12	R4a	latinworks02wycl=m | iohanniswycliftr13wycl=in | tractatusdeblasp00wycl=m		3	accept
+16	R3	latinworks02wycl=we | iohanniswycliftr13wycl=e | tractatusdeblasp00wycl=e		3	plate
+17	R5	latinworks02wycl=must | iohanniswycliftr13wycl=must | tractatusdeblasp00wycl=must		3	plate
+18	R5	latinworks02wycl=see | iohanniswycliftr13wycl=see | tractatusdeblasp00wycl=see		3	plate
+25	R4	latinworks02wycl=sacrament | fordham=que | iohanniswycliftr13wycl=sacrament | tractatusdeblasp00wycl=stcm		4	plate
+31	R5	latinworks02wycl=requi | iohanniswycliftr13wycl=requi | tractatusdeblasp00wycl=requi		3	plate
+32	R5	latinworks02wycl=reaily | iohanniswycliftr13wycl=really | tractatusdeblasp00wycl=reaily		3	plate
+34	R5	latinworks02wycl=for | iohanniswycliftr13wycl=for | tractatusdeblasp00wycl=for		3	plate
+35	THIN	latinworks02wycl=l | iohanniswycliftr13wycl=l		2	plate
+36	THIN	latinworks02wycl=i | iohanniswycliftr13wycl=∅		2	plate
+37	THIN	latinworks02wycl=i | iohanniswycliftr13wycl=∅		2	plate
+38	THIN	latinworks02wycl=u | iohanniswycliftr13wycl=∅		2	plate
+40	R5	latinworks02wycl=to | iohanniswycliftr13wycl=to | tractatusdeblasp00wycl=to		3	plate
+45	R2	latinworks02wycl=noc | fordham=hoc | iohanniswycliftr13wycl=hoc | tractatusdeblasp00wycl=hoc		4	accept
+48	R4	latinworks02wycl=tne | fordham=qui | iohanniswycliftr13wycl=the | tractatusdeblasp00wycl=the		4	plate
+49	R3a	latinworks02wycl=fathers | fordham=nescit | iohanniswycliftr13wycl=fathers | tractatusdeblasp00wycl=fathers		4	accept
+55	R5	latinworks02wycl=distin | iohanniswycliftr13wycl=distin | tractatusdeblasp00wycl=distin		3	plate
+56	DEL	latinworks02wycl=thls | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=∅		3	accept
+57	R5	latinworks02wycl=confession | iohanniswycliftr13wycl=confession | tractatusdeblasp00wycl=confession		3	plate
+58	THIN	latinworks02wycl=n | iohanniswycliftr13wycl=f		2	plate
+59	THIN	latinworks02wycl=n | iohanniswycliftr13wycl=in		2	plate
+61	R5	latinworks02wycl=not | iohanniswycliftr13wycl=not | tractatusdeblasp00wycl=not		3	plate
+62	R5	latinworks02wycl=penance | iohanniswycliftr13wycl=penance | tractatusdeblasp00wycl=penance		3	plate
+73	INS?	4	2	4	plate
+79	R6a	latinworks02wycl=ambrose | fordham=quod | iohanniswycliftr13wycl=ambrose | tractatusdeblasp00wycl=ambrose		4	accept
+80	NW	latinworks02wycl=calls | fordham=∅ | iohanniswycliftr13wycl=calls | tractatusdeblasp00wycl=calls		4	plate
+87	THIN	latinworks02wycl=plan | iohanniswycliftr13wycl=plan		2	plate
+88	THIN	latinworks02wycl=sorry | iohanniswycliftr13wycl=sorry		2	plate
+89	THIN	latinworks02wycl=for | iohanniswycliftr13wycl=for		2	plate
+90	THIN	latinworks02wycl=past | iohanniswycliftr13wycl=past		2	plate
+97	THIN	latinworks02wycl=sins | iohanniswycliftr13wycl=penitere		2	plate
+98	THIN	latinworks02wycl=an | iohanniswycliftr13wycl=∅		2	plate
+99	THIN	latinworks02wycl=not | iohanniswycliftr13wycl=∅		2	plate
+100	THIN	latinworks02wycl=to | iohanniswycliftr13wycl=∅		2	plate
+107	R4	latinworks02wycl=again | fordham=iterum | iohanniswycliftr13wycl=again		3	plate
+108	EDGE	latinworks02wycl=committere | fordham=committere		2	accept
+109	EDGE	latinworks02wycl=patet | fordham=patet		2	accept
+110	EDGE	latinworks02wycl=primo | fordham=primo		2	accept
+111	EDGE	latinworks02wycl=quod | fordham=quod		2	accept
+112	EDGE	latinworks02wycl=utraque | fordham=utraque		2	accept
+113	EDGE	latinworks02wycl=istarum | fordham=istarum		2	accept
+114	EDGE	latinworks02wycl=li		1	accept
+115	THIN	latinworks02wycl=uses		1	plate

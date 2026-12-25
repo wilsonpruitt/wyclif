@@ -1,0 +1,54 @@
+pos	rule	forms	support	voters	resolution
+5	R2	latinworks02wycl=as | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=as		3	accept
+6	R6	latinworks02wycl=for | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=for		3	plate
+7	R4	latinworks02wycl=the | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=tlie		3	plate
+15	R4	latinworks02wycl=homushelp | fordham=cum | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=whomusttelp		4	plate
+24	R4	latinworks02wycl=thc | fordham=occupacionis | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=∅		4	plate
+25	R2	latinworks02wycl=rector | fordham=∅ | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=rector		4	accept
+31	R4	latinworks02wycl=mten | iohanniswyclift01wyclgoog=intenlaudabile | tractatusdeblasp00wycl=mten		3	plate
+32	R4	latinworks02wycl=instrucrion | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=mstruction		3	plate
+33	R6	latinworks02wycl=and | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=and		3	plate
+34	R2	latinworks02wycl=laudabile | fordham=laudabile | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=laudabile		4	accept
+40	THIN	latinworks02wycl=scriptur | iohanniswyclift01wyclgoog=scripture		2	plate
+41	THIN	latinworks02wycl=e | iohanniswyclift01wyclgoog=∅		2	plate
+42	THIN	latinworks02wycl=enttngles | iohanniswyclift01wyclgoog=∅		2	plate
+43	THIN	latinworks02wycl=hirn | iohanniswyclift01wyclgoog=∅		2	plate
+50	R3	latinworks02wycl=111 | iohanniswyclift01wyclgoog=ministerii | tractatusdeblasp00wycl=p		3	plate
+51	R4	latinworks02wycl=drisu | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=nd		3	plate
+52	R2	latinworks02wycl=andin | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=in		3	accept
+53	R4	latinworks02wycl=ministern | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=mniisteru		3	plate
+59	R3	latinworks02wycl=fleshly | fordham=autem | iohanniswyclift01wyclgoog=cauere | tractatusdeblasp00wycl=fleshly		4	plate
+67	R4	latinworks02wycl=suchshouid | fordham=symoniaca | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=suchshouid		4	plate
+75	R3	latinworks02wycl=studi | fordham=in | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=y		4	plate
+76	R4	latinworks02wycl=lc | fordham=progressu | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=scripturc		4	plate
+84	R4	latinworks02wycl=youth | fordham=de | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=youth		4	plate
+85	R4	latinworks02wycl=and | fordham=denariis | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=and		4	plate
+90	R3a	latinworks02wycl=ministra | fordham=ministracionis | iohanniswyclift01wyclgoog=ministraet | tractatusdeblasp00wycl=ministra		4	accept
+91	R4	latinworks02wycl=smonyf | fordham=et | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=alisimontn		4	plate
+99	R4	latinworks02wycl=enteieonneir | fordham=ut | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=g1		4	plate
+105	R4	latinworks02wycl=discharging | fordham=predacionem | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=discharging		4	plate
+106	R6	latinworks02wycl=its | fordham=∅ | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=its		4	plate
+114	R4	latinworks02wycl=prstecting | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=protecung		3	plate
+115	R6	latinworks02wycl=their | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=their		3	plate
+116	R2	latinworks02wycl=questore | fordham=questore | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=questore		4	accept
+123	R4	latinworks02wycl=flocks | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=aocks		3	plate
+124	R4	latinworks02wycl=trom | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=from		3	plate
+125	R4	latinworks02wycl=ihe | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=the		3	plate
+134	R4	latinworks02wycl=others | fordham=defendendis | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=others		4	plate
+141	R4	latinworks02wycl=priettsseem | fordham=se | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=priestsseem		4	plate
+142	R4	latinworks02wycl=to | fordham=curare | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=to		4	plate
+149	R3	latinworks02wycl=sin | iohanniswyclift01wyclgoog=oues | tractatusdeblasp00wycl=eneuously		3	plate
+150	DEL	latinworks02wycl=ess41 | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=∅		3	accept
+151	DEL	latinworks02wycl=0 | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=∅		3	accept
+152	DEL	latinworks02wycl=gneuously | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=∅		3	accept
+153	R6	latinworks02wycl=than | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=than		3	plate
+159	R6	latinworks02wycl=the | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=the		3	plate
+160	R6	latinworks02wycl=higher | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=higher		3	plate
+161	R6	latinworks02wycl=ranks | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=ranks		3	plate
+166	R4	latinworks02wycl=ot | iohanniswyclift01wyclgoog=questoris | tractatusdeblasp00wycl=symalicia		3	plate
+167	DEL	latinworks02wycl=thc | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=∅		3	accept
+168	DEL	latinworks02wycl=cergy | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=∅		3	accept
+169	R2	latinworks02wycl=malicia | fordham=malicia | iohanniswyclift01wyclgoog=malicia | tractatusdeblasp00wycl=∅		4	accept
+174	R2	latinworks02wycl=minor | fordham=minor | iohanniswyclift01wyclgoog=minor | tractatusdeblasp00wycl=∅		4	accept
+181	EDGE	latinworks02wycl=predictis | tractatusdeblasp00wycl=predictis		2	accept
+182	EDGE	latinworks02wycl=inferior | tractatusdeblasp00wycl=inferior		2	accept

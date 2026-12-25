@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+18	R3a	latinworks02wycl=toti | fordham=toti | iohanniswyclift01wyclgoog=loti | iohanniswycliftr13wycl=toti | tractatusdeblasp00wycl=toti		5	accept
+27	DEL	latinworks02wycl=t | fordham=∅ | iohanniswyclift01wyclgoog=ilocius | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=∅		5	accept
+28	R2	latinworks02wycl=tocius | fordham=tocius | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=tocius | tractatusdeblasp00wycl=tocius		5	accept
+42	R3a	latinworks02wycl=tota | fordham=tota | iohanniswyclift01wyclgoog=iota | iohanniswycliftr13wycl=tota | tractatusdeblasp00wycl=tota		5	accept
+98	R2	latinworks02wycl=uomissio | fordham=omissio | iohanniswyclift01wyclgoog=tsomissio | iohanniswycliftr13wycl=idomissio | tractatusdeblasp00wycl=idomissio		5	accept
+99	R3a	latinworks02wycl=ex | fordham=ex | iohanniswyclift01wyclgoog=en | iohanniswycliftr13wycl=ex | tractatusdeblasp00wycl=ex		5	accept
+130	R2	latinworks02wycl=primo | fordham=primo | iohanniswyclift01wyclgoog=prirao | iohanniswycliftr13wycl=primo | tractatusdeblasp00wycl=primo		5	accept
+135	R2	latinworks02wycl=ex | fordham=ex | iohanniswyclift01wyclgoog=aoex | iohanniswycliftr13wycl=ex | tractatusdeblasp00wycl=ex		5	accept
+141	R2	latinworks02wycl=dominii | fordham=dominii | iohanniswyclift01wyclgoog=dominii | iohanniswycliftr13wycl=dominu | tractatusdeblasp00wycl=domtnu		5	accept
+148	R5a	latinworks02wycl=cristum | fordham=cristum | iohanniswyclift01wyclgoog=cristum | iohanniswycliftr13wycl=cristum | tractatusdeblasp00wycl=cristum		5	accept
+160	R6a	latinworks02wycl=cristus | fordham=cristus | iohanniswyclift01wyclgoog=cristus | iohanniswycliftr13wycl=cristas | tractatusdeblasp00wycl=cristus		5	accept
+191	R4a	latinworks02wycl=pnncipum | fordham=principum | iohanniswyclift01wyclgoog=pnncipum | iohanniswycliftr13wycl=pnncipum | tractatusdeblasp00wycl=prmcipum		5	accept
+223	R3	latinworks02wycl=nec | fordham=nec | iohanniswyclift01wyclgoog=nee | iohanniswycliftr13wycl=nee | tractatusdeblasp00wycl=nec		5	plate
+227	R3a	latinworks02wycl=dictis | fordham=dictis | iohanniswyclift01wyclgoog=dictis | iohanniswycliftr13wycl=dictis | tractatusdeblasp00wycl=uictis		5	accept
+288	EDGE	latinworks02wycl=terrenis | iohanniswycliftr13wycl=terrenis		2	accept

@@ -1,0 +1,35 @@
+pos	rule	forms	support	voters	resolution
+6	R2	latinworks02wycl=some | fordham=materiam | iohanniswyclift01wyclgoog=ateriam | iohanniswycliftr13wycl=some | tractatusdeblasp00wycl=materiara		5	accept
+7	DEL	latinworks02wycl=questions | fordham=∅ | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=questions | tractatusdeblasp00wycl=∅		5	accept
+15	R3	latinworks02wycl=cpehance8 | fordham=et | iohanniswyclift01wyclgoog=uidetur | iohanniswycliftr13wycl=penance | tractatusdeblasp00wycl=et		5	plate
+16	INS?	uidetur	2	5	plate
+23	R4	latinworks02wycl=whether | fordham=cum | iohanniswyclift01wyclgoog=m | iohanniswycliftr13wycl=whether | tractatusdeblasp00wycl=cum		5	plate
+24	INS	maiori	3	5	accept
+31	R2	latinworks02wycl=pilcfiftfnghce | fordham=sua | iohanniswyclift01wyclgoog=sua | iohanniswycliftr13wycl=fitting | tractatusdeblasp00wycl=sua		5	accept
+32	INS	penitencia	3	5	accept
+33	R3a	latinworks02wycl=sed | fordham=sed | iohanniswyclift01wyclgoog=sei | iohanniswycliftr13wycl=sed | tractatusdeblasp00wycl=sed		5	accept
+38	R2	latinworks02wycl=the | fordham=publica | iohanniswyclift01wyclgoog=publica | iohanniswycliftr13wycl=the | tractatusdeblasp00wycl=publica		5	accept
+39	DEL	latinworks02wycl=greater | fordham=∅ | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=greater | tractatusdeblasp00wycl=∅		5	accept
+40	DEL	latinworks02wycl=the | fordham=∅ | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=the | tractatusdeblasp00wycl=∅		5	accept
+46	R3	latinworks02wycl=tiie | fordham=talis | iohanniswyclift01wyclgoog=talis | iohanniswycliftr13wycl=the | tractatusdeblasp00wycl=talis		5	plate
+47	DEL	latinworks02wycl=more | fordham=∅ | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=more | tractatusdeblasp00wycl=∅		5	plate
+54	R2	latinworks02wycl=mentonous | fordham=minor | iohanniswyclift01wyclgoog=minor | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=minor		5	accept
+55	R2	latinworks02wycl=the | fordham=patet | iohanniswyclift01wyclgoog=patet | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=patet		5	accept
+58	R3a	latinworks02wycl=et | fordham=et | iohanniswyclift01wyclgoog=ec | iohanniswycliftr13wycl=et | tractatusdeblasp00wycl=et		5	accept
+62	R2	latinworks02wycl=confession | fordham=peniteri | iohanniswyclift01wyclgoog=peniteri | iohanniswycliftr13wycl=confession | tractatusdeblasp00wycl=peniteri		5	accept
+63	DEL	latinworks02wycl=to | fordham=∅ | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=to | tractatusdeblasp00wycl=∅		5	accept
+69	R3	latinworks02wycl=roret | fordham=foret | iohanniswyclift01wyclgoog=foret | iohanniswycliftr13wycl=loret | tractatusdeblasp00wycl=foret		5	plate
+70	R3	latinworks02wycl=m0re | fordham=cum | iohanniswyclift01wyclgoog=cura | iohanniswycliftr13wycl=more | tractatusdeblasp00wycl=cum		5	plate
+71	R2	latinworks02wycl=painful | fordham=paribus | iohanniswyclift01wyclgoog=paribus | iohanniswycliftr13wycl=painful | tractatusdeblasp00wycl=paribus		5	accept
+77	THIN	latinworks02wycl=tha | iohanniswycliftr13wycl=aione		2	plate
+78	THIN	latinworks02wycl=toene | iohanniswycliftr13wycl=∅		2	plate
+81	R3a	latinworks02wycl=penitenti | fordham=penitenti | iohanniswyclift01wyclgoog=penitenti | iohanniswycliftr13wycl=penitent | tractatusdeblasp00wycl=penitenti		5	accept
+85	R2	latinworks02wycl=and | fordham=solitarius | iohanniswyclift01wyclgoog=solitarius | iohanniswycliftr13wycl=and | tractatusdeblasp00wycl=solitarius		5	accept
+86	DEL	latinworks02wycl=the | fordham=∅ | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=the | tractatusdeblasp00wycl=∅		5	accept
+87	DEL	latinworks02wycl=penitent | fordham=∅ | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=penitent | tractatusdeblasp00wycl=∅		5	plate
+93	R2	latinworks02wycl=stmukhude | fordham=nulli | iohanniswycliftr13wycl=that | tractatusdeblasp00wycl=nulli		4	accept
+94	INS?	reserans	2	5	plate
+101	R2	latinworks02wycl=iii | fordham=quod | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=quod		4	accept
+102	DEL	latinworks02wycl=not | fordham=∅ | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=∅		4	accept
+103	DEL	latinworks02wycl=disclose | fordham=∅ | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=∅		4	accept
+110	THIN	latinworks02wycl=denunc		1	plate

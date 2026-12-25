@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+8	R2	latinworks02wycl=et | fordham=et | iohanniswyclift01wyclgoog=et | iohanniswycliftr13wycl=t | tractatusdeblasp00wycl=∅		5	accept
+13	R3a	latinworks02wycl=et | fordham=et | iohanniswyclift01wyclgoog=disponens | iohanniswycliftr13wycl=et | tractatusdeblasp00wycl=et		5	accept
+14	R2	latinworks02wycl=ligando | fordham=ligando | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=ligando | tractatusdeblasp00wycl=ligando		5	accept
+15	R2	latinworks02wycl=indisponens | fordham=indisponens | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=indisponens | tractatusdeblasp00wycl=indisponens		5	accept
+27	R3a	latinworks02wycl=domino | fordham=domino | iohanniswyclift01wyclgoog=domino | iohanniswycliftr13wycl=domino | tractatusdeblasp00wycl=dommo		5	accept
+30	R2	latinworks02wycl=ipsum | fordham=ipsum | iohanniswyclift01wyclgoog=ipsiim | iohanniswycliftr13wycl=ipsum | tractatusdeblasp00wycl=ipsum		5	accept
+37	R4	latinworks02wycl=rac | fordham=racio | iohanniswyclift01wyclgoog=racio | iohanniswycliftr13wycl=rac | tractatusdeblasp00wycl=rac		5	plate
+47	R2	latinworks02wycl=spiritualiter | fordham=spiritualiter | iohanniswyclift01wyclgoog=spirit | iohanniswycliftr13wycl=spiritualiter | tractatusdeblasp00wycl=spiritualiter		5	accept
+53	R3a	latinworks02wycl=et | fordham=et | iohanniswyclift01wyclgoog=ec | iohanniswycliftr13wycl=et | tractatusdeblasp00wycl=et		5	accept
+83	R3a	latinworks02wycl=nec | fordham=nec | iohanniswyclift01wyclgoog=oec | iohanniswycliftr13wycl=nee | tractatusdeblasp00wycl=nec		5	accept
+92	R3	latinworks02wycl=nec | fordham=nec | iohanniswyclift01wyclgoog=nee | iohanniswycliftr13wycl=nee | tractatusdeblasp00wycl=nec		5	plate

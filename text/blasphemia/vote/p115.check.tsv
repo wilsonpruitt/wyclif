@@ -1,0 +1,89 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks02wycl=est | iohanniswycliftr13wycl=est		2	accept
+1	EDGE	latinworks02wycl=racio | iohanniswycliftr13wycl=racio		2	accept
+4	R3	latinworks02wycl=ad | fordham=ad | iohanniswycliftr13wycl=ai		3	plate
+7	THIN	latinworks02wycl=again | iohanniswycliftr13wycl=aiain		2	plate
+8	THIN	latinworks02wycl=it | iohanniswycliftr13wycl=it		2	plate
+9	THIN	latinworks02wycl=a | iohanniswycliftr13wycl=a		2	plate
+10	THIN	latinworks02wycl=man | iohanniswycliftr13wycl=man		2	plate
+13	R2	latinworks02wycl=conhten | fordham=confiteri | iohanniswycliftr13wycl=connten		3	accept
+16	THIN	latinworks02wycl=ldem | iohanniswycliftr13wycl=idem		2	plate
+17	THIN	latinworks02wycl=multo | iohanniswycliftr13wycl=multo		2	plate
+18	THIN	latinworks02wycl=oncc | iohanniswycliftr13wycl=once		2	plate
+19	THIN	latinworks02wycl=a | iohanniswycliftr13wycl=a		2	plate
+20	THIN	latinworks02wycl=ucar | iohanniswycliftr13wycl=year		2	plate
+21	THIN	latinworks02wycl=llc | iohanniswycliftr13wycl=he		2	plate
+29	R4	latinworks02wycl=should | fordham=sompnium | iohanniswycliftr13wycl=should		3	plate
+30	R2	latinworks02wycl=confess | fordham=∅ | iohanniswycliftr13wycl=contess		3	accept
+34	R2	latinworks02wycl=surncit | fordham=sufficit | iohanniswycliftr13wycl=sufticit		3	accept
+37	THIN	latinworks02wycl=falls | iohanniswycliftr13wycl=fails		2	plate
+38	THIN	latinworks02wycl=into | iohanniswycliftr13wycl=into		2	plate
+39	THIN	latinworks02wycl=sin | iohanniswycliftr13wycl=sin		2	plate
+45	THIN	latinworks02wycl=conliteri | iohanniswycliftr13wycl=confiteri		2	plate
+46	THIN	latinworks02wycl=an | iohanniswycliftr13wycl=∅		2	plate
+47	THIN	latinworks02wycl=ot | iohanniswycliftr13wycl=∅		2	plate
+48	THIN	latinworks02wycl=it | iohanniswycliftr13wycl=it		2	plate
+49	THIN	latinworks02wycl=is | iohanniswycliftr13wycl=is		2	plate
+50	THIN	latinworks02wycl=thereiore | iohanniswycliftr13wycl=theretore		2	plate
+56	THIN	latinworks02wycl=unreasonable | iohanniswycliftr13wycl=unreasonable		2	plate
+57	THIN	latinworks02wycl=to | iohanniswycliftr13wycl=to		2	plate
+58	THIN	latinworks02wycl=mhnitum | iohanniswycliftr13wycl=inhnitum		2	plate
+62	THIN	latinworks02wycl=ahquid | iohanniswycliftr13wycl=aliquid		2	plate
+63	THIN	latinworks02wycl=cor | iohanniswycliftr13wycl=cor		2	plate
+64	THIN	latinworks02wycl=suffice | iohanniswycliftr13wycl=suffice		2	plate
+65	THIN	latinworks02wycl=for | iohanniswycliftr13wycl=for		2	plate
+71	R4	latinworks02wycl=saluation | fordham=indilate | iohanniswycliftr13wycl=saluation		3	plate
+78	R4	latinworks02wycl=besides | fordham=terminum | iohanniswycliftr13wycl=besides		3	plate
+79	R2	latinworks02wycl=it | fordham=∅ | iohanniswycliftr13wycl=it		3	accept
+80	R2	latinworks02wycl=is | fordham=∅ | iohanniswycliftr13wycl=is		3	accept
+81	DEL	latinworks02wycl=t | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+82	DEL	latinworks02wycl=t | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+83	DEL	latinworks02wycl=o | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+84	DEL	latinworks02wycl=fixing | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+85	DEL	latinworks02wycl=a | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+86	DEL	latinworks02wycl=time | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+87	DEL	latinworks02wycl=for | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+91	R5	latinworks02wycl=iudith | fordham=iudith | iohanniswycliftr13wycl=iudith		3	plate
+92	THIN	latinworks02wycl=qin | iohanniswycliftr13wycl=qin		2	plate
+93	THIN	latinworks02wycl=mquit | iohanniswycliftr13wycl=inquit		2	plate
+94	THIN	latinworks02wycl=cods | iohanniswycliftr13wycl=gods		2	plate
+95	THIN	latinworks02wycl=mercy | iohanniswycliftr13wycl=mercy		2	plate
+98	R2	latinworks02wycl=dominum | fordham=dominum | iohanniswycliftr13wycl=domimim		3	accept
+118	R3	latinworks02wycl=diem | fordham=diem | iohanniswycliftr13wycl=diei		3	plate
+129	THIN	latinworks02wycl=if | iohanniswycliftr13wycl=if		2	plate
+130	THIN	latinworks02wycl=a | iohanniswycliftr13wycl=a		2	plate
+131	THIN	latinworks02wycl=man | iohanniswycliftr13wycl=man		2	plate
+132	THIN	latinworks02wycl=can | iohanniswycliftr13wycl=can		2	plate
+140	R3	latinworks02wycl=ycar | fordham=de | iohanniswycliftr13wycl=year		3	plate
+141	R4	latinworks02wycl=from | fordham=necessitate | iohanniswycliftr13wycl=from		3	plate
+148	R3	latinworks02wycl=mltal | fordham=autem | iohanniswycliftr13wycl=mota		3	plate
+149	R3	latinworks02wycl=f | fordham=de | iohanniswycliftr13wycl=sin		3	plate
+156	THIN	latinworks02wycl=and | iohanniswycliftr13wycl=and		2	plate
+157	THIN	latinworks02wycl=if | iohanniswycliftr13wycl=if		2	plate
+158	THIN	latinworks02wycl=he | iohanniswycliftr13wycl=he		2	plate
+159	THIN	latinworks02wycl=falls | iohanniswycliftr13wycl=falls		2	plate
+160	THIN	latinworks02wycl=i		1	plate
+161	THIN	latinworks02wycl=ca		1	plate
+162	THIN	latinworks02wycl=rl		1	plate
+163	THIN	latinworks02wycl=i | iohanniswycliftr13wycl=i		2	plate
+164	THIN	latinworks02wycl=i | iohanniswycliftr13wycl=i		2	plate
+165	THIN	latinworks02wycl=oftcner | iohanniswycliftr13wycl=oftener		2	plate
+166	THIN	latinworks02wycl=once | iohanniswycliftr13wycl=once		2	plate
+167	THIN	latinworks02wycl=a | iohanniswycliftr13wycl=a		2	plate
+168	THIN	latinworks02wycl=surncere | iohanniswycliftr13wycl=sutncere		2	plate
+173	THIN	latinworks02wycl=lrmrtatur | iohanniswycliftr13wycl=limitatur		2	plate
+174	THIN	latinworks02wycl=ycar | iohanniswycliftr13wycl=year		2	plate
+175	THIN	latinworks02wycl=iii | iohanniswycliftr13wycl=will		2	plate
+176	THIN	latinworks02wycl=not | iohanniswycliftr13wycl=not		2	plate
+183	THIN	latinworks02wycl=silifl9c		1	plate
+184	THIN	latinworks02wycl=for		1	plate
+185	THIN	latinworks02wycl=it | iohanniswycliftr13wycl=it		2	plate
+186	THIN	latinworks02wycl=is | iohanniswycliftr13wycl=is		2	plate
+187	THIN	latinworks02wycl=required | iohanniswycliftr13wycl=required		2	plate
+194	THIN	latinworks02wycl=to | iohanniswycliftr13wycl=to		2	plate
+195	THIN	latinworks02wycl=confess | iohanniswycliftr13wycl=confess		2	plate
+196	THIN	latinworks02wycl=oncc		1	plate
+197	THIN	latinworks02wycl=falsum | fordham=falsum		2	plate
+203	EDGE	latinworks02wycl=a		1	accept
+204	THIN	latinworks02wycl=ythaat		1	plate
+205	EDGE	latinworks02wycl=uis		1	accept

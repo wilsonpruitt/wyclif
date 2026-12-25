@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+28	R2	latinworks02wycl=non | fordham=non | iohanniswycliftr13wycl=pson | tractatusdeblasp00wycl=non		4	accept
+44	DEL	latinworks02wycl=it | fordham=∅ | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=∅		4	accept
+59	R2	latinworks02wycl=de | fordham=de | iohanniswycliftr13wycl=dz | tractatusdeblasp00wycl=de		4	accept
+145	R3a	latinworks02wycl=quedam | fordham=quadam | iohanniswycliftr13wycl=quedam | tractatusdeblasp00wycl=quedam		4	accept
+159	R5a	latinworks02wycl=iesus | fordham=iesus | iohanniswycliftr13wycl=iesus | tractatusdeblasp00wycl=iesus		4	accept
+166	R5a	latinworks02wycl=aput | fordham=aput | iohanniswycliftr13wycl=aput | tractatusdeblasp00wycl=aput		4	accept
+169	R3a	latinworks02wycl=fuit | fordham=fuit | iohanniswycliftr13wycl=ruit | tractatusdeblasp00wycl=fuit		4	accept
+171	R5a	latinworks02wycl=aput | fordham=aput | iohanniswycliftr13wycl=aput | tractatusdeblasp00wycl=aput		4	accept
+172	R3a	latinworks02wycl=apostolos | fordham=apostolus | iohanniswycliftr13wycl=apostolos | tractatusdeblasp00wycl=apostolos		4	accept
+189	R4a	latinworks02wycl=m | iohanniswycliftr13wycl=in | tractatusdeblasp00wycl=m		3	accept
+193	R4a	latinworks02wycl=m | iohanniswycliftr13wycl=in | tractatusdeblasp00wycl=m		3	accept
+201	R5	latinworks02wycl=cristo | iohanniswycliftr13wycl=cristo | tractatusdeblasp00wycl=cristo		3	plate
+211	R2	latinworks02wycl=aut | iohanniswycliftr13wycl=aul | tractatusdeblasp00wycl=aut		3	accept
+225	R5	latinworks02wycl=lanfranchus | iohanniswycliftr13wycl=lanfranchus | tractatusdeblasp00wycl=lanfranchus		3	plate
+232	EDGE	latinworks02wycl=lanfrancus | tractatusdeblasp00wycl=lanfrancus		2	accept
+233	EDGE	latinworks02wycl=manu | tractatusdeblasp00wycl=manu		2	accept

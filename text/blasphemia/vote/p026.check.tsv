@@ -1,0 +1,21 @@
+pos	rule	forms	support	voters	resolution
+14	R2	latinworks02wycl=minus | fordham=minus | iohanniswycliftr13wycl=minus | tractatusdeblasp00wycl=iiiiiug		4	accept
+26	R2	latinworks02wycl=dicitur | fordham=dicitur | iohanniswyclift01wyclgoog=diettur | iohanniswycliftr13wycl=dicitur | tractatusdeblasp00wycl=dicitur		5	accept
+29	R2	latinworks02wycl=et | fordham=et | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=et | tractatusdeblasp00wycl=et		5	accept
+36	DEL	latinworks02wycl=the | fordham=∅ | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=the | tractatusdeblasp00wycl=∅		5	accept
+45	R2	latinworks02wycl=non | fordham=non | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=non		4	accept
+51	R2	latinworks02wycl=nec | fordham=nec | iohanniswyclift01wyclgoog=nccdocendam | iohanniswycliftr13wycl=nec | tractatusdeblasp00wycl=nec		5	accept
+52	R2	latinworks02wycl=docendam | fordham=docendam | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=docendam | tractatusdeblasp00wycl=docendam		5	accept
+54	R2	latinworks02wycl=ueritatem | fordham=ueritatem | iohanniswyclift01wyclgoog=tatem | iohanniswycliftr13wycl=ueritatem | tractatusdeblasp00wycl=ueritatem		5	accept
+71	R3	latinworks02wycl=pms | fordham=plus | iohanniswyclift01wyclgoog=plus | iohanniswycliftr13wycl=ps | tractatusdeblasp00wycl=ps		5	plate
+82	R3a	latinworks02wycl=nec | fordham=nec | iohanniswyclift01wyclgoog=nee | iohanniswycliftr13wycl=nec | tractatusdeblasp00wycl=nec		5	accept
+147	R3a	latinworks02wycl=tqta | fordham=tota | iohanniswyclift01wyclgoog=tola | iohanniswycliftr13wycl=tota | tractatusdeblasp00wycl=i		5	accept
+148	INS	die	3	5	accept
+170	R3	latinworks02wycl=inse | fordham=ipse | iohanniswyclift01wyclgoog=p | iohanniswycliftr13wycl=ipgg | tractatusdeblasp00wycl=ipgg		5	plate
+171	R2	latinworks02wycl=panis | fordham=panis | iohanniswyclift01wyclgoog=p | iohanniswycliftr13wycl=panis | tractatusdeblasp00wycl=panis		5	accept
+183	R3a	latinworks02wycl=catholici | fordham=catholici | iohanniswyclift01wyclgoog=catholic | iohanniswycliftr13wycl=catholici | tractatusdeblasp00wycl=catholici		5	accept
+208	R2	latinworks02wycl=theigristi | fordham=cristi | iohanniswyclift01wyclgoog=ciisti | iohanniswycliftr13wycl=igi | tractatusdeblasp00wycl=theiisti		5	accept
+218	R2	latinworks02wycl=ymo | fordham=ymo | iohanniswyclift01wyclgoog=ymo | iohanniswycliftr13wycl=umo | tractatusdeblasp00wycl=ymo		5	accept
+228	R3a	latinworks02wycl=quamuis | fordham=quamuis | iohanniswyclift01wyclgoog=i | iohanniswycliftr13wycl=quamuis | tractatusdeblasp00wycl=quamuis		5	accept
+234	R2	latinworks02wycl=infideles | fordham=infideles | iohanniswyclift01wyclgoog=infidclm | iohanniswycliftr13wycl=infideles | tractatusdeblasp00wycl=infideles		5	accept
+240	EDGE	latinworks02wycl=competere | tractatusdeblasp00wycl=competere		2	accept

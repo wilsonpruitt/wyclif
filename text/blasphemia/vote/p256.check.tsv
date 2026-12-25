@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+17	R3a	latinworks02wycl=petulancia | fordham=petulancia | iohanniswyclift01wyclgoog=peculancia | iohanniswycliftr13wycl=petulancia | tractatusdeblasp00wycl=petulancia		5	accept
+30	INS	a	3	5	accept
+45	R3a	latinworks02wycl=s | fordham=si | iohanniswyclift01wyclgoog=si | iohanniswycliftr13wycl=i | tractatusdeblasp00wycl=si		5	accept
+74	R2	latinworks02wycl=pr | fordham=pro | iohanniswycliftr13wycl=pro | tractatusdeblasp00wycl=piq		4	accept
+78	R2	latinworks02wycl=aufugeret | fordham=aufugeret | iohanniswyclift01wyclgoog=aufugeret | iohanniswycliftr13wycl=auffieeret | tractatusdeblasp00wycl=aufuseret		5	accept
+82	R3	latinworks02wycl=lnutile | fordham=inutilem | iohanniswyclift01wyclgoog=inutile | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=inutilem		5	plate
+83	DEL	latinworks02wycl=m | fordham=∅ | iohanniswyclift01wyclgoog=m | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=∅		5	accept
+94	R2	latinworks02wycl=dominicis | fordham=dominicis | iohanniswyclift01wyclgoog=domioiei | iohanniswycliftr13wycl=dominicis | tractatusdeblasp00wycl=dominicis		5	accept
+100	R3a	latinworks02wycl=aquam | fordham=aquam | iohanniswyclift01wyclgoog=at | iohanniswycliftr13wycl=aquam | tractatusdeblasp00wycl=aquam		5	accept
+101	R3a	latinworks02wycl=non | fordham=non | iohanniswyclift01wyclgoog=1 | iohanniswycliftr13wycl=non | tractatusdeblasp00wycl=non		5	accept
+132	R3	latinworks02wycl=nec | fordham=nec | iohanniswyclift01wyclgoog=nee | iohanniswycliftr13wycl=nee | tractatusdeblasp00wycl=nec		5	plate
+141	R3a	latinworks02wycl=sanctincat | fordham=sanctificat | iohanniswyclift01wyclgoog=a | iohanniswycliftr13wycl=sanctificat | tractatusdeblasp00wycl=sanctificat		5	accept
+162	R2	latinworks02wycl=migrat | fordham=migrat | iohanniswyclift01wyclgoog=migrat | iohanniswycliftr13wycl=niisrat | tractatusdeblasp00wycl=niierat		5	accept
+180	R2	latinworks02wycl=totum | fordham=totum | iohanniswyclift01wyclgoog=totutn | iohanniswycliftr13wycl=totum | tractatusdeblasp00wycl=totum		5	accept
+207	R2	latinworks02wycl=debeat | fordham=debeat | iohanniswyclift01wyclgoog=debeai | iohanniswycliftr13wycl=igig | tractatusdeblasp00wycl=igiigi		5	accept
+216	R3	latinworks02wycl=nec | fordham=nec | iohanniswyclift01wyclgoog=nee | iohanniswycliftr13wycl=nee | tractatusdeblasp00wycl=nec		5	plate
+227	R3	latinworks02wycl=iuce | fordham=luce | iohanniswyclift01wyclgoog=luce | iohanniswycliftr13wycl=ice | tractatusdeblasp00wycl=ice		5	plate
+236	EDGE	latinworks02wycl=constantibus | iohanniswyclift01wyclgoog=constantibus		2	accept

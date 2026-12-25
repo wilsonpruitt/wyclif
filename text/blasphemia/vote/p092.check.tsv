@@ -1,0 +1,47 @@
+pos	rule	forms	support	voters	resolution
+8	R3a	latinworks02wycl=pharisei | iohanniswyclift01wyclgoog=pharisei | iohanniswycliftr13wycl=phansei | tractatusdeblasp00wycl=pharisei		4	accept
+9	R3a	latinworks02wycl=i | iohanniswyclift01wyclgoog=i | iohanniswycliftr13wycl=1 | tractatusdeblasp00wycl=i		4	accept
+11	R2	latinworks02wycl=diuisi | iohanniswyclift01wyclgoog=diuui | iohanniswycliftr13wycl=diuisi | tractatusdeblasp00wycl=diuisi		4	accept
+18	R2	latinworks02wycl=uite | iohanniswyclift01wyclgoog=uhe | iohanniswycliftr13wycl=uite | tractatusdeblasp00wycl=uite		4	accept
+28	R2	latinworks02wycl=sunt | iohanniswyclift01wyclgoog=suiii | iohanniswycliftr13wycl=sunt | tractatusdeblasp00wycl=sunt		4	accept
+30	R2	latinworks02wycl=populum | iohanniswyclift01wyclgoog=popuiii | iohanniswycliftr13wycl=popullim | tractatusdeblasp00wycl=populum		4	accept
+44	R2	latinworks02wycl=omni | iohanniswyclift01wyclgoog=ontiii | iohanniswycliftr13wycl=omni | tractatusdeblasp00wycl=omni		4	accept
+52	R2	latinworks02wycl=suum | iohanniswyclift01wyclgoog=siium | iohanniswycliftr13wycl=suum | tractatusdeblasp00wycl=suum		4	accept
+57	R2	latinworks02wycl=celorum | iohanniswyclift01wyclgoog=cclorui | iohanniswycliftr13wycl=celorum | tractatusdeblasp00wycl=celorum		4	accept
+58	R2	latinworks02wycl=cum | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=cum | tractatusdeblasp00wycl=cum		4	accept
+59	R2	latinworks02wycl=baptista | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=baptista | tractatusdeblasp00wycl=baptista		4	accept
+61	R3a	latinworks02wycl=ridem | iohanniswyclift01wyclgoog=i | iohanniswycliftr13wycl=hdem | tractatusdeblasp00wycl=fidem		4	accept
+64	R3	latinworks02wycl=i | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=11 | tractatusdeblasp00wycl=ii		4	plate
+65	DEL	latinworks02wycl=i | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=∅		4	accept
+66	DEL	latinworks02wycl=a | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=∅		4	accept
+67	R2	latinworks02wycl=tempore | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=tempore | tractatusdeblasp00wycl=tempore		4	accept
+69	R2	latinworks02wycl=regnum | iohanniswyclift01wyclgoog=regnum | iohanniswycliftr13wycl=regmim		3	accept
+71	R2	latinworks02wycl=rm | iohanniswyclift01wyclgoog=uim | iohanniswycliftr13wycl=uim		3	accept
+74	R2	latinworks02wycl=uiolenti | iohanniswyclift01wyclgoog=uioleitli | iohanniswycliftr13wycl=uiolenti | tractatusdeblasp00wycl=uiolenti		4	accept
+76	R2	latinworks02wycl=illud | iohanniswyclift01wyclgoog=illud | iohanniswycliftr13wycl=illiui | tractatusdeblasp00wycl=illud		4	accept
+84	R3	latinworks02wycl=nec | iohanniswyclift01wyclgoog=nee | iohanniswycliftr13wycl=nee | tractatusdeblasp00wycl=nec		4	plate
+106	R2	latinworks02wycl=cassacione | iohanniswyclift01wyclgoog=c | iohanniswycliftr13wycl=cassacione | tractatusdeblasp00wycl=cassacione		4	accept
+112	R3a	latinworks02wycl=spoliacione | iohanniswyclift01wyclgoog=spolia | iohanniswycliftr13wycl=spoliacionc | tractatusdeblasp00wycl=spoliacione		4	accept
+122	R3	latinworks02wycl=118 | iohanniswyclift01wyclgoog=ii | iohanniswycliftr13wycl=118 | tractatusdeblasp00wycl=ii		4	plate
+128	R3	latinworks02wycl=tuam | iohanniswyclift01wyclgoog=luam | iohanniswycliftr13wycl=tiiam | tractatusdeblasp00wycl=tuam		4	plate
+134	R5a	latinworks02wycl=cristum | iohanniswyclift01wyclgoog=cristum | iohanniswycliftr13wycl=cristum | tractatusdeblasp00wycl=cristum		4	accept
+136	R3a	latinworks02wycl=iam | iohanniswyclift01wyclgoog=iani | iohanniswycliftr13wycl=iam | tractatusdeblasp00wycl=iam		4	accept
+149	R5a	latinworks02wycl=cristum | iohanniswyclift01wyclgoog=cristum | iohanniswycliftr13wycl=cristum | tractatusdeblasp00wycl=cristum		4	accept
+159	R2	latinworks02wycl=et | iohanniswyclift01wyclgoog=el | iohanniswycliftr13wycl=et | tractatusdeblasp00wycl=et		4	accept
+169	R5a	latinworks02wycl=cristum | iohanniswyclift01wyclgoog=cristum | iohanniswycliftr13wycl=cristum | tractatusdeblasp00wycl=cristum		4	accept
+175	R3	latinworks02wycl=nec | iohanniswyclift01wyclgoog=nee | iohanniswycliftr13wycl=nee | tractatusdeblasp00wycl=nec		4	plate
+186	R4	latinworks02wycl=offeniere | iohanniswyclift01wyclgoog=offendere | iohanniswycliftr13wycl=offeniere | tractatusdeblasp00wycl=offendgre		4	plate
+187	R2	latinworks02wycl=et | iohanniswyclift01wyclgoog=et | iohanniswycliftr13wycl=et | tractatusdeblasp00wycl=∅		4	accept
+188	R3a	latinworks02wycl=illa | iohanniswyclift01wyclgoog=iila | iohanniswycliftr13wycl=ilia | tractatusdeblasp00wycl=illa		4	accept
+195	R5a	latinworks02wycl=cristus | iohanniswyclift01wyclgoog=cristus | iohanniswycliftr13wycl=cristus | tractatusdeblasp00wycl=cristus		4	accept
+196	R5a	latinworks02wycl=mat | iohanniswyclift01wyclgoog=mat | iohanniswycliftr13wycl=mat | tractatusdeblasp00wycl=mat		4	accept
+197	R3	latinworks02wycl=11 | iohanniswyclift01wyclgoog=11 | tractatusdeblasp00wycl=ii		3	plate
+215	R5a	latinworks02wycl=cristum | iohanniswyclift01wyclgoog=cristum | iohanniswycliftr13wycl=cristum | tractatusdeblasp00wycl=cristum		4	accept
+228	DEL	latinworks02wycl=the | iohanniswyclift01wyclgoog=∅ | tractatusdeblasp00wycl=∅		3	accept
+235	R3	latinworks02wycl=ut | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=m | tractatusdeblasp00wycl=ui		4	plate
+236	R2	latinworks02wycl=seruata | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=seruata | tractatusdeblasp00wycl=seruata		4	accept
+243	R3	latinworks02wycl=ocls | iohanniswyclift01wyclgoog=iligionis | iohanniswycliftr13wycl=o | tractatusdeblasp00wycl=0		4	plate
+244	R2	latinworks02wycl=legis | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=legis | tractatusdeblasp00wycl=legis		4	accept
+245	R2	latinworks02wycl=religionis | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=religionis | tractatusdeblasp00wycl=rehgionis		4	accept
+260	R3	latinworks02wycl=nec | iohanniswyclift01wyclgoog=nee | iohanniswycliftr13wycl=nee | tractatusdeblasp00wycl=nec		4	plate
+272	R2	latinworks02wycl=docere | iohanniswyclift01wyclgoog=iiqcere | iohanniswycliftr13wycl=docere | tractatusdeblasp00wycl=docere		4	accept

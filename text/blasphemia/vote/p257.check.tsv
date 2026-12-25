@@ -1,0 +1,63 @@
+pos	rule	forms	support	voters	resolution
+5	R5	latinworks02wycl=tymiamate | fordham=tymiamate | iohanniswyclift01wyclgoog=tymiamate		3	plate
+6	R3	latinworks02wycl=cereo | fordham=cereo | iohanniswyclift01wyclgoog=ci		3	plate
+9	R3	latinworks02wycl=et | fordham=et | iohanniswyclift01wyclgoog=ei		3	plate
+13	R2	latinworks02wycl=tum | fordham=tum | iohanniswyclift01wyclgoog=∅		3	accept
+21	R2	latinworks02wycl=cuicunque | fordham=cuicunque | iohanniswyclift01wyclgoog=∅		3	accept
+23	R2	latinworks02wycl=uel | fordham=uel | iohanniswyclift01wyclgoog=∅		3	accept
+24	R2	latinworks02wycl=sacrare | fordham=sacrare | iohanniswyclift01wyclgoog=∅		3	accept
+25	R2	latinworks02wycl=cuncta | fordham=cuncta | iohanniswyclift01wyclgoog=∅		3	accept
+27	R2	latinworks02wycl=quia | fordham=quia | iohanniswyclift01wyclgoog=∅		3	accept
+37	R2	latinworks02wycl=in | fordham=in | iohanniswyclift01wyclgoog=n		3	accept
+38	R2	latinworks02wycl=subiecto | fordham=subiecto | iohanniswyclift01wyclgoog=∅		3	accept
+39	R2	latinworks02wycl=capaci | fordham=capaci | iohanniswyclift01wyclgoog=∅		3	accept
+40	R2	latinworks02wycl=in | fordham=in | iohanniswyclift01wyclgoog=∅		3	accept
+42	R2	latinworks02wycl=casu | fordham=casu | iohanniswyclift01wyclgoog=c		3	accept
+48	THIN	latinworks02wycl=tenebrosum | fordham=tenebrosum		2	plate
+49	THIN	latinworks02wycl=lpsum | fordham=ipsum		2	plate
+50	THIN	latinworks02wycl=llluminat | fordham=illuminat		2	plate
+52	R3	latinworks02wycl=uidetur | fordham=uidetur | iohanniswyclift01wyclgoog=uiuetur		3	plate
+55	R2	latinworks02wycl=instrumentum | fordham=instrumentum | iohanniswyclift01wyclgoog=instruraen		3	accept
+61	R3	latinworks02wycl=consecraret | fordham=consecraret | iohanniswyclift01wyclgoog=ec		3	plate
+62	R2	latinworks02wycl=et | fordham=et | iohanniswyclift01wyclgoog=∅		3	accept
+73	THIN	latinworks02wycl=lpsam | fordham=ipsam		2	plate
+74	THIN	latinworks02wycl=aquam | fordham=aquam		2	plate
+75	THIN	latinworks02wycl=ipsa | fordham=ipsa		2	plate
+76	THIN	latinworks02wycl=a | fordham=a		2	plate
+77	THIN	latinworks02wycl=sui | fordham=sui		2	plate
+78	THIN	latinworks02wycl=inicio | fordham=inicio		2	plate
+85	R2	latinworks02wycl=et | fordham=et | iohanniswyclift01wyclgoog=lon		3	accept
+86	R2	latinworks02wycl=non | fordham=non | iohanniswyclift01wyclgoog=∅		3	accept
+95	THIN	latinworks02wycl=fictas | fordham=fictas		2	plate
+96	THIN	latinworks02wycl=wyclifs | fordham=∅		2	plate
+97	THIN	latinworks02wycl=uidetur | fordham=uidetur		2	plate
+104	R4	latinworks02wycl=ot | fordham=∅ | iohanniswyclift01wyclgoog=isti		3	plate
+105	R2	latinworks02wycl=cristi | fordham=cristi | iohanniswyclift01wyclgoog=∅		3	accept
+110	THIN	latinworks02wycl=sic | fordham=sic		2	plate
+111	THIN	latinworks02wycl=habuerunt | fordham=habuerunt		2	plate
+112	THIN	latinworks02wycl=potestatem | fordham=potestatem		2	plate
+120	R5	latinworks02wycl=marc | fordham=marc | iohanniswyclift01wyclgoog=marc		3	plate
+123	THIN	latinworks02wycl=sisna | fordham=signa		2	plate
+124	THIN	latinworks02wycl=autem | fordham=autem		2	plate
+129	R2	latinworks02wycl=sequentur | fordham=sequentur | iohanniswyclift01wyclgoog=sequeiilur		3	accept
+132	R2	latinworks02wycl=meo | fordham=meo | iohanniswyclift01wyclgoog=demons		3	accept
+133	R2	latinworks02wycl=demona | fordham=demona | iohanniswyclift01wyclgoog=∅		3	accept
+140	R2	latinworks02wycl=tam | fordham=tam | iohanniswyclift01wyclgoog=lam		3	accept
+141	R4	latinworks02wycl=and | fordham=∅ | iohanniswyclift01wyclgoog=gr		3	plate
+155	R5	latinworks02wycl=marc | fordham=marc | iohanniswyclift01wyclgoog=marc		3	plate
+160	R4	latinworks02wycl=fact | fordham=∅ | iohanniswyclift01wyclgoog=i		3	plate
+182	R5	latinworks02wycl=cristum | fordham=cristum | iohanniswyclift01wyclgoog=crislum		3	plate
+186	R3	latinworks02wycl=enectum | fordham=effectum | iohanniswyclift01wyclgoog=eifectum		3	plate
+189	R2	latinworks02wycl=dat | fordham=dat | iohanniswyclift01wyclgoog=dal		3	accept
+193	R3	latinworks02wycl=possunt | fordham=possunt | iohanniswyclift01wyclgoog=possum		3	plate
+195	R4	latinworks02wycl=cristum | fordham=cristum | iohanniswyclift01wyclgoog=c		3	plate
+197	R3	latinworks02wycl=cum | fordham=cum | iohanniswyclift01wyclgoog=ci		3	plate
+200	R5	latinworks02wycl=inextingwibilis | fordham=inextingwibilis | iohanniswyclift01wyclgoog=inextlngwibilis		3	plate
+202	R2	latinworks02wycl=sit | fordham=sit | iohanniswyclift01wyclgoog=∅		3	accept
+230	R3	latinworks02wycl=nngitur | fordham=fingitur | iohanniswyclift01wyclgoog=tingitur		3	plate
+250	R2	latinworks02wycl=consecrandi | fordham=consecrandi | iohanniswyclift01wyclgoog=con		3	accept
+278	R3	latinworks02wycl=sacra | fordham=sacramenta | iohanniswyclift01wyclgoog=sacramenla		3	plate
+279	DEL	latinworks02wycl=iu | fordham=∅ | iohanniswyclift01wyclgoog=∅		3	accept
+280	DEL	latinworks02wycl=menta | fordham=∅ | iohanniswyclift01wyclgoog=∅		3	accept
+302	EDGE	latinworks02wycl=sacramenti | fordham=sacramenti		2	accept
+303	EDGE	latinworks02wycl=quia | fordham=quia		2	accept

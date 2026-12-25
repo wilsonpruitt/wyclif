@@ -1,0 +1,51 @@
+pos	rule	forms	support	voters	resolution
+19	R3a	latinworks02wycl=tanta | fordham=tanta | iohanniswyclift01wyclgoog=tat | iohanniswycliftr13wycl=tanta | tractatusdeblasp00wycl=tanta		5	accept
+24	R2	latinworks02wycl=similitudinem | fordham=similitudinem | iohanniswycliftr13wycl=siimlituatnein | tractatusdeblasp00wycl=similitiidinem		4	accept
+27	R3a	latinworks02wycl=pauci | fordham=pauci | iohanniswyclift01wyclgoog=pauci | iohanniswycliftr13wycl=fauci | tractatusdeblasp00wycl=pauci		5	accept
+35	R3a	latinworks02wycl=nec | fordham=nec | iohanniswyclift01wyclgoog=ncc | iohanniswycliftr13wycl=nee | tractatusdeblasp00wycl=nec		5	accept
+46	R2	latinworks02wycl=tam | fordham=tam | iohanniswyclift01wyclgoog=lam | iohanniswycliftr13wycl=tam | tractatusdeblasp00wycl=tam		5	accept
+49	R3a	latinworks02wycl=item | fordham=item | iohanniswyclift01wyclgoog=hem | iohanniswycliftr13wycl=item | tractatusdeblasp00wycl=item		5	accept
+50	R5a	latinworks02wycl=gristus | fordham=cristus | iohanniswyclift01wyclgoog=cristus | iohanniswycliftr13wycl=cristus | tractatusdeblasp00wycl=cristus		5	accept
+56	R3	latinworks02wycl=nec | fordham=nec | iohanniswyclift01wyclgoog=nee | iohanniswycliftr13wycl=nee | tractatusdeblasp00wycl=nec		5	plate
+59	R3	latinworks02wycl=nec | fordham=nec | iohanniswyclift01wyclgoog=nee | iohanniswycliftr13wycl=nee | tractatusdeblasp00wycl=nec		5	plate
+63	R4	latinworks02wycl=fineentes | fordham=fingentes | iohanniswyclift01wyclgoog=tinogeotes | iohanniswycliftr13wycl=fingentes | tractatusdeblasp00wycl=fineentes		5	plate
+69	R2	latinworks02wycl=dilieunt | fordham=diligunt | iohanniswyclift01wyclgoog=diligunc | iohanniswycliftr13wycl=dilieunt | tractatusdeblasp00wycl=dilisunt		5	accept
+70	R2	latinworks02wycl=excessiue | fordham=excessiue | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=excessiue | tractatusdeblasp00wycl=excessiue		5	accept
+74	R2	latinworks02wycl=tantum | fordham=tantum | iohanniswyclift01wyclgoog=lantom | iohanniswycliftr13wycl=tantum | tractatusdeblasp00wycl=tantum		5	accept
+78	R2	latinworks02wycl=mandata | fordham=mandata | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=mandata | tractatusdeblasp00wycl=mandata		5	accept
+86	R4	latinworks02wycl=ioan | fordham=∅ | iohanniswyclift01wyclgoog=multipliciier | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=muhipliciter		5	plate
+87	R2	latinworks02wycl=multipliciter | fordham=multipliciter | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=multipliciter | tractatusdeblasp00wycl=∅		5	accept
+92	R4	latinworks02wycl=iq | fordham=∅ | iohanniswycliftr13wycl=uentati | tractatusdeblasp00wycl=∅		4	plate
+93	R2	latinworks02wycl=ueritati | fordham=ueritati | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=ueritati		4	accept
+95	R2	latinworks02wycl=assumptum | fordham=assumptum | iohanniswyclift01wyclgoog=mptum | iohanniswycliftr13wycl=assumptum | tractatusdeblasp00wycl=assumptum		5	accept
+99	R3a	latinworks02wycl=i | fordham=15 | iohanniswyclift01wyclgoog=i | iohanniswycliftr13wycl=i | tractatusdeblasp00wycl=i		5	accept
+100	R3a	latinworks02wycl=qina | fordham=quia | iohanniswyclift01wyclgoog=qitia | iohanniswycliftr13wycl=qiiia | tractatusdeblasp00wycl=qina		5	accept
+103	R2	latinworks02wycl=mundo | fordham=mundo | iohanniswyclift01wyclgoog=mundo | iohanniswycliftr13wycl=mundo | tractatusdeblasp00wycl=miindo		5	accept
+104	R2	latinworks02wycl=non | fordham=non | iohanniswyclift01wyclgoog=iton | iohanniswycliftr13wycl=non | tractatusdeblasp00wycl=non		5	accept
+111	R2	latinworks02wycl=mundo | fordham=mundo | iohanniswyclift01wyclgoog=mundo | iohanniswycliftr13wycl=miindo | tractatusdeblasp00wycl=mundo		5	accept
+118	R2	latinworks02wycl=mei | fordham=mei | iohanniswyclift01wyclgoog=met | iohanniswycliftr13wycl=mei | tractatusdeblasp00wycl=mei		5	accept
+133	R3a	latinworks02wycl=ioh | fordham=iob | iohanniswyclift01wyclgoog=ioh | iohanniswycliftr13wycl=ioh | tractatusdeblasp00wycl=ioh		5	accept
+142	R5a	latinworks02wycl=luc | fordham=luc | iohanniswyclift01wyclgoog=luc | iohanniswycliftr13wycl=luc | tractatusdeblasp00wycl=luc		5	accept
+144	R3a	latinworks02wycl=sic | fordham=sic | iohanniswyclift01wyclgoog=ic | iohanniswycliftr13wycl=sic | tractatusdeblasp00wycl=sic		5	accept
+157	R2	latinworks02wycl=potest | fordham=potest | iohanniswyclift01wyclgoog=polesi | iohanniswycliftr13wycl=potest | tractatusdeblasp00wycl=potest		5	accept
+159	R3	latinworks02wycl=meus | fordham=meus | iohanniswyclift01wyclgoog=mens | iohanniswycliftr13wycl=mens | tractatusdeblasp00wycl=meus		5	plate
+162	R2	latinworks02wycl=non | fordham=non | iohanniswyclift01wyclgoog=r | iohanniswycliftr13wycl=non | tractatusdeblasp00wycl=non		5	accept
+169	R2	latinworks02wycl=primo | fordham=primo | iohanniswyclift01wyclgoog=pritno | iohanniswycliftr13wycl=primo | tractatusdeblasp00wycl=primo		5	accept
+172	R2	latinworks02wycl=renuncciare | fordham=renuncciare | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=renuncciare | tractatusdeblasp00wycl=renuncciare		5	accept
+180	R3a	latinworks02wycl=ille | fordham=ille | iohanniswycliftr13wycl=lue | tractatusdeblasp00wycl=ille		4	accept
+186	R3a	latinworks02wycl=de | fordham=de | iohanniswyclift01wyclgoog=di | iohanniswycliftr13wycl=de | tractatusdeblasp00wycl=de		5	accept
+187	R3a	latinworks02wycl=mundo | fordham=mundo | iohanniswyclift01wyclgoog=undo | iohanniswycliftr13wycl=mundo | tractatusdeblasp00wycl=mundo		5	accept
+193	R2	latinworks02wycl=quam | fordham=quam | iohanniswyclift01wyclgoog=q | iohanniswycliftr13wycl=quam | tractatusdeblasp00wycl=quam		5	accept
+194	R2	latinworks02wycl=homines | fordham=homines | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=homines | tractatusdeblasp00wycl=homines		5	accept
+199	R2	latinworks02wycl=notat | fordham=notat | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=notat | tractatusdeblasp00wycl=notat		5	accept
+204	R2	latinworks02wycl=debent | fordham=debent | iohanniswyclift01wyclgoog=d | iohanniswycliftr13wycl=debent | tractatusdeblasp00wycl=debent		5	accept
+209	R2	latinworks02wycl=regem | fordham=regem | iohanniswycliftr13wycl=eoem | tractatusdeblasp00wycl=reem		4	accept
+215	R3a	latinworks02wycl=cum | fordham=cum | iohanniswyclift01wyclgoog=i | iohanniswycliftr13wycl=cum | tractatusdeblasp00wycl=cum		5	accept
+216	R2	latinworks02wycl=sit | fordham=sit | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=sit | tractatusdeblasp00wycl=sit		5	accept
+218	R2	latinworks02wycl=mundi | fordham=mundi | iohanniswyclift01wyclgoog=muriii | iohanniswycliftr13wycl=mundi | tractatusdeblasp00wycl=mundi		5	accept
+221	R3a	latinworks02wycl=milia | fordham=milia | iohanniswyclift01wyclgoog=mitia | iohanniswycliftr13wycl=milia | tractatusdeblasp00wycl=milia		5	accept
+224	R5a	latinworks02wycl=cristum | fordham=cristum | iohanniswyclift01wyclgoog=cristom | iohanniswycliftr13wycl=cristum | tractatusdeblasp00wycl=cristum		5	accept
+254	R2	latinworks02wycl=computat | fordham=computat | iohanniswyclift01wyclgoog=compaiai | iohanniswycliftr13wycl=computat | tractatusdeblasp00wycl=computat		5	accept
+260	R2	latinworks02wycl=exhortando | fordham=exhori | iohanniswyclift01wyclgoog=exhorsiondo | iohanniswycliftr13wycl=exhortando | tractatusdeblasp00wycl=exhortando		5	accept
+261	R3a	latinworks02wycl=illi | fordham=illi | iohanniswyclift01wyclgoog=illi | iohanniswycliftr13wycl=lui | tractatusdeblasp00wycl=illi		5	accept
+278	R3a	latinworks02wycl=tota | fordham=tota | iohanniswyclift01wyclgoog=iota | iohanniswycliftr13wycl=tota | tractatusdeblasp00wycl=tota		5	accept

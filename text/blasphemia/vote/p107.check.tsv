@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks02wycl=constanter | fordham=constanter		2	accept
+7	R5	latinworks02wycl=submit | iohanniswycliftr13wycl=submit | tractatusdeblasp00wycl=submit		3	plate
+9	R5	latinworks02wycl=to | iohanniswycliftr13wycl=to | tractatusdeblasp00wycl=to		3	plate
+18	R3	latinworks02wycl=nantichristd | fordham=consenciens | iohanniswycliftr13wycl=a | tractatusdeblasp00wycl=n		4	plate
+19	INS?	antichrist	2	4	plate
+23	R3a	latinworks02wycl=infunscriptura | fordham=infundabiles | iohanniswycliftr13wycl=iiifunscriptura | tractatusdeblasp00wycl=infunscriptura		4	accept
+37	R5	latinworks02wycl=follows | iohanniswycliftr13wycl=follows | tractatusdeblasp00wycl=foiiows		3	plate
+38	R5	latinworks02wycl=that | iohanniswycliftr13wycl=tliat | tractatusdeblasp00wycl=tliat		3	plate
+44	R3a	latinworks02wycl=ex | fordham=excomunicaciones | iohanniswycliftr13wycl=ex | tractatusdeblasp00wycl=ex		4	accept
+45	R4	latinworks02wycl=itlltui | fordham=∅ | iohanniswycliftr13wycl=iidiiii | tractatusdeblasp00wycl=faifii		4	plate
+46	R3	latinworks02wycl=is | fordham=∅ | iohanniswycliftr13wycl=i | tractatusdeblasp00wycl=i		4	plate
+47	R3	latinworks02wycl=toc | fordham=∅ | iohanniswycliftr13wycl=io | tractatusdeblasp00wycl=o		4	plate
+52	R4	latinworks02wycl=reain | fordham=perficere | iohanniswycliftr13wycl=inyiin | tractatusdeblasp00wycl=emain		4	plate
+53	R4	latinworks02wycl=steadfag | fordham=∅ | iohanniswycliftr13wycl=steadfast | tractatusdeblasp00wycl=stcadfast		4	plate
+60	R5	latinworks02wycl=those | iohanniswycliftr13wycl=those | tractatusdeblasp00wycl=tliosc		3	plate
+61	R5	latinworks02wycl=of | iohanniswycliftr13wycl=ot | tractatusdeblasp00wycl=of		3	plate
+62	R5	latinworks02wycl=the | iohanniswycliftr13wycl=the | tractatusdeblasp00wycl=tlie		3	plate
+69	THIN	latinworks02wycl=notwitlsta15ing		1	plate

@@ -1,0 +1,7 @@
+pos	rule	forms	support	voters	resolution
+6	INS	generalior	3	5	accept
+11	R3a	latinworks02wycl=ergo | fordham=ergo | iohanniswyclift01wyclgoog=ero | iohanniswycliftr13wycl=ergo | tractatusdeblasp00wycl=ergo		5	accept
+13	INS	excomunicans	3	5	accept
+19	INS?	ymmo in	2	5	plate
+19	R3a	latinworks02wycl=nullo | fordham=nullo | iohanniswyclift01wyclgoog=nullo | iohanniswycliftr13wycl=ymmo | tractatusdeblasp00wycl=nullo		5	accept
+22	R2	latinworks02wycl=attendere | fordham=attendere | iohanniswyclift01wyclgoog=aitenierc | iohanniswycliftr13wycl=attendere | tractatusdeblasp00wycl=attendere		5	accept

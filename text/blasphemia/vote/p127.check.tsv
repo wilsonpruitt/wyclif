@@ -1,0 +1,157 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks02wycl=semel		1	accept
+1	EDGE	latinworks02wycl=111		1	accept
+7	THIN	latinworks02wycl=it | iohanniswycliftr13wycl=it		2	plate
+8	THIN	latinworks02wycl=is | iohanniswycliftr13wycl=is		2	plate
+9	THIN	latinworks02wycl=not | iohanniswycliftr13wycl=not		2	plate
+16	R3	latinworks02wycl=nec | fordham=nec | iohanniswycliftr13wycl=nee		3	plate
+18	R4	latinworks02wycl=holy | fordham=requirit | iohanniswycliftr13wycl=holy		3	plate
+19	R6	latinworks02wycl=writ | fordham=∅ | iohanniswycliftr13wycl=writ		3	plate
+20	R6	latinworks02wycl=and | fordham=∅ | iohanniswycliftr13wycl=and		3	plate
+22	R5	latinworks02wycl=cohercionem | fordham=cohercionem | iohanniswycliftr13wycl=cohercionem		3	plate
+28	THIN	latinworks02wycl=od | iohanniswycliftr13wycl=5ilf		2	plate
+29	THIN	latinworks02wycl=docs | iohanniswycliftr13wycl=∅		2	plate
+30	THIN	latinworks02wycl=ot | iohanniswycliftr13wycl=∅		2	plate
+31	THIN	latinworks02wycl=require | iohanniswycliftr13wycl=∅		2	plate
+32	THIN	latinworks02wycl=that | iohanniswycliftr13wycl=∅		2	plate
+33	THIN	latinworks02wycl=an | iohanniswycliftr13wycl=∅		2	plate
+41	R4	latinworks02wycl=innocent | fordham=sit | iohanniswycliftr13wycl=innocent		3	plate
+42	R3	latinworks02wycl=person | fordham=confessus | iohanniswycliftr13wycl=person		3	plate
+43	R3	latinworks02wycl=ymmo | fordham=ymmo | iohanniswycliftr13wycl=immo		3	plate
+46	R3	latinworks02wycl=facta | fordham=facta | iohanniswycliftr13wycl=lacta		3	plate
+48	THIN	latinworks02wycl=sufficit | fordham=sufficit		2	plate
+49	THIN	latinworks02wycl=obedienceto | fordham=ad		2	plate
+55	THIN	latinworks02wycl=god | iohanniswycliftr13wycl=hhf		2	plate
+56	THIN	latinworks02wycl=suffices | iohanniswycliftr13wycl=∅		2	plate
+57	THIN	latinworks02wycl=obedience | iohanniswycliftr13wycl=∅		2	plate
+58	THIN	latinworks02wycl=to | iohanniswycliftr13wycl=∅		2	plate
+59	THIN	latinworks02wycl=a | iohanniswycliftr13wycl=∅		2	plate
+64	R5	latinworks02wycl=fundabili | fordham=fundabili | iohanniswycliftr13wycl=fundabili		3	plate
+65	THIN	latinworks02wycl=ne | iohanniswycliftr13wycl=ne		2	plate
+66	THIN	latinworks02wycl=human | iohanniswycliftr13wycl=luiman		2	plate
+67	THIN	latinworks02wycl=law | iohanniswycliftr13wycl=law		2	plate
+68	THIN	latinworks02wycl=is | iohanniswycliftr13wycl=is		2	plate
+74	R3	latinworks02wycl=uous | fordham=ymmo | iohanniswycliftr13wycl=per		3	plate
+81	R4	latinworks02wycl=and | fordham=annuatim | iohanniswycliftr13wycl=and		3	plate
+82	R2	latinworks02wycl=as | fordham=∅ | iohanniswycliftr13wycl=as		3	accept
+83	R6	latinworks02wycl=the | fordham=∅ | iohanniswycliftr13wycl=the		3	plate
+84	R4	latinworks02wycl=f | fordham=∅ | iohanniswycliftr13wycl=conresson		3	plate
+85	DEL	latinworks02wycl=u | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+86	DEL	latinworks02wycl=i | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+87	DEL	latinworks02wycl=effect | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+88	DEL	latinworks02wycl=ot | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+89	DEL	latinworks02wycl=the | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+90	R2	latinworks02wycl=confessori | fordham=confessori | iohanniswycliftr13wycl=∅		3	accept
+96	THIN	latinworks02wycl=law | iohanniswycliftr13wycl=uuu		2	plate
+97	THIN	latinworks02wycl=is | iohanniswycliftr13wycl=is		2	plate
+98	THIN	latinworks02wycl=to | iohanniswycliftr13wycl=to		2	plate
+99	THIN	latinworks02wycl=giue | iohanniswycliftr13wycl=giue		2	plate
+107	R4	latinworks02wycl=profitsto | fordham=seduccio | iohanniswycliftr13wycl=poits		3	plate
+108	R6	latinworks02wycl=the | fordham=∅ | iohanniswycliftr13wycl=the		3	plate
+109	DEL	latinworks02wycl=i | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+110	DEL	latinworks02wycl=111 | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+111	DEL	latinworks02wycl=cergy | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+112	DEL	latinworks02wycl=it | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+113	DEL	latinworks02wycl=might | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+120	R3	latinworks02wycl=as | fordham=decimarum | iohanniswycliftr13wycl=as		3	plate
+121	R6	latinworks02wycl=well | fordham=∅ | iohanniswycliftr13wycl=well		3	plate
+122	R2	latinworks02wycl=be | fordham=∅ | iohanniswycliftr13wycl=be		3	accept
+123	DEL	latinworks02wycl=r | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+124	DEL	latinworks02wycl=cnactcd | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+125	DEL	latinworks02wycl=that | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+126	DEL	latinworks02wycl=all | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+131	THIN	latinworks02wycl=conressione | fordham=confessione		2	plate
+132	THIN	latinworks02wycl=msurgeret | fordham=insurgeret		2	plate
+133	THIN	latinworks02wycl=tiie | fordham=et		2	plate
+134	THIN	latinworks02wycl=faithtui | fordham=confessio		2	plate
+142	THIN	latinworks02wycl=snouid | fordham=adinuenit		2	plate
+143	THIN	latinworks02wycl=pay | fordham=∅		2	plate
+144	THIN	latinworks02wycl=so | fordham=∅		2	plate
+147	R5	latinworks02wycl=nephandos | fordham=nephandos | iohanniswycliftr13wycl=nephandos		3	plate
+150	R4	latinworks02wycl=mcum | fordham=inuiscandum | iohanniswycliftr13wycl=incum		3	plate
+162	THIN	latinworks02wycl=the | iohanniswycliftr13wycl=the		2	plate
+163	THIN	latinworks02wycl=law | iohanniswycliftr13wycl=law		2	plate
+164	THIN	latinworks02wycl=might | iohanniswycliftr13wycl=might		2	plate
+171	R3	latinworks02wycl=thustalfmeli | fordham=cuicunque | iohanniswycliftr13wycl=thus		3	plate
+179	R3	latinworks02wycl=peni | fordham=penitencia | iohanniswycliftr13wycl=peni		3	plate
+180	R4	latinworks02wycl=must | fordham=fuerit | iohanniswycliftr13wycl=connnuaii		3	plate
+188	THIN	latinworks02wycl=confcss | iohanniswycliftr13wycl=confess		2	plate
+189	THIN	latinworks02wycl=to | iohanniswycliftr13wycl=to		2	plate
+190	THIN	latinworks02wycl=god | iohanniswycliftr13wycl=god		2	plate
+197	R4	latinworks02wycl=propeu | fordham=ad | iohanniswycliftr13wycl=proper		3	plate
+198	R4	latinworks02wycl=priest | fordham=tradiciones | iohanniswycliftr13wycl=priest		3	plate
+205	R4	latinworks02wycl=buttns | fordham=fuerunt | iohanniswycliftr13wycl=uf		3	plate
+206	DEL	latinworks02wycl=was | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+207	DEL	latinworks02wycl=n | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+208	DEL	latinworks02wycl=n | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+209	DEL	latinworks02wycl=r | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+210	DEL	latinworks02wycl=probablu | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+211	DEL	latinworks02wycl=not | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+219	R4	latinworks02wycl=what | fordham=fidelem | iohanniswycliftr13wycl=what		3	plate
+220	R6	latinworks02wycl=was | fordham=∅ | iohanniswycliftr13wycl=was		3	plate
+227	R3	latinworks02wycl=metnt | fordham=pure | iohanniswycliftr13wycl=meant		3	plate
+229	R4	latinworks02wycl=leeem | fordham=legem | iohanniswycliftr13wycl=leeem		3	plate
+231	R3	latinworks02wycl=leuem | fordham=legem | iohanniswycliftr13wycl=leuem		3	plate
+235	THIN	latinworks02wycl=so | fordham=instruere		2	plate
+236	THIN	latinworks02wycl=l | fordham=∅		2	plate
+237	THIN	latinworks02wycl=ls | fordham=∅		2	plate
+238	THIN	latinworks02wycl=bcttcr | fordham=∅		2	plate
+239	THIN	latinworks02wycl=0 | fordham=∅		2	plate
+240	THIN	latinworks02wycl=not | fordham=∅		2	plate
+241	THIN	latinworks02wycl=iq | fordham=∅		2	plate
+242	THIN	latinworks02wycl=cxercise | fordham=∅		2	plate
+243	THIN	latinworks02wycl=nec | fordham=nec		2	plate
+250	R4	latinworks02wycl=duplicity | fordham=multa | iohanniswycliftr13wycl=duplicity		3	plate
+251	R4	latinworks02wycl=but | fordham=bona | iohanniswycliftr13wycl=but		3	plate
+252	EDGE	latinworks02wycl=et | fordham=et		2	accept
+253	EDGE	latinworks02wycl=racionabilia | fordham=racionabilia		2	accept
+254	EDGE	latinworks02wycl=sunt | fordham=sunt		2	accept
+255	THIN	latinworks02wycl=comixta | fordham=comixta		2	plate
+256	EDGE	latinworks02wycl=quia | fordham=quia		2	accept
+257	EDGE	latinworks02wycl=sic | fordham=sic		2	accept
+258	EDGE	latinworks02wycl=est | fordham=est		2	accept
+259	THIN	latinworks02wycl=teachthepure | fordham=in		2	plate
+260	EDGE	latinworks02wycl=et | fordham=et		2	accept
+261	EDGE	latinworks02wycl=tota | fordham=tota		2	accept
+262	EDGE	latinworks02wycl=uita | fordham=uita		2	accept
+263	EDGE	latinworks02wycl=diaboli | fordham=diaboli		2	accept
+264	EDGE	latinworks02wycl=cum | fordham=cum		2	accept
+265	EDGE	latinworks02wycl=deus | fordham=deus		2	accept
+266	EDGE	latinworks02wycl=non | fordham=non		2	accept
+267	EDGE	latinworks02wycl=aliter | fordham=aliter		2	accept
+268	THIN	latinworks02wycl=law | fordham=ipsum		2	plate
+269	THIN	latinworks02wycl=ofchrist | fordham=∅		2	plate
+270	EDGE	latinworks02wycl=permitteret | fordham=permitteret		2	accept
+271	EDGE	latinworks02wycl=sic | fordham=sic		2	accept
+272	EDGE	latinworks02wycl=regnare | fordham=regnare		2	accept
+273	EDGE	latinworks02wycl=lex | fordham=lex		2	accept
+274	EDGE	latinworks02wycl=autem | fordham=autem		2	accept
+275	EDGE	latinworks02wycl=cristiana | fordham=cristiana		2	accept
+276	EDGE	latinworks02wycl=debet | fordham=debet		2	accept
+277	THIN	latinworks02wycl=mixedwitf | fordham=esse		2	plate
+278	THIN	latinworks02wycl=euii | fordham=solum		2	plate
+279	EDGE	latinworks02wycl=lex | fordham=lex		2	accept
+280	EDGE	latinworks02wycl=domini | fordham=domini		2	accept
+281	EDGE	latinworks02wycl=inmaculata | fordham=inmaculata		2	accept
+282	THIN	latinworks02wycl=cunuertens | fordham=conuertens		2	plate
+283	EDGE	latinworks02wycl=animas | fordham=animas		2	accept
+284	EDGE	latinworks02wycl=et | fordham=et		2	accept
+285	EDGE	latinworks02wycl=in		1	accept
+286	THIN	latinworks02wycl=this		1	plate
+287	THIN	latinworks02wycl=church		1	plate
+288	EDGE	latinworks02wycl=7		1	accept
+289	EDGE	latinworks02wycl=canon		1	accept
+290	THIN	latinworks02wycl=but		1	plate
+291	EDGE	latinworks02wycl=only		1	accept
+292	EDGE	latinworks02wycl=recusari | fordham=recusari		2	accept
+293	EDGE	latinworks02wycl=debet | fordham=debet		2	accept
+294	EDGE	latinworks02wycl=a | fordham=a		2	accept
+295	EDGE	latinworks02wycl=cunctis | fordham=cunctis		2	accept
+296	EDGE	latinworks02wycl=fidelibus | fordham=fidelibus		2	accept
+297	EDGE	latinworks02wycl=propter | fordham=propter		2	accept
+298	THIN	latinworks02wycl=chrisfs | fordham=comixcionem		2	plate
+299	THIN	latinworks02wycl=law | fordham=∅		2	plate
+300	THIN	latinworks02wycl=is | fordham=∅		2	plate
+301	EDGE	latinworks02wycl=cuiuscunque | fordham=cuiuscunque		2	accept
+302	EDGE	latinworks02wycl=atomi | fordham=atomi		2	accept
+303	EDGE	latinworks02wycl=anticristi | fordham=anticristi		2	accept

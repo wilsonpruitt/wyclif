@@ -1,0 +1,101 @@
+pos	rule	forms	support	voters	resolution
+6	THIN	latinworks02wycl=admits		1	plate
+7	THIN	latinworks02wycl=that		1	plate
+8	THIN	latinworks02wycl=his		1	plate
+10	R3	latinworks02wycl=illa | fordham=illa | iohanniswyclift01wyclgoog=ilia | iohanniswycliftr13wycl=ilia		4	plate
+15	R2	latinworks02wycl=igitur | fordham=igitur | iohanniswyclift01wyclgoog=igitur | iohanniswycliftr13wycl=∅		4	accept
+16	R3	latinworks02wycl=mine | fordham=confessi | iohanniswyclift01wyclgoog=confess | iohanniswycliftr13wycl=∅		4	plate
+17	R2	latinworks02wycl=koownto | fordham=siue | iohanniswyclift01wyclgoog=siue | iohanniswycliftr13wycl=∅		4	accept
+23	R2	latinworks02wycl=hm | fordham=huiusmodi | iohanniswycliftr13wycl=huiusmodi		3	accept
+31	R2	latinworks02wycl=remonstrate | fordham=debent | iohanniswyclift01wyclgoog=debent | iohanniswycliftr13wycl=debent		4	accept
+32	INS?	enim	2	4	plate
+36	R3	latinworks02wycl=18 | fordham=18 | iohanniswyclift01wyclgoog=i | iohanniswycliftr13wycl=10		4	plate
+38	R2	latinworks02wycl=fhisf | fordham=prudenter | iohanniswyclift01wyclgoog=prudenter | iohanniswycliftr13wycl=prudenter		4	accept
+41	R4	latinworks02wycl=4a | fordham=4a | iohanniswyclift01wyclgoog=4 | iohanniswycliftr13wycl=4		4	plate
+46	THIN	latinworks02wycl=penitent		1	plate
+47	THIN	latinworks02wycl=and		1	plate
+48	THIN	latinworks02wycl=f		1	plate
+49	THIN	latinworks02wycl=7		1	plate
+50	THIN	latinworks02wycl=m		1	plate
+51	THIN	latinworks02wycl=at		1	plate
+52	THIN	latinworks02wycl=the		1	plate
+53	THIN	latinworks02wycl=fourth		1	plate
+60	R2	latinworks02wycl=reiapse | fordham=confessores | iohanniswyclift01wyclgoog=confessores | iohanniswycliftr13wycl=confessores		4	accept
+67	R2	latinworks02wycl=anbotatmany | fordham=peiorantur | iohanniswyclift01wyclgoog=peioraniur | iohanniswycliftr13wycl=peiorantur		4	accept
+73	THIN	latinworks02wycl=nu		1	plate
+74	THIN	latinworks02wycl=friars		1	plate
+75	THIN	latinworks02wycl=do		1	plate
+76	R5a	latinworks02wycl=cristum | fordham=cristum | iohanniswyclift01wyclgoog=cristum | iohanniswycliftr13wycl=cristum		4	accept
+83	R3a	latinworks02wycl=friend | fordham=hoc | iohanniswyclift01wyclgoog=hoc | iohanniswycliftr13wycl=hoc		4	accept
+84	R2	latinworks02wycl=and | fordham=legis | iohanniswyclift01wyclgoog=legis | iohanniswycliftr13wycl=iegis		4	accept
+90	R2	latinworks02wycl=duringyetrs | fordham=abscondita | iohanniswyclift01wyclgoog=abscondita		3	accept
+91	DEL	latinworks02wycl=of | fordham=∅ | iohanniswyclift01wyclgoog=∅		3	accept
+96	R2	latinworks02wycl=impenitence | fordham=uidetur | iohanniswyclift01wyclgoog=uidelur | iohanniswycliftr13wycl=uidetur		4	accept
+103	R2	latinworks02wycl=the | fordham=secretum | iohanniswyclift01wyclgoog=secretum		3	accept
+104	DEL	latinworks02wycl=secret | fordham=∅ | iohanniswyclift01wyclgoog=∅		3	accept
+105	DEL	latinworks02wycl=of | fordham=∅ | iohanniswyclift01wyclgoog=∅		3	accept
+111	THIN	latinworks02wycl=nec | fordham=nec		2	plate
+112	THIN	latinworks02wycl=shouidbe | fordham=uideo		2	plate
+113	THIN	latinworks02wycl=kept | fordham=∅		2	plate
+120	R2	latinworks02wycl=iike | fordham=audiendo | iohanniswyclift01wyclgoog=audiendo | iohanniswycliftr13wycl=audiendo		4	accept
+121	DEL	latinworks02wycl=a | fordham=∅ | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=∅		4	accept
+122	DEL	latinworks02wycl=thers | fordham=∅ | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=∅		4	accept
+128	R2	latinworks02wycl=rules | fordham=predicacio | iohanniswyclift01wyclgoog=predicacio | iohanniswycliftr13wycl=predicacio		4	accept
+129	DEL	latinworks02wycl=of | fordham=∅ | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=∅		4	accept
+135	R5	latinworks02wycl=cristo | fordham=cristo | iohanniswyclift01wyclgoog=cristo		3	plate
+137	R2	latinworks02wycl=prudenceconfessio | fordham=ista | iohanniswyclift01wyclgoog=ista		3	accept
+142	NW	latinworks02wycl=glosare | fordham=glosare | iohanniswyclift01wyclgoog=glosare | iohanniswycliftr13wycl=glosare		4	plate
+144	R3a	latinworks02wycl=legem | fordham=legem | iohanniswyclift01wyclgoog=leget | iohanniswycliftr13wycl=legem		4	accept
+145	R2	latinworks02wycl=et | fordham=et | iohanniswyclift01wyclgoog=t | iohanniswycliftr13wycl=et		4	accept
+148	INS?	qui delectatur	2	4	plate
+154	R3a	latinworks02wycl=in | fordham=in | iohanniswyclift01wyclgoog=i | iohanniswycliftr13wycl=in		4	accept
+155	R2	latinworks02wycl=fide | fordham=fide | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=fide		4	accept
+157	INS?	esset	2	4	plate
+162	INS?	detegere	2	4	plate
+165	R2	latinworks02wycl=quilibet | fordham=quilibet | iohanniswyclift01wyclgoog=quilil | iohanniswycliftr13wycl=quilibet		4	accept
+166	R2	latinworks02wycl=cristianus | fordham=cristianus | iohanniswyclift01wyclgoog=s | iohanniswycliftr13wycl=cristianus		4	accept
+168	R3a	latinworks02wycl=a | fordham=confiteri | iohanniswyclift01wyclgoog=contiteri | iohanniswycliftr13wycl=confiteri		4	accept
+169	DEL	latinworks02wycl=summary | fordham=∅ | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=∅		4	accept
+170	DEL	latinworks02wycl=of | fordham=∅ | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=∅		4	accept
+175	R2	latinworks02wycl=homines | fordham=homines | iohanniswyclift01wyclgoog=homi | iohanniswycliftr13wycl=homines		4	accept
+178	R2	latinworks02wycl=doctnneon | fordham=alterutri | iohanniswyclift01wyclgoog=ailerutri | iohanniswycliftr13wycl=alterutri		4	accept
+183	R2	latinworks02wycl=casu | fordham=casu | iohanniswyclift01wyclgoog=ca | iohanniswycliftr13wycl=casu		4	accept
+186	R2	latinworks02wycl=confession | fordham=prudenti | iohanniswycliftr13wycl=prudenti		3	accept
+187	DEL	latinworks02wycl=it | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+193	THIN	latinworks02wycl=consilmm		1	plate
+194	THIN	latinworks02wycl=to		1	plate
+195	THIN	latinworks02wycl=god		1	plate
+196	THIN	latinworks02wycl=to		1	plate
+197	THIN	latinworks02wycl=the		1	plate
+202	R2	latinworks02wycl=omnis | fordham=omnis | iohanniswyclift01wyclgoog=om | iohanniswycliftr13wycl=omnis		4	accept
+205	R2	latinworks02wycl=priuatefya | fordham=discrecionem | iohanniswyclift01wyclgoog=discrecionem | iohanniswycliftr13wycl=discrecionem		4	accept
+212	THIN	latinworks02wycl=con		1	plate
+213	THIN	latinworks02wycl=proper		1	plate
+214	THIN	latinworks02wycl=priest		1	plate
+215	THIN	latinworks02wycl=e		1	plate
+221	R2	latinworks02wycl=reprqmrch | fordham=petro | iohanniswyclift01wyclgoog=petro | iohanniswycliftr13wycl=petro		4	accept
+222	INS	quidem	3	4	accept
+229	R2	latinworks02wycl=but | fordham=sacerdoti | iohanniswycliftr13wycl=sacerdoti		3	accept
+230	DEL	latinworks02wycl=if | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+231	DEL	latinworks02wycl=the | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+232	DEL	latinworks02wycl=latter | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+240	R2	latinworks02wycl=schrists | fordham=tamen | iohanniswyclift01wyclgoog=tamen | iohanniswycliftr13wycl=tamen		4	accept
+241	R2	latinworks02wycl=flock | fordham=pauerit | iohanniswyclift01wyclgoog=pauerit | iohanniswycliftr13wycl=pauerit		4	accept
+250	NW	latinworks02wycl=the | fordham=ult | iohanniswyclift01wyclgoog=uit | iohanniswycliftr13wycl=uit		4	plate
+251	R2	latinworks02wycl=promises | fordham=et | iohanniswyclift01wyclgoog=et | iohanniswycliftr13wycl=et		4	accept
+254	R3a	latinworks02wycl=soluerit | fordham=soluerit | iohanniswyclift01wyclgoog=soluerit | iohanniswycliftr13wycl=soluent		4	accept
+257	THIN	latinworks02wycl=trium		1	plate
+258	THIN	latinworks02wycl=apostles		1	plate
+259	THIN	latinworks02wycl=were		1	plate
+266	R5a	latinworks02wycl=petrum | fordham=petrum | iohanniswyclift01wyclgoog=petrura | iohanniswycliftr13wycl=petrum		4	accept
+269	R2	latinworks02wycl=nothaedyetareim | fordham=apostolos | iohanniswyclift01wyclgoog=apostolos | iohanniswycliftr13wycl=apostolos		4	accept
+278	THIN	latinworks02wycl=probably		1	plate
+279	THIN	latinworks02wycl=for		1	plate
+280	THIN	latinworks02wycl=cutus		1	plate
+286	THIN	latinworks02wycl=the | iohanniswyclift01wyclgoog=ihc		2	plate
+287	THIN	latinworks02wycl=doctrine | iohanniswyclift01wyclgoog=solum		2	plate
+288	THIN	latinworks02wycl=of | iohanniswyclift01wyclgoog=eis		2	plate
+290	R5a	latinworks02wycl=cristus | fordham=cristus | iohanniswyclift01wyclgoog=cristus | iohanniswycliftr13wycl=cristus		4	accept
+295	R2	latinworks02wycl=asdreprobatsn | fordham=fidem | iohanniswyclift01wyclgoog=lidem | iohanniswycliftr13wycl=fidem		4	accept
+296	INS?	cristi	2	4	plate
+302	GAP	in die iudicii	3	4	plate

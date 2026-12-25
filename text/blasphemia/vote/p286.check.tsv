@@ -1,0 +1,42 @@
+pos	rule	forms	support	voters	resolution
+9	R2	latinworks02wycl=cleri | fordham=cleri | iohanniswyclift01wyclgoog=ckri | iohanniswycliftr13wycl=cleri | tractatusdeblasp00wycl=cleri		5	accept
+22	R2	latinworks02wycl=multirefrenare | fordham=multitudinem | iohanniswyclift01wyclgoog=multitudinem | iohanniswycliftr13wycl=multitudinem | tractatusdeblasp00wycl=multiwasnodoubttudinem		5	accept
+23	INS	refrenare	4	5	accept
+36	R3a	latinworks02wycl=uoto | fordham=uoto | iohanniswyclift01wyclgoog=uoco | iohanniswycliftr13wycl=uoto | tractatusdeblasp00wycl=uoto		5	accept
+58	R2	latinworks02wycl=seruaretur | fordham=seruaretur | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=seruaretur | tractatusdeblasp00wycl=seruaretur		5	accept
+59	DEL	latinworks02wycl=for | fordham=∅ | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=for		5	accept
+75	R3	latinworks02wycl=sic | fordham=sic | iohanniswyclift01wyclgoog=sic | iohanniswycliftr13wycl=gic | tractatusdeblasp00wycl=gi		5	plate
+89	R2	latinworks02wycl=aa | fordham=ad | iohanniswyclift01wyclgoog=ad | iohanniswycliftr13wycl=ad | tractatusdeblasp00wycl=ad		5	accept
+90	R2	latinworks02wycl=superfluam | fordham=superfluam | iohanniswyclift01wyclgoog=superduatn | iohanniswycliftr13wycl=superfluam | tractatusdeblasp00wycl=superfluam		5	accept
+95	R2	latinworks02wycl=proueret | fordham=prouideret | iohanniswyclift01wyclgoog=prouideret | iohanniswycliftr13wycl=piqyiieiet | tractatusdeblasp00wycl=prouideret		5	accept
+96	R3a	latinworks02wycl=dero | fordham=clero | iohanniswyclift01wyclgoog=clero | iohanniswycliftr13wycl=clcro | tractatusdeblasp00wycl=clero		5	accept
+103	R2	latinworks02wycl=et | fordham=et | iohanniswyclift01wyclgoog=el | iohanniswycliftr13wycl=et | tractatusdeblasp00wycl=et		5	accept
+135	R2	latinworks02wycl=tantum | fordham=tantum | iohanniswyclift01wyclgoog=tanlura | iohanniswycliftr13wycl=tantum | tractatusdeblasp00wycl=tantum		5	accept
+139	R4	latinworks02wycl=iistrahit | fordham=distrahit | iohanniswyclift01wyclgoog=distrahit | iohanniswycliftr13wycl=iistrahit | tractatusdeblasp00wycl=iisfiahit		5	plate
+143	R3	latinworks02wycl=illa | fordham=illa | iohanniswyclift01wyclgoog=ilia | iohanniswycliftr13wycl=ilia | tractatusdeblasp00wycl=illa		5	plate
+145	R5a	latinworks02wycl=cristus | fordham=cristus | iohanniswyclift01wyclgoog=cristus | iohanniswycliftr13wycl=cristus | tractatusdeblasp00wycl=cristus		5	accept
+155	R3a	latinworks02wycl=excidimus | fordham=excidimus | iohanniswyclift01wyclgoog=excidimus | iohanniswycliftr13wycl=exciuimus | tractatusdeblasp00wycl=cxcidimus		5	accept
+166	R3a	latinworks02wycl=sine | fordham=sine | iohanniswyclift01wyclgoog=ine | iohanniswycliftr13wycl=sine | tractatusdeblasp00wycl=sine		5	accept
+168	R3a	latinworks02wycl=it | fordham=solicitudine | iohanniswyclift01wyclgoog=solicitudine | iohanniswycliftr13wycl=solicitudine | tractatusdeblasp00wycl=solicitudine		5	accept
+169	DEL	latinworks02wycl=solicitudme | fordham=∅ | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=∅		5	accept
+176	R2	latinworks02wycl=sicud | fordham=sicud | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=sicud | tractatusdeblasp00wycl=sicud		5	accept
+177	R2	latinworks02wycl=bona | fordham=bona | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=bona | tractatusdeblasp00wycl=bona		5	accept
+178	R2	latinworks02wycl=nature | fordham=nature | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=nature | tractatusdeblasp00wycl=nature		5	accept
+179	R2	latinworks02wycl=in | fordham=in | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=in | tractatusdeblasp00wycl=in		5	accept
+180	R2	latinworks02wycl=manu | fordham=manu | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=manu | tractatusdeblasp00wycl=manu		5	accept
+182	R2	latinworks02wycl=et | fordham=et | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=et | tractatusdeblasp00wycl=et		5	accept
+190	R2	latinworks02wycl=crastino | fordham=crastino | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=crastino | tractatusdeblasp00wycl=crastino		5	accept
+195	R3a	latinworks02wycl=nostra | fordham=nostra | iohanniswyclift01wyclgoog=i | iohanniswycliftr13wycl=nostra | tractatusdeblasp00wycl=nostra		5	accept
+200	R2	latinworks02wycl=et | fordham=et | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=et | tractatusdeblasp00wycl=et		5	accept
+204	R3a	latinworks02wycl=superflue | fordham=superflue | iohanniswyclift01wyclgoog=superflue | iohanniswycliftr13wycl=superfine | tractatusdeblasp00wycl=superflue		5	accept
+219	R2	latinworks02wycl=non | fordham=non | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=non | tractatusdeblasp00wycl=non		5	accept
+220	R2	latinworks02wycl=tristaretur | fordham=tristaretur | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=tristaretur | tractatusdeblasp00wycl=tristaretur		5	accept
+221	R2	latinworks02wycl=in | fordham=in | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=in | tractatusdeblasp00wycl=in		5	accept
+222	R2	latinworks02wycl=crastino | fordham=crastino | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=crastino | tractatusdeblasp00wycl=crastino		5	accept
+223	R3a	latinworks02wycl=de | fordham=de | iohanniswyclift01wyclgoog=de | iohanniswycliftr13wycl=6 | tractatusdeblasp00wycl=de		5	accept
+226	R3a	latinworks02wycl=ablacione | fordham=ablacione | iohanniswyclift01wyclgoog=ablacio | iohanniswycliftr13wycl=ablacione | tractatusdeblasp00wycl=ablacione		5	accept
+231	R2	latinworks02wycl=yrao | fordham=ymo | iohanniswycliftr13wycl=ymo | tractatusdeblasp00wycl=ymo		4	accept
+264	R2	latinworks02wycl=iuxta | fordham=iuxta | iohanniswyclift01wyclgoog=iuiita | iohanniswycliftr13wycl=iuxta | tractatusdeblasp00wycl=iuxta		5	accept
+271	R2	latinworks02wycl=regularitatem | fordham=regularitatem | iohanniswyclift01wyclgoog=regular | iohanniswycliftr13wycl=regularitatem | tractatusdeblasp00wycl=regularitatem		5	accept
+279	DEL	latinworks02wycl=said | fordham=∅ | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=∅		5	accept
+294	EDGE	latinworks02wycl=de | fordham=de		2	accept

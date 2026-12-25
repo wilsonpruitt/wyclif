@@ -1,0 +1,23 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks02wycl=aii		1	plate
+9	R3a	latinworks02wycl=est | fordham=est | iohanniswyclift01wyclgoog=mno | iohanniswycliftr13wycl=est | tractatusdeblasp00wycl=st		5	accept
+10	R2	latinworks02wycl=quod | fordham=quod | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=quod | tractatusdeblasp00wycl=quod		5	accept
+11	R2	latinworks02wycl=oportet | fordham=oportet | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=oportet | tractatusdeblasp00wycl=oportet		5	accept
+12	R2	latinworks02wycl=primo | fordham=primo | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=primo | tractatusdeblasp00wycl=primo		5	accept
+21	R3a	latinworks02wycl=scaturiinis | fordham=scaturiginis | iohanniswycliftr13wycl=scaturieinis | tractatusdeblasp00wycl=scaturiinis		4	accept
+39	R2	latinworks02wycl=m | fordham=in | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=in		4	accept
+49	NW	latinworks02wycl=mstruendum | fordham=instruendum | iohanniswycliftr13wycl=mstruendum | tractatusdeblasp00wycl=mstruendum		4	plate
+58	R4	latinworks02wycl=ymasmatur | fordham=ymaginatur | iohanniswycliftr13wycl=ymaeinatur | tractatusdeblasp00wycl=ymaeinatur		4	plate
+66	R2	latinworks02wycl=inest | fordham=inest | iohanniswyclift01wyclgoog=iwi | iohanniswycliftr13wycl=inest | tractatusdeblasp00wycl=mest		5	accept
+67	R2	latinworks02wycl=uita | fordham=uita | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=uita | tractatusdeblasp00wycl=uita		5	accept
+68	R2	latinworks02wycl=politica | fordham=politica | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=politica | tractatusdeblasp00wycl=politica		5	accept
+75	R2	latinworks02wycl=uallatus | fordham=uallatus | iohanniswyclift01wyclgoog=ciiioaibus | iohanniswycliftr13wycl=uallatus | tractatusdeblasp00wycl=uallatus		5	accept
+76	R2	latinworks02wycl=possenssionibus | fordham=possenssionibus | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=possenssionibus | tractatusdeblasp00wycl=possenssionibus		5	accept
+84	R4	latinworks02wycl=regni | fordham=regni | iohanniswycliftr13wycl=reeni | tractatusdeblasp00wycl=reeni		4	plate
+88	R2	latinworks02wycl=accumulacionem | fordham=accumulacionem | iohanniswyclift01wyclgoog=accumu | iohanniswycliftr13wycl=accumulacionem | tractatusdeblasp00wycl=accumulacionem		5	accept
+89	R2	latinworks02wycl=clero | fordham=clero | iohanniswyclift01wyclgoog=iio | iohanniswycliftr13wycl=clero | tractatusdeblasp00wycl=clero		5	accept
+95	R2	latinworks02wycl=morti | fordham=morti | iohanniswyclift01wyclgoog=iicc | iohanniswycliftr13wycl=morti | tractatusdeblasp00wycl=morti		5	accept
+96	R2	latinworks02wycl=politice | fordham=politice | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=politice | tractatusdeblasp00wycl=politice		5	accept
+110	R3a	latinworks02wycl=enim | fordham=enim | iohanniswyclift01wyclgoog=o | iohanniswycliftr13wycl=enim | tractatusdeblasp00wycl=enim		5	accept
+111	R2	latinworks02wycl=est | fordham=est | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=est | tractatusdeblasp00wycl=est		5	accept
+112	R2	latinworks02wycl=ordo | fordham=ordo | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=ordo | tractatusdeblasp00wycl=ordo		5	accept

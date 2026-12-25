@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+8	R3	latinworks02wycl=est | fordham=est | iohanniswyclift01wyclgoog=est | iohanniswycliftr13wycl=gg | tractatusdeblasp00wycl=gg		5	plate
+9	R3	latinworks02wycl=uerdum | fordham=uerbum | iohanniswyclift01wyclgoog=uerbura | iohanniswycliftr13wycl=yerbum | tractatusdeblasp00wycl=yerbum		5	plate
+31	R3a	latinworks02wycl=cum | fordham=cum | iohanniswyclift01wyclgoog=euro | iohanniswycliftr13wycl=cum | tractatusdeblasp00wycl=cum		5	accept
+56	R3a	latinworks02wycl=ad | fordham=ad | iohanniswyclift01wyclgoog=ai | iohanniswycliftr13wycl=ad | tractatusdeblasp00wycl=ad		5	accept
+58	R3a	latinworks02wycl=necessaria | fordham=necessaria | iohanniswyclift01wyclgoog=is | iohanniswycliftr13wycl=necessaria | tractatusdeblasp00wycl=necessaria		5	accept
+59	R2	latinworks02wycl=religiose | fordham=religiose | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=religiose | tractatusdeblasp00wycl=relieiose		5	accept
+71	R2	latinworks02wycl=autem | fordham=autem | iohanniswyclift01wyclgoog=autenn | iohanniswycliftr13wycl=autem | tractatusdeblasp00wycl=autem		5	accept
+72	R2	latinworks02wycl=sicut | fordham=sicut | iohanniswyclift01wyclgoog=sicut | iohanniswycliftr13wycl=giut | tractatusdeblasp00wycl=sicut		5	accept
+77	R5a	latinworks02wycl=iacobo | fordham=iacobo | iohanniswyclift01wyclgoog=iacobo | iohanniswycliftr13wycl=iacobo | tractatusdeblasp00wycl=iacobo		5	accept
+85	R2	latinworks02wycl=custodire | fordham=custodire | iohanniswyclift01wyclgoog=custodire | iohanniswycliftr13wycl=ciistodire | tractatusdeblasp00wycl=ciistodire		5	accept
+89	R2	latinworks02wycl=seculo | fordham=seculo | iohanniswyclift01wyclgoog=seciilo | iohanniswycliftr13wycl=seciilo | tractatusdeblasp00wycl=seculo		5	accept
+128	R2	latinworks02wycl=cum | fordham=cum | iohanniswyclift01wyclgoog=tudinibus | iohanniswycliftr13wycl=cum | tractatusdeblasp00wycl=cum		5	accept
+129	R2	latinworks02wycl=aliis | fordham=aliis | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=aliis | tractatusdeblasp00wycl=aliis		5	accept
+130	R2	latinworks02wycl=uicissitudinibus | fordham=uicissitudinibus | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=uicissitudinibus | tractatusdeblasp00wycl=uicissitudinibus		5	accept
+148	R3a	latinworks02wycl=figuret | fordham=figuret | iohanniswyclift01wyclgoog=figure | iohanniswycliftr13wycl=figuret | tractatusdeblasp00wycl=figuret		5	accept
+202	R2	latinworks02wycl=et | fordham=et | iohanniswyclift01wyclgoog=t | iohanniswycliftr13wycl=et | tractatusdeblasp00wycl=g		5	accept

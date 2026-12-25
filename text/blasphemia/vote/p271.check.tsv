@@ -1,0 +1,60 @@
+pos	rule	forms	support	voters	resolution
+6	R3a	latinworks02wycl=in | fordham=per | iohanniswycliftr13wycl=in | tractatusdeblasp00wycl=in		4	accept
+7	R2	latinworks02wycl=a | fordham=∅ | iohanniswycliftr13wycl=a | tractatusdeblasp00wycl=∅		4	accept
+8	R6	latinworks02wycl=legitimate | fordham=∅ | iohanniswycliftr13wycl=legitimate | tractatusdeblasp00wycl=∅		4	plate
+9	R6a	latinworks02wycl=cristum | fordham=cristum | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=cristum		4	accept
+15	R3	latinworks02wycl=dis | fordham=discipulus | iohanniswycliftr13wycl=dis | tractatusdeblasp00wycl=discipulus		4	plate
+16	DEL	latinworks02wycl=an | fordham=∅ | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=∅		4	accept
+17	R6	latinworks02wycl=manner | fordham=∅ | iohanniswycliftr13wycl=manner | tractatusdeblasp00wycl=∅		4	plate
+24	R4	latinworks02wycl=preregnum | fordham=predaretur | iohanniswycliftr13wycl=preregnum | tractatusdeblasp00wycl=predaretur		4	plate
+25	INS?	regnum	2	4	plate
+40	INS?	quod	2	4	plate
+46	R3	latinworks02wycl=4 | fordham=antequam | iohanniswycliftr13wycl=ithat | tractatusdeblasp00wycl=antequam		4	plate
+47	DEL	latinworks02wycl=that | fordham=∅ | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=∅		4	accept
+48	R6	latinworks02wycl=the | fordham=∅ | iohanniswycliftr13wycl=the | tractatusdeblasp00wycl=∅		4	plate
+54	R3a	latinworks02wycl=de | fordham=deficiat | iohanniswycliftr13wycl=de | tractatusdeblasp00wycl=de		4	accept
+55	R6a	latinworks02wycl=should | fordham=∅ | iohanniswycliftr13wycl=should | tractatusdeblasp00wycl=should		4	accept
+56	R4	latinworks02wycl=not | fordham=∅ | iohanniswycliftr13wycl=not | tractatusdeblasp00wycl=ficiat		4	plate
+57	R2	latinworks02wycl=be | fordham=∅ | iohanniswycliftr13wycl=be | tractatusdeblasp00wycl=∅		4	accept
+65	R4	latinworks02wycl=brdened | fordham=caritatiue | iohanniswycliftr13wycl=biudencd | tractatusdeblasp00wycl=∅		4	plate
+66	R6	latinworks02wycl=until | fordham=∅ | iohanniswycliftr13wycl=until | tractatusdeblasp00wycl=∅		4	plate
+67	R6	latinworks02wycl=all | fordham=∅ | iohanniswycliftr13wycl=all | tractatusdeblasp00wycl=∅		4	plate
+68	R6	latinworks02wycl=tallages | fordham=∅ | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=tallages		4	plate
+75	R5	latinworks02wycl=the | iohanniswycliftr13wycl=the | tractatusdeblasp00wycl=the		3	plate
+76	THIN	latinworks02wycl=possessions | iohanniswycliftr13wycl=possessions		2	plate
+77	THIN	latinworks02wycl=of | iohanniswycliftr13wycl=of		2	plate
+78	THIN	latinworks02wycl=the | iohanniswycliftr13wycl=the		2	plate
+79	THIN	latinworks02wycl=clcrgy		1	plate
+80	THIN	latinworks02wycl=primarie | fordham=primarie		2	plate
+82	R3a	latinworks02wycl=exhausted | fordham=quod | iohanniswycliftr13wycl=exhausted | tractatusdeblasp00wycl=exhausted		4	accept
+90	R3	latinworks02wycl=5 | iohanniswycliftr13wycl=5 | tractatusdeblasp00wycl=contemptum		3	plate
+91	R6	latinworks02wycl=that | iohanniswycliftr13wycl=that | tractatusdeblasp00wycl=∅		3	plate
+92	R6	latinworks02wycl=the | iohanniswycliftr13wycl=the | tractatusdeblasp00wycl=∅		3	plate
+99	R6a	latinworks02wycl=to | fordham=sed | iohanniswycliftr13wycl=to | tractatusdeblasp00wycl=to		4	accept
+100	R3	latinworks02wycl=confiscate | fordham=teneatur | iohanniswycliftr13wycl=coniiscate | tractatusdeblasp00wycl=teneatur		4	plate
+106	R2	latinworks02wycl=aliter | fordham=aliter | iohanniswycliftr13wycl=aliter | tractatusdeblasp00wycl=temporalities		4	accept
+107	R2	latinworks02wycl=temp0iahties | fordham=regnum | iohanniswycliftr13wycl=l | tractatusdeblasp00wycl=regnum		4	accept
+110	R5a	latinworks02wycl=cristum | fordham=cristum | iohanniswycliftr13wycl=cristum | tractatusdeblasp00wycl=cristum		4	accept
+113	R6a	latinworks02wycl=con | fordham=contemptum | iohanniswycliftr13wycl=con | tractatusdeblasp00wycl=con		4	accept
+114	R2	latinworks02wycl=any | fordham=∅ | iohanniswycliftr13wycl=any | tractatusdeblasp00wycl=any		4	accept
+115	R4	latinworks02wycl=notoriously | fordham=∅ | iohanniswycliftr13wycl=notoriously | tractatusdeblasp00wycl=temptum		4	plate
+116	R6	latinworks02wycl=wicked | fordham=∅ | iohanniswycliftr13wycl=wicked | tractatusdeblasp00wycl=∅		4	plate
+117	R2	latinworks02wycl=bishop | fordham=∅ | iohanniswycliftr13wycl=bishop | tractatusdeblasp00wycl=∅		4	accept
+122	INS?	quod	2	4	plate
+128	R3	latinworks02wycl=6 | fordham=suo | iohanniswycliftr13wycl=0		3	plate
+129	R6	latinworks02wycl=that | fordham=∅ | iohanniswycliftr13wycl=that		3	plate
+130	R6	latinworks02wycl=the | fordham=∅ | iohanniswycliftr13wycl=the		3	plate
+131	R2	latinworks02wycl=ministerio | fordham=ministerio | iohanniswycliftr13wycl=∅		3	accept
+139	R3a	latinworks02wycl=employno | fordham=clerus | iohanniswycliftr13wycl=employno | tractatusdeblasp00wycl=employ		4	accept
+140	R2	latinworks02wycl=foret | fordham=foret | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=foret		4	accept
+142	R5a	latinworks02wycl=iesu | fordham=iesu | iohanniswycliftr13wycl=iesu | tractatusdeblasp00wycl=iesu		4	accept
+144	R3a	latinworks02wycl=ecclesiastic | fordham=quod | iohanniswycliftr13wycl=ecclesiastic | tractatusdeblasp00wycl=ecclesiastic		4	accept
+145	R3	latinworks02wycl=in | fordham=∅ | iohanniswycliftr13wycl=in | tractatusdeblasp00wycl=quod		4	plate
+152	R4	latinworks02wycl=business | fordham=incarceret | iohanniswycliftr13wycl=business | tractatusdeblasp00wycl=mcarceret		4	plate
+154	R4	latinworks02wycl=2m | fordham=2m | iohanniswycliftr13wycl=2 | tractatusdeblasp00wycl=2		4	plate
+161	R3	latinworks02wycl=7 | fordham=esse | iohanniswycliftr13wycl=should | tractatusdeblasp00wycl=should		4	plate
+162	R3	latinworks02wycl=shouidbe6 | fordham=illicita | iohanniswycliftr13wycl=be | tractatusdeblasp00wycl=illicita		4	plate
+168	R3a	latinworks02wycl=in | fordham=inprouide | iohanniswycliftr13wycl=in | tractatusdeblasp00wycl=in		4	accept
+169	R2	latinworks02wycl=impnsoned | fordham=∅ | iohanniswycliftr13wycl=imprisoned | tractatusdeblasp00wycl=impnsoned		4	accept
+171	R4	latinworks02wycl=2m | fordham=2m | iohanniswycliftr13wycl=2 | tractatusdeblasp00wycl=2		4	plate
+178	THIN	latinworks02wycl=excommunisequitur | iohanniswycliftr13wycl=excommunisequitur		2	plate

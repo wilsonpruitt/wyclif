@@ -1,0 +1,34 @@
+pos	rule	forms	support	voters	resolution
+24	R4	latinworks02wycl=satisfaction | iohanniswyclift01wyclgoog=ptitum | iohanniswycliftr13wycl=satisfaction | tractatusdeblasp00wycl=∅		4	plate
+25	DEL	latinworks02wycl=7 | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=∅		4	accept
+26	DEL	latinworks02wycl=u | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=∅		4	accept
+27	R2	latinworks02wycl=peccatum | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=peccatum | tractatusdeblasp00wycl=peccatum		4	accept
+31	R3a	latinworks02wycl=undeinquit | iohanniswyclift01wyclgoog=unde | iohanniswycliftr13wycl=undeinquit | tractatusdeblasp00wycl=undeinquit		4	accept
+34	INS	qui	3	4	accept
+35	R2	latinworks02wycl=penitet | iohanniswyclift01wyclgoog=pen | iohanniswycliftr13wycl=penitet | tractatusdeblasp00wycl=penitet		4	accept
+51	DEL	latinworks02wycl=of | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=∅		3	accept
+59	R4	latinworks02wycl=est | iohanniswyclift01wyclgoog=ef | iohanniswycliftr13wycl=gsi | tractatusdeblasp00wycl=gst		4	plate
+60	R2	latinworks02wycl=ac | iohanniswyclift01wyclgoog=ac | iohanniswycliftr13wycl=c | tractatusdeblasp00wycl=ac		4	accept
+62	R2	latinworks02wycl=noc | iohanniswyclift01wyclgoog=hoc | iohanniswycliftr13wycl=hoc | tractatusdeblasp00wycl=hoc		4	accept
+64	R2	latinworks02wycl=u | iohanniswyclift01wyclgoog=illud | iohanniswycliftr13wycl=illud | tractatusdeblasp00wycl=illud		4	accept
+85	R3	latinworks02wycl=0 | iohanniswyclift01wyclgoog=qiii | iohanniswycliftr13wycl=qii | tractatusdeblasp00wycl=qi		4	plate
+90	R3	latinworks02wycl=ergo | iohanniswyclift01wyclgoog=ergo | iohanniswycliftr13wycl=ereo | tractatusdeblasp00wycl=ereo		4	plate
+94	R2	latinworks02wycl=et | iohanniswyclift01wyclgoog=el | iohanniswycliftr13wycl=et | tractatusdeblasp00wycl=et		4	accept
+102	R4	latinworks02wycl=et | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=on | tractatusdeblasp00wycl=t		4	plate
+103	R2	latinworks02wycl=non | iohanniswyclift01wyclgoog=non | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=non		4	accept
+111	R4	latinworks02wycl=non | iohanniswycliftr13wycl=iqp | tractatusdeblasp00wycl=qi		3	plate
+113	R2	latinworks02wycl=n | iohanniswycliftr13wycl=in | tractatusdeblasp00wycl=in		3	accept
+131	R2	latinworks02wycl=non | iohanniswyclift01wyclgoog=nooi | iohanniswycliftr13wycl=non | tractatusdeblasp00wycl=non		4	accept
+140	R3	latinworks02wycl=ni | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=ii | tractatusdeblasp00wycl=iii		4	plate
+176	R2	latinworks02wycl=man | iohanniswyclift01wyclgoog=mali | iohanniswycliftr13wycl=mall | tractatusdeblasp00wycl=mali		4	accept
+186	R2	latinworks02wycl=ocnum | iohanniswyclift01wyclgoog=odium | iohanniswycliftr13wycl=odium | tractatusdeblasp00wycl=odium		4	accept
+188	R3a	latinworks02wycl=dire | iohanniswyclift01wyclgoog=odire | iohanniswycliftr13wycl=odire | tractatusdeblasp00wycl=odire		4	accept
+212	R3a	latinworks02wycl=omni | iohanniswyclift01wyclgoog=omnia | iohanniswycliftr13wycl=omni | tractatusdeblasp00wycl=omni		4	accept
+236	R5a	latinworks02wycl=his | iohanniswyclift01wyclgoog=his | iohanniswycliftr13wycl=his | tractatusdeblasp00wycl=his		4	accept
+239	R2	latinworks02wycl=et | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=et | tractatusdeblasp00wycl=et		4	accept
+240	R2	latinworks02wycl=oracio | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=oracio | tractatusdeblasp00wycl=oracio		4	accept
+247	R5a	latinworks02wycl=hiis | iohanniswyclift01wyclgoog=hiis | iohanniswycliftr13wycl=hiis | tractatusdeblasp00wycl=hiis		4	accept
+251	R3a	latinworks02wycl=ut | iohanniswyclift01wyclgoog=ui | iohanniswycliftr13wycl=ut | tractatusdeblasp00wycl=ut		4	accept
+277	R2	latinworks02wycl=mnniti | iohanniswyclift01wyclgoog=ioymmo | iohanniswycliftr13wycl=infiiiiti | tractatusdeblasp00wycl=infiniti		4	accept
+278	R2	latinworks02wycl=boni | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=boni | tractatusdeblasp00wycl=boni		4	accept
+279	R2	latinworks02wycl=amissioymmo | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=amissioummo | tractatusdeblasp00wycl=amissioymmo		4	accept

@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+4	R3a	latinworks02wycl=neutris | fordham=neutris | iohanniswyclift01wyclgoog=nei | iohanniswycliftr13wycl=neutris | tractatusdeblasp00wycl=neutris		5	accept
+5	R2	latinworks02wycl=uero | fordham=uero | iohanniswyclift01wyclgoog=y | iohanniswycliftr13wycl=uero | tractatusdeblasp00wycl=uero		5	accept
+11	R2	latinworks02wycl=uiyimus | fordham=uiuimus | iohanniswyclift01wyclgoog=uiuii | iohanniswycliftr13wycl=uiuimus | tractatusdeblasp00wycl=uiuimus		5	accept
+94	R3a	latinworks02wycl=i | fordham=15 | iohanniswyclift01wyclgoog=5 | iohanniswycliftr13wycl=i | tractatusdeblasp00wycl=i		5	accept
+117	R2	latinworks02wycl=hen | fordham=fieri | iohanniswyclift01wyclgoog=fieri | iohanniswycliftr13wycl=fieri | tractatusdeblasp00wycl=nen		5	accept
+141	R2	latinworks02wycl=isto | fordham=isto | iohanniswyclift01wyclgoog=loisio | iohanniswycliftr13wycl=isto | tractatusdeblasp00wycl=isto		5	accept
+175	R2	latinworks02wycl=humanam | fordham=humanam | iohanniswyclift01wyclgoog=hu21 | iohanniswycliftr13wycl=humanam | tractatusdeblasp00wycl=humanam		5	accept
+184	R3a	latinworks02wycl=quis | fordham=quis | iohanniswyclift01wyclgoog=quis | iohanniswycliftr13wycl=quis | tractatusdeblasp00wycl=ciuis		5	accept
+185	R4a	latinworks02wycl=mquam | fordham=inquam | iohanniswyclift01wyclgoog=inquam | iohanniswycliftr13wycl=mquam | tractatusdeblasp00wycl=mquam		5	accept
+198	R2	latinworks02wycl=a | fordham=a | iohanniswyclift01wyclgoog=a | iohanniswycliftr13wycl=a | tractatusdeblasp00wycl=∅		5	accept
+215	R2	latinworks02wycl=cum | fordham=cum | iohanniswyclift01wyclgoog=cum | iohanniswycliftr13wycl=cum | tractatusdeblasp00wycl=lum		5	accept
+219	R3a	latinworks02wycl=connexionis | fordham=connexionis | iohanniswyclift01wyclgoog=connexio | iohanniswycliftr13wycl=connexionis | tractatusdeblasp00wycl=connexionis		5	accept
+220	R2	latinworks02wycl=sit | fordham=sit | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=sit | tractatusdeblasp00wycl=sit		5	accept
+221	R2	latinworks02wycl=absolute | fordham=absolute | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=absolute | tractatusdeblasp00wycl=absolute		5	accept
+222	R3a	latinworks02wycl=necessaria | fordham=necessaria | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=necessana | tractatusdeblasp00wycl=necessaria		5	accept
+230	R3a	latinworks02wycl=humanam | fordham=humanam | iohanniswyclift01wyclgoog=hui | iohanniswycliftr13wycl=humanam | tractatusdeblasp00wycl=humanam		5	accept
+244	R5a	latinworks02wycl=al | fordham=al | iohanniswyclift01wyclgoog=al | iohanniswycliftr13wycl=al | tractatusdeblasp00wycl=al		5	accept

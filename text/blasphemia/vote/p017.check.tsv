@@ -1,0 +1,8 @@
+pos	rule	forms	support	voters	resolution
+13	R3a	latinworks02wycl=inesse | fordham=inesse | iohanniswycliftr13wycl=inesse | tractatusdeblasp00wycl=messe		4	accept
+17	R3	latinworks02wycl=111 | fordham=illi | iohanniswycliftr13wycl=illi		3	plate
+18	DEL	latinworks02wycl=i | fordham=∅ | iohanniswycliftr13wycl=∅		3	accept
+128	R3	latinworks02wycl=uicarius | fordham=uicarius | iohanniswycliftr13wycl=uicanus | tractatusdeblasp00wycl=uicanus		4	plate
+132	R3a	latinworks02wycl=iura | fordham=iura | iohanniswycliftr13wycl=ura | tractatusdeblasp00wycl=iura		4	accept
+191	R6a	latinworks02wycl=uicar | fordham=uicario | iohanniswycliftr13wycl=uicar | tractatusdeblasp00wycl=uicar		4	accept
+250	R3a	latinworks02wycl=fuit | fordham=fuit | iohanniswycliftr13wycl=luit | tractatusdeblasp00wycl=fuit		4	accept

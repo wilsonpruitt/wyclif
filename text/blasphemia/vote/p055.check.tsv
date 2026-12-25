@@ -1,0 +1,68 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks02wycl=seculi | fordham=seculi		2	accept
+1	EDGE	latinworks02wycl=ad | fordham=ad		2	accept
+2	EDGE	latinworks02wycl=eterna | fordham=eterna		2	accept
+3	EDGE	latinworks02wycl=et | fordham=et		2	accept
+4	EDGE	latinworks02wycl=phariseus | fordham=phariseus		2	accept
+5	EDGE	latinworks02wycl=seruus | fordham=seruus		2	accept
+6	EDGE	latinworks02wycl=dampnabilis | fordham=dampnabilis		2	accept
+7	EDGE	latinworks02wycl=proditor | fordham=proditor		2	accept
+8	EDGE	latinworks02wycl=sponse | fordham=sponse		2	accept
+13	GAP	discernitur a fideli.	3	5	plate
+19	R3a	latinworks02wycl=3 | fordham=detrahens | iohanniswyclift01wyclgoog=deirahens | iohanniswycliftr13wycl=detrahens | tractatusdeblasp00wycl=detrahens		5	accept
+20	INS	subditos suos	3	5	accept
+25	GAP	dubitat quin terrenorum	4	5	plate
+29	INS	primum autem	3	5	accept
+32	R5a	latinworks02wycl=cristum | fordham=cristum | iohanniswycliftr13wycl=cristum | tractatusdeblasp00wycl=cristum		4	accept
+33	GAP	effusum in ecclesia	3	5	plate
+37	GAP	romani pontificis, sub	4	5	plate
+38	NW	latinworks02wycl=cesare | fordham=cesare | iohanniswyclift01wyclgoog=cesare | iohanniswycliftr13wycl=cesare | tractatusdeblasp00wycl=cesare		5	plate
+40	R5a	latinworks02wycl=siluestro | fordham=siluestro | iohanniswyclift01wyclgoog=siluestro | iohanniswycliftr13wycl=siluestro | tractatusdeblasp00wycl=siluestro		5	accept
+41	THIN	latinworks02wycl=10		1	plate
+42	THIN	latinworks02wycl=stantinus		1	plate
+46	INS	blasfematur extollendo	3	5	accept
+46	R3a	latinworks02wycl=siluestrum | fordham=siluestrum | iohanniswyclift01wyclgoog=blasfematur | iohanniswycliftr13wycl=siluestrum | tractatusdeblasp00wycl=siluestrum		5	accept
+50	GAP	dicitur deus, quod non	4	5	plate
+55	INS	ecclesie quod	4	5	accept
+60	GAP	dist. 8. ''Si solus,"	3	5	plate
+61	R5a	latinworks02wycl=cristus | iohanniswyclift01wyclgoog=crisius | iohanniswycliftr13wycl=cristus | tractatusdeblasp00wycl=cristus		4	accept
+64	R2	latinworks02wycl=i5quod | iohanniswyclift01wyclgoog=non | iohanniswycliftr13wycl=non | tractatusdeblasp00wycl=non		4	accept
+65	GAP	debemus attendere quod	3	5	plate
+69	INS?	putauerit sed quid qui	2	5	plate
+73	R5a	latinworks02wycl=cristus | iohanniswyclift01wyclgoog=cristus | iohanniswycliftr13wycl=cristus | tractatusdeblasp00wycl=cristus		4	accept
+75	R2	latinworks02wycl=tenciat | iohanniswycliftr13wycl=fecerit | tractatusdeblasp00wycl=fecerit		3	accept
+76	INS?	et idem sentenciat	2	5	plate
+80	R3	latinworks02wycl=i7a | iohanniswyclift01wyclgoog=uili | iohanniswycliftr13wycl=uita | tractatusdeblasp00wycl=uita		4	plate
+81	GAP	clericorum, posito 17''	3	5	plate
+83	R5a	latinworks02wycl=ca | iohanniswyclift01wyclgoog=ca | iohanniswycliftr13wycl=ca | tractatusdeblasp00wycl=ca		4	accept
+86	R5a	latinworks02wycl=his | iohanniswyclift01wyclgoog=his | iohanniswycliftr13wycl=his | tractatusdeblasp00wycl=his		4	accept
+88	INS	quicunque wult	3	5	accept
+92	R2	latinworks02wycl=20ahum | iohanniswyclift01wyclgoog=ecctesiam | iohanniswycliftr13wycl=ecclesiam | tractatusdeblasp00wycl=ecclesiam		4	accept
+96	R4a	latinworks02wycl=augustmum | iohanniswyclift01wyclgoog=augustinum | tractatusdeblasp00wycl=augustmum		3	accept
+97	R4	latinworks02wycl=picio | iohanniswyclift01wyclgoog=picio | tractatusdeblasp00wycl=ymmo		3	plate
+101	R3a	latinworks02wycl=sancti | iohanniswyclift01wyclgoog=laudabile | iohanniswycliftr13wycl=sancti | tractatusdeblasp00wycl=sancti		4	accept
+105	INS?	quidam enim dum	2	5	plate
+105	R3a	latinworks02wycl=filios | iohanniswyclift01wyclgoog=filios | iohanniswycliftr13wycl=filios | tractatusdeblasp00wycl=quidam		4	accept
+108	R3	latinworks02wycl=nec | iohanniswyclift01wyclgoog=nee | iohanniswycliftr13wycl=nee | tractatusdeblasp00wycl=nec		4	plate
+110	GAP	res suas omnes, retento	3	5	plate
+114	R3a	latinworks02wycl=25 | iohanniswyclift01wyclgoog=nati | iohanniswycliftr13wycl=nati | tractatusdeblasp00wycl=nati		4	accept
+115	GAP	sunt ei filii:	3	5	plate
+119	R3	latinworks02wycl=nec | iohanniswyclift01wyclgoog=nee | iohanniswycliftr13wycl=nee | tractatusdeblasp00wycl=nec		4	plate
+120	GAP	opinanti ea, que illi	3	5	plate
+124	GAP	episcopus non reddere,	3	5	plate
+130	DEL	latinworks02wycl=d | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=∅ | tractatusdeblasp00wycl=∅		4	accept
+136	INS	quando parum	3	5	accept
+142	R2	latinworks02wycl=solapsus | fordham=super | iohanniswyclift01wyclgoog=super | iohanniswycliftr13wycl=super | tractatusdeblasp00wycl=super		5	accept
+143	GAP	ipsos cumuletur lapsus	4	5	plate
+147	GAP	oportet dicere quod	4	5	plate
+152	R3a	latinworks02wycl=catus | fordham=tali | iohanniswycliftr13wycl=tali | tractatusdeblasp00wycl=tali		4	accept
+153	GAP	dotacioni, et inprecatus	3	5	plate
+158	GAP	vel quod tamquam er	3	5	plate
+158	R3a	latinworks02wycl=infidelis | fordham=infidelis | iohanniswyclift01wyclgoog=infidelis | iohanniswycliftr13wycl=uel | tractatusdeblasp00wycl=infidelis		5	accept
+162	NW	latinworks02wycl=dissipuit | fordham=dissipuit | iohanniswyclift01wyclgoog=dissipuit | iohanniswycliftr13wycl=dissipuit | tractatusdeblasp00wycl=dissipuit		5	plate
+164	GAP	retento primo membro,	4	5	plate
+168	R2	latinworks02wycl=3d | fordham=prelati | iohanniswycliftr13wycl=prelati | tractatusdeblasp00wycl=preiati		4	accept
+169	INS	tenerent hodie	3	5	accept
+173	R2	latinworks02wycl=poralibus | fordham=est | iohanniswycliftr13wycl=est | tractatusdeblasp00wycl=est		4	accept
+174	GAP	ecclesia plus temporalibus	3	5	plate
+177	EDGE	latinworks02wycl=inuente		1	accept

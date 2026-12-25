@@ -1,0 +1,34 @@
+pos	rule	forms	support	voters	resolution
+6	R6a	latinworks02wycl=church | fordham=priora | iohanniswycliftr13wycl=church | tractatusdeblasp00wycl=cliurch		4	accept
+7	R5a	latinworks02wycl=odiunt | fordham=odiunt | iohanniswycliftr13wycl=odiunt | tractatusdeblasp00wycl=odiunt		4	accept
+13	R2	latinworks02wycl=sacstosu | fordham=penitencie | iohanniswyclift01wyclgoog=penitencie | iohanniswycliftr13wycl=sacrament | tractatusdeblasp00wycl=saaamen		5	accept
+14	R4	latinworks02wycl=but | fordham=∅ | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=bift | tractatusdeblasp00wycl=uut		5	plate
+19	R5	latinworks02wycl=eccle | iohanniswycliftr13wycl=eccle | tractatusdeblasp00wycl=eccle		3	plate
+20	R4	latinworks02wycl=tnis | iohanniswycliftr13wycl=l | tractatusdeblasp00wycl=l		3	plate
+21	R5	latinworks02wycl=accusation | iohanniswycliftr13wycl=accusation | tractatusdeblasp00wycl=accusation		3	plate
+23	R4a	latinworks02wycl=m | iohanniswycliftr13wycl=m | tractatusdeblasp00wycl=in		3	accept
+24	R6a	latinworks02wycl=cristum | fordham=cristum | iohanniswycliftr13wycl=cnstum | tractatusdeblasp00wycl=cristum		4	accept
+28	R3a	latinworks02wycl=ec | fordham=ecclesiam | iohanniswycliftr13wycl=ec | tractatusdeblasp00wycl=ec		4	accept
+29	R4	latinworks02wycl=accoum | fordham=∅ | iohanniswycliftr13wycl=account		3	plate
+30	R6	latinworks02wycl=of | fordham=∅ | iohanniswycliftr13wycl=of		3	plate
+31	R6	latinworks02wycl=the | fordham=∅ | iohanniswycliftr13wycl=the		3	plate
+37	R2	latinworks02wycl=ioints6 | fordham=causa | iohanniswyclift01wyclgoog=causa | iohanniswycliftr13wycl=poin | tractatusdeblasp00wycl=point		5	accept
+46	R3a	latinworks02wycl=i | fordham=contraria | iohanniswycliftr13wycl=i | tractatusdeblasp00wycl=i		4	accept
+47	R6a	latinworks02wycl=am | fordham=∅ | iohanniswycliftr13wycl=am | tractatusdeblasp00wycl=am		4	accept
+48	NW	latinworks02wycl=rcady | fordham=∅ | iohanniswycliftr13wycl=ready | tractatusdeblasp00wycl=rcady		4	plate
+49	R2	latinworks02wycl=fidei | fordham=fidei | iohanniswycliftr13wycl=fidei | tractatusdeblasp00wycl=to		4	accept
+55	R2	latinworks02wycl=rif | fordham=paratissime | iohanniswyclift01wyclgoog=paratissime | iohanniswycliftr13wycl=if		4	accept
+56	R4	latinworks02wycl=shownmy | fordham=∅ | iohanniswyclift01wyclgoog=∅ | iohanniswycliftr13wycl=lhounniy		4	plate
+63	THIN	latinworks02wycl=eor | iohanniswycliftr13wycl=error		2	plate
+64	THIN	latinworks02wycl=but | iohanniswycliftr13wycl=but		2	plate
+65	EDGE	latinworks02wycl=at | iohanniswycliftr13wycl=at		2	accept
+67	R3a	latinworks02wycl=sit | fordham=sit | iohanniswyclift01wyclgoog=sic | iohanniswycliftr13wycl=sit		4	accept
+72	THIN	latinworks02wycl=m | iohanniswycliftr13wycl=in		2	plate
+73	THIN	latinworks02wycl=conyinced | iohanniswycliftr13wycl=conuinced		2	plate
+74	THIN	latinworks02wycl=thai | iohanniswycliftr13wycl=that		2	plate
+83	THIN	latinworks02wycl=my | iohanniswycliftr13wycl=hat		2	plate
+84	THIN	latinworks02wycl=done | iohanniswycliftr13wycl=∅		2	plate
+85	THIN	latinworks02wycl=is | iohanniswycliftr13wycl=∅		2	plate
+92	THIN	latinworks02wycl=f		1	plate
+93	THIN	latinworks02wycl=irist		1	plate
+94	THIN	latinworks02wycl=and		1	plate
