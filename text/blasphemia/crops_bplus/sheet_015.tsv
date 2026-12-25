@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+15.1	221	53	AGREE	bt=1. | fordham=i | vote=i
+15.2	223	24	SUB	bt=1 | fordham=i | vote=
+15.3	224	180	BT-ONLY	bt=14° | fordham= | vote=
+15.4	224	225	SUB	bt=sed | fordham= | vote=sei
+15.5	225	223	SUB	bt=verborum | fordham= | vote=not to be
+15.6	225	236	SUB	bt=tantum | fordham= | vote=christs body
+15.7	225	242	SUB	bt=cum ubique | fordham= | vote=imagine it there
+15.8	225	257	SUB	bt=habet ad | fordham= | vote=the diuine

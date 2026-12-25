@@ -22,3 +22,86 @@ connective checks as on earlier volumes). Push to `main` and the deploy each sti
   *Summa*.
 
 ## Stage 2B (Sonnet transcribers, 10 pp. each)
+- pp. 11–20 done (≈122K): no marks; ch. II heading p. 19 (not counted). Kept *Anzhelmus*, *idolatre*/*ydolatre*, *Possidonium*,
+  *satraparum*; p. 16 l. 8 stray `‘introducant`; p. 15 l. 2 comma vs stop doubtful; p. 11 margin `11.` beside l. 3 = siglum.
+- pp. 31–40 done (≈122K): no marks; p. 40 short (end of ch. II, 9 lines). Kept *famliia* 33.9, *quitquid*, *ommittenda*,
+  *esti* (Vos esti lux) 38, *laïci* with diaeresis, *vecorditer*; p. 40 *redeat* damaged r.
+- pp. 41–50 done (≈124K): no marks; ch. III heading p. 41 COUNTED as l. 1 (agent's count; check at bplus). Kept *qnod* 42.10,
+  *eccleste* 48.10, *plurem*, *similior*, *apostotas*; 49 *e contra* at line end.
+- pp. 21–30 done (≈124K): no marks. Kept *ydemtice* 22.29, *apostotando* 29.24, *occipud* 29.34, *secuntur*, *omnen* 27.13,
+  *Cristis* 30.7; p. 21 l. 7 *juvant* with j (foot prints *iuvant*: plate at bplus); p. 24 stray dot before *Eukaristie*.
+- pp. 1–10 done (≈126K): no marks; p. 1 heading COUNTED in the line numbers (5 = 4th body line; foot *21—23* confirms):
+  BT-VOLUME corrected. p. 4 stray Cyrillic і and *deffficit* typo fixed by the agent. p. 1 l. 18 *patet . scrutanti*
+  stray point kept; pp. 8 (5), 9 (10) markers absent under scripture refs; p. 8 l. 25 written `25| ¶…`; shallow
+  indents doubtful p. 5 *Unde et voluit*, p. 10 *In quo*. Kept *costree*, *linconiensis*, *practiset*, *respuisse*.
+- **Introduction read on the plates (pp. v–viii, n0008–n0011), for the CARD.** ⚠ Sigla are NOT *De apostasia*'s: **A** = Vienna
+  4514 (the copy was made from it; "the worst of all", text revised throughout; Pollard *Off. reg.* Int. XXIX); **B** = TCD
+  C. 1. 24 (= F in *De apost.*; "very good"); **C** = Vienna 1343 (= A in *De apost.*; "at least as good" as B by the end);
+  **D** = Vienna 3933, **E** = Vienna 3935 (= B in *De apost.*): collated for chs. I–II only. Two Prague MSS (Chapter C 73,
+  Univ. III F 11) not collated. Variants of spelling, word order and *igitur/ergo*, *et/atque* not recorded. Date: written
+  after *De apost.* (quoted pp. 48, 202, 220, 224), before *De euch.*; Dziewicki settles on the **latter half of 1381**
+  (pp. 190–200 digression pleading for the Peasants' Revolt rebels as recent; p. 267 *hoc anno*; pp. 89, 247 the recent
+  Oxford condemnation). He calls *cruciatum langwidum infinitum* (pp. 156, 191) meaningless/corrupt.
+- pp. 61–70 done (≈?K): no marks; ch. V heading p. 65 counted (5 = 4th body line). p. 62 typo fixed by two Edits. Kept
+  *possenssionibus*, *tyrrannice*, *Scarioth*, *comisceamini*, *inedificabiles*; p. 65 acrostic *CARior DIaboli NAtus,
+  LIcium* + *car-di-na-lis*; p. 64 l. 1 ¶ doubtful.
+- pp. 51–60 done (≈126K): `[?disciplinam]` 57.4 (damaged); ch. IV heading p. 52 counted; p. 52 markers re-set by one Edit.
+  Agent read old-style zero as 0 (`30`, `10`, `30°`): check at bplus. Kept *directicare*, *intelexit*, *renuncciaverit*;
+  p. 56 foot quote unclosed (*“Intra Ecclesiam,” inquit, “potestates …*).
+- pp. 81–90 done (≈124K): no marks. Kept *gwitur*, *gallathe*, *Machometi*, *ippocrita*; p. 82 l. 4 smudged *non*.
+- pp. 71–80 done (≈?K): no marks; ch. VI heading p. 80 counted; p. 79 short (end of ch. V). Kept *lignorancia* 76.1 (plate:
+  l plainly printed; prev. page ends *cum*), *simialis* 78.12, *Et hoc racio* 80.19, *convicerat* 73.35.
+- pp. 91–100 done: no marks; ch. VII heading p. 95 counted; p. 94 short (16 lines, end of ch. VI). Kept *Johanis*, *olym*,
+  *simeales*; signatures `7`, `7*` out.
+- pp. 101–110 done: no marks. p. 101 l. 12 *Oʒias* written with yogh (print's z form? plate at bplus); kept *apostotam*,
+  *nulia* 102.12, *malediccones* 107.31, *secundam* 109.25, *accucius* 110.30.
+- pp. 111–120 done: no marks; ch. VIII heading p. 111 counted. Two self-fixes by Edit (114 `40|`, 115 typo). Kept *yerarchia*,
+  *elloquentis*, *supperaddere*, *gwere*; p. 120 running head misprinted "210".
+- pp. 121–130 done: no marks; ch. IX heading p. 128 counted. Kept *el* for *et* 126.20 (misprint), `[est]` bracketed 130,
+  *humanitus*; 126 `pseudo - episcopos` closed to `pseudo-episcopos`; 121 `patetquod` split.
+- pp. 151–160 done: no marks; ch. XI heading p. 157 counted. Kept *apostotarum* 156.35; 159.12 *observare* (glyph odd).
+- pp. 141–150 done: `[?cordis] [?hostie]` and `[?reducio]` 148.17 (damaged: plate); ch. X heading p. 143 counted; p. 150
+  damaged *contrari's* written *contrariis*; printed brackets `[et]`, `[nunc]`, `[non]` kept.
+- pp. 131–140 done: no marks. Kept *neeessaria* 137, *inquitatum*, *institis* 138.29, printed dotted gap 135.36,
+  `[ir]religiosum` 136.8; quote opening 139.40 runs to p. 140.
+- pp. 161–170 done: no marks; p. 168 rewritten once (markers one line late). Kept `[secundum]` 170.25, *gignitiva*, *arrandi*,
+  *musitant*; 161.1 stray raised mark after *iugo* out; 163 *Sedprimumdicitur* spaced.
+- **Foot check A (pp. 1–96, Sonnet):** OCR apparatus lost a lot: dropped 64, truncated 57, miskeyed 11, garbled 6; 59 pages
+  clean. D/E sigla stop at ch. III (p. 41, editor's note), not OCR loss. Heaviest: pp. 5, 9, 10, 15, 18, 31, 55, 87.
+  `_feet/feet-A.tsv` → merge into apparatus.json before briefs.
+- pp. 171–180 done: no marks; ch. XII heading p. 172 counted. ⚠ p. 173 *prela torum* written with a space across a folio
+  bar (should join: check at bplus). Kept *pcionis* 176.19, *vollo*, *mechi*, dotted gap 174.13, lower-case *in* 179.33.
+- pp. 181–190 done: no marks; ch. XIII heading p. 188 counted. Kept *tirriaca* 186 (foot *tiriaca/tyriaca*), *simealis*,
+  *fuscinullam*, *Ofny*, *exsuxerunt*, *Wulgares*.
+- pp. 201–210 done: no marks; ch. XIV heading p. 203 counted; p. 202 short (6 lines). Kept *prenuncciantes* (cc unsure),
+  *consilibilia* ×2 205, *proprinquiora*, *incollorata*, *infundabilis*, *induicione*; 207 *individuum Et* no stop.
+- pp. 211–220 done: no marks; ch. XV heading p. 219 counted; p. 218 short (7 lines, end of ch. XIV). 215.17 *aliquo 6
+  generum consensuum*: the 6 IS printed in the column (coordinator plate check) = text. Kept `pseudo[fratres]` 215.33,
+  `pseudo[fratribus]` 216.6, *suggibile*, *thezauro*, *laboricium*.
+- pp. 191–200 done: no marks; p. 199 rewritten once (stub), p. 200 two markers added by Edit. Kept *pro tante pascendis*
+  191.28, `[ut]` 196.30, dotted gap 193.31.
+- pp. 221–230 done: no marks. p. 223 the print sets a stray "5" beside line 9 (plate-checked; 15–35 fall right by count):
+  marker dropped by the coordinator, count stands (as *De apost.* p. 15). 226.20 *inquam,, apostate* read as one comma
+  (plate at bplus); kept *nominetenus*; quote opening 225 closes 226.
+- pp. 241–250 done: no marks. Kept *Ubicunqne* 248.15, *sub-stancia* 249.29 (mid-line hyphen), *culpecomixtum* 247,
+  *laucius* 245, *pilliato*.
+- pp. 251–260 done: no marks; ch. XVII heading p. 255 counted; opening *UNdecimus* (red initial) → *Undecimus* (coordinator);
+  p. 253 `¶30|` → `30| ¶` (bplus reads the number first). 256.12 print *inutile m.* written *inutilem.*; 259.8 *aquab
+  enedicta* copied; 251.5 *carnemfilii* split; no 5 on 251 (margin *Jo. VI, 54*). Kept *beneddiccionem* 253.34, *adiscerent*.
+- pp. 231–240 done: `[?etici]` 236.22 (blotted: plate); ch. XVI heading p. 239 counted. Kept *sciollo*, *contratis*,
+  *Paliacio*, *Ardmacanus*, *cass-avit*, `[quod]` 239.7; 234.5 *q. 5 dist.* (5 cropped and checked by the agent).
+- pp. 261–270 done: no marks. p. 270 ll. 23–24 an italic in-column rubric *Septem inprecaciones ad tutelam regni Anglie per
+  eius proceres exequende.* (counted in the numbering) written as `# ` lines: kept as a subheading (chapters.py splits only
+  at CAPITULUM). Kept `[in]` 270.1, *post lapsum cesareum* 265.36, *apciores*.
+- pp. 271–288 done: `[?nostri] [?modis] [?basim]` 276.10–12 (blotted: plate); ch. XVIII heading p. 272 counted; colophon
+  288 as body (*Explicit hoc opusculum … 1432° … wstrach etc.*). Kept `[opere]` 282, `(difficilius)` 278, *begardorum*.
+- ✅ All 288 pages transcribed: 29 Sonnet agents (≈124K each ≈ 3.6M).
+- **bplus run 1:** 77,537 words; 77,074 supported; 256 ruled (105 runs); queue 161 (AGREE 30, BT-ONLY 39, SUB 92).
+  Line-marker check: on EVEN pages (numbers in the right margin) transcribers put markers one line late on pp. 46, 54, 56,
+  114, 128, 158 (De eucharistia trap); each read on the plate and moved. Now only p. 270 differs (the two-line rubric the
+  print counts). "5 counted as 4" on chapter-opening pages = the heading line, counted by the print (correct).
+- ✅ **Foot check done (3 Sonnet agents ≈ 0.35M), BEFORE briefs:** 460 entries the OCR lost or garbled on 116 of 288 pages
+  (dropped 182, truncated 241, miskeyed 26, garbled 11); pages with the OCR foot merged into scrambled body text: 217, 241,
+  243, 271, 273, 281, 287. `_feet/merge.py` appends them per page to `apparatus.json` under a "[Read from the plate …]"
+  line (OCR kept in `apparatus.ocr.json`; re-run merge.py after any feet-*.tsv fix). brief.py then carries them.
+- Crop read running: 21 sheets, 2 Sonnet readers → `bplus_decisions.part1–2.tsv`.

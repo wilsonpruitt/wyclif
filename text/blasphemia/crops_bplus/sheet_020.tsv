@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+20.1	260	141	AGREE	bt=providere. | fordham=prouideri | vote=prouideri
+20.2	260	157	AGREE	bt=1ᵃ | fordham=ia | vote=ia
+20.3	261	259	AGREE	bt=1ᵃ | fordham=ia | vote=ia
+20.4	264	21	SUB	bt=secularis | fordham=seculares | vote=seculans
+20.5	265	157	SUB	bt=15 | fordham=6221716265top | vote=i
+20.6	272	0	BT-ONLY	bt=CAPITULUM OCTAVUMDECIMUM. | fordham= | vote=
+20.7	273	93	SUB	bt=modum | fordham=morum | vote=
+20.8	281	235	SUB	bt=perfracta | fordham=perforata | vote=which often

@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+6.1	90	110	SUB	bt=exposite | fordham= | vote=exposte
+6.2	90	240	SUB	bt=1ᵃ | fordham= | vote=ia
+6.3	93	211	AGREE	bt=eficaciter | fordham=efficaciter | vote=efficaciter
+6.4	95	0	SUB	bt=CAPITULUM SEPTIMUM. | fordham= | vote=scquitur tus
+6.5	100	301	SUB	bt=comunicare | fordham=comu nicare | vote=comuo nicare
+6.6	102	88	AGREE	bt=nulia | fordham=nulla | vote=nulla
+6.7	102	251	AGREE	bt=ironice | fordham=irronice | vote=irronice
+6.8	106	79	AGREE	bt=maledicciones | fordham=malediccionem | vote=malediccionem

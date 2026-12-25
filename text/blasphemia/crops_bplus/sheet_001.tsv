@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+1.1	1	0	BT-ONLY	bt=CAPITULUM PRIMUM. | fordham= | vote=
+1.2	4	165	SUB	bt=fingentibus | fordham=scr | vote=fineentibus
+1.3	5	207	SUB	bt=effeminatos | fordham= | vote=enemmatos
+1.4	14	97	SUB	bt=debet | fordham= | vote=et
+1.5	16	218	AGREE	bt=ipsum | fordham=ipsam | vote=ipsam
+1.6	19	79	AGREE	bt=1. | fordham=i | vote=i
+1.7	19	96	AGREE	bt=1. | fordham=i | vote=i
+1.8	36	90	AGREE	bt=laïci | fordham=laici | vote=laici

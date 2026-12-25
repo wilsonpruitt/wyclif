@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+12.1	148	133	SUB	bt=[?reducio].” | fordham=redicio 338109148no | vote=exiiio reuicio
+12.2	150	296	SUB	bt=iniungitur | fordham=in | vote=miungitur
+12.3	151	6	AGREE	bt=iciunium | fordham=ieiunium | vote=ieiunium
+12.4	151	86	AGREE	bt=sufferre | fordham=suffere | vote=suffere
+12.5	157	0	BT-ONLY	bt=CAPITULUM UNDECIMUM. | fordham= | vote=
+12.6	157	183	SUB	bt=1° | fordham=io | vote=nunc
+12.7	157	185	SUB	bt=p°. | fordham=po | vote=nunc
+12.8	160	186	SUB	bt=facere | fordham=peccator | vote=racere

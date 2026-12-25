@@ -23,8 +23,8 @@ explicit as text, body lines, not headings).
 - **Quotation marks** as printed: the edition uses both “…” and the low-high „…“ form (`„blasfemum“`); copy what stands.
 - **Superscripts:** ordinals as modifier letters as printed: `4ᵗᵒ Reg.`, `Thym. 1°`, `79ᵃ distinccione`.
 - **Headings:** chapters are headed `CAPITULUM PRIMUM.`, `CAPITULUM SECUNDUM.` …: write each as a `# ` line exactly as
-  printed, keeping the capitals. Is the heading line counted in the line numbers? The printed numbers decide (on p. 1 it
-  is not: line 5 is the fifth body line).
+  printed, keeping the capitals. Is the heading line counted in the line numbers? The printed numbers decide (on pp. 1 and
+  41 it IS counted: the printed 5 stands beside the fourth body line). Put each marker where the print has it.
 - ⚠ **The edition prints the manuscript's spellings; copy them, never the classical form.** Expect *blasfemia*, *aput*,
   *sicud*, *michi*, *eciam*, *Cristus*, *anticristus*, *Thym.*, *-cio* for *-tio*, *symonia*, *wlt*. Read each letter:
   measured on earlier volumes, nearly every transcription error was a reader "correcting" a form.

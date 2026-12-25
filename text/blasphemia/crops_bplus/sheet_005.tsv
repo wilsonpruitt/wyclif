@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+5.1	61	193	SUB	bt=Cristum. | fordham=e | vote=
+5.2	65	0	BT-ONLY	bt=CAPITULUM QUINTUM. | fordham= | vote=
+5.3	66	112	SUB	bt=1°. | fordham=io | vote=i
+5.4	68	216	SUB	bt=1ᵃ | fordham=ia | vote=1 a
+5.5	72	15	AGREE	bt=inhabitatur | fordham=inhabitabitur | vote=inhabitabitur
+5.6	80	0	BT-ONLY	bt=CAPITULUM SEXTUM. | fordham= | vote=
+5.7	85	46	SUB	bt=2ᵃ cap. | fordham=12cf 2acap | vote=2 a the argument
+5.8	90	96	SUB	bt=fide | fordham= | vote=nae

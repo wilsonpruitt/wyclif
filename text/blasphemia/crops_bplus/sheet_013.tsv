@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+13.1	160	204	SUB	bt=in | fordham=peccator | vote=m
+13.2	160	236	SUB	bt=allegatur | fordham=peccator | vote=aliegatur
+13.3	163	125	SUB	bt=licet | fordham=libet | vote=
+13.4	172	0	BT-ONLY	bt=CAPITULUM DUODECIMUM. | fordham= | vote=
+13.5	179	223	SUB	bt=1ᵃ | fordham=ia | vote=i
+13.6	185	23	AGREE	bt=Iudeis. | fordham=ludeis | vote=ludeis
+13.7	187	16	AGREE	bt=eum | fordham=cum | vote=cum
+13.8	188	0	BT-ONLY	bt=CAPITULUM TREDECIMUM. | fordham= | vote=

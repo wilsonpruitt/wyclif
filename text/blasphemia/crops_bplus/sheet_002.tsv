@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+2.1	38	184	SUB	bt=14ᶜⁱᵐ | fordham=be | vote=14
+2.2	39	220	AGREE	bt=laïcus | fordham=laicus | vote=laicus
+2.3	41	0	BT-ONLY	bt=CAPITULUM TERCIUM. | fordham= | vote=
+2.4	42	188	BT-ONLY	bt=5°. | fordham= | vote=
+2.5	42	244	SUB	bt=13°), | fordham=130 | vote=i
+2.6	44	279	AGREE	bt=2ᵒ | fordham=2 | vote=2
+2.7	50	177	SUB	bt=est | fordham= | vote=gg
+2.8	50	206	SUB	bt=1°. | fordham= | vote=i

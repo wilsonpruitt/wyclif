@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+18.1	242	301	AGREE	bt=ironice) | fordham=irronice | vote=irronice
+18.2	244	198	AGREE	bt=implicite | fordham=inplicite | vote=inplicite
+18.3	249	85	SUB	bt=sicud | fordham=pan | vote=is
+18.4	249	105	SUB	bt=panis materialis, | fordham=pan | vote=as he is a 1 lt not he matenahs
+18.5	249	236	SUB	bt=debent | fordham= | vote=is material
+18.6	249	243	BT-ONLY	bt=materialis. | fordham= | vote=
+18.7	249	251	BT-ONLY	bt=accidens | fordham= | vote=
+18.8	249	259	BT-ONLY	bt=sit corpus | fordham= | vote=

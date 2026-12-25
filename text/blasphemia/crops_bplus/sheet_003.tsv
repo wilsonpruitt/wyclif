@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+3.1	50	226	BT-ONLY	bt=a | fordham= | vote=
+3.2	50	240	SUB	bt=1°. | fordham= | vote=i
+3.3	52	0	BT-ONLY	bt=CAPITULUM QUARTUM. | fordham= | vote=
+3.4	55	7	SUB	bt=est | fordham=es | vote=
+3.5	55	107	BT-ONLY	bt=putaverit, sed quid qui | fordham= | vote=
+3.6	55	118	BT-ONLY	bt=Et idem sentenciat | fordham= | vote=
+3.7	55	143	BT-ONLY	bt=querat alium | fordham= | vote=
+3.8	55	150	BT-ONLY	bt=deo propicio, | fordham= | vote=

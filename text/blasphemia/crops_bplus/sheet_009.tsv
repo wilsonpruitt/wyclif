@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+9.1	125	229	SUB	bt=iudicio, | fordham=negle | vote=iu no longer
+9.2	125	249	SUB	bt=preponderanciori | fordham=negle | vote=therefore no
+9.3	128	0	BT-ONLY	bt=CAPITULUM NONUM. | fordham= | vote=
+9.4	128	97	SUB	bt=4°, | fordham=4o | vote=o
+9.5	128	119	SUB	bt=fiendam | fordham=i | vote=nendam
+9.6	128	121	SUB	bt=3ᵃ | fordham=i | vote=
+9.7	128	129	SUB	bt=7°, | fordham=i | vote=it
+9.8	128	138	SUB	bt=et | fordham=i | vote=

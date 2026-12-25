@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+17.1	234	36	AGREE	bt=5 | fordham=3 | vote=3
+17.2	234	75	SUB	bt=(16 | fordham= | vote=i
+17.3	234	77	SUB	bt=1ᵃ | fordham= | vote=i
+17.4	234	88	SUB	bt=1ᵃ | fordham= | vote=i
+17.5	235	159	SUB	bt=pecunia | fordham=peccunia | vote=
+17.6	238	147	SUB	bt=in | fordham= | vote=is ii
+17.7	239	0	BT-ONLY	bt=CAPITULUM SEXTUMDECIMUM. | fordham= | vote=
+17.8	239	161	SUB	bt=1ᵃ: | fordham=ia | vote=i

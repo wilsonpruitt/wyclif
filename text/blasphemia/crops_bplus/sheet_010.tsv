@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+10.1	128	153	SUB	bt=4ᵃ | fordham=i | vote=4
+10.2	128	171	SUB	bt=pro | fordham=i | vote=po
+10.3	128	181	SUB	bt=in | fordham=i | vote=ii
+10.4	133	100	BT-ONLY	bt=a | fordham= | vote=
+10.5	134	234	SUB	bt=ad | fordham= | vote=ac
+10.6	134	254	SUB	bt=fundabantur in lege | fordham= | vote=tundabantur n ee
+10.7	137	64	SUB	bt=inquit, | fordham=inquitqui | vote=14 hn mquit
+10.8	139	120	SUB	bt=inquit, “semel | fordham= | vote=in lakeplacefor

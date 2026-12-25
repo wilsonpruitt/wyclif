@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+8.1	125	84	SUB	bt=forte a | fordham= | vote=the pope
+8.2	125	100	SUB	bt=artem medendi | fordham= | vote=such a case
+8.3	125	108	SUB	bt=potestate. | fordham= | vote=toprefer to
+8.4	125	122	SUB	bt=dimissis | fordham= | vote=laity
+8.5	125	130	BT-ONLY	bt=Cristum in | fordham= | vote=
+8.6	125	139	BT-ONLY	bt=habentes | fordham= | vote=
+8.7	125	146	BT-ONLY	bt=nulli sunt | fordham= | vote=
+8.8	125	154	BT-ONLY	bt=vero nomine | fordham= | vote=

@@ -1,0 +1,162 @@
+page	pos	rule	forms	leaf	box
+1	0	BT-ONLY	bt=CAPITULUM PRIMUM. | fordham= | vote=	44	414,1107,1988,1166
+4	165	SUB	bt=fingentibus | fordham=scr | vote=fineentibus	47	756,1993,2179,2041
+5	207	SUB	bt=effeminatos | fordham= | vote=enemmatos	48	616,2510,2074,2566
+14	97	SUB	bt=debet | fordham= | vote=et	57	552,1325,2252,1382
+16	218	AGREE	bt=ipsum | fordham=ipsam | vote=ipsam	59	617,2512,2278,2569
+19	79	AGREE	bt=1. | fordham=i | vote=i	62	261,1797,1943,1851
+19	96	AGREE	bt=1. | fordham=i | vote=i	62	342,2018,2006,2072
+36	90	AGREE	bt=laïci | fordham=laici | vote=laici	79	838,1328,2194,1390
+38	184	SUB	bt=14ᶜⁱᵐ | fordham=be | vote=14	81	516,2062,2180,2123
+39	220	AGREE	bt=laïcus | fordham=laicus | vote=laicus	82	347,2497,1982,2562
+41	0	BT-ONLY	bt=CAPITULUM TERCIUM. | fordham= | vote=	84	315,1185,2037,1248
+42	188	BT-ONLY	bt=5°. | fordham= | vote=	85	520,2130,1640,2191
+42	244	SUB	bt=13°), | fordham=130 | vote=i	85	519,2629,2210,2703
+44	279	AGREE	bt=2ᵒ | fordham=2 | vote=2	87	527,3077,2190,3138
+50	177	SUB	bt=est | fordham= | vote=gg	93	516,2212,2204,2273
+50	206	SUB	bt=1°. | fordham= | vote=i	93	508,2419,2241,2492
+50	226	BT-ONLY	bt=a | fordham= | vote=	93	507,2578,2151,2634
+50	240	SUB	bt=1°. | fordham= | vote=i	93	509,2723,2217,2786
+52	0	BT-ONLY	bt=CAPITULUM QUARTUM. | fordham= | vote=	95	593,1207,2241,1269
+55	7	SUB	bt=est | fordham=es | vote=	98	280,444,1230,507
+55	107	BT-ONLY	bt=putaverit, sed quid qui | fordham= | vote=	98	206,1469,1242,1531
+55	118	BT-ONLY	bt=Et idem sentenciat | fordham= | vote=	98	270,1615,1285,1676
+55	143	BT-ONLY	bt=querat alium | fordham= | vote=	98	197,1836,1371,1897
+55	150	BT-ONLY	bt=deo propicio, | fordham= | vote=	98	267,1908,1287,1969
+55	155	BT-ONLY	bt=laudabile fuit factum | fordham= | vote=	98	267,1908,1287,1969
+55	162	BT-ONLY	bt=Quidam enim, dum | fordham= | vote=	98	266,1981,1366,2044
+61	94	SUB	bt=1ᵃ | fordham=e | vote=	104	591,1253,1977,1314
+61	96	SUB	bt=ultimo: Si quis | fordham=e | vote=umo fus	104	416,1326,1977,1409
+61	119	SUB	bt=Ex | fordham=e | vote=i	104	313,1543,2010,1606
+61	135	SUB	bt=graciis | fordham=e | vote=do	104	313,1671,2059,1753
+61	145	SUB	bt=2ᵃ | fordham=e | vote=2	104	311,1764,1979,1826
+61	171	SUB	bt=thyt. | fordham=e | vote=thut	104	313,1984,1981,2040
+61	193	SUB	bt=Cristum. | fordham=e | vote=	104	314,2130,1981,2177
+65	0	BT-ONLY	bt=CAPITULUM QUINTUM. | fordham= | vote=	108	385,1224,2008,1287
+66	112	SUB	bt=1°. | fordham=io | vote=i	109	431,1474,2200,1545
+68	216	SUB	bt=1ᵃ | fordham=ia | vote=1 a	111	541,2580,2228,2642
+72	15	AGREE	bt=inhabitatur | fordham=inhabitabitur | vote=inhabitabitur	115	692,594,2212,658
+80	0	BT-ONLY	bt=CAPITULUM SEXTUM. | fordham= | vote=	123	646,1233,2288,1309
+85	46	SUB	bt=2ᵃ cap. | fordham=12cf 2acap | vote=2 a the argument	128	629,819,2301,881
+90	96	SUB	bt=fide | fordham= | vote=nae	133	525,1331,2190,1392
+90	110	SUB	bt=exposite | fordham= | vote=exposte	133	524,1404,2190,1466
+90	240	SUB	bt=1ᵃ | fordham= | vote=ia	133	525,2581,2261,2642
+93	211	AGREE	bt=eficaciter | fordham=efficaciter | vote=efficaciter	136	242,2586,2043,2643
+95	0	SUB	bt=CAPITULUM SEPTIMUM. | fordham= | vote=scquitur tus	138	426,1196,2065,1259
+100	301	SUB	bt=comunicare | fordham=comu nicare | vote=comuo nicare	143	517,3313,2254,3380
+102	88	AGREE	bt=nulia | fordham=nulla | vote=nulla	145	546,1253,2204,1316
+102	251	AGREE	bt=ironice | fordham=irronice | vote=irronice	145	550,2871,2188,2933
+106	79	AGREE	bt=maledicciones | fordham=malediccionem | vote=malediccionem	149	524,1184,2119,1246
+107	209	SUB	bt=malediccones | fordham=maledicciones | vote=notwitlsta15ing	150	639,1018,2338,1105
+111	0	BT-ONLY	bt=CAPITULUM OCTAVUM. | fordham= | vote=	154	352,1185,2034,1245
+112	175	SUB	bt=ad | fordham= | vote=ac	155	557,2206,2237,2270
+113	265	SUB	bt=consequens | fordham=con | vote=li uses	156	605,1311,2280,1396
+117	194	SUB	bt=populo: | fordham= | vote=therefore	160	434,2220,2211,2281
+117	209	SUB	bt=quod | fordham= | vote=doctrine	160	521,2367,2231,2428
+117	217	SUB	bt=curreret | fordham= | vote=be	160	543,2446,2271,2502
+125	75	SUB	bt=absolventibus | fordham= | vote=and it may	168	526,1113,2281,1168
+125	84	SUB	bt=forte a | fordham= | vote=the pope	168	704,1188,2311,1256
+125	100	SUB	bt=artem medendi | fordham= | vote=such a case	168	639,1336,2291,1397
+125	108	SUB	bt=potestate. | fordham= | vote=toprefer to	168	734,1397,2284,1476
+125	122	SUB	bt=dimissis | fordham= | vote=laity	168	621,1555,2204,1615
+125	130	BT-ONLY	bt=Cristum in | fordham= | vote=	168	545,1629,1959,1691
+125	139	BT-ONLY	bt=habentes | fordham= | vote=	168	652,1703,1954,1764
+125	146	BT-ONLY	bt=nulli sunt | fordham= | vote=	168	578,1777,1955,1838
+125	154	BT-ONLY	bt=vero nomine | fordham= | vote=	168	651,1851,1956,1912
+125	229	SUB	bt=iudicio, | fordham=negle | vote=iu no longer	168	505,2662,2263,2724
+125	249	SUB	bt=preponderanciori | fordham=negle | vote=therefore no	168	744,2883,2297,2946
+128	0	BT-ONLY	bt=CAPITULUM NONUM. | fordham= | vote=	171	592,1208,2227,1268
+128	97	SUB	bt=4°, | fordham=4o | vote=o	171	520,2153,2229,2216
+128	119	SUB	bt=fiendam | fordham=i | vote=nendam	171	702,2314,2177,2367
+128	121	SUB	bt=3ᵃ | fordham=i | vote=	171	702,2314,2177,2367
+128	129	SUB	bt=7°, | fordham=i | vote=it	171	464,2455,2204,2519
+128	138	SUB	bt=et | fordham=i | vote=	171	464,2455,2204,2519
+128	153	SUB	bt=4ᵃ | fordham=i | vote=4	171	520,2601,2179,2664
+128	171	SUB	bt=pro | fordham=i | vote=po	171	513,2828,2270,2885
+128	181	SUB	bt=in | fordham=i | vote=ii	171	518,2896,2200,2958
+133	100	BT-ONLY	bt=a | fordham= | vote=	176	275,1331,1913,1394
+134	234	SUB	bt=ad | fordham= | vote=ac	177	565,2799,2221,2862
+134	254	SUB	bt=fundabantur in lege | fordham= | vote=tundabantur n ee	177	567,2952,2245,3010
+137	64	SUB	bt=inquit, | fordham=inquitqui | vote=14 hn mquit	180	404,1052,2029,1109
+139	120	SUB	bt=inquit, “semel | fordham= | vote=in lakeplacefor	182	512,1616,2346,1700
+139	141	SUB	bt=penes nos | fordham= | vote=and if we had n no uisible sign	182	914,1845,2353,1902
+141	83	BT-ONLY	bt=confiteri | fordham= | vote=	184	665,1179,1998,1227
+141	102	SUB	bt=sacerdotis | fordham=sacerdotes | vote=con speaks inthe	184	598,1390,2346,1466
+143	0	BT-ONLY	bt=CAPITULUM DECIMUM. | fordham= | vote=	186	403,1259,2071,1320
+145	147	SUB	bt=Cristus, | fordham=e | vote=cnstus	188	313,1996,2066,2054
+145	178	SUB	bt=Cristus, | fordham=e | vote=cnstus	188	315,2212,2014,2275
+146	83	SUB	bt=odit | fordham=ite | vote=qiii	189	559,1184,2215,1247
+146	138	SUB	bt=in | fordham=ite | vote=ni	189	556,1624,2219,1687
+148	133	SUB	bt=[?reducio].” | fordham=redicio 338109148no | vote=exiiio reuicio	191	521,1704,1321,1766
+150	296	SUB	bt=iniungitur | fordham=in | vote=miungitur	193	569,3242,2223,3296
+151	6	AGREE	bt=iciunium | fordham=ieiunium | vote=ieiunium	194	351,505,2043,586
+151	86	AGREE	bt=sufferre | fordham=suffere | vote=suffere	194	345,1257,2008,1319
+157	0	BT-ONLY	bt=CAPITULUM UNDECIMUM. | fordham= | vote=	200	606,1276,2348,1330
+157	183	SUB	bt=1° | fordham=io | vote=nunc	200	517,2233,1980,2280
+157	185	SUB	bt=p°. | fordham=po | vote=nunc	200	517,2233,1980,2280
+160	186	SUB	bt=facere | fordham=peccator | vote=racere	203	564,2358,2222,2416
+160	204	SUB	bt=in | fordham=peccator | vote=m	203	564,2580,2246,2636
+160	236	SUB	bt=allegatur | fordham=peccator | vote=aliegatur	203	565,2868,2226,2930
+163	125	SUB	bt=licet | fordham=libet | vote=	206	905,1487,1999,1549
+172	0	BT-ONLY	bt=CAPITULUM DUODECIMUM. | fordham= | vote=	215	633,1266,2269,1324
+179	223	SUB	bt=1ᵃ | fordham=ia | vote=i	222	560,2654,2045,2716
+185	23	AGREE	bt=Iudeis. | fordham=ludeis | vote=ludeis	228	288,603,1949,664
+187	16	AGREE	bt=eum | fordham=cum | vote=cum	230	594,517,2293,598
+188	0	BT-ONLY	bt=CAPITULUM TREDECIMUM. | fordham= | vote=	231	651,1278,2237,1341
+198	23	AGREE	bt=redituum, | fordham=reddituum | vote=reddituum	241	549,589,2291,654
+203	0	BT-ONLY	bt=CAPITULUM QUARTUMDECIMUM. | fordham= | vote=	246	360,1274,2036,1334
+207	31	AGREE	bt=I. | fordham=1 | vote=1	250	325,725,2013,803
+209	255	AGREE	bt=quorumdem | fordham=quorumdam | vote=quorumdam	252	289,2865,1987,2938
+219	0	BT-ONLY	bt=CAPITULUM QUINTUMDECIMUM. | fordham= | vote=	262	355,1284,2006,1333
+220	117	SUB	bt=13. | fordham= | vote=i	263	563,1475,2311,1539
+220	151	SUB	bt=est | fordham= | vote=gg	263	564,1845,2259,1908
+220	259	BT-ONLY	bt=sunt, | fordham= | vote=	263	565,2805,2251,2868
+221	53	AGREE	bt=1. | fordham=i | vote=i	264	307,896,2034,954
+223	24	SUB	bt=1 | fordham=i | vote=	266	510,594,2346,674
+224	180	BT-ONLY	bt=14° | fordham= | vote=	267	601,2064,2180,2125
+224	225	SUB	bt=sed | fordham= | vote=sei	267	601,2503,2270,2560
+225	223	SUB	bt=verborum | fordham= | vote=not to be	268	529,2510,2251,2568
+225	236	SUB	bt=tantum | fordham= | vote=christs body	268	581,2653,2310,2714
+225	242	SUB	bt=cum ubique | fordham= | vote=imagine it there	268	541,2732,2324,2792
+225	257	SUB	bt=habet ad | fordham= | vote=the diuine	268	496,2874,2268,2935
+225	282	SUB	bt=per se. | fordham= | vote=creature is	268	606,3094,2264,3157
+225	291	BT-ONLY	bt=ydolatrando | fordham= | vote=	268	558,3169,1954,3230
+225	296	SUB	bt=veneremini | fordham= | vote=uenere christ in the	268	644,3238,2303,3304
+227	270	AGREE	bt=pululaverunt. | fordham=pulularunt | vote=pulularunt	270	311,3091,1969,3153
+229	215	SUB	bt=[ordinis] | fordham=ordines | vote=ordinisi	272	707,2566,2247,2622
+232	155	BT-ONLY	bt=ad 3ᵃᵐ | fordham= | vote=	275	707,1764,2231,1825
+233	263	SUB	bt=sacerdotes | fordham=f | vote=sa uery reuerse of	276	560,2884,2320,2945
+233	279	SUB	bt=honorare | fordham=f | vote=spirit as	276	576,3027,2248,3088
+234	36	AGREE	bt=5 | fordham=3 | vote=3	277	571,741,2251,806
+234	75	SUB	bt=(16 | fordham= | vote=i	277	567,1105,2254,1176
+234	77	SUB	bt=1ᵃ | fordham= | vote=i	277	567,1105,2254,1176
+234	88	SUB	bt=1ᵃ | fordham= | vote=i	277	567,1182,2225,1243
+235	159	SUB	bt=pecunia | fordham=peccunia | vote=	278	479,1849,2282,1906
+238	147	SUB	bt=in | fordham= | vote=is ii	281	530,1848,2236,1904
+239	0	BT-ONLY	bt=CAPITULUM SEXTUMDECIMUM. | fordham= | vote=	282	369,1192,1973,1253
+239	161	SUB	bt=1ᵃ: | fordham=ia | vote=i	282	594,2740,2061,2798
+242	301	AGREE	bt=ironice) | fordham=irronice | vote=irronice	285	608,3318,2282,3376
+244	198	AGREE	bt=implicite | fordham=inplicite | vote=inplicite	287	582,2507,2239,2573
+249	85	SUB	bt=sicud | fordham=pan | vote=is	292	503,1114,2254,1171
+249	105	SUB	bt=panis materialis, | fordham=pan | vote=as he is a 1 lt not he matenahs	292	540,1257,2231,1312
+249	236	SUB	bt=debent | fordham= | vote=is material	292	420,2432,2277,2494
+249	243	BT-ONLY	bt=materialis. | fordham= | vote=	292	516,2506,1962,2567
+249	251	BT-ONLY	bt=accidens | fordham= | vote=	292	637,2580,1962,2641
+249	259	BT-ONLY	bt=sit corpus | fordham= | vote=	292	581,2653,1964,2714
+249	289	BT-ONLY	bt=sanctificatores | fordham= | vote=	292	640,2952,1965,3007
+249	296	BT-ONLY	bt=doctorum | fordham= | vote=	292	753,3020,1963,3082
+251	147	AGREE	bt=corporis | fordham=corpus | vote=corpus	294	323,1848,2026,1902
+252	256	AGREE	bt=diaboio | fordham=diabolo | vote=diabolo	295	908,2876,2280,2923
+252	280	AGREE	bt=iuriam, | fordham=iniuriam | vote=iniuriam	295	616,3170,1668,3232
+253	42	SUB	bt=11°: | fordham=iio | vote=ii qiiis	296	332,814,1999,882
+253	264	AGREE	bt=beneddiccionem | fordham=benediccionem | vote=benediccionem	296	329,2863,2083,2936
+255	0	BT-ONLY	bt=CAPITULUM SEPTIMUMDECIMUM. | fordham= | vote=	298	362,1175,2002,1239
+260	141	AGREE	bt=providere. | fordham=prouideri | vote=prouideri	303	626,1841,2307,1898
+260	157	AGREE	bt=1ᵃ | fordham=ia | vote=ia	303	623,1994,2283,2050
+261	259	AGREE	bt=1ᵃ | fordham=ia | vote=ia	304	294,2881,1879,2943
+264	21	SUB	bt=secularis | fordham=seculares | vote=seculans	307	624,672,2286,730
+265	157	SUB	bt=15 | fordham=6221716265top | vote=i	308	286,1997,2022,2059
+272	0	BT-ONLY	bt=CAPITULUM OCTAVUMDECIMUM. | fordham= | vote=	315	972,1213,2314,1274
+273	93	SUB	bt=modum | fordham=morum | vote=	316	668,960,1975,1021
+281	235	SUB	bt=perfracta | fordham=perforata | vote=which often	324	697,2429,2271,2490
+287	249	SUB	bt=aliis | fordham=alias | vote=f irist and	330	631,1179,2326,1240

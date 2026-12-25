@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+19.1	249	289	BT-ONLY	bt=sanctificatores | fordham= | vote=
+19.2	249	296	BT-ONLY	bt=doctorum | fordham= | vote=
+19.3	251	147	AGREE	bt=corporis | fordham=corpus | vote=corpus
+19.4	252	256	AGREE	bt=diaboio | fordham=diabolo | vote=diabolo
+19.5	252	280	AGREE	bt=iuriam, | fordham=iniuriam | vote=iniuriam
+19.6	253	42	SUB	bt=11°: | fordham=iio | vote=ii qiiis
+19.7	253	264	AGREE	bt=beneddiccionem | fordham=benediccionem | vote=benediccionem
+19.8	255	0	BT-ONLY	bt=CAPITULUM SEPTIMUMDECIMUM. | fordham= | vote=
