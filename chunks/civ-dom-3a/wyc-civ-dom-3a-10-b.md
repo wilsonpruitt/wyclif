@@ -61,7 +61,7 @@ And I would that we who magnify the [rich to the world]{g:mundo-dives}, on accou
 
 [^3]: **S.** Gen. 12:1 (the going out from land and kindred); "father of many nations", Gen. 17:5 and Rom. 4:17. Heb. 11:8–9 (Douay), Wyclif stopping at *habitando*; Heb. 11:37 (Douay; *mellotis* as printed, Vulgate *melotis*). *Imitancium*: the nations are those who imitate Abraham's faith. Jerome uses Heb. 11:37 of the prophets in want, in whom the Old Testament's promises of earthly blessing are not seen fulfilled (*Commentary on Ephesians* I, on 1:3, PL 26, 443: *in prophetis non videbimus expleta, hominibus, qui in melotis et in caprinis pellibus erraverunt: in egestate*), probably the place meant; in chapter 7 of this book Jerome (Letter 22) gives the poverty of the Old Testament fathers, Elias fed by ravens, the widow of Sarepta and Jacob asking only necessaries (95–97, 07-b–07-c) (LEDGER B10b-3, verified).
 
-[^4]: **C/G.** *Cilliba*: a dining table. We take *in eadem cilliba* as "in [the matter of] that same table": the contrast is between Abraham's poor meal for the angels (Gen. 18) and Pharaoh's household of butlers and bakers (Gen. 40); *de qua* is taken as "at which". *Facesia*: "courtliness", its row, the refinement of the gentiles' civil order.
+[^4]: **C/G.** *Cilliba*: a dining table (the editor's correction of the manuscript's *cilia*, after the Greek κιλλίβας, 153.15). We take *in eadem cilliba* as "in [the matter of] that same table": the contrast is between Abraham's poor meal for the angels (Gen. 18) and Pharaoh's household of butlers and bakers (Gen. 40); *de qua* is taken as "at which". *Facesia*: "courtliness", its row, the refinement of the gentiles' civil order.
 
 [^5]: **S/C/G.** Gen. 18:4–8: Wyclif's passives *laventur … confortetur* are translated (Vulgate *lavate … confortate*, Douay "wash ye your feet … strengthen ye your heart"); in 18:7 he omits *et optimum*, "and very good". The editor's foot (153.23, 25) gives Gen. 18:7, 8. *Ad nostram doctrinam*: Rom. 15:4 (Douay "for our learning"). *Procuratorie*: "as stewards", the adverb of *procurare*, "steward" (its row): the fathers held goods to minister them, not to exercise lordship. *Sentenciam* (CONTEXTUAL): "teaching", the lesson just drawn.
 
@@ -80,10 +80,10 @@ And I would that we who magnify the [rich to the world]{g:mundo-dives}, on accou
 ## Transcription notes
 
 - **Plate readings** (CONVENTIONS §3.4; page · reading · note):
-  - 153.18: *6* (*Gen. XVIII, 4, 5, 6*): print = transcription [BT-ONLY].
+  - 153.18: *6* (*Gen. XVIII, 4, 5, 6*): print = transcription [BT-ONLY]. The foot of p. 153 read on the plate (n0164) for 153.15, which the OCR apparatus dropped.
   - 154.4 *secundum . . . placere*: the gap is printed (n0165); see n. 7. 154.9 *Joh. VIII, 24—26*: so the plate (n0165); see n. 8.
 - **Margin matter not reproduced:** the editor's English abstract; the folio sigla (1ᵃ, 1ᵇ …) and section letters (A).
-- **Variants** (complete against the page-foot apparatus for 152.34–155.6): 154.4 after *secundum* a word wanting (the editor); 154.6 *non tunc fuit Christus*: Cod. *Christus non tunc fuit Christus*; 154.18 *illis*: wanting in Cod.; 154.29 *que omnes virtutes*: Cod. *virtutes habeant*. The foot of p. 152 belongs to 10-a; that of p. 155 to 10-c.
+- **Variants** (complete against the page-foot apparatus for 152.34–155.6): 153.15 *cilliba*: Cod. *cilia*, the editor's correction (Greek κιλλίβας = *mensa coenatoria*); 154.4 after *secundum* a word wanting (the editor); 154.6 *non tunc fuit Christus*: Cod. *Christus non tunc fuit Christus*; 154.18 *illis*: wanting in Cod.; 154.29 *que omnes virtutes*: Cod. *virtutes habeant*. The foot of p. 152 belongs to 10-a; that of p. 155 to 10-c.
 - **Editor's source notes:** 153.1 Jerome, *ad Paulinum* Ep. CIII, III, p. 12; 153.23 Gen. 18:7; 153.25 ibid. 8; 153.33 Gen. 40:1 ff.; 154.19 "in the same sense" Jerome, *ad Pammachium*, *Opp.* I, 214.
 - **Stood by rule** (both OCR witnesses garbled; the transcription stands): 154.9 *24—26.* (*Joh. VIII, 24—26.*); 154.33 *Abrahe* (*largitate synus Abrahe*).
 - No italic runs are recorded for these pages; the quotation marks follow the scripture and the sayings Wyclif introduces with *inquit*.
