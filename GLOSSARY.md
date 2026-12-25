@@ -165,7 +165,7 @@ otherwise.
 | dotacio | endowment | |
 | temporalia | temporal goods | |
 | prelatus | prelate | |
-| curatus | curate | In the old sense: a priest with the cure of souls. Note at first occurrence per work. |
+| curatus | curate | In the old sense: a priest with the cure of souls. Note at first occurrence per work. *Blasph.*: bare *curatores* (the parish clergy) are the same office, "curates", tagged here; the *curator* row is kept for *curator domorum* / *curatoris officium* (close-out 2026-12-25). |
 | sacerdos / presbiter | priest / presbyter | ⚠ Kept distinct: Wyclif's argument on orders needs the difference visible. |
 | clerus; clericus | the clergy; cleric | |
 | clerus cesareus | the caesarean clergy | Wyclif's term for clergy in secular office. |
@@ -2702,7 +2702,7 @@ otherwise.
 | decapicio / decolacio | beheading | of the archbishop and of a deposed rector; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 15, proposed by the translator). |
 | ymaginacio | imagining | Wyclif's proposal, rendered literally; plan or proposal possible; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 15, proposed by the translator). |
 | predonare | give away beforehand | the clergy surrendering goods before the rising; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 15, proposed by the translator). |
-| cristicole | Christians | Wyclif's word for the faithful; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 15, proposed by the translator). |
+| cristicole | worshippers of Christ | the plural of the *cristicola* row (wave 9), tagged under it; "Christians" (wave 15) conformed at close-out 2026-12-25. |
 | societas | fellowship | of king, lords and people once the patrimony is in lay hands; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 15, proposed by the translator). |
 | lenitivus | lenitive | the physicians' soothing remedy, lenitiva iusticia; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 15, proposed by the translator). |
 | regnicola | native of the realm | the simoniacal native who poisons the kingdom; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 15, proposed by the translator). |
