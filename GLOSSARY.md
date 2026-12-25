@@ -2771,6 +2771,22 @@ otherwise.
 | exorcista | exorcist | the minor order; beside the ostiarii row; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 20, proposed by the translator). |
 | actores (domorum) | managers (of households) | no row; baiulus agent and villicus steward are taken. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 20, proposed by the translator). |
 | pseudo-officiarius | pseudo-officer | beside the officiarius row; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 20, proposed by the translator). |
+| inprecacio | petition | the seven petitions for the realm (the card's word); not imprecation. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 21, proposed by the translator). |
+| proceres | great men | kept apart from the magnates row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 21, proposed by the translator). |
+| remedium theoricum | the theoretical remedy | the remedy in theory, against its carrying out; no theoricus row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 21, proposed by the translator). |
+| silvestricare | run wild | of the part of England least obedient; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 21, proposed by the translator). |
+| subtriplum | a third part | the ratio term; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 21, proposed by the translator). |
+| parliamentum | parliament | first occurrence in this volume as far as the rows show; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 21, proposed by the translator). |
+| passio marasmi | marasmus (the wasting disease) | the king feeding on his own members; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 21, proposed by the translator). |
+| prepossessionatus | pre-possessioned (possessioned beyond measure) | beside possessionatus; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 21, proposed by the translator). |
+| implicacio (secularis) | entanglement | from 2 Tim. 2:4 implicat, Douay entangleth; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 21, proposed by the translator). |
+| homuncio | manikin | contemptuous diminutive; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 21, proposed by the translator). |
+| lapsus cesareus | the caesarean fall | the church's fall by the caesarean endowment, beside tradicio cesarea; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 21, proposed by the translator). |
+| mamona | mammon | Luke 16:9 (Douay); only mammonicus has a row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 21, proposed by the translator). |
+| pontifex animarum | the pontiff of souls | Christ, after 1 Pet. 2:25; under the pontifex row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 21, proposed by the translator). |
+| iudaysmus / saracismus | Judaism / Saracenism | beside the Christianismus row; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 21, proposed by the translator). |
+| iuvamina mortuorum | the helps of the dead | pardons for souls, beside suffragia; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 21, proposed by the translator). |
+| curator (domorum; curatoris officium) | curator | kept for the play with curatus; only curatores animarum has a row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 21, proposed by the translator). |
 | inercia | ineptitude | Want of skill (*in-ars*), of an argument (*patet inercia … concludere*, "it is plainly inept to conclude"); not *accidia* "sloth". Ruled 2026-12-01 (coordinator, delegated; *Apost.* stage 9, R04). |
 | emuli (Scripture's) | opponents | The opponents of Scripture (44-h). Ruled 2026-11-24 (coordinator, stage 9). |
 | perplexus | perplexed | The moral-theology sense: bound to sin whichever way one turns. Ruled 2026-09-28. |

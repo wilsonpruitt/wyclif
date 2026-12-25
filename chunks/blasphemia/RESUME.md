@@ -137,3 +137,4 @@ connective checks as on earlier volumes). Push to `main` and the deploy each sti
   voluptas* for the print's *creata … voluntas* (n5): consider one line in those notes ("so Grosseteste").
 - ⚑ For the 17-c translator (wave 21): 267 *pedagium regi pro populo* = the 1380 poll tax; point back to 13-a n12 (F13a-5).
 - ⚑ CLOSE-OUT: *locucio* row "locution" vs *locucio tropica* "tropical speech" (wave 19 props) — reconcile. 249.37–250.1 print repeats *tem* across the page (translated once; noted in 16-c).
+- ⚑ chapters.py drops a mid-chapter `## ` rubric from the Latin (only case here: 270.23 *Septem inprecaciones*, restored by hand in 17-d). Check other volumes' scaffolds for the same loss.
