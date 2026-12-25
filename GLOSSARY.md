@@ -2748,6 +2748,17 @@ otherwise.
 | sensualitas | sensuality | Augustine's lower appetite set beside racio; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 18, proposed by the translator). |
 | eticus (noun) | the hectic | the consumptive of the febris ethica row; A ethnici. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 18, proposed by the translator). |
 | substernere | prop up | the curia's exaltation underlaid by the friars; doubtful (C note). Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 18, proposed by the translator). |
+| pilliatus / pilliacio | capped / capping | the friar graduated master (the doctor's pileus); recurs through ch. 16; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 19, proposed by the translator). |
+| honoracio | honouring | no row; honorificencia (honouring) and honorancia (honour-giving) have rows: merge with honorificencia or keep apart?. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 19, proposed by the translator). |
+| acceptor personarum | respecter of persons | agent noun of the accepcio personarum row; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 19, proposed by the translator). |
+| ministrallus | minstrel | the king's entertainer in the third folly; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 19, proposed by the translator). |
+| inprecari (inprecandum) | pray for | the verb of the seven inprecaciones at p. 270; one rendering wanted before ch. 18. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 19, proposed by the translator). |
+| conventiculares | men of conventicles | beside the conventiculum row; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 19, proposed by the translator). |
+| equivocantes | the equivocators | those who call the host bread only equivocally; beside equivoce and equivocacio. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 19, proposed by the translator). |
+| locucio figurativa / tropica (Augustine's rule) | figurative / tropical locution | the locucio row (locution) and the locucio tropica row (tropical speech) clash; one rendering wanted. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 19, proposed by the translator). |
+| regnum caritatis | the kingdom of charity | Augustine's phrase, under the regnum row (kingdom); confirm against "reign". Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 19, proposed by the translator). |
+| doctores recentes | the recent doctors | beside moderni doctores; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 19, proposed by the translator). |
+| profunditas | depth | the third dimension of the bread, a body by Aristotle's quantity; no row. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 19, proposed by the translator). |
 | inercia | ineptitude | Want of skill (*in-ars*), of an argument (*patet inercia … concludere*, "it is plainly inept to conclude"); not *accidia* "sloth". Ruled 2026-12-01 (coordinator, delegated; *Apost.* stage 9, R04). |
 | emuli (Scripture's) | opponents | The opponents of Scripture (44-h). Ruled 2026-11-24 (coordinator, stage 9). |
 | perplexus | perplexed | The moral-theology sense: bound to sin whichever way one turns. Ruled 2026-09-28. |

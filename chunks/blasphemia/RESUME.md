@@ -136,3 +136,4 @@ connective checks as on earlier volumes). Push to `main` and the deploy each sti
   108 (the source of 145–146) supports A *quibus decet* (10-b n3), *quem* (n4), BC *reduccio* (n9), and reads *terminata …
   voluptas* for the print's *creata … voluntas* (n5): consider one line in those notes ("so Grosseteste").
 - ⚑ For the 17-c translator (wave 21): 267 *pedagium regi pro populo* = the 1380 poll tax; point back to 13-a n12 (F13a-5).
+- ⚑ CLOSE-OUT: *locucio* row "locution" vs *locucio tropica* "tropical speech" (wave 19 props) — reconcile. 249.37–250.1 print repeats *tem* across the page (translated once; noted in 16-c).
