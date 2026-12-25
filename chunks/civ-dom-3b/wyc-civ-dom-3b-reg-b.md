@@ -100,7 +100,7 @@ Chapter eighteen answers nineteen masterly arguments, of which the first touches
 ## Transcription notes
 
 - **Margin matter not reproduced:** the editor's chapter numbers (Chap. X … Chap. XVIII).
-- **Variants** (complete against the page-foot apparatus): 652.8 *inducit*: Cod. *induet*; 652.10 *felicitatem*: Cod. *felicem*; 652.19 *singulatim*: Cod. *sigilatim*; 653.42 *quare*: Cod. *quare mer.* (the editor: *seu mer.*); 656.10 *sentencias*: om. Cod. (the editor's supply); 656.24–25 the editor's note that the summaries of the second and of the fourth to twelfth arguments have fallen out (n. 11).
+- **Variants** (complete against the page-foot apparatus): 652.8 *inducit*: Cod. *induet*; 652.10 *felicitatem*: Cod. *felicem*; 652.19 *singulatim*: Cod. *sigilatim*; 653.42 *quare*: Cod. *quare mer.* (the editor: *seu mer.*); 655.23 *debent*: Cod. *debet*; 656.10 *sentencias*: om. Cod. (the editor's supply); 656.24–25 the editor's note that the summaries of the second and of the fourth to twelfth arguments have fallen out (n. 11).
 - **Editor's source notes:** none on these pages.
 - **Stood by rule** (B+): p. 652 *figuravit*; *in*; p. 653 *ponere*; *tercio principaliter*; *civile*; *diffuse*; *confirmat*; *illud*; p. 654 *Capitulum*; p. 655 *infirmat*; *fideiussio*; *fideiussit*; p. 656 *ille*; *concludens ex*; *correlarium.*; *Quoniam* (the p. 652 runs are named in reg-a too, the p. 656 runs in reg-c).
 - The editor's italics (653 Luke 22:25; 655 Luke 11:5; 656 *Quoniam vir reprobus*) are followed. The OCR run "et quo." on p. 654 is not a quotation.

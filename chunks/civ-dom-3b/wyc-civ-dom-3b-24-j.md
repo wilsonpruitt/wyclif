@@ -97,7 +97,7 @@ And this teaching Augustine makes clear at length in his book *On Drunkenness*. 
   - 548: *Sed* (print = bt) [SUB]
   - 548: *contra me est.* (print = bt) [BT-ONLY]
 - **Margin matter not reproduced:** the editor's English abstract; the folio sigla and section letters.
-- **Variants** (complete against the page-foot apparatus for 545.29–548.34): 546.2–3 *respectu*: Cod. *respectum*; 547.5 *actuali*: the MS text *accidentali*, corrected in the margin; 547.20 *Et sicut*: Cod. *Et sic*; 547.37 *aut*: the MS text *et*, *aut* written above. Pp. 545 and 548: no foot. No source notes on these pages.
+- **Variants** (complete against the page-foot apparatus for 545.29–548.34): 546.2–3 *respectu*: Cod. *respectum*; 547.5 *actuali*: the MS text *accidentali*, corrected in the margin; 547.20 *Et sicut*: Cod. *Et sic*; 547.37 *aut*: the MS text *et*, *aut* written above; 548.1 *non*: Cod. *nam*. The editor's source notes: 545.36 *Metaph.* VII ch. 3; 548.27 Augustine, *In ebrietatis malum*, two sermons, Opp. V, App. p. 490.
 - **Stood by rule** (both OCR witnesses garbled; the transcription stands): p. 546 *existimat*, *humane*. The p. 545 runs *reficiam* and *quoniam* fall in 24-i.
 - **Line 548.11** is not in any ¶ range (¶4 ends at 548.10, ¶5 opens at 548.12): left as the ranges stand.
 - The editor's italics are followed (1 Cor. 2:2; Exod. 20:14, 13; Exod. 20:17 in part; Matt. 12:30); Aristotle (*nec est quid …*), Augustine (*prope nichil*) and Gal. 6:3 are given as his italics of p. 545 mark them, the first two as phrases unquoted in the English.

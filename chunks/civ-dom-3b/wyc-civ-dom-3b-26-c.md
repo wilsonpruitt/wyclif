@@ -57,7 +57,7 @@ From which it is clear that it is not impossible without qualification for a way
 
 [^4]: **S.** *Ut dixi proximo capitulo*: in fact ch. 24, 533–536 (24-g ¶1), where Bernard (*De praecepto et dispensatione*), Augustine (*De mendacio* 18, *in hoc errant homines, quod subdunt pretiosa vilioribus*) and Jerome (*Non mediocriter*) are alleged against choosing the lesser good (LEDGER B26c-1).
 
-[^5]: **S/G.** Bernard, *De praecepto et dispensatione* ch. 10 by Wyclif's number; the editor gives no foot (LEDGER B26c-2): PL ch. 13 n. 31 (PL 182, 878C), where Bernard quotes back the monks' own words, *Haeccine est illa eo securior, quo arctior; eo certior, quo magis ardua veniendi ad Deum via*. The quotation follows the editor's italics. *Proprietarie* "proprietarily" (its row).
+[^5]: **S/G.** Bernard, *De praecepto et dispensatione* ch. 10 by Wyclif's number; the editor's foot (612.8): not ch. X but XV, *Opp.* p. 933 (LEDGER B26c-2): PL ch. 13 n. 31 (PL 182, 878C), where Bernard quotes back the monks' own words, *Haeccine est illa eo securior, quo arctior; eo certior, quo magis ardua veniendi ad Deum via*. The quotation follows the editor's italics. *Proprietarie* "proprietarily" (its row).
 
 [^6]: **S/C/G.** Ps. 17:4 (Douay). *Damus locum dyabolo*: cf. Eph. 4:27 (Douay "Give not place to the devil"). *Ille autem non laudat … igitur*: the minor premiss, "now"; *non est autem ordo*: continuative, "and". *Ex toto mente* (612.22): so the print, for *tota*; kept. Cf. Matt. 22:37 (Douay "with thy whole mind"). *Gravedo* "gravity" (its row); *criminaliter* "criminally" (the *crimen* row).
 
@@ -80,7 +80,7 @@ From which it is clear that it is not impossible without qualification for a way
 - **Plate readings** (CONVENTIONS §3.4; page · reading · note):
   - 612: *Gen.* (print = bt) [SUB]
   - 612: *9:* (print = bt) [BT-ONLY]
-- **Variants** (complete against the page-foot apparatus for 611.25–614.30): 613.26 *diucius*: Cod. *dicimus* (n. 10); 613.39 *data*: so the MS (*ita cod.*; n. 11). Pp. 611 (Bernard, 611.5) and 612 have no entries in this range; the p. 614 entry 35 (Augustine) falls in 26-d.
+- **Variants** (complete against the page-foot apparatus for 611.25–614.30): 612.24 *obicitur*: Cod. *abicitur*; 612.31 *debet*: Cod. *debent*; 613.26 *diucius*: Cod. *dicimus* (n. 10); 613.39 *data*: so the MS (*ita cod.*; n. 11). P. 611 (Bernard, 611.5) has no entries in this range; source note 612.8 Bernard, not ch. X but XV, *Opp.* p. 933 (n. 5); the p. 614 entry 35 (Augustine) falls in 26-d.
 - **Margin matter not reproduced:** the editor's English abstract; the folio sigla and section letters.
 - **Stood by rule** (both OCR witnesses garbled; the transcription stands): p. 612 *quia*, *quia*, *deficientis*; p. 613 *perfectus*, *meretur;*, *Deum*; p. 614 *possibilem*, *Quandocunque* (614.29, or 26-d 614.38). The p. 611 runs (*ampliora*, *continue*, *necesse est*, *deficere,*) fall in 26-b; the p. 614 runs *post*, *infans*, *deberet* fall in 26-d.
 - The editor's italics are followed for Bernard, Ps. 17:4, Gen. 6:9, Matt. 19:21 and 1 Cor. 13:10; *in virum perfectum* (Eph. 4:13) stands inside Wyclif's sentence, quotation marks omitted.

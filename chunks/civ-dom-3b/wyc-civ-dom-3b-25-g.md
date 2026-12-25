@@ -71,7 +71,7 @@ Sixth and last, there is a doubt about the lawfulness of the spiritual race, and
   - 588: *legittime* (print legittime) [SUB]
   - 587.22–23 *vesci-|mento*: so the plate (n0232); see n. 7.
   - 588.28 *Cesar noster*: so the plate (n0233); see n. 12.
-- **Variants** (complete against the page-foot apparatus for 585.39–589.3): 587.3 *dampnatis*: Cod. *dampnabilitas* (n. 5); 587.5 *puniens*: Cod. *premens* (n. 5); 588.15 *morulam*: Cod. *merulam* (n. 10); 588.27–28 *Jac. I, X, XXI, III, IV et V*: Cod. *Jac. primo 10ª*, then a lacuna, *21°, 3°, 4° et 5°* (n. 12); 588.30 *concurrere*: the editor proposes adding *oportet* (n. 12). The p. 585 entries (4, 9–10, 14, 36–37) fall in 25-f; the p. 589 entries (27, 37) fall in 25-h.
+- **Variants** (complete against the page-foot apparatus for 585.39–589.3): 586.42 *sue*: Cod. *sui*; 587.3 *dampnatis*: Cod. *dampnabilitas* (n. 5); 587.5 *puniens*: Cod. *premens* (n. 5); 588.15 *morulam*: Cod. *merulam* (n. 10); 588.27–28 *Jac. I, X, XXI, III, IV et V*: Cod. *Jac. primo 10ª*, then a lacuna, *21°, 3°, 4° et 5°* (n. 12); 588.30 *concurrere*: the editor proposes adding *oportet* (n. 12). The p. 585 entries (4, 9–10, 14, 36–37) fall in 25-f; the p. 589 entries (27, 37) fall in 25-h.
 - **Editor's source notes:** 588.19 1 Cor. 3:11.
 - **Margin matter not reproduced:** the editor's English abstract; the folio sigla and section letters.
 - **Stood by rule** (both OCR witnesses garbled; the transcription stands): p. 585 *ipse*; p. 586 *individuo*, *in fructu*, *effectu;*, *modo*, *laudandi*; p. 587 *eciam*, *innocencie,*, *incarceratum*, *penalitatibus*, *peccatorem,*; p. 588 *primevum innocencie*, *qui*. The p. 589 runs *Deus*, *tercio*, *roget*, *illum.*, *eum.*, *infinitum* fall in 25-h.

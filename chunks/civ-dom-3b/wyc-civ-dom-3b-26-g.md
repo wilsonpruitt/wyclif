@@ -27,7 +27,7 @@ This sevenfold death our harper David, that is, Christ, strong of hand, figured,
 
 [^1]: **S/G.** *Citaredus noster David … manu fortis … Saul, id est abutente*: the name-meanings David "strong of hand" and Saul "abusing", as in the lists of Hebrew names (Jerome, *Liber interpretationis hebraicorum nominum*, PL 23, 790, *Saul, expetitus, sive abutens*, and 813A, David *fortis manu, sive desiderabilis*; LEDGER B26g-1). 1 Sam. 16:23 (Vulgate 1 Kings; Douay "David took his harp, and played with his hand … for the evil spirit departed from him"): the seven demons are Wyclif's figure. *Septem dona*: the seven gifts of the Spirit (Isa. 11:2–3). *Fontaliter* "as from the fountain", *vicium* "vice" (their rows).
 
-[^2]: **S/G.** The verses (*His ignosce pater … hoc ait in cruce pendens*) are a mnemonic on the seven words, unidentified (not in PL; Walther's *Initia* not available; LEDGER B26g-2); Wyclif follows their order except that he puts the commendation sixth and *Consummatum est* (the verses' *satis est iam*) seventh. Luke 23:34: Wyclif's *ignosce* (Vulgate *dimitte*, Douay "forgive"), rendered "pardon" to keep *dimittere* "forgive" (its row) apart. *Iracundi*: the wrathful (the *iracundia* row).
+[^2]: **S/G.** The verses (*His ignosce pater … hoc ait in cruce pendens*) are a mnemonic on the seven words, unidentified (not in PL; Walther's *Initia* not available; LEDGER B26g-2; the editor's foot, 625.13: *Serm.* IV, 330, Wyclif's *Sermones*); Wyclif follows their order except that he puts the commendation sixth and *Consummatum est* (the verses' *satis est iam*) seventh. Luke 23:34: Wyclif's *ignosce* (Vulgate *dimitte*, Douay "forgive"), rendered "pardon" to keep *dimittere* "forgive" (its row) apart. *Iracundi*: the wrathful (the *iracundia* row).
 
 [^3]: **S/G/C.** Wis. 7:13 (Douay "Which I have learned without guile, and communicate without envy"): Wyclif lacks *Quam*; *communico* rendered "share" because the argument turns on it (envy hates *communicacio in bonis*; proprietors labour with envy), as the *penetrate* and *solitudo* rulings against Douay. *Invidia* "envy": the CONTEXTUAL row's capital-sin sense. *Communicacio* "sharing", *proprietarius* "proprietor" (their rows). *In persona Sapientis*: Wisdom is spoken as Solomon's.
 
@@ -38,7 +38,7 @@ This sevenfold death our harper David, that is, Christ, strong of hand, figured,
 ## Transcription notes
 
 - **Plate readings** (by the transcriber): 625 *I.* (1 Sam. 16; transcription only); 626 *implebitur*, *Qui* (print = transcription).
-- **Variants** (complete against the page-foot apparatus for 625.4–626.18): 626.12 *patriso*: the foot "*partriso*; ita cod." (n. 5); source 626.17, 1 Cor. 16:22 (n. 5). The p. 626 entry 38 (Cod. *intercidat*) falls in 27-a; p. 625 has no foot.
+- **Variants** (complete against the page-foot apparatus for 625.4–626.18): 626.12 *patriso*: the foot "*partriso*; ita cod." (n. 5); sources 625.13 Wyclif, *Sermones* IV, 330 (n. 2); 625.21 Wis. 7:13 (n. 3); 626.17 1 Cor. 16:22 (n. 5). The p. 626 entry 38 (Cod. *intercidat*) falls in 27-a.
 - **Margin matter not reproduced:** the editor's English abstract; the folio sigla and section letters.
 - **Stood by rule** (both OCR witnesses garbled; the transcription stands): p. 625 *tuus,*, *11—13:*, *adhuc.*; p. 626 *meum,*. The p. 626 runs *dico)*, *confirmatum*, *16* fall in 27-a.
 - The editor's italics are followed; the verses *His ignosce … in cruce pendens* are quoted as one run, as his italics give them.

@@ -118,7 +118,7 @@ And it is clear that Christ did not redeem all men from [damnation]{g:dampnacio}
 - **Plate readings** (CONVENTIONS §3.4; page · reading · note):
   - 606: *argumentum factum* (print = bt) [SUB]
   - 603.37 *peccare*: so the plate (n0248); see n. 5.
-- **Variants** (complete against the page-foot apparatus for 603.9–607.32): 605.7 *non*: Cod. lacks it (the editor's supply; n. 10); 605.21 *culpabilitas*: Cod. *culpabilis* (n. 11); 605.40 *aliquis*: Cod. *aliquid* (n. 12); 607.3 *condicionatam*: Cod. *conditionata* (n. 17); 607.17 after *apostolicam* the editor: *aliquot verba desunt* (n. 19); 607.22 *prescitis*: Cod. *presciti* (n. 20). The p. 603 entry 5 (Trajan) falls in 25-k; the p. 607 entries 34, 35 (Ps. 1:5; Gregory) fall in 26-b. P. 606 has no entries.
+- **Variants** (complete against the page-foot apparatus for 603.9–607.32): 605.7 *non*: Cod. lacks it (the editor's supply; n. 10); 605.21 *culpabilitas*: Cod. *culpabilis* (n. 11); 605.40 *aliquis*: Cod. *aliquid* (n. 12); 606.35 *delet*: Cod. *debet*; 607.3 *condicionatam*: Cod. *conditionata* (n. 17); 607.17 after *apostolicam* the editor: *aliquot verba desunt* (n. 19); 607.22 *prescitis*: Cod. *presciti* (n. 20). The p. 603 entry 5 (Trajan) falls in 25-k; the p. 607 entries 34, 35 (Ps. 1:5; Gregory) fall in 26-b.
 - **Editor's source notes:** 603.17 Bernard, not ch. VIII but XIV (n. 2); 603.20 Matt. 22:37 (n. 2); 603.22 1 John 5:21 (n. 3); 604.6 Gal. 6:5 (n. 6); 604.8 *Sermo VI De verbis Domini* (n. 6); 607.18 apparently *De potestate pape* (n. 19); 607.26 Ps. 1:5, loosely quoted (n. 20).
 - **Our supply:** 603.37 [not] (n. 5).
 - **Margin matter not reproduced:** the editor's English abstract; the folio sigla and section letters.

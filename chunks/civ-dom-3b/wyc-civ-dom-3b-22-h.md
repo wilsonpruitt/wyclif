@@ -40,7 +40,7 @@ Hence in chapter 16 of this fifth [book] I set out how the pope, in any [ordinan
 - **Plate readings** (CONVENTIONS §3.4; page · reading · note):
   - 484: *petulantes* (print = bt) [SUB]
 - **Margin matter not reproduced:** the editor's English abstract; the folio sigla and section letters.
-- **Variants** (complete against the page-foot apparatus): p. 484 none; 485.13 *ad eam privata familia*: so the codex, the editor *recte: ad iniuriam private familie* (n. 5). The foot's "20. Cod.: discredi" belongs to 485.26 *disgredi* (23-a).
-- **Editor's source notes:** none on these pages.
+- **Variants** (complete against the page-foot apparatus): 484.37 *Aurelius*: Cod. *Aurelegius*; 484.38 *reddendi*: Cod. *non reddendi*; 485.13 *ad eam privata familia*: so the codex, the editor *recte: ad iniuriam private familie* (n. 5). The foot's "20. Cod.: discredi" belongs to 485.26 *disgredi* (23-a).
+- **Editor's source notes:** 484.19 p. 305 above (n. 1); 484.35 C. 17 q. 4 c. 43 (n. 4).
 - **Stood by rule** (both OCR witnesses garbled; the transcription stands): p. 484 *si*, *in*, *iura,*, *illud*, *Quicunque,*, *Cartaginensis*; p. 485 *VICESIMUM*, *deficimus*, *sufficit,* (these three in 23-a's Latin).
-- The editor's italics are followed (*nisi papa aliter dispenset vel abroget*; *Quicunque* as the canon's title). His runs *Si foret*, *Aurelius*, *non reddendi* do not match this chunk's quotation bounds and are not followed.
+- The editor's italics are followed (*nisi papa aliter dispenset vel abroget*; *Quicunque* as the canon's title). His run *Si foret* does not match this chunk's quotation bounds and is not followed; *Aurelius* and *non reddendi* (484.37–38) are lemmas of the page-foot apparatus (see Variants), not italics.
