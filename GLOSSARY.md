@@ -2631,6 +2631,20 @@ otherwise.
 | depromcio | setting forth | the singular setting forth of all sins. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 9, proposed by the translator). |
 | sciolus | knowing | instructed; not the classical smatterer. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 9, proposed by the translator). |
 | candens (colleccio) | burning | the eager collection of first fruits (the editor's margin: eager). Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 9, proposed by the translator). |
+| penitenciarius | penitentiary | the priest appointed to hear confessions and enjoin penances; recurs through chs. VIII–XI. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 10, proposed by the translator). |
+| penitencia pecuniaria | money penance | penance commuted for money; taxant plays on the canons' penitencie taxate. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 10, proposed by the translator). |
+| penitencie taxate (in canone) | the penances assessed in the canon | the canons' fixed penances for each sin; taxare row (assess). Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 10, proposed by the translator). |
+| confessio specialis (in speciali) | special confession | tagged under the confessio-generalis row, which rules the pair. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 10, proposed by the translator). |
+| circumstancie aggravantes | aggravating circumstances | the editor's note keys on the phrase. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 10, proposed by the translator). |
+| perplexus | perplexed | the moralists' perplexity, caught where either course is a sin; C note. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 10, proposed by the translator). |
+| liberacio iusticie | the deliverance of justice | translated as printed; perhaps libracio (weighing); C note. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 10, proposed by the translator). |
+| discolus | froward | beside the ruled discolisare (turn froward); Douay 1 Pet. 2:18. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 10, proposed by the translator). |
+| pseudo-episcopi | pseudo-bishops | beside the ruled pseudocardinales (pseudo-cardinals). Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 10, proposed by the translator). |
+| meridiana seduccio | the noonday seduction | after the ruled demonium meridianum (Ps. 90:6). Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 10, proposed by the translator). |
+| inviscare | lime (catch with birdlime) | the priesthood caught by these modes. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 10, proposed by the translator). |
+| episcopus animarum | the bishop of souls | Christ, 1 Pet. 2:25 (Douay). Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 10, proposed by the translator). |
+| sacerdos extraneus | a strange priest | tagged under the extraneus row (strange); also extranei 125.20. Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 10, proposed by the translator). |
+| ficcio | fiction | the second evasion; beside the ficticia row (fiction). Ruled 2026-12-25 (coordinator, delegated; *Blasph.* wave 10, proposed by the translator). |
 | inercia | ineptitude | Want of skill (*in-ars*), of an argument (*patet inercia … concludere*, "it is plainly inept to conclude"); not *accidia* "sloth". Ruled 2026-12-01 (coordinator, delegated; *Apost.* stage 9, R04). |
 | emuli (Scripture's) | opponents | The opponents of Scripture (44-h). Ruled 2026-11-24 (coordinator, stage 9). |
 | perplexus | perplexed | The moral-theology sense: bound to sin whichever way one turns. Ruled 2026-09-28. |

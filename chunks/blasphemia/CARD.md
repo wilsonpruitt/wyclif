@@ -260,6 +260,7 @@ set `status: translated`; lint; report.
    Wave 7 (05-c–06-b): *tortor* torturer · *simialis* apish · *angariare* compel (Douay 'force') · emendation *abbatis* 78.35 (ours; editor's margin, cf. 88.2) · 82.33 *elacionem* kept (BC *eleccionem*, T note) · full list in GLOSSARY.
    Wave 8 (06-c–07-b): *peripsimata* offscourings (Douay) · *superintendens* overseer · *legius* liege · *consensus sextuplex* sixfold consent · 98.10 [excommunicates] supplied (ours, T note) · 101.18 *prescitus ignorat* = plate · full list in GLOSSARY.
    Wave 9 (07-c–08-a): *penitencia* penance throughout chs. VIII–XI (sacrament and sorrow alike; C note at 111.6) · *auriculacio* whispering in the ear · bt slips fixed on the plate 106.11, 107.30 *seduccione*, 107.31 *maledicciones* · full list in GLOSSARY.
+   Wave 10 (08-b–08-d): *penitenciarius* penitentiary · *penitencia pecuniaria* money penance · *discolus* froward (Douay) · emendation *ecclesia* 126.32 (ours) · 122.5 BC *5°* read (T note) · full list in GLOSSARY.
    Expected and without rows yet (render sensibly, untagged, propose): *possidere / possessio*, *proprietas*
    (ownership), *usus / usufructus*, *communicacio bonorum*, *tyrannus*, *servitus*, *excommunicacio*,
    *dotacio*. The argument turns on **who holds what *iuste simpliciter* and who *civiliter* or
