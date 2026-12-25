@@ -68,3 +68,36 @@ Six paragraphs. Connectives accounted for: *enim* "for"; *sed* ("but", and "now"
 1. Rows 4, 12, 26: the wave 44, 46 and 47 rows were ruled after these chunks were translated; the tags and the "(no row)" notes (25-d nn. 2, 11, 17; 25-a n. 8) have not caught up. If the coordinator prefers to leave the wave rows untagged, as the `status innocencie` row says "recurring; untagged", the three "(no row)" notes should still be reworded to "its row".
 2. A key for `ignorancia negacionis / affectata`, `oculus nequam`, `volicio confusa`, `flagicium` follows the lower-case hyphen rule; none contains a space.
 3. `redarguere-of` (row 21) is the volume's existing key; the card lists it (Wave 27).
+
+## Disposition
+
+Verified and applied 2026-12-24 (Opus, stage 9). Every row read against the `>` Latin and the English in the chunk. Python exact replacements (each old string found exactly once; `>` lines checked unchanged). Lint after: the six chunks, 0 problems each. No note added or removed; numbering unchanged; where a row asked for a new note, the matter went into the existing note for that sentence. Not committed. Result: **17 applied, 7 adjusted, 2 rejected.**
+
+1. 25-d — **applied**: "But [one may posit]{g:est-dare} in man …" and "and so one may not posit an evil God"; n. 4 records the *est dare* row for both.
+2. 25-d — **adjusted**: English as proposed ("the good that is converted"); the doubt (the good the penalty is turned into, or the good convertible with it, *convertibiliter*) went into n. 5, not a new **C** note.
+3. 25-d — **adjusted**: n. 4 now says "*[Sin]*: our supply; *sit* has no subject in the Latin". [God] and [he is] were left: n. 5 already says "the subject (God) is understood; our construal".
+4. 25-d — **applied**: tagged at first occurrence: ignorance of negation / affected ignorance (`ignorancia-negacionis`), efficient cause, peccability, wrath, gluttony. Also spiritual lechery (`luxuria-spiritualis`, in place of the bare `luxuria` tag). Notes 2, 11 and 17: "(no row)" changed to "(its row)".
+5. 25-d — **applied**: "to [apostatize]{g:apostasia}".
+6. 25-d — **adjusted**: tagged with `{g:criminaliter}`, the row's own adverb form, not `crimen`. n. 14 already names the *crimen* row.
+7. 25-d — **applied**: `{g:volicio-confusa}`; n. 16 now cites the *volicio confusa / distincta* row, not *volicio* + *noticia confusa*.
+8. 25-d — **adjusted**: the **T** note on *primo peccaverant* ("in [their] first [sin]" are our supplies; the bare Latin gives "had first sinned in every kind of sin") went into n. 16, the note for ¶4.
+9. 24-i — **applied**: "Ignorance, indeed, [infects]{g:inficere} the will." n. 9 records *quidem* "indeed", not "for".
+10. 24-i — **applied**: "and to learn mildness and humility from him who is charity".
+11. 24-i — **adjusted**: "given to [the one serving]", not "given to him". After "wills that he be served", a bare "him" would read as God. *Sibi* refers to the server implied in *serviatur*, so the bracket now marks that construal (singular, no distribution); n. 7 says so.
+12. 24-i — **applied**: tagged at first occurrence: evil eye, singleness, wickedness, damnable ignorance (its first occurrence is at the end of ¶1, 543, so it is tagged there), invincible, crass and supine, on purpose (Job 34:27, `industria`), of set purpose (`studium`). Notes 3, 9, 11 and 18 now point to the rows.
+13. 24-b — **adjusted**: "of which the sinner is not absolved through contrition on the way" ("through", not "by"). The other construal and its contradiction of the first opinion (24-a ¶1) went into n. 9, not a new **C** note.
+14. 24-b — **applied**: "is [incompatible]{g:repugnare} with the grace of predestination" and at 521 "nor does this seem more incompatible than". Recorded in n. 17.
+15. 20-a — **applied**: "two-part: namely, these say that"; n. 1 notes *ut* as "namely", not a reason.
+16. 20-a — **applied** (coordinator ruling 2, following tome 1 R01 row 10): "And that argument carries full conviction for me."; recorded in n. 8.
+17. 20-a — **applied**: "Every such whole, indeed, ought to be more perfect than its part."; recorded in n. 14.
+18. 24-a — **applied**: "any sin [incompatible]{g:repugnare} with the …" and at 513 "every sin incompatible with a degree of grace is incompatible with grace". Recorded in n. 2.
+19. 24-a — **applied**: "uncertain whether he was in mortal sin continually". n. 15 changed to match: "*cum* for *utrum*, as the ground that follows shows; literally 'when'".
+20. 24-a — **rejected** (coordinator ruling 1): *Ista autem* opens the minor of a modus tollens whose conclusion is left unstated, as n. 21 says, so "Now" may stand.
+21. 24-a — **applied**: `{g:redarguere-of}` (lints: the `redarguere` prefix resolves; same key as civ-dom-1 38-c, 39-c).
+22. 24-a — **applied**: `[final impenitence]{g:inpenitencia-finalis}` at the first occurrence (512) only; n. 2 names the row.
+23. 25-a — **applied**: "that [original sin]{g:peccatum-originale} is the formal lack of original justice owed". n. 12 adds "*Carencia formalis*: *formalis* is taken with *carencia* … as Scotus's *formaliter carentia*".
+24. 25-a — **adjusted** (the error row): "if by right this is from a nature [able to sin]{g:peccabilis}". This is the row's own wording, without "peccable" and without the bracketed alternative. The place is corrupt and translated word for word, but the construal does not rule out the row, so the row is followed. n. 17 adds "*Peccabili*: 'able to sin' (the *peccabilis* row), not 'sinful'".
+25. 25-a — **rejected** (coordinator ruling 1): *per consequens* plainly concludes from the *sed non docetur* step (no remission shown, so no original sin needed), so "Now" stands. n. 15's "the step on which *per consequens* rests" stays.
+26. 25-a — **applied**: tagged at first occurrence: privation, vice, fault, offence, shameful deed, original sin (the first is in ¶2, 564). Also efficient cause and originally, from the later-ruled list. n. 8: "*flagicium*, which has no row" changed to "*flagicium* 'shameful deed' (its row …)".
+
+Proposals 1–3: done as above. All four "(no row)" notes named (25-d nn. 2, 11, 17; 25-a n. 8) are reworded. The remaining "(no row)" in these six chunks, 25-d n. 9 *incertantes*, is true: GLOSSARY has no row for it. The later-ruled V2 candidates for these chunks are in `_closeout/later-ruled-V2-RESULTS.md`.
