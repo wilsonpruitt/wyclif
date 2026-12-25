@@ -69,7 +69,7 @@ Nor is there any reason why a [sturdy beggar]{g:mendicus-validus} should be cons
 
 [^4]: **S/T.** Acts 23:6, "I am a Pharisee, the son of Pharisees"; AC read *20* (209.4). *Tamen* is the editor's; all the MSS read *cum* (209.2). *Reprobavit*: singular, Christ.
 
-[^5]: **S/T.** *Maioritate meriti*: the second claim, *meriti maioracio* in progress (206.32). *Anzhelmus*: Anselm, named before the tree-and-fruit figure that follows, which is told as his (Eadmer, *De S. Anselmi similitudinibus*; LEDGER F14b-2). A reads *miti* for *meriti* (209.5) and *intenditur* for *accenditur* (209.9); AB read *fratrifactio* (209.10).
+[^5]: **S/T.** *Maioritate meriti*: the second claim, *meriti maioracio* in progress (206.32). *Anzhelmus*: Anselm, named for a denial: neither he nor any other teaches that being of such an order of itself kindles more charity. The tree-and-fruit figure that follows is in fact his, though Wyclif does not name its author (Eadmer, *De S. Anselmi similitudinibus* c. 84, *Similitudo inter monachum et arborem*, PL 159, 655B–656A: the monk gives God *arborem totam … cum fructu*, the secular only some of the fruit; LEDGER F14b-2, verified). A reads *miti* for *meriti* (209.5) and *intenditur* for *accenditur* (209.9); AB read *fratrifactio* (209.10).
 
 [^6]: **C/T.** *Singularis penitencia*: the orders' special austerities; A reads *secularis* (209.11). *Pocione aque*: the Muslims' abstaining from wine. *Arborem … fructum*, italicized by the editor: the religious gives God the tree, himself, by his vow; the secular only its fruit. *Incollorata*: without colour (*color*), with no plausible ground. A reads *creatura* for *creata* (209.21).
 
@@ -89,7 +89,7 @@ Nor is there any reason why a [sturdy beggar]{g:mendicus-validus} should be cons
 
 [^14]: **S/C/T.** Matt. 23:15, italicized by the editor; Wyclif omits "scribes and Pharisees, hypocrites" and has *qui* for *quia*. B reads *21* for *23* (211.29). *Doce quod fingitur … legem pone*: the two things the friars must prove, the conversion they allege and its lawfulness from the gospel; the next sentence denies both.
 
-[^15]: **S/C/T.** *Validus mendicus*: the able-bodied beggar whom the statutes punish (the Ordinance of Labourers, 1349; LEDGER F14b-4). *A pari*: from the equal. *Thess. 2°*: 1 Thess. 2:9, "working night and day, lest we should be chargeable to any of you" (2 Thess. 3:8–10 is the same matter); Acts 20:34. *In maioritatem obediencie*: the greater degree of obedience (the *maioritas obediencie* row). *Temptativa*: tempting God (Deut. 6:16). C reads *sonuerit* (211.37) and *allegittia* for *illegitima* (211.40).
+[^15]: **S/C/T.** *Validus mendicus*: the able-bodied beggar whom the statutes punish (the Ordinance of Labourers, 1349, 23 Edw. III: c. 1 sends to gaol the able man without means who will not serve; c. 7, on the *validi mendicantes* who refuse to labour, forbids alms to them; LEDGER F14b-4, verified). *A pari*: from the equal. *Thess. 2°*: 1 Thess. 2:9, "working night and day, lest we should be chargeable to any of you" (2 Thess. 3:8–10 is the same matter); Acts 20:34. *In maioritatem obediencie*: the greater degree of obedience (the *maioritas obediencie* row). *Temptativa*: tempting God (Deut. 6:16). C reads *sonuerit* (211.37) and *allegittia* for *illegitima* (211.40).
 
 ## Transcription notes
 
