@@ -47,7 +47,7 @@ page	pos	rule	forms	reading	note
 102	88	AGREE	bt=nulia | fordham=nulla | vote=nulla	nulia	print reads nulia (dotted i after l; kept as printed, probable misprint); fordham/vote say nulla - low doubt on ink, real doubt whether it is damaged type
 102	251	AGREE	bt=ironice | fordham=irronice | vote=irronice	irronice	print irronice, two r
 106	79	AGREE	bt=maledicciones | fordham=malediccionem | vote=malediccionem	malediccionem	print malediccionem
-107	209	SUB	bt=malediccones | fordham=maledicciones | vote=notwitlsta15ing	malediccionem	print malediccionem
+107	209	SUB	bt=malediccones | fordham=maledicciones | vote=notwitlsta15ing	maledicciones	print maledicciones (coordinator plate n0150, 2026-12-25)
 111	0	BT-ONLY	bt=CAPITULUM OCTAVUM. | fordham= | vote=	CAPITULUM OCTAVUM.	print = bt
 112	175	SUB	bt=ad | fordham= | vote=ac	ad	print = bt
 113	265	SUB	bt=consequens | fordham=con | vote=li uses	consequens	strip box on wrong line; consequens is on p113 line 17 ("per consequens non est")
