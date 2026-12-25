@@ -134,6 +134,17 @@ same foot check on tome 1 (live) cost ≈ 0.7M and found the translators' plate 
 ⭐ Lesson: the OCR apparatus must be checked against the plates page by page BEFORE briefs are cut (a 900-px contact-sheet
 scan by Sonnet costs ≈ 0.3M per 300 pp.); a brief with no foot reads as "this page has no foot".
 
+**Measured on *De blasphemia* (2026-12-25, in session):** 288 pp., ~79k Latin words, 71 chunks (18 chapters).
+Agent tokens, approximate (per-agent reports; waves 1–14 estimated at the rate of 15–22), coordinator not counted:
+translation (22 waves, Opus, 3–4 chunks each, every page foot read on the plate) ≈ 6.8M; per-wave checks (ledger Opus
+≈ 4.0M, connectives Sonnet ≈ 2.1M) ≈ 6.1M; close-out ≈ 1.6M (spot four-class reading of the 18 longest chunks, Sonnet
+≈ 0.73M, ~45 rows, 1 error; Opus verify-and-apply ≈ 0.5M; later-ruled sweep ≈ 0.27M, ~9 English changes, ~50 tags;
+headnote sources ≈ 0.1M). **Total ≈ 14.5M ≈ 50k per page ≈ 183 per Latin word**, B+ Latin (stages 2B–6) not counted.
+Cheaper than tome 2 because the page feet were read from the plates before the briefs were cut (tome 2's lesson), so
+no foot-completion pass was needed. ⭐ Lesson: `coord.py`'s duplicate guard compares exact lemmas, so a plural row
+(*cristicole* beside *cristicola*) slipped through with a different rendering; and `chapters.py` drops a mid-chapter
+`## ` rubric from the Latin (270.23).
+
 At that rate: **Tier 1 (~4,400 pp.) ≈ 215M; whole corpus (~12,000 pp.) ≈ 590M.** That is ~10× the
 estimate below. Why it is higher:
 - NOT the context files: measured 2026-09-29, card ~2k + glossary ~6k + scaffold 3–9k = ~11–17k tokens per
