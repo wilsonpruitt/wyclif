@@ -1,0 +1,24 @@
+# Wave 3 ledger rows (De blasph.)
+
+| id | chunk / note | claim | status | how |
+|---|---|---|---|---|
+| F02a-1 | 02-a n. 7 | Aquinas, ST III q. 76 a. 7: Christ's body cannot be seen in the sacrament by any bodily eye | editor | Dziewicki foot 21.12, quoted in the note |
+| F02a-2 | 02-a n. 13 | ut dixi in tractatu de Eukaristie: the consecrated bread is the body in figure not in nature, sacramentally not substantially = Wyclif, De eucharistia | to-verify | find the place in De eucharistia (chunks/eucharistia, Loserth) where the formula in figura non in natura / sacramentaliter non substancialiter stands |
+| F02a-3 | 02-a n. 15 | secundum Jeronimum, tractant fabrilia fabri = Jerome, Ep. 53.6 (Horace, Ep. II.1.115-16) | editor | Dziewicki foot 23.13 gives Horace, perhaps through Jerome, and De apost. p. 171; the Jerome locus as verified at A13b-2 (PL 22, 544) |
+| F02b-1 | 02-b n. 1 | ut dixi alias = De apostasia p. 69, l. 37: not a colour but blasphemy that whatever the Roman pontiff instituted is just | verified | 2026-12-24. Editor's foot 23.16 (plate-read entry); read chunks/apostasia/wyc-apostasia-05-b.md, end of p. 69 (sic non est color sed blasfemia, quod si Romanus pontifex quicquam instituit, tunc est iustum) |
+| F02b-2 | 02-b n. 2 | Innocent III rebuked the emperor because he would not exalt his patriarch according to worldly glory | to-verify | identify the emperor and patriarch (Latin empire of Constantinople after 1204? or Alexius III); cf. De apost. near p. 69 |
+| F02b-3 | 02-b n. 2 | King John's tribute of 1213: 1000 marks yearly (700 England, 300 Ireland), against Wyclif's nine hundred | to-verify | from memory; the charter of resignation (Stubbs, Select Charters; Innocent III's letters) |
+| F02b-4 | 02-b n. 2 | ecclesia pape Nicolai secundi = the Roman synod of 1059, Berengar's oath Ego Berengarius | to-verify | Wyclif's identification elsewhere (Kprolc-2; De apost. 14-d sub Nicolao II); the interval to Innocent III (1215) c. 156 years, against circiter centum annis |
+| F02b-5 | 02-b n. 3 | primo decretalium capitulo Firmiter = X 1.1.1 (Lateran IV, c. 1) | editor | Dziewicki foot 23.30 (Decr. Grat. lib. I, tit. 1, c. 1, meaning the Decretals); cf. E17f-1 verified |
+| F02b-6 | 02-b n. 3 | Thomas of Canterbury suddenly changed into another man (1 Kgs 10:6) = Becket's change of life at his consecration | to-verify | from memory; the Becket lives (William FitzStephen, Edward Grim); 1 Kgs 10:6 checked with bible.py |
+| F02b-7 | 02-b n. 4 | capitulo Cum Marthe, de celebracione missarum = X 3.41.6 | to-verify | as E22a-7 / K01e-8 (verified elsewhere); the editor gives no reference here |
+| F02b-8 | 02-b n. 4 | sex genera quantitatis famosa: number, place, time, line, surface, body; Aristotle, Categories 6 lists speech besides | to-verify | Cat. 6, 4b20-25 |
+| F02b-9 | 02-b n. 6 | cantus novellus ecclesie: fit sangwis Cristi merum = Pange lingua, Corpus Christi vespers | editor | Dziewicki foot 25.3 (Breviarium Romanum, in festo Corporis Christi, ad vesperas) |
+| F02b-10 | 02-b n. 12 | Doctor solempnis = Henry of Ghent; aliquitas of bread remaining; De apost. p. 75 l. 32; De eccl. p. 317 | editor | Dziewicki foot 26.28; De apost. 75.32 read this session in chunks/apostasia/wyc-apostasia-06-a.md (Henry of Ghent, aliquitas panis; A06a-11 verified); cf. B07a-3 |
+| F02b-11 | 02-b n. 12 | grossus decretista, glosator ordinarius: the bread remains, though men do not know where it goes = the ordinary gloss on the Decretum (De cons. D. 2) | to-verify | Glossa ordinaria (Johannes Teutonicus) on De cons. D. 2, likely c. 55 Qui manducant or near the Ego Berengarius canons; Friedberg prints no gloss |
+| F02b-12 | 02-b n. 14 | secundum Augustinum jam cessant miracula = De vera religione 25.47 | to-verify | from memory; also De civ. Dei XXII.8 and Retract. I.13.7 (where Augustine qualifies it) |
+| F02c-1 | 02-c n. 3 | posicio que est differencia quantitatis: quantity with and without position of parts, Aristotle, Categories 6 | to-verify | Cat. 6, 5a15-37 |
+| F02c-2 | 02-c n. 9 | sicut canis comedit corpus Cristi, sic sacerdos in penam penitencie combureret: the canonical case of a host eaten by an animal, its remains burned | to-verify | Gratian De cons. D. 2 c. 94 (Qui bene non custodierit) and c. 27; Peter Lombard Sent. IV d. 13 (quid sumit mus) |
+| F02c-3 | 02-c n. 10 | decretum Ego Berengarius = De cons. D. 2 c. 42 | editor | Dziewicki foot 30.10; cf. Kprola-3 verified |
+| F02c-4 | 02-c n. 10 | decretum beati Ambrosii, Omnia quecunque = De cons. D. 2 c. 74 | editor | Dziewicki foot 30.14; cf. K02a-7 verified |
+| F02c-5 | 02-c n. 12 | Cristus habet multa corpora in figura (ut loquitur beatus Jeronimus): Jerome's twofold flesh of Christ | to-verify | Jerome, Comm. in Eph. 1:7 (PL 26, dupliciter vero sanguis Christi et caro intelligitur); cf. De cons. D. 2 c. 49 |

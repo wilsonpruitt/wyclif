@@ -253,6 +253,7 @@ set `status: translated`; lint; report.
    Wave 20 (17-d–17-e): *centonisare* make a cento · *cathegorice / sincathegorice* categorematically / syncategorematically · *reduplicare* reduplicate · *magnitudo virtutis* greatness of power · emendations after Rupert/Prudentius 248.26, 249.11, 249.33–34 (ours) · full list in GLOSSARY.
    Wave 1 (01-a, first-chunk review): *anticristus* Antichrist (capital) · *carte plumbate* leaden charters (bulls) · *complices* accomplices · *effeminati* the effeminate (Isa. 3:4) · *costree* = Chosroes (editor) · 4.33 B *20°* read (T note) · full list in GLOSSARY.
    Wave 2 (01-b–01-e): *fideles fratres* faithful friars (C note: brethren) · *Ecclesiastici 5* = Eccles. 5:3 (English keeps Wyclif's title, note) · 16.8 stray ‘ removed (ink fleck, plate) · full list in GLOSSARY.
+   Wave 3 (02-a–02-c): *grossus decretista* crude decretist · *logica baptiste* (see GLOSSARY) · *cantus novellus* new chant · editor's emendations *numinis* 25.31, *obiurgavit* 23.18 kept as printed (T notes) · full list in GLOSSARY.
    Expected and without rows yet (render sensibly, untagged, propose): *possidere / possessio*, *proprietas*
    (ownership), *usus / usufructus*, *communicacio bonorum*, *tyrannus*, *servitus*, *excommunicacio*,
    *dotacio*. The argument turns on **who holds what *iuste simpliciter* and who *civiliter* or

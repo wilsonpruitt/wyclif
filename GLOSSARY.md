@@ -2538,6 +2538,17 @@ otherwise.
 | claves sciencie | the keys of knowledge | under the claves row; Luke 11:52 the key of knowledge. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 2, proposed by the translator). |
 | detinens | the one who withholds | withholder of what the pope claims, beside subtrahens 17.24. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 2, proposed by the translator). |
 | minera (blasfemie) | the mine (of blasphemy) | the vein where blasphemy lies, answering radix 2.28. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 2, proposed by the translator). |
+| consentaneus | consenting | the first of the branches of blasphemy; 01-e rendered consentanei at one with; a row would fix one word. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 3, proposed by the translator). |
+| coniuracio | conspiracy | the third of the devil's meanders, in malo sub apparencia boni coniuracio. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 3, proposed by the translator). |
+| depravacio / depravare (legis Cristi) | the depraving / deprave | the corruption of scripture's sense by the doctors; kept apart from pravitas (heretical depravity). Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 3, proposed by the translator). |
+| lex pape contenciosa | the pope's contentious law | the canon law as the law of suits, against God's law. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 3, proposed by the translator). |
+| dimensivus (ydemptitas dimensiva) | dimensive | beside dimensionaliter and dimensiones interminate. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 3, proposed by the translator). |
+| intricacio / intricare | entanglement / entangle | the third of the three ways the friars lead the church astray; intricaciones sophistice has a row, the bare form none. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 3, proposed by the translator). |
+| cantus novellus | the newer chant | Pange lingua; by analogy with novella ecclesia, the newer church. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 3, proposed by the translator). |
+| grossus (decretista) | gross | blunt, unsubtle; the ordinary glossator of the Decretum. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 3, proposed by the translator). |
+| numen (aliquid numinis) | something of the divine power | the print's reading against ABCD minimis. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 3, proposed by the translator). |
+| a pari | from the equal | the bare form of the a maiori vel pari row, untagged here. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 3, proposed by the translator). |
+| logica baptiste / logica divina | the logic of the Baptist / the divine logic | Wyclif's name for tropical predication: John denies he is Elias in person, Christ grants he is Elias in figure. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 3, proposed by the translator). |
 | inercia | ineptitude | Want of skill (*in-ars*), of an argument (*patet inercia … concludere*, "it is plainly inept to conclude"); not *accidia* "sloth". Ruled 2026-12-01 (coordinator, delegated; *Apost.* stage 9, R04). |
 | emuli (Scripture's) | opponents | The opponents of Scripture (44-h). Ruled 2026-11-24 (coordinator, stage 9). |
 | perplexus | perplexed | The moral-theology sense: bound to sin whichever way one turns. Ruled 2026-09-28. |
