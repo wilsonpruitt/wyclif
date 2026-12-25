@@ -138,3 +138,18 @@ connective checks as on earlier volumes). Push to `main` and the deploy each sti
 - ⚑ For the 17-c translator (wave 21): 267 *pedagium regi pro populo* = the 1380 poll tax; point back to 13-a n12 (F13a-5).
 - ⚑ CLOSE-OUT: *locucio* row "locution" vs *locucio tropica* "tropical speech" (wave 19 props) — reconcile. 249.37–250.1 print repeats *tem* across the page (translated once; noted in 16-c).
 - ⚑ chapters.py drops a mid-chapter `## ` rubric from the Latin (only case here: 270.23 *Septem inprecaciones*, restored by hand in 17-d). Check other volumes' scaffolds for the same loss.
+
+## Stage 9 log (2026-12-25)
+- Waves 15–22 done (12-d … 18-d): ALL 71 CHUNKS TRANSLATED, each wave with Sonnet connective + Opus ledger check applied.
+  270.23 rubric restored to the Latin (chapters.py had dropped it). 261.9 *bag: ergo* = A *baggo* (Petty Bag), *ergo* not
+  translated. Colophon 288.34–35 = A's (scribe Wstrach, Pentecost 1432; Pollard–Sayle, *Off. reg.* p. xxix).
+- Headnote 01-a: dating 1381 or early 1382 (*De simonia* Intro. 1898; SEP cf.; Thomson not reachable), Despenser sentence,
+  Netter (*Doctrinale* vols. I–II; Blanciotti's index cites *De blasph.*). 10-b: Grosseteste *Dictum* 108 in nn. 3, 4, 5, 9.
+- Spot four-class reading of the 18 longest chunks (R01–R03, Sonnet): 44 rows, 1 error (09-a scapegoat *ipsum*) → Opus
+  verify-and-apply: R01 6/2/3, R02 6/6/1, R03 14/5/1 (applied/adjusted/rejected); 17-c ¶5 cause reversed, fixed.
+- Later-ruled sweep (`_closeout/later_ruled.py`, 211 candidates in lists A, B, V1, V2): ~10 English changes, ~60 tags.
+- GLOSSARY: *locucio* clash ruled (Augustine's pair under *locucio*; *locucio tropica* stays); *curatus* covers bare
+  *curatores*; *cristicole* "Christians" conformed to *cristicola* "worshipper of Christ"; 04-a *questores* = pardoners.
+- Site: entry in build.py (works, READ_NOW, home card, "Ten are ready", F ids in scrub); glossary tooltips now strip
+  CONTEXTUAL site-wide. Local build: 71 chunks, 288 page anchors. PLAN cost row written (≈ 14.5M).
+- ⭐ STAGE 9 DONE. Next: Wilson's OK to push, then a separate OK to deploy.
