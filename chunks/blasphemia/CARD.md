@@ -270,6 +270,7 @@ set `status: translated`; lint; report.
    Wave 17 (14-c–15-b): *subdefalcare* cut down · *febris ethica / effimera* hectic / ephemeral fever · *plebs extraordinaria* the irregular folk · *membrum spermaticum* seminal member · *persona collecta* corporate person · readings against the print 212.9, 219.28, 221.7, 217.27 (T notes) · full list in GLOSSARY.
    Wave 18 (15-c–15-e): *iudicium topicum* probable judgement · *paganismus* paganism · *minister generalis* minister general · *graduare* take a degree · *perquirere* acquire (CONTEXTUAL, not land-law 'purchase') · *mortificacio* mortification (CONTEXTUAL) · 234.5 B *93* read (T note) · full list in GLOSSARY.
    Wave 19 (16-a–16-c): *pilliatus / pilliacio* capped / capping · *acceptor personarum* respecter of persons · *ministrallus* minstrel · *conventiculares* conventiclers · emendations (ours, T notes) 250.3 *condempnarent*, 251.29 *comederet* · full list in GLOSSARY.
+   Wave 20 (16-d–17-b): *aqua benedicta* holy water · *baiulus* holy-water bearer · *panis benedictus* blessed bread · *clerici extraordinarii* irregular clerks · *actores domorum* house-agents · Rom. 11:34 'the sense of the Lord' for Douay's 'mind' (G note: the argument turns on *sensus*) · full list in GLOSSARY.
    Expected and without rows yet (render sensibly, untagged, propose): *possidere / possessio*, *proprietas*
    (ownership), *usus / usufructus*, *communicacio bonorum*, *tyrannus*, *servitus*, *excommunicacio*,
    *dotacio*. The argument turns on **who holds what *iuste simpliciter* and who *civiliter* or
