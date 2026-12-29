@@ -77,7 +77,7 @@ And as to the reason to the contrary, [the answer is]{g:dicitur} that all these 
 
 [^2]: **T/S.** The print has *Nullam quidam scienciam*, "no knowledge, some men", which does not construe, and no variant is noted; we translate *quidem*, "for" (our emendation). *Prius*: Buddensieg refers to the ends of chapter 6 and chapter 1. *Homini* is BCD; AHαβ have *hominum*, "the piety of men".
 
-[^3]: **C/T.** *Conviventi*, one who lives with others: a member of the same house, or a neighbour in need of no gift. AB and a corrector of β have *convincenti*, "to one who prevails". *Ipsa sibi noceant*: *sibi* is taken of the receiver; it may be the givers, "to themselves".
+[^3]: **C/T.** *Conviventi*, one who lives with another, here taken as a member of the same house. AB and a corrector of β have *convincenti*, "to one who prevails". *Ipsa sibi noceant*: *sibi* is taken of the receiver; it may be the givers, "to themselves".
 
 [^4]: **S/C.** Gal. 6:5, "For every one shall bear his own burden." The paragraph is the objection. It is answered twice: in ¶7, where the whole order's punishment is a help to it, and in ¶9, where the case of the church is said to be different.
 

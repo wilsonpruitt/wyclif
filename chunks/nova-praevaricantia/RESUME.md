@@ -8,3 +8,6 @@ Deploy HELD until the whole volume is done; pushes need his own OK.*
 - Wave 1 (01–04) DONE and read 2026-12-29 (241k). Wave 2 = 05–08 out.
 - Wave 2 (05–08) DONE and read 2026-12-29 (282k); all eight chapters translated. Out: connectives (Sonnet, W = all), ledger check (Opus, W = all).
 - Connectives, W = all, DONE 2026-12-29 (Sonnet 114k): 77 occurrences, 77 right, 0 changes, 6 doubtful left.
+- ✅ DONE 2026-12-29. Ledger 36 rows: 20 verified, 15 editor, 1 untraced (QC01-5, the mnemonic verses); 8 note changes applied (Netter read: he
+  quotes chs. 4 and 7). Later-ruled sweep clean. Site entry added, built locally, `leakcheck.py` clean. Cost 1.36M agent tokens (transcription 495,
+  translation 523, connectives 114, ledger 223). Not pushed, not deployed.

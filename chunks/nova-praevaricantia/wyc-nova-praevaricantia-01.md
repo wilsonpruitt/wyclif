@@ -27,7 +27,7 @@ The two lines of scrambled words above chapter 1, *lipextic vrebum …*, are no 
 
 **The move.** Wyclif first makes the commandments every Christian's business and shows that to break one is to break all. He answers those who say that nobody can keep them. Only then does he use them as a measure, commandment by commandment, for the pope, the monks, the canons and the friars, and at the end for simple believers.
 
-**Where it is answered.** Buddensieg lists Netter's *Doctrinale* II, c. 34, as naming the tract, under the title *De praevaricantia sectarum* (p. 112); we have not read the place [verify] (LEDGER QC01-3). No English translation is known.
+**Where it is answered.** Thomas Netter answers it in his *Doctrinale*, under the title *De praevaricantia sectarum*: II, c. 34 (listed by Buddensieg, p. 112), quotes the *refuga* passage of chapter 4 (128.20 ff.) against the pope's power to coerce, and the prologue to book IV quotes chapter 7 (142.18 ff.) on the friars (LEDGER QC01-3). No English translation is known.
 
 ## ¶1 · 116.1–116.5
 

@@ -87,7 +87,7 @@ And as to the confirmation, the answer is that every Christian, and especially a
 
 [^4]: **C.** The quibble passes from "not possible in this life without sin" to "not possible, without qualification": what is denied in a certain respect is taken as denied outright. *Gratis*: for nothing, without cause; we render "wantonly". *Morula*: the short time before death on which the answer rests, resumed in ¶10.
 
-[^5]: **S/C.** Gregory, *Homiliae in evangelia* I, hom. 9, as Buddensieg gives it (Paris 1705, I, 1463 E), who quotes only the first sentence; we carry the quotation on to *racione* (LEDGER QC03-2). The print has *esse* twice, *esse humilior … debet esse*; rendered once. *Primum assumptum*: the first premiss of 122.13–17, that man is bound no less now than in innocence.
+[^5]: **S/C.** Gregory, *Homiliae in evangelia* I, hom. 9, as Buddensieg gives it (Paris 1705, I, 1463 E), who quotes only the first sentence; the second, to *racione*, is also Gregory's (PL 76, 1106; LEDGER QC03-2). The print has *esse* twice, *esse humilior … debet esse*; rendered once. *Primum assumptum*: the first premiss of 122.13–17, that man is bound no less now than in innocence.
 
 [^6]: **S/T.** Paul's rapture: 2 Cor. 12:2. *Unice*, "singly", is AEGH¹; BCAsh have *unite*, "unitedly".
 

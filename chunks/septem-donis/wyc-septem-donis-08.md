@@ -73,7 +73,7 @@ Therefore, by scattering such orders, the [natures]{g:natura} and works of God i
 
 [^3]: **S/C.** Ps. 13:5 (52:6), where the Vulgate has *trepidaverunt timore*. *Mardosum*, for *merdosum*: "dungy", as in *De apostasia* 87.29. *Insurgente* goes with *peccato*; "arising from the sin against the Holy Spirit" is also possible.
 
-[^4]: **R/C.** *Cesaris*: Buddensieg names Henry VII, who died on 24 August 1313 after receiving communion from a Dominican, or Günther of Schwarzenburg; he reports exertion or bad air as causes also given for Henry's death (LEDGER QE08-3). *Ducis Lancastrie*: John of Gaunt. The plot came to nothing, so *occisionem* is a killing planned. Buddensieg connects *quia noluit* with the scene in St Paul's on 19 February 1377 (LEDGER QE08-4).
+[^4]: **R/C.** *Cesaris*: Buddensieg names Henry VII, who died on 24 August 1313 after receiving communion from a Dominican, or Günther of Schwarzenburg; he reports exertion or bad air as causes also given for Henry's death (LEDGER QE08-3). *Ducis Lancastrie*: John of Gaunt. The duke outlived Wyclif, so *occisionem* is a killing planned (LEDGER QE08-5). Buddensieg connects *quia noluit* with the scene in St Paul's on 19 February 1377 (LEDGER QE08-4).
 
 [^5]: **S/T.** John 10:1; 10:10, "The thief cometh not, but for to steal and to kill and to destroy"; 10:9 for Christ the door. *Reseret*, "unlock", keeps the figure: let him disclose it. *Communitatum* is BCH; ADαβ have *comitatum*, perhaps "of counties" or "of companies".
 
@@ -81,7 +81,7 @@ Therefore, by scattering such orders, the [natures]{g:natura} and works of God i
 
 [^7]: **C/G.** *Habitudines glomeratas* (*habitudo* CONTEXTUAL): the conditions, or relations, which are piled up to make an order, as against the persons who stand in them. *Fratrem suum*: his brother in the order, a friar like himself. *Communitatem* is one more object of *occidendo*, answering the communities of ¶5.
 
-[^8]: **C/S.** *Nature* is taken as nominative plural; it may be genitive, "the works of nature and of God". β has *ut*, "as works of God". On the moral virtues, usually called cardinal, Buddensieg refers to the *Trialogus*, pp. 128–129 (LEDGER QE08-5). *Paciendo*: by suffering death, not by inflicting it.
+[^8]: **C/S.** *Nature* is taken as nominative plural; it may be genitive, "the works of nature and of God". β has *ut*, "as works of God". On the moral virtues, usually called cardinal, Buddensieg refers to the *Trialogus*, pp. 128–129 (LEDGER QE08-6). *Paciendo*: by suffering death, not by inflicting it.
 
 ## Transcription notes
 

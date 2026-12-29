@@ -75,13 +75,13 @@ It is granted, therefore, that outside these four there are in each of the three
 
 [^4]: **C/S.** *Onus Cristi leve*: Matt. 11:30. *Ut patet de apostolis*: even they hardly kept Christ's rule entire; Peter's sins are named at 145.18. *Quanto magis*: the comparison is left without its verb, and we supply [would he fail].
 
-[^5]: **S/C.** Exod. 20:17: the ninth and tenth in all, on the neighbour's wife and on his goods. *Rapiunt liberos*: the friars were charged with drawing boys into their orders (LEDGER QC07-6). The bringing-in of the orders is itself the coveting: they take for themselves members of Christ's body.
+[^5]: **S/C.** Exod. 20:17: the ninth and tenth in all, on the neighbour's wife and on his goods. *Rapiunt liberos*: the friars were charged with stealing boys for their orders, by FitzRalph in the *Defensorium curatorum* and by Wyclif again in the *Trialogus*, p. 367 (LEDGER QC07-6). The bringing-in of the orders is itself the coveting: they take for themselves members of Christ's body.
 
 [^6]: **R/C.** *Partem suam spoliant*: carry off as spoil the part they claim; we supply [the church of]. *Signi corporalis*: the visible marks of each order. Buddensieg gives parallels for the habit, in which, it was said, no one dies to be damned (LEDGER QC07-1), for the letters that admit a layman to the friars' merits (LEDGER QC07-2), and for the burials of the rich, which he connects with the trental, thirty masses for the dead with their offerings (LEDGER QC07-3). *Mendicacionibus*: DG have *meditacionibus*, "meditations".
 
 [^7]: **C/S.** *Ideo necesse est …*: the sects' conclusion; the quotation marks are ours. Buddensieg compares *Trialogus*, p. 356 (LEDGER QC07-4). *Superstites*: here the living. *Pictacie*: patches, the later statutes sewn on to the rules. *Regula saracenica*: the Koran, or the Saracens' law, thought of as compiled from many pieces. *Cristus prohibuit*: no place is named; compare Deut. 4:2 and Apoc. 22:18.
 
-[^8]: **C.** *Trium parcium ecclesie*: probably the three estates of the church militant, clergy, lords and commons. Buddensieg refers to the opening of *De Christo et suo adversario Antichristo* (LEDGER QC07-5), which he cites again for the other threefold division, militant, sleeping and triumphant (147.2–6). *Exoneracionem*: relief from the orders and their possessions.
+[^8]: **C.** *Trium parcium ecclesie*: the three estates of the church militant, clergy, lords and commons, since each has its transgressors. The opening of *De Christo et suo adversario Antichristo*, to which Buddensieg refers, divides the church militant so (p. 654), just after the other threefold division, triumphant, militant and sleeping (p. 653; compare 147.2–6; LEDGER QC07-5). *Exoneracionem*: relief from the orders and their possessions.
 
 [^9]: **C/T.** *Tunc* looks forward to *in mortis articulo*: when they should repent, they are held to their error. *Quod*, "that", is DGH¹Ash; ABCE have *que*. *Amorem* takes up *dileccioni dei*.
 

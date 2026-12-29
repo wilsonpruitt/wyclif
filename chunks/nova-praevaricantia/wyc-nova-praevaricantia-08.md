@@ -115,7 +115,7 @@ Here ends the treatise on the new transgression of the commandments. Amen.[^11]
 
 [^6]: **S.** Luke 16:22; 1 Cor. 3:11–15. Wyclif's text of the second departs from the Vulgate in 3:13, "For the day of the Lord shall declare it, because it shall be revealed in fire. And the fire shall try every man's work, of what sort it is": he has no *enim*, and makes *uniuscuiusque opus* the subject of *revelabitur*. The rest is in Douay's wording.
 
-[^7]: **C/R.** *Sentencia* (CONTEXTUAL): the teaching just set out. *Purgatorium sancti Patricii*: a cavern shown in Ireland, to which many miracles were ascribed (LEDGER QC08-4). The Sunday rest of the souls is an old legend (LEDGER QC08-5). *Spiritibus mortuorum*: indulgences applied to the dead are here one of the fables.
+[^7]: **C/R.** *Sentencia* (CONTEXTUAL): the teaching just set out. *Purgatorium sancti Patricii*: a cavern shown in Ireland, to which many miracles were ascribed (LEDGER QC08-4). The Sunday rest of the souls is an old legend, told by Peter Damian (*De abdicatione episcopatus* 3; LEDGER QC08-5). *Spiritibus mortuorum*: indulgences applied to the dead are here one of the fables.
 
 [^8]: **C.** The comparison is of the soul after death with the body in this life, as the Latin has it. *Quin quodammodo sit beata*: the pains never take its assurance away. The *autem* is taken as adversative, after the fables.
 

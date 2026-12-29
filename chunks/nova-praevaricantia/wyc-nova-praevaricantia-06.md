@@ -69,7 +69,7 @@ And this sect hastens to begin that work, since it is reasonable, easy and merit
 
 [^7]: **C/S.** *Laxarent … dimitterent*: potential, "should". *Membra sua*: we take the lords' own limbs, freed from war for lighter work; perhaps their men, as members of their body. *Fideles intrinsecos*: Christians of their own land. The print begins a new sentence at *Cum omnes*, which has no main verb: we join it to what precedes. Matt. 5:44 and 22:39.
 
-[^8]: **S/C.** Buddensieg refers to the Maurist life of Augustine, book IV (LEDGER QC06-3). *Contra legem domini occupata*: Wyclif's description of the goods, not Augustine's. For *donatis* H¹ has *colatis*, "conferred".
+[^8]: **S/C.** The story is in Possidius, *Vita Augustini* 23, where the laity refuse the offer; Buddensieg refers to the Maurist life, book IV (LEDGER QC06-3). *Contra legem domini occupata*: Wyclif's description of the goods, not Augustine's. For *donatis* H¹ has *colatis*, "conferred".
 
 [^9]: **C/T.** *Properat*: the print states as fact what the prayer before it only hopes for; a wish, *properet*, "let this sect hasten", would run better, but no manuscript is reported to have it. *Ut legem suam* is BCDG and AE; we follow Ash, *vel*, "or". H¹ has *nec*.
 

@@ -101,13 +101,13 @@ And the judgement is the same of the four other commandments, here passed over.[
 
 [^5]: **C.** *Citra honorem dei*: "short of God's honour", as far as they can go without trenching on it.
 
-[^6]: **S/T.** *Lincolniensis*: Robert Grosseteste, bishop of Lincoln. Buddensieg had no access to his works, and gives no place (LEDGER QC05-3). *Appropriata ecclesia* is BCGH¹Ash; ADE have *ecclesie*, "the oblations and tithes of an appropriated church". *Artam viam*: Matt. 7:14, "strait is the way that leadeth to life".
+[^6]: **S/T.** *Lincolniensis*: Robert Grosseteste, bishop of Lincoln. The saying, given here by the sense, is from his address to Innocent IV at Lyons in 1250: when parish churches are appropriated to religious, "the perpetuation of the evils mentioned before is made firm" (Brown, *Fasciculus* II, 253–254; LEDGER QC05-3). *Appropriata ecclesia* is BCGH¹Ash; ADE have *ecclesie*, "the oblations and tithes of an appropriated church". *Artam viam*: Matt. 7:14, "strait is the way that leadeth to life".
 
 [^7]: **T/C/S.** *Parvipendit*: the subject is the vicar just named. *Peripsimata*: 1 Cor. 4:13, "the offscouring of all"; here what is worthless in itself yet needed for the pastor's office. *Effundere* is BAsh and E's corrector; CDGH¹ and A have *offendere*, "strike against", and A's corrector *obstruere*, "block up", which would make Antichrist stop the rain. *Fimum*, "dung": the foot reports only *finum* (BCDH¹Ash) and *fumum*, "smoke" (AEG).
 
 [^8]: **C.** *Lapidibus*: the stones of their buildings. *Omnes … non sunt digne*: taken as "none is worthy"; the Latin could bear "not all are". *Patronorum*: the founders whose rule and name each order bears. *Longe lacius quam fideles sparguntur*: over a wider space than the faithful hold.
 
-[^9]: **S/C.** Exod. 20:13. *Si tu occidisti, si iniuste edulium subtraxisti*: an echo, it seems, of the canon *Pasce fame morientem*, "Feed him who is dying of hunger; if you have not fed him, you have killed him" (D. 86 c. 21, the form ours; LEDGER QC05-4). *Plures occidit gula quam gladius* is a proverb (LEDGER QC05-5); compare Ecclus. 37:34, "By surfeiting many have perished". *Parentes et cognacionem*: kin left in want while the goods lie in the abbey.
+[^9]: **S/C.** Exod. 20:13. *Si tu occidisti, si iniuste edulium subtraxisti*: an echo, it seems, of the canon *Pasce fame morientem*, "Feed him who is dying of hunger … if you have not fed him, you have killed him" (D. 86 c. 21, the form ours; LEDGER QC05-4). *Plures occidit gula quam gladius* is a proverb (LEDGER QC05-5); compare Ecclus. 37:34, "By surfeiting many have perished". *Parentes et cognacionem*: kin left in want while the goods lie in the abbey.
 
 [^10]: **S.** *Ydolorum servitus*: Eph. 5:5 and Col. 3:5, as at 120.2; *gula ventris* recalls Phil. 3:19, "whose God is their belly".
 
