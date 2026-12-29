@@ -105,11 +105,11 @@ Therefore, since the simple Christian religion has great force, it seems [probab
 
 [^1]: **C/T.** *Condicio* is the third of the hindrances begun at 468.5. *Virtus* moves from the power of the vow to "by virtue of". *Limitate quamcunque excedere* halts: we take *limitate* for what the rule assigns; D has *usitata limitate*. *Cum* is taken as concessive, giving Wyclif's own verdict against the friars' claim. *Fieri* is a corrector's reading in F; CDEβ have *frater*, "a friar well can".
 
-[^2]: **S/C.** The editor refers "elsewhere" to *De ordine christiano*, ch. 5, where a Christian is to obey such a superior only by the obedience that resists him, and compares Arnold, *Select English Works* I, 82 and 85 (LEDGER QR06a-1). The *sed* brings the minor premiss.
+[^2]: **S/C.** The editor refers "elsewhere" to *De ordine christiano*, ch. 5, where a Christian is to obey such a superior only by the obedience that resists him, and compares Arnold, *Select English Works* I, 82, which has this rule and the poison too, and 85 (LEDGER QR06a-1). The *sed* brings the minor premiss.
 
 [^3]: **T/C.** *Qui … posset* is singular and is taken with the one who subjects himself. *Quam ex eleccione universali* is E's reading, written over an erasure; CDβ have *quamquam ex cumulacione tali*, "although from such a heaping-up". *Universalis*: made by the whole order.
 
-[^4]: **S/C.** *Dominum Armenium* is so in the manuscripts; the editor believes Richard FitzRalph, archbishop of Armagh, is meant (*Armacanus*). The form may come from his *Summa de quaestionibus Armenorum*, which treats future contingents (LEDGER QR06a-2). The sayings of Christ are his predictions; the editor compares Matt. 24:6 ff. *Humanitus*: as a man deceives.
+[^4]: **S/C.** *Dominum Armenium* is so in the manuscripts; the editor believes Richard FitzRalph, archbishop of Armagh, is meant (*Armacanus*). The place is his *Summa de quaestionibus Armenorum* XVI.2 (Paris 1512, fo. 129), from whose title the form may come: he grants that Christ, as man, may possibly have asserted something false of the future, but denies that he could have meant to deceive (*fallere intendebat*) or have sinned, so that Wyclif puts it more strongly than he does (LEDGER QR06a-2). The sayings of Christ are his predictions; the editor compares Matt. 24:6 ff. *Humanitus*: as a man deceives.
 
 [^5]: **S/T.** Matt. 15:14; the question is from Luke 6:39, *nonne ambo in foveam cadunt?* The same thought is in *De religionibus vanis monachorum*, p. 440 (LEDGER QR06a-3). *Talis cecus* has no verb of its own after *quomodo ergo*.
 
@@ -117,7 +117,7 @@ Therefore, since the simple Christian religion has great force, it seems [probab
 
 [^7]: **S/C/T.** For mutual subjection, Eph. 5:21, "Being subject one to another", and 1 Pet. 5:5; the editor refers to 1 Pet. 5:3 and 1 Cor. 3:5. "As Saint Peter commanded" goes with obeying one's subject, not with the refusal. *Oppositum* is the reading of E; Dβ have *omnium*. *Invicem* is EF's; CDβ read *in vitis*, "in their lives".
 
-[^8]: **S/C.** A proverbial verse: the toad complains as the harrow's teeth pass over it one after another (LEDGER QR06a-4). *Dominati* is taken as "masters", those who lord it.
+[^8]: **S/C.** A proverbial verse: the toad complains as the harrow's teeth pass over it one after another. The Anglo-Norman form is *Dehez eient tanz meistres, dist le crapod al herce*; Wyclif seems to use the Latin also in *De ecclesia*, p. 327, where the text is corrupt (LEDGER QR06a-4). *Dominati* is taken as "masters", those who lord it.
 
 [^9]: **C/T.** The *sed* brings the minor premiss closed by *ergo*. *Principalis* agrees with Christ; β has *principalius*, "more principally". Such a man is perplexed because he sins whether he obeys against his conscience or breaks his vow.
 

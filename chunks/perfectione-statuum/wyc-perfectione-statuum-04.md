@@ -107,7 +107,7 @@ From these things it can be clear how, if one of these pseudo-popes puts out the
 
 [^8]: **S/C/T.** 1 Pet. 2:25; Heb. 7:25, "always living to make intercession for us" (*semper vivens ad interpellandum pro nobis*). Wyclif grants the friars' premiss, that the church must have a remedy (464.24), and names Christ as the remedy. *Inconveniens* is what the opponent would count an absurdity; Wyclif welcomes it, as again at 481.1–3. For *cleri*, EF read *tali*, "without such caesarean pomp".
 
-[^9]: **S/T/C.** Matt. 24:23, 26, *nolite credere* and *nolite exire*, "go ye not out"; Wyclif has *nec abire*. For *assequenda*, "to be gathered" or "followed", Eβ read *asserenda*, "to be asserted". The editor refers "touched on above" to p. 461; the medicine is also that of 466.1–3 (LEDGER QR04-2).
+[^9]: **S/T/C.** Matt. 24:23, 26, *nolite credere* and *nolite exire*, "go ye not out"; Wyclif has *nec abire*. For *assequenda*, "to be gathered" or "followed", Eβ read *asserenda*, "to be asserted". The editor refers "touched on above" to p. 461, but no medicine is named there; it is the *medicina sufficiens* of 466.1–3 (LEDGER QR04-2).
 
 [^10]: **T.** *Vincatur*: so D; the print and CEβ have *vitatur*, "unless perhaps it is avoided that such preeminence be destroyed", which is the reverse of what the next sentence counsels.
 

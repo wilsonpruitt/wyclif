@@ -25,7 +25,7 @@ status: translated
 
 **The move.** Wyclif accepts the friars' boast and asks what it commits them to. If a man must choose the better of two goods, each friar must call his own order the best or himself a fool. Perfection is then defined until the boast has no sense left. Then he takes the popes' bulls at their word and draws out what follows: a duty to kill one's brother, and a duty of every friar to leave for the war.
 
-**Where it is answered.** Nine passages were condemned as heretical in the University of Oxford's letter to the archbishop of Canterbury in 1412 (Wilkins, *Concilia* III, 344; LEDGER QR01-3); nothing else of it was printed before 1883. No English translation is known.
+**Where it is answered.** Nine passages were condemned as heretical in the University of Oxford's letter to the archbishop of Canterbury in 1412 (Wilkins, *Concilia* III, 344, nos. 99–107; LEDGER QR01-3); nothing else of it was printed before 1883. No English translation is known.
 
 ## ¶1 · 449.1–449.4
 

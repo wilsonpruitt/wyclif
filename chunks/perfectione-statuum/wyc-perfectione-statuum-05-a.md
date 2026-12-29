@@ -101,7 +101,7 @@ But however it may be with these [quibbles]{g:argucia}, it is certain that the h
 
 [^2]: **T/C.** *Ipsos*: so E; the print and CDβ have *ipsum*, "him", with nothing for it to refer to. Of the three hindrances the first is the gathering of recruits, the second the friars' traditions (469.19), the third obedience to superiors, which has chapter 6.
 
-[^3]: **S/C.** Cf. 1 Cor. 7:7, "every one hath his proper gift from God: one after this manner, and another after that". *Carisma* is such a gift, not the chrism. On friars without measure in number, and burdensome, the editor compares Arnold, *Select English Works* I, 147, 296, 298 (LEDGER QR05a-1).
+[^3]: **S/C.** Cf. 1 Cor. 7:7, "every one hath his proper gift from God: one after this manner, and another after that". *Carisma* is such a gift, not the chrism. The editor compares Arnold, *Select English Works* I, 147 (more friars in one cloister than Christ had apostles) and 298 (children beguiled into the orders before they have discretion); his p. 296, on choosing the worse of two goods, belongs to 450.1–2 (LEDGER QR05a-1).
 
 [^4]: **C/T.** *Religancia*, "binding", recalls the derivation of *religio* (453.11–12). *Ac sic* is so printed; *ac si*, "as if it were regulating", would run more easily. *Divinitus* is ironic: the order acts as if with God's own foreknowledge. For *inductus*, "brought into", the other manuscripts have *indutus*, "clothed in".
 
@@ -111,17 +111,17 @@ But however it may be with these [quibbles]{g:argucia}, it is certain that the h
 
 [^7]: **S.** Matt. 23:15, "you make him the child of hell twofold more than yourselves" (*filium gehennae*); Lev. 24:16. *Seducens*, "leading astray", also keeps its first sense: the boy is led off.
 
-[^8]: **S/T.** Cf. Matt. 15:3. For *consilia*, Dβ have *consimilia*, "the like". The editor compares this passage with the articles condemned in 1412 (Wilkins, *Concilia* III, 344; LEDGER QR05a-2).
+[^8]: **S/T.** Cf. Matt. 15:3. For *consilia*, Dβ have *consimilia*, "the like". This sentence and the next are no. 104 of the articles condemned in 1412, which also has *consilia* (Wilkins, *Concilia* III, 344; LEDGER QR05a-2).
 
 [^9]: **C.** *Iudicium* is here a token or proof (*indicium*), not a judgement. *Posset* is singular: any one friar. *Illusis sensibilibus* is taken as "those deluded by perceptible things"; it could be "by deluded senses".
 
-[^10]: **T/C/S.** "The third" is the third head of 470.9–12, the perverting of the divine order, not the third hindrance. "[Which]" is our supply: the print has *quoad sensibilia necessitatur attendere*, perhaps for *que ad*, "which … to perceptible things". The definition of hypocrisy above recurs in *Trialogus*, p. 432 (LEDGER QR05a-3).
+[^10]: **T/C/S.** "The third" is the third head of 470.9–12, the perverting of the divine order, not the third hindrance. "[Which]" is our supply: the print has *quoad sensibilia necessitatur attendere*, perhaps for *que ad*, "which … to perceptible things". The definition of hypocrisy above recurs in *Trialogus*, p. 183 (*hypocrisis, quae est simulatio sanctitatis*); the editor cites p. 432, *simulata sanctitas, quae est duplex iniquitas* (LEDGER QR05a-3).
 
-[^11]: **S/C/G.** *Sophistam ypocritam dyaboli* could also be "call the hypocrite the devil's sophist", as at 471.16. That the sophist's wisdom is apparent and not real is Aristotle, *Sophistical Refutations* 1 (LEDGER QR05a-4). *Sortes* is the logicians' form of Socrates, their stock example. The puzzle: if he is one he is not, and if he is not he is.
+[^11]: **S/C/G.** *Sophistam ypocritam dyaboli* could also be "call the hypocrite the devil's sophist", as at 471.16. That the sophist's wisdom is apparent and not real is Aristotle, *Sophistical Refutations* 1 (165a21–23; LEDGER QR05a-4). *Sortes* is the logicians' form of Socrates, their stock example. The puzzle: if he is one he is not, and if he is not he is.
 
-[^12]: **S/C.** 2 Cor. 11:14. The first case is seeming holy, the second seeming reprobate: a holy man may be wrongly thought wicked. The editor could not find the saying in Chrysostom (LEDGER QR05a-5).
+[^12]: **S/C.** 2 Cor. 11:14. The first case is seeming holy, the second seeming reprobate: a holy man may be wrongly thought wicked. The saying, which the editor could not find, gives the sense of the *Opus imperfectum in Matthaeum*, hom. 45, on Matt. 23:27 (PG 56, 885): *quod turpe est apparere, turpius est esse; quod autem formosum est apparere, formosius est esse*, what is foul to appear is fouler to be, and what is fair to appear is fairer to be (LEDGER QR05a-5).
 
-[^13]: **S/T.** Perhaps from the *Opus imperfectum in Matthaeum*, which passed under Chrysostom's name (LEDGER QR05a-5). All the manuscripts have *apparere*, where *appare* would be expected; the sense is not in doubt.
+[^13]: **S/T.** The next words of the same homily, which passed under Chrysostom's name: *Ergo aut esto quod appares, aut appare quod es* (LEDGER QR05a-5). All the manuscripts have *apparere* for the homily's *appare*; the sense is not in doubt.
 
 ## Transcription notes
 

@@ -21,6 +21,7 @@
 | Rel. priv. I 01–04, translation | 286 | 7,601 |
 | Connectives, Cruciata and Perf. stat. (Sonnet) | 159 | 7,760 |
 | Ledger check, Cruciata | 281 | 8,041 |
+| Ledger check, Perf. stat. | 350 | 8,391 |
 
 - Order: XIX (*De religione privata* I, authorship doubted) last; its headnote says so.
 - Witnesses: six scans; the column width must be measured on leaves 30–330 only (`witness.py polemical-2 --measure 30-330`), or the two-column index halves it.

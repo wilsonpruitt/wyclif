@@ -115,13 +115,13 @@ Here it ends.[^11]
 
 [^3]: **S/C.** Matt. 11:30. *Apostata* is the friars' name for one who leaves. *Altrinsecus*: they sin both in the order and in punishing those who leave it. *A sibi probabili*: with as much likelihood as they can have. *Plus ponderant* keeps up the figure of the balance.
 
-[^4]: **S/T/G.** Isa. 58:6. *Dissolve*, Douay "loose", is *dissolvere*, "dissolve", in the comment; *colligaciones*, Douay "bands", is there "binding"; *impietatis*, Douay "wickedness", is "impiety". *Sine* is E's reading: CDβ have *cum*, "with the highest authority". The editor marks this sentence as one of those condemned as heretical in 1412 (LEDGER QR06b-1).
+[^4]: **S/T/G.** Isa. 58:6. *Dissolve*, Douay "loose", is *dissolvere*, "dissolve", in the comment; *colligaciones*, Douay "bands", is there "binding"; *impietatis*, Douay "wickedness", is "impiety". *Sine* is E's reading: CDβ have *cum*, "with the highest authority". This, with the two arguments that follow, from Ezekiel and from the old ceremonies, makes nos. 105–107 of the articles condemned in 1412 (Wilkins, *Concilia* III, 344; LEDGER QR06b-1).
 
 [^5]: **T/S/C.** Ezek. 16:49: pride, fulness of bread, abundance and idleness; the verse adds the neglect of the poor. Bundles for burning: Matt. 13:30. *Nunc*: so Fβ; the print and CDE have *nec*, "nor". *Usi* is marked doubtful by the editor; we take it as "having used [them]". *Que est duccio dei spiritu* is obscure: "[against]" is our supply, taking the leading (cf. Rom. 8:14) as what the observance resists; it could describe the Holy Spirit. For the resisting, here and in the next paragraph, Acts 7:51.
 
-[^6]: **S.** The six are in the verse quoted in *De religionibus vanis monachorum*, p. 440: he consents who works with another, defends him, counsels, authorizes, does not help, or does not reprove (LEDGER QR06b-2).
+[^6]: **S.** The six are in the verse that manuscripts add at the end of *De religionibus vanis monachorum* (p. 440, apparatus): he consents who works with another, defends him, counsels, authorizes, does not help, or does not reprove (LEDGER QR06b-2).
 
-[^7]: **S/C.** Mal. 4:2; Matt. 26:7–8, where "the disciples" speak; "some" is from Mark 14:4, and Judas is named in John 12:4. *Perdicio*, "waste", is also the word for perdition. No prophet is named: cf. Isa. 6:5, "Woe is me, because I have held my peace", and Ezek. 3:18 (LEDGER QR06b-3). *Stantes*: the good men who remain in the orders. The next sentence takes up Apoc. 3:19, "Such as I love, I rebuke and chastise".
+[^7]: **S/C.** Mal. 4:2; Matt. 26:7–8, where "the disciples" speak; "some" is from Mark 14:4, and Judas is named in John 12:4. *Perdicio*, "waste", is also the word for perdition. No prophet is named: cf. Isa. 6:5, "Woe is me, because I have held my peace", and Ezek. 3:18, which Wyclif cites together on the duty to speak in *Sermones* IV, no. 7, p. 66 (LEDGER QR06b-3). *Stantes*: the good men who remain in the orders. The next sentence takes up Apoc. 3:19, "Such as I love, I rebuke and chastise".
 
 [^8]: **C/T.** *Inconveniens* is what the friars would call an absurdity, and Wyclif accepts it, as at 466.7–9. *Et resolucio*: the *et* is a corrector's in E.
 

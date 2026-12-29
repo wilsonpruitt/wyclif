@@ -121,7 +121,7 @@ For so it is said that certain [knights]{g:milicia} more than eighty years old a
 
 ## Notes
 
-[^1]: **S/C/T.** The two popes are Clement VII and Urban VI. On the absolution the editor refers to Walsingham, *Historia Anglicana* II, 72–73; on those who hinder the crusade, to Wilkins, *Concilia* III, 177–178 (LEDGER QR03-1). *Concedunt* has no object in the first sentence. *Papa* is the reading of Dβ (CE *papam*). *Frater ille*, "that friar", takes up *curato*: a friar holding a cure is meant, as it seems.
+[^1]: **S/C/T.** The two popes are Clement VII and Urban VI. On the absolution the editor refers to Walsingham, *Historia Anglicana* II, 72–73; the grant itself is at pp. 76–77, and the power to excommunicate those who hinder at pp. 77–78. The leave to take the fruits of a benefice is there too (p. 77): beneficed clerks may go *cum integra perceptione fructuum beneficiorum suorum, acsi personaliter residerent*, as if they resided in person (LEDGER QR03-1). *Concedunt* has no object in the first sentence. *Papa* is the reading of Dβ (CE *papam*). *Frater ille*, "that friar", takes up *curato*: a friar holding a cure is meant, as it seems.
 
 [^2]: **C.** The *sed* brings the minor premiss: each pope licenses the killing of the other's men; all are of one party or the other; so all may be killed.
 
@@ -139,9 +139,9 @@ For so it is said that certain [knights]{g:milicia} more than eighty years old a
 
 [^9]: **C/T.** *Tantum … excellentes*: "so greatly excelling", said in irony; "excelling only in gifts" is possible. *Donis* is D's reading: Cβ have *domis*, "houses", and E *dampnis*, "losses".
 
-[^10]: **S/C.** *Demonium meridianum*: Ps. 90:6; the editor refers to the tract of that name, pp. 417 ff. (LEDGER QR03-5). *Sentencia* is here the position taught. *Capite*: the papacy as head, and the head of the abscess.
+[^10]: **S/C.** *Demonium meridianum*: Ps. 90:6; the editor refers to the tract of that name, pp. 417 ff.; Wyclif applies the verse to the pope in *Supplementum Trialogi*, pp. 452–455 (LEDGER QR03-5). *Sentencia* is here the position taught. *Capite*: the papacy as head, and the head of the abscess.
 
-[^11]: **C/T.** No three perils have been named in the chapter. Probably the three of Ps. 90:5–6 that come before the noonday devil are meant: the terror of the night, the arrow by day, the business that walks in the dark (LEDGER QR03-6). *Reputabant* is the reading of CE; Dβ have *reputabunt*, "will repute", which suits *condempnabunt*.
+[^11]: **C/T.** No three perils have been named in the chapter. They are the three of Ps. 90:5–6 that come before the noonday devil: the terror of the night, the arrow by day, the business that walks in the dark. Wyclif reads the psalm as four perils following in order in the church (*Supplementum Trialogi*, p. 452), and takes the scheme from Bernard, *Sermons on the Canticles* 33.14–16 (*De civili dominio* I, pp. 325–326; LEDGER QR03-6). *Reputabant* is the reading of CE; Dβ have *reputabunt*, "will repute", which suits *condempnabunt*.
 
 [^12]: **C/T.** *Bene* answers the *ve*, "woe", just before, as the editor remarks; Dβ read *Unde*, "hence". *Fidelibus* is taken with the Greeks alone.
 

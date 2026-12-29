@@ -47,7 +47,7 @@ For all those are false prophets in the clothing of sheep who come assiduously t
 
 [^2]: **S/G/C.** 2 Cor. 11:26, *periculis in falsis fratribus* (Douay "in perils from false brethren"); *fratribus* is also "friars", and Wyclif means both. "Adds" joins the two epistles as one teaching. The second *et* is taken as "too": a lying habit makes its wearer a liar.
 
-[^3]: **T/S.** *Prospecto*, "looked into", is CE's; Dβ have *perspecto*, "looked through". *Sua* refers to a friar who studies his own order. The editor marks this as one of the passages condemned as heretical in 1412, and compares the same list for the monster below, 472.13–15 (LEDGER QR05b-2).
+[^3]: **T/S.** *Prospecto*, "looked into", is CE's; Dβ have *perspecto*, "looked through". *Sua* refers to a friar who studies his own order. This paragraph and the sentence on the monster below, 472.13–15, are nos. 102 and 103 of the articles condemned in 1412 (Wilkins, *Concilia* III, 344; LEDGER QR05b-2).
 
 [^4]: **S/T.** Matt. 7:15–16, the last clause given by its first letters only, *a. f. n. e. c. e.*; the Vulgate has no "For". Below, for *probari videtur*, "seems to be proved", E has *probabiliter videtur*, "it seems with probability".
 
