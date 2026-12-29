@@ -53,6 +53,7 @@ construal ("Buddensieg's summary").
 ## Settled in this tract, wave by wave
 
    Wave lines (added by coord.py):
+   **Wave 1 (01–06):** *purgatorium* purging; *obediencia resistiva* resistive obedience; *secta Cristi* sect of Christ, *melior, facilior, securior* better, easier, more secure; *orologium* clock; *sonare in / ad / contra* sound to / toward / against; *devium* by-way; *religiosarcha* religion-founder; *capitaliter contrarius* capitally contrary; Elijah, Elisha; 4 Kings by Douay name, modern in the note; emendations 298.8 *istis adulterinis*, 302.5 *notet fidelis*.
 
 ## The job
 
