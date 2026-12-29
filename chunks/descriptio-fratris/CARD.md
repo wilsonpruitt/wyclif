@@ -44,6 +44,7 @@ construal ("Buddensieg's summary").
 ## Settled in this tract, wave by wave
 
    Wave lines (added by coord.py):
+   *Descr. frat.*: contrived perceptible signs; wedded to.
 
 ## The job
 
@@ -218,9 +219,7 @@ are Wyclif's (often roman, with a degree sign: *Matth. xvii°*); give the modern
 `pilots/wyc-ecclesia-01a.md` (De ecclesia pp. 1–5) is a reviewed model of register and note style: read
 it for that only (it predates some GLOSSARY rulings; **GLOSSARY governs**). **The first chunk, `01`**,
 carries the `## Headnote` for the whole tract (CONVENTIONS §12 order: occasion, text, the work's move, where it is answered; date,
-editor, the seven manuscripts), each unverified claim marked `[verify]`; ~250 words at most. It explains the scribal joke above
-ch. I: *Plexitic de Sanetha Enciosolu* is *Explicit de Sathane Solucione* with its syllables turned about (the colophon of the tract
-before it in the manuscript, which Buddensieg prints here). ⛔ Not the card's summary: "the move" is how the tract *builds* its case.
+editor, the manuscripts), each unverified claim marked `[verify]`; ~250 words at most. ⛔ Not the card's summary: "the move" is how the tract *builds* its case.
 
 ## Transcription notes
 

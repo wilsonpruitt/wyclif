@@ -22,7 +22,7 @@ p. 524 = n0153. First printed there. Four chapters. No English translation is kn
   would not have sent his disciples out but shut them in. II, against *quidam dominus* ("a certain lord / master", the opponent, letter-spaced in print): the
   common Christian religion binds to counsels as well as precepts. III, three claims of the private orders refuted (their worship nobler; Christ and
   the twelve of a private religion; the orders differ only accidentally). IV, that it is easier to be saved in an order; cut and colour of the habit.
-- **The date** (p. 522): no evidence but the pope as *refuga* (535.8), "Urban VI or Clement VII"; his last two or three years. `editor`. ⚠ Our volume I found
+- **The date** (p. 522): no evidence but the pope as *refuga* (533.9 in the text; he cites 535.8), "Urban VI or Clement VII"; his last two or three years. `editor`. ⚠ Our volume I found
   that *refuga* dates nothing (see the GLOSSARY row): report his inference, do not repeat it as fact.
 - **Authorship:** Buddensieg takes this Second Part as genuine, and doubts the First (tract XIX), with which "it is in no way connected"
   (p. 523 n. 1). ⚠ His note 1 on p. 523 is loosely worded in English; the headnote says only the above.
@@ -222,9 +222,7 @@ are Wyclif's (often roman, with a degree sign: *Matth. xvii°*); give the modern
 `pilots/wyc-ecclesia-01a.md` (De ecclesia pp. 1–5) is a reviewed model of register and note style: read
 it for that only (it predates some GLOSSARY rulings; **GLOSSARY governs**). **The first chunk, `01`**,
 carries the `## Headnote` for the whole tract (CONVENTIONS §12 order: occasion, text, the work's move, where it is answered; date,
-editor, the seven manuscripts), each unverified claim marked `[verify]`; ~250 words at most. It explains the scribal joke above
-ch. I: *Plexitic de Sanetha Enciosolu* is *Explicit de Sathane Solucione* with its syllables turned about (the colophon of the tract
-before it in the manuscript, which Buddensieg prints here). ⛔ Not the card's summary: "the move" is how the tract *builds* its case.
+editor, the manuscripts), each unverified claim marked `[verify]`; ~250 words at most. ⛔ Not the card's summary: "the move" is how the tract *builds* its case.
 
 ## Transcription notes
 

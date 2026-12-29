@@ -2917,6 +2917,50 @@ otherwise.
 | reatus (of the persons rebuked) | guilt | as at 24.13; the reatus rows have liability, so untagged. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
 | perfidus (gens perfida) | perfidious | adjective of perfidia perfidy. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
 | prepositum (for propositum) | purpose | a spelling, not the superior of the prepositi row. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| imprecacio (title) | imprecation | card ruling; the inprecacio row has petition, for the seven of De blasphemia; C note. Ruled 2026-12-29 (coordinator, delegated; *Quatt. impr.* wave 1, proposed by the translator). |
+| patulus anticristus | an open antichrist | lower case, a common noun as the plural row. Ruled 2026-12-29 (coordinator, delegated; *Quatt. impr.* wave 1, proposed by the translator). |
+| incola | inhabitant | of the friars as residents under the lords' protection; no row. Ruled 2026-12-29 (coordinator, delegated; *Quatt. impr.* wave 1, proposed by the translator). |
+| de quanto | so far as | the measure of obedience; no row. Ruled 2026-12-29 (coordinator, delegated; *Quatt. impr.* wave 1, proposed by the translator). |
+| racionabilitas | reasonableness | no row. Ruled 2026-12-29 (coordinator, delegated; *Quatt. impr.* wave 1, proposed by the translator). |
+| dissensio (paparum) | dissension | the title says Schism; the word stays dissension beside contencio and discordia. Ruled 2026-12-29 (coordinator, delegated; *Diss. pap.* wave 1, proposed by the translator). |
+| contencio | contention | no row. Ruled 2026-12-29 (coordinator, delegated; *Diss. pap.* wave 1, proposed by the translator). |
+| crucis elevacio; crucis ereccio | the raising of the cross | the crusade; one English for both; cf. the expugnatores row. Ruled 2026-12-29 (coordinator, delegated; *Diss. pap.* wave 1, proposed by the translator). |
+| incolorate | without colour | without pretext of right; C note. Ruled 2026-12-29 (coordinator, delegated; *Diss. pap.* wave 1, proposed by the translator). |
+| sub obtentu (beatitudinis) | for the obtaining of | against sub obtentu, under the pretext of, 575.17; C note. Ruled 2026-12-29 (coordinator, delegated; *Diss. pap.* wave 1, proposed by the translator). |
+| sonare supra; sonare in | amount to; make for | what a thing comes to in sense or effect. Ruled 2026-12-29 (coordinator, delegated; *Diss. pap.* wave 1, proposed by the translator). |
+| precipuus hostis | leading enemy | by the precipui sacerdotes row. Ruled 2026-12-29 (coordinator, delegated; *Diss. pap.* wave 1, proposed by the translator). |
+| os venenatum | the poisoned bone | the endowment of the clergy; no row. Ruled 2026-12-29 (coordinator, delegated; *Diss. pap.* wave 1, proposed by the translator). |
+| ecclesia vians | the church on the road | by the viantes row. Ruled 2026-12-29 (coordinator, delegated; *Diss. pap.* wave 1, proposed by the translator). |
+| vicarius (Satan's) | vicar | the pope as vicar of Satan; the vicarius rows are of God and Christ. Ruled 2026-12-29 (coordinator, delegated; *Diss. pap.* wave 1, proposed by the translator). |
+| thezaurus ficticie | the treasury of [his] fiction | mock of the thezaurus ecclesie row. Ruled 2026-12-29 (coordinator, delegated; *Diss. pap.* wave 1, proposed by the translator). |
+| mendaciter | lyingly | no row. Ruled 2026-12-29 (coordinator, delegated; *Diss. pap.* wave 1, proposed by the translator). |
+| plantacio | planting | Douay plant inside Matt. 15:13; plantaria has plantings. Ruled 2026-12-29 (coordinator, delegated; *Rel. van.* wave 1, proposed by the translator). |
+| petra iusticie | the rock of justice | Christ as foundation; no row. Ruled 2026-12-29 (coordinator, delegated; *Rel. van.* wave 1, proposed by the translator). |
+| schisma; scismaticus | schism; schismatic | no row. Ruled 2026-12-29 (coordinator, delegated; *Rel. van.* wave 1, proposed by the translator). |
+| acceptare, acceptacio (in patronum) | accept, acceptance | taking a saint as patron; the acceptance rows are of God and of a bestowal. Ruled 2026-12-29 (coordinator, delegated; *Rel. van.* wave 1, proposed by the translator). |
+| dominus et domina | lord and lady | lay protectors, men and women; no row for the pair. Ruled 2026-12-29 (coordinator, delegated; *Rel. van.* wave 1, proposed by the translator). |
+| apostaticus | apostate | the noun apostata has a row; adjective used as a noun. Ruled 2026-12-29 (coordinator, delegated; *Duob. haer.* wave 1, proposed by the translator). |
+| simoniacus; symoniace | simoniac; by simony | beside simonia and symoniace hereticus. Ruled 2026-12-29 (coordinator, delegated; *Duob. haer.* wave 1, proposed by the translator). |
+| tenentes eius | those who hold with him | party, not the tenants row; C note. Ruled 2026-12-29 (coordinator, delegated; *Duob. haer.* wave 1, proposed by the translator). |
+| pars (principis huius mundi, anticristi) | party | not the portion or part rows. Ruled 2026-12-29 (coordinator, delegated; *Duob. haer.* wave 1, proposed by the translator). |
+| salvacio corporis | safety of the body | the salvacio row covers bodily salvation; safety is plainer beside silence for gain. Ruled 2026-12-29 (coordinator, delegated; *Duob. haer.* wave 1, proposed by the translator). |
+| desponsatus ad (seminandum) | wedded to | desponsari cum row, with ad and gerund. Ruled 2026-12-29 (coordinator, delegated; *Descr. frat.* wave 1, proposed by the translator). |
+| machinatus | devised | passive sense of a deponent; C note. Ruled 2026-12-29 (coordinator, delegated; *Descr. frat.* wave 1, proposed by the translator). |
+| adinventus | contrived | participle beside the adinvenciones row. Ruled 2026-12-29 (coordinator, delegated; *Descr. frat.* wave 1, proposed by the translator). |
+| iniciative | by way of beginning | adverb of iniciare; J imitative; C note. Ruled 2026-12-29 (coordinator, delegated; *Mend. frat.* wave 1, proposed by the translator). |
+| licenciare | to license | verb of the licencia row. Ruled 2026-12-29 (coordinator, delegated; *Mend. frat.* wave 1, proposed by the translator). |
+| vas eleccionis | vessel of election | Paul, Acts 9:15 Douay; used without a row in earlier volumes. Ruled 2026-12-29 (coordinator, delegated; *Mend. frat.* wave 1, proposed by the translator). |
+| pater mendacii | father of lies | John 8:44; no row. Ruled 2026-12-29 (coordinator, delegated; *Mend. frat.* wave 1, proposed by the translator). |
+| laborare (ad curiam) | labour | medieval sense travel; labour kept because ch. 2 argues from the labor viantis; G note 02 n. 1. Ruled 2026-12-29 (coordinator, delegated; *Cit. friv.* wave 1, proposed by the translator). |
+| peduales (eventus) | events at one's feet | uncommon word, taken from pes; α and Ash penales; C note 05 n. 1. Ruled 2026-12-29 (coordinator, delegated; *Cit. friv.* wave 1, proposed by the translator). |
+| comparere, comparicio | appear, appearance | answering a summons in person. Ruled 2026-12-29 (coordinator, delegated; *Cit. friv.* wave 1, proposed by the translator). |
+| prohibicio regia | the king's prohibition | the third excuse of ch. 4; precepcio regia is the king's precept. Ruled 2026-12-29 (coordinator, delegated; *Cit. friv.* wave 1, proposed by the translator). |
+| extollere se, extolli | exalt himself, be lifted up | Douay's lifted up (2 Thess. 2:4, 2 Cor. 11:20) for the passive; beside the extollencia row. Ruled 2026-12-29 (coordinator, delegated; *Cit. friv.* wave 1, proposed by the translator). |
+| insania | insanity | kept apart from vesania madness (548.8). Ruled 2026-12-29 (coordinator, delegated; *Cit. friv.* wave 1, proposed by the translator). |
+| est et non | It is and It is not | Douay at 2 Cor. 1:18. Ruled 2026-12-29 (coordinator, delegated; *Cit. friv.* wave 1, proposed by the translator). |
+| eleccio (summi pontificis) | choice | the choosing of Christ, playing on papal election; C note 04 n. 3. Ruled 2026-12-29 (coordinator, delegated; *Cit. friv.* wave 1, proposed by the translator). |
+| summus pontifex (Christ, in play with the pope) | highest pontiff | the row has high priest; one English keeps the play with 555.1 and 555.6; C note 04 n. 3. Ruled 2026-12-29 (coordinator, delegated; *Cit. friv.* wave 1, proposed by the translator). |
+| fabrica (hominum) | handiwork | as the fabrica (Dei) row, here of idols. Ruled 2026-12-29 (coordinator, delegated; *Cit. friv.* wave 1, proposed by the translator). |
 | perfidia (title and 381.6) | treachery | the card's ruling for this tract; GLOSSARY row has perfidy, and the hover will say so: a contextual sense may be added. Ruled 2026-12-29 (coordinator, delegated; *Detect.* wave 1, proposed by the translator). |
 | detectio | detection | the card's rendering; the deteccio (sensus doctorum) row has laying open. Ruled 2026-12-29 (coordinator, delegated; *Detect.* wave 1, proposed by the translator). |
 | innominabile | unnameable thing | what the schools make of the host; no row. Ruled 2026-12-29 (coordinator, delegated; *Detect.* wave 1, proposed by the translator). |
@@ -2977,6 +3021,7 @@ otherwise.
 | petere (assumptum) | beg | after the peticio / petitur row, begging of the question. Ruled 2026-12-29 (coordinator, delegated; *Novis ordinibus* wave 1, proposed by the translator). |
 | secundum partem | as to a part | after secundum deitatem / humanitatem; the argument's own formula. Ruled 2026-12-29 (coordinator, delegated; *Novis ordinibus* wave 1, proposed by the translator). |
 | participare, participacio, participancia | partake, partaking | verb beside participium participation; kept apart from communicacio sharing. Ruled 2026-12-29 (coordinator, delegated; *Novis ordinibus* wave 1, proposed by the translator). |
+| a pena et a culpa | from punishment and from guilt | The formula of the plenary indulgence. *culpa* is "guilt" in it, "fault" elsewhere. Volumes before *Pol. Works* II vary ("penalty", "fault"). Ruled 2026-12-29 (coordinator, delegated; *Diss. pap.*). |
 | pena | punishment | one word with punire, as in De septem donis; the penalty of loss or sense row stands. Ruled 2026-12-29 (coordinator, delegated; *Novis ordinibus* wave 1, proposed by the translator). |
 | tribuere (opus corpori) | attribute | the hand out row belongs to giving. Ruled 2026-12-29 (coordinator, delegated; *Novis ordinibus* wave 1, proposed by the translator). |
 | tribuere (premia, vindictas) | render | of God's justice, after the Institutes row. Ruled 2026-12-29 (coordinator, delegated; *Novis ordinibus* wave 1, proposed by the translator). |

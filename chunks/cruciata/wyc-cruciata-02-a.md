@@ -19,7 +19,7 @@ status: draft
 
 ## ¶1 · 590.17–591.8
 
-> [p. 590] Dictum est secundo,¹ quod, cum ad imperatores et reges mundanos pertinet, qui ecclesiam stulte dotaverunt,² sibi satisfacere [p. 591] et pacem in imperio et toto cristianismo, quantum sufficiunt stabilire, videtur, quod eorum interest³ prudenter auferre hoc dissensionis⁴ seminarium,⁵ sicut canibus pro osse rixantibus medicina congrua est, os ipsum celeriter semovere.⁶ Nam propter hanc causam gladium portant, ut patet Rom.⁷ 13, et quia illorum⁸ interest, bona sua a deo eis data de manu inimici potestative⁹ defendere et sic ordinanciam legis Cristi; quis enim sibi¹⁰ resistit¹¹ et pacem habuit, dicitur¹² Iob 9.¹³
+> [p. 590] Dictum est secundo,¹ quod, cum ad imperatores et reges mundanos pertinet, qui ecclesiam stulte dotaverunt,² sibi satisfacere [p. 591] et pacem in imperio et toto cristianismo, quantum sufficiunt stabilire, videtur, quod eorum interest³ prudenter auferre hoc dissensionis⁴ seminarium,⁵ sicut canibus pro osse rixantibus medicina congrua est, os ipsum celeriter semovere.⁶ Nam propter hanc causam gladium portant, ut patet Rom.⁷ 13, et quia illorum⁸ interest, bona sua a deo eis data de manu inimici potestative⁹ defendere et sic ordinanciam legis Cristi; quis enim sibi¹⁰ resistit¹¹ et pacem habuit, dicitur¹² Iob¹³ 9.
 
 [ENGLISH]
 

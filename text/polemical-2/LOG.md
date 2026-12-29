@@ -3,6 +3,9 @@
 | Step | Tokens (k) | Running total |
 |---|---|---|
 | Transcription, whole volume (231 pp.), 25 Sonnet (≈13.4k a page) | 3,095 | 3,095 |
+| Citationibus frivolis 01–05, translation | 275 | 3,370 |
+| Six short pieces (XIII, XIV, XVI, XVII, XXII, XXVI), translation | 295 | 3,665 |
+| Religione privata II, translation | 298 | 3,963 |
 
 - Order: XIX (*De religione privata* I, authorship doubted) last; its headnote says so.
 - Witnesses: six scans; the column width must be measured on leaves 30–330 only (`witness.py polemical-2 --measure 30-330`), or the two-column index halves it.
