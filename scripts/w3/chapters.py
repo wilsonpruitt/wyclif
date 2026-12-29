@@ -91,6 +91,11 @@ META = {  # per volume: what the scaffold cannot derive
                                 # p. 13 prints the title and a scrambled colophon line above CAP. I. (told in the headnote);
                                 # Buddensieg prints no side-notes
                                 sidenotes=False),
+    'ordinatione-fratrum': dict(work_la='De ordinacione fratrum', work_en='On the Ordaining of the Friars',
+                                short='De ord. frat.', editor='Rudolf Buddensieg', year=1883,
+                                label='De ordinatione fratrum', pilot='pilots/wyc-ecclesia-01a.md',
+                                # Polemical Works I, tract 2 (pp. 88-106), four chapters; p. 106 scrambled colophon in the column
+                                sidenotes=False),
     'civ-dom-3a': dict(work_la='Tractatus de civili dominio, liber tercius', work_en='On Civil Lordship, Book III',
                        short='De civ. dom. III', editor='Johann Loserth', year=1903, label='De civili dominio III',
                        pilot='pilots/wyc-ecclesia-01a.md',

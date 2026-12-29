@@ -205,12 +205,12 @@ def scrub(t):
     t = re.sub(r'\s+by the coordinator,? \(?\d{4}-\d\d-\d\d(?:, tokenfix\.tsv)?\)?', '', t)
     t = re.sub(r',? by the coordinator\b', '', t)
     t = re.sub(r'\s*\((?:\d{4}-\d\d-\d\d, )?`?tokenfix\.tsv`?\)', '', t)
-    t = re.sub(r'[;,]?\s*\b(?:see |cf\. )?LEDGER [A-Za-z]\d\d[a-z]-\d+(?:,\s*[A-Za-z]\d\d[a-z]-\d+)*', '', t)
+    t = re.sub(r'[;,]?\s*\b(?:see |cf\. )?LEDGER [A-Z][A-K]?\d\d[a-z]?-\d+(?:,\s*[A-Z][A-K]?\d\d[a-z]?-\d+)*', '', t)
     t = re.sub(r'[;,]?\s*\b(?:see |cf\. )?(?:LEDGER )?I(?:prol|\d\d[a-z])-\d+(?:,\s*I(?:prol|\d\d[a-z])-\d+)*', '', t)  # De incarn. ids
     t = re.sub(r'\s*\(tokenfix\)', '', t)
     t = re.sub(r'[;,]?\s*\b(?:see |cf\. )?(?:LEDGER )?L(?:prol|reg[a-d]|\d\d[a-z])-\d+(?:,\s*L(?:prol|reg[a-d]|\d\d[a-z])-\d+)*', '', t)  # De civ. dom. ids
     t = re.sub(r'[;,]?\s*\b(?:see |cf\. )?(?:LEDGER )?B\d\d[a-z]-\d+(?:,\s*B\d\d[a-z]-\d+)*', '', t)  # De civ. dom. III ids
-    t = re.sub(r'[;,]?\s*\b(?:as at |see |cf\. )?(?:[ABDEFIKLOP](?:\d\d[a-z]|prol|reg[a-d])|Q\d\d[a-z]?)-\d+\b', '', t)  # any bare ledger id left
+    t = re.sub(r'[;,]?\s*\b(?:as at |see |cf\. )?(?:[ABDEFIKLOP](?:\d\d[a-z]|prol|reg[a-d])|Q[B-K]?\d\d[a-z]?)-\d+\b', '', t)  # any bare ledger id left
     t = re.sub(r'[;,]\s*wave \d+(?=[);,.])', '', t)                       # "(giver …, wave 10)"
     t = re.sub(r'\s*\((?:left )?for the coordinator\)', '', t)
     t = re.sub(r'\bStood by rule \(B\+\)', 'Read from the print alone (both scans garbled)', t)

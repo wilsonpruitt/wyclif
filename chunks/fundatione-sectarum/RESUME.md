@@ -28,5 +28,5 @@ and show the measured cost. Push and deploy each need his own OK. Each tract of 
   headnote and add that the 1409 copy is C, four-class review of the longest chunks, rebuild, STOP with the cost.
 - ✅ COMPLETE locally 2026-12-29. Connectives 06–16-b: 155 checked, 1 changed. Ledger: 64 rows (42 verified, 20 editor, 2 untraced: Q06-5, Q15-2),
   16 note changes applied; both [verify] marks settled (Thomson 1983 and Netter vols. II–III not read, and the headnote says so). Later-ruled sweep clean.
-  Lint 0; site built locally, no working marks in the pages. ≈2.9M agent tokens. NOT pushed, NOT deployed: each needs Wilson's OK.
-  Next tract of *Polemical Works* I needs its own go.
+  Lint 0; site built locally, no working marks in the pages. ≈2.9M agent tokens. Pushed 2026-12-29. Deploy HELD until the whole volume is done (Wilson).
+  Wilson 2026-12-29: "Go" for the remaining ten tracts, ≈10M tokens, Opus + Sonnet, book order, report the cost after each.
