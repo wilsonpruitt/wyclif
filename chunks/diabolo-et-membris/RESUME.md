@@ -8,3 +8,4 @@ pushes need his own OK.*
 - Kept as printed, each owed a line under Transcription notes: 368 *numerns*; 370 *nter homines* (for *inter*); 374 the scrambled colophon *Pexlicit tratuscta de lobrady te brsimem suie Ih. Winclevi* (*Explicit tractatus de dyabolo et membris eius Joh. Wiclevi*).
 - One wave: all five chapters, by the translator who also takes tract 11.
 - Wave 1 DONE and read 2026-12-29 (310k for tracts 10 and 11 together): whole tract translated; emendations accepted. Prepared, NOT out: connectives and ledger check (W = all); they wait for the OK to pass 10M tokens.
+- 2026-12-29: OK given by Wilson to pass 10M (to ≈10.5M). Checks OUT: connectives (one Sonnet, tracts 6, 9, 10, 11) and ledger check (one Opus for tract 6, one for tracts 9–11).

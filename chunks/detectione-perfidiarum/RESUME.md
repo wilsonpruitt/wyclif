@@ -8,3 +8,4 @@ pushes need his own OK.*
 - Kept as printed, owed a line under Transcription notes: 383.3 *reditari* (for *ditari*?); 384.9 *De Gradibus cleri*, the title of the next tract in F and E, not part of the text; heading *DETECCIONE*.
 - One chapter, one wave.
 - Wave 1 DONE and read 2026-12-29 (310k for tracts 10 and 11 together): whole tract translated; emendations accepted. Prepared, NOT out: connectives and ledger check (W = all); they wait for the OK to pass 10M tokens.
+- 2026-12-29: OK given by Wilson to pass 10M (to ≈10.5M). Checks OUT: connectives (one Sonnet, tracts 6, 9, 10, 11) and ledger check (one Opus for tract 6, one for tracts 9–11).
