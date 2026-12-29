@@ -2892,6 +2892,31 @@ otherwise.
 | colligacio, colligare | binding, bind together | kept apart from colligancia bond. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 4, proposed by the translator). |
 | solvere Iesum | dissolve Jesus | Douay at 1 John 4:3, kept in the comment; the union row has loose. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 4, proposed by the translator). |
 | colere (a founder) | revere | neither worship nor cultivate. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 4, proposed by the translator). |
+| illusor (Jude 18) | deceiver in the comment, mockers inside Douay | the row's deceiver fits the comment's decipiunt; G note. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| involvere se (voluptatibus) | wrap oneself | kept apart from intricare and implicare entangle. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| antiqui sacerdotes | ancient priests | the clergy before the sects; as at 28.12. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| exprobratorius | reproachful | Jude's eight words. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| macula, maculose | spot, as spots | Douay at Jude 12, carried into the comment. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| macula in abstracto | in the abstract | the abstract noun said of the person. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| suffulsio | support | the favour of the great. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| ferum mare | wild sea | Douay raging waves of the sea; G note. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| valencia | worth | of the sects' claims. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| egestas | neediness | apart from paupertas poverty and inopia destitution. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| infra aerem | within the air | medieval infra for intra; C note. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| cometa, stella cometa | comet | no row. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| eclipsare, eclipsari | eclipse | the cloud before the sun of justice. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| sensus (scripture, ch. 16) | sense | as sensus litteralis, not the sensus (of words) row's meaning; pairs with sensus dei 75.19. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| ex pertinaci proposito | out of a pertinacious purpose | beside pertinaciter pertinaciously. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| intencio communis | common intention | the common concept; no bare intencio row. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| increpare in confuso | rebuke in an indistinct way | under confuse / confusus. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| confundere (actum intellectus) | make indistinct | under confuse, not confound or trouble. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| accusacio confusa | indistinct accusation | against a man named. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| immunis, immunitas (a crimine) | free, freedom | not immunity. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| opinans | he who holds the opinion | beside opinative as an opinion. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| scolaris | scholar | apart from scolasticus the schoolman. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| reatus (of the persons rebuked) | guilt | as at 24.13; the reatus rows have liability, so untagged. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| perfidus (gens perfida) | perfidious | adjective of perfidia perfidy. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| prepositum (for propositum) | purpose | a spelling, not the superior of the prepositi row. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
 | inercia | ineptitude | Want of skill (*in-ars*), of an argument (*patet inercia … concludere*, "it is plainly inept to conclude"); not *accidia* "sloth". Ruled 2026-12-01 (coordinator, delegated; *Apost.* stage 9, R04). |
 | emuli (Scripture's) | opponents | The opponents of Scripture (44-h). Ruled 2026-11-24 (coordinator, stage 9). |
 | perplexus | perplexed | The moral-theology sense: bound to sin whichever way one turns. Ruled 2026-09-28. |
