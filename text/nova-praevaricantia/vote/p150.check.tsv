@@ -1,0 +1,54 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=sunt | tesseract=sunt		2	accept
+19	R5	latinworks28wycl=exciplit | johnwiclifspole01wyclgoog=exciplit | tesseract=exciplit		3	plate
+20	R5	latinworks28wycl=tustaract | johnwiclifspole01wyclgoog=tustaract | tesseract=tustaraet		3	plate
+21	R5	latinworks28wycl=nodeau | johnwiclifspole01wyclgoog=nodeau | tesseract=nodeau		3	plate
+22	R5	latinworks28wycl=uacanaciripre | johnwiclifspole01wyclgoog=uacanaciripre | tesseract=uacanaciripre		3	plate
+23	R5	latinworks28wycl=darumtoman | johnwiclifspole01wyclgoog=darumtoman | tesseract=darumtoman		3	plate
+25	THIN	latinworks28wycl=81 | tesseract=5		2	plate
+26	THIN	latinworks28wycl=fundauerint | tesseract=fundauerint		2	plate
+27	THIN	latinworks28wycl=cdkash | tesseract=cdkash		2	plate
+28	THIN	latinworks28wycl=fundauerunt | tesseract=fundauerunt		2	plate
+29	THIN	latinworks28wycl=aeh1 | tesseract=4		2	plate
+31	THIN	latinworks28wycl=b | tesseract=b		2	plate
+32	THIN	latinworks28wycl=fanduerit | tesseract=fundauerit		2	plate
+33	R2	latinworks28wycl=o | johnwiclifspole01wyclgoog=o | tesseract=g		3	accept
+34	THIN	latinworks28wycl=n | tesseract=5		2	plate
+35	THIN	latinworks28wycl=aliter | tesseract=aliter		2	plate
+36	THIN	latinworks28wycl=abcdehkash | tesseract=4		2	plate
+37	THIN	latinworks28wycl=alio | tesseract=alio		2	plate
+38	THIN	latinworks28wycl=g | tesseract=g		2	plate
+39	THIN	latinworks28wycl=83 | tesseract=5		2	plate
+40	THIN	latinworks28wycl=dyabolos | tesseract=dyabolos		2	plate
+41	THIN	latinworks28wycl=bcdgkash | tesseract=bcdgkasah		2	plate
+42	THIN	latinworks28wycl=dyabolas7i | tesseract=dyabolas		2	plate
+43	THIN	latinworks28wycl=aieh | tesseract=aeh		2	plate
+44	THIN	latinworks28wycl=l | tesseract=i		2	plate
+51	THIN	latinworks28wycl=mandatorum | tesseract=mandatorum		2	plate
+52	THIN	latinworks28wycl=ameni | tesseract=44s		2	plate
+53	THIN	latinworks28wycl=c | tesseract=∅		2	plate
+54	THIN	latinworks28wycl=explicit | tesseract=∅		2	plate
+55	THIN	latinworks28wycl=tractatua | tesseract=∅		2	plate
+56	THIN	latinworks28wycl=de | tesseract=∅		2	plate
+57	THIN	latinworks28wycl=noua | tesseract=∅		2	plate
+58	THIN	latinworks28wycl=preuaricancia | tesseract=∅		2	plate
+59	THIN	latinworks28wycl=mandatornm | tesseract=∅		2	plate
+60	THIN	latinworks28wycl=aash | tesseract=∅		2	plate
+67	R5	latinworks28wycl=condempnacione | johnwiclifspole01wyclgoog=condempnacione | tesseract=condempnacione		3	plate
+70	R4	latinworks28wycl=b | johnwiclifspole01wyclgoog=∅ | tesseract=8		3	plate
+76	R5	latinworks28wycl=precaricancia | johnwiclifspole01wyclgoog=precaricancia | tesseract=precaricancia		3	plate
+79	R5	latinworks28wycl=d | johnwiclifspole01wyclgoog=d | tesseract=d		3	plate
+88	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo		3	plate
+93	R4	latinworks28wycl=ie | johnwiclifspole01wyclgoog=e | tesseract=∅		3	plate
+95	R3	latinworks28wycl=sic | johnwiclifspole01wyclgoog=io | tesseract=sie		3	plate
+104	R6	latinworks28wycl=g | johnwiclifspole01wyclgoog=∅ | tesseract=g		3	plate
+106	R3	latinworks28wycl=tractatus | johnwiclifspole01wyclgoog=tractatu | tesseract=tractatus		3	plate
+111	R4	latinworks28wycl=h1 | johnwiclifspole01wyclgoog=s | tesseract=z7		3	plate
+116	R3	latinworks28wycl=tractatu | johnwiclifspole01wyclgoog=tractata | tesseract=tractatu		3	plate
+122	THIN	latinworks28wycl=8 | tesseract=89		2	plate
+123	EDGE	latinworks28wycl=siue | tesseract=siue		2	accept
+124	EDGE	latinworks28wycl=ultimo | tesseract=ultimo		2	accept
+125	EDGE	latinworks28wycl=de | tesseract=de		2	accept
+126	EDGE	latinworks28wycl=clauibus | tesseract=clauibus		2	accept
+127	EDGE	latinworks28wycl=ecclesie | tesseract=ecclesie		2	accept
+128	THIN	latinworks28wycl=k | tesseract=k		2	plate

@@ -96,6 +96,11 @@ META = {  # per volume: what the scaffold cannot derive
                                 label='De ordinatione fratrum', pilot='pilots/wyc-ecclesia-01a.md',
                                 # Polemical Works I, tract 2 (pp. 88-106), four chapters; p. 106 scrambled colophon in the column
                                 sidenotes=False),
+    'nova-praevaricantia': dict(work_la='De nova prevaricancia mandatorum', work_en='On the New Transgression of the Commandments',
+                                short='De nov. praev.', editor='Rudolf Buddensieg', year=1883,
+                                label='De nova praevaricantia mandatorum', pilot='pilots/wyc-ecclesia-01a.md',
+                                # Polemical Works I, tract 3 (pp. 116-150), eight chapters; scrambled colophon in the column, p. 150
+                                sidenotes=False),
     'civ-dom-3a': dict(work_la='Tractatus de civili dominio, liber tercius', work_en='On Civil Lordship, Book III',
                        short='De civ. dom. III', editor='Johann Loserth', year=1903, label='De civili dominio III',
                        pilot='pilots/wyc-ecclesia-01a.md',

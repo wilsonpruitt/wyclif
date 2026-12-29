@@ -1,0 +1,28 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=de		1	accept
+1	EDGE	latinworks28wycl=noua		1	accept
+2	THIN	latinworks28wycl=pr		1	plate
+3	THIN	latinworks28wycl=euarl		1	plate
+4	THIN	latinworks28wycl=ca		1	plate
+5	THIN	latinworks28wycl=n		1	plate
+6	THIN	latinworks28wycl=cia		1	plate
+7	EDGE	latinworks28wycl=mandatorum		1	accept
+8	THIN	latinworks28wycl=lipextic		1	plate
+9	THIN	latinworks28wycl=urebum		1	plate
+10	EDGE	latinworks28wycl=111		1	accept
+11	THIN	latinworks28wycl=orcle		1	plate
+12	EDGE	latinworks28wycl=te		1	accept
+13	THIN	latinworks28wycl=siiid		1	plate
+14	EDGE	latinworks28wycl=et | tesseract=et		2	accept
+15	THIN	latinworks28wycl=lppo | tesseract=lppo		2	plate
+16	THIN	latinworks28wycl=gnire | tesseract=gnire		2	plate
+17	THIN	latinworks28wycl=nri1 | tesseract=mri		2	plate
+18	HEAD	CAP. I.			plate
+20	THIN	latinworks28wycl=2cum | tesseract=cum		2	plate
+21	THIN	latinworks28wycl=secunduni | tesseract=secundum		2	plate
+27	R2	latinworks28wycl=ingressum | johnwiclifspole01wyclgoog=inffreuni | tesseract=ingressum		3	accept
+41	R5	latinworks28wycl=seruanciani | johnwiclifspole01wyclgoog=seruanciam | tesseract=seruanciam		3	plate
+59	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+66	R5	latinworks28wycl=lingwis | johnwiclifspole01wyclgoog=lingwis | tesseract=lingwis		3	plate
+76	R5	latinworks28wycl=anglica | johnwiclifspole01wyclgoog=anglica | tesseract=angliea		3	plate
+80	EDGE	latinworks28wycl=hominibus | tesseract=hominibus		2	accept

@@ -1,0 +1,10 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=uidetur		1	accept
+1	EDGE	latinworks28wycl=secundo		1	accept
+2	THIN	latinworks28wycl=fidelibus62		1	plate
+10	R4	latinworks28wycl=illk | johnwiclifspole01wyclgoog=illil | tesseract=illiz		3	plate
+16	R3	latinworks28wycl=superstitum | johnwiclifspole01wyclgoog=super | tesseract=superstitum		3	plate
+25	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+70	R4	latinworks28wycl=perpetuiales | johnwiclifspole01wyclgoog=perpetuiales | tesseract=perpetuales		3	plate
+77	R4	latinworks28wycl=sophistice71 | johnwiclifspole01wyclgoog=sopbistice | tesseract=sophistice7		3	plate
+109	DEL	latinworks28wycl=73 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept

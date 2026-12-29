@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=non | johnwiclifspole01wyclgoog=non		2	accept
+1	EDGE	latinworks28wycl=contra | johnwiclifspole01wyclgoog=contra		2	accept
+40	R3	latinworks28wycl=liberis | johnwiclifspole01wyclgoog=uberis | tesseract=liberis		3	plate
+50	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=eura | tesseract=eum		3	plate
+60	HEAD	CAP. III.1			plate
+97	R2	latinworks28wycl=cum | johnwiclifspole01wyclgoog=einn | tesseract=cum		3	accept
+117	R3	latinworks28wycl=nunc | johnwiclifspole01wyclgoog=nunc | tesseract=nune		3	plate
+120	R3	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=tunc | tesseract=tune		3	plate
+127	R3	latinworks28wycl=nunc | johnwiclifspole01wyclgoog=nunc | tesseract=nune		3	plate
+146	R3	latinworks28wycl=sit | johnwiclifspole01wyclgoog=ai | tesseract=sit		3	plate
+148	R5	latinworks28wycl=wlneratus | johnwiclifspole01wyclgoog=wlneratus | tesseract=wlneratus		3	plate
+153	R2	latinworks28wycl=quara | johnwiclifspole01wyclgoog=quam | tesseract=quam		3	accept
+162	R2	latinworks28wycl=mandatorum | johnwiclifspole01wyclgoog=mandatonini | tesseract=mandatorum		3	accept
+167	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+173	R2	latinworks28wycl=in20 | johnwiclifspole01wyclgoog=in | tesseract=in2		3	accept
+184	R3	latinworks28wycl=non | johnwiclifspole01wyclgoog=nou | tesseract=non		3	plate
+193	R3	latinworks28wycl=isa | johnwiclifspole01wyclgoog=ipsa | tesseract=ipsa		3	plate

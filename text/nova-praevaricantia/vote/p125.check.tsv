@@ -1,0 +1,27 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=cum		1	accept
+1	EDGE	latinworks28wycl=secundum		1	accept
+2	THIN	latinworks28wycl=gregorium5i		1	plate
+3	EDGE	latinworks28wycl=dum		1	accept
+4	EDGE	latinworks28wycl=augentur		1	accept
+5	THIN	latinworks28wycl=dona52		1	plate
+6	EDGE	latinworks28wycl=raciones | johnwiclifspole01wyclgoog=raciones		2	accept
+7	EDGE	latinworks28wycl=eciam | johnwiclifspole01wyclgoog=eciam		2	accept
+8	EDGE	latinworks28wycl=crescunt | johnwiclifspole01wyclgoog=crescunt		2	accept
+31	R3	latinworks28wycl=racioue | johnwiclifspole01wyclgoog=racione | tesseract=racione		3	plate
+39	DEL	latinworks28wycl=51 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+46	R3	latinworks28wycl=alii | johnwiclifspole01wyclgoog=alii | tesseract=ali		3	plate
+57	R2	latinworks28wycl=ad | johnwiclifspole01wyclgoog=arl | tesseract=ad		3	accept
+80	R2	latinworks28wycl=deimi | johnwiclifspole01wyclgoog=deum | tesseract=deumtantum		3	accept
+81	DEL	latinworks28wycl=i | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+82	R2	latinworks28wycl=tantum | johnwiclifspole01wyclgoog=tantum | tesseract=∅		3	accept
+87	R3	latinworks28wycl=statu | johnwiclifspole01wyclgoog=litatu | tesseract=statu		3	plate
+90	R5	latinworks28wycl=wlneracio | johnwiclifspole01wyclgoog=wlneracio | tesseract=wlneracio		3	plate
+96	R2	latinworks28wycl=gracia | johnwiclifspole01wyclgoog=cia | tesseract=gracia		3	accept
+133	R2	latinworks28wycl=imre | johnwiclifspole01wyclgoog=pure | tesseract=pure		3	accept
+136	R2	latinworks28wycl=inligere61 | johnwiclifspole01wyclgoog=intiirere | tesseract=infigere		3	accept
+138	R3	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=tunc | tesseract=tune		3	plate
+155	R2	latinworks28wycl=illum | johnwiclifspole01wyclgoog=ilhim | tesseract=illum		3	accept
+156	R2	latinworks28wycl=statum | johnwiclifspole01wyclgoog=iiatura | tesseract=statum		3	accept
+171	R2	latinworks28wycl=iatet65 | johnwiclifspole01wyclgoog=patet | tesseract=patet		3	accept
+194	EDGE	latinworks28wycl=innocencie | tesseract=innocencie		2	accept

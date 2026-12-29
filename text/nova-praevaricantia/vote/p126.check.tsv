@@ -1,0 +1,26 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=et | tesseract=et		2	accept
+3	R4	latinworks28wycl=raorula | johnwiclifspole01wyclgoog=raorula | tesseract=morula		3	plate
+6	R2	latinworks28wycl=affici | johnwiclifspole01wyclgoog=aiici | tesseract=affiei		3	accept
+20	HEAD	QAP. IV.1			plate
+29	R2	latinworks28wycl=homo | johnwiclifspole01wyclgoog=horao | tesseract=homo		3	accept
+31	R3	latinworks28wycl=debet | johnwiclifspole01wyclgoog=delei | tesseract=debet		3	plate
+32	R4a	latinworks28wycl=predicare | johnwiclifspole01wyclgoog=predieare | tesseract=predieare		3	accept
+33	R3	latinworks28wycl=nec | johnwiclifspole01wyclgoog=nec | tesseract=nee		3	plate
+37	R5	latinworks28wycl=wlgari | johnwiclifspole01wyclgoog=wlgari | tesseract=wlgari		3	plate
+41	R2	latinworks28wycl=eius | johnwiclifspole01wyclgoog=eiil | tesseract=eius		3	accept
+42	R5	latinworks28wycl=diwlgacione | johnwiclifspole01wyclgoog=diwlgacione | tesseract=diwlgacione		3	plate
+46	R3	latinworks28wycl=suspectura | johnwiclifspole01wyclgoog=suspectum | tesseract=suspectum		3	plate
+68	R3	latinworks28wycl=istis | johnwiclifspole01wyclgoog=itis | tesseract=istis		3	plate
+80	R2	latinworks28wycl=rudimenta | johnwiclifspole01wyclgoog=rucli | tesseract=rudimenta		3	accept
+84	R2	latinworks28wycl=nollent | johnwiclifspole01wyclgoog=uoueut | tesseract=nollent		3	accept
+95	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo		3	plate
+100	R2	latinworks28wycl=sequi | johnwiclifspole01wyclgoog=seqiii | tesseract=sequi		3	accept
+110	R3	latinworks28wycl=uita | johnwiclifspole01wyclgoog=rita | tesseract=uita		3	plate
+118	R2	latinworks28wycl=cristiani | johnwiclifspole01wyclgoog=crisdaui | tesseract=cristiani		3	accept
+120	R3	latinworks28wycl=aliis | johnwiclifspole01wyclgoog=aliis | tesseract=alis		3	plate
+135	R5	latinworks28wycl=diwlgari | johnwiclifspole01wyclgoog=diwlgari | tesseract=diwlgari		3	plate
+138	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+140	R4	latinworks28wycl=matth5 | johnwiclifspole01wyclgoog=matth | tesseract=matth5		3	plate
+160	THIN	latinworks28wycl=quara		1	plate
+161	EDGE	latinworks28wycl=homini		1	accept

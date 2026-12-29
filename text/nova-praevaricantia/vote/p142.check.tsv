@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+54	DEL	latinworks28wycl=26 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+110	R5	latinworks28wycl=uenereos | johnwiclifspole01wyclgoog=uenereos | tesseract=uenereos		3	plate
+134	R3	latinworks28wycl=ac | johnwiclifspole01wyclgoog=ac | tesseract=ae		3	plate
+152	R2	latinworks28wycl=ecclesie | johnwiclifspole01wyclgoog=eccleffle | tesseract=ecclesie		3	accept
+172	R3	latinworks28wycl=ali20 | johnwiclifspole01wyclgoog=ali | tesseract=alimento		3	plate
+173	R2	latinworks28wycl=mento | johnwiclifspole01wyclgoog=mento | tesseract=∅		3	accept
+175	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+196	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+201	R3	latinworks28wycl=temptaciones | johnwiclifspole01wyclgoog=temptacione | tesseract=temptaciones		3	plate
+216	R4a	latinworks28wycl=coneupiscencias | johnwiclifspole01wyclgoog=concupiscencias | tesseract=coneupiscencias		3	accept
+220	EDGE	latinworks28wycl=ad | tesseract=ad		2	accept

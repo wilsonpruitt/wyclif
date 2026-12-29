@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+6	R5	latinworks28wycl=lieenciacio | johnwiclifspole01wyclgoog=licenciacio | tesseract=licenciacio		3	plate
+13	R3	latinworks28wycl=filiis | johnwiclifspole01wyclgoog=filiis | tesseract=filis		3	plate
+26	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+31	DEL	latinworks28wycl=m | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+94	R5	latinworks28wycl=induracionis | johnwiclifspole01wyclgoog=induracionis | tesseract=induracionis		3	plate
+95	DEL	latinworks28wycl=28 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+100	R4	latinworks28wycl=ee | johnwiclifspole01wyclgoog=hee | tesseract=hee		3	plate
+111	R2	latinworks28wycl=sic | johnwiclifspole01wyclgoog=m | tesseract=sie		3	accept
+125	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+126	R5	latinworks28wycl=luc | johnwiclifspole01wyclgoog=luc | tesseract=luc		3	plate
+127	R3	latinworks28wycl=14i2f | johnwiclifspole01wyclgoog=14 | tesseract=147		3	plate
+152	R5	latinworks28wycl=hee | johnwiclifspole01wyclgoog=hee | tesseract=hee		3	plate
+160	R2	latinworks28wycl=suffodiuntur | johnwiclifspole01wyclgoog=flufibdiuntur | tesseract=suffodiuntur		3	accept
+166	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+176	R3	latinworks28wycl=debenti | johnwiclifspole01wyclgoog=debent | tesseract=debent		3	plate

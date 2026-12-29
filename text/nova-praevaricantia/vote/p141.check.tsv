@@ -1,0 +1,23 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=superbie | tesseract=superbie		2	accept
+3	R2	latinworks28wycl=in | johnwiclifspole01wyclgoog=in | tesseract=n		3	accept
+17	R3	latinworks28wycl=fbret | johnwiclifspole01wyclgoog=ret | tesseract=foret		3	plate
+48	R2	latinworks28wycl=temptare | johnwiclifspole01wyclgoog=teniftare | tesseract=temptare		3	accept
+51	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+83	R2	latinworks28wycl=descendere | johnwiclifspole01wyclgoog=deilmtf | tesseract=descendere		3	accept
+93	R2	latinworks28wycl=descensum | johnwiclifspole01wyclgoog=lecensuni | tesseract=descensum		3	accept
+94	R3	latinworks28wycl=ac | johnwiclifspole01wyclgoog=ac | tesseract=ae		3	plate
+110	R2	latinworks28wycl=temptat | johnwiclifspole01wyclgoog=leiiiptat | tesseract=temptat		3	accept
+130	R5	latinworks28wycl=infundatam16 | johnwiclifspole01wyclgoog=infundatam | tesseract=infundatam		3	plate
+173	R2	latinworks28wycl=et2i | johnwiclifspole01wyclgoog=et | tesseract=et		3	accept
+179	R4a	latinworks28wycl=iesu | johnwiclifspole01wyclgoog=lesu | tesseract=iesu		3	accept
+188	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+207	EDGE	latinworks28wycl=8		1	accept
+208	EDGE	latinworks28wycl=quatuor		1	accept
+209	THIN	latinworks28wycl=abcdegs1		1	plate
+210	EDGE	latinworks28wycl=multum		1	accept
+211	THIN	latinworks28wycl=t		1	plate
+212	THIN	latinworks28wycl=ash		1	plate
+213	EDGE	latinworks28wycl=9		1	accept
+214	THIN	latinworks28wycl=inieisaddinmar		1	plate
+215	EDGE	latinworks28wycl=temptant		1	accept

@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=temporale		1	accept
+1	EDGE	latinworks28wycl=laxarent		1	accept
+2	EDGE	latinworks28wycl=iu		1	accept
+3	EDGE	latinworks28wycl=isto		1	accept
+4	EDGE	latinworks28wycl=ministerio		1	accept
+5	THIN	latinworks28wycl=faeili		1	plate
+6	EDGE	latinworks28wycl=membra		1	accept
+7	THIN	latinworks28wycl=sua4i		1	plate
+18	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=eum | tesseract=cum		3	plate
+27	R3	latinworks28wycl=ai | johnwiclifspole01wyclgoog=a | tesseract=a		3	plate
+29	R2	latinworks28wycl=domino | johnwiclifspole01wyclgoog=dch | tesseract=domino		3	accept
+67	R5	latinworks28wycl=hee | johnwiclifspole01wyclgoog=hee | tesseract=hee		3	plate
+93	R5	latinworks28wycl=hipponensibus | johnwiclifspole01wyclgoog=hipponensibus | tesseract=hipponensibus		3	plate
+153	R2	latinworks28wycl=xon | johnwiclifspole01wyclgoog=non | tesseract=non		3	accept
+158	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+170	R5	latinworks28wycl=cecacio | johnwiclifspole01wyclgoog=cecacio | tesseract=cecacio		3	plate
+179	R2	latinworks28wycl=speciali | johnwiclifspole01wyclgoog=speio | tesseract=speciali		3	accept
+189	R2	latinworks28wycl=btarei | johnwiclifspole01wyclgoog=staret | tesseract=staret		3	accept
+198	THIN	latinworks28wycl=puritatemi		1	plate

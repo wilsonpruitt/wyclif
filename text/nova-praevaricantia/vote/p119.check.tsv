@@ -1,0 +1,10 @@
+pos	rule	forms	support	voters	resolution
+20	HEAD	CAP. II.			plate
+37	R2	latinworks28wycl=decagus | johnwiclifspole01wyclgoog=decacrus | tesseract=decalogus		3	accept
+46	R4a	latinworks28wycl=iac | johnwiclifspole01wyclgoog=lac | tesseract=iac		3	accept
+47	R2	latinworks28wycl=2fe | johnwiclifspole01wyclgoog=2 | tesseract=2		3	accept
+63	R4	latinworks28wycl=quicunoque | johnwiclifspole01wyclgoog=quicunukne | tesseract=quieunque		3	plate
+69	R3	latinworks28wycl=factus | johnwiclifspole01wyclgoog=factus | tesseract=facetus		3	plate
+101	R5	latinworks28wycl=dimit | johnwiclifspole01wyclgoog=dimit | tesseract=dimit		3	plate
+128	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+148	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate

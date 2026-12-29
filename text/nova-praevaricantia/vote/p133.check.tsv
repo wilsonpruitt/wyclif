@@ -1,0 +1,23 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=quod		1	accept
+1	EDGE	latinworks28wycl=necesse		1	accept
+2	EDGE	latinworks28wycl=siti		1	accept
+3	EDGE	latinworks28wycl=propter		1	accept
+4	THIN	latinworks28wycl=talein		1	plate
+5	EDGE	latinworks28wycl=21		1	accept
+6	EDGE	latinworks28wycl=subtraccionem		1	accept
+7	THIN	latinworks28wycl=offieium		1	plate
+8	EDGE	latinworks28wycl=25		1	accept
+9	EDGE	latinworks28wycl=pastoris		1	accept
+10	EDGE	latinworks28wycl=deficere		1	accept
+11	EDGE	latinworks28wycl=unde | johnwiclifspole01wyclgoog=unde		2	accept
+12	EDGE	latinworks28wycl=uel | johnwiclifspole01wyclgoog=uel		2	accept
+13	EDGE	latinworks28wycl=preficitur | johnwiclifspole01wyclgoog=preficitur		2	accept
+19	R3	latinworks28wycl=se | johnwiclifspole01wyclgoog=e | tesseract=se		3	plate
+29	R2	latinworks28wycl=ad | johnwiclifspole01wyclgoog=al | tesseract=ad		3	accept
+39	R2	latinworks28wycl=celum | johnwiclifspole01wyclgoog=celura | tesseract=celum		3	accept
+58	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+92	R2	latinworks28wycl=est | johnwiclifspole01wyclgoog=e5t | tesseract=est		3	accept
+101	R5	latinworks28wycl=appropriatores | johnwiclifspole01wyclgoog=appropriatores | tesseract=appropriatores		3	plate
+118	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+148	DEL	latinworks28wycl=5 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept

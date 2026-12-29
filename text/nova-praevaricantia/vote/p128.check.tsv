@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+7	R4	latinworks28wycl=31 | johnwiclifspole01wyclgoog=oblised | tesseract=∅		3	plate
+8	R2	latinworks28wycl=obliuisci | johnwiclifspole01wyclgoog=∅ | tesseract=obliuisci		3	accept
+9	R2	latinworks28wycl=sed | johnwiclifspole01wyclgoog=∅ | tesseract=sed		3	accept
+37	R5	latinworks28wycl=blaspiiemius3 | johnwiclifspole01wyclgoog=blasphemius | tesseract=blasphemius		3	plate
+45	R2	latinworks28wycl=graui | johnwiclifspole01wyclgoog=ffraui | tesseract=graui		3	accept
+49	GLUE2	moribus,tVJ		3	keep tVJ
+67	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+70	R3	latinworks28wycl=suas | johnwiclifspole01wyclgoog=sua | tesseract=suas		3	plate
+82	THIN	latinworks28wycl=et5i		1	plate
+83	THIN	latinworks28wycl=scandalizando		1	plate
+86	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristura | tesseract=cristum		3	plate
+87	R3	latinworks28wycl=dicende | johnwiclifspole01wyclgoog=dicendo | tesseract=dicendo		3	plate
+89	R2	latinworks28wycl=uef5 | johnwiclifspole01wyclgoog=uel | tesseract=uel		3	accept
+92	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+109	R2	latinworks28wycl=istius | johnwiclifspole01wyclgoog=isuus | tesseract=istius		3	accept
+112	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+128	R3	latinworks28wycl=blasphemiam | johnwiclifspole01wyclgoog=blasii | tesseract=blas		3	plate
+134	R3	latinworks28wycl=huic | johnwiclifspole01wyclgoog=huic | tesseract=49		3	plate
+165	EDGE	latinworks28wycl=totam | tesseract=totam		2	accept

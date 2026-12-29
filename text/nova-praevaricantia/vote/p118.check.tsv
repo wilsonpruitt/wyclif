@@ -1,0 +1,10 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=in | tesseract=in		2	accept
+68	R2	latinworks28wycl=nomen | johnwiclifspole01wyclgoog=noroen | tesseract=nomen		3	accept
+72	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+82	R2	latinworks28wycl=sanctificet | johnwiclifspole01wyclgoog=∅ | tesseract=sanctificet		3	accept
+113	DEL	latinworks28wycl=5 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+122	R2	latinworks28wycl=doniini75 | johnwiclifspole01wyclgoog=domini | tesseract=domini		3	accept
+148	R3	latinworks28wycl=neci | johnwiclifspole01wyclgoog=nec | tesseract=nec		3	plate
+161	R2	latinworks28wycl=concupiscat | johnwiclifspole01wyclgoog=concupiscat | tesseract=con		3	accept
+188	THIN	latinworks28wycl=maudata		1	plate

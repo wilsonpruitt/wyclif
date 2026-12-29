@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks28wycl=yidetur		1	plate
+11	R2	latinworks28wycl=maximo | johnwiclifspole01wyclgoog=masdmo | tesseract=maximo		3	accept
+32	R3	latinworks28wycl=sit | johnwiclifspole01wyclgoog=at | tesseract=sit		3	plate
+73	R3	latinworks28wycl=fidem | johnwiclifspole01wyclgoog=iidem | tesseract=fidem		3	plate
+74	R5	latinworks28wycl=oscripture | johnwiclifspole01wyclgoog=oscripture | tesseract=seripture		3	plate
+85	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+117	R5	latinworks28wycl=spoliatiuior26 | johnwiclifspole01wyclgoog=spoliatiuior | tesseract=spoliatiuior		3	plate
+126	R5	latinworks28wycl=petrum | johnwiclifspole01wyclgoog=petrum | tesseract=petrum		3	plate
+137	R4a	latinworks28wycl=anticristi | johnwiclifspole01wyclgoog=antieristi | tesseract=antieristi		3	accept
+139	R3	latinworks28wycl=hinc | johnwiclifspole01wyclgoog=hinc | tesseract=hine		3	plate
+144	R3	latinworks28wycl=124 | johnwiclifspole01wyclgoog=124 | tesseract=1249		3	plate
+145	DEL	latinworks28wycl=fi | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+183	EDGE	latinworks28wycl=acriorem | johnwiclifspole01wyclgoog=acriorem		2	accept
+184	EDGE	latinworks28wycl=continue | johnwiclifspole01wyclgoog=continue		2	accept

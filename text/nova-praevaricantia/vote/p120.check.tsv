@@ -1,0 +1,27 @@
+pos	rule	forms	support	voters	resolution
+78	R3	latinworks28wycl=negando | johnwiclifspole01wyclgoog=nendo | tesseract=negando		3	plate
+82	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+144	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+156	THIN	latinworks28wycl=capuciacione25 | tesseract=eapuciacione		2	plate
+157	THIN	latinworks28wycl=genuflexione | tesseract=genuflexione		2	plate
+158	THIN	latinworks28wycl=26 | tesseract=∅		2	plate
+172	R3	latinworks28wycl=di20 | johnwiclifspole01wyclgoog=di | tesseract=dilecte		3	plate
+173	R2	latinworks28wycl=lecte | johnwiclifspole01wyclgoog=lecte | tesseract=∅		3	accept
+178	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+179	THIN	latinworks28wycl=ioh | tesseract=ioh		2	plate
+180	THIN	latinworks28wycl=13 | tesseract=13		2	plate
+181	THIN	latinworks28wycl=e | tesseract=∅		2	plate
+194	EDGE	latinworks28wycl=13		1	accept
+195	EDGE	latinworks28wycl=esse		1	accept
+196	THIN	latinworks28wycl=acdegh1		1	plate
+197	EDGE	latinworks28wycl=eum		1	accept
+198	THIN	latinworks28wycl=bash		1	plate
+199	EDGE	latinworks28wycl=14		1	accept
+200	EDGE	latinworks28wycl=inf		1	accept
+201	THIN	latinworks28wycl=abceh1		1	plate
+202	THIN	latinworks28wycl=ash		1	plate
+203	EDGE	latinworks28wycl=esse		1	accept
+204	EDGE	latinworks28wycl=inf		1	accept
+205	THIN	latinworks28wycl=dg		1	plate
+206	EDGE	latinworks28wycl=15		1	accept
+207	EDGE	latinworks28wycl=diuos		1	accept

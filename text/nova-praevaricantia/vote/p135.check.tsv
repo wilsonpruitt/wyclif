@@ -1,0 +1,21 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=gula		1	accept
+1	EDGE	latinworks28wycl=quam		1	accept
+2	THIN	latinworks28wycl=gladius67		1	plate
+3	EDGE	latinworks28wycl=sed		1	accept
+4	THIN	latinworks28wycl=secunduiu		1	plate
+5	THIN	latinworks28wycl=auimam		1	plate
+6	EDGE	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum		2	accept
+18	R3	latinworks28wycl=nec | johnwiclifspole01wyclgoog=xec | tesseract=nee		3	plate
+52	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo		3	plate
+55	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+56	R3	latinworks28wycl=dyabolo | johnwiclifspole01wyclgoog=diabolo | tesseract=dyabolo		3	plate
+91	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+96	R3	latinworks28wycl=sic | johnwiclifspole01wyclgoog=ac | tesseract=sic		3	plate
+98	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+107	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate
+109	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+119	HEAD	CAP. VI.1			plate
+135	R3	latinworks28wycl=terciani | johnwiclifspole01wyclgoog=terciam | tesseract=terciam		3	plate
+156	R3	latinworks28wycl=nunc | johnwiclifspole01wyclgoog=nunc | tesseract=nune		3	plate
+163	R2	latinworks28wycl=secte | johnwiclifspole01wyclgoog=igecte | tesseract=secte		3	accept

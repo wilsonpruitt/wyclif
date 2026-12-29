@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=maledicti		1	accept
+1	EDGE	latinworks28wycl=cum		1	accept
+2	EDGE	latinworks28wycl=sint | tesseract=sint		2	accept
+3	EDGE	latinworks28wycl=ad | tesseract=ad		2	accept
+4	EDGE	latinworks28wycl=dampnacionem | tesseract=dampnacionem		2	accept
+31	R2	latinworks28wycl=omnes | johnwiclifspole01wyclgoog=oranes | tesseract=omnes		3	accept
+78	R2	latinworks28wycl=sunt | johnwiclifspole01wyclgoog=simt | tesseract=sunt		3	accept
+89	R5	latinworks28wycl=sompniata | johnwiclifspole01wyclgoog=sompniata | tesseract=sompniata		3	plate
+91	R3	latinworks28wycl=hinc | johnwiclifspole01wyclgoog=hinc | tesseract=hine		3	plate
+102	R5	latinworks28wycl=mercandie23 | johnwiclifspole01wyclgoog=mercandie | tesseract=mercandie		3	plate
+105	R2	latinworks28wycl=multis | johnwiclifspole01wyclgoog=mulds | tesseract=multis		3	accept

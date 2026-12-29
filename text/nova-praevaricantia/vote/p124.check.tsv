@@ -1,0 +1,35 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=teneamus		1	accept
+1	THIN	latinworks28wycl=haac0		1	plate
+2	EDGE	latinworks28wycl=fidem | tesseract=fidem		2	accept
+3	EDGE	latinworks28wycl=firmiter | tesseract=firmiter		2	accept
+4	EDGE	latinworks28wycl=quod | tesseract=quod		2	accept
+5	EDGE	latinworks28wycl=possibile | tesseract=possibile		2	accept
+6	EDGE	latinworks28wycl=est | tesseract=est		2	accept
+7	EDGE	latinworks28wycl=omnem | tesseract=omnem		2	accept
+8	EDGE	latinworks28wycl=predestinatum | tesseract=predestinatum		2	accept
+9	EDGE	latinworks28wycl=seruare | tesseract=seruare		2	accept
+10	THIN	latinworks28wycl=decalogum5 | tesseract=decalogum		2	plate
+19	THIN	latinworks28wycl=erit | tesseract=erit		2	plate
+20	THIN	latinworks28wycl=4 | tesseract=possibile		2	plate
+21	THIN	latinworks28wycl=possibile5 | tesseract=∅		2	plate
+56	R2	latinworks28wycl=possibile | johnwiclifspole01wyclgoog=ixissibile | tesseract=possibile		3	accept
+66	R2	latinworks28wycl=leem | johnwiclifspole01wyclgoog=lesu | tesseract=lesu		3	accept
+67	R2	latinworks28wycl=uisti | johnwiclifspole01wyclgoog=cristi | tesseract=cristi		3	accept
+75	R2	latinworks28wycl=uita | johnwiclifspole01wyclgoog=hta | tesseract=uita		3	accept
+81	R2	latinworks28wycl=decalogum3 | johnwiclifspole01wyclgoog=deoairum | tesseract=decalogum		3	accept
+97	R3	latinworks28wycl=nec | johnwiclifspole01wyclgoog=nec | tesseract=nee		3	plate
+132	R3	latinworks28wycl=ut | johnwiclifspole01wyclgoog=uti | tesseract=ut		3	plate
+138	R3	latinworks28wycl=uita | johnwiclifspole01wyclgoog=ita | tesseract=uita		3	plate
+157	R4	latinworks28wycl=peccata5 | johnwiclifspole01wyclgoog=kccata | tesseract=peecata		3	plate
+180	EDGE	latinworks28wycl=uerum | tesseract=uerum		2	accept
+181	EDGE	latinworks28wycl=80		1	accept
+182	EDGE	latinworks28wycl=hanc		1	accept
+183	THIN	latinworks28wycl=abcdfgh1		1	plate
+184	THIN	latinworks28wycl=exgo		1	plate
+185	THIN	latinworks28wycl=ash		1	plate
+186	EDGE	latinworks28wycl=81		1	accept
+187	EDGE	latinworks28wycl=quod		1	accept
+188	THIN	latinworks28wycl=abcdegash		1	plate
+189	EDGE	latinworks28wycl=quia		1	accept
+190	THIN	latinworks28wycl=h1		1	plate

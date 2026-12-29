@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+7	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+33	R5	latinworks28wycl=comittit | johnwiclifspole01wyclgoog=comittit | tesseract=comittit		3	plate
+46	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+47	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=crigtu | tesseract=cristus		3	plate
+67	R5	latinworks28wycl=hee | johnwiclifspole01wyclgoog=hee | tesseract=hee		3	plate
+90	R2	latinworks28wycl=fures | johnwiclifspole01wyclgoog=fiires | tesseract=fures		3	accept
+101	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+102	R4	latinworks28wycl=h | johnwiclifspole01wyclgoog=h | tesseract=ioh		3	plate
+103	R3	latinworks28wycl=10 | johnwiclifspole01wyclgoog=101 | tesseract=10		3	plate
+104	DEL	latinworks28wycl=c | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+111	R3	latinworks28wycl=pastoris | johnwiclifspole01wyclgoog=pastori | tesseract=pastoris		3	plate
+131	R4	latinworks28wycl=detexis15 | johnwiclifspole01wyclgoog=detexisi | tesseract=detexissent		3	plate
+132	R2	latinworks28wycl=sent | johnwiclifspole01wyclgoog=sent | tesseract=∅		3	accept
+145	DEL	latinworks28wycl=20 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+152	DEL	latinworks28wycl=21 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+200	EDGE	latinworks28wycl=lege | tesseract=lege		2	accept

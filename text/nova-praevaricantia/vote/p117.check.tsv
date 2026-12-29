@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=collegerunt		1	accept
+1	EDGE	latinworks28wycl=1		1	accept
+8	R2	latinworks28wycl=quodam | johnwiclifspole01wyclgoog=iichlam | tesseract=quodam		3	accept
+25	R5	latinworks28wycl=mosem | johnwiclifspole01wyclgoog=mosem | tesseract=mosem		3	plate
+34	R3	latinworks28wycl=debite | johnwiclifspole01wyclgoog=delite | tesseract=debite		3	plate
+73	DEL	latinworks28wycl=c | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+75	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate
+76	R2	latinworks28wycl=duoobus | johnwiclifspole01wyclgoog=duoima | tesseract=duobus		3	accept
+87	R2	latinworks28wycl=compilat | johnwiclifspole01wyclgoog=∅ | tesseract=compilat		3	accept
+91	R3	latinworks28wycl=nec | johnwiclifspole01wyclgoog=nec | tesseract=nee		3	plate
+102	R2	latinworks28wycl=xon | johnwiclifspole01wyclgoog=non | tesseract=non		3	accept
+109	R3	latinworks28wycl=5 | johnwiclifspole01wyclgoog=5 | tesseract=uicinique		3	plate
+110	R2	latinworks28wycl=yicinique | johnwiclifspole01wyclgoog=uicinique | tesseract=∅		3	accept
+119	R3	latinworks28wycl=2221d | johnwiclifspole01wyclgoog=22 | tesseract=227		3	plate
+124	R3	latinworks28wycl=super | johnwiclifspole01wyclgoog=uier | tesseract=super		3	plate

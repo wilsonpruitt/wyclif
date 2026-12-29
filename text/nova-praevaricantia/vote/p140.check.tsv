@@ -1,0 +1,146 @@
+pos	rule	forms	support	voters	resolution
+11	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=eum | tesseract=cum		3	plate
+15	R5	latinworks28wycl=odiunt | johnwiclifspole01wyclgoog=odiunt | tesseract=odiunt		3	plate
+20	DEL	latinworks28wycl=w | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+26	R3	latinworks28wycl=ipsos5i | johnwiclifspole01wyclgoog=ipso | tesseract=ipsos		3	plate
+29	R2	latinworks28wycl=omnes | johnwiclifspole01wyclgoog=oiiines | tesseract=omnes		3	accept
+36	R2	latinworks28wycl=sui | johnwiclifspole01wyclgoog=siii | tesseract=sui		3	accept
+58	R5	latinworks28wycl=licenciet | johnwiclifspole01wyclgoog=licenciet | tesseract=licenciet		3	plate
+66	R4	latinworks28wycl=possent5 | johnwiclifspole01wyclgoog=possent | tesseract=possent5		3	plate
+74	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+75	HEAD	GAP. VII1			plate
+77	R2	latinworks28wycl=cum | johnwiclifspole01wyclgoog=ciun | tesseract=cum		3	accept
+79	R5	latinworks28wycl=hee | johnwiclifspole01wyclgoog=hee | tesseract=hee		3	plate
+87	R2	latinworks28wycl=potest | johnwiclifspole01wyclgoog=ixitest | tesseract=potest		3	accept
+116	R2	latinworks28wycl=genus | johnwiclifspole01wyclgoog=irenus | tesseract=genus		3	accept
+117	R5	latinworks28wycl=ypocriticum | johnwiclifspole01wyclgoog=ypocriticum | tesseract=ypocriticum		3	plate
+122	R5	latinworks28wycl=hee | johnwiclifspole01wyclgoog=hee | tesseract=hee		3	plate
+134	THIN	latinworks28wycl=dominum | tesseract=dominum		2	plate
+135	THIN	latinworks28wycl=iesum | tesseract=lesum		2	plate
+136	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+190	THIN	latinworks28wycl=78 | tesseract=75		2	plate
+191	THIN	latinworks28wycl=percipitur | tesseract=percipitur		2	plate
+192	THIN	latinworks28wycl=abceghash		1	plate
+193	THIN	latinworks28wycl=precipiturd		1	plate
+194	THIN	latinworks28wycl=79		1	plate
+195	R5	latinworks28wycl=odiunt | johnwiclifspole01wyclgoog=odiunt | tesseract=odiunt		3	plate
+196	R5	latinworks28wycl=u | johnwiclifspole01wyclgoog=u | tesseract=u		3	plate
+197	R5	latinworks28wycl=u | johnwiclifspole01wyclgoog=u | tesseract=u		3	plate
+199	R5	latinworks28wycl=d | johnwiclifspole01wyclgoog=d | tesseract=d		3	plate
+200	R4	latinworks28wycl=bcdegh1 | johnwiclifspole01wyclgoog=bcdegh | tesseract=bcdeg		3	plate
+201	R4	latinworks28wycl=ash | johnwiclifspole01wyclgoog=aifk | tesseract=ash		3	plate
+202	R5	latinworks28wycl=om | johnwiclifspole01wyclgoog=om | tesseract=om		3	plate
+205	R5	latinworks28wycl=bdeohash | johnwiclifspole01wyclgoog=bdeghash | tesseract=bdeghash		3	plate
+206	R5	latinworks28wycl=destruitiuum | johnwiclifspole01wyclgoog=destrultiuum | tesseract=destruitiuum		3	plate
+207	R5	latinworks28wycl=c | johnwiclifspole01wyclgoog=c | tesseract=c		3	plate
+208	R4	latinworks28wycl=om | johnwiclifspole01wyclgoog=am | tesseract=om		3	plate
+209	R3	latinworks28wycl=a | johnwiclifspole01wyclgoog=a | tesseract=5		3	plate
+210	R2	latinworks28wycl=relinquitur | johnwiclifspole01wyclgoog=relinqiiitnr | tesseract=∅		3	accept
+211	R4	latinworks28wycl=abcdeoh1 | johnwiclifspole01wyclgoog=bcdegh | tesseract=∅		3	plate
+212	R6	latinworks28wycl=reliquitur | johnwiclifspole01wyclgoog=reliquitur | tesseract=∅		3	plate
+213	R6	latinworks28wycl=ash | johnwiclifspole01wyclgoog=ash | tesseract=∅		3	plate
+214	R6	latinworks28wycl=compend | johnwiclifspole01wyclgoog=compend | tesseract=∅		3	plate
+215	R6	latinworks28wycl=omi | johnwiclifspole01wyclgoog=omi | tesseract=∅		3	plate
+216	DEL	latinworks28wycl=81 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+218	THIN	latinworks28wycl=bcgh1 | tesseract=bcgh		2	plate
+219	THIN	latinworks28wycl=ash | tesseract=ash		2	plate
+220	THIN	latinworks28wycl=ipsas | tesseract=ipsas		2	plate
+221	THIN	latinworks28wycl=ade | tesseract=ade		2	plate
+222	THIN	latinworks28wycl=82 | tesseract=5		2	plate
+223	THIN	latinworks28wycl=or | tesseract=0r		2	plate
+224	THIN	latinworks28wycl=s | tesseract=s		2	plate
+225	THIN	latinworks28wycl=acdeoh1 | tesseract=acdeg		2	plate
+226	THIN	latinworks28wycl=ash | tesseract=ash		2	plate
+227	THIN	latinworks28wycl=s | tesseract=s		2	plate
+228	R5	latinworks28wycl=or | johnwiclifspole01wyclgoog=or | tesseract=or		3	plate
+229	R5	latinworks28wycl=b | johnwiclifspole01wyclgoog=b | tesseract=b		3	plate
+230	R3	latinworks28wycl=83 | johnwiclifspole01wyclgoog=∅ | tesseract=58		3	plate
+232	R5	latinworks28wycl=abcdeoh1 | johnwiclifspole01wyclgoog=abcdegh | tesseract=abcdegh		3	plate
+234	R5	latinworks28wycl=ash | johnwiclifspole01wyclgoog=ash | tesseract=ash		3	plate
+235	R3	latinworks28wycl=84 | johnwiclifspole01wyclgoog=e | tesseract=∅		3	plate
+240	R4	latinworks28wycl=aboue | johnwiclifspole01wyclgoog=tcith | tesseract=aboue		3	plate
+241	R6	latinworks28wycl=the | johnwiclifspole01wyclgoog=∅ | tesseract=the		3	plate
+242	R6	latinworks28wycl=col | johnwiclifspole01wyclgoog=∅ | tesseract=col		3	plate
+243	R2	latinworks28wycl=primeua | johnwiclifspole01wyclgoog=∅ | tesseract=primeua		3	accept
+244	R2	latinworks28wycl=regula | johnwiclifspole01wyclgoog=∅ | tesseract=regula		3	accept
+245	R2	latinworks28wycl=est | johnwiclifspole01wyclgoog=∅ | tesseract=est		3	accept
+246	R2	latinworks28wycl=optima | johnwiclifspole01wyclgoog=∅ | tesseract=optima		3	accept
+247	R2	latinworks28wycl=cristi | johnwiclifspole01wyclgoog=∅ | tesseract=cristi		3	accept
+248	R2	latinworks28wycl=uidelicet | johnwiclifspole01wyclgoog=∅ | tesseract=uidelicet		3	accept
+249	R4	latinworks28wycl=e2 | johnwiclifspole01wyclgoog=∅ | tesseract=e		3	plate
+250	R3	latinworks28wycl=80 | johnwiclifspole01wyclgoog=∅ | tesseract=5		3	plate
+251	R2	latinworks28wycl=possent | johnwiclifspole01wyclgoog=∅ | tesseract=possent		3	accept
+252	THIN	latinworks28wycl=ab | johnwiclifspole01wyclgoog=∅		2	plate
+253	THIN	latinworks28wycl=cdeoash | johnwiclifspole01wyclgoog=∅		2	plate
+254	R2	latinworks28wycl=possint | johnwiclifspole01wyclgoog=∅ | tesseract=possint		3	accept
+255	R4	latinworks28wycl=h1 | johnwiclifspole01wyclgoog=∅ | tesseract=h		3	plate
+256	R2	latinworks28wycl=cap | johnwiclifspole01wyclgoog=∅ | tesseract=cap		3	accept
+257	R6	latinworks28wycl=uii | johnwiclifspole01wyclgoog=∅ | tesseract=uii		3	plate
+258	DEL	latinworks28wycl=1 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+259	R2	latinworks28wycl=cap | johnwiclifspole01wyclgoog=∅ | tesseract=cap		3	accept
+260	R2	latinworks28wycl=septimum | johnwiclifspole01wyclgoog=∅ | tesseract=septimum		3	accept
+261	R4	latinworks28wycl=bashc3 | johnwiclifspole01wyclgoog=∅ | tesseract=b		3	plate
+262	R2	latinworks28wycl=in | johnwiclifspole01wyclgoog=∅ | tesseract=in		3	accept
+263	R4	latinworks28wycl=mwr | johnwiclifspole01wyclgoog=∅ | tesseract=mar		3	plate
+264	R6	latinworks28wycl=d | johnwiclifspole01wyclgoog=∅ | tesseract=d		3	plate
+265	R2	latinworks28wycl=in | johnwiclifspole01wyclgoog=∅ | tesseract=in		3	accept
+266	R2	latinworks28wycl=mar | johnwiclifspole01wyclgoog=∅ | tesseract=mar		3	accept
+267	R6	latinworks28wycl=om | johnwiclifspole01wyclgoog=∅ | tesseract=om		3	plate
+268	R4	latinworks28wycl=aoh1 | johnwiclifspole01wyclgoog=∅ | tesseract=ag		3	plate
+269	R2	latinworks28wycl=secta | johnwiclifspole01wyclgoog=∅ | tesseract=secta		3	accept
+270	R2	latinworks28wycl=quarta | johnwiclifspole01wyclgoog=∅ | tesseract=quarta		3	accept
+271	R2	latinworks28wycl=cap | johnwiclifspole01wyclgoog=∅ | tesseract=cap		3	accept
+272	R4	latinworks28wycl=lme | johnwiclifspole01wyclgoog=∅ | tesseract=m		3	plate
+273	R6	latinworks28wycl=after | johnwiclifspole01wyclgoog=∅ | tesseract=after		3	plate
+274	R6	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=∅ | tesseract=cristum		3	plate
+275	THIN	latinworks28wycl=2 | johnwiclifspole01wyclgoog=∅		2	plate
+276	THIN	latinworks28wycl=mo | johnwiclifspole01wyclgoog=∅		2	plate
+277	THIN	latinworks28wycl=ueret | johnwiclifspole01wyclgoog=∅		2	plate
+278	THIN	latinworks28wycl=bcdhxash | johnwiclifspole01wyclgoog=∅		2	plate
+279	R2	latinworks28wycl=maneret | johnwiclifspole01wyclgoog=∅ | tesseract=maneret		3	accept
+280	R2	latinworks28wycl=ae | johnwiclifspole01wyclgoog=∅ | tesseract=ae		3	accept
+281	R2	latinworks28wycl=moneret | johnwiclifspole01wyclgoog=∅ | tesseract=moneret		3	accept
+282	R6	latinworks28wycl=g | johnwiclifspole01wyclgoog=∅ | tesseract=g		3	plate
+283	DEL	latinworks28wycl=3 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+284	R2	latinworks28wycl=contra | johnwiclifspole01wyclgoog=∅ | tesseract=contra		3	accept
+285	R4	latinworks28wycl=a | johnwiclifspole01wyclgoog=∅ | tesseract=acdeg		3	plate
+286	R4	latinworks28wycl=cdeohash | johnwiclifspole01wyclgoog=∅ | tesseract=hash		3	plate
+287	R6	latinworks28wycl=om | johnwiclifspole01wyclgoog=∅ | tesseract=om		3	plate
+288	R6	latinworks28wycl=b | johnwiclifspole01wyclgoog=∅ | tesseract=b		3	plate
+289	DEL	latinworks28wycl=4 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+290	R2	latinworks28wycl=species | johnwiclifspole01wyclgoog=∅ | tesseract=species		3	accept
+291	R6	latinworks28wycl=bcdgh | johnwiclifspole01wyclgoog=∅ | tesseract=bcdgh		3	plate
+292	THIN	latinworks28wycl=ashe1 | johnwiclifspole01wyclgoog=∅		2	plate
+293	THIN	latinworks28wycl=m | johnwiclifspole01wyclgoog=∅		2	plate
+294	R2	latinworks28wycl=mar | johnwiclifspole01wyclgoog=∅ | tesseract=mar		3	accept
+295	R2	latinworks28wycl=secte | johnwiclifspole01wyclgoog=∅ | tesseract=secte		3	accept
+296	R4	latinworks28wycl=ae | johnwiclifspole01wyclgoog=∅ | tesseract=aeud		3	plate
+297	DEL	latinworks28wycl=udi | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+298	DEL	latinworks28wycl=5 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+299	R2	latinworks28wycl=in | johnwiclifspole01wyclgoog=∅ | tesseract=in		3	accept
+300	R2	latinworks28wycl=e | johnwiclifspole01wyclgoog=∅ | tesseract=e		3	accept
+301	R2	latinworks28wycl=is | johnwiclifspole01wyclgoog=∅ | tesseract=is		3	accept
+302	R2	latinworks28wycl=add | johnwiclifspole01wyclgoog=∅ | tesseract=add		3	accept
+303	R6	latinworks28wycl=with | johnwiclifspole01wyclgoog=∅ | tesseract=with		3	plate
+305	R5	latinworks28wycl=of | johnwiclifspole01wyclgoog=of | tesseract=of		3	plate
+308	R5	latinworks28wycl=the | johnwiclifspole01wyclgoog=the | tesseract=the		3	plate
+309	R5	latinworks28wycl=col | johnwiclifspole01wyclgoog=col | tesseract=col		3	plate
+311	THIN	latinworks28wycl=blasfemum | tesseract=blasfemum		2	plate
+312	THIN	latinworks28wycl=sectarum | tesseract=sectarum		2	plate
+313	THIN	latinworks28wycl=iss | tesseract=e		2	plate
+314	THIN	latinworks28wycl=6 | tesseract=5		2	plate
+315	THIN	latinworks28wycl=infami | tesseract=infami		2	plate
+316	THIN	latinworks28wycl=abcdegh1		1	plate
+317	THIN	latinworks28wycl=immm		1	plate
+318	THIN	latinworks28wycl=ash		1	plate
+319	THIN	latinworks28wycl=7 | tesseract=7		2	plate
+321	R5	latinworks28wycl=d | johnwiclifspole01wyclgoog=d | tesseract=d		3	plate
+324	R4	latinworks28wycl=with | johnwiclifspole01wyclgoog=mth | tesseract=with		3	plate
+326	R5	latinworks28wycl=of | johnwiclifspole01wyclgoog=of | tesseract=of		3	plate
+328	R5	latinworks28wycl=aboue | johnwiclifspole01wyclgoog=aboue | tesseract=aboue		3	plate
+329	R5	latinworks28wycl=the | johnwiclifspole01wyclgoog=the | tesseract=the		3	plate
+330	R5	latinworks28wycl=col | johnwiclifspole01wyclgoog=col | tesseract=col		3	plate
+332	R4	latinworks28wycl=d3 | johnwiclifspole01wyclgoog=i | tesseract=d		3	plate
+333	R4	latinworks28wycl=m | johnwiclifspole01wyclgoog=∅ | tesseract=i		3	plate
+336	R2	latinworks28wycl=mar | johnwiclifspole01wyclgoog=∅ | tesseract=mar		3	accept
+341	THIN	latinworks28wycl=e2		1	plate
