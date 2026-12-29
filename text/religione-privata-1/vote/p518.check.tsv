@@ -1,0 +1,11 @@
+pos	rule	forms	support	voters	resolution
+8	R2	latinworks29wycl=qua | 11663456bsb=qua | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=qua | johnwiclifspolem02wycluoft=qua | polemicalworksin02wycl=qua		6	accept
+16	R2	latinworks29wycl=priuatas | 11663456bsb=priyatas | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=priuatas | johnwiclifspolem02wycluoft=priuatas | polemicalworksin02wycl=priuatas		6	accept
+24	R2	latinworks29wycl=reprobat | 11663456bsb=reprobat | johnwiclifspole00wyclgoog=reprol | johnwiclifspole02wyclgoog=reprobat | johnwiclifspolem02wycluoft=reprobat | polemicalworksin02wycl=reprobat		6	accept
+25	R2	latinworks29wycl=sanctos | 11663456bsb=sanctos | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=sanctos | johnwiclifspolem02wycluoft=sanctos | polemicalworksin02wycl=sanctos		6	accept
+29	R2	latinworks29wycl=uitam | 11663456bsb=yitam | johnwiclifspole00wyclgoog=4tam | johnwiclifspole02wyclgoog=uitam | johnwiclifspolem02wycluoft=uitam | polemicalworksin02wycl=uitam		6	accept
+33	R2	latinworks29wycl=blasphemat | 11663456bsb=blasphemat | johnwiclifspole00wyclgoog=bl | johnwiclifspole02wyclgoog=blasphemat | johnwiclifspolem02wycluoft=blasphemat | polemicalworksin02wycl=blasphemat		6	accept
+43	R2	latinworks29wycl=religiones | 11663456bsb=religiones | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=religiones | johnwiclifspolem02wycluoft=religiones | polemicalworksin02wycl=religiones		6	accept
+51	R2	latinworks29wycl=sunt | 11663456bsb=sunt | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=sunt | johnwiclifspolem02wycluoft=sunt | polemicalworksin02wycl=sunt		6	accept
+62	R3a	latinworks29wycl=parte | 11663456bsb=parte | johnwiclifspole00wyclgoog=arte | johnwiclifspole02wyclgoog=parte | johnwiclifspolem02wycluoft=parte | polemicalworksin02wycl=parte		6	accept
+73	THIN	latinworks29wycl=etc56		1	plate

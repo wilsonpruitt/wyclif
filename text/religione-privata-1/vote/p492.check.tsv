@@ -1,0 +1,39 @@
+pos	rule	forms	support	voters	resolution
+4	R2	latinworks29wycl=suum | 11663456bsb=suum | johnwiclifspole00wyclgoog=suum | johnwiclifspole02wyclgoog=suum | johnwiclifspolem02wycluoft=suum | polemicalworksin02wycl=simm		6	accept
+7	R2	latinworks29wycl=seruandum | 11663456bsb=seruandum | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=seruandum | johnwiclifspolem02wycluoft=seruandum | polemicalworksin02wycl=seruandum		6	accept
+17	R3a	latinworks29wycl=deo | 11663456bsb=deo | johnwiclifspole00wyclgoog=est | johnwiclifspole02wyclgoog=deo | johnwiclifspolem02wycluoft=deo | polemicalworksin02wycl=deo		6	accept
+18	R2	latinworks29wycl=idositi | 11663456bsb=positi | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=positi | johnwiclifspolem02wycluoft=positi | polemicalworksin02wycl=positi		6	accept
+19	R2	latinworks29wycl=estl | 11663456bsb=est | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=est | johnwiclifspolem02wycluoft=est | polemicalworksin02wycl=est		6	accept
+26	R2	latinworks29wycl=est | 11663456bsb=est | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=est | johnwiclifspolem02wycluoft=est | polemicalworksin02wycl=est		6	accept
+35	R3	latinworks29wycl=culpabilis | 11663456bsb=culpabilis | johnwiclifspole00wyclgoog=culpabi | johnwiclifspole02wyclgoog=culpabili | johnwiclifspolem02wycluoft=culpabilis | polemicalworksin02wycl=culpabilis		6	plate
+45	R3a	latinworks29wycl=omnis | 11663456bsb=omnis | johnwiclifspole00wyclgoog=o | johnwiclifspole02wyclgoog=omnis | johnwiclifspolem02wycluoft=omnis | polemicalworksin02wycl=omnis		6	accept
+53	R3a	latinworks29wycl=ritus | 11663456bsb=ritus | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=ritu | johnwiclifspolem02wycluoft=ritus | polemicalworksin02wycl=ritus		6	accept
+71	R2	latinworks29wycl=subclitus | 11663456bsb=subditus | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=subditus | johnwiclifspolem02wycluoft=subditus | polemicalworksin02wycl=subditus		6	accept
+78	R3a	latinworks29wycl=pro | 11663456bsb=pro | johnwiclifspole00wyclgoog=pro | johnwiclifspole02wyclgoog=pro | johnwiclifspolem02wycluoft=pro | polemicalworksin02wycl=iro		6	accept
+79	R2	latinworks29wycl=sufficienti | 11663456bsb=sufficienti | johnwiclifspole00wyclgoog=sufci | johnwiclifspole02wyclgoog=sufficienti | johnwiclifspolem02wycluoft=sufficienti | polemicalworksin02wycl=sufficienti		6	accept
+80	R2	latinworks29wycl=licencia | 11663456bsb=licencia | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=licencia | johnwiclifspolem02wycluoft=licencia | polemicalworksin02wycl=licencia		6	accept
+88	R3	latinworks29wycl=religionis | 11663456bsb=religionis | johnwiclifspole00wyclgoog=religioi | johnwiclifspole02wyclgoog=religioni | johnwiclifspolem02wycluoft=religionis | polemicalworksin02wycl=religionis		6	plate
+97	R3a	latinworks29wycl=est | 11663456bsb=est | johnwiclifspole00wyclgoog=est | johnwiclifspole02wyclgoog=et | johnwiclifspolem02wycluoft=est | polemicalworksin02wycl=est		6	accept
+117	R2	latinworks29wycl=religio | 11663456bsb=religio | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=rcligio | johnwiclifspolem02wycluoft=religio | polemicalworksin02wycl=religio		6	accept
+126	R3a	latinworks29wycl=ea | 11663456bsb=ea | johnwiclifspole00wyclgoog=et | johnwiclifspole02wyclgoog=ea | johnwiclifspolem02wycluoft=ea | polemicalworksin02wycl=ea		6	accept
+127	R2	latinworks29wycl=facere | 11663456bsb=facere | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=facere | johnwiclifspolem02wycluoft=facere | polemicalworksin02wycl=facere		6	accept
+135	R3	latinworks29wycl=prelati | 11663456bsb=prelati | johnwiclifspole00wyclgoog=presub | johnwiclifspole02wyclgoog=pre5 | johnwiclifspolem02wycluoft=prelati | polemicalworksin02wycl=prei		6	plate
+136	INS?	lati	2	6	plate
+136	R2	latinworks29wycl=sub | 11663456bsb=sub | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=sub | johnwiclifspolem02wycluoft=sub | polemicalworksin02wycl=sub		6	accept
+148	R2	latinworks29wycl=subditus | 11663456bsb=subditus | johnwiclifspole00wyclgoog=subin | johnwiclifspole02wyclgoog=subditus | johnwiclifspolem02wycluoft=subditus | polemicalworksin02wycl=subditus		6	accept
+149	R2	latinworks29wycl=in | 11663456bsb=in | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=in | johnwiclifspolem02wycluoft=in | polemicalworksin02wycl=in		6	accept
+154	R5a	latinworks29wycl=fallibile | 11663456bsb=fallibile | johnwiclifspole00wyclgoog=fallibile | johnwiclifspole02wyclgoog=fallibile | johnwiclifspolem02wycluoft=fallibile | polemicalworksin02wycl=fallibile		6	accept
+167	R2	latinworks29wycl=omnis | 11663456bsb=omnis | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=omnis | johnwiclifspolem02wycluoft=omnis | polemicalworksin02wycl=omnis		6	accept
+175	R2	latinworks29wycl=omnis | 11663456bsb=omnis | johnwiclifspole02wyclgoog=omniireligio | johnwiclifspolem02wycluoft=omnis | polemicalworksin02wycl=omnis		5	accept
+176	R2	latinworks29wycl=religio | 11663456bsb=religio | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=religio | polemicalworksin02wycl=religio		5	accept
+190	R2	latinworks29wycl=religio | 11663456bsb=religio | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=religio | johnwiclifspolem02wycluoft=religio | polemicalworksin02wycl=religio		6	accept
+208	R2	latinworks29wycl=sui | 11663456bsb=sui | johnwiclifspole00wyclgoog=soi | johnwiclifspole02wyclgoog=sui | johnwiclifspolem02wycluoft=sui | polemicalworksin02wycl=sui		6	accept
+209	R2	latinworks29wycl=prelati | 11663456bsb=prelati | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=prelati | johnwiclifspolem02wycluoft=prelati | polemicalworksin02wycl=prelati		6	accept
+219	R2	latinworks29wycl=eis | 11663456bsb=eis | johnwiclifspole00wyclgoog=etf | johnwiclifspole02wyclgoog=eii5 | johnwiclifspolem02wycluoft=eis | polemicalworksin02wycl=eis		6	accept
+220	R2	latinworks29wycl=ad | 11663456bsb=ad | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=ad | johnwiclifspolem02wycluoft=ad | polemicalworksin02wycl=ad		6	accept
+224	R5a	latinworks29wycl=ingrediensreligionempriuataminsic | johnwiclifspole00wyclgoog=ingrediensreligionempriuataminsic | johnwiclifspole02wyclgoog=ingrediensreligionempriuataminsic | johnwiclifspolem02wycluoft=ingrediensreligionempriuataminsic | polemicalworksin02wycl=ingrediensreligionempriuataminsic		5	accept
+225	R5a	latinworks29wycl=ingrediendopeccat | johnwiclifspole00wyclgoog=ingrediendopeccit | johnwiclifspole02wyclgoog=ingrediendopeccat | johnwiclifspolem02wycluoft=ingrediendopeccat | polemicalworksin02wycl=ingrediendopeccat		5	accept
+226	R2	latinworks29wycl=propter | 11663456bsb=propter | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=propter | johnwiclifspolem02wycluoft=propter | polemicalworksin02wycl=propter		6	accept
+236	R2	latinworks29wycl=in | 11663456bsb=in | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=in | johnwiclifspolem02wycluoft=in | polemicalworksin02wycl=in		6	accept
+237	R2	latinworks29wycl=se | 11663456bsb=se | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=se | johnwiclifspolem02wycluoft=se | polemicalworksin02wycl=se		6	accept
+239	R2	latinworks29wycl=ipsam | 11663456bsb=ipsam | johnwiclifspole00wyclgoog=iisam | johnwiclifspole02wyclgoog=ipsam | johnwiclifspolem02wycluoft=ipsam | polemicalworksin02wycl=iisam		6	accept

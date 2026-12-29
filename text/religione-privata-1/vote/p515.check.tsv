@@ -1,0 +1,23 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks29wycl=confluimt		1	plate
+15	R2	latinworks29wycl=accidens | 11663456bsb=aecidens | johnwiclifspole00wyclgoog=eeidens | johnwiclifspole02wyclgoog=accidens | johnwiclifspolem02wycluoft=accidens | polemicalworksin02wycl=accidens		6	accept
+22	R2	latinworks29wycl=uel | 11663456bsb=uel | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=uel | johnwiclifspolem02wycluoft=uel | polemicalworksin02wycl=uel		6	accept
+30	R2	latinworks29wycl=ex | 11663456bsb=ex | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=ex | johnwiclifspolem02wycluoft=ex | polemicalworksin02wycl=ex		6	accept
+38	R2	latinworks29wycl=extra | 11663456bsb=extra | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=extra | johnwiclifspolem02wycluoft=extra | polemicalworksin02wycl=extra		6	accept
+60	R6a	latinworks29wycl=exclaustraliter | 11663456bsb=exclaustraliter | johnwiclifspole00wyclgoog=exclauiniiter | johnwiclifspole02wyclgoog=exclaustraliter | johnwiclifspolem02wycluoft=exclaustrauter | polemicalworksin02wycl=exclaustraliter		6	accept
+65	R5a	latinworks29wycl=cristus | 11663456bsb=cristus | johnwiclifspole00wyclgoog=cristus | johnwiclifspole02wyclgoog=cristus | johnwiclifspolem02wycluoft=cristus | polemicalworksin02wycl=cristus		6	accept
+71	R2	latinworks29wycl=perfecte | 11663456bsb=perfecte | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=perfecte | johnwiclifspolem02wycluoft=perfecte | polemicalworksin02wycl=operfecte		6	accept
+75	R3	latinworks29wycl=xec | 11663456bsb=nee | johnwiclifspole00wyclgoog=nec | johnwiclifspole02wyclgoog=nec | johnwiclifspolem02wycluoft=nec | polemicalworksin02wycl=nee		6	plate
+78	R2	latinworks29wycl=sentencie | 11663456bsb=sentencie | johnwiclifspole00wyclgoog=sendictum | johnwiclifspole02wyclgoog=sentencie | johnwiclifspolem02wycluoft=sentencie | polemicalworksin02wycl=sentencie		6	accept
+79	R2	latinworks29wycl=dictum | 11663456bsb=dictum | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=dictum | johnwiclifspolem02wycluoft=dictum | polemicalworksin02wycl=dictum		6	accept
+89	R2	latinworks29wycl=in | 11663456bsb=in | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=in | johnwiclifspolem02wycluoft=in | polemicalworksin02wycl=in		6	accept
+101	R2	latinworks29wycl=eos | 11663456bsb=eos | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=eos | johnwiclifspolem02wycluoft=eos | polemicalworksin02wycl=eos		6	accept
+104	R2	latinworks29wycl=sunt | 11663456bsb=sunt | johnwiclifspole00wyclgoog=simt | johnwiclifspole02wyclgoog=sunt | johnwiclifspolem02wycluoft=sunt | polemicalworksin02wycl=sunt		6	accept
+110	R2	latinworks29wycl=est | 11663456bsb=est | johnwiclifspole00wyclgoog=btatus | johnwiclifspole02wyclgoog=est | johnwiclifspolem02wycluoft=est | polemicalworksin02wycl=est		6	accept
+111	R2	latinworks29wycl=status | 11663456bsb=status | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=status | johnwiclifspolem02wycluoft=status | polemicalworksin02wycl=status		6	accept
+124	DEL	latinworks29wycl=20 | 11663456bsb=∅ | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=∅		6	accept
+132	INS?	u	2	6	plate
+152	R2	latinworks29wycl=ingressu | 11663456bsb=ingressu | johnwiclifspole00wyclgoog=inin | johnwiclifspole02wyclgoog=ingressu | johnwiclifspolem02wycluoft=ingressu | polemicalworksin02wycl=ingressu		6	accept
+153	R2	latinworks29wycl=in | 11663456bsb=in | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=in | johnwiclifspolem02wycluoft=in | polemicalworksin02wycl=in		6	accept
+165	R2	latinworks29wycl=excellencius | 11663456bsb=excellencius | johnwiclifspole00wyclgoog=exccuenciub | johnwiclifspole02wyclgoog=excellencius | johnwiclifspolem02wycluoft=excellencius | polemicalworksin02wycl=excellencius		6	accept
+167	R3a	latinworks29wycl=hanc | 11663456bsb=hance | johnwiclifspole00wyclgoog=hanc | johnwiclifspole02wyclgoog=hanc | johnwiclifspolem02wycluoft=hanc | polemicalworksin02wycl=banc		6	accept

@@ -1,0 +1,12 @@
+page	pos	rule	forms	reading	note
+491	0	BT-ONLY	bt=JOHANNIS WICLIF | fordham= | vote=	JOHANNIS WICLIF	print = bt (coordinator, plate 2026-12-29)
+494	114	BT-ONLY	bt=illi | fordham= | vote=	illi	print = bt (coordinator, plate 2026-12-29)
+495	0	SUB	bt=Item: | fordham= | vote=itera	Item:	print = bt (coordinator, plate 2026-12-29)
+497	136	BT-ONLY	bt=condiciones | fordham= | vote=	condiciones	print = bt (coordinator, plate 2026-12-29)
+499	182	SUB	bt=Iᵃ | fordham= | vote=i	Iᵃ	print = bt (coordinator, plate 2026-12-29)
+502	69	BT-ONLY	bt=a | fordham= | vote=	a	print = bt (coordinator, plate 2026-12-29)
+502	113	BT-ONLY	bt=a | fordham= | vote=	a	print = bt (coordinator, plate 2026-12-29)
+506	179	SUB	bt=sacerdotes. | fordham= | vote=sa2tf cerdotes	sacerdotes.	print = bt (coordinator, plate 2026-12-29)
+510	9	BT-ONLY	bt=a | fordham= | vote=	a	print = bt (coordinator, plate 2026-12-29)
+510	40	BT-ONLY	bt=a | fordham= | vote=	a	print = bt (coordinator, plate 2026-12-29)
+516	96	SUB	bt=exclaustralis | fordham= | vote=claustralis	exclaustralis	print = bt (coordinator, plate 2026-12-29)

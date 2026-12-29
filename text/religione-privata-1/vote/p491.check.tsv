@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+0	HEAD	DE BELLGLOXE PEIVATA.1			plate
+3	HEAD	CAP. I.||			plate
+5	EDGE	latinworks29wycl=2		1	accept
+15	R3a	latinworks29wycl=uou | 11663456bsb=non | johnwiclifspole02wyclgoog=non | johnwiclifspolem02wycluoft=non | polemicalworksin02wycl=non		5	accept
+16	R2	latinworks29wycl=omuis | 11663456bsb=omnis | johnwiclifspole02wyclgoog=omnis | johnwiclifspolem02wycluoft=omnis | polemicalworksin02wycl=oiniiis		5	accept
+23	R2	latinworks29wycl=propter | 11663456bsb=propter | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=propter | johnwiclifspolem02wycluoft=propter | polemicalworksin02wycl=ropter		6	accept
+40	R2	latinworks29wycl=sine | 11663456bsb=sine | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=ssine | johnwiclifspolem02wycluoft=sine | polemicalworksin02wycl=sine		6	accept
+50	R2	latinworks29wycl=facta | 11663456bsb=facta | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=facta | johnwiclifspolem02wycluoft=facta | polemicalworksin02wycl=facta		6	accept
+56	R2	latinworks29wycl=omnis | 11663456bsb=omnis | johnwiclifspole00wyclgoog=omnis | johnwiclifspole02wyclgoog=onuiis | johnwiclifspolem02wycluoft=omnis | polemicalworksin02wycl=omnis		6	accept
+60	R2	latinworks29wycl=descriptiue | 11663456bsb=descriptiue | johnwiclifspole00wyclgoog=dereligio | johnwiclifspole02wyclgoog=descriptiue | johnwiclifspolem02wycluoft=descriptiue | polemicalworksin02wycl=descriptiue		6	accept
+61	R2	latinworks29wycl=religio | 11663456bsb=religio | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=religio | johnwiclifspolem02wycluoft=religio | polemicalworksin02wycl=religio		6	accept
+68	R2	latinworks29wycl=in | 11663456bsb=in | johnwiclifspole00wyclgoog=qun | johnwiclifspole02wyclgoog=in | johnwiclifspolem02wycluoft=in | polemicalworksin02wycl=in		6	accept
+69	R2	latinworks29wycl=qua | 11663456bsb=qua | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=qua | johnwiclifspolem02wycluoft=qua | polemicalworksin02wycl=qua		6	accept
+79	R2	latinworks29wycl=defectu | 11663456bsb=defectu | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=defectu | johnwiclifspolem02wycluoft=defectu | polemicalworksin02wycl=defectu		6	accept
+90	R2	latinworks29wycl=humana | 11663456bsb=humana | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=humana | johnwiclifspolem02wycluoft=humana | polemicalworksin02wycl=humana		6	accept
+95	R3a	latinworks29wycl=pro | 11663456bsb=pro | johnwiclifspole00wyclgoog=pro | johnwiclifspole02wyclgoog=pro | johnwiclifspolem02wycluoft=pro | polemicalworksin02wycl=iro		6	accept
+98	R2	latinworks29wycl=defectu | 11663456bsb=defectu | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=defectu | johnwiclifspolem02wycluoft=defectu | polemicalworksin02wycl=defectu		6	accept
+116	R2	latinworks29wycl=ordinare | 11663456bsb=ordinare | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=ordinare | johnwiclifspolem02wycluoft=ordinare | polemicalworksin02wycl=ordinare		6	accept
+124	R2	latinworks29wycl=uel | 11663456bsb=uel | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=5uel | johnwiclifspolem02wycluoft=uel | polemicalworksin02wycl=uel		6	accept

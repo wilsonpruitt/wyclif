@@ -1,0 +1,24 @@
+pos	rule	forms	support	voters	resolution
+8	R2	latinworks29wycl=secundum | 11663456bsb=secundum | johnwiclifspole00wyclgoog=ldum | johnwiclifspole02wyclgoog=secundum | johnwiclifspolem02wycluoft=secundum | polemicalworksin02wycl=secundum		6	accept
+17	R3a	latinworks29wycl=opem | 11663456bsb=opera | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=opera | johnwiclifspolem02wycluoft=opera | polemicalworksin02wycl=opera		6	accept
+19	R2	latinworks29wycl=cum | 11663456bsb=cum | johnwiclifspole00wyclgoog=ciun | johnwiclifspole02wyclgoog=cum | johnwiclifspolem02wycluoft=cum | polemicalworksin02wycl=cum		6	accept
+20	R2	latinworks29wycl=omnis | 11663456bsb=omnis | johnwiclifspole00wyclgoog=oronis | johnwiclifspole02wyclgoog=omnis | johnwiclifspolem02wycluoft=omnis | polemicalworksin02wycl=omnis		6	accept
+26	R2	latinworks29wycl=gradum | 11663456bsb=gradum | johnwiclifspole00wyclgoog=gragracie | johnwiclifspole02wyclgoog=gradum | johnwiclifspolem02wycluoft=gradum | polemicalworksin02wycl=gradum		6	accept
+27	R2	latinworks29wycl=gracie | 11663456bsb=gracie | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=gracie | johnwiclifspolem02wycluoft=gracie | polemicalworksin02wycl=gracie		6	accept
+40	R6a	latinworks29wycl=arguitsic | 11663456bsb=arguit | johnwiclifspole00wyclgoog=arguitsic | johnwiclifspole02wyclgoog=arguitsic | johnwiclifspolem02wycluoft=arguitsic | polemicalworksin02wycl=arguitsic		6	accept
+47	R2	latinworks29wycl=uiatore | 11663456bsb=uiatore | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=uiatore | johnwiclifspolem02wycluoft=uiatore | polemicalworksin02wycl=uiatore		6	accept
+56	R2	latinworks29wycl=omnem | 11663456bsb=omnem | johnwiclifspole00wyclgoog=lem | johnwiclifspole02wyclgoog=omnem | johnwiclifspolem02wycluoft=omnem | polemicalworksin02wycl=omnem		6	accept
+73	R2	latinworks29wycl=opriuatus | 11663456bsb=priuatus | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=opriuatus | johnwiclifspolem02wycluoft=priuatus | polemicalworksin02wycl=priuatus		6	accept
+82	R3a	latinworks29wycl=sanctus | 11663456bsb=sanctus | johnwiclifspole00wyclgoog=ictus | johnwiclifspole02wyclgoog=sanctus | johnwiclifspolem02wycluoft=sanctus | polemicalworksin02wycl=sanctus		6	accept
+95	R2	latinworks29wycl=quotquot | 11663456bsb=quotquot | johnwiclifspole00wyclgoog=uot | johnwiclifspole02wyclgoog=quotquot | johnwiclifspolem02wycluoft=quotquot | polemicalworksin02wycl=quotquot		6	accept
+102	R4	latinworks29wycl=10 | 11663456bsb=affirmauyerunt | johnwiclifspole00wyclgoog=affirkuenmt | johnwiclifspole02wyclgoog=aifirmauerunt | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=∅		6	plate
+103	R2	latinworks29wycl=affirmauerunt | 11663456bsb=∅ | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=affirmauerunt | polemicalworksin02wycl=affirmauerunt		6	accept
+127	NW	latinworks29wycl=prouiatore | 11663456bsb=prouiatore | johnwiclifspole00wyclgoog=iouiatore | johnwiclifspole02wyclgoog=prouiatore | johnwiclifspolem02wycluoft=prouiatore | polemicalworksin02wycl=ro		6	plate
+137	R2	latinworks29wycl=claustralis | 11663456bsb=claustralis | johnwiclifspole00wyclgoog=idaafltralis | johnwiclifspole02wyclgoog=claustralis | johnwiclifspolem02wycluoft=claustralis | polemicalworksin02wycl=claustralis		6	accept
+141	R3a	latinworks29wycl=pro | 11663456bsb=pro | johnwiclifspole00wyclgoog=pro | johnwiclifspole02wyclgoog=pro | johnwiclifspolem02wycluoft=pro | polemicalworksin02wycl=iro		6	accept
+147	R3b	latinworks29wycl=nec | 11663456bsb=nee | johnwiclifspole00wyclgoog=nec | johnwiclifspole02wyclgoog=nec | johnwiclifspolem02wycluoft=nec | polemicalworksin02wycl=nee		6	accept
+164	R2	latinworks29wycl=quod | 11663456bsb=quod | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=quod | johnwiclifspolem02wycluoft=quod | polemicalworksin02wycl=quod		6	accept
+181	R2	latinworks29wycl=status | 11663456bsb=status | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=atatus | johnwiclifspolem02wycluoft=status | polemicalworksin02wycl=status		6	accept
+192	R2	latinworks29wycl=pro | 11663456bsb=pro | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=pro | johnwiclifspolem02wycluoft=pro | polemicalworksin02wycl=pro		6	accept
+200	R2	latinworks29wycl=bene | 11663456bsb=bene | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=isbene | johnwiclifspolem02wycluoft=bene | polemicalworksin02wycl=bene		6	accept
+212	R2	latinworks29wycl=iier | 11663456bsb=per | johnwiclifspole02wyclgoog=per | johnwiclifspolem02wycluoft=per | polemicalworksin02wycl=per		5	accept

@@ -1,0 +1,33 @@
+pos	rule	forms	support	voters	resolution
+8	R2	latinworks29wycl=ergo | 11663456bsb=ergo | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=ergo | polemicalworksin02wycl=ergo		5	accept
+9	R2	latinworks29wycl=sic | 11663456bsb=sic | johnwiclifspole00wyclgoog=sic | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=sic | polemicalworksin02wycl=sic		6	accept
+10	R2	latinworks29wycl=est | 11663456bsb=est | johnwiclifspole00wyclgoog=est | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=est | polemicalworksin02wycl=est		6	accept
+18	R3a	latinworks29wycl=status | 11663456bsb=status | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=statos | johnwiclifspolem02wycluoft=status | polemicalworksin02wycl=status		6	accept
+26	R2	latinworks29wycl=quam | 11663456bsb=quam | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=quam | johnwiclifspolem02wycluoft=quam | polemicalworksin02wycl=quam		6	accept
+27	R2	latinworks29wycl=status | 11663456bsb=status | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=status | johnwiclifspolem02wycluoft=status | polemicalworksin02wycl=status		6	accept
+36	R2	latinworks29wycl=et | 11663456bsb=et | johnwiclifspole00wyclgoog=inforraacione | johnwiclifspole02wyclgoog=et | johnwiclifspolem02wycluoft=et | polemicalworksin02wycl=et		6	accept
+37	R2	latinworks29wycl=informacione | 11663456bsb=informacione | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=informacione | johnwiclifspolem02wycluoft=informacione | polemicalworksin02wycl=informacione		6	accept
+44	R2	latinworks29wycl=claustralis | 11663456bsb=claustralis | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=claustralis | johnwiclifspolem02wycluoft=claustralis | polemicalworksin02wycl=claustralis		6	accept
+51	R2	latinworks29wycl=essencialem | 11663456bsb=essencialem | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=eaeencialem | johnwiclifspolem02wycluoft=essencialem		5	accept
+59	R2	latinworks29wycl=tamquam | 11663456bsb=tamquam | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=tamquam | johnwiclifspolem02wycluoft=tamquam | polemicalworksin02wycl=tamquam		6	accept
+66	R2	latinworks29wycl=confluxerunt | 11663456bsb=confluxerunt | johnwiclifspole00wyclgoog=fluxenmt | johnwiclifspole02wyclgoog=confluxerunt | johnwiclifspolem02wycluoft=confluxerunt | polemicalworksin02wycl=confluxerunt		6	accept
+75	R2	latinworks29wycl=seio | 11663456bsb=sequitur | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=seio | johnwiclifspolem02wycluoft=sequitur | polemicalworksin02wycl=sequitur		6	accept
+76	DEL	latinworks29wycl=quitur | 11663456bsb=∅ | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=quitur | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=∅		6	plate
+89	R2	latinworks29wycl=perfeccior | 11663456bsb=perfeccior | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=perfeccior | johnwiclifspolem02wycluoft=perfeccior | polemicalworksin02wycl=perfeccior		6	accept
+98	R2	latinworks29wycl=probacionem | 11663456bsb=probacionem | johnwiclifspole00wyclgoog=probadmmh | johnwiclifspole02wyclgoog=probacionem | johnwiclifspolem02wycluoft=probacionem | polemicalworksin02wycl=probacionem		6	accept
+99	R2	latinworks29wycl=cum | 11663456bsb=cum | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=cum | johnwiclifspolem02wycluoft=cum | polemicalworksin02wycl=cum		6	accept
+106	R3a	latinworks29wycl=iderfeccior | 11663456bsb=perfeccior | johnwiclifspole00wyclgoog=perfeccio | johnwiclifspole02wyclgoog=peifeccior | johnwiclifspolem02wycluoft=perfeccior | polemicalworksin02wycl=perfeccior		6	accept
+116	R2	latinworks29wycl=negando | 11663456bsb=negando | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=negando | johnwiclifspolem02wycluoft=negando | polemicalworksin02wycl=negando		6	accept
+117	R3b	latinworks29wycl=nec | 11663456bsb=nee | johnwiclifspole00wyclgoog=nec | johnwiclifspole02wyclgoog=nec | johnwiclifspolem02wycluoft=nec | polemicalworksin02wycl=nee		6	accept
+136	R2	latinworks29wycl=imperfectorum | 11663456bsb=imperfectorum | johnwiclifspole00wyclgoog=nif | johnwiclifspole02wyclgoog=imperfectorum | johnwiclifspolem02wycluoft=imperfectorum | polemicalworksin02wycl=imperfectorum		6	accept
+144	R2	latinworks29wycl=sunt | 11663456bsb=sunt | johnwiclifspole00wyclgoog=siiil | johnwiclifspole02wyclgoog=sunt | johnwiclifspolem02wycluoft=sunt | polemicalworksin02wycl=sunt		6	accept
+145	R2	latinworks29wycl=in | 11663456bsb=in | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=in | johnwiclifspolem02wycluoft=in | polemicalworksin02wycl=in		6	accept
+153	R2	latinworks29wycl=perfectorum | 11663456bsb=perfectorum | johnwiclifspole00wyclgoog=pe | johnwiclifspole02wyclgoog=perfectorum | johnwiclifspolem02wycluoft=perfectorum | polemicalworksin02wycl=perfectorum		6	accept
+159	R2	latinworks29wycl=plus | 11663456bsb=plus | johnwiclifspole00wyclgoog=ploi | johnwiclifspole02wyclgoog=pluso | johnwiclifspolem02wycluoft=plus | polemicalworksin02wycl=plus		6	accept
+169	R2	latinworks29wycl=sunt | 11663456bsb=sunt | johnwiclifspole00wyclgoog=siiit | johnwiclifspole02wyclgoog=sunt | johnwiclifspolem02wycluoft=sunt | polemicalworksin02wycl=sunt		6	accept
+170	R2	latinworks29wycl=in | 11663456bsb=in | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=in | johnwiclifspolem02wycluoft=in | polemicalworksin02wycl=in		6	accept
+177	R3a	latinworks29wycl=ad | 11663456bsb=ad | johnwiclifspole00wyclgoog=li | johnwiclifspole02wyclgoog=ad | johnwiclifspolem02wycluoft=ad | polemicalworksin02wycl=ad		6	accept
+178	R2	latinworks29wycl=statum | 11663456bsb=statum | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=statum | johnwiclifspolem02wycluoft=statum | polemicalworksin02wycl=statum		6	accept
+190	R2	latinworks29wycl=laudabiliter | 11663456bsb=laudabiliter | johnwiclifspole00wyclgoog=laudabiconfluunt | johnwiclifspole02wyclgoog=laudabiliter | johnwiclifspolem02wycluoft=laudabiliter | polemicalworksin02wycl=laudabiliter		6	accept
+191	R2	latinworks29wycl=confluunt | 11663456bsb=confluunt | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=confluunt | johnwiclifspolem02wycluoft=confluunt | polemicalworksin02wycl=confluunt		6	accept
+198	R2	latinworks29wycl=plus | 11663456bsb=plus | johnwiclifspole00wyclgoog=pto | johnwiclifspole02wyclgoog=plus5 | johnwiclifspolem02wycluoft=plus | polemicalworksin02wycl=plus		6	accept

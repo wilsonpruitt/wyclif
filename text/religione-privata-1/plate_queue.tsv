@@ -1,0 +1,128 @@
+page	pos	rule	forms	leaf	box
+491	0	HEAD	DE BELLGLOXE PEIVATA.1	120	451,906,646,966
+491	3	HEAD	CAP. I.||	120	1019,1281,1203,1331
+492	35	R3	latinworks29wycl=culpabilis | 11663456bsb=culpabilis | johnwiclifspole00wyclgoog=culpabi | johnwiclifspole02wyclgoog=culpabili | johnwiclifspolem02wycluoft=culpabilis | polemicalworksin02wycl=culpabilis	121	2235,737,2521,802
+492	88	R3	latinworks29wycl=religionis | 11663456bsb=religionis | johnwiclifspole00wyclgoog=religioi | johnwiclifspole02wyclgoog=religioni | johnwiclifspolem02wycluoft=religionis | polemicalworksin02wycl=religionis	121	2259,1259,2541,1323
+492	135	R3	latinworks29wycl=prelati | 11663456bsb=prelati | johnwiclifspole00wyclgoog=presub | johnwiclifspole02wyclgoog=pre5 | johnwiclifspolem02wycluoft=prelati | polemicalworksin02wycl=prei	121	2404,1711,2515,1758
+492	136	INS?	lati	121	619,1776,755,1826
+493	72	HEAD	CAP. II.	122	1023,1389,1206,1437
+494	108	INS?	illi	123	585,1399,756,1447
+496	0	HEAD	CAP. III.	125	1420,477,1608,525
+496	156	INS?	quam	125	738,2360,885,2409
+496	176	INS?	h	125	1558,2533,1698,2582
+497	70	R4	latinworks29wycl=ewangelicumi | 11663456bsb=ewangelicum | johnwiclifspole00wyclgoog=ewansecundo | johnwiclifspole02wyclgoog=ewansecundo | johnwiclifspolem02wycluoft=ewansecundo | polemicalworksin02wycl=ewansecundo	126	1991,1142,2150,1179
+497	71	DEL	latinworks29wycl=secundo | 11663456bsb=secundo | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=∅	126	278,1295,568,1346
+497	126	R4	latinworks29wycl=suascondiciones | 11663456bsb=suascondiciones | johnwiclifspole00wyclgoog=suasconessenciales | johnwiclifspole02wyclgoog=suascondiciones | johnwiclifspolem02wycluoft=suascondiciones | polemicalworksin02wycl=suas	126	1908,1836,2151,1868
+498	167	INS?	bilem	127	705,2169,1047,2229
+498	231	THIN	latinworks29wycl=purum56	127	2282,2683,2533,2756
+499	0	HEAD	CAP. IV.	128	1057,523,1243,571
+499	75	R4	latinworks29wycl=fassimili | 11663456bsb=assimili | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=oassimili | johnwiclifspolem02wycluoft=oassimili | polemicalworksin02wycl=oassimili	128	123,1449,452,1500
+499	123	R4	latinworks29wycl=sit | 11663456bsb=sit | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=9it | johnwiclifspolem02wycluoft=osit | polemicalworksin02wycl=osit	128	187,1884,286,1933
+501	102	R4	latinworks29wycl=10 | 11663456bsb=affirmauyerunt | johnwiclifspole00wyclgoog=affirkuenmt | johnwiclifspole02wyclgoog=aifirmauerunt | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=∅	130	1944,1628,2030,1680
+501	127	NW	latinworks29wycl=prouiatore | 11663456bsb=prouiatore | johnwiclifspole00wyclgoog=iouiatore | johnwiclifspole02wyclgoog=prouiatore | johnwiclifspolem02wycluoft=prouiatore | polemicalworksin02wycl=ro	130	147,1981,512,2048
+502	29	R3	latinworks29wycl=magna | 11663456bsb=magna | johnwiclifspole00wyclgoog=mana | johnwiclifspole02wyclgoog=masna | johnwiclifspolem02wycluoft=magna | polemicalworksin02wycl=magna	131	826,763,1056,827
+502	63	INS?	a	131	592,1111,786,1170
+502	103	INS?	a	131	607,1547,797,1599
+502	142	INS?	ii	131	1150,1898,1365,1951
+502	160	R3	latinworks29wycl=seruata | 11663456bsb=seryata | johnwiclifspole00wyclgoog=serata | johnwiclifspole02wyclgoog=seruata | johnwiclifspolem02wycluoft=seruata | polemicalworksin02wycl=seruata	131	868,2074,1110,2122
+502	216	R3	latinworks29wycl=2i6ig | 11663456bsb=26949 | johnwiclifspole00wyclgoog=2g | johnwiclifspolem02wycluoft=26 | polemicalworksin02wycl=26	131	1268,2593,1474,2657
+503	50	HEAD	CAP. V.	132	1101,1047,1300,1096
+503	125	R4	latinworks29wycl=religio | 11663456bsb=religio | johnwiclifspole00wyclgoog=repriuata | johnwiclifspole02wyclgoog=re5ligio | johnwiclifspolem02wycluoft=re5ligio | polemicalworksin02wycl=re5ligio	132	2166,1804,2238,1834
+504	210	R4	latinworks29wycl=m | 11663456bsb=∅ | polemicalworksin02wycl=188a	133	388,2613,641,2653
+504	211	R3	latinworks29wycl=11 | 11663456bsb=∅ | polemicalworksin02wycl=ii	133	641,2606,688,2663
+505	1	THIN	latinworks29wycl=dominii75	134	382,446,709,509
+505	80	THIN	latinworks29wycl=10 | johnwiclifspole00wyclgoog=qu	134	545,1317,684,1379
+505	81	THIN	latinworks29wycl=qui21 | johnwiclifspole00wyclgoog=i	134	684,1317,970,1385
+505	82	THIN	latinworks29wycl=csic | johnwiclifspole00wyclgoog=sic	134	970,1318,1109,1372
+506	166	R3	latinworks29wycl=sa2tf | 11663456bsb=sa20 | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=saio | johnwiclifspolem02wycluoft=sa20 | polemicalworksin02wycl=sacerdotes	135	2441,2191,2587,2229
+506	168	HEAD	CAP. VI.	135	1369,2440,1567,2488
+507	52	THIN	latinworks29wycl=cap5	136	702,991,888,1060
+507	53	THIN	latinworks29wycl=omnis	136	922,992,1147,1042
+507	54	THIN	latinworks29wycl=utriusquea	136	1147,991,1509,1058
+508	129	DEL	latinworks29wycl=catum | 11663456bsb=∅ | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=catum	137	473,1836,700,1888
+508	210	R4	latinworks29wycl=ii2g | 11663456bsb=il | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=∅	137	2117,2612,2267,2666
+508	212	R4	latinworks29wycl=uisitacione | 11663456bsb=uisitacione | johnwiclifspolem02wycluoft=uisi25 | polemicalworksin02wycl=uisi25	137	2368,2615,2501,2665
+508	213	INS?	tacione	137	732,2703,1111,2756
+508	219	THIN	latinworks29wycl=sonrpniancium	137	2097,2704,2502,2769
+509	98	R3	latinworks29wycl=propr | 11663456bsb=proprio | johnwiclifspole00wyclgoog=proprio | johnwiclifspole02wyclgoog=proprio | johnwiclifspolem02wycluoft=propr | polemicalworksin02wycl=proir	138	2007,1394,2275,1461
+510	0	THIN	latinworks29wycl=denunciacio5	139	484,514,947,577
+510	7	INS?	a	139	554,608,708,666
+510	61	HEAD	CAP. VII.	139	1345,1329,1543,1380
+511	1	THIN	latinworks29wycl=indulgeneias	140	399,477,804,544
+511	123	INS?	h	140	759,1694,999,1743
+511	220	R4	latinworks29wycl=12 | johnwiclifspole02wyclgoog=hiuusmodi | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=∅	140	312,2863,368,2907
+511	228	R6	latinworks29wycl=ca | johnwiclifspolem02wycluoft=ca | polemicalworksin02wycl=∅	140	1560,2865,1701,2925
+511	229	R4	latinworks29wycl=teriandoi | johnwiclifspolem02wycluoft=teriando | polemicalworksin02wycl=∅	140	1701,2862,2034,2908
+511	230	R3	latinworks29wycl=i | johnwiclifspolem02wycluoft=a | polemicalworksin02wycl=∅	140	2034,2862,2088,2907
+511	232	R4	latinworks29wycl=ufi | johnwiclifspolem02wycluoft=a | polemicalworksin02wycl=∅	140	199,2935,321,2995
+511	238	R5	latinworks29wycl=om | johnwiclifspolem02wycluoft=om | polemicalworksin02wycl=om	140	957,2939,1050,2980
+511	239	R4	latinworks29wycl=fi | johnwiclifspolem02wycluoft=hut | polemicalworksin02wycl=hut	140	1050,2939,1125,2998
+511	242	R5	latinworks29wycl=into | johnwiclifspolem02wycluoft=into | polemicalworksin02wycl=into	140	1353,2942,1471,2980
+511	243	R5	latinworks29wycl=the | johnwiclifspolem02wycluoft=the | polemicalworksin02wycl=the	140	1471,2943,1567,2981
+511	245	THIN	latinworks29wycl=by | johnwiclifspolem02wycluoft=hy	140	1685,2938,1765,2994
+511	246	THIN	latinworks29wycl=2 | johnwiclifspolem02wycluoft=∅	140	1765,2935,1952,2998
+511	247	THIN	latinworks29wycl=18 | johnwiclifspolem02wycluoft=∅	140	1952,2935,2017,2980
+511	251	R5	latinworks29wycl=ca | johnwiclifspolem02wycluoft=ca | polemicalworksin02wycl=ca	140	348,3009,502,3053
+511	255	R5	latinworks29wycl=undergone | johnwiclifspolem02wycluoft=undergone | polemicalworksin02wycl=undergone	140	739,3014,1002,3065
+511	257	R5	latinworks29wycl=correction | johnwiclifspolem02wycluoft=correction | polemicalworksin02wycl=correction	140	1050,3014,1300,3053
+511	263	R3	latinworks29wycl=19 | johnwiclifspolem02wycluoft=et | polemicalworksin02wycl=et	140	198,3079,263,3124
+511	264	R4	latinworks29wycl=etcafi | johnwiclifspolem02wycluoft=ca | polemicalworksin02wycl=c	140	263,3081,465,3140
+511	265	R5	latinworks29wycl=but | johnwiclifspolem02wycluoft=hut | polemicalworksin02wycl=hut	140	465,3084,552,3124
+511	267	R5	latinworks29wycl=ud | johnwiclifspolem02wycluoft=ud | polemicalworksin02wycl=ud	140	667,3086,758,3125
+511	269	R4	latinworks29wycl=82 | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=h	140	829,3083,936,3127
+511	270	R5	latinworks29wycl=om | johnwiclifspolem02wycluoft=om | polemicalworksin02wycl=om	140	936,3088,1030,3126
+511	275	R5	latinworks29wycl=denecessitandum | johnwiclifspolem02wycluoft=denecessitandum | polemicalworksin02wycl=denecessitandum	140	1716,3083,2138,3126
+511	276	THIN	latinworks29wycl=ca | johnwiclifspolem02wycluoft=ca	140	200,3152,371,3197
+511	277	THIN	latinworks29wycl=21 | johnwiclifspolem02wycluoft=∅	140	371,3152,427,3197
+511	279	R5	latinworks29wycl=pen | johnwiclifspolem02wycluoft=pen | polemicalworksin02wycl=pen	140	550,3155,670,3210
+511	280	R4	latinworks29wycl=cafi | johnwiclifspolem02wycluoft=ca | polemicalworksin02wycl=ca	140	670,3155,827,3214
+511	281	R5	latinworks29wycl=om | johnwiclifspolem02wycluoft=om | polemicalworksin02wycl=om	140	827,3160,919,3197
+511	285	R5	latinworks29wycl=om | johnwiclifspolem02wycluoft=om | polemicalworksin02wycl=om	140	1472,3160,1565,3198
+511	289	R4	latinworks29wycl=ca8 | johnwiclifspolem02wycluoft=ca | polemicalworksin02wycl=c9	140	1975,3154,2119,3208
+511	292	R5	latinworks29wycl=from | johnwiclifspolem02wycluoft=from | polemicalworksin02wycl=from	140	335,3227,475,3278
+511	295	R5	latinworks29wycl=the | johnwiclifspolem02wycluoft=the | polemicalworksin02wycl=the	140	687,3231,772,3269
+511	296	R5	latinworks29wycl=texthand | johnwiclifspolem02wycluoft=texthand | polemicalworksin02wycl=texthand	140	772,3231,1029,3269
+511	299	R3	latinworks29wycl=24 | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=i	140	1317,3228,1385,3269
+511	304	R5	latinworks29wycl=cr | johnwiclifspolem02wycluoft=cr | polemicalworksin02wycl=cr	140	1974,3232,2065,3270
+511	308	R5	latinworks29wycl=and | johnwiclifspolem02wycluoft=and | polemicalworksin02wycl=and	140	291,3299,403,3341
+511	310	R3	latinworks29wycl=is | johnwiclifspolem02wycluoft=is | polemicalworksin02wycl=i	140	598,3303,665,3341
+511	312	R5	latinworks29wycl=into | johnwiclifspolem02wycluoft=into | polemicalworksin02wycl=into	140	804,3304,922,3342
+511	313	R5	latinworks29wycl=the | johnwiclifspolem02wycluoft=the | polemicalworksin02wycl=the	140	922,3304,1016,3342
+511	315	THIN	latinworks29wycl=by | johnwiclifspolem02wycluoft=by	140	1133,3300,1213,3356
+511	321	R5	latinworks29wycl=ca | johnwiclifspolem02wycluoft=ca | polemicalworksin02wycl=ca	140	1898,3299,2022,3344
+511	323	R5	latinworks29wycl=reputatiua | johnwiclifspolem02wycluoft=reputatiua | polemicalworksin02wycl=reputatiua	140	2088,3313,2212,3353
+511	324	R4	latinworks29wycl=c3 | johnwiclifspolem02wycluoft=c | polemicalworksin02wycl=c	140	354,3369,478,3427
+511	325	R5	latinworks29wycl=representatiua | johnwiclifspolem02wycluoft=representatiua | polemicalworksin02wycl=representatiua	140	478,3375,839,3426
+511	326	R3	latinworks29wycl=1 | johnwiclifspolem02wycluoft=ii | polemicalworksin02wycl=ci	140	839,3375,885,3426
+511	328	R5	latinworks29wycl=reputacoetiua | johnwiclifspolem02wycluoft=reputacoetiua | polemicalworksin02wycl=reputacoetiua	140	1047,3376,1405,3428
+511	330	R5	latinworks29wycl=ud | johnwiclifspolem02wycluoft=ud | polemicalworksin02wycl=ud	140	1543,3377,1636,3415
+511	331	R5	latinworks29wycl=the | johnwiclifspolem02wycluoft=the | polemicalworksin02wycl=the	140	1721,3377,1816,3416
+511	333	R4	latinworks29wycl=was | johnwiclifspolem02wycluoft=was | polemicalworksin02wycl=teas	140	1978,3373,2088,3413
+511	334	R5	latinworks29wycl=going | johnwiclifspolem02wycluoft=going | polemicalworksin02wycl=going	140	2088,3373,2214,3424
+511	336	R4	latinworks29wycl=write | johnwiclifspolem02wycluoft=turite | polemicalworksin02wycl=wrie	140	259,3445,394,3487
+511	341	R4	latinworks29wycl=cafi | johnwiclifspolem02wycluoft=ca | polemicalworksin02wycl=c9	140	1000,3444,1146,3504
+511	344	THIN	latinworks29wycl=28 | polemicalworksin02wycl=∅	140	1435,3445,1492,3487
+511	345	THIN	latinworks29wycl=dum | polemicalworksin02wycl=∅	140	1492,3446,1606,3488
+511	346	THIN	latinworks29wycl=acfi | polemicalworksin02wycl=∅	140	1606,3446,1765,3504
+511	351	R5	latinworks29wycl=om | johnwiclifspolem02wycluoft=om | polemicalworksin02wycl=om	140	257,3514,352,3557
+511	353	R3	latinworks29wycl=30 | johnwiclifspolem02wycluoft=o | polemicalworksin02wycl=∅	140	561,3514,628,3557
+512	2	THIN	latinworks29wycl=hiiic	141	1020,511,1193,562
+512	210	THIN	latinworks29wycl=paroehianis	141	1858,2784,2182,2850
+512	211	THIN	latinworks29wycl=u	141	2196,2779,2284,2831
+513	2	THIN	latinworks29wycl=absoluciouis	142	893,496,1268,546
+513	13	R3	latinworks29wycl=cape | 11663456bsb=cap | johnwiclifspole00wyclgoog=cai | johnwiclifspole02wyclgoog=cap | johnwiclifspolem02wycluoft=cap | polemicalworksin02wycl=cai	142	1375,583,1592,648
+513	153	HEAD	CAP. VIII.	142	1012,2172,1211,2221
+514	76	DEL	latinworks29wycl=quitur | 11663456bsb=∅ | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=quitur | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=∅	143	521,1465,751,1533
+515	0	THIN	latinworks29wycl=confluimt	144	165,543,479,596
+515	75	R3	latinworks29wycl=xec | 11663456bsb=nee | johnwiclifspole00wyclgoog=nec | johnwiclifspole02wyclgoog=nec | johnwiclifspolem02wycluoft=nec | polemicalworksin02wycl=nee	144	1352,1323,1517,1372
+515	132	INS?	u	144	1531,1843,1622,1890
+516	90	R4	latinworks29wycl=exclaustralis | 11663456bsb=exclaustralis | johnwiclifspole00wyclgoog=claustralis | johnwiclifspole02wyclgoog=exo | johnwiclifspolem02wycluoft=exclaustralis | polemicalworksin02wycl=exio	145	2494,1297,2578,1329
+516	241	THIN	latinworks29wycl=edii | johnwiclifspole02wyclgoog=fedit	145	1405,3031,1549,3079
+516	242	THIN	latinworks29wycl=ofthe | johnwiclifspole02wyclgoog=ofthe	145	1549,3031,1692,3082
+516	243	R5	latinworks29wycl=benedi | johnwiclifspole02wyclgoog=benedi | polemicalworksin02wycl=benedi	145	1692,3031,1914,3079
+516	247	R5	latinworks29wycl=lxxuiii | johnwiclifspole02wyclgoog=lxxuiii | polemicalworksin02wycl=lxxuiii	145	2203,3029,2472,3067
+517	0	THIN	latinworks29wycl=commmiia	146	162,461,504,513
+517	1	INS?	ewangelica obseruans ut huiusmodi communia	146	504,453,802,509
+517	2	THIN	latinworks29wycl=deifi	146	802,453,1006,519
+517	116	R3	latinworks29wycl=ii | 11663456bsb=ii | johnwiclifspole00wyclgoog=11 | johnwiclifspole02wyclgoog=11 | johnwiclifspolem02wycluoft=ii | polemicalworksin02wycl=11	146	1782,1497,1858,1547
+518	73	THIN	latinworks29wycl=etc56	147	1677,1135,1825,1189

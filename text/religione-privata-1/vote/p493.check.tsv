@@ -1,0 +1,34 @@
+pos	rule	forms	support	voters	resolution
+7	R2	latinworks29wycl=sibi | 11663456bsb=sibi | johnwiclifspole00wyclgoog=apeius | johnwiclifspole02wyclgoog=sibi | johnwiclifspolem02wycluoft=sibi | polemicalworksin02wycl=sibi		6	accept
+8	R2	latinworks29wycl=aicius | 11663456bsb=apcius | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=apcius | johnwiclifspolem02wycluoft=apcius | polemicalworksin02wycl=apcius		6	accept
+17	R2	latinworks29wycl=ergo | 11663456bsb=ergo | johnwiclifspole00wyclgoog=oinnis | johnwiclifspole02wyclgoog=ergo | johnwiclifspolem02wycluoft=ergo | polemicalworksin02wycl=ergo		6	accept
+18	R2	latinworks29wycl=omnis | 11663456bsb=omnis | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=omnis | johnwiclifspolem02wycluoft=omnis | polemicalworksin02wycl=omnis		6	accept
+26	R2	latinworks29wycl=huiusmodi | 11663456bsb=huiusmodi | johnwiclifspole00wyclgoog=kiiiusmodi | johnwiclifspole02wyclgoog=hutusmodi | johnwiclifspolem02wycluoft=huiusmodi | polemicalworksin02wycl=huiusmodi		6	accept
+48	R2	latinworks29wycl=pro | 11663456bsb=pro | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=pro | johnwiclifspolem02wycluoft=pro | polemicalworksin02wycl=pro		6	accept
+56	R2	latinworks29wycl=ante | 11663456bsb=ante | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=ante | johnwiclifspolem02wycluoft=ante | polemicalworksin02wycl=ante		6	accept
+64	R2	latinworks29wycl=medium | 11663456bsb=medium | johnwiclifspole00wyclgoog=meefficacissimum | johnwiclifspole02wyclgoog=medium | johnwiclifspolem02wycluoft=medium | polemicalworksin02wycl=medium		6	accept
+65	R2	latinworks29wycl=efficacissimum | 11663456bsb=efficacissimum | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=eflicacissimum | johnwiclifspolem02wycluoft=efficacissimum | polemicalworksin02wycl=efficacissimum		6	accept
+71	R2	latinworks29wycl=communis | 11663456bsb=communis | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=gap		6	accept
+72	HEAD	CAP. II.			plate
+103	R2	latinworks29wycl=est | 11663456bsb=est | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=est | johnwiclifspolem02wycluoft=est | polemicalworksin02wycl=est		6	accept
+124	R2	latinworks29wycl=secularis | 11663456bsb=secularis | johnwiclifspole00wyclgoog=secuincludit | johnwiclifspole02wyclgoog=secularis | johnwiclifspolem02wycluoft=secularis | polemicalworksin02wycl=secularis		6	accept
+125	R2	latinworks29wycl=includit | 11663456bsb=includit | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=includit | johnwiclifspolem02wycluoft=includit | polemicalworksin02wycl=includit		6	accept
+132	R2	latinworks29wycl=mensuram | 11663456bsb=mensuram | johnwiclifspole00wyclgoog=menillam | johnwiclifspole02wyclgoog=mensurara | johnwiclifspolem02wycluoft=mensuram | polemicalworksin02wycl=mensuram		6	accept
+133	R2	latinworks29wycl=illam | 11663456bsb=illam | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=illam | johnwiclifspolem02wycluoft=illam | polemicalworksin02wycl=illam		6	accept
+138	R5a	latinworks29wycl=imperceptibili | 11663456bsb=imperceptibili | johnwiclifspole00wyclgoog=imperceptibili | johnwiclifspole02wyclgoog=imperceptibili | johnwiclifspolem02wycluoft=imperceptibili | polemicalworksin02wycl=imperceptibili		6	accept
+141	R2	latinworks29wycl=homine | 11663456bsb=homine | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=homine | johnwiclifspolem02wycluoft=homine | polemicalworksin02wycl=homine		6	accept
+150	R2	latinworks29wycl=20maior | 11663456bsb=maior | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=omaior | johnwiclifspolem02wycluoft=l9maior | polemicalworksin02wycl=iomaior		6	accept
+169	R2	latinworks29wycl=excellencius | 11663456bsb=excellencius | johnwiclifspole00wyclgoog=excellenbtulticiam | johnwiclifspole02wyclgoog=excelleneius | johnwiclifspolem02wycluoft=excellencius | polemicalworksin02wycl=excellencius		6	accept
+170	R2	latinworks29wycl=stulticiam | 11663456bsb=stulticiam | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=stulticiam | johnwiclifspolem02wycluoft=stulticiam | polemicalworksin02wycl=stulticiam		6	accept
+179	R2	latinworks29wycl=illius | 11663456bsb=illius | johnwiclifspole00wyclgoog=stuhicie | johnwiclifspole02wyclgoog=iilius | johnwiclifspolem02wycluoft=illius | polemicalworksin02wycl=illius		6	accept
+180	R2	latinworks29wycl=stulticie | 11663456bsb=stulticie | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=stulticie | johnwiclifspolem02wycluoft=stulticie | polemicalworksin02wycl=stulticie		6	accept
+190	R2	latinworks29wycl=priuata | 11663456bsb=priuata | johnwiclifspole00wyclgoog=priuicludit | johnwiclifspole02wyclgoog=priuata | johnwiclifspolem02wycluoft=priuata | polemicalworksin02wycl=priuata		6	accept
+191	R2	latinworks29wycl=includit | 11663456bsb=includit | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=includit | johnwiclifspolem02wycluoft=includit | polemicalworksin02wycl=includit		6	accept
+199	R2	latinworks29wycl=soillam | 11663456bsb=illam | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=iiiam | johnwiclifspolem02wycluoft=illam | polemicalworksin02wycl=illam		6	accept
+204	R5a	latinworks29wycl=imperceptibili | 11663456bsb=imperceptibili | johnwiclifspole00wyclgoog=imperceptibili | johnwiclifspole02wyclgoog=imperceptibili | johnwiclifspolem02wycluoft=imperceptibili | polemicalworksin02wycl=imperceptibili		6	accept
+208	R3a	latinworks29wycl=in | 11663456bsb=in | johnwiclifspole00wyclgoog=esae | johnwiclifspole02wyclgoog=in | johnwiclifspolem02wycluoft=in | polemicalworksin02wycl=in		6	accept
+209	R2	latinworks29wycl=esse | 11663456bsb=esse | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=esse | johnwiclifspolem02wycluoft=esse | polemicalworksin02wycl=esse		6	accept
+236	R2	latinworks29wycl=eam | 11663456bsb=eam | johnwiclifspole00wyclgoog=eara | johnwiclifspole02wyclgoog=eam | johnwiclifspolem02wycluoft=eam | polemicalworksin02wycl=eam		6	accept
+238	R2	latinworks29wycl=maior | 11663456bsb=maior | johnwiclifspole00wyclgoog=llem | johnwiclifspole02wyclgoog=maior | johnwiclifspolem02wycluoft=maior | polemicalworksin02wycl=maior		6	accept
+239	R2	latinworks29wycl=probanda | 11663456bsb=probanda | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=probanda | johnwiclifspolem02wycluoft=probanda | polemicalworksin02wycl=probanda		6	accept
+240	R2	latinworks29wycl=item | 11663456bsb=item | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=item | johnwiclifspolem02wycluoft=item | polemicalworksin02wycl=item		6	accept

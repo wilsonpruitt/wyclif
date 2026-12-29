@@ -1,0 +1,21 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks29wycl=bue		1	accept
+16	R2	latinworks29wycl=sumunt | 11663456bsb=sumunt | johnwiclifspole00wyclgoog=sumunt | johnwiclifspole02wyclgoog=sumunt | johnwiclifspolem02wycluoft=sumuiit | polemicalworksin02wycl=suniuiit		6	accept
+20	R6a	latinworks29wycl=distiugwunt | 11663456bsb=distingwunt | johnwiclifspole00wyclgoog=distinreligiones | johnwiclifspole02wyclgoog=distingwunt | johnwiclifspolem02wycluoft=distingwunt | polemicalworksin02wycl=distingwunt		6	accept
+21	R2	latinworks29wycl=religiones | 11663456bsb=religiones | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=religiones | johnwiclifspolem02wycluoft=religiones | polemicalworksin02wycl=religiones		6	accept
+30	R3a	latinworks29wycl=religione | 11663456bsb=religione | johnwiclifspole00wyclgoog=gione | johnwiclifspole02wyclgoog=religione | johnwiclifspolem02wycluoft=religione | polemicalworksin02wycl=religioue		6	accept
+37	R2	latinworks29wycl=equiuoce | 11663456bsb=equiuoce | johnwiclifspole00wyclgoog=equisumitur | johnwiclifspole02wyclgoog=equiuoce | johnwiclifspolem02wycluoft=equiuoce | polemicalworksin02wycl=equiuoce		6	accept
+38	R2	latinworks29wycl=sumitur | 11663456bsb=sumitur | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=sumitur | johnwiclifspolem02wycluoft=sumitur | polemicalworksin02wycl=sumitur		6	accept
+47	R2	latinworks29wycl=superius | 11663456bsb=superius | johnwiclifspole00wyclgoog=sufactis | johnwiclifspole02wyclgoog=superius | johnwiclifspolem02wycluoft=superius | polemicalworksin02wycl=superius		6	accept
+48	R2	latinworks29wycl=factis | 11663456bsb=factis | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=factis | johnwiclifspolem02wycluoft=factis | polemicalworksin02wycl=factis		6	accept
+50	HEAD	CAP. V.			plate
+61	R2	latinworks29wycl=status | 11663456bsb=status | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=status | johnwiclifspolem02wycluoft=status | polemicalworksin02wycl=status		6	accept
+71	R2	latinworks29wycl=suam | 11663456bsb=suam | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=suam | johnwiclifspolem02wycluoft=suam | polemicalworksin02wycl=suam		6	accept
+94	R2	latinworks29wycl=augustinum | 11663456bsb=augustinum | johnwiclifspole00wyclgoog=auguad | johnwiclifspole02wyclgoog=augustinum | johnwiclifspolem02wycluoft=augustinum | polemicalworksin02wycl=augustinum		6	accept
+95	R2	latinworks29wycl=ad | 11663456bsb=ad | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=ad | johnwiclifspolem02wycluoft=ad | polemicalworksin02wycl=ad		6	accept
+96	R5a	latinworks29wycl=ualerianum | 11663456bsb=ualerianum | johnwiclifspole00wyclgoog=ualerianum | johnwiclifspole02wyclgoog=ualerianum | johnwiclifspolem02wycluoft=ualerianum | polemicalworksin02wycl=ualerianum		6	accept
+102	R3a	latinworks29wycl=405 | 11663456bsb=40 | johnwiclifspole00wyclgoog=40 | johnwiclifspole02wyclgoog=40 | johnwiclifspolem02wycluoft=40 | polemicalworksin02wycl=40		6	accept
+117	R2	latinworks29wycl=periculosius | 11663456bsb=periculosius | johnwiclifspole00wyclgoog=nieulosius | johnwiclifspole02wyclgoog=periculosius | johnwiclifspolem02wycluoft=periculosius | polemicalworksin02wycl=criculosius		6	accept
+125	R4	latinworks29wycl=religio | 11663456bsb=religio | johnwiclifspole00wyclgoog=repriuata | johnwiclifspole02wyclgoog=re5ligio | johnwiclifspolem02wycluoft=re5ligio | polemicalworksin02wycl=re5ligio		6	plate
+126	R2	latinworks29wycl=priuata | 11663456bsb=priuata | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=priuata | johnwiclifspolem02wycluoft=priuata | polemicalworksin02wycl=priuata		6	accept
+144	R2	latinworks29wycl=ut | 11663456bsb=ut | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=ut | johnwiclifspolem02wycluoft=ut | polemicalworksin02wycl=ut		6	accept

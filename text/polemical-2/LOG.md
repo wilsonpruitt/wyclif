@@ -2,7 +2,7 @@
 
 | Step | Tokens (k) | Running total |
 |---|---|---|
-| Transcription, 130 pp. (tracts XII–XVIII, XX–XXII, XXV, XXVI), 13 Sonnet | 1,602 | 1,602 |
+| Transcription, whole volume (243 pp.), 24 Sonnet | 3,095 | 3,095 |
 
 - Order: XIX (*De religione privata* I, authorship doubted) last; its headnote says so.
 - Witnesses: six scans; the column width must be measured on leaves 30–330 only (`witness.py polemical-2 --measure 30-330`), or the two-column index halves it.
@@ -15,3 +15,5 @@
   667 foot *aposotli*, fig. 21 stands before *Prius*; 668 foot *ep.* for cp.; 669 *aprte*; 670 foot *in A mar.*
   678 fig. 33 printed for 32 (33 again on 679); 679 *taquam*; 680 foot *byt he*; 682 foot *ADCD*.
   683 foot "61" for 51; 685 fig. 35 twice (36 omitted); 686 foot letter e for c; 690 fig. 2 where note a belongs; 691 fig. 3 twice; 692 foot "2" for 42.
+- **religione-privata-1:** 498 foot *von β²*, *but in in brackets*; 505 two notes g at the foot (the first, on *Eudoxium*, has no letter in the text); 508 *non sit* and 509.8 *satisfaccione* in damaged type.
+  511 *constitum*; 516 foot "52" for 25, note c without a letter in the text; 518 fig. 55 twice, foot *it is de ninth book*.
