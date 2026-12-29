@@ -138,6 +138,7 @@ connective checks as on earlier volumes). Push to `main` and the deploy each sti
 - ⚑ For the 17-c translator (wave 21): 267 *pedagium regi pro populo* = the 1380 poll tax; point back to 13-a n12 (F13a-5).
 - ⚑ CLOSE-OUT: *locucio* row "locution" vs *locucio tropica* "tropical speech" (wave 19 props) — reconcile. 249.37–250.1 print repeats *tem* across the page (translated once; noted in 16-c).
 - ⚑ chapters.py drops a mid-chapter `## ` rubric from the Latin (only case here: 270.23 *Septem inprecaciones*, restored by hand in 17-d). Check other volumes' scaffolds for the same loss.
+  ✅ 2026-12-29: checked, one more (*De pot. pape* 398.1 *Incipit Sentencia libri …*, restored; its n. 1 had misquoted the heading). chapters.py now prints ⚠ RUBRIC NOT IN ANY SCAFFOLD; coord.py lists same-word-other-form lemmas.
 
 ## Stage 9 log (2026-12-25)
 - Waves 15–22 done (12-d … 18-d): ALL 71 CHUNKS TRANSLATED, each wave with Sonnet connective + Opus ledger check applied.

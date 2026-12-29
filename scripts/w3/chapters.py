@@ -29,7 +29,7 @@ META = {  # per volume: what the scaffold cannot derive
                            short='De pot. pape', editor='Johann Loserth', year=1907, label='De potestate pape',
                            pilot='pilots/wyc-ecclesia-01a.md',
                            # the medieval compendium of the chapters after the Explicit (pp. 398-406)
-                           extra_heads=[(398, 'Sentencia libri in compendio', 'comp', 'Compendium')]),
+                           extra_heads=[(398, 'Incipit Sentencia libri de Potestate Pape', 'comp', 'Compendium')]),
     'incarnacione': dict(work_la='Tractatus de benedicta incarnacione', work_en='On the Blessed Incarnation',
                          short='De incarn.', editor='Edward Harris', year=1886, label='De benedicta incarnacione',
                          pilot='pilots/wyc-ecclesia-01a.md',
@@ -153,7 +153,7 @@ def main(slug, force=False):
     bplus = os.path.exists(f'{base}/BPLUS')     # WORKFLOW § B+: the transcription is the text; its check tables differ
     # chapters: split at heading runs that begin with CAPITULUM (a B+ transcription flags every heading itself, so
     # a 'capitulum 12' in running text never counts: De incarn. 1.19)
-    chapters, cur, head = [], [], None
+    chapters, cur, head, dropped = [], [], None, {}
     i = 0
     while i < len(toks):
         t = toks[i]
@@ -182,8 +182,13 @@ def main(slug, force=False):
             head, cur = None, []
         if not t['head']:
             cur.append(t)
+        else:                       # a heading that opens no chapter: NOT put in any scaffold, so say so (270.23, 398.1)
+            dropped.setdefault(t['page'], []).append(t['t'])
         i += 1
     chapters.append((head, cur))
+    for pg, ws in dropped.items():
+        print(f"⚠ RUBRIC NOT IN ANY SCAFFOLD, p. {pg}: {' '.join(ws)}  (add it by hand to the chunk, Latin and English)",
+              file=sys.stderr)
     units = []                          # (id, label, divisions, heading, body)
     if meta.get('prologue') and chapters and chapters[0][0] is None:
         _, body = chapters.pop(0)

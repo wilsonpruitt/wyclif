@@ -6,7 +6,7 @@ volume_slug: potestate-pape
 editor: Johann Loserth
 year: 1907
 pages: "402.34–406.10"
-divisions: "Compendium (heading 'Sentencia libri in compendio' above 398.2, read on the plate); part 2 of 2, split at the editor's ¶ (CONVENTIONS §1)"
+divisions: "Compendium (heading 'Incipit Sentencia libri de Potestate Pape' above 398.2, read on the plate); part 2 of 2, split at the editor's ¶ (CONVENTIONS §1)"
 latin_source: three-witness
 witnesses: [johanniswyclift00mattgoog, johanniswyclift01mattgoog, latinworks19wycl, tractatusdepotes00wycl]
 check: "740 words; 716 unanimous or majority-real; 19 settled by vote (DEL 1, R2 7, R3a 3, R5a 8); 5 read on the plate (see Transcription notes)"

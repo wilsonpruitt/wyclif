@@ -82,6 +82,7 @@
   readings in *De euch.* (pp. 173, 192, 283) and *Civ. dom.* I (pp. 400, 404–406), and *De incarn.* p. 13 *Ex istis …*
   joined to the argument line (the word is present in the live chunk). Cosmetic; a close-out item for those volumes
   (re-run bplus, then `relatin.py --also` and re-key the ¶ headings by hand).
+  ✅ 2026-12-29: all six ¶s split in the chunks (plates read); every ¶ in every bt now has its chunk ¶. *De incarn.* p. 13 not touched.
 - 01-a reviewed in session (W1): supply fix (*de multis* = later popes), *redditus elemosinarii* = revenues of alms,
   card rule "variants: list, don't note" (01-a ran 1 note / 31 words). Glossary rows: apostasia, blasphemia, religio
   (Christ's), habitus corporalis, redditus elemosinarii. Ledger A01a-1…18 in LEDGER.md.

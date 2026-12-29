@@ -6,7 +6,7 @@ volume_slug: potestate-pape
 editor: Johann Loserth
 year: 1907
 pages: "398.2–402.33"
-divisions: "Compendium (heading 'Sentencia libri in compendio' above 398.2, read on the plate); part 1 of 2, split at the editor's ¶ (CONVENTIONS §1)"
+divisions: "Compendium (heading 'Incipit Sentencia libri de Potestate Pape' above 398.2, read on the plate); part 1 of 2, split at the editor's ¶ (CONVENTIONS §1)"
 latin_source: three-witness
 witnesses: [johanniswyclift00mattgoog, johanniswyclift01mattgoog, latinworks19wycl, tractatusdepotes00wycl]
 check: "1046 words; 1006 unanimous or majority-real; 26 settled by vote (DEL 1, INS 1, R2 7, R3a 7, R5a 10); 14 read on the plate (see Transcription notes)"
@@ -19,7 +19,11 @@ status: translated
 
 ## ¶1 · 398.2–398.2
 
-> [p. 398] Sentencia libri ultimi in compendio sic habetur:
+> [p. 398] *Incipit Sentencia libri de Potestate Pape.*
+
+**Here begins the [teaching]{g:sentencia} of the book *On the Power of the Pope*.**
+
+> Sentencia libri ultimi in compendio sic habetur:
 
 The [teaching]{g:sentencia} of the last book is had in compendium thus:[^1]
 
@@ -57,7 +61,7 @@ The seventh chapter runs through those eight arguments by which it is proved fro
 
 ## Notes
 
-[^1]: **C/G.** *Sentencia*: "teaching", the position taught (CONTEXTUAL; not a judicial sentence). *Libri ultimi*: "of the last book", presumably this treatise as the last of a series in which it was copied; the heading Loserth prints is *Sentencia libri in compendio*. What follows is a medieval summary, chapter by chapter, in the third person ("it declares", the chapter being the subject).
+[^1]: **C/G.** *Sentencia*: "teaching", the position taught (CONTEXTUAL; not a judicial sentence). *Libri ultimi*: "of the last book", presumably this treatise as the last of a series in which it was copied; the heading Loserth prints is *Incipit Sentencia libri de Potestate Pape*. What follows is a medieval summary, chapter by chapter, in the third person ("it declares", the chapter being the subject).
 [^2]: **C.** *Potencia* is CONTEXTUAL. Here, as at 2.4 in ch. 1, it is the power of rational nature (free choice), not Aristotle's analysis of potency, so "power". The clause says that scripture teaches no *potestas* beyond that *potencia*, and the treatise uses the two words interchangeably.
 [^3]: **S.** Hugh of St Victor's division of power into secular and spiritual, *De sacramentis* II.2.4 (PL 176, 418A–B), which the treatise quotes in ch. 1, p. 7 (LEDGER P01b-6; P13a-1). *Obiciendo dissolvit*: literally "by objecting resolves", the compendium's recurring formula for raising objections and answering them.
 [^4]: **C.** *Nunc … nunc*: "at one time … at another".
