@@ -9,4 +9,4 @@
 - Owed in the Transcription notes: those three (the first also a T note); 328.13 *multipex* kept as printed (*multiplex*).
 - One wave: 01–03.
 - P. 323 above ch. 1 the print has the close of the tract before it and the opening of this one (*Explicit tractatus de triplici vinculo amoris / Et incipit de novis ordinibus*, with n. 1): headnote, not text.
-- Wave 1 DONE and read 2026-12-29 (264k): whole tract. New printer's fault: 331.11 *iusto dei iusticio* for *iudicio* (02 n. 10). Out: connectives (Sonnet), ledger check (Opus), W = all.
+- Wave 1 DONE and read 2026-12-29 (264k): whole tract. New printer's fault: 331.11 *iusto dei iusticio* for *iudicio* (02 n. 10). Prepared, NOT yet out: connectives and ledger check (W = all), to go with those of tract 9 to save set-up.
