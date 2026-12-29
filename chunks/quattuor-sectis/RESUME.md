@@ -13,3 +13,6 @@ Deploy HELD until the whole volume is done; pushes need his own OK.*
 - Wave 2 (04–06) DONE and read 2026-12-29 (206k). One change: 263.19 *hillatores domus dicti* "roofers" → "merrymakers of the rich man's house" (06 n. 11).
 - For the ledger checker: hillator in DMLBS; QF04-8 to be limited by John XXII's *Ad conditorem* (1322); *zokolkow*.
 - Wave 3 (07–09) out.
+- Wave 3 (07–09) DONE and read 2026-12-29 (246k), no change to the English; headnote of 01: date qualified from 265.14 and 281.4.
+- For the ledger checker also: QF07-7 (blind Bayard), QF07-8 (the seventy-two as deacons), QF08-6 (FitzRalph, 30,000 students).
+- Wave 4 (10, 11, 12-a, 12-b) out.

@@ -151,6 +151,12 @@ know them, in English if need be; and to break one is to break them all. He then
 monks, the canons and the friars, and in a last chapter, which also went about alone as a tract on purgatory, against simple
 believers. The Latin of Rudolf Buddensieg’s edition (<i>Polemical Works</i> I, 1883), from the manuscripts at Vienna, with a new
 English translation and notes: {chapters} chapters, about {words:,} words of English.'''),
+    'triplici-vinculo': dict(n=10, editor='Buddensieg', name='De triplici vinculo amoris', year='c. 1383', offset=119,
+                       plate='https://archive.org/details/latinworks28wycl/page/n{leaf}/mode/1up',
+                       title_re=r'^\*De triplici vinculo amoris\*,\s*chapter \d+(?:,\s*part \d+)?\s*[:.]\s*',
+                       sub='On the Threefold Bond of Love', tract=4,
+                       card='The bonds of blood, of marriage and of charity, each referred to a person of the Trinity, and the rival bond of the four sects; with the queen of England’s gospel in three languages, and a long argument that Christ did not beg by outcry. Written perhaps about the end of 1383;',
+                       lede='''Three bonds hold people together in love: blood, marriage and charity. Wyclif sets them out first, refers each to a person of the Trinity, and finds charity the strongest. Only then does he bring in the devil’s rival bond, the sects and their traditions, and measure it against them. On the way he defends the gospel in the mother tongue by the example of Queen Anne, who had it in Bohemian, German and Latin. The Latin of Rudolf Buddensieg’s edition (<i>Polemical Works</i> I, 1883), from five manuscripts, with a new English translation and notes: {chapters} chapters, about {words:,} words of English.'''),
     'septem-donis': dict(n=9, editor='Buddensieg', name='De septem donis Spiritus sancti', year='c. 1383–84', offset=119,
                        plate='https://archive.org/details/latinworks28wycl/page/n{leaf}/mode/1up',
                        title_re=r'^\*De septem donis Spiritus sancti\*,\s*chapter \d+(?:,\s*part \d+)?\s*[:.]\s*',

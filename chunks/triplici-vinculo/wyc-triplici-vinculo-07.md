@@ -81,7 +81,7 @@ Therefore some say that such [private religions]{g:religio-privata} have it for 
 
 [^4]: **S/C.** John 6:71; the respect of persons, Rom. 2:11. Nabal, 1 Kings 25:3 and 17 (1 Samuel in most modern Bibles); Naboth, 3 Kings 21:10 and 13 (1 Kings). Acts 13:10; the Vulgate at 13:6 has *Barjesu*, Douay "Bar-Jesu". The examples show scripture calling living men devils or sons of the devil, as Wyclif does the foreknown superior.
 
-[^5]: **C/S.** *Privati gracia*: "deprived of grace"; "the new private religious are bound by grace" is possible, since *privatus* is his word for the orders, as three sentences on. *Belial interpretatur apostata*: an interpretation of the Hebrew name, no source given; to be checked (LEDGER QD07-1). *Prepositi Belial*: superiors who belong to Belial.
+[^5]: **C/S.** *Privati gracia*: "deprived of grace"; "the new private religious are bound by grace" is possible, since *privatus* is his word for the orders, as three sentences on. *Belial interpretatur apostata*: an interpretation of the Hebrew name. Wyclif names no source, but the words are Peter Lombard's on 2 Cor. 6:15 (PL 192, 49D; compare his *Sentences* II, d. 10); Jerome on Eph. 4:27 reports that Aquila so translated it (PL 26, 511B; LEDGER QD07-1). *Prepositi Belial*: superiors who belong to Belial.
 
 [^6]: **R/C.** Buddensieg finds here a hint of Despenser's crusade into Flanders (May to October 1383), unless the expression is a general one about the struggles of the popes in the Schism, and dates the tract by it (Introduction, p. 155; LEDGER QD07-2). *Fratres* (CONTEXTUAL): here "brethren", fellow Christians, not friars.
 

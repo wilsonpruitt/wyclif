@@ -55,7 +55,7 @@ Therefore it seems to many that this begging of the friars is not an infirmity, 
 
 ## Notes
 
-[^1]: **S/C.** Buddensieg cites five of Augustine's sermons for "God's beggar", among them *Sermo* 83 (*Omnes enim, quando oramus, mendici Dei sumus*, "for all of us, when we pray, are God's beggars") and one which draws it from the same petition (LEDGER QD08-1). The petition: Luke 11:3. *Introduxerat*: the pluperfect is Wyclif's.
+[^1]: **S/C.** Buddensieg cites five of Augustine's sermons for "God's beggar", among them *Sermo* 83 (*Omnes enim, quando oramus, mendici Dei sumus*, "for all of us, when we pray, are God's beggars") and one which draws it from the same petition, *Sermo* 56 (PL 38, 381; he prints LIV; LEDGER QD08-1). The petition: Luke 11:3. *Introduxerat*: the pluperfect is Wyclif's.
 
 [^2]: **S/C.** John 2:3. The kinds of begging that follow (by intimation, by outcry) are those of *Trialogus* p. 341, as Buddensieg notes (LEDGER QD08-2). *Alios insinuare*: with the comma of the print, "some say that others suggest"; Wyclif reports the division as another's. *In facto dixit*: his state told his need, without words.
 
@@ -65,7 +65,7 @@ Therefore it seems to many that this begging of the friars is not an infirmity, 
 
 [^5]: **T/S/C.** *Humanorum*, "of human things", is so printed (189.2), with no variant; *humorum*, "of the humours", is translated (our emendation), since the disproportion that makes fevers is of the humours, and *discrasia* is the physicians' word. *Cepit omnes infirmitates*: after Matt. 8:17, "He took our infirmities". *Collisorum*: of men dashed together; the construal is uncertain. John 19:33 and 36, where the men are soldiers, not the Pharisees' servants; the words quoted are John's, for Exod. 12:46 (Vulgate *nec os illius confringetis*).
 
-[^6]: **C/S.** *Mendicat, quod*: a pun: the friar begs his premiss as he begs his bread. The irony is that he can be saved only by universals in things, Wyclif's own doctrine: Christ took infirmity in its kinds (*in genere*), not each singular one. Mark 16:15. Man as "every creature", since he has something of each: compare Gregory, *Homiliae in Evangelia* 29; to be checked (LEDGER QD08-4). *Infirmitas* is both "weakness" and "sickness"; Douay's word is kept.
+[^6]: **C/S.** *Mendicat, quod*: a pun: the friar begs his premiss as he begs his bread. The irony is that he can be saved only by universals in things, Wyclif's own doctrine: Christ took infirmity in its kinds (*in genere*), not each singular one. Mark 16:15. Man as "every creature", since he has something of each: so Gregory on this verse, *Homiliae in Evangelia* 29.2: man shares being with stones, life with trees, sense with beasts and understanding with angels (PL 76, 1214; LEDGER QD08-4). Wyclif names only body and spirit. *Infirmitas* is both "weakness" and "sickness"; Douay's word is kept.
 
 [^7]: **T/C.** *Causa caritativa*: so Dα; BC have *tam*, "since it is so charitable", which reads more easily. *Unitim*, "as one body": of the friars together; "one by one" is possible. The words from *cum fratres sunt* to *dolor* stand in E alone. *Inconveniencia* (CONTEXTUAL): the absurd consequences of calling the begging pain; he does not list them.
 

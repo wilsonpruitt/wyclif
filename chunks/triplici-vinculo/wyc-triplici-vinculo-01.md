@@ -25,7 +25,7 @@ status: translated
 
 **The move.** Wyclif does not begin with the friars. He first sets out three bonds, of blood, of marriage and of charity, and refers each to a person of the Trinity. Only when charity has been shown the strongest, and respect of persons its enemy, does he bring in the devil's rival bond, the sects and their traditions; what follows is measured against the first three chapters.
 
-**Where it is answered.** Not yet traced. Buddensieg lists Netter's *Doctrinale* (II, c. 77) and Hus's reply to John Stokes among the outside witnesses to the tract (p. 156; LEDGER QD01-2); neither has been read here. No English translation is known.
+**Where it is answered.** Netter attacks one point, that Mary begged the wine at Cana (188.1–3), citing this tract as *De tertio vinculo amoris*, ch. 8 (*Doctrinale* II, c. 77; Venice 1757, I, 665–666). No answer to the whole is known to us. Buddensieg lists Netter's *Doctrinale* (II, c. 77) and Hus's reply to John Stokes among the outside witnesses to the tract (p. 156; LEDGER QD01-2); Hus quotes 168.6–15 with approval (chapter 2, n. 7). No English translation is known.
 
 ## ¶1 · 161.1–161.3
 
@@ -85,7 +85,7 @@ We are taught first, against the errors of grammar, truly to understand every hu
 
 [^4]: **T/C/S.** *Sentencie* (CONTEXTUAL): teachings. "Yet" is *tamen*, the reading of DE; the print, with BCα, has *cum*, which leaves the sentence without a main clause. *Transcurrende*: run through, touched in passing. Eph. 3:14–15.
 
-[^5]: **S/C.** Pseudo-Dionysius, *On the Divine Names* 1.4 ff. and 2.1 ff., by Buddensieg's reference (LEDGER QD01-4); for the procession of creatures he compares *Trialogus* p. 76 (LEDGER QD01-5). *Cuilibet creature*, dative: the goodness that each creature has is also named from the first person. B first had *cuiuslibet*, "of every creature".
+[^5]: **S/C.** Pseudo-Dionysius, *On the Divine Names* 1.4 ff. and 2.1 ff., by Buddensieg's reference; but at 1.4 all paternity is named from the Trinity, and 2.8, where divine paternity comes from the principal paternity, is nearer (Eriugena's Latin, PL 122, 1115A and 1123D; LEDGER QD01-4); for the procession of creatures he compares *Trialogus* p. 76 (LEDGER QD01-5). *Cuilibet creature*, dative: the goodness that each creature has is also named from the first person. B first had *cuiuslibet*, "of every creature".
 
 [^6]: **T/C.** The subject is E's reading, *natura et essencia vel substancia*, added in C by its corrector; CDα have *nulla essencialis substancia*, "no essential substance of the Trinity is that Father", and B *nulla et essencia substancia*. As printed, "Our Father" is said to the one nature of the Trinity, which is also, ineffably, the Father.
 
@@ -95,7 +95,7 @@ We are taught first, against the errors of grammar, truly to understand every hu
 
 [^9]: **S/C.** 1 Cor. 16:22, where the Vulgate has *non amat* and *nostrum*; Matt. 12:50. *Sibi … loqui*: "speak to him"; the first *loqui* was "speak of". *Theorica*: contemplative doctrine, here said to be taught in both ways, by what is to be known and by what is to be done.
 
-[^10]: **C/S.** *Homo* covers both sexes, so that "brother" does not leave women out. "Memory, reason and will" is Augustine's image of the Trinity in the soul, whose second member is usually *intelligencia* (LEDGER QD01-7). 1 Cor. 4:15; Gal. 4:19. *Mixtim*: speculatively and practically together, after the two ways just named. *Quasi materiali*: the doing of the Father's will is as it were the matter of which the kinship is made.
+[^10]: **C/S.** *Homo* covers both sexes, so that "brother" does not leave women out. "Memory, reason and will" is Augustine's image of the Trinity in the soul, whose second member is usually *intelligencia* (*De Trinitate* 10.11.17–18, PL 42, 982–983; LEDGER QD01-7). 1 Cor. 4:15; Gal. 4:19. *Mixtim*: speculatively and practically together, after the two ways just named. *Quasi materiali*: the doing of the Father's will is as it were the matter of which the kinship is made.
 
 [^11]: **C/T/S.** *Ab ipso*: from God the Father, who is meant by the silence; DE have *sibi paternitatem*, "reserves the paternity to himself". *Servare* is the reading of DE; BCα have *generare*. John 1:29, with the plural *peccata*, "sins". *Dampnacionis* (CONTEXTUAL): damnation. *Simpliciter … quoad*: a man forgives the wrong done to himself, not the sin as such. *Pertinet*: the duty of forgiving, not a power to absolve.
 

@@ -81,7 +81,7 @@ Many such pieces of evidence have I heard, multiplied by the faithful, which wou
 
 [^7]: **S/T.** 1 Tim. 6:8. *Simus*, "let us be content", is read by α alone; BCDE have *sumus*, "we are content", which is Douay's wording. *Gratis*: compare Matt. 10:8, "freely have you received, freely give". The clause *que secularibus rependerent* seems to mean goods given in return for temporal goods.
 
-[^8]: **T/R.** *Solaria*, upper rooms or lofts: so BCDE, of the friars' buildings; α has *salaria*, "salaries". *Monstruosa* is E's reading; BCDα omit it. Letters of fraternity admitted benefactors to the friars' prayers; Buddensieg compares *Trialogus* pp. 349 and 367 and a satire in Wright's *Political Poems* (LEDGER QD09-3).
+[^8]: **T/R.** *Solaria*, upper rooms or lofts: so BCDE, of the friars' buildings; α has *salaria*, "salaries". *Monstruosa* is E's reading; BCDα omit it. Letters of fraternity admitted benefactors to the friars' prayers; Buddensieg compares *Trialogus* pp. 349 and 367 and the satire *Jack Upland* in Wright's *Political Poems* II, 21 (LEDGER QD09-3).
 
 [^9]: **S/C.** Acts 4:32 and 34–35. *Singulis*: to individuals, one and all. *Famulis ypocritis*: the friars, Antichrist's household; "to hinder Antichrist for his servants the hypocrites" is possible.
 

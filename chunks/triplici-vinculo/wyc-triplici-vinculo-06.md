@@ -93,7 +93,7 @@ Such are the many faithful pieces of evidence which would with reason despise th
 
 [^4]: **C.** The print has a comma before *laudamus*. The construal makes two parallel clauses, "we honour … we praise"; *subtilitatem ingenii* could instead stand beside *naturam humanam* as an object of *honoramus*. D has *laudantes*, "praising", for *laudabilis*.
 
-[^5]: **S/C/G.** 1 Pet. 2:17. *Honor … premium virtutis*: Aristotle, *Nicomachean Ethics* 4.3, 1123b35; to be checked (LEDGER QD06-2). *Prescitus*, "the foreknown": Wyclif's term for those whom God foreknows will be damned. *Racio* (CONTEXTUAL): here the aspect under which a man is honoured. *Consequentem*: an aspect that follows on the genus.
+[^5]: **S/C/G.** 1 Pet. 2:17. *Honor … premium virtutis*: Aristotle, *Nicomachean Ethics* 4.3, 1123b35, honour is the prize of virtue and is rendered to the good; Wyclif says only that the philosophers hold it (LEDGER QD06-2). *Prescitus*, "the foreknown": Wyclif's term for those whom God foreknows will be damned. *Racio* (CONTEXTUAL): here the aspect under which a man is honoured. *Consequentem*: an aspect that follows on the genus.
 
 [^6]: **T/S.** *Maiori et subtiliori*: BD have nominatives, "which, with its foundation, seems greater and subtler, brought in by the devil's wile" (B as corrected). Buddensieg compares *De fundatione sectarum* p. 57 and Arnold, *Select English Works* I, p. 274 (LEDGER QD06-3).
 

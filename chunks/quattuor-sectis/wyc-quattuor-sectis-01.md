@@ -19,7 +19,7 @@ status: translated
 
 ## Headnote
 
-**Occasion.** A tract on the four "sects": the endowed clergy, the monks, the canons and the friars. Buddensieg dates it to the early summer (June or July) of 1383. Despenser's crusade in Flanders has begun (250.5; 265.6 ff.), its outcome is not yet known (281.4), and he takes the eclipse of 17 August 1383 to be the one still awaited at 280.19–20 (Introduction, p. 236; LEDGER QF01-1).
+**Occasion.** A tract on the four "sects": the endowed clergy, the monks, the canons and the friars. Buddensieg dates it to the early summer (June or July) of 1383. Despenser's crusade in Flanders has begun (250.5; 265.6 ff.), its outcome is not yet known (281.4), and he takes the eclipse of 17 August 1383 to be the one still awaited at 280.19–20 (Introduction, p. 236; LEDGER QF01-1). The text leaves room for a somewhat later date: at 265.14 the business is said not to have prospered, and 281.4 asks only whether God has already punished the crossing to Flanders or its punishment is still to come (LEDGER QF07-4).
 
 **The text.** Buddensieg's edition (*Polemical Works* I, 1883), the first printing, from four manuscripts: at Vienna 4527 (**C**, his base), 3929 (**A**) and 1337 (**E**); at Prague, University Library XI. E. 3 (**γ**). He finds two families, A–E and C–γ. The title stands at the opening in E alone. Our copy-text is his print, read from the plates. Chapter numbers of scripture are Wyclif's; the verses are supplied.
 

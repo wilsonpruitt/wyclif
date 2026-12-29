@@ -10,3 +10,4 @@ Deploy HELD until the whole volume is done; pushes need his own OK.*
 - At the ledger stage: 06 n. 5 (Aristotle) and 07 n. 5 (Belial) say "to be checked": settle and take the words out.
 - Wave 3 (08–10) DONE and read 2026-12-29 (273k); all ten chapters translated. Out: connectives (Sonnet), ledger check (Opus), W = all.
 - Connectives W = all DONE (Sonnet 109k): 94 occurrences, 4 changes (02 p. 167, 04 p. 176 ×2, 07 p. 187), 7 doubtful left.
+- Ledger check W = all DONE 2026-12-29 (358k): 42 rows (34 verified, 8 editor, 0 untraced), 19 note changes applied; B01b-5 (civ-dom-3a 01-b n. 13, *mene*) settled by it. Sweep: nothing to change. Site page built (10 chunks, 38 anchors, 0 working marks). TRACT DONE, ≈1.81M. Not deployed.

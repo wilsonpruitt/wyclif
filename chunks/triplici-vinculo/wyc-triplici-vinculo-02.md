@@ -51,7 +51,7 @@ From these things it is gathered how perilous and foolish it is to lay it upon m
 
 [^1]: **S/C.** *Omnibus mobilibus mobilior est sapiencia*: Wis. 7:24, where Douay has "more active than all active things"; "movable" is kept because it is set against *immobilis*. *Dicit*: "signifies", as of a term. The comparison goes back to ch. 1: blood-kinship answers to the Father, marriage to the Word.
 
-[^2]: **S/C.** *Funiculorum*: the three bonds, now called cords, after the "threefold cord" of Eccles. 4:12. The old prohibition reached the seventh degree; Innocent III reduced it in 1215 (X 4.14.8, the form ours; LEDGER QD02-1). *Dispensatum* is the reading of BCα; DE have *desponsatum*, "marriage was contracted". *De potentibus*: "where the powerful are concerned"; "from the powerful" is possible.
+[^2]: **S/C.** *Funiculorum*: the three bonds, now called cords, after the "threefold cord" of Eccles. 4:12. The old prohibition reached the seventh degree; Innocent III reduced it to the fourth in 1215 (X 4.14.8, the form ours; LEDGER QD02-1). *Dispensatum* is the reading of BCα; DE have *desponsatum*, "marriage was contracted". *De potentibus*: "where the powerful are concerned"; "from the powerful" is possible.
 
 [^3]: **C/T.** *Non solum … pocius*: the second member lacks its *sed*; "[but]" is our supply. The widening of charity among men is the ground commonly given for forbidding such marriages (compare Augustine, *City of God* 15.16; LEDGER QD02-2). Wyclif answers that love was greater when kindred did marry. *Coniugacio* and *coniugium* are both of marriage here: "marrying" and "marriage".
 
@@ -61,7 +61,7 @@ From these things it is gathered how perilous and foolish it is to lay it upon m
 
 [^6]: **C/S.** *Imponere … quod non sunt*: to charge them with not being lawful heirs, because of an impediment in their parents' marriage. *Ex eodem*: by the same reasoning, that men's law cannot undo what God's law allows. Buddensieg believes that Wyclif's itinerant preachers, their English sermons and his own writings are alluded to (LEDGER QD02-4). *Provinciam*: the country, or the church's province; the word does not decide.
 
-[^7]: **C/S/T.** Anne of Bohemia, sister of Wenceslaus, king of Bohemia and of the Romans, married to Richard II in January 1382 (LEDGER QD02-5). *Possibile est, quod … habeat* puts a possible case: Wyclif does not say that she had such books. *Implicite* stands between two clauses: those who condemn English writings as heretical for their language would by implication condemn her. BE have *stulticia*, "folly", for *superbia*. *In isto*: in having the gospel in one's own tongue. Hus quotes the passage against John Stokes (LEDGER QD02-6).
+[^7]: **C/S/T.** Anne of Bohemia, daughter of the emperor Charles IV and half-sister of Wenceslaus, king of Bohemia and of the Romans, married to Richard II in January 1382 (LEDGER QD02-5). *Cesaris*: Wenceslaus was never crowned emperor. Buddensieg's foot makes her his daughter, by a slip. *Possibile est, quod … habeat* puts a possible case: Wyclif does not say that she had such books. *Implicite* stands between two clauses: those who condemn English writings as heretical for their language would by implication condemn her. BE have *stulticia*, "folly", for *superbia*. *In isto*: in having the gospel in one's own tongue. Hus quotes the passage in his reply to John Stokes (1411), naming this tract, and reads *stultitia* there with BE (parallel texts in Loserth, *Hus und Wiclif*, 1884, p. 232; LEDGER QD02-6).
 
 ## Transcription notes
 
