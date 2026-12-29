@@ -60,6 +60,7 @@ construal ("Buddensieg's summary").
    Wave lines (added by coord.py):
    **Wave 1 (01–04):** *desponsare* espouse, *sponsacio* betrothing (Christ and the church; kindred), against *desponsari cum* be wedded to (sects, vices); *consangwineitas* blood-kinship, *affinitas* affinity, *cognacio* kinship/kindred; *funiculus* cord; *preponere* set before others; *facere fidem* produce faith; *evidencia topica* topical evidence; *remurmurare* murmur back.
    **Wave 2 (05–07):** *non est fides quod* it is not faith that, *tamquam fidem* as faith, *citra fidem* short of faith; *ex fide credere* believe as faith teaches; *resipiscere* repent; *proprium* property (mark, not ownership); books of Kings by the Douay names (1 Kings = 1 Samuel), the modern name in the note; emendations, each with its T note: 182.10 *parificari*, 184.13 *in merito*.
+   **Wave 3 (08–10):** begging *innuitiva* by intimation / *declamativa* by outcry; *infirmitas* infirmity; *castra caynitica* Caim's castles, here of the endowed orders; *mendosus* lying; *simea* ape (on *a simili*); *solaria* upper chambers; 1 Tim. 6:8 *simus* let us be content, T note; emendation 189.2 *humorum*; 197.19 *ministrare* as printed.
 
 ## The job
 

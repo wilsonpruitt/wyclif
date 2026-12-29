@@ -8,3 +8,4 @@ Deploy HELD until the whole volume is done; pushes need his own OK.*
 - Wave 1 (01–04) DONE and read 2026-12-29 (300k). Wave 2 = 05–07, wave 3 = 08–10.
 - Wave 2 (05–07) DONE and read 2026-12-29 (260k). Wave 3 = 08–10 out (the last).
 - At the ledger stage: 06 n. 5 (Aristotle) and 07 n. 5 (Belial) say "to be checked": settle and take the words out.
+- Wave 3 (08–10) DONE and read 2026-12-29 (273k); all ten chapters translated. Out: connectives (Sonnet), ledger check (Opus), W = all.
