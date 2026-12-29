@@ -15,26 +15,22 @@ four error classes (below). Your English must survive a hostile reader with the 
 
 ## The tract
 
-*De fundacione sectarum* (Buddensieg's modern-spelt title *De contrarietate duorum dominorum*), ed. Rudolf Buddensieg, *John Wiclif's
-Polemical Works in Latin* I (Wyclif Society, 1883), tract I, pp. 13–80, from archive.org `latinworks28wycl` (**leaf =
-page + 119**; images `text/contrarietate-dominorum/raw/leaves/nLLLL.jpg`, p. 14 = n0133). First printed there. Sixteen chapters
-(`CAP. I.` … `CAP. XVI.`). No English translation is known.
+*De contrarietate duorum dominorum, suarum partium ac etiam regularum*, "On the Contrariety of Two Lords, of Their Parties and of Their Rules", ed. Rudolf Buddensieg, *John Wiclif's Polemical Works in Latin* II (Wyclif Society, 1883; paging runs on from volume I), tract XXV,
+pp. 698–713, from archive.org `latinworks29wycl` (**leaf = page − 371**); p. 698 = n0327. First printed there. Eight chapters. No English translation is known. Volume I's eleven tracts (`chunks/fundatione-sectarum/` … `detectione-perfidiarum/`) go before it: same opponents, same words, same renderings.
 
-- **The argument** (Buddensieg's division, pp. 3–6): ch. I why one must speak sharply; chs. II–V what the sects are and do;
-  chs. V–XV scripture read as speaking of them, phrase by phrase: 2 Pet. 2 (V), 1 Tim. 4 (VI), 2 Tim. 3 (VII–VIII), James
-  (IX–X), 1 Peter (XI), John (XII–XIII), Jude (XIV–XV); ch. XVI answers the objection that this exposition is new, and ends
-  by asking that the sects be done away with. ⭐ **It is a running gloss:** a verse is quoted, then taken up word by word.
-  The English must let the reader hear the word return: quote the lemma in Douay's words, and where Wyclif's comment turns on
-  the Latin word against Douay's choice, follow the comment and say so in a **G** note.
-- **The date** (Buddensieg, pp. 6–7): between the end of July and Michaelmas 1383, from the Flanders crusade of Bishop
-  Despenser as news still arriving (ch. II, p. 19 *ut probabiliter creditur*; ch. VI, p. 35 *in isto bello*).
-- **Tone:** polemic against the friars, by name and with heat. Render its edge; never soften or heighten it, and never
-  endorse it in a note.
+- **The argument** (pp. 695–696): I, against Christ stands another lord, Satan, with his own law and members; three senses of *anticristus*, and its etymology. II, the
+  war of their members; *nigromancia* and *philomancia*. III, the first art's fruit: endowment said to be holy. IV, that the lords must keep the
+  oaths by which they endowed. V, the four sects their defenders. VI–VIII, a friar denies the old threefold division of the Church (women and
+  children are in none of the three; the clergy too are labourers): answers from reason and Scripture; the sects are superfluous (three signs).
+- ⭐ **philomancia** (700): volume I found it is **love-magic** (GLOSSARY row; `chunks/diabolo-et-membris/`): use the row. *nigromancia* its row. ⭐ The threefold Church (clergy,
+  lords, labourers): the renderings of *De nova praevaricantia* / *De triplici vinculo* and the GLOSSARY rows.
+- 708.8 *ut docet Averroes*; 711 *ripinice* (editor: perhaps *rabbinice*; "ripinisata" elsewhere): T/C notes. Italics in brackets, *beat(e)*, *grama(t)ici*,
+  *(h)erm(aph)roditis*, are the editor's mending of the one manuscript. 711 *libri ewangelici*: translation of the gospels (p. 696), `editor`.
+- **The date** (p. 696): uncertain; only an argument from silence (transubstantiation is not in the list of the friars' errors). `editor`.
+- **Tone:** polemic. Never soften or heighten it, never endorse it in a note.
 
-**Seven manuscripts** (pp. 8 ff.), Vienna: **C** = 4527 (the base: its folios stand in the margin), **D** = 3930, **E** = 1337,
-**F** = 3927, **G** = 4536; Prague University Library: **α** = X. E. 9, **γ** = XI. E. 3. A raised figure is a hand (D¹ D² D³
-glossers, E¹ E² correctors, α² glosser). Class **E–F** is the careless one (E leaves out words some 50 times, F 23), and
-"neither gives in any case the true reading against the consensus of the rest" (p. 9): an EF reading alone rarely matters.
+**One manuscript**: **Ash** = Ashburnham XXVII c, fol. 43a–48b, printed from F. D. Matthew's copy and collation. *MS.* at the foot = Ash. Where the text halts,
+say so rather than mend it silently.
 
 **The page foot** (in your brief as "apparatus", READ FROM THE PLATE) has two tiers. Letters: Buddensieg's sources and notes,
 in English, with the word and line each is keyed to (`a [acute, l. 8]: see Matthew, E. W. h. u. 313`): use them for the
@@ -46,7 +42,7 @@ Works of Wyclif hitherto unprinted* (1880); *S. E. W.* = Arnold's *Select Englis
 **Variants: list, don't note.** A variant that does not change the English goes in the Transcription notes' list only
 (selected: this apparatus records every slip); a **T** note only where a reading changes or sharpens the sense. **The printed
 text governs**: `(italics in brackets)` are Buddensieg's own conjectures (say so in a T note where one matters).
-**No side-notes:** this edition prints none; its English summary (pp. 3–6) is the editor's, not reproduced; it may be cited as his
+**No side-notes:** this edition prints none; its English summary (in his Introduction to the tract) is the editor's, not reproduced; it may be cited as his
 construal ("Buddensieg's summary").
 ⚠ **Canon-law citations name the chapter by its incipit**: italicise it as a title.
 
