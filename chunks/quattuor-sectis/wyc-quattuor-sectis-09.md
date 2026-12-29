@@ -111,7 +111,7 @@ But here the answer is that, although papal laws should fail, let this [wrong]{g
 
 [^1]: **S/C/T.** Judas: John 6:71–72, "have not I chosen you twelve? And one of you is a devil". The three sects: monks, canons, friars (Buddensieg; LEDGER QF09-1). *Ut verbaliter profitentur* goes with being of Christ's sect, as they say they are. C at first left out *sunt*. The paragraph states what the next one clears up.
 
-[^2]: **C/S.** *Alibi*: Buddensieg has not found the place, and suggests *Trialogus* pp. 361 ff. (LEDGER QF09-2). *Species*, the logician's word: a rule and a patron make a sect the kind it is. *Patronum suum*: "its patron", Christ; "their patron" is possible. *Duplicitur* is a misprint for *dupliciter*.
+[^2]: **C/S.** *Alibi*: Buddensieg has not found the place, and suggests *Trialogus* pp. 361 ff.; it is surely *De fundatione sectarum* c. 3, pp. 21–22, where a sect is a body of men who follow one patron and accept one rule (LEDGER QF09-2). *Species*, the logician's word: a rule and a patron make a sect the kind it is. *Patronum suum*: "its patron", Christ; "their patron" is possible. *Duplicitur* is a misprint for *dupliciter*.
 
 [^3]: **C/G.** "The first member": those who are of the sect in words, the foreknown with them. *Electi*: the predestinate. *Sentencia*: teaching, here what scripture teaches. *Fingit Augustinum*: that Augustine founded no order is argued in chapter 3.
 

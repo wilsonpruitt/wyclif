@@ -121,15 +121,15 @@ It is known indeed to logicians that, as that father is yours and yet is not you
 
 [^9]: **C.** *Persona hec disserens*: Wyclif himself (Buddensieg). This is his usual offer to be corrected, made again at 289.17–19. *Sentencia* (CONTEXTUAL): teaching. *Nesciunt*: they have not the knowledge to do it.
 
-[^10]: **S/C.** Luke 22:38. *Capiti secte prime*: the pope, as head of the caesarean clergy (Buddensieg, comparing pp. 173 and 243). *Dicitur*: "it is said", by the pope's defenders. The reading of the two swords is that of Bernard, *De consideratione* IV (LEDGER QF12-1), and Wyclif discusses it with the same verse in *De civili dominio* III, p. 397.
+[^10]: **S/C.** Luke 22:38. *Capiti secte prime*: the pope, as head of the caesarean clergy (Buddensieg, comparing pp. 173 and 243). *Dicitur*: "it is said", by the pope's defenders. The reading of the two swords is that of Bernard, *De consideratione* IV.3.7 (LEDGER QF12-1), and Wyclif discusses it with the same verse in *De civili dominio* III, p. 397.
 
-[^11]: **S/C/G.** *Augustini regulas*: that a figurative reading proves nothing unless plain words elsewhere support it; compare Augustine, Ep. 93, and *De doctrina christiana* III (LEDGER QF12-2). *Saltus*: a leap in argument. *Quod uterque*: we supply "to infer"; without it, "if two swords are there in such a way that both belonged to Saint Peter". *Clavium*: the argument is about swords, but Wyclif writes "keys", the common figure of Peter's power (Matt. 16:19). *Percuciens*: John 18:10.
+[^11]: **S/C/G.** *Augustini regulas*: that a figurative reading proves nothing unless plain words elsewhere support it; compare Augustine, Ep. 93.8.24, and *De doctrina christiana* III (LEDGER QF12-2). *Saltus*: a leap in argument. *Quod uterque*: we supply "to infer"; without it, "if two swords are there in such a way that both belonged to Saint Peter". *Clavium*: the argument is about swords, but Wyclif writes "keys", the common figure of Peter's power (Matt. 16:19). *Percuciens*: John 18:10.
 
 [^12]: **S/T/C.** John 18:11, "Put up thy sword into the scabbard"; Matt. 26:52. *Ad ipsos … regulandum*: his to rule, not to wield; E has *tempus* for *ipsos*, "his for the time". *Notaret* is AE; Cγ have, it seems, *vocaret*, "would call". *Taliter pugnandum*: such a fight as the crusade in Flanders.
 
 [^13]: **C.** *Post instruccionem spiritus sancti*: after Pentecost. The point of the last sentence is that what is said of Peter as a figure of the whole church does not fall to him alone, and still less to the pope. The clause has no main verb; we supply "it is".
 
-[^14]: **S/C.** The logicians' example, from Aristotle's *Sophistical Refutations* c. 24, where a dog that is yours and is a father is not therefore your father (LEDGER QF12-3). *Omnia sint iustorum*: compare 1 Cor. 3:22, "all are yours", and Augustine's saying that all things belong to the just (LEDGER QF12-4). *Demonstrando*: with "this" pointing at the secular power.
+[^14]: **S/C.** The logicians' example, from Aristotle's *Sophistical Refutations* c. 24, where a dog that is yours and is a father is not therefore your father (LEDGER QF12-3). *Omnia sint iustorum*: compare 1 Cor. 3:22, "all are yours", and Augustine, Ep. 93.12.50, that by divine right all things belong to the just (LEDGER QF12-4). *Demonstrando*: with "this" pointing at the secular power.
 
 ## Transcription notes
 

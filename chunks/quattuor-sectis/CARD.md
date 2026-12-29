@@ -30,7 +30,7 @@ Twelve chapters. No English translation is known. Tracts I–V of the same volum
 - **Money and tenure:** marks and pounds as the Latin has them; check every sum against the Latin twice. Colleges, chantries (*cantarie*),
   Hospitallers: one C note each, `editor` or `to-verify`.
 - **The date** (p. 236): early summer (June–July) 1383: the schism and Despenser's crusade in Flanders have begun (250.5, 265.6 ff.),
-  its outcome is not yet known (281.4), and the eclipse of 17 August 1383 is still to come (280.19–20). `editor` for all of it.
+  its outcome is not yet known (281.4), and the eclipse of 17 August 1383 is still to come (280.19–20). `editor` for all of it. ⚠ 2026-12-29: that eclipse was in 1384 (Chronicon Angliae; calculated); the tract is late 1383 or 1384. See QF01-1, QF07-4, QF10-1.
 - **Where it is answered:** Buddensieg lists Netter, *Doctrinale* II c. 57 (p. 237). We have not read it: say so, no `[verify]` mark left.
 - **Tone:** polemic, by name and with heat. Render its edge; never soften or heighten it, and never endorse it in a note.
 

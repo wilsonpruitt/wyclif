@@ -133,11 +133,11 @@ Let the pope, therefore, be admitted reverently, in so far as he follows the foo
 
 [^9]: **T/S/C.** "For the first part" is the reading of AE; Cγ have *propria*, "its own". What is granted is that one may err in taking a man for a bishop. Error is said to be commoner where outward signs are trusted. *Complecio*: the actual fulfilling of the office. John 10:38 (258.14) is Christ's word of his own works.
 
-[^10]: **S/T/C.** A memorial verse in two hexameters, often used by Wyclif (Buddensieg; LEDGER QF05-5). *Corona*: the tonsure. *Botta*: the boot worn by monks. The second line ends at *munda*. *Iudicando*, "in judging", is A's; CEγ have *iudicanda*.
+[^10]: **S/T/C.** A memorial verse in two hexameters, often used by Wyclif, says Buddensieg; he quotes it from an unnamed poet in *De civili dominio* III c. 23, p. 494 (LEDGER QF05-5). *Corona*: the tonsure. *Botta*: the boot worn by monks. The second line ends at *munda*. *Iudicando*, "in judging", is A's; CEγ have *iudicanda*.
 
 [^11]: **T/C/S.** The print has a full stop after *ordinet*; we run the sentence on, since *Sed hoc debet credere* needs what follows. *In patria*: in heaven; compare Apoc. 1:6, "priests to God". *Exercere* is E's alone; ACγ lack a verb. *Eque … sicut*: with equal effect, God ordaining.
 
-[^12]: **S/T/C.** The maiden fed on poison and sent to Alexander, in the pseudo-Aristotelian *Secretum secretorum* (LEDGER QF05-6); Wyclif says only "it is said". *Communicaverat*: had company with, perhaps carnally. "Be discussed" is our emendation, *discuti*, for the print's *discussi*, on which the foot is silent. *Dimitti*: left alone, unopposed.
+[^12]: **S/T/C.** The maiden fed on poison and sent to Alexander, in the pseudo-Aristotelian *Secretum secretorum*, and again in the *Gesta Romanorum* c. 11, where a man who kisses her dies (LEDGER QF05-6); Wyclif says only "it is said". *Communicaverat*: had company with, perhaps carnally. "Be discussed" is our emendation, *discuti*, for the print's *discussi*, on which the foot is silent. *Dimitti*: left alone, unopposed.
 
 ## Transcription notes
 

@@ -87,9 +87,9 @@ And such a lie, feigned and [put into practice]{g:practizare} by the father of l
 
 [^1]: **C/S.** *Collaciones* (CONTEXTUAL): conferrals. "Caesarean bishops": those of the first sect, the endowed clergy (Buddensieg). *Commutata*: given up in exchange for these things. On the reserved powers he compares Richard FitzRalph ("Armagh"), *De quaestionibus Armenorum* XI c. 5 (LEDGER QF06-1).
 
-[^2]: **C.** *Trecentos annos*: down to the endowment under Constantine, a reckoning Wyclif often makes (Buddensieg; LEDGER QF06-2). *Duos ordines*: "order" is used loosely, of confirming and of ordaining. *Pontificale*: we take it as the book of the bishop's rites, whence "with other words"; "the pontifical dignity" is possible. *Suppono*: I lay down.
+[^2]: **C.** *Trecentos annos*: down to the endowment under Constantine, a reckoning Wyclif often makes, as in *De ecclesia* c. 22, p. 517, and *De officio regis* c. 3, p. 63 (LEDGER QF06-2). *Duos ordines*: "order" is used loosely, of confirming and of ordaining. *Pontificale*: we take it as the book of the bishop's rites, whence "with other words"; "the pontifical dignity" is possible. *Suppono*: I lay down.
 
-[^3]: **S/C.** 2 Macc. 5:19, "God did not choose the people for the place's sake, but the place for the people's sake"; Wyclif gives the sense. Quantity, the category under which Aristotle's *Categories* puts place, is not a principle of action (LEDGER QF06-3). *Reconsiliacio*: the rite by which a church defiled by bloodshed or the like was restored to use.
+[^3]: **S/C.** 2 Macc. 5:19, "God did not choose the people for the place's sake, but the place for the people's sake"; Wyclif gives the sense. Quantity, the category under which Aristotle's *Categories* puts place, is not a principle of action; in *De apostasia* c. 12, p. 153, Wyclif gives the maxim to Averroes on *Physics* IV (LEDGER QF06-3). *Reconsiliacio*: the rite by which a church defiled by bloodshed or the like was restored to use.
 
 [^4]: **T/C/S.** *Privacionem*, the angel's loss of grace, is the reading of Cγ; AE have *prevaricacionem*, "transgression". "In his own way" follows the print, *ad modo suo*, with A; Cγ have *a dominio suo* and E *a domino suo*. *Quam per eum*: than it would become by his consecrating it. The examples: Job 2:8; Luke 2:7, "no room for them in the inn"; Gen. 19:30–36, Lot in the cave above Segor.
 
@@ -105,9 +105,9 @@ And such a lie, feigned and [put into practice]{g:practizare} by the father of l
 
 [^10]: **S/C/T.** "Dangerous times": 2 Tim. 3:1. *Quanto magis nos*: the verb is left out; we supply "ought". *Taliter deprecari*: to pray by the appointed hours. *Dictum est*: "it has been said", or "the answer is". For *unus*, "one", Cγ have *bonus*, "a good man".
 
-[^11]: **C/T.** *Sophisticatus*: deceived in his turn, by Christ, whose Godhead was hidden from him. "Merrymakers" is our emendation, *hillaratores*, for the print's *hillatores*, which is no known word: *Purgatorium sectae Christi* 305.5 says of the orders that they were brought in *quasi hillaratores subdoli*, "like crafty merrymakers" (LEDGER QF06-6). E has *bellatores*, "warriors". "Of the rich man" is E's *divitis*; the print follows A, *dicti*, "the said"; C leaves a blank and γ has nothing. "They" are the sophistical clergy; A has the singular, of the devil.
+[^11]: **C/T.** *Sophisticatus*: deceived in his turn, by Christ, whose Godhead was hidden from him. "Merrymakers" is our emendation, *hillaratores*, for the print's *hillatores*, which the dictionaries do not have. *Sermones* II, pp. 356–357, calls the friars *hilleratores*, who eat up other men's food, and names them beside minstrels; one manuscript there also writes *hillatores*; *Purgatorium sectae Christi* 305.5 says of the orders that they were brought in *quasi hillaratores subdoli*, "like crafty merrymakers" (LEDGER QF06-6). E has *bellatores*, "warriors". "Of the rich man" is E's *divitis*; the print follows A, *dicti*, "the said"; C leaves a blank and γ has nothing. "They" are the sophistical clergy; A has the singular, of the devil.
 
-[^12]: **C/S.** *Sentencia* (CONTEXTUAL): the teaching or purport of the verses, given in prose; the poet is not named, and we have not identified him (LEDGER QF06-7). *Sicut et ipsi*: still part of the lie, what the prelates claim for themselves. "The public way": the broad way of Matt. 7:13.
+[^12]: **C/S.** *Sentencia* (CONTEXTUAL): the teaching or purport of the verses, given in prose; the poet is not named and is not known (LEDGER QF06-7). *Sicut et ipsi*: still part of the lie, what the prelates claim for themselves. "The public way": the broad way of Matt. 7:13.
 
 ## Transcription notes
 

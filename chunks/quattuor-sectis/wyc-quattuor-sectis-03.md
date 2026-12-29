@@ -91,7 +91,7 @@ What, I ask, is more unbelieving than for a secular lord to say that he does not
 
 ## Notes
 
-[^1]: **S/C.** *Fratres*: the friars, here those who followed the Rule ascribed to Augustine. Buddensieg compares c. 8 below and *De triplici vinculo amoris* c. 4, p. 173 (LEDGER QF03-1). *Prelati canonici et monachi seculares*: we take "canons and secular monks" as explaining "prelates"; "prelates who are canons, and secular monks" is possible. *Regularis* is meant by its root, living by a rule, which is Christ's.
+[^1]: **S/C.** *Fratres*: the friars, here those who followed the Rule ascribed to Augustine. Compare c. 9 below (274.8 ff.; Buddensieg prints c. 8) and *De triplici vinculo amoris* c. 4, p. 173 (LEDGER QF03-1). *Prelati canonici et monachi seculares*: we take "canons and secular monks" as explaining "prelates"; "prelates who are canons, and secular monks" is possible. *Regularis* is meant by its root, living by a rule, which is Christ's.
 
 [^2]: **C/T.** The syntax is loose. We take it that those who were vicious, or would do better elsewhere, were either made to leave, since departure was free, or were won back by reason. *Citra sectam*: stopping short of a sect. *Arceantur*, "be constrained", is the reading of AE; Cγ have *arceaturi*. γ leaves out *virtuosi … viciosi*.
 
@@ -109,11 +109,11 @@ What, I ask, is more unbelieving than for a secular lord to say that he does not
 
 [^9]: **S/C.** *Excusacio in peccatis*: after Ps. 140:4, "to make excuses in sins". *Que equivalet*: this is the claim of the sects, not Wyclif's own. Buddensieg takes "one pope destroys" as a sign of the Schism and the wars of its two popes (Introduction, p. 236; LEDGER QF03-5).
 
-[^10]: **S/C.** Despenser's crusade in Flanders, May to October 1383 (Buddensieg; LEDGER QF03-6); for the pope's promulgation he cites Walsingham II, 88 ff. (LEDGER QF03-7). *Fratres* (CONTEXTUAL): their brethren, members of these sects. *Quod sunt*: that they are martyrs, by the pope's word. The closing wish is ironical.
+[^10]: **S/C.** Despenser's crusade in Flanders, May to October 1383 (Buddensieg; LEDGER QF03-6); the pope's bulls are in Walsingham II, 71–78, which promise full remission even to those who die on the way (LEDGER QF03-7). *Fratres* (CONTEXTUAL): their brethren, members of these sects. *Quod sunt*: that they are martyrs, by the pope's word. The closing wish is ironical.
 
 [^11]: **T/C.** *Nec fide*, "and not by faith", is the reading of Eγ and C's correction; A and C at first have *ut fide*, "that belief be given as by faith". The subject of *fabricarunt* is not expressed; as printed it could be the patrons, but they have just been cleared, and "[men]" is our supply. *Omnes … non*: none of them. *Illusione*: a deception of the senses.
 
-[^12]: **S.** 1 Cor. 13:2. The story of Alexander is that of the tribes shut in beyond the Caspian mountains, told in Peter Comestor's *Historia scholastica* (LEDGER QF03-8); Buddensieg cites the ancient historians of Alexander and modern works. The argument is that a wonder may be worked by one who is no saint.
+[^12]: **S.** 1 Cor. 13:2. The story of Alexander is that of the tribes shut in beyond the Caspian mountains, told in Peter Comestor's *Historia scholastica*, in the chapter on the shutting-in of the ten tribes (PL 198, 1498): Alexander prayed, and the mountains closed together (LEDGER QF03-8); Buddensieg cites the ancient historians of Alexander and modern works. The argument is that a wonder may be worked by one who is no saint.
 
 [^13]: **T/C.** *Scelestibus*, "wicked", is the reading of E; Cγ have *celestibus*, "heavenly", which could only be ironical. *Catheclismus*: a flood, and so the overwhelming of all trust. *Sequela* (CONTEXTUAL): following, of a leader. *Concludunt*: the signs do not yield the inference. *Canonizantur*: the print passes from the singular "person" to the plural.
 

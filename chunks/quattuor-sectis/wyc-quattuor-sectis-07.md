@@ -101,13 +101,13 @@ And so many accept as the faith of the church that, unless he had expressed in k
 
 [^8]: **T/C.** *Supra ipsos*, "above them", is A's: above the states which Christ himself had ordained. Eγ have *supra ipsum instituendum*, where *ipsum* would be Christ: "a privilege above himself". The subject of *pandidisset* is Christ.
 
-[^9]: **S/C/R.** *Dei perfecta sunt opera*: Deut. 32:4. On Paul Buddensieg cites 1 Cor. 1:10, "that there be no schisms among you". The proverb is the English one of blind Bayard, the horse that is bold because it does not see (LEDGER QF07-7). *Privati stolidi*: the founders of "private religions".
+[^9]: **S/C/R.** *Dei perfecta sunt opera*: Deut. 32:4. On Paul Buddensieg cites 1 Cor. 1:10, "that there be no schisms among you". The proverb is the English one of blind Bayard, the horse that is bold because it does not see: so Chaucer, in the Canon's Yeoman's Tale, Gower, *Confessio Amantis* VI, and an English Wycliffite tract (Arnold III, 357) (LEDGER QF07-7). *Privati stolidi*: the founders of "private religions".
 
 [^10]: **C.** *Scandalizare*: to bring into ill repute. *Tamquam fidem*: as if their sainthood were matter of faith; Wyclif leaves it open. *Sequentes*: those who came after the founders.
 
 [^11]: **T/C.** *Nimis*, "exceedingly", is the reading of AC; Eγ have *minus*, "less useful", which answers better to *magis utilia* above. *Subtilius* is set against *expressius*: taught by implication, and drawn out by the apostles. *Dictum est … scientibus*: "it has been said to those who know".
 
-[^12]: **S/C.** Luke 10:1. Deacons: 1 Tim. 3:8–13; Phil. 1:1; Acts 6:3–6. "Christ that speaketh in me": 2 Cor. 13:3. "My gospel": Gal. 1:6–12. *Antiqui mendacii*: the lie of the devil, "the father of lying" (264.9). That the seventy-two were deacons is offered as a probable belief only (LEDGER QF07-8).
+[^12]: **S/C.** Luke 10:1. Deacons: 1 Tim. 3:8–13; Phil. 1:1; Acts 6:3–6. "Christ that speaketh in me": 2 Cor. 13:3. "My gospel": Gal. 1:6–12. *Antiqui mendacii*: the lie of the devil, "the father of lying" (264.9). That the seventy-two were deacons is offered as a probable belief only; Wyclif says it again in *De gradibus cleri* (*Opera minora*, p. 143) and, as probable, at p. 306 of the same volume (LEDGER QF07-8). The usual view made them the pattern of priests.
 
 [^13]: **S/C.** 2 Cor. 11:26. *Falsis fratribus* can be heard as "false friars", and there lies the jest, which Wyclif often repeats; Buddensieg compares p. 37 l. 16 of the volume, in *De fundatione sectarum* (LEDGER QF07-9). *Volvat … et revolvat*: turn the leaves over and over.
 

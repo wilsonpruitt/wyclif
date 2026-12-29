@@ -107,7 +107,7 @@ And as to the perpetual chantries built by the rich of the world, it is clear th
 
 [^8]: **C/T.** *Patrie*: the home districts from which a college took its fellows; A has *facere*, corrected to *facies*, "faces". "With" is *cum*, for the print's *eum*, a misprint. *Occasione peccati*: more good came by occasion of the Fall, since the redemption followed from it, and no one defends the Fall on that account.
 
-[^9]: **R/C.** Buddensieg cites Richard FitzRalph's complaint before the pope at Avignon in 1357, that the students of Oxford had fallen from 30,000 to 6,000 (LEDGER QF08-6). *Appropriaciones*: the making-over of parish churches, with their income, to religious houses and colleges, so that fewer were left to maintain clerks at the schools.
+[^9]: **R/C.** Buddensieg cites Richard FitzRalph's complaint before the pope at Avignon in 1357, that the students of Oxford had fallen from 30,000 to 6,000 (*Defensio curatorum*, in Brown's *Fasciculus* II, 473–474; LEDGER QF08-6); FitzRalph blames the friars, who drew boys into their orders. *Appropriaciones*: the making-over of parish churches, with their income, to religious houses and colleges, so that fewer were left to maintain clerks at the schools.
 
 [^10]: **S/C.** Isa. 40:6. *Fenum* is both grass and hay: cut, and stacked before it is dry, it loses colour and scent and rots. Rain falls in scattered drops, and so feeds. *Mediantibus fraudibus*: we take it as "even with the frauds that come between"; "were it not for" would suit, but is not said. *Gentilibus*: compare *Dialogus* 53–54, where colleges and degrees are a vain heathenism.
 

@@ -19,13 +19,13 @@ status: translated
 
 ## Headnote
 
-**Occasion.** A tract on the four "sects": the endowed clergy, the monks, the canons and the friars. Buddensieg dates it to the early summer (June or July) of 1383. Despenser's crusade in Flanders has begun (250.5; 265.6 ff.), its outcome is not yet known (281.4), and he takes the "conjunction" of planets still awaited at 280.19–20 to be the eclipse of 17 August 1383 (Introduction, p. 236; LEDGER QF01-1). The text leaves room for a somewhat later date: at 265.14 the business is said not to have prospered, and 281.4 asks only whether God has already punished the crossing to Flanders or its punishment is still to come (LEDGER QF07-4).
+**Occasion.** A tract on the four "sects": the endowed clergy, the monks, the canons and the friars. Buddensieg dates it to the early summer (June or July) of 1383. He reasons that Despenser's crusade in Flanders has begun (250.5; 265.6 ff.), that its outcome is not yet known (281.4), and that the "conjunction" of planets still awaited at 280.19–20 is the eclipse of 17 August 1383 (Introduction, pp. 236–237; LEDGER QF01-1). But that eclipse fell in 1384, as his own source, the *Chronicon Angliae*, has it. At 265.14, too, the business is said not to have prospered, and 281.4 asks only whether God has already punished the crossing to Flanders or has yet to do so; both suit a time after the crusade had failed, in the autumn of 1383 (LEDGER QF07-4). If the eclipse is meant, the tract was written before 17 August 1384; if the meeting of Jupiter and Saturn, which the chroniclers put in May 1385, then at some time before Wyclif's death on 31 December 1384. The evidence allows no closer date.
 
 **The text.** Buddensieg's edition (*Polemical Works* I, 1883), the first printing, from four manuscripts: at Vienna 4527 (**C**, his base), 3929 (**A**) and 1337 (**E**); at Prague, University Library XI. E. 3 (**γ**). He finds two families, A–E and C–γ. The title stands at the opening in E alone. Our copy-text is his print, read from the plates. Chapter numbers of scripture are Wyclif's; the verses are supplied.
 
 **The move.** Wyclif begins from the commandment to love father and mother: the church is a mother, and whoever withholds help from her breaks it. The kingdom is a body whose parts owe one another support. Each sect is then brought to that one test, what it takes from the kingdom and from the poor. Objections follow, answered one by one, then remedies, and an offer to recant if he is refuted.
 
-**Where it is answered.** Buddensieg lists Netter's *Doctrinale* (II, c. 57) among the outside witnesses to the tract (p. 237; LEDGER QF01-2); we have not read it. No English translation is known.
+**Where it is answered.** Thomas Netter names the tract in his *Doctrinale*, II, cc. 56–57, and quotes 260.8–16 from its sixth chapter; he answers that confirming, consecrating and ordaining belonged to bishops from the time of the apostles (LEDGER QF01-2). No English translation is known.
 
 ## ¶1 · 241.1–241.9
 

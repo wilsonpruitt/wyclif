@@ -103,7 +103,7 @@ And so, as is clear in scattered places elsewhere, there are [exceedingly]{g:nim
 
 ## Notes
 
-[^1]: **C/S/R.** *Fratres* (CONTEXTUAL): the friars, the mendicants (Buddensieg). "Its father" is the devil, as at John 8:44, "a liar, and the father thereof". *Meandris*: winding ways. C and γ add *zokolkow* in the margin, in the hand of the text; we take it as a Czech gloss on the word, *z okolkow*, "out of windings" (LEDGER QF04-1).
+[^1]: **C/S/R.** *Fratres* (CONTEXTUAL): the friars, the mendicants (Buddensieg). "Its father" is the devil, as at John 8:44, "a liar, and the father thereof". *Meandris*: winding ways. C and γ add *zokolkow* in the margin, in the hand of the text; we take it as a Czech gloss on the word, *z okolkow*, "out of circlings, roundabout ways" (LEDGER QF04-1).
 
 [^2]: **S/C.** A has *Quatuor mendacia principalissima*, "the four chief lies", above the column: the begging of Christ, the friars' more perfect life, their habit and letters, and (252.18) their prayer. On the first Buddensieg compares *Trialogus* pp. 341 ff. and 367–368 (LEDGER QF04-2). *Prefuerunt*: "had the first place"; "were there before" is possible.
 
@@ -117,7 +117,7 @@ And so, as is clear in scattered places elsewhere, there are [exceedingly]{g:nim
 
 [^7]: **C.** *Vel sic*: "even so", by the spectacle if by nothing else. *Ipsa*, "it", is the parish church. *Corruenda*: "bound to fall", since what would keep it up has been carried off. *Per eos* (254.10): through the friars, though the seduced are nearer. *Deseritur* is printed as two words at a line end.
 
-[^8]: **S.** Phil. 2:21, "For all seek the things that are their own; not the things that are Jesus Christ's"; and 1 Cor. 13:5, where charity "seeketh not her own". *Duplex iniquitas*: compare Augustine on the Psalms, that feigned equity is not equity but a double iniquity (LEDGER QF04-4).
+[^8]: **S.** Phil. 2:21, "For all seek the things that are their own; not the things that are Jesus Christ's"; and 1 Cor. 13:5, where charity "seeketh not her own". *Duplex iniquitas*: compare Augustine on Ps. 63:7, that feigned equity is not equity but a double iniquity (LEDGER QF04-4).
 
 [^9]: **S/C.** Matt. 7:16. "The second part of the church": the knights and lords (Buddensieg, who compares *De Christo et adversario suo* c. 1; LEDGER QF04-5). *Culpa eorum*: we take *eorum* of the lords and ladies whose confessors the friars are. Achitophel: the counsellor who went over to Absalom, 2 Kings 15–17 (2 Samuel in modern Bibles).
 
@@ -125,7 +125,7 @@ And so, as is clear in scattered places elsewhere, there are [exceedingly]{g:nim
 
 [^11]: **C/R.** *Publicetur*: be made known openly. Buddensieg understands this of Wyclif's itinerant preachers (LEDGER QF04-7); the text does not say by whom. *Secundum suos limites*: within the bounds which Christ's ordinance sets; "its" could also be the church's.
 
-[^12]: **T/C.** "Friars" is our emendation, *fratres*. The print has *tres*, "three", with no variant recorded; it could be kept only of three sects together, monks, canons and friars, but the paragraph speaks of the friars. The gift to the pope: their goods were held to be his property, they having the use (LEDGER QF04-8). A mark is 13s. 4d.
+[^12]: **T/C.** "Friars" is our emendation, *fratres*. The print has *tres*, "three", with no variant recorded; it could be kept only of three sects together, monks, canons and friars, but the paragraph speaks of the friars. The gift to the pope: by Nicholas III's *Exiit qui seminat* (1279) the Friars Minor had the use of their goods and the Roman church the ownership, though John XXII in 1322 gave up most of it for the future (LEDGER QF04-8). A mark is 13s. 4d.
 
 ## Transcription notes
 

@@ -75,7 +75,7 @@ And this is one cause why, through [conquest]{g:conquestus} and other ways, such
 
 [^1]: **C.** *Extravagans*: wandering beyond the bounds, here of Christ's rule; monks were vowed to stay in one place, but Wyclif does not draw that out. *Particulis*: the lesser bodies into which the monks are divided; he does not name them. C has *Secunda secta* in the margin.
 
-[^2]: **C/S.** *De regno nostro*: from the resources of the kingdom; "for our kingdom" is possible. *Plus quam modo sufficiunt*: more than king and lords now have the means to spend. *Preter legem domini*: we take it with "burdened". For yearly sums, there of the friars, Buddensieg compares *De triplici vinculo amoris* c. 9, pp. 192–193 (40,000 marks), and *Trialogus* p. 369 (60,000 marks) (LEDGER QF02-1).
+[^2]: **C/S.** *De regno nostro*: from the resources of the kingdom; "for our kingdom" is possible. *Plus quam modo sufficiunt*: more than king and lords now have the means to spend. *Preter legem domini*: we take it with "burdened". For yearly sums, there of the friars, Buddensieg compares *De triplici vinculo amoris* c. 9, pp. 192–193 (40,000 pounds), and *Trialogus* p. 369 (60,000 marks, the same sum) (LEDGER QF02-1).
 
 [^3]: **S/C/G.** After John 16:2, whence "service" for *obsequium*. *Proficere utrumque meritum*: a loose phrase, taken as furthering the merit of giver and receiver alike; A has *perficere*, "to perfect". *Patrias*: the native lands of Christians. *Auferendo ista a dominis*: by getting these lordships out of the lords' hands.
 
