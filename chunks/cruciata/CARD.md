@@ -54,6 +54,7 @@ construal ("Buddensieg's summary").
    Wave lines (added by coord.py):
    *Cruciata* wave 2 (ch. 5–7): voice of the people; solitary adversaries; priests of blood; homicide; deserter; modelled on Christ (*exemplari a*); raising of the cross (*ereccio crucis*); dungy porism; suffrages; to go before (*anteire*).
    *Cruciata* wave 1 (ch. 1–4): raises the cross; from punishment and from guilt; rouse (*excitare*); heaping-together; distempers; disreputable pair; caesarean dignity; party of the devil; mandate; misdeed; hold as vicar; conquest.
+   *Cruciata* wave 3 (ch. 8–10): lay bare; put under the necessity of; assembly (of cardinals); chatter back; the absolving power; bare power; relapse; satellites; in no middling way (Jerome); the peaceful king.
 
 ## The job
 

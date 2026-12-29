@@ -2958,6 +2958,23 @@ otherwise.
 | celitus | from heaven | of the governing of the church. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 1, proposed by the translator). |
 | capitale crimen | capital crime | the crime of the head; capitalis has several rows. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 1, proposed by the translator). |
 | ypocrita summus | chief hypocrite | the pope. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 1, proposed by the translator). |
+| satellites (pape) | satellites | follows ch. 7 of this tract; other volumes also have henchmen; no row. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 3, proposed by the translator). |
+| enucleare, enucleacio | lay bare, laying bare | to bring out the kernel of a teaching; no row. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 3, proposed by the translator). |
+| convincere (verba sophistica) | convict | the liar-shown-guilty sense of the convincere row, of words. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 3, proposed by the translator). |
+| adulterinus (signum) | adulterous | as the verba adulterina row; of the contrived sacraments. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 3, proposed by the translator). |
+| necessitare (Cristum, homines ad) | put under the necessity of | by the necessitatus row. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 3, proposed by the translator). |
+| cetus (cardinalium) | assembly | kept apart from collegium college. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 3, proposed by the translator). |
+| infundere (potestatem) | pour into | of power or grace given; no row. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 3, proposed by the translator). |
+| regarrire | chatter back | the unbelievers' objection; no row. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 3, proposed by the translator). |
+| modificacio, modificare (confessionis) | modification, modify | Innocent III's change to confession; no row. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 3, proposed by the translator). |
+| absolutoria potestas | the absolving power | beside absolucio; no row. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 3, proposed by the translator). |
+| nuda virtus | bare power | by the nuda potestas row. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 3, proposed by the translator). |
+| recidivancia | relapse | form of recidivacio; same English. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 3, proposed by the translator). |
+| plenarius, plenarie (potestas absolvendi) | plenary | of power; wave 1 has fully for the adverb. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 3, proposed by the translator). |
+| exercitacio (mundana) | exercise | business or arms; C note. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 3, proposed by the translator). |
+| regularitas | regularity | opposite of irregularitas; no row. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 3, proposed by the translator). |
+| irremissibilis | irremissible | beside remissibilitas; no row. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 3, proposed by the translator). |
+| rex pacificus | the peaceful king | taken as Christ; C note. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 3, proposed by the translator). |
 | communitas regni | the community of the kingdom | beside communitas (bonorum). Ruled 2026-12-29 (coordinator, delegated; *Daem. merid.* wave 1, proposed by the translator). |
 | clerus intrinsecus / extrinsecus | the clergy within / without | home clergy and that of the curia; the caput intrinsecum row is another sense. Ruled 2026-12-29 (coordinator, delegated; *Daem. merid.* wave 1, proposed by the translator). |
 | canes extrinseci | the dogs without | the curia's agents. Ruled 2026-12-29 (coordinator, delegated; *Daem. merid.* wave 1, proposed by the translator). |

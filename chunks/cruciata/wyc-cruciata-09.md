@@ -12,60 +12,85 @@ witnesses: [11663456bsb, johnwiclifspole00wyclgoog, johnwiclifspole02wyclgoog, j
 check: "746 words; 743 confirmed by Fordham or the vote; 3 runs stood by rule (both witnesses garbled); 0 read on the plate (see Transcription notes)"
 italics: none
 plates: "archive.org latinworks29wycl, leaves n251–n254 (printed p. = leaf + 371)"
-status: draft
+status: translated
 ---
 
-# *Cruciata*, chapter 9: [TITLE]
+# *Cruciata*, chapter 9: penance stands without auricular confession; the priest only publishes the absolution of Christ
 
 ## ¶1 · 622.5–622.11
 
 > [p. 622] Sed adhuc infideles regarriunt,² quod iuxta hanc viam destrueretur sacramentum penitencie et falsificaretur nobilissimum dictum Cristi Matth. 16:³ quodcunque ligaveris super terram, erit ligatum et in celis⁴ et quodcunque solveris super terram, erit solutum et in celis. Si ergo deesset prelatus, qui posset peccata commissa destruere, quomodo staret ecclesia cum tanta gravedine criminis aggregata?⁵
 
-[ENGLISH]
+But still the [unbelievers]{g:infidelis} chatter back that by this way the sacrament of [penance]{g:penitencia} would be destroyed, and that most noble saying of Christ, Matthew 16, would be made false: "Whatsoever thou shalt bind upon earth, it shall be bound also in heaven: and whatsoever thou shalt loose on earth, it shall be loosed also in heaven." If then a [prelate]{g:prelatus} were lacking who could destroy the sins committed, how would the [church]{g:ecclesia} stand, gathered together with so great a [gravity]{g:gravedo} of crime?[^1]
 
 ## ¶2 · 622.12–623.17
 
 > [p. 622] Hic dictum est sepius, quod sacramentum penitencie fuit semper necessarium, licet auricularis modificacio iam adiecta processit⁶ ex avaricia anticristi. Sicut⁷ enim Levit. 16 confessus fuit⁸ populus peccata sua in lege veteri, sic eciam in tempore Cristi confessus fuit valde meritorie publicanus Luc. 18, cum veritas scrutans corda de ipso testificetur,⁹ ibidem: descendit hic iustificatus in domum suam a phariseo.¹⁰ Et sic in lege gracie confessi sunt valde meritorie peccata sua multi erga alterutrum, ut patet Jac. 5. Et sic Magdalena, Petrus, Paulus et ceteri confessi sunt meritorie omnino¹¹ deo et cristianis aliis peccata, que contra deum¹² et ecclesiam suam commiserant. Tempore autem Innocencii tercii, [p. 623] circa quod tempus sathanas est solutus et fratres intraverant, modificata fuit confessio ab illo Innocencio, quod foret auricularis et abscondita, facta solidarie proprio sacerdoti, ut patet in lege super hoc edita, ‘de Penitenciis et Remissionibus’ capitulo ‘Omnis¹³ utriusque sexus’; et tales circumstancie genuflexionis, solitudinis, auricularis taciturnitatis cum limitacione sacerdotis, quem papa voluerit, et forma imposicionis manus in capite cum multis similibus non sunt necessaria generaliter ad salutem, cum cordis contricio¹⁴ sine¹⁵ confessione huiusmodi sepe delet peccatum, ut dicitur Psal. 31:¹⁶ dixi: confitebor adversum me iniusticiam meam domino, et tu remisisti impietatem peccati mei. Et verisimile est, quod satrape propter enucleacionem¹⁷ illius¹⁸ sentencie nullis¹⁹ hominibus offendentur, cum glosator ordinarius Iohannes de Deo in studiis communibus leges papales detegens dicat istam sentenciam exquisite. Si autem hec glosa²⁰ foret falsa, ponens offensam fidei cristiane, olim fuisset destructa, sicut probabiliter ponitur²¹ ex cura, quam papa poneret²² in hac parte.
 
-[ENGLISH]
+To this it has often been said that the sacrament of penance was always necessary, although the [auricular]{g:auricularis} modification now added came of the [avarice]{g:avaricia} of [Antichrist]{g:anticristus}. For as, in Leviticus 16, the people confessed their sins in the old law, so also in the time of Christ the publican, Luke 18, confessed very [meritoriously]{g:meritorie}, since the Truth that searches hearts testifies of him in the same place: "This man went down into his house justified rather than the Pharisee." And so in the law of [grace]{g:gracia} many confessed their sins very meritoriously one to another, as is clear in James 5. And so Magdalene, Peter, Paul and the rest confessed altogether meritoriously to God and to other Christians the sins which they had committed against God and his church.[^2] But in the time of Innocent III, [623] about which time [Satan]{g:sathanas} was loosed and the [friars]{g:frater} had entered, [confession]{g:confessio} was modified by that Innocent, so that it should be auricular and hidden, made alone to one's own [priest]{g:sacerdos}, as is clear in the law issued upon this, *De penitenciis et remissionibus*, the chapter *Omnis utriusque sexus*.[^3] And such circumstances, of kneeling, of solitude, of auricular [silence]{g:taciturnitas}, with the [assignment]{g:limitacio} of the priest whom the [pope]{g:papa} shall have wished, and the form of the laying of the hand on the head, with many like things, are not generally necessary for [salvation]{g:salus}, since [contrition]{g:contricio} of heart without such confession often blots out sin, as is said in Psalm 31: "I said I will confess against my self my injustice to the Lord: and thou hast forgiven the wickedness of my sin."[^4] And it is likely that the [satraps]{g:satrapa} will take offence at no men for the laying bare of this [teaching]{g:sentencia}, since the ordinary glossator, John of God, [exposing]{g:detegere} the papal laws in the common schools, states this teaching with care. And if this [gloss]{g:glosa} were false, positing an offence to the Christian faith, it would long since have been destroyed, as is posited [with probability]{g:probabiliter} from the [care]{g:cura} which the pope would take in this matter.[^5]
 
 ## ¶3 · 623.18–624.3
 
 > [p. 623] Et sic²³ dictum est, quod confessio, eciam dicta consuetudo noviter introducta, est necessaria cristianis, et de quanto mentes adiuvat, eciam hodie usitanda. Sed absit fidelem credere, quod deus sic pepigit cum hiis signis sensibilibus, quod non remittat peccatum vel det graciam, nisi hec signa sacerdoti, quem papa limitaverit, sint ostensa. Potest autem fieri persecucio in cristianos, qui ista omiserint,²⁴ sed longe sint iste²⁵ illibertates²⁶ perfidie²⁷ ab animo²⁸ [p. 624] cristiano. Constat quidem, quod multi fideles illibertantur et decipiuntur in fide ac extenuantur²⁹ de pecunia per avaros presbiteros in confessione huiusmodi usitata.
 
-[ENGLISH]
+And so it has been said that confession, even the said custom newly introduced, is necessary to Christians, and, [so far as]{g:de-quanto} it helps minds, to be used even today. But far be it from a faithful man to believe that God has so covenanted with these [perceptible]{g:sensibilis} signs that he does not [remit]{g:remittere} sin or give grace unless these signs have been shown to the priest whom the pope shall have [assigned]{g:limitare}. And there can be a [persecution]{g:persecucio} against Christians who have omitted these things; but far be these [unfreedoms]{g:illibertas} of [perfidy]{g:perfidia} from a Christian [624] mind. It is evident indeed that many of the faithful are [robbed of liberty]{g:illibertare} and deceived in the faith, and drained of money, by avaricious [presbyters]{g:presbiter} in the confession so practised.[^6]
 
 ## ¶4 · 624.4–624.8
 
 > [p. 624] Ideo nemo potest ex parte dei legem statuere,³⁰ quod nemo sit aliter absolutus, cum mille annis tempore legis³¹ gracie, antequam ista consuetudo introducta fuerat, profecit ecclesia in virtutibus plus³² quam modo et volavit ad celum spissius sine observancia huiusmodi³³ legis.
 
-[ENGLISH]
+Therefore no one can on God's part enact a law that no one be otherwise [absolved]{g:absolvere}, since for a thousand years, in the time of the law of grace, before this [custom]{g:consuetudo} had been introduced, the church advanced in virtues more than now, and flew to heaven more thickly, without the [observance]{g:observancia} of such a law.
 
 ## ¶5 · 624.9–624.17
 
 > [p. 624] Contra hanc legem diffuse est invectum³⁴ alibi, sicut et contra restriccionem absolutorie potestatis. Nam Petro dictum est singulariter, ubi supra et apostolis generaliter Matth. 18 et Ioh. 20, quod quecunque³⁵ alligaveritis super terram,³⁶ erunt ligata³⁷ et in celis, et quecunque solveritis super terram, erunt soluta et in celis. Iohannes autem post resurreccionem habet verba paululum variata: accipite, inquit, spiritum sanctum; quorum remiseritis peccata, remittuntur eis, et quorum retinueritis, retenta sunt. Nec aliter videtur, quin in sacerdotibus³⁸ superflueret hec potestas.
 
-[ENGLISH]
+Against this law there has been [inveighing]{g:invehere} at length elsewhere, as also against the restriction of the absolving [power]{g:potestas}. For it was said to Peter [in a singular way]{g:singulariter}, in the place cited above, and to the apostles generally, Matthew 18 and John 20, that "whatsoever you shall bind upon earth, shall be bound also in heaven: and whatsoever you shall loose upon earth, shall be loosed also in heaven." And John, after the resurrection, has the words a little varied: "Receive ye," he says, "the Holy Ghost. Whose sins you shall forgive, they are forgiven them: and whose sins you shall retain, they are retained." Nor does it seem but that otherwise this power would [be superfluous]{g:superfluere} in priests.[^7]
 
 ## ¶6 · 624.18–625.6
 
 > [p. 624] Fideles autem in domino dicunt, quod non solum apostolis directa fuerant ista³⁹ verba, sed veris eorum vicariis, in vita⁴⁰ imitantibus dominum Iesum Cristum; et cum omnia verba Cristi usque ad iota vel apicem sint notanda, dicitur communiter, quod illi ligant vel solvunt homines super terram, qui exclusa affeccione terrena ligant vel solvunt eos conformiter capiti ecclesie triumphantis, et virtute huius ligacionis vel⁴¹ absolucionis solvunt vel ligant fideliter. [p. 625] Sed oportet ligacionem vel absolucionem Cristi precedere tempore vel natura, et vicarii Cristi habent nudam virtutem, absolucionem domini promulgandi. Magnum tamen solacium est homini militanti, quod habet sacerdotem cum clave sciencie et potestatis ad taliter certificandum viantes, quod sunt apud deum taliter absoluti.
 
-[ENGLISH]
+And the faithful in the Lord say that these words had been directed not only to the apostles but to their true vicars, who in life imitate the Lord Jesus Christ; and since all the words of Christ are to be noted down to the jot or tittle, it is commonly said that those men [bind or loose]{g:solvere} men upon earth who, with earthly affection shut out, loose or bind them in conformity with the [head]{g:caput} of the [church triumphant]{g:ecclesia-triumphans}, and by the [power]{g:virtus} of this binding or [absolution]{g:absolucio} loose or bind faithfully. [625] But the binding or absolution of Christ must go before, in time or in nature, and the vicars of Christ have a bare power of publishing the Lord's absolution. Yet it is a great solace to a man who is [militant]{g:militantes} that he has a priest with the [key]{g:claves} of knowledge and of power, to certify in this way [those on the road]{g:viantes} that with God they are so absolved.[^8]
 
 ## ¶7 · 625.7–625.18
 
 > [p. 625] Et patet, quod multi, usque ad summum pontificem inclusive, deficiunt ab absolucione hominum super terram, cum gracia terreni commodi, affeccionis vel amoris mundani pretendunt, se ficte multos⁴² absolvere, de quibus non est fides catholica, quod caput ecclesie sic absolvit, et illi non super terram,⁴³ sed in locis subterraneis vel angulis absconditis seducunt homines, quos cum signis adulterinis frequenter sophistice assecurant. In cuius signum⁴⁴ omnes confessores huiusmodi ignorant contricionem vel peccatum confessi; si confessus plenarie verum pandit et habito, quod ex revelacione illud⁴⁵ cognoverit,⁴⁶ nescit⁴⁷ proporcionare⁴⁸ penam,⁴⁹ vel quomodo ex recidivancia culpa non plene⁵⁰ dimittitur quoad deum.⁵¹
 
-[ENGLISH]
+And it is clear that many, up to and including the [highest pontiff]{g:summus-pontifex}, fall short of the absolving of men upon earth, since for the sake of earthly advantage, of affection or of worldly love, they claim that they fictitiously absolve many of whom it is not catholic faith that the head of the church so absolves them; and they [seduce]{g:seducere} men not upon the earth but in underground places or hidden corners, and often [sophistically]{g:sophistice} assure them with adulterous signs. In sign of which, all such [confessors]{g:confessor} are [ignorant]{g:ignorare} of the contrition or the sin of the [penitent]{g:confessus}: if the penitent fully opens the truth, and granted that [the confessor] has come to know it from a revelation, he does not know how to proportion the [punishment]{g:pena}, or how, from relapse, the [fault]{g:culpa} is not fully [forgiven]{g:dimittere} [with respect to]{g:quoad} God.[^9]
 
 ## ¶8 · 625.19–625.22
 
 > [p. 625] Ideo in ista materia currunt blasphemie infinite. Unde securum foret dolere fideliter de peccato preterito et cavere recidivanciam⁵² pro⁵³ futuro et semper vivere in fide formata domini Iesu Cristi.
 
-[ENGLISH]
+Therefore in this matter infinite [blasphemies]{g:blasphemia} run about. Hence it would be [secure]{g:securus} to grieve faithfully over past sin, and to beware of relapse for the future, and always to live in the [formed faith]{g:fides-formata} of the Lord Jesus Christ.[^10]
 
 ## Notes
 
+[^1]: **S/T.** Matt. 16:19. *Aggregata*: so CD; ABEG have *congregata*, of the same sense. We take the phrase of the church as a gathering with all its unremitted sins upon it. The objection: a power to absolve that depends on holiness of life, as in chapter 8, may be found in no one.
+
+[^2]: **S/C.** Lev. 16:21, where the high priest confesses the people's sins over the goat; Luke 18:14, where the Vulgate has *ab illo* (Douay "rather than the other") and Wyclif names the Pharisee; James 5:16. All were confessions to God or in the open, none whispered to a priest. *Processit*: CDG; ABE have the subjunctive. The editor compares a tract *De poenitentia* in a Bautzen manuscript, *Select English Works* II, 87, and *Trialogus*, p. 327 (LEDGER QW09-1).
+
+[^3]: **S/C.** X 5.38.12, *Omnis utriusque sexus*, of the Fourth Lateran Council, on yearly confession to one's own priest (the editor's reference, the modern form ours; LEDGER QW09-2). *Solidarie* is so printed: we take it as "alone", after the canon's *solus*; "in full" is possible. *Sathanas est solutus*: Apoc. 20:7. On the friars' entry the editor compares the *Supplementum* to the *Trialogus*, p. 409.
+
+[^4]: **S/T.** Ps. 31:5 (32:5 in the Hebrew numbering, which the editor gives). *Sine*: so ACDG; B at first had *sepe*, and E's margin has it too. *Necessaria* is neuter, of all the things listed.
+
+[^5]: **S/C.** *Sentencia* (CONTEXTUAL): the position taught, that contrition without spoken confession may suffice. *Satrape* (CONTEXTUAL): derogatory, as in chapter 8. *Detegens*: laying open the meaning of the laws in lectures. John of God (Johannes de Deo) was a Portuguese canonist; the editor puts him in the twelfth century, and Wyclif may mean by him the ordinary gloss on the Decretum's treatise on penance (LEDGER QW09-3). *Nullis hominibus offendentur*: it could also be "will be offended by no men". *Ponitur*: ABE *creditur*, "is believed".
+
+[^6]: **T/C.** *Extenuantur*, "are thinned", is a marginal reading in A, B and C; the text of all six manuscripts has *exterminantur*, "are driven out", which the editor sets aside, and E has both. *Dicta consuetudo*: the custom of private confession. It is "necessary" only as confession, and as a custom only so far as it helps. On the pressure put on penitents in 1383 to pay toward the crusade the editor cites Lechler and Walsingham (LEDGER QW09-4).
+
+[^7]: **S/C.** Matt. 16:19 (*ubi supra*); Matt. 18:18; John 20:22–23. *Singulariter* (CONTEXTUAL): to Peter as one man, in the singular number. *Superflueret*: if the words had been for Peter only, the same power in other priests would have no purpose. *Diffuse … alibi*: Wyclif does not say where.
+
+[^8]: **C/S.** *Super terram* is a play: they bind and loose "upon", or above, the earth who have put earthly affection away; ¶7 answers it with priests who do so under the ground. *Iota vel apicem*: Matt. 5:18. *Huius ligacionis* is Christ's. *Tempore vel natura*: his act is prior, if not in time, then as cause to effect. *Nudam virtutem*: a power only to declare. *Clave sciencie et potestatis*: the two keys of the schools.
+
+[^9]: **C/T.** *Ficte* goes with *absolvere*: the absolving is feigned, the claim is real; AE set it after *multos*. *In cuius signum*: the proof of the fiction. The subject changes without warning: the penitent opens the truth, the confessor knows it and "does not know". *Nescit*: B has *nescietur* and *proporcionari pena*, "it will not be known how the punishment is to be proportioned". For *penam* D adds *penitenciam*. *Plene*: D *pene*, "almost".
+
+[^10]: **C.** *Fides formata*: faith formed by charity. *Currunt*: are in circulation.
+
 ## Transcription notes
 
+- **Variants** (selected: those that touch the sense or show the text; page-foot apparatus read on the plate): 622.5 *regarriunt*: E *redarguunt*; 622.6 *16*: D *18*; 622.11 *aggregata* (n. 1); 622.13 *processit*: ABE *processerit*; 622.14 *sicut*: only in C, the others *sic*; 622.17 *testificetur*: DG *testificatur*; 622.21 *omnino*: DG *omnia*; 622.22 *deum*: DG *dominum*; 623.4 *Omnis*: AB *omnes* (?); 623.9 *contricio*: AG *contricione*; *sine* (n. 4); 623.12 *illius*: D *eius*; *nullis*: G *ullis*; 623.15 *glosa*: ADE *gloria*; 623.16 *ponitur* (n. 5); 623.17 *poneret*: B *ponet*; 623.18 *Et sic*: D *eciam*; 623.24 *iste*: A *ista*; *illibertates*: G *illibertantes*; *perfidie*: AE *perfidi*, B om.; *ab animo*: G *abero*; 624.2 *extenuantur* (n. 6); 624.4 *legem statuere*, 624.5 *legis*, 624.7 *plus*: B om., supplied in the margin; 624.8 *huiusmodi*: ABEG *huius*; 624.9 *invectum*: G *inventum*; 624.12 *quod quecunque*: D *quodcunque*; 624.13 *ligata*: B *ligatum*; 624.19 *ista*: G *hec*; *in vita*: B om.; 625.9 *ficte multos*: AE *multos ficte*; 625.10 *et illi non super terram*: B om.; 625.14 *illud*: AE *illud idem*; *cognoverit*: AE *congruit*; 625.15 *nescit*, *proporcionare*, *penam* (n. 9); 625.16 *plene*: D *pene*; 625.20–21 *preterito et cavere recidivanciam pro*: B *preterito pro*, the rest in the margin; C *recidivancia*.
+- **Marginal glosses in the manuscripts** (editor's foot): *Nota obieccionem*; *Absolucio* (twice); *Confessio*; *De confessione*; *Nota*; *Penalis* (?).
+- **Editor's source notes:** 622.6 Matt. 16:19; 622.12 (n. 2); 622.14 Lev. 16:15; 622.16 Luke 18:14; 622.20 James 5:16; 623.1–5 (n. 3); 623.10 (n. 4); 623.12 *satrape*, as in chapter 8; 623.13 (n. 5); 624.3 (n. 6); 624.11 Matt. 16:19, Matt. 18:18, John 20:23.
+- **Stood by rule** (both OCR witnesses garbled; the blind transcription stands; none longer than a line): 622 *IX.*; 624 *Iohannes*, *Iesum*; 625 *Iesu*, *X.* (the next chapter's heading).
+- The edition prints no side-notes and sets quotations in roman; the quotation bounds in the English are ours.
