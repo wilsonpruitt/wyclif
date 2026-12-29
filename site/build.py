@@ -119,6 +119,17 @@ religious and the friars, doorkeepers and pardoners. Written in 1381 or early 13
 summer’s rising and answers the Oxford condemnation of his teaching on the eucharist. The Latin of Michael Henry
 Dziewicki’s edition (1893), from three manuscripts, with a new English translation and notes: {chapters} chapters in
 {parts} parts, about {words:,} words of English.'''),
+    # the first tract of Buddensieg's Polemical Works: each tract is its own work and page
+    'fundatione-sectarum': dict(n=17, editor='Buddensieg', name='De fundatione sectarum', year='1383', offset=119,
+                       plate='https://archive.org/details/latinworks28wycl/page/n{leaf}/mode/1up',
+                       title_re=r'^\*De fundatione sectarum\*,\s*chapter \d+(?:,\s*part \d+)?\s*[:.]\s*',
+                       sub='On the Foundation of the Sects',
+                       lede='''John Wyclif’s tract against the friars, written in the summer of 1383, while Bishop Despenser’s crusade was
+failing in Flanders. Friends had asked him to show what scripture says of the friars, and to stop calling them names. He
+answers that sharp speech can be owed in charity, and then reads the New Testament through, Paul, Peter, James, John and
+Jude, for what it says of new “sects” set up beside the one sect of Christ. The Latin of Rudolf Buddensieg’s edition
+(<i>Polemical Works</i> I, 1883), from seven manuscripts, with a new English translation and notes: {chapters} chapters,
+about {words:,} words of English.'''),
 }
 WORK = WOUT = CHUNKS = PLATE = EDITOR = TITLE_RE = None
 LEAF_OFFSET = 0
@@ -199,7 +210,7 @@ def scrub(t):
     t = re.sub(r'\s*\(tokenfix\)', '', t)
     t = re.sub(r'[;,]?\s*\b(?:see |cf\. )?(?:LEDGER )?L(?:prol|reg[a-d]|\d\d[a-z])-\d+(?:,\s*L(?:prol|reg[a-d]|\d\d[a-z])-\d+)*', '', t)  # De civ. dom. ids
     t = re.sub(r'[;,]?\s*\b(?:see |cf\. )?(?:LEDGER )?B\d\d[a-z]-\d+(?:,\s*B\d\d[a-z]-\d+)*', '', t)  # De civ. dom. III ids
-    t = re.sub(r'[;,]?\s*\b(?:as at |see |cf\. )?[ABDEFIKLOP](?:\d\d[a-z]|prol|reg[a-d])-\d+\b', '', t)  # any bare ledger id left
+    t = re.sub(r'[;,]?\s*\b(?:as at |see |cf\. )?(?:[ABDEFIKLOP](?:\d\d[a-z]|prol|reg[a-d])|Q\d\d[a-z]?)-\d+\b', '', t)  # any bare ledger id left
     t = re.sub(r'[;,]\s*wave \d+(?=[);,.])', '', t)                       # "(giver …, wave 10)"
     t = re.sub(r'\s*\((?:left )?for the coordinator\)', '', t)
     t = re.sub(r'\bStood by rule \(B\+\)', 'Read from the print alone (both scans garbled)', t)
@@ -689,7 +700,9 @@ SHELF_TITLES = {
     'potestate-pape': 'De potestate pape', 'ente-excerpta': 'De ente librorum duorum', 'opera-minora': 'Opera minora', 'mandatis': 'De mandatis divinis',
 }
 PARTIAL = set()                                      # works with only part translated (shelf/catalogue wording)
-READ_NOW = {'dialogus': 'dialogus/', 'ecclesia': 'ecclesia/', 'potestate-pape': 'potestate-pape/', 'incarnacione': 'incarnacione/', 'eucharistia': 'eucharistia/', 'civ-dom-1': 'civ-dom-1/', 'officio-regis': 'officio-regis/', 'apostasia': 'apostasia/', 'civ-dom-3a': 'civ-dom-3a/', 'civ-dom-3b': 'civ-dom-3b/', 'blasphemia': 'blasphemia/'}
+READ_NOW = {'dialogus': 'dialogus/', 'ecclesia': 'ecclesia/', 'potestate-pape': 'potestate-pape/', 'incarnacione': 'incarnacione/', 'eucharistia': 'eucharistia/', 'civ-dom-1': 'civ-dom-1/', 'officio-regis': 'officio-regis/', 'apostasia': 'apostasia/', 'civ-dom-3a': 'civ-dom-3a/', 'civ-dom-3b': 'civ-dom-3b/', 'blasphemia': 'blasphemia/', 'fundatione-sectarum': 'fundatione-sectarum/'}
+# a volume of several works, some of them here: shelf slug -> (address, what can be read)
+SHELF_PART = {'polemical-1': ('fundatione-sectarum/', 'The first tract in Latin and English')}
 
 
 def render_home(built):
@@ -704,13 +717,15 @@ def render_home(built):
         if s.startswith('civ-dom'):                                  # the catalogue lists all four volumes' editors together
             v['editor'] = 'R. L. Poole' if s == 'civ-dom-1' else 'J. Loserth'
         title = SHELF_TITLES[s]
-        href = READ_NOW.get(s)
+        href, partly = READ_NOW.get(s), ''
+        if s in SHELF_PART:
+            href, partly = SHELF_PART[s]
         inner = f'<span class="sp-t">{html.escape(title)}</span>'
         part = s in PARTIAL
-        tip = f'{title}, ed. {v["editor"]}, {v["year"]}' + ((' (chapter I in English)' if part else ' (Latin and English)') if href else '')
+        tip = f'{title}, ed. {v["editor"]}, {v["year"]}' + ((f' ({partly[0].lower() + partly[1:]})' if partly else ' (chapter I in English)' if part else ' (Latin and English)') if href else '')
         spines.append(f'<a class="spine read" href="{href}" style="flex-grow:{n}" title="{html.escape(tip)}">{inner}</a>' if href else
                       f'<span class="spine" style="flex-grow:{n}" title="{html.escape(tip)}">{inner}</span>')
-        status = (f'<a href="{href}">{"Chapter I in English" if part else "Latin and English"}</a>') if href else 'Latin only, for now'
+        status = (f'<a href="{href}">{partly or ("Chapter I in English" if part else "Latin and English")}</a>') if href else 'Latin only, for now'
         rows.append(f'<tr{" class=read" if href else ""}><td class="v-y">{v["year"]}</td><td class="v-t"><i>{html.escape(title)}</i></td>'
                     f'<td class="v-e">{html.escape(v["editor"])}</td><td class="v-s">{status}</td></tr>')
     d_words = sum(sum(c['words'].values()) for c in chunks)
@@ -724,16 +739,17 @@ def render_home(built):
     t_words = sum(sum(c['words'].values()) for c in built['civ-dom-3a'][0])
     t2_words = sum(sum(c['words'].values()) for c in built['civ-dom-3b'][0])
     bl_words = sum(sum(c['words'].values()) for c in built['blasphemia'][0])
+    fs_words = sum(sum(c['words'].values()) for c in built['fundatione-sectarum'][0])
     body = f"""<section class="hero">
 <h1 class="title"><span class="t-la">Wyclif</span><span class="t-sub">The Latin works, in English</span></h1>
 <p class="lede">John Wyclif (c. 1330–1384) wrote in Latin. The Wyclif Society printed his Latin works in {len(vols)} volumes
 between 1883 and 1922, and most of them have never been translated into English in full. This site sets the Society’s
-Latin beside a new English translation, one work at a time. Ten are ready to read now, below, <i>De civili dominio</i> III in both of its volumes (chapters I–XVIII and XIX–XXVII).</p>
+Latin beside a new English translation, one work at a time. Eleven are ready to read now, below, <i>De civili dominio</i> III in both of its volumes (chapters I–XVIII and XIX–XXVII).</p>
 <figure class="shelf" aria-label="The Wyclif Society edition as a shelf of {len(vols)} volumes">
 <div class="spines">{''.join(spines)}</div>
 <figcaption>The Society’s edition on one shelf, in order of publication, each volume as thick as it is long
 (about {round(total, -3):,} scanned pages in all). The dark spines can be read here now: <a href="ecclesia/"><i>De ecclesia</i></a>
-(Loserth, 1886), the <a href="dialogus/"><i>Dialogus</i></a> (Pollard, 1886), <a href="incarnacione/"><i>De benedicta incarnacione</i></a> (Harris, 1886), <a href="eucharistia/"><i>De eucharistia</i></a> (Loserth, 1892), <a href="potestate-pape/"><i>De potestate pape</i></a> (Loserth, 1907), <a href="civ-dom-1/"><i>De civili dominio</i> I</a> (Poole, 1885), <a href="officio-regis/"><i>De officio regis</i></a> (Pollard and Sayle, 1887), <a href="apostasia/"><i>De apostasia</i></a> (Dziewicki, 1889), <a href="blasphemia/"><i>De blasphemia</i></a> (Dziewicki, 1893) and both volumes of <i>De civili dominio</i> III, <a href="civ-dom-3a/">chapters I–XVIII</a> (Loserth, 1903) and <a href="civ-dom-3b/">chapters XIX–XXVII</a> (Loserth, 1904).</figcaption>
+(Loserth, 1886), the <a href="dialogus/"><i>Dialogus</i></a> (Pollard, 1886), <a href="incarnacione/"><i>De benedicta incarnacione</i></a> (Harris, 1886), <a href="eucharistia/"><i>De eucharistia</i></a> (Loserth, 1892), <a href="potestate-pape/"><i>De potestate pape</i></a> (Loserth, 1907), <a href="civ-dom-1/"><i>De civili dominio</i> I</a> (Poole, 1885), <a href="officio-regis/"><i>De officio regis</i></a> (Pollard and Sayle, 1887), <a href="apostasia/"><i>De apostasia</i></a> (Dziewicki, 1889), <a href="blasphemia/"><i>De blasphemia</i></a> (Dziewicki, 1893), <a href="fundatione-sectarum/"><i>De fundatione sectarum</i></a>, the first tract of the <i>Polemical Works</i> (Buddensieg, 1883), and both volumes of <i>De civili dominio</i> III, <a href="civ-dom-3a/">chapters I–XVIII</a> (Loserth, 1903) and <a href="civ-dom-3b/">chapters XIX–XXVII</a> (Loserth, 1904).</figcaption>
 </figure></section>
 <section class="now"><h2>Read now</h2>
 <div class="now-cards">
@@ -770,6 +786,9 @@ Loserth’s second volume and the manuscript’s table of chapters, about {t2_wo
 <a class="work-card" href="blasphemia/"><span class="wc-t"><i>De blasphemia</i></span><span class="wc-s">On Blasphemy</span>
 <span class="wc-d">Blasphemy rooted in the Roman curia and followed down the church as twelve torturers, from the cardinals to the friars and pardoners, with confession, the eucharist and the rising of 1381. c. 1381;
 18 chapters, about {bl_words // 1000 * 1000:,} words of English.</span></a>
+<a class="work-card" href="fundatione-sectarum/"><span class="wc-t"><i>De fundatione sectarum</i></span><span class="wc-s">On the Foundation of the Sects</span>
+<span class="wc-d">What the New Testament says of the friars: a short tract against the “new sects”, from the summer of the Flanders crusade. Written in 1383;
+16 chapters, about {fs_words // 1000 * 1000:,} words of English.</span></a>
 </div></section>
 <section class="catalogue"><h2>The Wyclif Society edition</h2>
 <table class="vols"><thead><tr><th>Year</th><th>Volume</th><th>Editor</th><th>On this site</th></tr></thead><tbody>{''.join(rows)}</tbody></table>
