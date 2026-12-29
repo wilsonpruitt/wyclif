@@ -19,7 +19,7 @@ status: translated
 
 ## Headnote
 
-Four short demands, each with its reason, which Rudolf Buddensieg printed for the first time, without an introduction, in *Polemical Works* II (1883), pp. 713–714. He used seven manuscripts: Vienna 4527 (**C**), 1337 (**E**), 3927 (**F**), 4515 (**H**), 1338 (**J**) and 1387 (**K**), and Olomouc I. V. 34 (**Ol**). He gives no date, and for the question whether it is genuine he refers to Shirley's *Catalogue* (p. 29, no. 93; LEDGER QZ01-1). The first three demands fall on the clergy and rest on what Christ ordained; the fourth falls on the friars and asks the lords to act. In H and Ol the kingdom is no longer only England. No answer and no translation are known.
+Four short demands, each with its reason, which Rudolf Buddensieg printed for the first time, without an introduction, in *Polemical Works* II (1883), pp. 713–714. He used seven manuscripts: Vienna 4527 (**C**), 1337 (**E**), 3927 (**F**), 4515 (**H**), 1338 (**J**) and 1387 (**K**), and Olomouc I. V. 34 (**Ol**). He gives no date, and for the question whether it is genuine he refers to Shirley's *Catalogue* (p. 29, no. 93), which marks no doubt of it and finds only the title hard to understand (LEDGER QZ01-1). The first three demands fall on the clergy and rest on what Christ ordained; the fourth falls on the friars and asks the lords to act. In H and Ol the kingdom is no longer only England. No answer and no translation are known.
 
 ## ¶1 · 713.11–713.13
 
@@ -49,7 +49,7 @@ Four short demands, each with its reason, which Rudolf Buddensieg printed for th
 
 [^1]: **C/S/T.** *Imprecacio*, in the title, is a prayer or demand called down on someone, not a curse; each of the four opens *Quod* with a subjunctive. For *Anglie* HOl have *cuiuscunque*, "of any [kingdom] whatever". *Sinagoga sathane*: Rev. 2:9 and 3:9. In the second demand *consonat* has no subject: the pope or prelate, or his command. *Extollitur super Cristum*: 2 Thess. 2:4.
 
-[^2]: **C/T/S.** *Pertinens suo statui*: lordship held as part of the clerical state. EK have *impertinens*, "not belonging to their state", which bans the same thing in other words. *In proprio vel in communi*: neither each for himself nor as a body. For *quod* HOl have *quia*, "It is clear, because". No text is named; Num. 18:20 and Luke 22:25–26 are of the kind meant (LEDGER QZ01-2).
+[^2]: **C/T/S.** *Pertinens suo statui*: lordship held as part of the clerical state. EK have *impertinens*, "not belonging to their state", which bans the same thing in other words. *In proprio vel in communi*: neither each for himself nor as a body. For *quod* HOl have *quia*, "It is clear, because". No text is named. Elsewhere Wyclif cites Num. 18:20 for the point (*De civili dominio* III, pp. 201–202) and Luke 22:25–26 (*De blasphemia*, p. 246; LEDGER QZ01-2).
 
 [^3]: **T/R/C.** For *a dominis regni* CE seem to have *ad onus*, "to the burden of the kingdom". *Pro suo peccato in regnum*: the friars' own sin against the realm; it is not named here. For *Anglie* Ol has *bohemie*, "of Bohemia"; in H the place was first left blank, and another hand wrote in *Raᵉ*, which Buddensieg says is not *boᵉ*. In Ol, then, the demand has been turned to Bohemian use. *Ex fide scripture*: as the faith which scripture teaches.
 

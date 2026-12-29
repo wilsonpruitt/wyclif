@@ -69,7 +69,7 @@ But far be it that the devil and his members should so far prevail against Chris
 
 [^1]: **S.** *In ista hora novissima*: 1 John 2:18, "it is the last hour", from the verse quoted at 699.15.
 
-[^2]: **S/C.** 1 Kings 28:11–19, which modern Bibles call 1 Samuel 28. *Nigros* is the grammarians' form of Greek *nekros*, "dead" (LEDGER QY02-1). Augustine leaves it open in *De diversis quaestionibus ad Simplicianum* II.3 whether Samuel himself came or a phantom made by the devil; the flat statement that it was the devil stands under his name in Gratian, C. 26 q. 5 c. 14 (the modern form is ours; LEDGER QY02-2). *Secundum quandam excellenciam*: as the chief of the dead, he is the chief of the art.
+[^2]: **S/C.** 1 Kings 28:11–19, which modern Bibles call 1 Samuel 28. *Nigros* is the grammarians' form (Balbus, *Catholicon*: *a mancia quod est divinatio et nigros vel potius nicros quod est mortuum*) of Greek *nekros*, "dead" (LEDGER QY02-1). Augustine leaves it open in *De diversis quaestionibus ad Simplicianum* II.3 whether Samuel himself came or a phantom made by the devil; the flat statement that it was the devil stands under his name in Gratian, C. 26 q. 5 c. 14 § 10, *putans Samuelem adoravit diabolum*, taken from the *Quaestiones Veteris et Novi Testamenti*, which are not his (LEDGER QY02-2). *Secundum quandam excellenciam*: as the chief of the dead, he is the chief of the art.
 
 [^3]: **G.** *Philomancia* is love-magic, and this is the passage that explains it. The two charges against the friars, here and at 700.1–3, are given as report: *dicitur*. *Sciencia* is "science" throughout the chapter, *noticia* "knowledge".
 

@@ -24,6 +24,6 @@ Totals: 8 verified, 7 editor, 0 untraced; 8 note changes.
 
 ## For the coordinator
 
-1. **Triplici vinculo 06 n. 2 and the GLOSSARY row *aborigines*.** The *Catholicon* sense fits 180.x better than *men of no known origin*: the sects are *aborigines in ecclesia condempnande*, superfluous shoots to be condemned in the church. The English there (as aborigines) should become something like *as useless suckers*, and the note and the glossary row changed.
+1. **Triplici vinculo 06 n. 2 and the GLOSSARY row *aborigines*.** The *Catholicon* sense fits p. 180 better than *men of no known origin*: the sects are *aborigines in ecclesia condempnande*, superfluous shoots to be condemned in the church. The English there (as aborigines) should become something like *as useless suckers*, and the note and the glossary row changed.
 2. **QU01-1.** Loserth's argument is strong enough that the headnote should not leave Buddensieg's date standing alone.
 3. No error found in the translation of this tract.

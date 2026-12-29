@@ -65,11 +65,11 @@ And it is clear that, as the former quibble is founded in the error of men again
 
 [^2]: **C.** *Fide elemosinaria*: the faith the lords pledged when they gave the endowment as alms. The donors' forefathers would lose the prayers for which the alms were given; that is the treason alleged. *Ingratus* here is unkind to one's own, the sense taken up at 703.28.
 
-[^3]: **S.** So the Latin, but the third epistle of John has no such words. Buddensieg calls the quotation inaccurate and compares Luke 12:15, "beware of all covetousness" (LEDGER QY04-1). Nearer is the end of the first epistle, 1 John 5:21, "Little children, keep yourselves from idols" (LEDGER QY04-2). *Filargiria*, love of money, is set against *philomancia*, the art of love.
+[^3]: **S.** So the Latin, but the third epistle of John has no such words. Buddensieg calls the quotation inaccurate and compares Luke 12:15, "beware of all covetousness" (LEDGER QY04-1). The source is the end of the first epistle, 1 John 5:21, "Little children, keep yourselves from idols", with Bede's comment on it, *Custodite vos a philargyria, quae est simulacrorum servitus* (PL 93, 120C); *tercie* is a slip for *prime* (LEDGER QY04-2). *Filargiria*, love of money, is set against *philomancia*, the art of love.
 
 [^4]: **S.** John 13:34; the Vulgate has *sicut dilexi vos*, without *et ego*. *Odium philomanticum*: love unlawfully won is hatred.
 
-[^5]: **S/C.** Matt. 20:20–23. That James and John were Christ's kinsmen is Wyclif's word; the chapter does not say it (LEDGER QY04-3). *Passionem* is the cup of suffering.
+[^5]: **S/C.** Matt. 20:20–23. That James and John were Christ's kinsmen is Wyclif's word; the chapter does not say it. It is the legend of St Anne's three daughters named Mary, the third of them Zebedee's wife (*Golden Legend*, c. 131, ed. Graesse, p. 586; LEDGER QY04-3). *Passionem* is the cup of suffering.
 
 [^6]: **T/C.** *Quam* is feminine and cannot refer to *errore*; it takes up *argucia*: the disciple of Antichrist tries to make good the quibble. The two arguments are those of 701.6–10 and 703.1–7, as the editor's references have it.
 

@@ -43,7 +43,7 @@ And all these three causes, or some one of them, are found in every citation of 
 
 ## Notes
 
-[^1]: **S/C/T.** Gratian, D. 18 c. 13, from the council of Agde, c. 35 (the form is ours; the editor gives only Friedberg's column; LEDGER QU04-1). Gratian has *comprovinciales*, as has Ash (554.19). In the text we read (PL 187) the exception is only *gravi infirmitate corporis, aut praeceptione regia*; "grave necessity" stands in the rubric (*absque gravi necessitate*), and the first of Wyclif's three excuses rests on *necessitate vel* here. *Summi pontificis* in the canon is the metropolitan, or a bishop, to be consecrated; Wyclif uses the title of the pope, and then of Christ. *Infirmitas* is sickness as much as weakness.
+[^1]: **S/C/T.** Gratian, D. 18 c. 13, from the council of Agde, c. 35 (the form is ours; the editor gives only Friedberg's column; LEDGER QU04-1). Gratian has *comprovinciales*, as has Ash (554.19). In the text of Gratian (PL 187, 102A; Friedberg has *ac*, as Wyclif has, and notes no reading with *necessitate*) the exception is only *gravi infirmitate corporis, aut praeceptione regia*; "grave necessity" stands in the rubric (*absque gravi necessitate*), and the first of Wyclif's three excuses rests on *necessitate vel* here. *Summi pontificis* in the canon is the metropolitan, or a bishop, to be consecrated; Wyclif uses the title of the pope, and then of Christ. *Infirmitas* is sickness as much as weakness.
 
 [^2]: **C.** *Si fuerit*: if the citation, not the excuse, comes by the pope's mandate. The pope is brought under the canon as being himself a bishop and a metropolitan, so that what excuses from the one's letters excuses from the other's.
 

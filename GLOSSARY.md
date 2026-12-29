@@ -3098,7 +3098,7 @@ otherwise.
 | nunciative | by way of announcement | no row. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
 | mania | madness | noun beside maniace, madly. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
 | latrunculus | petty robber | beside latro, robber. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
-| divisio ripinica | left in Latin | perhaps for ripmica = rithmica, rhymed; T/C note. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
+| divisio ripinica | rhymed division | for rithmica (so the other manuscript of *Opus evangelicum* II c. 28); T/C note. Revised 2026-12-29, was left in Latin. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
 | secunda pax, tercia pax | second peace, third peace | of man with himself, with God (Civ. dom. I, 436–437). Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
 | zizanicus | of cockle | adjective of the zizania row. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
 | superfluitas (sectarum) | superfluity | noun beside superfluere. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
@@ -3190,7 +3190,7 @@ otherwise.
 | summus pontifex (Christ, in play with the pope) | highest pontiff | the row has high priest; one English keeps the play with 555.1 and 555.6; C note 04 n. 3. Ruled 2026-12-29 (coordinator, delegated; *Cit. friv.* wave 1, proposed by the translator). |
 | fabrica (hominum) | handiwork | as the fabrica (Dei) row, here of idols. Ruled 2026-12-29 (coordinator, delegated; *Cit. friv.* wave 1, proposed by the translator). |
 | triplicitas | triplicity | of blasphemy (honours, possessions, feigned spiritual power), then of presbyters, curates and prelates; one word for both; C notes 06 n. 2, 08 n. 4. Ruled 2026-12-29 (coordinator, delegated; *Cit. friv.* wave 2, proposed by the translator). |
-| aborigo | useless sucker (of a root) | conjecture beside radix and herba nociva; the aborigines row (men of no known origin) does not fit; C note 06 n. 4. Ruled 2026-12-29 (coordinator, delegated; *Cit. friv.* wave 2, proposed by the translator). |
+| aborigo | useless sucker (of a root) | conjecture beside radix and herba nociva; the sense in Balbus, *Catholicon*; C note 06 n. 4. Ruled 2026-12-29 (coordinator, delegated; *Cit. friv.* wave 2, proposed by the translator). |
 | invehitur (impersonal) | it is inveighed | opens the second and third objections; here the invective is Antichrist's; C note 07 n. 1. Ruled 2026-12-29 (coordinator, delegated; *Cit. friv.* wave 2, proposed by the translator). |
 | formido (ad peccandum) | fear | the plain emotion, not the misgiving of the formido row; C note 07 n. 1. Ruled 2026-12-29 (coordinator, delegated; *Cit. friv.* wave 2, proposed by the translator). |
 | incussiones dominative | lordly strikings of terror | of terror supplied; C note 07 n. 2. Ruled 2026-12-29 (coordinator, delegated; *Cit. friv.* wave 2, proposed by the translator). |
@@ -3493,7 +3493,7 @@ otherwise.
 | infidele est | it is faithless | the adjective beside infideliter; the infidelis row covers the person. Ruled 2026-12-29 (coordinator, delegated; *Triplici vinculo amoris* wave 2, proposed by the translator). |
 | ventilatus (sentencia) | bandied about | no row. Ruled 2026-12-29 (coordinator, delegated; *Triplici vinculo amoris* wave 2, proposed by the translator). |
 | resipiscencia, resipiscere | repentance, repent | kept apart from penitencia; no row. Ruled 2026-12-29 (coordinator, delegated; *Triplici vinculo amoris* wave 2, proposed by the translator). |
-| aborigines | aborigines | rare word kept; C note, men of no known origin in the church. Ruled 2026-12-29 (coordinator, delegated; *Triplici vinculo amoris* wave 2, proposed by the translator). |
+| aborigines | useless suckers | superfluous shoots (Balbus, *Catholicon*, s.v.); C note. Revised 2026-12-29, was "aborigines", men of no known origin. Ruled 2026-12-29 (coordinator, delegated; *Triplici vinculo amoris* wave 2, proposed by the translator). |
 | topice (fundari) | topically | adverb beside evidencia topica. Ruled 2026-12-29 (coordinator, delegated; *Triplici vinculo amoris* wave 2, proposed by the translator). |
 | effectualiter | effectually | in effect if not in profession; the in effectu row is in actual fact. Ruled 2026-12-29 (coordinator, delegated; *Triplici vinculo amoris* wave 2, proposed by the translator). |
 | pertinax | pertinacious | adjective of the pertinaciter row. Ruled 2026-12-29 (coordinator, delegated; *Triplici vinculo amoris* wave 2, proposed by the translator). |

@@ -73,7 +73,7 @@ And perhaps the friar made this quibble because none of them knows how to found 
 
 [^6]: **S/C.** Eph. 1:22–23. *Tres tercie*: three thirds, each a body and all one body. *In principio*: 705.23–24. The worthier part gives the whole its gender, so that women are counted in each estate under a masculine name.
 
-[^7]: **S/C.** The Ethiopian white in his teeth is the schools' stock case of what is true only in a certain respect (Aristotle, *Sophistical Refutations* 5; LEDGER QY06-4). So the order is heretical by those of its members who are foreknown. *Ipsam* may be the faith of scripture, which other heretics attack by logic only, or its grammar.
+[^7]: **S/C.** The Ethiopian white in his teeth is the schools' stock case of what is true only in a certain respect (Aristotle, *Sophistical Refutations* 5, 167a, where it is an Indian, and then an Ethiopian; LEDGER QY06-4). So the order is heretical by those of its members who are foreknown. *Ipsam* may be the faith of scripture, which other heretics attack by logic only, or its grammar.
 
 [^8]: **S/T/C.** X 5.38.12, the Fourth Lateran Council's canon on yearly confession; the modern form is ours (LEDGER QY06-5). *Omnis utriusque sexus fidelis* can be read "every one of the faithful who is of both sexes": hence the joke, for which *Hermaphroditis* is the editor's mending of *ermofroditis*. *Coloranda*: giving a plausible ground. *Gramatici* is his mending of *gramadici*.
 
