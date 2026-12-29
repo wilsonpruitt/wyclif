@@ -56,6 +56,7 @@ construal ("Buddensieg's summary").
 
    Wave lines (added by coord.py):
    *Cit. friv.* wave 1 (ch. 1–5): cite/citation; curia; appear/appearance; labour (never "travel"); highest pontiff where the pope or the canon is in play, also of Christ; deserter (*refuga*); caesarean; a grave necessity / weakness of the body / the king's precept (the three excuses).
+   *Cit. friv.* wave 2 (ch. 6–9): triplicity; it is inveighed; rewarder of adverbs; manner and means; vacate (lordship); lawgiver; full measure of justice; sharing-out; market of trading; steadfastly.
 
 ## The job
 
