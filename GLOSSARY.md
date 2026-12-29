@@ -2943,6 +2943,21 @@ otherwise.
 | mandatorie | by way of mandate | no row. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
 | dominatissime | in most lordly fashion | superlative beside the dominanter row. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
 | satelles | satellite | after the pseudosatellites row. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
+| conveccio | heaping-together | a carrying-together of lordship and honour; C note. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 1, proposed by the translator). |
+| instinctus (romane curie) | prompting | an evil instigation; the instinctus row has instinct. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 1, proposed by the translator). |
+| excitare | rouse | kept apart from irritare stir up (575.3). Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 1, proposed by the translator). |
+| illegius | not a liege | of friars who own another lord; C/T note. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 1, proposed by the translator). |
+| interpres (regni) | go-between | the interpres row has interpreter (of scripture); obscure, C note. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 1, proposed by the translator). |
+| occiduus | western | the church and pope of the West; beside the occidui row (we westerners). Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 1, proposed by the translator). |
+| communicacio cum (rixantibus) | communion | church-communion sense of the CONTEXTUAL row. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 1, proposed by the translator). |
+| similare excusacionem | feign an excuse | simulare, not assimilari. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 1, proposed by the translator). |
+| vicarie tenere | hold as vicar | the vicarie row (vicariously) would mislead of a kingdom held for its lord. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 1, proposed by the translator). |
+| obstare principiis | withstand the beginnings | a tag from Ovid. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 1, proposed by the translator). |
+| renuere | reject | as renuendus rejected in De dissensione paparum 573.3. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 1, proposed by the translator). |
+| theologica armatura | theological armament | faith, hope and charity as armour; by the armatura row. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 1, proposed by the translator). |
+| celitus | from heaven | of the governing of the church. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 1, proposed by the translator). |
+| capitale crimen | capital crime | the crime of the head; capitalis has several rows. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 1, proposed by the translator). |
+| ypocrita summus | chief hypocrite | the pope. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 1, proposed by the translator). |
 | communitas regni | the community of the kingdom | beside communitas (bonorum). Ruled 2026-12-29 (coordinator, delegated; *Daem. merid.* wave 1, proposed by the translator). |
 | clerus intrinsecus / extrinsecus | the clergy within / without | home clergy and that of the curia; the caput intrinsecum row is another sense. Ruled 2026-12-29 (coordinator, delegated; *Daem. merid.* wave 1, proposed by the translator). |
 | canes extrinseci | the dogs without | the curia's agents. Ruled 2026-12-29 (coordinator, delegated; *Daem. merid.* wave 1, proposed by the translator). |
