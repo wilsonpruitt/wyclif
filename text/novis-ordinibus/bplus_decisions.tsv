@@ -2,6 +2,6 @@ page	pos	rule	forms	reading	note
 323	0	BT-ONLY	bt=JOHANNIS WICLIF | fordham= | vote=	JOHANNIS WICLIF	print = bt (coordinator, plate 2026-12-29)
 324	145	SUB	bt=principium, | fordham= | vote=prini cipium	principium,	print = bt (coordinator, plate 2026-12-29)
 326	214	SUB	bt=participant | fordham= | vote=parti ciiant	participant	print = bt (coordinator, plate 2026-12-29)
-327	111	SUB	bt=isto participio. | fordham= | vote=pist sedrticipio	isto participio.	print = bt (coordinator, plate 2026-12-29)
+327	111	SUB	bt=isto participio. | fordham= | vote=pist sedrticipio	isto participio.	print has pistSedrticipio (type fallen together, with oacum in l. 10); restored by us, same letters (coordinator, plate 2026-12-29)
 330	210	SUB	bt=Et | fordham= | vote=y pec cr out peccauit e spectat	Et	print = bt (coordinator, plate 2026-12-29)
 332	107	SUB	bt=cum | fordham= | vote=cura	cum	print = bt (coordinator, plate 2026-12-29)
