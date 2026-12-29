@@ -51,6 +51,7 @@ construal ("Buddensieg's summary").
 
    Wave lines (added by coord.py):
    *Perf. stat.* wave 1 (ch. 1–3): state; perfection; below any degree (*sub non gradu*); a bulled licence; for the obtaining of blessedness; from punishment and from guilt; choice (of a postulant) / election (of God); dungy order.
+   *Perf. stat.* wave 2 (ch. 4–6): apish quibble; medicine; band; friar-maker; token; appearance / existence; Socrates (*sortes*); masters (the toad); newer laws; human religion; dissolving / resolution; communion.
 
 ## The job
 

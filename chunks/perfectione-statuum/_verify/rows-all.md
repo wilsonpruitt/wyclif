@@ -1,0 +1,43 @@
+# All ledger rows, perfectione-statuum
+
+| id | chunk / note | claim | status | how |
+|---|---|---|---|---|
+| QR01-1 | 01 n. 2 | The decree of Jerome (449.10) is Gratian, De cons. D. 5 c. 24 (Mediocre bonum), with non mediocriter errant qui bono magno praeferunt mediocre bonum from a rule compiled out of Jerome (Polycarpus) | editor | Buddensieg, foot of p. 449, letter a (Richter 1839, p. 1235); Gratian not read; modern form ours |
+| QR01-2 | 01 headnote | Date between 10 April 1383 (the archbishop ratifies the bulls) and the middle of May 1383 (the crossing), from licet episcopo Norwicensi (459) | editor | Buddensieg, Introduction p. 445, read in the OCR (Walsingham II, 71 ff., 88; Wilkins III, 171; he adds that Knighton puts the crossing in June) |
+| QR01-3 | 01 headnote | Nine passages condemned as heretical in the letter of the University of Oxford to the archbishop of Canterbury, 1412; nothing else printed before 1883 | editor | Buddensieg, Introduction p. 446 and foot of p. 453, letter b (Wilkins III, 344); Wilkins not read |
+| QR01-4 | 01 n. 4 | The four orders are the Dominicans, Franciscans, Augustinians and Carmelites | editor | Buddensieg, foot of p. 450, letter b |
+| QR02-1 | 02 n. 1 | The derivation of religio from binding follows Lactantius, Inst. IV.28 | editor | Buddensieg, foot of p. 453, letter a; not read |
+| QR02-2 | 02 n. 2 | Three passages of the opening (453.14, 453.17, 454.1) were among those condemned in 1412 | editor | Buddensieg, feet of pp. 453-454, letters b, d, e (Wilkins III, 344); not read |
+| QR02-3 | 02 n. 3 | On the canonized founders compare De nova praevaricantia mandatorum p. 144, and p. 304 | editor | Buddensieg, foot of p. 454, letter f; neither read |
+| QR02-4 | 02 n. 4 | Benedict (D: Bernard) says the monks' order is the same in number with that of the saints in Jerusalem: no place given | to-verify | from the Latin only; look in the Rule, Cassian Coll. 18.5, and Bernard |
+| QR02-5 | 02 n. 5 | Peter Comestor says the canons' order is the same with that of the saints of Jerusalem: no place given; Comestor d. 1179 | to-verify | death from Buddensieg, foot of p. 455, letter h; look in the Historia scholastica on Acts and in the sermons (PL 198) |
+| QR02-6 | 02 n. 5 | White and black are the habits of monks and canons; the editor's note Franciscans and Dominicans does not fit | to-verify | Buddensieg, foot of p. 455, letter k; ours from the sentence (omnes monachi ac canonici, albi vel nigri) |
+| QR02-7 | 02 n. 8 | Augustine, De doctrina christiana III, on Tyconius's second rule: hypocrites are not to be said to be with him; presciti is Wyclif's word | to-verify | Buddensieg, foot of p. 456, letter l, quotes chs. 31 and 37 (by his numbering; III.32.45 in the modern one, from memory); PL 34 not read |
+| QR02-8 | 02 n. 8 | Augustine and Chrysostom on men who are Christians falsely and in name only: no place given | to-verify | from the Latin only; the Opus imperfectum in Matthaeum is likely for Chrysostom |
+| QR02-9 | 02 n. 12 | Trialogus p. 364 puts the knightly order above the mendicants' | editor | Buddensieg, foot of p. 457, letter o; not read |
+| QR03-1 | 03 n. 1 | The two popes are Clement VII and Urban VI; Walsingham II, 72-73 on the absolution; Wilkins III, 177-178 on those who hinder the crusade | editor | Buddensieg, foot of p. 458, letters a, b, c; not read |
+| QR03-2 | 03 n. 3 | The bishop of Norwich is Henry Despenser, set by Urban's bull over the crusade against Clement | editor | Buddensieg, foot of p. 459, letter d (Walsingham II, 72 ff.; Knighton 2672); not read |
+| QR03-3 | 03 n. 3 | No notice in the chronicles of a Scottish prelate empowered to attack England | editor | Buddensieg, foot of p. 459, letter e |
+| QR03-4 | 03 n. 7 | On the sixteen conditions of charity compare Supplementum Trialogi pp. 439 ff. | editor | Buddensieg, foot of p. 460, letter h; not read |
+| QR03-5 | 03 n. 10 | On the noonday devil compare the tract De daemonio meridiano, pp. 417 ff. | editor | Buddensieg, foot of p. 461, letter l |
+| QR03-6 | 03 n. 11 | The three perils aforesaid (461.24) are probably the three of Ps. 90:5-6 that precede the noonday devil | to-verify | our construal from the psalm; see De daemonio meridiano and Bernard, In Cant. 33 (from memory) for the scheme of the church's persecutions |
+| QR04-1 | 04 n. 2 | Robertus Gilbonensis (464.2) is Robert of Geneva, elected in 1378 against Urban VI as Clement VII | editor | Buddensieg, foot of p. 464, letter a (he writes Cardinal-Bishop of Cambray, Count of Geneve) and foot of p. 481, letter q; Gilbonensis for Gebennensis as in De eucharistia 05-d and De blasphemia 07-d |
+| QR04-2 | 04 n. 9 | The medicine touched on above (466.15) refers to p. 461 | editor | Buddensieg, foot of p. 466, letter c; the alternative, 466.1-3, is ours, from the text |
+| QR04-3 | 04 n. 12 | Our Caesar (467.10) is Christ | editor | Buddensieg, foot of p. 467, letter e |
+| QR04-4 | 04 n. 13 | The form of the gospel said before (467.21) refers to p. 465 | editor | Buddensieg, foot of p. 467, letter f; the alternative, 466.19, is ours, from the text |
+| QR05a-1 | 05-a n. 3 | On friars without measure in number and burdensome to the church compare Arnold, Select English Works I, 147, 296, 298 | editor | Buddensieg, foot of p. 468, letters a and b; not read |
+| QR05a-2 | 05-a n. 8 | 469.22 is compared with the articles condemned in 1412 (Wilkins, Concilia III, 344) | editor | Buddensieg, foot of p. 469, letter d (he says only cp.); Wilkins not read; check which clause was condemned |
+| QR05a-3 | 05-a n. 10 | The definition of hypocrisy (470.6) recurs in Trialogus p. 432 | editor | Buddensieg, foot of p. 470, letter e; not read |
+| QR05a-4 | 05-a n. 11 | That the sophist trades on apparent and not real wisdom is Aristotle, Sophistical Refutations 1 (165a21-23) | to-verify | our identification, from memory; Buddensieg gives nothing |
+| QR05a-5 | 05-a n. 12, n. 13 | The Chrysostom sayings (471.11, 471.20) were not found by the editor; aut esto quod appares aut appare quod es is perhaps in the Opus imperfectum in Matthaeum, on Matt. 23:27 (hom. 45) | to-verify | Buddensieg, foot of p. 471, letter f (not found); the Opus imperfectum is ours, from memory; PG 56 |
+| QR05b-1 | 05-b n. 1 | On hypocrisy as the sin most to be shunned (471.23) compare Trialogus p. 432, duplex iniquitas | editor | Buddensieg, foot of p. 471, letter g; not read |
+| QR05b-2 | 05-b n. 3 | 472.12 is one of the passages condemned as heretical (Wilkins, Concilia III, 344); 472.15 is compared with the same list | editor | Buddensieg, foot of p. 472, letters i and k; Wilkins not read |
+| QR06a-1 | 06-a n. 2 | Elsewhere (474.5) is De ordine christiano ch. 5, on the obedience that resists; compare Arnold, Select English Works I, 82, 85 | editor | Buddensieg, foot of p. 474, letters a and b, quoting Vienna 4527 fol. 123b; not read |
+| QR06a-2 | 06-a n. 4 | Dominus Armenius (474.19) is Richard FitzRalph, archbishop of Armagh; the argument is on future contingents, and the form of the name may come from his Summa de quaestionibus Armenorum | to-verify | Buddensieg, foot of p. 474, letter c, believes FitzRalph is meant; the Summa is ours, from memory (books 16-17?) |
+| QR06a-3 | 06-a n. 5 | The blind leading the blind (475.6) recurs in De religionibus vanis monachorum p. 440 | editor | Buddensieg, foot of p. 475, letter e |
+| QR06a-4 | 06-a n. 8 | The verse of the toad and the harrow (476.8) is proverbial: the toad curses so many masters as the teeth pass over it | to-verify | ours, from memory (English exempla collections, Odo of Cheriton or Bozon); Buddensieg gives no source |
+| QR06a-5 | 06-a n. 11 | The lawgiver (477.8) is Christ; compare De vaticinatione | editor | Buddensieg, foot of p. 477, letter g (printed cod. Prag. II. G. 11, presumably III. G. 11) |
+| QR06b-1 | 06-b n. 4 | 479.8 is one of the sentences condemned as heretical (Wilkins, Concilia III, 344) | editor | Buddensieg, foot of p. 479, letter l; Wilkins not read |
+| QR06b-2 | 06-b n. 6 | The six ways of consenting (480.7) are in the verse quoted in De religionibus vanis monachorum p. 440: cooperans, defendens, consilium dans, auctorizans, non iuvans, nec reprehendens | editor | Buddensieg, foot of p. 480, letter n |
+| QR06b-3 | 06-b n. 7 | The prophets punished for keeping silent (480.17) are not named; compare Isa. 6:5 and Ezek. 3:18 | to-verify | the verses read with bible.py; the identification is ours |
+| QR06b-4 | 06-b n. 10 | Clement VII was elected at Fondi on 20 September 1378 | editor | Buddensieg, foot of pp. 481-482, letter q, from Maimbourg I, 61 |

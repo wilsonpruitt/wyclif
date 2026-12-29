@@ -3077,6 +3077,22 @@ otherwise.
 | in articulo (capcionis) | at the point of | beside in necessitatis articulo. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 1, proposed by the translator). |
 | elegit, eleccio (the postulant's; God's) | choice; election | two senses in one tract, C note at 01 n. 4. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 1, proposed by the translator). |
 | octogenarius | more than eighty years old | of the knights. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 1, proposed by the translator). |
+| recludere (preconisacionem) | lay open | against 478.17 shut up in prison; C note 04 n. 11. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 2, proposed by the translator). |
+| medicina | medicine | the remedy against the two popes; recurs, no row. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 2, proposed by the translator). |
+| religancia | binding | noun beside religare and the etymology of religio; no row. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 2, proposed by the translator). |
+| leges gencium | the laws of the nations | beside ius gencium the law of nations. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 2, proposed by the translator). |
+| iudicium (ypocrisis) | token | indicium, as the iudicia caritatis row; C note 05-a n. 9. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 2, proposed by the translator). |
+| apparencia, existencia | appearance, existence | the pair on which the argument about hypocrisy turns; no row. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 2, proposed by the translator). |
+| sortes | Socrates | the logicians' stock individual; G note. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 2, proposed by the translator). |
+| eligibilis (bonum) | worthy of choice | no row. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 2, proposed by the translator). |
+| seductivus | seductive (of the monster); one who leads astray (of the friar) | no row. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 2, proposed by the translator). |
+| interimere (mandatum) | destroy | of a commandment; no row. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 2, proposed by the translator). |
+| morsus consciencie | bite of conscience | beside scrupulus scruple; no row. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 2, proposed by the translator). |
+| dominati | masters | participle used as a noun in the toad's verse; the dominatus rows do not fit. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 2, proposed by the translator). |
+| legifer (of a human tradition) | lawgiver | the founder of an order, as the legifer (the pope) row. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 2, proposed by the translator). |
+| humana religio | human religion | translated as printed; cristiana may be meant; T note. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 2, proposed by the translator). |
+| solucio, resolucio (ordinum) | dissolving, resolution | of the orders into the one Christian order; not the resolving of an argument. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 2, proposed by the translator). |
+| communicacio (fratribus negata) | communion | church-communion sense; C note 06-b n. 9. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 2, proposed by the translator). |
 | compassibilis | compatible | of the two religions that can stand together; set against contrarie and repugnat. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. II* wave 1, proposed by the translator). |
 | inclaustracio | cloistering | noun beside the inclaustrari row (be cloistered); no row. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. II* wave 1, proposed by the translator). |
 | inclusio (religiosorum) | shutting-up | with includi, be shut up; kept apart from inclaustracio. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. II* wave 1, proposed by the translator). |
