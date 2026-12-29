@@ -174,6 +174,9 @@ set `status: translated`; lint; report.
    civilly / evangelically · *lex caritatis* the law of charity · *ius divinum / canonicum / civile / humanum* ·
    *appreciari* value (not appreciate) · full list in GLOSSARY.
    Wave 0 (rulings made for this tract; each wave adds its line here):
+   **Wave 4 (10–13):** *communicare* communicate (of church communion), not share; *substernere* put beneath; *sollicitudo* solicitude even inside 1 Pet. 5:7 (G note).
+   **Wave 3 (06–09):** *demonium* demon (Douay devils only inside 1 Tim. 4:1); *protervus / protervire* stubborn / be stubborn (2 Tim. 3:4), *obstinatus* obstinate; *pietas* piety in the comment, Douay godliness in the verse; *peccare in* offend against (Matt. 18:15); *religiosarcha* religion-founder, also of James; *dapifer* provider of the table; *castella caimitica* Caim's castles; *capitulum infame* disreputable chapter; *dogma* dogma; *signum claustrale* sign of the cloister; *aufugium* shunning.
+   **Wave 2 (02–05):** *negociari de* = make merchandise of (2 Pet. 2:3), kept wherever the lemma returns; *cruciata* crusade, *pugna* fight; *patronus* of an order = patron; *speculatores* 28.14 observers; *limitator* limiter, his *patria* district; *habitus* habit (dress and disposition, one word for the pun); *figura* of a habit = shape; *analogum entis* the analogue of being; *obsequium deo* service.
    **Wave 1 (01):** *dure* = sharply (Titus 1:13, Douay), sharing its English with *acute*; *falsi fratres* false brethren, *pseudofratres* false friars; *demonium* demon, *dyabolus* devil; plural *anticristi* lower-case antichrists; *organum* instrument; *desponsari cum* be wedded to; *Lincolniensis* Lincoln.
    **This tract's own words, each with its GLOSSARY row where one exists; propose the rest:** *secta* sect · *secta Cristi*
    the sect of Christ (⛔ never softened to "following": the pun is the thesis, chs. III–IV) · *quattuor secte* the four
@@ -280,7 +283,7 @@ there.
 - **Glossary proposals:** Latin · proposed English · where · why.
 - **Latin doubts:** page.line · printed · suspicion · settled on the plate?
 
-## Glossary (the 1033 rows these chunks use; the full file is GLOSSARY.md)
+## Glossary (the 1058 rows these chunks use; the full file is GLOSSARY.md)
 
 # GLOSSARY — FROZEN 2026-09-28 (Wilson's pilot review)
 
@@ -1190,6 +1193,31 @@ otherwise.
 | ypocrisis; ypocrita | hypocrisy; hypocrite | a standing charge of the tract; no row. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 1, proposed by the translator). |
 | falsi fratres | false brethren | beside pseudofratres (false friars) in one list; 2 Cor. 11:26, Douay; G note. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 1, proposed by the translator). |
 | demonium | demon | kept apart from dyabolus devil; Douay devils at 1 Tim. 4:1, G note. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 1, proposed by the translator). |
+| approbative; reprobative | by way of approval; by way of reproof | the two ways scripture speaks of a man. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| cruciata | crusade | Despenser's, 1383; no row. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| pugna | fight | the crusade; kept apart from bellum war and cruciata. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| participem se constituere | make oneself a partaker | the common saying on consent. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| lupi rapaces; meridiani lupi | ravening wolves; noonday wolves | Douay at Acts 20:29, joined with Ps. 90:6. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| persona sectaliter sequens | follow after the manner of a sect | adverb of secta; keeps the word visible. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| probabilis racio | probable reason | a reason that can be shown and commends assent; adjective beside probabiliter. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| prenosticare | foretoken | of the habit as a sign of its wearer. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| habitus (friars' dress, in the play with habitus mentis) | habit | one English word keeps the pun; G note. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| illator | bringer-in | one who brings something in upon others; echoes introducti. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| obsequium (deo) | service | John 16:2, Douay; a third English beside duty and obeisance, G note. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| redimere quoad sufficienciam / in effectu | redeem with respect to sufficiency / in actual fact | the scholastic distinction on the price of Christ. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| pertinere (indirecte) | pertain | of a saying that touches the sects; no row. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| dapifer | one who provides the table; provider of the table | the host or great man who feeds the friars; not a steward by office. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 3, proposed by the translator). |
+| dogma (novum) | dogma | beside dogmatisare teach as dogma. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 3, proposed by the translator). |
+| criminacio | slandering | answers criminatores, Douay slanderers, 2 Tim. 3:3. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 3, proposed by the translator). |
+| verba adulterina; ordines adulterini | adulterous words; adulterous orders | one word with adulterare in 2 Cor. 2:17 and with the adulterous generation of ch. 4. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 3, proposed by the translator). |
+| protervire | be stubborn | with protervus stubborn, Douay at 2 Tim. 3:4; the protervus row has obstinate, which is kept here for obstinatus 44.23. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 3, proposed by the translator). |
+| pietas (against Douay godliness) | piety | the comment turns on what is owed to a mother; G note. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 3, proposed by the translator). |
+| aufugium | shunning | the fourth step of Matt. 18:17. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 3, proposed by the translator). |
+| peccare in (fratrem) | offend against | Douay at Matt. 18:15, kept in the comment. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 3, proposed by the translator). |
+| animalis (James 3:15) | sensual | Douay; G note on the step from carnalis. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 4, proposed by the translator). |
+| doctorare, doctorari | make a doctor, be made a doctor | the friars' pursuit of degrees; beside graduare. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 4, proposed by the translator). |
+| passio (1 Pet. 5:9) | affliction | Douay, carried into the comment; not suffering or being-acted-on. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 4, proposed by the translator). |
+| communicare (with a group shunned) | communicate | the church-communion sense; Douay at 2 John 11; C note. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 4, proposed by the translator). |
 | discoli | froward | Douay–Rheims (1 Pet. 2:18). Ruled 2026-09-28 (coordinator, delegated). |
 | magisterium | rule; of teaching, the teaching office; *quale magisterium* "what a feat of mastery" (*Incarn.* 137.14) | Provisional; by context, C note (*Dial.* 83.15). Ruled 2026-09-28 (coordinator, delegated). |
 | subtiliare | to lighten; to refine (argue subtly) | CONTEXTUAL. "Lighten" provisional in *Dial.* 67.19, 68.11 (C note); "refine, argue subtly" of argument (*Pot. pape* 260.8, 2026-10-08). |
@@ -1400,7 +1428,7 @@ status: draft
 
 [ENGLISH]
 
-## ¶4 · 66.10–66.14
+## ¶4 · 66.10–66.15
 
 > [p. 66] Numquid credimus istas sectas esse¹¹ murmuratores querulosos,¹² cum contra suam paupertatem remurmurant, licet false dicant, se ipsam gratis diligere,¹³ et tamen per fictam¹⁴ mendicacionem continue nituntur¹⁵ ipsam extingwere? Et sic de sua pauperie conqueruntur continue¹⁶ mendicando, cum pretextu illius inopie sic mendicant.
 
@@ -1424,7 +1452,7 @@ status: draft
 
 [ENGLISH]
 
-## ¶8 · 67.1–67.5
+## ¶8 · 67.1–67.6
 
 > [p. 67] Et sequitur in textu Iude: vos autem, carissimi, memores estote verborum, que predicta sunt ab apostolis²³ domini nostri Iesu Cristi, qui dicebant vobis, quoniam in novissimis temporibus²⁴ venient illusores,²⁵ secundum desideria sua ambulantes in impietatate. Hii sunt, qui²⁶ segregant semet ipsos, animales, spiritum non habentes.
 
@@ -1761,7 +1789,6 @@ status: draft
 
 - **Plate readings** (CONVENTIONS §3.4; page · reading · note):
   - 72: *cupidine* (the print, read on the plate) [SUB]
-- **Omitted per §3.5 / kept in the English** (margin matter): reference c cp. Phili. 3, (74.20).
 ````
 
 ### Apparatus (editor's page-foot notes, read from the plate; line numbers are the printed page's)
@@ -1998,7 +2025,6 @@ status: draft
   - 76: *I* (the print, read on the plate) [BT-ONLY]
   - 76: *accipimus,* (the print, read on the plate) [SUB]
   - 78: *accusacio* (the print, read on the plate) [SUB]
-- **Omitted per §3.5 / kept in the English** (margin matter): reference c cp. Phili. 3, (74.20).
 ````
 
 ### Apparatus (editor's page-foot notes, read from the plate; line numbers are the printed page's)
