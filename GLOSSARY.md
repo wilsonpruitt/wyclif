@@ -3057,7 +3057,6 @@ otherwise.
 | nostrates | our countrymen | no row. Ruled 2026-12-29 (coordinator, delegated; *Quattuor sectis novellis* wave 3, proposed by the translator). |
 | secures armorum | axes of war | no row. Ruled 2026-12-29 (coordinator, delegated; *Quattuor sectis novellis* wave 3, proposed by the translator). |
 | ingratus (Christ's soul, to God) | ungrateful | by the exception in the ingratus row; note 6. Ruled 2026-12-29 (coordinator, delegated; *Quattuor sectis novellis* wave 3, proposed by the translator). |
-| stolidi | blockheads | of the private founders; no row. Ruled 2026-12-29 (coordinator, delegated; *Quattuor sectis novellis* wave 3, proposed by the translator). |
 | principium calumpniatum | the principle that was challenged | by the calumpnia (challenge) row. Ruled 2026-12-29 (coordinator, delegated; *Quattuor sectis novellis* wave 3, proposed by the translator). |
 | purgacio, expurgare | purging, purge | of a sect; no row. Ruled 2026-12-29 (coordinator, delegated; *Quattuor sectis novellis* wave 3, proposed by the translator). |
 | Hospitalaria (nomen) | the name of the Hospital | the abstract, with a hint of hospitality; note. Ruled 2026-12-29 (coordinator, delegated; *Quattuor sectis novellis* wave 3, proposed by the translator). |
