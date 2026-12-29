@@ -174,6 +174,8 @@ set `status: translated`; lint; report.
    civilly / evangelically · *lex caritatis* the law of charity · *ius divinum / canonicum / civile / humanum* ·
    *appreciari* value (not appreciate) · full list in GLOSSARY.
    Wave 0 (rulings made for this tract; each wave adds its line here):
+   **Wave 3 (06–09):** *demonium* demon (Douay devils only inside 1 Tim. 4:1); *protervus / protervire* stubborn / be stubborn (2 Tim. 3:4), *obstinatus* obstinate; *pietas* piety in the comment, Douay godliness in the verse; *peccare in* offend against (Matt. 18:15); *religiosarcha* religion-founder, also of James; *dapifer* provider of the table; *castella caimitica* Caim's castles; *capitulum infame* disreputable chapter; *dogma* dogma; *signum claustrale* sign of the cloister; *aufugium* shunning.
+   **Wave 2 (02–05):** *negociari de* = make merchandise of (2 Pet. 2:3), kept wherever the lemma returns; *cruciata* crusade, *pugna* fight; *patronus* of an order = patron; *speculatores* 28.14 observers; *limitator* limiter, his *patria* district; *habitus* habit (dress and disposition, one word for the pun); *figura* of a habit = shape; *analogum entis* the analogue of being; *obsequium deo* service.
    **Wave 1 (01):** *dure* = sharply (Titus 1:13, Douay), sharing its English with *acute*; *falsi fratres* false brethren, *pseudofratres* false friars; *demonium* demon, *dyabolus* devil; plural *anticristi* lower-case antichrists; *organum* instrument; *desponsari cum* be wedded to; *Lincolniensis* Lincoln.
    **This tract's own words, each with its GLOSSARY row where one exists; propose the rest:** *secta* sect · *secta Cristi*
    the sect of Christ (⛔ never softened to "following": the pun is the thesis, chs. III–IV) · *quattuor secte* the four
@@ -280,7 +282,7 @@ there.
 - **Glossary proposals:** Latin · proposed English · where · why.
 - **Latin doubts:** page.line · printed · suspicion · settled on the plate?
 
-## Glossary (the 985 rows these chunks use; the full file is GLOSSARY.md)
+## Glossary (the 1003 rows these chunks use; the full file is GLOSSARY.md)
 
 # GLOSSARY — FROZEN 2026-09-28 (Wilson's pilot review)
 
@@ -1157,6 +1159,24 @@ otherwise.
 | anticristi (plural) | antichrists, lower case | the capital of the anticristus row is for the name; the plural is a common noun. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 1, proposed by the translator). |
 | desponsari cum | be wedded to | of the sects and lying; also in the sentence MS alpha adds at 16.17. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 1, proposed by the translator). |
 | perversus | perverse | against fideles in domino. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 1, proposed by the translator). |
+| contestari | take to witness | Douay at Acts 20:26; kept apart from protestari declare solemnly. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| approbative; reprobative | by way of approval; by way of reproof | the two ways scripture speaks of a man. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| cruciata | crusade | Despenser's, 1383; no row. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| pugna | fight | the crusade; kept apart from bellum war and cruciata. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| patronus (of an order) | patron | the founder whom the order follows; third sense beside the benefice and the saint. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| probabilis racio | probable reason | a reason that can be shown and commends assent; adjective beside probabiliter. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| habitus (friars' dress, in the play with habitus mentis) | habit | one English word keeps the pun; G note. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| novelle secte | the newer sects | under the novelli row. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| redimere quoad sufficienciam / in effectu | redeem with respect to sufficiency / in actual fact | the scholastic distinction on the price of Christ. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| patria (of a limiter) | district | not homeland; contracta has the same English. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| pertinere (indirecte) | pertain | of a saying that touches the sects; no row. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| imposicio sophistica | sophistical imposition | the giving of a name; beside imposicio primaria. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 3, proposed by the translator). |
+| criminacio | slandering | answers criminatores, Douay slanderers, 2 Tim. 3:3. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 3, proposed by the translator). |
+| verba adulterina; ordines adulterini | adulterous words; adulterous orders | one word with adulterare in 2 Cor. 2:17 and with the adulterous generation of ch. 4. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 3, proposed by the translator). |
+| societas fraterna | friarly fellowship | pun on frater; G note. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 3, proposed by the translator). |
+| religiosarcha (James) | religion-founder | the religiosiarche row, here of an apostle; C note. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 3, proposed by the translator). |
+| peccare in (fratrem) | offend against | Douay at Matt. 18:15, kept in the comment. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 3, proposed by the translator). |
+| colligancia (ordinis) | bond | the tie of the vow that hinders help to parents. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 3, proposed by the translator). |
 | solvere (oaths, charters) | to dissolve | Not "pay" in this use. Ruled 2026-09-28 (coordinator, delegated). |
 | cohabitacio | joint dwelling | Ruled 2026-09-28 (coordinator, delegated). |
 | indebitare se | to make oneself a debtor | Sense doubtful; C note (*Dial.* 85.15). Ruled 2026-09-28 (coordinator, delegated). |
@@ -1372,7 +1392,7 @@ status: draft
 
 ## ¶7 · 51.15–52.2
 
-> [p. 51] Sunt enim²⁴ pleni spirituali adulterio supra adulterium corporale, nec sunt pacifici, sed ad bella et discordias²⁵ provocantes. Carent autem modestia, cum ad colligendum stercora temporalium sunt sine verecundia importuni. Nec sunt swadibiles, ut deserant²⁶ ordines istos vanos, sed in laqueo isto dyaboli irrevocabiliter irretiti.²⁷ Nec bonis, que lex Cristi mandat, consenciunt, sed sunt illis contrarii viis multis. Nec sunt pleni misericordia, sed impiissime spoliant pauperes, et se ipsos ac fratres proprios immisericorditer usque ad mortem cruciant. Fructus autem istorum ordinum necesse est ex dicto perverso²⁸ semine provenire. Et cum inseparabiliter sunt ypocrite, patet,²⁹ quod non iudicant sine simulacione et quamvis omnia ista sint odibilia, tamen³⁰ pater suus³¹ excecans eorum animum [p. 52] sic immiscuit³³ in vitis eorum laqueos voluptatum, quod³⁴ putant suum ordinem non esse propter mandatum domini deserendum.
+> [p. 51] Sunt enim²⁴ pleni spirituali adulterio supra adulterium corporale, nec sunt pacifici, sed ad bella et discordias²⁵ provocantes. Carent autem modestia, cum ad colligendum stercora temporalium sunt sine verecundia importuni. Nec sunt swadibiles, ut deserant²⁶ ordines istos vanos, sed in laqueo isto dyaboli irrevocabiliter irretiti.²⁷ Nec bonis, que lex Cristi mandat, consenciunt, sed sunt illis contrarii viis multis. Nec sunt pleni misericordia, sed impiissime spoliant pauperes, et se ipsos ac fratres proprios immisericorditer usque ad mortem cruciant. Fructus autem istorum ordinum necesse est ex dicto perverso²⁸ semine provenire. Et cum inseparabiliter sunt ypocrite, patet,²⁹ quod non iudicant sine simulacione et quamvis omnia ista sint odibilia, tamen³⁰ pater suus³¹ excecans eorum animum³² [p. 52] sic immiscuit³³ in vitis eorum laqueos voluptatum, quod³⁴ putant suum ordinem non esse propter mandatum domini deserendum.
 
 [ENGLISH]
 
@@ -1851,7 +1871,7 @@ status: draft
 
 [ENGLISH]
 
-## ¶4 · 59.13–59.20
+## ¶4 · 59.13–59.21
 
 > [p. 59] Sed hic credi potest probabiliter ex effectu, quod singulus istorum privatorum ordinum, ut²³ monachi tam albi quam nigri, Carthusienses et reliqui canonici, eciam tam albi quam nigri, et singuli quatuor ordinum mendicancium²⁴ dicunt singuli, quod²⁵ ordo suus²⁶ sit perfectissimus et aliter²⁷ intrarent²⁸ ordinem plus perfectum. Et cum manifestum sit, quod multi eorum vel singuli menciuntur,²⁹ opus foret potentis principis,³⁰ in isto puncto discutere veritatem, cum Psal. 5³¹ dicitur: perdes omnes, qui locuntur mendacium.
 

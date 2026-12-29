@@ -18,3 +18,4 @@ and show the measured cost. Push and deploy each need his own OK. Each tract of 
 - 2026-12-29: `bplus.py` dropped a footnote figure on a word split over a page break; fixed (4 here; one each in incarnacione p. 36 and
   officio-regis p. 214, not regenerated: a re-run there shifts that page's positions in bplus_decisions by one).
 - `chapters.py` ends a ¶ range at the line where its last word BEGINS; five ranges corrected by hand (05, 08, 12, 14 ×2).
+- W3 (06–09) DONE, read by the coordinator, 0 errors. False 'Omitted per §3.5' lines (page-foot notes taken for margin matter) deleted from 05, 06, 15, 16-a. Connectives for 06–16 in ONE pass after W5.
