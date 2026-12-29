@@ -151,6 +151,10 @@ Opus) ≈ 1.44M; connectives (Sonnet, 2 runs) ≈ 0.23M; ledger check (Opus, onc
 ≈ 227 per Latin word, B+ Latin included** (estimate was 4.5M). The coordinator read every chunk against the Latin, so no separate
 close-out readers were run.
 
+**Measured on *Polemical Works* I, tracts 2–11 (2026-12-29, in session):** 230 pp., 71 chunks. Agent tokens, coordinator not
+counted: ≈ 10.33M ≈ 45k per page, B+ Latin included (estimate 10M, approved to 10.5M). With tract 1: **the volume ≈ 13.2M**. What
+saved: pairing the final checks of two to four short tracts under one checker; one ledger check per tract, at the end.
+
 At that rate: **Tier 1 (~4,400 pp.) ≈ 215M; whole corpus (~12,000 pp.) ≈ 590M.** That is ~10× the
 estimate below. Why it is higher:
 - NOT the context files: measured 2026-09-29, card ~2k + glossary ~6k + scaffold 3–9k = ~11–17k tokens per
