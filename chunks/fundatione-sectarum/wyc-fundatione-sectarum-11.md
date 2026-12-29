@@ -105,13 +105,13 @@ But the shield of faith totters in many ways in these sects, since one newly bri
 
 [^1]: **C.** *Predicta verba Petri*: 2 Pet. 2, read of the sects in chapter 5. *Prophetica* is taken with *verba*; "other prophetic words can be applied" is possible.
 
-[^2]: **S/C.** 1 Pet. 4:9. *Hospitabiles* is from CEF; DGαγ have the Vulgate's *hospitales*, the same in English. *Fratres* (CONTEXTUAL): friars throughout the chapter; the "brethren" of 1 Pet. 5:9 are *fraternitas*. For the building out of what is taken from the poor Buddensieg compares Matthew's *English Works*, p. 413, where the charge is laid on bishops (LEDGER Q11-1).
+[^2]: **S/C.** 1 Pet. 4:9. *Hospitabiles* is from CEF; DGαγ have the Vulgate's *hospitales*, the same in English. *Fratres* (CONTEXTUAL): friars throughout the chapter; the "brethren" of 1 Pet. 5:9 are *fraternitas*. For the reproach Buddensieg compares Matthew's *English Works*, p. 413, where bishops are told to receive poor pilgrims and not the mighty of the world (LEDGER Q11-1).
 
 [^3]: **T/S.** *Edificia … esse communia* has no governing verb in the print; "ought" is our supply. *Lectisternia*: beds and their coverings. Matt. 25:43. *Domicellis*: gentlewomen in a lady's service.
 
-[^4]: **C/S/T.** The paragraph is ironic: what is offered as excuse accuses. *Excusacio* is from DFGα; Cγ have *excusacionem*. *Impeccabiles*: Wyclif's taunt. *Fuga*: compare 1 Cor. 6:18, "Fly fornication". The saying of the saints, that lust alone is conquered by flight, is not named (LEDGER Q11-2), nor are the human laws on clerics and women (LEDGER Q11-3).
+[^4]: **C/S/T.** The paragraph is ironic: what is offered as excuse accuses. *Excusacio* is from DFGα; Cγ have *excusacionem*. *Impeccabiles*: Wyclif's taunt. *Fuga*: compare 1 Cor. 6:18, "Fly fornication". The saying of the saints, that lust alone is conquered by flight, is close to a sermon that went under Augustine's name (PL 39, 2301; LEDGER Q11-2). The human laws on clerics and women are canons such as Gratian, D. 32 c. 16, and *Decretals* III.2 (LEDGER Q11-3).
 
-[^5]: **S.** *Salomone … David … Samsone*: a commonplace of the fathers; compare Jerome's letter to Nepotian, where the reader is told that he cannot be holier than David or wiser than Solomon (LEDGER Q11-4). *Hec* is the company of women, *concomitancia*.
+[^5]: **S.** *Salomone … David … Samsone*: a commonplace of the fathers; compare Jerome's letter to Nepotian (*Ep.* 52.5), where the reader is told that he cannot be holier than David or wiser than Solomon; the saying was also passed on with Samson added, 'nor stronger than Samson' (PL 212, 689; LEDGER Q11-4). *Hec* is the company of women, *concomitancia*.
 
 [^6]: **S/C.** 1 Pet. 4:11, broken off before "through Jesus Christ". *Non ducuntur ab hac tanta vesania, quod*: even they are not so mad as to hold that their jests are God's words.
 

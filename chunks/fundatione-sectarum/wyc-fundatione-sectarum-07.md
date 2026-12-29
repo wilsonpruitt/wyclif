@@ -117,7 +117,7 @@ For they are unmerciful first of all to themselves, because they do not care tha
 
 [^10]: **S/C.** 2 Pet. 2:3 and 2:1; "destruction" and "perdition" are both *perdicio*. *Istam duodenam … quartum decimum*: by the text of ¶2 "unmerciful" is the thirteenth vice, not the fourteenth. The count comes right if spiritual adultery is reckoned beside bodily incontinence; Wyclif does not say so.
 
-[^11]: **C.** *Non curant … perdere*: they do not mind losing. *Aspectu toxico*: a look that poisons, as was told of the basilisk (LEDGER Q07-4). EF omit *primarie*, "first of all".
+[^11]: **C.** *Non curant … perdere*: they do not mind losing. *Aspectu toxico*: a look that poisons, as was told of the basilisk (Isidore, *Etym.* XII.4.6; LEDGER Q07-4). EF omit *primarie*, "first of all".
 
 ## Transcription notes
 

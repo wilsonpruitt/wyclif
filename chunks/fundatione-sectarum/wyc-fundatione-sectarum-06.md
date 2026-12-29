@@ -93,7 +93,7 @@ But about such strifes over words a faithful [theologian]{g:theologus} does not 
 
 [^1]: **S/G.** *Raptus ad tercium celum* (¶1): 2 Cor. 12:2. 1 Tim. 4:1–4, in Douay's wording, with *quos* for the Vulgate's *quod* before *deus creavit*. "Devils" is here *demonia*, which we render "demons" in the comment, apart from *dyabolus*. The verse is taken up phrase by phrase: departing from the faith (¶4), spirits of error and demons (¶¶7–8), the seared conscience and marriage (¶9), meats (¶10).
 
-[^2]: **S/C.** Matt. 4:1. *Glosam catholicam*: a gloss that the bare word "spirit" stands for the Holy Spirit; he does not say whose it is (LEDGER Q06-1). *Authonomatice*, by antonomasia: he bears the common name as his own. αγ read *automatice*.
+[^2]: **S/C.** Matt. 4:1. *Glosam catholicam*: a gloss that the bare word "spirit" stands for the Holy Spirit; he does not say whose it is; the rule stands in Didymus, *On the Holy Spirit*, in Jerome's translation (PL 23, 149; LEDGER Q06-1). *Authonomatice*, by antonomasia: he bears the common name as his own. αγ read *automatice*.
 
 [^3]: **C/T.** *Hee novelle*: feminine, the sects; EFG add the word. *Scivit et voluit*: knew how and willed; Gα have *noluit*, "did not will". On the perfection of Christ's religion Buddensieg compares *De perfeccione statuum* cc. 1, 3 and 6, and *Trialogus*, p. 367 (LEDGER Q06-2).
 
@@ -101,7 +101,7 @@ But about such strifes over words a faithful [theologian]{g:theologus} does not 
 
 [^5]: **C/S/T.** *Eorum aliquis*: any one of the founders and friars, not of the apostles just named. *Fratres* (CONTEXTUAL): the friars; in ¶11 also "brethren". *Isto bello papali*: the crusade in Flanders under Bishop Despenser of Norwich, summer 1383 (Buddensieg; LEDGER Q06-3). *Regulari salvacione*: the promise of salvation to lay people who died in a friar's habit, for which Buddensieg quotes other works of Wyclif (LEDGER Q06-4). *Salvacione* is E's; CDGαγ have *salutacione*, "greeting", F *sanctitate*, "holiness".
 
-[^6]: **S/G/T.** Luke 9:55, which the print makes a question; the Vulgate and Douay have a statement, "you know not of what spirit you are". *Secundum animam*: in respect of the soul, a man is a spirit. *Demon … sufficiens iniquitas*: an explanation of the word from the books of interpreted names (LEDGER Q06-5). *Per idem*: they are spirits by being men, and demons by being worse ones.
+[^6]: **S/G/T.** Luke 9:55, which the print makes a question; the Vulgate and Douay have a statement, "you know not of what spirit you are". *Secundum animam*: in respect of the soul, a man is a spirit. *Demon … sufficiens iniquitas*: an explanation of the word in the manner of the books of interpreted names; its source is not found (LEDGER Q06-5). *Per idem*: they are spirits by being men, and demons by being worse ones.
 
 [^7]: **S/C.** Ps. 90:6 (Buddensieg cites it as Ps. 91). The apostle does not use the phrase; *ut post loquitur* is most naturally 2 Tim. 3:6, those who "creep into houses", expounded in chapters 7 and 8, and the devil of noon is one who works in open day (compare 20.10).
 

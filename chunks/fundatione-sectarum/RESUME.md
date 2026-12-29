@@ -26,3 +26,7 @@ and show the measured cost. Push and deploy each need his own OK. Each tract of 
 - W5 (14–16-b) DONE, read by the coordinator, 0 errors. Changed at review: 53.7–8 *non* restored (our emendation, from 73.16; 10 n. 10); hymn line 1
   ("Take ye …"). Running: connectives 06–16-b (RESULTS-5), ledger 64 rows (_verify/RESULTS-all). After: apply both, settle the two [verify] marks in the 01
   headnote and add that the 1409 copy is C, four-class review of the longest chunks, rebuild, STOP with the cost.
+- ✅ COMPLETE locally 2026-12-29. Connectives 06–16-b: 155 checked, 1 changed. Ledger: 64 rows (42 verified, 20 editor, 2 untraced: Q06-5, Q15-2),
+  16 note changes applied; both [verify] marks settled (Thomson 1983 and Netter vols. II–III not read, and the headnote says so). Later-ruled sweep clean.
+  Lint 0; site built locally, no working marks in the pages. ≈2.9M agent tokens. NOT pushed, NOT deployed: each needs Wilson's OK.
+  Next tract of *Polemical Works* I needs its own go.

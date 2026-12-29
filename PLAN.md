@@ -145,6 +145,12 @@ no foot-completion pass was needed. ⭐ Lesson: `coord.py`'s duplicate guard com
 (*cristicole* beside *cristicola*) slipped through with a different rendering; and `chapters.py` drops a mid-chapter
 `## ` rubric from the Latin (270.23).
 
+**Measured on *De fundatione sectarum* (*Polemical Works* I, tract 1; 2026-12-29, in session):** 68 pp., 12,773 Latin words,
+17 chunks. Agent tokens (per-agent reports), coordinator not counted: B+ transcription (7 Sonnet) ≈ 0.89M; translation (5 waves,
+Opus) ≈ 1.44M; connectives (Sonnet, 2 runs) ≈ 0.23M; ledger check (Opus, once, 64 rows) ≈ 0.33M. **Total ≈ 2.9M ≈ 43k per page
+≈ 227 per Latin word, B+ Latin included** (estimate was 4.5M). The coordinator read every chunk against the Latin, so no separate
+close-out readers were run.
+
 At that rate: **Tier 1 (~4,400 pp.) ≈ 215M; whole corpus (~12,000 pp.) ≈ 590M.** That is ~10× the
 estimate below. Why it is higher:
 - NOT the context files: measured 2026-09-29, card ~2k + glossary ~6k + scaffold 3–9k = ~11–17k tokens per

@@ -19,15 +19,15 @@ status: translated
 
 ## Headnote
 
-**Occasion.** A tract against the "sects", the religious orders and above all the friars, written, Wyclif says, because certain friends of the truth moved him to it. Buddensieg dates it between the end of July and Michaelmas 1383 (Introduction, pp. 6–7): the losses of Bishop Despenser's crusade in Flanders are only "probably believed" (19). Later catalogues have not been consulted `[verify]`.
+**Occasion.** A tract against the "sects", the religious orders and above all the friars, written, Wyclif says, because certain friends of the truth moved him to it. Buddensieg dates it between the end of July and Michaelmas 1383 (Introduction, pp. 6–7): the losses of Bishop Despenser's crusade in Flanders are only "probably believed" (19). Dziewicki (*De apostasia*, 1889, Introduction), who cites him, has Wyclif writing it towards the beginning of August; Michael Wilks (1994) also puts it about August 1383. The entry in W. R. Thomson's catalogue of the Latin writings (1983) has not been read.
 
 **The text.** Buddensieg's edition (*Polemical Works* I, 1883), the first printing, from seven manuscripts: at Vienna 4527 (**C**, his base), 3930 (**D**), 1337 (**E**), 3927 (**F**) and 4536 (**G**); at Prague University Library X. E. 9 (**α**) and XI. E. 3 (**γ**). Our copy-text is his print, read from the plates. Chapter numbers of scripture are Wyclif's; the verses are supplied.
 
-Two colophons have their syllables turned about. Above chapter I stands *Plexitic de Sanetha Enciosolu*, that is *Explicit de Sathane Solucione*, "Here ends *On the Loosing of Satan*": the close of the tract before it, not a title. The one at the end closes "the tract on the foundation of the sects brought in in opposition to Christ", 1409. D's own is dated 1412 (Friday 8 April, by Buddensieg's reckoning).
+Two colophons have their syllables turned about. Above chapter I stands *Plexitic de Sanetha Enciosolu*, that is *Explicit de Sathane Solucione*, "Here ends *On the Loosing of Satan*": the close of the tract before it, not a title. The one at the end, in C, closes "the tract on the foundation of the sects brought in in opposition to Christ", 1409; Buddensieg thinks the copyist had reasons to conceal the author's name. D's own is dated 1412 (Friday 8 April, by Buddensieg's reckoning).
 
 **The move.** Wyclif is told not to call the friars names, and he does not begin by defending the names. He lays down two foundations, that Christ is God and man and that scripture is true in every part, and draws from John 13:34 that love must take its form from Christ. Sharp speech then falls under the commandment of love, and "hypocrites", "antichrists" and "devil" are found on the lips of Christ and his apostles.
 
-**Where it is answered.** Nowhere yet traced. Netter's *Doctrinale* defends the religious orders against Wyclif; whether it names this tract has not been read `[verify]`. No English translation is known.
+**Where it is answered.** Nowhere yet traced. Netter's *Doctrinale* defends the religious orders against Wyclif and names two kindred tracts, *De quatuor sectis* and the *Purgatorium secte Cristi*. A machine search of its first volume (books I–IV, 1757 edition) found neither the title of this tract nor a quotation from it; the scan is poor and the other two volumes have not been searched, so this is not proof that he did not know it. No English translation is known.
 
 ## ¶1 · 13.1–13.3
 

@@ -97,7 +97,7 @@ And since the truth of the life of these sects teaches that [46] this text of th
 
 ## Notes
 
-[^1]: **G/S/C.** *Capitulum*: a chapter, the assembled convent of vices; for the two convents see 07 n. 2. *Sine bono igne*: the comment on *sine benignitate*, "without kindness", by a derivation of *benignitas* from *bonus ignis*, "good fire"; *De civili dominio* I c. 15 gives it as *bona igneitas* (LEDGER Q08-1). *Radice cupidinis*: compare 1 Tim. 6:10, *radix omnium malorum*. *Invidia* (CONTEXTUAL): "envy", stirred by unequal goods.
+[^1]: **G/S/C.** *Capitulum*: a chapter, the assembled convent of vices; for the two convents see 07 n. 2. *Sine bono igne*: the comment on *sine benignitate*, "without kindness", by a derivation of *benignitas* from *bonus ignis*, "good fire"; *De civili dominio* I c. 15 gives it as *bona igneitas*, as Aquinas had done (on Gal. 5:22; compare *ST* I–II q. 70 a. 3; LEDGER Q08-1). *Radice cupidinis*: compare 1 Tim. 6:10, *radix omnium malorum*. *Invidia* (CONTEXTUAL): "envy", stirred by unequal goods.
 
 [^2]: **C/T.** *Una secta*: the Franciscans, as Buddensieg notes, who claimed only the use of their goods (LEDGER Q08-2). *Anticristo* is therefore most naturally the pope, in whom the ownership was said to rest; Wyclif does not say so here. *Hostes spirituales*: he does not explain; demons, or the friars' own recruits.
 

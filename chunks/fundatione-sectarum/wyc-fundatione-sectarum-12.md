@@ -93,9 +93,9 @@ And so it seems that the founders and [abettors]{g:fautores} of these orders sho
 
 [^1]: **C.** *Paranimphus sponsi*: the friend who attends the bridegroom, Christ. *Inter omnes … crebrius*: more often than the rest. *Quomodo* depends on *inculcat*, as *caritatem* does.
 
-[^2]: **G/C.** *Impertinens*: elsewhere "irrelevant"; here most naturally of the speaker, who has no part in any of the sects and so no interest in the answer. It could go with the question, "as a thing irrelevant to them all". On the Minorites' claim to the strictest poverty Buddensieg quotes Oresme (LEDGER Q12-1).
+[^2]: **G/C.** *Impertinens*: elsewhere "irrelevant"; here most naturally of the speaker, who has no part in any of the sects and so no interest in the answer. It could go with the question, "as a thing irrelevant to them all". On the Minorites' claim to the strictest poverty Buddensieg quotes a tract on the Franciscan rule printed in 1626; its author, Nicolaus Oranus, whom he takes for Oresme, is most probably a Franciscan of Liège of that time (LEDGER Q12-1).
 
-[^3]: **C/S.** If all were equal, no one could better himself by changing order, yet the pope allows the change to another (LEDGER Q12-2). *Exire* is taken with *licet*, "permitted", its subject unexpressed. *Suscipere*: receive as members. *Pulsare*: urge, as one knocks at a door. Matt. 18:15 ff.; *peccare in* is again "offend against", as at 47.14.
+[^3]: **C/S.** If all were equal, no one could better himself by changing order, yet the pope allows the change to a stricter one, as Innocent III does in *Decretals* III.31.18 (LEDGER Q12-2). *Exire* is taken with *licet*, "permitted", its subject unexpressed. *Suscipere*: receive as members. *Pulsare*: urge, as one knocks at a door. Matt. 18:15 ff.; *peccare in* is again "offend against", as at 47.14.
 
 [^4]: **C/R/S.** *Ex effectu*: from the fact that they stay where they are. White and black monks are the Cistercians and Benedictines; white and black canons the Premonstratensians and Augustinians (LEDGER Q12-3). *Et reliqui canonici*: "and the rest, the canons"; "and the other canons" is possible. *Potentis principis*: CEF have *principiis*. Ps. 5:7.
 

@@ -54,6 +54,14 @@ errors, among them lost foot lines and lost line openings that no scan has. For 
   the headnote says so once); the margin's scripture references still reach the scaffold as "margin
   matter". Size the margin (`wc -l sidenotes/SLUG.tsv`) before promising the pass.
 
+## Short works (lessons of *De fundatione sectarum*, 2026-12-29)
+
+- The B+ readers copy the page foot (`text/SLUG/foot/`) in the same pass as the text; no separate foot pass.
+- `scripts/w3/tesswit.py` makes the second witness where no other scan is usable.
+- One ledger check at the end for the whole tract (`rows-all.md`), not one per wave; connectives in two runs.
+- The coordinator reads every chunk against the Latin; this replaces the close-out readers at this size.
+- A line range must not end on a word split over the line; check the ranges and the footnote figures before the commit.
+
 ## Stages (SLUG = the volume, e.g. `ecclesia`)
 
 1. **Witnesses.** `.venv/bin/python scripts/w3/witness.py SLUG` — all free scans + Fordham → token streams;

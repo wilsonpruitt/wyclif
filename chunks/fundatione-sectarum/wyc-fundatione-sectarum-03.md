@@ -103,7 +103,7 @@ It must, therefore, be marked that the faith of God is to be accepted sincerely 
 
 [^9]: **C/T.** *Talem sectam*: that is, one which does wed itself to the custom. EF read *talem consuetudinem*, "such a custom", which would make the undue love the common risk of any such following.
 
-[^10]: **S/C.** *Fingentes false se habere patronos*: the claim of the Augustinian friars to Augustine and of the Carmelites to Elijah is probably meant (LEDGER Q03-4); Buddensieg compares *Trialogus*, pp. 361–62 (LEDGER Q03-5). *Extravagantes*: straying outside, with no patron at all. *Culpanda* agrees with *persona*.
+[^10]: **S/C.** *Fingentes false se habere patronos*: the claim of the Augustinian friars to Augustine and of the Carmelites to Elijah is probably meant, for Wyclif mocks both in the *Supplementum Trialogi*, pp. 436–37 (LEDGER Q03-4); Buddensieg compares *Trialogus*, pp. 361–62 (LEDGER Q03-5). *Extravagantes*: straying outside, with no patron at all. *Culpanda* agrees with *persona*.
 
 [^11]: **C/S.** The answer reduces the quibble to absurdity: if good works were reason enough, one would have to join every order. *Quemcumque*: not "any" but "any one you please". *Coniuratores*: those who conjure spirits by holy names. *Secta Machometi*: for the comparison Buddensieg cites *De pseudo-freris* (Matthew, p. 301; LEDGER Q03-6).
 
