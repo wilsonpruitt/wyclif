@@ -103,7 +103,7 @@ And that the friars [feign]{g:fingere} that whatever [sense]{g:sensus} they them
 
 [^3]: **T/S/C.** *[As much]*, for a lost *tam* before *opere*, is our supply. "A lasting city": Heb. 13:14. *Ubi supra*: Deut. 15:4, cited at 366.22, here with *egenus*, "needy". *Dando*, "by giving", is wanting in β; perhaps the friars' own gifts are meant. *Aliud ab aliis*: "one thing from one and another from another" is our construal.
 
-[^4]: **C/R.** *Monetam cruce domini figuratam*: the penny, with a cross on its reverse. The Franciscan rule forbids the brothers to receive money by themselves or through another (LEDGER QJ04-1); Iscariot is the companion who carries it, as Judas "having the purse" did (John 12:6). For *peram* CJ have *personam*. *Loculus*: the word John uses of Judas.
+[^4]: **C/R.** *Monetam cruce domini figuratam*: the penny, with a cross on its reverse. The Franciscan rule of 1223, ch. 4, forbids the brothers to receive coin or money "by themselves or through another person" (LEDGER QJ04-1); Iscariot is the companion who carries it, as Judas "having the purse" did (John 12:6). For *peram* CJ have *personam*. *Loculus*: the word John uses of Judas.
 
 [^5]: **C/T.** *In dorsis*: "on their backs" is the likelier sense; with *birris*, "cloaks", it might name a garment or a fur. *Excedentem Scarioth*: worse than Judas, for he goes armed. The rod is allowed in Mark 6:8 ("a staff only"), and Jβ omit the word; the friars have the heavier *baculos*, for which β has *loculos*, "purses".
 
@@ -111,7 +111,7 @@ And that the friars [feign]{g:fingere} that whatever [sense]{g:sensus} they them
 
 [^7]: **S/C.** 1 Tim. 6:8, "But having food and wherewith to be covered, with these we are content". *Domus domini* could also be "the Lord's house"; the sense asks for the masters of the houses. *Domesticos*: at home with their hosts, and content with their table.
 
-[^8]: **C/R.** *Dispositive*: the sermon is made to dispose the hearers to give. On preaching for gain Buddensieg refers to Wright's *Political Poems* I, 253 ff. (LEDGER QJ04-2). *De fratribus … mendacia seminata*: lies "about" the friars, to their credit; "by the friars" is possible.
+[^8]: **C/R.** *Dispositive*: the sermon is made to dispose the hearers to give. On preaching for gain Buddensieg refers to the Latin song on the London council of 1382, where the friars preach through town and market that no one who dies in their habit will suffer (Wright, *Political Poems* I, 253 ff.; LEDGER QJ04-2). *De fratribus … mendacia seminata*: lies "about" the friars, to their credit; "by the friars" is possible.
 
 [^9]: **S/C.** Ps. 90:6, "of invasion, or of the noonday devil": the open tempter. *Sensum nigromanticum* recalls the arts of 367.18; J omits the adjective. *Magis placens*: more pleasing to the devil.
 

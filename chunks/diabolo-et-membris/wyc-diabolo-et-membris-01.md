@@ -27,7 +27,7 @@ status: translated
 
 **The move.** Wyclif takes the friar's complaint as his thesis and proves it from Christ's word about Judas: what was true of one foreknown man is true of all. He then sorts the devils, incarnate and spirit, young and old, masked and open, answers three objections, and tries the friars by the marks of a devil: their begging, their numbers, their houses, their treatment of the simple priests. The commission of the seventy-two in Luke 10 is his measure, taken clause by clause.
 
-**Where it is answered.** Buddensieg lists Netter's *Doctrinale*, III.27 and IV.6, among the witnesses, and the University of Oxford's letter in Wilkins's *Concilia* III, which prints three passages (LEDGER QJ01-4). No English translation is known.
+**Where it is answered.** Thomas Netter answers it by name in his *Doctrinale*. At III.27 he quotes chapter 2 and defends the friars' constant habit; at IV.6 he quotes chapter 3, on begging and the state of innocence, and replies that hunger, death and Christ's own passion are no part of innocence either; at IV.2 he quotes chapter 5, "let the faithful man ask the friars by whose licence", and replies that masses and marriages would then need the same proof. The University of Oxford's list of Wyclif's errors, sent to Archbishop Arundel in 1412, has three passages from the tract, nos. 220–222 (Wilkins, *Concilia* III, 348; LEDGER QJ01-4). No English translation is known.
 
 ## ¶1 · 361.1–361.3
 
@@ -85,7 +85,7 @@ For such men, many devils, or devils, are in the world; and since in this heresy
 
 [^3]: **S/T/C.** *Malach. 20* is so printed, for *2°*: Mal. 2:7, "because he is the angel of the Lord of hosts", said of the priest. For *alibi* Buddensieg offers Gal. 4:14 (LEDGER QJ01-6). An angel is one sent (*missi*), and the proof turns on that sense.
 
-[^4]: **S/C.** The derivation from "two" and "morsel" is a schoolmen's etymology (LEDGER QJ01-7); the two are body and soul. *Ad consummacionem*: until both are consumed. Chrysostom's saying is the theme of his homily that no one is harmed except by himself (*Quod nemo laeditur nisi a seipso*); Buddensieg could not trace it. Wyclif quotes it also at *De civili dominio* I, 58.14 (LEDGER QJ01-8). *Principaliter* is wanting in C.
+[^4]: **S/C.** The derivation is the dictionaries': the *Catholicon* of John Balbus has *diabolus* from *dia*, "two", and *bolus*, "morsel", "for he bites soul and body" (LEDGER QJ01-7). *Ad consummacionem*: until both are consumed. Chrysostom's saying is the theme of his homily that no one is harmed except by himself (*Quod nemo laeditur nisi a seipso*); Buddensieg could not trace it. Wyclif quotes it also at *De civili dominio* I, 58.14 (LEDGER QJ01-8). *Principaliter* is wanting in C.
 
 [^5]: **C/S.** *Licet ad tempus fuerit pure spiritus*: we take this of the soul between death and resurrection. *Primi* and *secundi* are first and second in this division, so that a damned man is prouder than a fallen angel, as a blessed man is better than a good one. The *first apostate* is Lucifer. For Christ above the angels, Heb. 1:4.
 

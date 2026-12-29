@@ -93,7 +93,7 @@ And that gift of knowledge, because of sins and other human [curiosities]{g:curi
 
 [^7]: **S/T.** For ¶8, Wis. 11:21: "thou hast ordered all things in measure, and number, and weight". *Beatitudinem* is BCH; ADαβ have *habitudinem*, "the way to the condition", which the next clause rules out.
 
-[^8]: **G/C.** *Fratrem* (CONTEXTUAL): a friar, whose cord and dress must be put on by rule; "a brother" is possible. *Pictaciis*: patches, as at 144.7, for the added observances. *Philomancia*, "philomancy", stands as printed; we have not identified the art. D names the practitioners, *nigromantici* and *philomantici*.
+[^8]: **G/C.** *Fratrem* (CONTEXTUAL): a friar, whose cord and dress must be put on by rule; "a brother" is possible. *Pictaciis*: patches, as at 144.7, for the added observances. *Philomancia*, "philomancy", is love-magic, the art of winning a woman's or a man's love unlawfully, as Wyclif explains it at *De contrarietate duorum dominorum*, ch. 2 (*Polemical Works* II, 700). D names the practitioners, *nigromantici* and *philomantici*.
 
 ## Transcription notes
 

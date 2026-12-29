@@ -73,11 +73,11 @@ Here begins (fol. 71c) the *Exhortation of a Certain Doctor*.
 
 [^3]: **T/S.** The print has *sidus animalium nocivorum*, "the star of harmful animals", which gives no sense. We translate *nidus*, "nest" (our emendation). For Christ on the Pharisees compare Matt. 15:13, "Every plant which my heavenly Father hath not planted, shall be rooted up", which would suit *in radice*, "at the root".
 
-[^4]: **C/S/R.** *Ostendunt*: the friars give the proof of it by what they claim, not by confessing it. For their begging Buddensieg compares pp. 20, 44, 189–190 and 253 above and *Trialogus*, pp. 361 ff. (LEDGER QI05-1). "The synagogue of Satan" is Apoc. 2:9 and 3:9; the father of lying, John 8:44.
+[^4]: **C/S/R.** *Ostendunt*: the friars give the proof of it by what they claim, not by confessing it. For their begging Buddensieg compares pp. 20, 44, 189–190 and 253 above and *Trialogus*, pp. 361 ff., especially 367 (LEDGER QI05-1). "The synagogue of Satan" is Apoc. 2:9 and 3:9; the father of lying, John 8:44.
 
 [^5]: **T/C/S.** The print has *partibus, veris corporibus ecclesie*, "to the parts, the true bodies of the church". We translate *partibus veris corporis ecclesie* (our emendation), since the church has one body, as at 353.10. Only the first of the two ways is given here; the second follows. Paul: Acts 9:1–22, and for his sect Acts 26:5.
 
-[^6]: **C/R.** *Tres partes ecclesie*: of the church militant, as Buddensieg says, who refers to *De Christo et suo adversario Antichristo*, ch. 1 (LEDGER QI05-2). *Communicacionem* (CONTEXTUAL): dealings and fellowship; "sharing", of goods, is near, since *sustentacionem* follows. *Acuit*: "sharpens"; the worse the lies, the sooner the abscess comes to a head.
+[^6]: **C/R.** *Tres partes ecclesie*: of the church militant: the clergy, who pray and teach; the knights, who defend; and the commons, who labour (*De Christo et suo adversario Antichristo*, ch. 1, to which Buddensieg refers; LEDGER QI05-2). *Communicacionem* (CONTEXTUAL): dealings and fellowship; "sharing", of goods, is near, since *sustentacionem* follows. *Acuit*: "sharpens"; the worse the lies, the sooner the abscess comes to a head.
 
 [^7]: **T/C.** For *leviter*, "lightly", E has *beniter*, which is no word; *breviter*, "briefly", would also account for it. The three heads are chapters 1–3, 4 and 5. The line that follows is E's, and announces the next piece in the manuscript.
 

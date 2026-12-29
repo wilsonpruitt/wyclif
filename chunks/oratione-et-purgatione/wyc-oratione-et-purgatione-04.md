@@ -67,7 +67,7 @@ This lying [four]{g:quaternarius}, then, is the root of lying in the church mili
 
 ## Notes
 
-[^1]: **S/C.** *Sancti*: here the fathers. Buddensieg gives no father at this place, only scripture (1 John 2:21–22 and 3:8, John 8:44, Wisd. 1:11 and others) and *Trialogus*, pp. 435–436 (LEDGER QI04-1). *Dicit se ipsam deo*: we join *deo* to the verb, against the comma of the print. A thing by being what it is declares itself to God, and the sinner declares himself to be other than he should be.
+[^1]: **S/C.** *Sancti*: here the fathers. Augustine, *Enarrationes in Psalmos* 91.6 (PL 37, 1174), "Every sin is a lie", and *De civitate Dei* XIV.4, whence Prosper, *Sententiae* 150; also the *De similitudinibus* that went under Anselm's name, 130 (PL 159, 680). Wyclif cites the last in *De veritate sacrae scripturae*, ch. 16, with this same argument, that every thing says itself (LEDGER QI04-1). Compare 1 John 2:21–22 and 3:8, John 8:44, and *Trialogus*, p. 436. *Dicit se ipsam deo*: we join *deo* to the verb, against the comma of the print. A thing by being what it is declares itself to God, and the sinner declares himself to be other than he should be.
 
 [^2]: **S/C.** Augustine, *De mendacio* 14.25 and 21.42 (PL 40): there are eight kinds of lie, the sin grows less from the first to the eighth, and none of them may be told (LEDGER QI04-2). *Officiosum*, a lie told to serve someone, and *iocosum*, told in jest, are names of the later division. Augustine himself there sets jests apart as not being lies (2.2).
 
@@ -79,7 +79,7 @@ This lying [four]{g:quaternarius}, then, is the root of lying in the church mili
 
 [^6]: **C/S.** *Quis enim est*: the last two of the six ways. From *presumendo* on the subject seems to be the pope; the Latin does not say that it has changed. Buddensieg refers to *De mendacio* (LEDGER QI04-4). Augustine there blames the rash man who asserts what he does not know, but says that he is not rightly called a liar (3.3); "and consequently lies" is the further step. *Temer(ari)a* is Buddensieg's; E has *temera*.
 
-[^7]: **R/S.** *Refuga*: one who runs away. Buddensieg takes him to be Urban VI, and rests his date upon it (LEDGER QI04-5). It is also the word for Antichrist in the old Latin of 2 Thess. 2:3 used by Augustine, *De civitate Dei* XX.19 (LEDGER QI04-9). For good deeds done in secret, compare Matt. 6:1–6.
+[^7]: **R/S.** *Refuga*: one who runs away. Buddensieg takes him to be Urban VI, for his flight to Naples, and rests his date upon it, though at 128.20 he leans to Clement VII for the same word. Neither is needed. Wyclif uses it of the pope as one who runs from Christ's rule: at *Cruciata*, ch. 5, the pope chooses worldly state, "flees" the way of Christ, and so is an apostate (LEDGER QI04-5). It is also the word for Antichrist in the old Latin of 2 Thess. 2:3 used by Augustine, *De civitate Dei* XX.19 (LEDGER QI04-9). For good deeds done in secret, compare Matt. 6:1–6.
 
 [^8]: **C.** *Sentencia* (CONTEXTUAL): here a judge's sentence, though "teaching" is heard in it, since it is tried by God's law. *Veritati prime*: Christ, as at 349.6–7. *Prelati cesarei*: a prelate endowed by Caesar.
 

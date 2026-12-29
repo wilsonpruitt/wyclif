@@ -75,17 +75,17 @@ And such evidence is to be used with those [hypocrites]{g:ypocrita} who, under s
 
 [^1]: **S/C.** Eph. 4:5–6, "One Lord, one faith, one baptism. One God and Father of all". The *four sects* are the endowed clergy, the monks, the canons and the friars, as Buddensieg notes (LEDGER QK01-5). *Secta* is "sect" also of Christ's own following. The threefold unity is the Latin of 1 Cor. 13:13.
 
-[^2]: **T/G/C/R.** *Subiecta*, "underlying", is our emendation: FE have *abstracta*, "abstracted", β *subtracta*, "withdrawn". Wyclif gives the same opinion as *accidencium sine subiecta substancia* at *De blasphemia* 287.21 and *De apostasia* 160.29, and here below as *accidens sine subiecto*. *Perfidia*, elsewhere "perfidy", is the word of the title; it is the breaking of *fides*. *Earum varietate*: the variety of the hosts, or of the sects. *Peior quam hostia non sacrata*: unconsecrated bread is at least a substance. That the friars teach the people one thing and the schools another is found also in *Trialogus*, pp. 339 and 365, as Buddensieg notes (LEDGER QK01-6).
+[^2]: **T/G/C/R.** *Subiecta*, "underlying", is our emendation: FE have *abstracta*, "abstracted", β *subtracta*, "withdrawn". Wyclif gives the same opinion as *accidencium sine subiecta substancia* at *De blasphemia* 287.21 and *De apostasia* 160.29, and here below as *accidens sine subiecto*. *Perfidia*, elsewhere "perfidy", is the word of the title; it is the breaking of *fides*. *Earum varietate*: the variety of the hosts, or of the sects. *Peior quam hostia non sacrata*: unconsecrated bread is at least a substance. On the friars' denial that the host is Christ's body Buddensieg compares *Trialogus*, pp. 339 and 365; that they teach the people one thing and the schools another is not said there (LEDGER QK01-6).
 
 [^3]: **T/C.** *Favere* is β's; EF have *fovere*, "foster". *Impossibilis* is the clerics' judgement: what the people believe of the host cannot be true.
 
-[^4]: **S/T/R.** Eph. 4:4, "called in one hope of your calling", stands behind *vocati*. On the hope placed in the habit Buddensieg compares 306 above, where to die in it is thought a safeguard from hell (LEDGER QK01-7). *Our mother*, the church, is in β alone; EF have only *docuit*, "taught".
+[^4]: **S/T/R.** Eph. 4:4, "called in one hope of your calling", stands behind *vocati*. On the hope placed in the habit Buddensieg compares 306 above, where the sects are tried in the same way by faith, hope and charity, and to die in the habit is thought a safeguard from hell (LEDGER QK01-7). *Our mother*, the church, is in β alone; EF have only *docuit*, "taught".
 
 [^5]: **S/C.** Rom. 13:4, the ruler "beareth not the sword in vain" (*non … sine causa*); 1 Cor. 16:22, "If any man love not our Lord Jesus Christ, let him be anathema". *Saltem non … defendentes*: "at the least by not defending" is our construal, near β's *defendendo*. *Istis*: we take it of the lords, as Buddensieg's summary does. What holds them back is left unnamed.
 
 [^6]: **T/S/C.** *Quodve fideles* is F's. β has *ne fideles adorent*, "lest the faithful adore, like unlettered men, what they do not know". John 4:22, "You adore that which you know not". Whether friars are the king's liege men Wyclif doubts at *De ordinatione fratrum*, 102; here he speaks of all four sects. Buddensieg cites *Trialogus*, pp. 269 and 339, on such adoration (LEDGER QK01-8).
 
-[^7]: **T/R.** *Reditari* is so printed, without a variant. We take it as *re-ditari*, "be enriched again"; a slip for *ditari*, "be enriched", would come to the same. For the yearly cost of the sects to the realm Buddensieg refers to pp. 98, 103 and 192–193, and to *Trialogus*, p. 369 (LEDGER QK01-9).
+[^7]: **T/R.** *Reditari* is so printed, without a variant. We take it as *re-ditari*, "be enriched again"; a slip for *ditari*, "be enriched", would come to the same. For the yearly cost of the friars to the realm see 28, 103 and 192–193, and *Trialogus*, p. 369: forty thousand pounds, or sixty thousand marks, which is the same sum (LEDGER QK01-9).
 
 [^8]: **C.** The first evasion grants that Christ's body is present and denies that the host is that body. The question is of the thing seen; "white and round" is Wyclif's phrase for it at *De apostasia* 72 and in the question on the eucharist, 347. Presence settles nothing, since the Godhead, which is better, is present everywhere. *Hinc*: E has *huic*, β *hic*.
 
@@ -93,7 +93,7 @@ And such evidence is to be used with those [hypocrites]{g:ypocrita} who, under s
 
 [^10]: **T/C.** *Evidencia*: β has *prudencia*. To speak of Christ's natural body in heaven is to leave the question, which is about the host on the altar. *Ut priores*: as did the heretics before them; "as the priors do" is possible.
 
-[^11]: **T.** These words are no part of the tract. They are the title of the next one in the manuscripts, *De gradibus cleri* (E adds *ecclesie*), printed here by the editor as he found them (LEDGER QK01-10). β goes on instead to *De novis ordinibus*.
+[^11]: **T.** These words are no part of the tract. They are the title of the tract that follows it in both F and E, *De gradibus cleri* (E adds *ecclesie*), printed here by the editor as he found them (LEDGER QK01-10). β goes on instead to *De novis ordinibus*.
 
 ## Transcription notes
 

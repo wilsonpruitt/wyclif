@@ -47,7 +47,7 @@ And so it would be necessary for the hypocrites of these four [sects]{g:secta} t
 
 [^5]: **C/T.** *Pruriginem*: the itch recalls the "itching ears" of 2 Tim. 4:3. *Signorum sensibilium*: the dress and rites of the orders. *Metaphysica atque theoria*: the doctrine just given, that merit clings to its own subject; E has *theorica*. "Were brought in by the devil" is said of the hypocrites, in the masculine.
 
-[^6]: **T/R.** The print has *mendax mendacio*, "lying" twice over, with no noun *mendacio* known to us. We translate *mendicacio*, "begging" (our emendation), the friars' mark beside the prayer of the monks and the dress of the canons. The pun on *mendax* returns at 351.22–23. Buddensieg names the four as the caesarean clergy, monks, canons and friars (LEDGER QI03-1).
+[^6]: **T/R.** The print has *mendax mendacio*, "lying" twice over, a phrase found nowhere else in Wyclif's printed Latin works, and *mendacio* is not attested as a noun (LEDGER QI03-2). We translate *mendicacio*, "begging" (our emendation), the friars' mark beside the prayer of the monks and the dress of the canons. The pun on *mendax* returns at 351.22–23. Buddensieg names the four as the caesarean clergy, monks, canons and friars (LEDGER QI03-1).
 
 ## Transcription notes
 

@@ -59,13 +59,13 @@ Now these sects seem pertinaciously so to will, because they are not willing to 
 
 [^2]: **C/S.** The sentence is crabbed, and *anyone* is our supply. We take it so: the fear of losing alms may move the young; but even an old devil can see that the holiness of a patron warrants no order, for Peter, holier than they, lied on oath. Matt. 26:74, with *anathematizare* from Mark 14:71, for Matthew's *detestari*.
 
-[^3]: **C.** Three grades of assent are kept apart: faith, which is certain; hope, for oneself; supposition, for others. *Ista*, "these things", are what hope and supposition hold. *Virtualiter*: the faith is implied in them, and the next sentence states it as a conditional. For the virtues Buddensieg cites *Trialogus*, pp. 128 and 133 ff. (LEDGER QJ02-2).
+[^3]: **C.** Three grades of assent are kept apart: faith, which is certain; hope, for oneself; supposition, for others. *Ista*, "these things", are what hope and supposition hold. *Virtualiter*: the faith is implied in them, and the next sentence states it as a conditional. So *Trialogus*, p. 133: of its reward the church has supposition, not demonstration or sure knowledge (LEDGER QJ02-2).
 
-[^4]: **T/S.** Matt. 16:22–23. *Arraliter* is J's (*araliter* Cβ): from *arra*, a pledge given beforehand. Their present ingratitude is an earnest of the final one. Buddensieg suspects *naturaliter*, "naturally", but Wyclif has the word at *De incarnacione* also (LEDGER QJ02-3). *Sathan* is an adversary, hence *adversari*; the devil is one who is hardened to the end.
+[^4]: **T/S.** Matt. 16:22–23. *Arraliter* is J's (*araliter* Cβ): from *arra*, a pledge given beforehand. Their present ingratitude is an earnest of the final one. Buddensieg suspects *naturaliter*, "naturally", but Wyclif has the word at *De incarnacione* also, and the Oxford list of his errors quotes this sentence with *arraliter* (LEDGER QJ02-3). *Sathan* is an adversary, hence *adversari*; the devil is one who is hardened to the end.
 
 [^5]: **C/T.** The verb turns singular (*videtur … perseverat*), and *such a sect* is our supply. For *innata*, "inborn", C has *ingrata*, "ungrateful". *Argucia* is the third objection: whoever is moved to doubt his own salvation, it should be the friars.
 
-[^6]: **G/C.** *Gratitudine* is elsewhere "kindness received"; here it answers *ingratitudine*. *Ordini*: Christ's own order, the body of Christians, free in dress and ceremony. On such signs Buddensieg compares *Trialogus*, pp. 431 ff., and *De ordinatione fratrum*, p. 96 (LEDGER QJ02-4).
+[^6]: **G/C.** *Gratitudine* is elsewhere "kindness received"; here it answers *ingratitudine*. *Ordini*: Christ's own order, the body of Christians, free in dress and ceremony. On this freedom Buddensieg compares *Trialogus*, pp. 431 ff., and *De ordinatione fratrum*, p. 96 (LEDGER QJ02-4).
 
 [^7]: **S.** Rom. 7:18, "For to will is present with me: but to accomplish that which is good, I find not". Wyclif's *consummans*, "bring to completion", supplies what Paul does not find.
 

@@ -3154,7 +3154,7 @@ otherwise.
 | analogum boni | the analogue of the good | tagged at the analogum row (analogous term), after analogum entis the analogue of being. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 2, proposed by the translator). |
 | executum (bonum) | fulfilled | of a good attained; unusual, C note. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 2, proposed by the translator). |
 | devium | byway | kept apart from exhorbitare stray from. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 2, proposed by the translator). |
-| philomancia | philomancy | art not identified; beside nigromancia necromancy. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 2, proposed by the translator). |
+| philomancia | philomancy | love-magic (*De contrarietate duorum dominorum* ch. 2, *Pol. Works* II, 700); beside nigromancia necromancy. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 2, proposed by the translator). |
 | nigromancia | necromancy | as at 98.19; no row. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 2, proposed by the translator). |
 | eusebia | eusebia (Latin kept) | the pair of the ruled theosebia. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 2, proposed by the translator). |
 | sonare in | tend to | of a deed or gift; no row. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 2, proposed by the translator). |

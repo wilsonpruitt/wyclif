@@ -73,7 +73,7 @@ Therefore it is necessary that the faithful man be led by the Spirit of God, who
 
 [^6]: **C/T/R.** *Satrape* (CONTEXTUAL): derogatory; a favourite term of Wyclif's for the pope and the prelates, says Buddensieg (LEDGER QI02-2). *Gener(aliter)* is his; E has *generatur*. *Licet quibusdam prosit*, "although it profits some", is not what one expects after "not to be despised". We take the stress to fall on "some".
 
-[^7]: **T/S.** *Ideo dictum est de confessione* halts: nothing has been said of confession in this tract, and what follows concerns the Uses. "Therefore, as has been said of confession, it seems …" would run on, but needs a word that E does not have. Then James 5:16–18 and Luke 6:12. James's *deprecacio iusti assidua*, "the continual prayer of a just man", is granted by Wyclif in so many words.
+[^7]: **T/S.** *Ideo dictum est de confessione* points outside this tract, which has said nothing of confession: probably to the tract *De confessione*, which the old catalogues of Wyclif's works list just before this one. That all should be bound to confess once a year is denied there (ch. 2), and in *De blasphemia* (114) with the words used here of the Uses, "under so great a penalty" (LEDGER QI02-3). Then James 5:16–18 and Luke 6:12. James's *deprecacio iusti assidua*, "the continual prayer of a just man", is granted by Wyclif in so many words.
 
 [^8]: **S/C.** Matt. 4:2; Luke 4:1–2, where the Vulgate has *a Spiritu in desertum*, "by the Spirit into the desert". *Gulosorum*: men greedy of long prayers, or men who pray for their living; the sequel plays on the literal sense. *Evidenciam istam*: the argument that twice as much is twice as good. *Excedunt*: they overstep the mean, by fasting too little, as the next words show.
 

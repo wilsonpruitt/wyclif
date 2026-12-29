@@ -11,3 +11,4 @@ pushes need his own OK.*
 - Wave 1 DONE and read 2026-12-29 (300k): whole tract, 8 emendations accepted (347.23 *fidelibus* the least certain). Prepared, NOT yet out: connectives and ledger check (W = all), to go with tracts 10 and 11. For the checker: a noun *mendacio* in the Society volumes (QI03-2).
 - 2026-12-29: OK given by Wilson to pass 10M (to ≈10.5M). Checks OUT: connectives (one Sonnet, tracts 6, 9, 10, 11) and ledger check (one Opus for tract 6, one for tracts 9–11).
 - Connectives W = all DONE 2026-12-29: 26 occurrences, 1 change.
+- Ledger check W = all DONE 2026-12-29 (281k, tracts 9–11 together): 20 rows (12 verified, 7 editor, 1 untraced: QI03-2), changes applied. *Refuga* fixes neither pope nor year. TRACT DONE. Not deployed.
