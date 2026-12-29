@@ -1,0 +1,21 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=ex		1	accept
+1	EDGE	latinworks28wycl=isto | johnwiclifspole01wyclgoog=isto		2	accept
+2	EDGE	latinworks28wycl=considerant | johnwiclifspole01wyclgoog=considerant		2	accept
+7	THIN	latinworks28wycl=prolixe3et | johnwiclifspole01wyclgoog=prolixeet		2	plate
+8	THIN	latinworks28wycl=cantaciones | johnwiclifspole01wyclgoog=cantaciones		2	plate
+9	THIN	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum		2	plate
+39	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+40	R3	latinworks28wycl=shinc | johnwiclifspole01wyclgoog=hinc | tesseract=hine		3	plate
+44	R3	latinworks28wycl=contrarii | johnwiclifspole01wyclgoog=contrarii | tesseract=contrari		3	plate
+47	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+68	R2	latinworks28wycl=operari | johnwiclifspole01wyclgoog=t | tesseract=operari		3	accept
+69	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=∅ | tesseract=et		3	accept
+70	R3	latinworks28wycl=hinc | johnwiclifspole01wyclgoog=hinc | tesseract=hine		3	plate
+79	R4	latinworks28wycl=tosarwme | johnwiclifspole01wyclgoog=losarum | tesseract=sarum		3	plate
+140	R5	latinworks28wycl=preuaricanciam | johnwiclifspole01wyclgoog=preuaricanciam | tesseract=preuaricanciam		3	plate
+151	DEL	latinworks28wycl=5 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+199	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+231	R5	latinworks28wycl=manualiter | johnwiclifspole01wyclgoog=manualiter | tesseract=manualiter		3	plate
+255	R3	latinworks28wycl=3ycum | johnwiclifspole01wyclgoog=ircum | tesseract=eum		3	plate
+260	R4	latinworks28wycl=elias | johnwiclifspole01wyclgoog=iias | tesseract=elias		3	plate

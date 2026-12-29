@@ -131,6 +131,16 @@ META = {  # per volume: what the scaffold cannot derive
                          label='De oratione et ecclesiae purgatione', pilot='pilots/wyc-ecclesia-01a.md',
                          # Polemical Works I, tract 9 (pp. 342-354), five chapters, one manuscript (E)
                          sidenotes=False),
+    'diabolo-et-membris': dict(work_la='De diabolo et membris eius', work_en='On the Devil and His Members',
+                         short='Diab.', editor='Rudolf Buddensieg', year=1883,
+                         label='De diabolo et membris eius', pilot='pilots/wyc-ecclesia-01a.md',
+                         # Polemical Works I, tract 10 (pp. 361-374), five chapters
+                         sidenotes=False),
+    'detectione-perfidiarum': dict(work_la='De detectione perfidiarum Antichristi', work_en='On the Detection of the Treacheries of Antichrist',
+                         short='Detect.', editor='Rudolf Buddensieg', year=1883,
+                         label='De detectione perfidiarum Antichristi', pilot='pilots/wyc-ecclesia-01a.md',
+                         # Polemical Works I, tract 11 (pp. 380-384), one chapter
+                         sidenotes=False),
     'civ-dom-3a': dict(work_la='Tractatus de civili dominio, liber tercius', work_en='On Civil Lordship, Book III',
                        short='De civ. dom. III', editor='Johann Loserth', year=1903, label='De civili dominio III',
                        pilot='pilots/wyc-ecclesia-01a.md',

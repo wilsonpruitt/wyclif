@@ -1,0 +1,9 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=ecclesie | johnwiclifspole01wyclgoog=ecclesie		2	accept
+4	R3	latinworks28wycl=nec | johnwiclifspole01wyclgoog=nec | tesseract=nee		3	plate
+16	R3	latinworks28wycl=secundam | johnwiclifspole01wyclgoog=secunda | tesseract=secunda		3	plate
+64	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=bt | tesseract=et		3	accept
+65	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+104	R2	latinworks28wycl=a | johnwiclifspole01wyclgoog=∅ | tesseract=a		3	accept
+111	R2	latinworks28wycl=fingit | johnwiclifspole01wyclgoog=piiigit | tesseract=fingit		3	accept
+269	EDGE	latinworks28wycl=sue | johnwiclifspole01wyclgoog=sue		2	accept

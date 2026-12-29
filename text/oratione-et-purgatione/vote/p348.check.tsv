@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks28wycl=sift8		1	plate
+1	EDGE	latinworks28wycl=securus | tesseract=securus		2	accept
+2	EDGE	latinworks28wycl=sicut | tesseract=sicut		2	accept
+3	EDGE	latinworks28wycl=quilibet | tesseract=quilibet		2	accept
+4	THIN	latinworks28wycl=liabet | tesseract=habet		2	plate
+15	R5	latinworks28wycl=consecuntur | johnwiclifspole01wyclgoog=consecuntur | tesseract=consecuntur		3	plate
+23	R3	latinworks28wycl=ah | johnwiclifspole01wyclgoog=14 | tesseract=14		3	plate
+41	R4	latinworks28wycl=ic9 | johnwiclifspole01wyclgoog=c | tesseract=sic		3	plate
+79	R5	latinworks28wycl=metaphusica | johnwiclifspole01wyclgoog=metaphysica | tesseract=metaphysica		3	plate
+82	DEL	latinworks28wycl=10 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+94	R4a	latinworks28wycl=modemi | johnwiclifspole01wyclgoog=modemi | tesseract=moderni		3	accept
+118	R3	latinworks28wycl=fine | johnwiclifspole01wyclgoog=fine | tesseract=fime		3	plate
+146	R5	latinworks28wycl=autorizacio | johnwiclifspole01wyclgoog=autorizacio | tesseract=autorizacio		3	plate
+148	R3	latinworks28wycl=primam | johnwiclifspole01wyclgoog=primani | tesseract=primam		3	plate
+170	R3	latinworks28wycl=istis | johnwiclifspole01wyclgoog=isti | tesseract=istis		3	plate
+179	HEAD	GAP. IV.			plate
+185	R3	latinworks28wycl=ornne | johnwiclifspole01wyclgoog=omne | tesseract=omne		3	plate
+226	THIN	latinworks28wycl=uerumc		1	plate
+227	EDGE	latinworks28wycl=uidetur		1	accept

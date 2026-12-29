@@ -1,0 +1,23 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=iste		1	accept
+1	EDGE	latinworks28wycl=igitur		1	accept
+2	THIN	latinworks28wycl=quateraarius		1	plate
+3	EDGE	latinworks28wycl=mendax | tesseract=mendax		2	accept
+4	EDGE	latinworks28wycl=est | tesseract=est		2	accept
+5	EDGE	latinworks28wycl=radix | tesseract=radix		2	accept
+6	EDGE	latinworks28wycl=mendacii | tesseract=mendacii		2	accept
+7	EDGE	latinworks28wycl=ecclesie | tesseract=ecclesie		2	accept
+39	HEAD	GAP. V.			plate
+52	R3	latinworks28wycl=alii | johnwiclifspole01wyclgoog=alii | tesseract=alu		3	plate
+77	R4	latinworks28wycl=domino1 | johnwiclifspole01wyclgoog=fdotnino | tesseract=dom2no		3	plate
+87	R2	latinworks28wycl=mendacium | johnwiclifspole01wyclgoog=mendacium | tesseract=men		3	accept
+102	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+103	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+111	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo		3	plate
+138	R4	latinworks28wycl=bicfut3 | johnwiclifspole01wyclgoog=sicut | tesseract=sicwi		3	plate
+143	R2	latinworks28wycl=tam1 | johnwiclifspole01wyclgoog=tam | tesseract=mm		3	accept
+178	R5	latinworks28wycl=cuat | johnwiclifspole01wyclgoog=cuat | tesseract=cuat		3	plate
+180	R5	latinworks28wycl=intrinsecas | johnwiclifspole01wyclgoog=intrinsecas | tesseract=intrinsecas		3	plate
+201	R5	latinworks28wycl=saraceni | johnwiclifspole01wyclgoog=saraceni | tesseract=saraceni		3	plate
+213	R5	latinworks28wycl=iudaizantes | johnwiclifspole01wyclgoog=iudaizantes | tesseract=iudaizantes		3	plate
+234	EDGE	latinworks28wycl=corporis | tesseract=corporis		2	accept

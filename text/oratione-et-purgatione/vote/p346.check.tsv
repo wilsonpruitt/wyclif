@@ -1,0 +1,26 @@
+pos	rule	forms	support	voters	resolution
+9	R4a	latinworks28wycl=terrani | johnwiclifspole01wyclgoog=terrani | tesseract=terram		3	accept
+31	R5	latinworks28wycl=luc | johnwiclifspole01wyclgoog=luc | tesseract=luc		3	plate
+33	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo		3	plate
+98	R3	latinworks28wycl=meliora | johnwiclifspole01wyclgoog=mei | tesseract=meliora		3	plate
+103	R3	latinworks28wycl=ac | johnwiclifspole01wyclgoog=ac | tesseract=ae		3	plate
+125	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+138	R2	latinworks28wycl=4y | johnwiclifspole01wyclgoog=4 | tesseract=4		3	accept
+140	R5	latinworks28wycl=luc | johnwiclifspole01wyclgoog=luc | tesseract=luc		3	plate
+142	R4a	latinworks28wycl=iesus | johnwiclifspole01wyclgoog=lesus | tesseract=iesus		3	accept
+147	R3	latinworks28wycl=in | johnwiclifspole01wyclgoog=ini | tesseract=in		3	plate
+246	HEAD	CAP. Ul			plate
+248	THIN	latinworks28wycl=6 | johnwiclifspole01wyclgoog=c9c		2	plate
+268	R4a	latinworks28wycl=cp | johnwiclifspole01wyclgoog=cp | tesseract=ep		3	accept
+270	R5	latinworks28wycl=kings | johnwiclifspole01wyclgoog=kings | tesseract=kings		3	plate
+272	EDGE	latinworks28wycl=1 | tesseract=1		2	accept
+273	EDGE	latinworks28wycl=18 | tesseract=18		2	accept
+274	EDGE	latinworks28wycl=1 | tesseract=1		2	accept
+275	THIN	latinworks28wycl=ff | tesseract=ff		2	plate
+276	THIN	latinworks28wycl=r		1	plate
+277	EDGE	latinworks28wycl=12		1	accept
+278	THIN	latinworks28wycl=h		1	plate
+279	THIN	latinworks28wycl=r		1	plate
+280	EDGE	latinworks28wycl=72		1	accept
+281	THIN	latinworks28wycl=l		1	plate
+282	THIN	latinworks28wycl=r		1	plate

@@ -12,7 +12,7 @@ L = open('LEDGER.md').read().split('\n')
 i = max(k for k, l in enumerate(L) if l.startswith(f'| {prev}'))
 L[i+1:i+1] = rows; open('LEDGER.md', 'w').write('\n'.join(L))
 import datetime
-R = f"Ruled {datetime.date.today()} (coordinator, delegated; *Oratione et ecclesiae purgatione* wave {W}, proposed by the translator)."
+R = f"Ruled {datetime.date.today()} (coordinator, delegated; *Orat.* wave {W}, proposed by the translator)."
 g0 = open('GLOSSARY.md').read()
 def stems(lemma):       # 'cristicole' and 'cristicola' -> the same key; one key per ';' alternative
     return {' '.join(re.sub(r'(arum|orum|ibus|iones|ionis|io|ium|ia|ii|ae|am|as|os|um|us|is|es|em|a|e|i|o)$', '', w)
@@ -31,7 +31,7 @@ for l in open(f'{D}_glossary/props-{W}.md').read().split('\n'):
     why = ' — '.join(p[3:])[:170].rstrip('.').replace('|', '/')
     new.append(f"| {p[0]} | {p[1]} | {why}. {R} |")
 g = open('GLOSSARY.md').read().split('\n')
-hits = [k for k, l in enumerate(g) if '*Oratione et ecclesiae purgatione* wave' in l or 'Fund. sect.* ' in l] or [k for k, l in enumerate(g) if 'Civ. dom.* III wave' in l] or [k for k, l in enumerate(g) if 'Apost.* wave' in l] or [k for k, l in enumerate(g) if 'Off. reg.* wave' in l]
+hits = [k for k, l in enumerate(g) if '*Orat.* wave' in l or 'Fund. sect.* ' in l] or [k for k, l in enumerate(g) if 'Civ. dom.* III wave' in l] or [k for k, l in enumerate(g) if 'Apost.* wave' in l] or [k for k, l in enumerate(g) if 'Off. reg.* wave' in l]
 i = max(hits)
 g[i+1:i+1] = new; open('GLOSSARY.md', 'w').write('\n'.join(g))
 c = open(f'{D}CARD.md').read()

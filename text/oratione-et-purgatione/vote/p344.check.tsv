@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=et | tesseract=et		2	accept
+1	EDGE	latinworks28wycl=non | tesseract=non		2	accept
+58	R4a	latinworks28wycl=uocaliter | johnwiclifspole01wyclgoog=uoealiter | tesseract=uoealiter		3	accept
+60	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+66	R4	latinworks28wycl=ault | johnwiclifspole01wyclgoog=ult | tesseract=wlt		3	plate
+81	R3	latinworks28wycl=intendamus | johnwiclifspole01wyclgoog=in | tesseract=intendamus		3	plate
+82	HEAD	GAP. II.			plate
+105	R2	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cimi | tesseract=cum		3	accept
+125	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+144	R2	latinworks28wycl=gal | johnwiclifspole01wyclgoog=6al | tesseract=gal		3	accept
+145	R2	latinworks28wycl=sexto | johnwiclifspole01wyclgoog=8exto5 | tesseract=sexto		3	accept
+173	THIN	latinworks28wycl=sic | johnwiclifspole01wyclgoog=sic		2	plate
+174	THIN	latinworks28wycl=quafimcunque | johnwiclifspole01wyclgoog=quaimcunque		2	plate
+175	THIN	latinworks28wycl=1 | johnwiclifspole01wyclgoog=∅		2	plate
+185	R5	latinworks28wycl=dignificet | johnwiclifspole01wyclgoog=dignificet | tesseract=dignificet		3	plate
+213	R3	latinworks28wycl=in | johnwiclifspole01wyclgoog=ui | tesseract=in		3	plate
+227	R5	latinworks28wycl=iii | johnwiclifspole01wyclgoog=iii | tesseract=iii		3	plate
+231	R5	latinworks28wycl=elie | johnwiclifspole01wyclgoog=lie | tesseract=elie		3	plate

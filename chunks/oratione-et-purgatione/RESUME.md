@@ -4,3 +4,7 @@
 pushes need his own OK.*
 
 - `latinworks28wycl`, leaf = page + 119. Ledger prefix **QI**.
+- 2B DONE 2026-12-29: 2 Sonnet, 207k; bplus queue 4, all read on the plate, all print = bt. P. 346: foot-notes 10 (*Obligari stulte*, at l. 26) and ch. III n. 1
+  have no figure in the text (the print's omission): record under Transcription notes.
+- The two lines above the title block on p. 342 (*Explicit de dissensione paparum / Incipit tractatus …*) belong in the headnote, not the text.
+- One wave: all chunks.
