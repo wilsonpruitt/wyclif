@@ -3007,6 +3007,22 @@ otherwise.
 | principalitas (Peter's) | principality | the row is of the body's presence; here a being first in ruling. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 1, proposed by the translator). |
 | frontosus | brazen | adjective of the frontose row. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 1, proposed by the translator). |
 | baptizacio spiritualis | spiritual baptizing | under the baptisacio row. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 1, proposed by the translator). |
+| presidencia | presidency | the pope's presiding as head; shares its English with presulatus. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 2, proposed by the translator). |
+| fides historiaca | faith of the history | the narrative of Gal. 2 as a thing believed; C note. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 2, proposed by the translator). |
+| motus (ewangelii) | movement | the impulse to preach, beside sensus; C note. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 2, proposed by the translator). |
+| anteferre | set before | of James before Simon and of Peter before the rest. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 2, proposed by the translator). |
+| seductivus (error) | which seduced | adjective of seducere, as fallacias seductivas at 682.5. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 2, proposed by the translator). |
+| questus (Cristi) | gain | Christ's winning of the world, not the clergy's gain; C note. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 2, proposed by the translator). |
+| nominetenus fideles | faithful in name only | by the nominetenus clerici row; here of the Latins. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 2, proposed by the translator). |
+| maniacus | mad | adjective beside maniace madly and mania madness. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 2, proposed by the translator). |
+| stolidus (adjective, eleccio, papa) | doltish | the noun row has dolt. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 2, proposed by the translator). |
+| eligere (of Christ, and of a good) | choose | elect kept for the cardinals; one Latin word, C note 09 n. 1. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 2, proposed by the translator). |
+| libracio (potestatis) | weighing-out | D liberacio; balancing possible; C note. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 2, proposed by the translator). |
+| labilis (in peccatum) | liable to slip | beside pes superbie. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 2, proposed by the translator). |
+| temptabilis | who can be tempted | of the pope. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 2, proposed by the translator). |
+| sensum colligere | gather his wits | taking counsel possible; C note. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 2, proposed by the translator). |
+| futura contingencia | future contingents | the schools' term, here touching the pope himself; C note. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 2, proposed by the translator). |
+| adversancia (singular) | opposition | the row has only the plural. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 2, proposed by the translator). |
 | nigromanticus (noun and adjective) | necromancer; necromantic | agent and adjective of the nigromancia row; Wyclif's name for the friar. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
 | philomanticus | philomantic | adjective of the philomancia row. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
 | sciencia (of an art, against noticia) | science | noticia keeps knowledge; the gift stays knowledge. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
