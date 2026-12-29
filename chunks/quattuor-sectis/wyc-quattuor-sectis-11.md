@@ -51,7 +51,7 @@ Since, therefore, the king has often taken into his hands the temporal goods of 
 
 > [p. 284] Sed quis vel temporalis dominus non offenderetur ex tali prevaricancia servi sui? Teneamus itaque libertatem, quam Cristus nobis contulit, et non simus sic talibus tradicionibus hominum obligati!
 
-But who, even a [temporal lord]{g:temporales-domini}, would not be offended by such a [transgression]{g:prevaricancia} of his servant? Let us therefore hold to the liberty which Christ has conferred on us, and let us not be so bound by such traditions of men![^8]
+Now who, even a [temporal lord]{g:temporales-domini}, would not be offended by such a [transgression]{g:prevaricancia} of his servant? Let us therefore hold to the liberty which Christ has conferred on us, and let us not be so bound by such traditions of men![^8]
 
 ## ¶7 · 284.16–284.22
 

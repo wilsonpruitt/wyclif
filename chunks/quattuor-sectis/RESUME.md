@@ -18,3 +18,4 @@ Deploy HELD until the whole volume is done; pushes need his own OK.*
 - Wave 4 (10, 11, 12-a, 12-b) out.
 - Wave 4 (10, 11, 12-a, 12-b) DONE and read 2026-12-29 (274k), no change to the English; headnote: the text says conjunction, the eclipse is Buddensieg. THE TRACT IS TRANSLATED. Prepared, NOT out: connectives and ledger check (W = all); they wait for the OK to pass 10M tokens (running total ≈9.63M). For the checker also: QF10-1 (Saturn–Jupiter 1385 as a rival), QF10-2 (Gower), QF11-2, QF11-4, QF12-1 to QF12-4.
 - 2026-12-29: OK given by Wilson to pass 10M (to ≈10.5M). Checks OUT: connectives (one Sonnet, tracts 6, 9, 10, 11) and ledger check (one Opus for tract 6, one for tracts 9–11).
+- Connectives W = all DONE 2026-12-29: 126 occurrences, 4 changes.
