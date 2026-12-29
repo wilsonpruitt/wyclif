@@ -1,0 +1,34 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=ex		1	accept
+1	EDGE	latinworks28wycl=istis		1	accept
+2	THIN	latinworks28wycl=eolligitur		1	plate
+3	EDGE	latinworks28wycl=quam | tesseract=quam		2	accept
+4	THIN	latinworks28wycl=perieulosum | tesseract=perieulosum		2	plate
+18	R5	latinworks28wycl=legittimi | johnwiclifspole01wyclgoog=legittimi | tesseract=legittimi		3	plate
+27	R5	latinworks28wycl=legittimi | johnwiclifspole01wyclgoog=legittimi | tesseract=legittimi		3	plate
+36	R3	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=tunc | tesseract=tune		3	plate
+39	R5	latinworks28wycl=legittimi | johnwiclifspole01wyclgoog=legittimi | tesseract=legittimi		3	plate
+70	R2	latinworks28wycl=xam | johnwiclifspole01wyclgoog=nam | tesseract=nam		3	accept
+78	R5	latinworks28wycl=cesaris | johnwiclifspole01wyclgoog=cesaris | tesseract=cesaris		3	plate
+82	R3	latinworks28wycl=lingwa | johnwiclifspole01wyclgoog=lingua | tesseract=lingwa		3	plate
+86	R3	latinworks28wycl=in | johnwiclifspole01wyclgoog=ini | tesseract=in		3	plate
+88	R5	latinworks28wycl=boemica | johnwiclifspole01wyclgoog=boemica | tesseract=boemiea		3	plate
+91	R5	latinworks28wycl=teutoniea | johnwiclifspole01wyclgoog=teutonica | tesseract=teutonica		3	plate
+95	R5	latinworks28wycl=hereticare | johnwiclifspole01wyclgoog=hereticare | tesseract=heretieare		3	plate
+104	R5	latinworks28wycl=teutonici | johnwiclifspole01wyclgoog=teutonici | tesseract=teutonici		3	plate
+105	DEL	latinworks28wycl=52 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+109	THIN	latinworks28wycl=racionabiliter3 | johnwiclifspole01wyclgoog=racionabiliter		2	plate
+110	EDGE	latinworks28wycl=defendere | johnwiclifspole01wyclgoog=defendere		2	accept
+111	THIN	latinworks28wycl=lingwani | johnwiclifspole01wyclgoog=lingwara		2	plate
+112	EDGE	latinworks28wycl=propriam | johnwiclifspole01wyclgoog=propriam		2	accept
+113	THIN	latinworks28wycl=edc | johnwiclifspole01wyclgoog=sic		2	plate
+114	EDGE	latinworks28wycl=et | johnwiclifspole01wyclgoog=et		2	accept
+115	EDGE	latinworks28wycl=anglici | johnwiclifspole01wyclgoog=anglici		2	accept
+116	EDGE	latinworks28wycl=debent | johnwiclifspole01wyclgoog=debent		2	accept
+117	EDGE	latinworks28wycl=de | johnwiclifspole01wyclgoog=de		2	accept
+118	THIN	latinworks28wycl=raeione | johnwiclifspole01wyclgoog=racione		2	plate
+119	EDGE	latinworks28wycl=in | johnwiclifspole01wyclgoog=in		2	accept
+120	THIN	latinworks28wycl=ito | johnwiclifspole01wyclgoog=isto		2	plate
+121	EDGE	latinworks28wycl=defendere | johnwiclifspole01wyclgoog=defendere		2	accept
+122	THIN	latinworks28wycl=lingwam | johnwiclifspole01wyclgoog=lingwam		2	plate
+123	EDGE	latinworks28wycl=suam | johnwiclifspole01wyclgoog=suam		2	accept

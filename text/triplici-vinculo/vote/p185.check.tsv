@@ -1,0 +1,34 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=malediccionem		1	accept
+1	EDGE	latinworks28wycl=quam		1	accept
+2	THIN	latinworks28wycl=ierernias		1	plate
+3	EDGE	latinworks28wycl=prophetat		1	accept
+4	THIN	latinworks28wycl=ll		1	plate
+5	EDGE	latinworks28wycl=cap		1	accept
+6	THIN	latinworks28wycl=n		1	plate
+19	R2	latinworks28wycl=a | johnwiclifspole01wyclgoog=∅ | tesseract=a		3	accept
+31	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+37	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+49	R3	latinworks28wycl=dyabolum | johnwiclifspole01wyclgoog=diabolum | tesseract=dyabolum		3	plate
+59	R5	latinworks28wycl=cristo5i | johnwiclifspole01wyclgoog=cristo | tesseract=cristo		3	plate
+65	R3	latinworks28wycl=sua | johnwiclifspole01wyclgoog=8ua | tesseract=sua		3	plate
+108	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+126	R2	latinworks28wycl=ex | johnwiclifspole01wyclgoog=x | tesseract=ex		3	accept
+145	R2	latinworks28wycl=et4i | johnwiclifspole01wyclgoog=et | tesseract=et		3	accept
+159	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo		3	plate
+163	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+175	R5	latinworks28wycl=obedienciarios | johnwiclifspole01wyclgoog=obedienciarios | tesseract=obedienciarios		3	plate
+188	THIN	latinworks28wycl=24		1	plate
+189	THIN	latinworks28wycl=lto		1	plate
+190	THIN	latinworks28wycl=biec1		1	plate
+191	THIN	latinworks28wycl=the | tesseract=the		2	plate
+192	R2	latinworks28wycl=1 | johnwiclifspole01wyclgoog=1 | tesseract=1l		3	accept
+193	R5	latinworks28wycl=inserted | johnwiclifspole01wyclgoog=inserted | tesseract=inserted		3	plate
+194	R5	latinworks28wycl=aboue | johnwiclifspole01wyclgoog=aboue | tesseract=aboue		3	plate
+196	EDGE	latinworks28wycl=a | johnwiclifspole01wyclgoog=a		2	accept
+197	EDGE	latinworks28wycl=27 | johnwiclifspole01wyclgoog=27		2	accept
+198	THIN	latinworks28wycl=cda | johnwiclifspole01wyclgoog=cda		2	plate
+199	EDGE	latinworks28wycl=25		1	accept
+200	EDGE	latinworks28wycl=confidit		1	accept
+201	THIN	latinworks28wycl=cdiea		1	plate
+202	THIN	latinworks28wycl=inquod		1	plate

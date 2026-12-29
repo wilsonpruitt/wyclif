@@ -101,6 +101,11 @@ META = {  # per volume: what the scaffold cannot derive
                                 label='De nova praevaricantia mandatorum', pilot='pilots/wyc-ecclesia-01a.md',
                                 # Polemical Works I, tract 3 (pp. 116-150), eight chapters; scrambled colophon in the column, p. 150
                                 sidenotes=False),
+    'triplici-vinculo': dict(work_la='De triplici vinculo amoris', work_en='On the Threefold Bond of Love',
+                             short='De tripl. vinc.', editor='Rudolf Buddensieg', year=1883,
+                             label='De triplici vinculo amoris', pilot='pilots/wyc-ecclesia-01a.md',
+                             # Polemical Works I, tract 4 (pp. 161-198), ten chapters; scrambled colophon in the column, p. 198
+                             sidenotes=False),
     'civ-dom-3a': dict(work_la='Tractatus de civili dominio, liber tercius', work_en='On Civil Lordship, Book III',
                        short='De civ. dom. III', editor='Johann Loserth', year=1903, label='De civili dominio III',
                        pilot='pilots/wyc-ecclesia-01a.md',

@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=in		1	accept
+1	THIN	latinworks28wycl=fme		1	plate
+2	EDGE	latinworks28wycl=temporis | tesseract=temporis		2	accept
+3	EDGE	latinworks28wycl=fidelis | tesseract=fidelis		2	accept
+40	R4a	latinworks28wycl=iesum | johnwiclifspole01wyclgoog=lesum | tesseract=iesum		3	accept
+41	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+61	R3	latinworks28wycl=patrie | johnwiclifspole01wyclgoog=patris | tesseract=patris		3	plate
+94	R2	latinworks28wycl=masculini | johnwiclifspole01wyclgoog=maszf | tesseract=maseulini		3	accept
+128	R3	latinworks28wycl=est | johnwiclifspole01wyclgoog=et | tesseract=est		3	plate
+138	R4	latinworks28wycl=et5 | johnwiclifspole01wyclgoog=et5 | tesseract=et		3	plate
+156	R2	latinworks28wycl=soror | johnwiclifspole01wyclgoog=sonir | tesseract=soror		3	accept
+165	R2	latinworks28wycl=persona | johnwiclifspole01wyclgoog=pe | tesseract=persona		3	accept
+178	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo		3	plate
+179	R4a	latinworks28wycl=iesu | johnwiclifspole01wyclgoog=lesu | tesseract=iesu		3	accept
+187	R4	latinworks28wycl=theo20 | johnwiclifspole01wyclgoog=theo | tesseract=theologus		3	plate
+188	R2	latinworks28wycl=logus | johnwiclifspole01wyclgoog=gus | tesseract=∅		3	accept
+192	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+195	THIN	latinworks28wycl=fidelium7		1	plate
+196	EDGE	latinworks28wycl=quos		1	accept

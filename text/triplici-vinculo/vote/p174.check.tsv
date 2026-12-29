@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=dictum		1	accept
+1	EDGE	latinworks28wycl=est		1	accept
+2	THIN	latinworks28wycl=insuper0		1	plate
+3	EDGE	latinworks28wycl=quod | tesseract=quod		2	accept
+4	EDGE	latinworks28wycl=omnes | tesseract=omnes		2	accept
+5	THIN	latinworks28wycl=hee | tesseract=hee		2	plate
+11	R3	latinworks28wycl=sicuti | johnwiclifspole01wyclgoog=gicut | tesseract=sicut		3	plate
+13	R2	latinworks28wycl=phariseorum16 | johnwiclifspole01wyclgoog=pharigeonun | tesseract=phariseorum		3	accept
+40	R2	latinworks28wycl=3e | johnwiclifspole01wyclgoog=3 | tesseract=3		3	accept
+41	R2	latinworks28wycl=et2i | johnwiclifspole01wyclgoog=et | tesseract=et		3	accept
+42	R5	latinworks28wycl=nicodemus | johnwiclifspole01wyclgoog=nicodemus | tesseract=nicodemus		3	plate
+46	R2	latinworks28wycl=secta | johnwiclifspole01wyclgoog=secta | tesseract=seoeta		3	accept
+60	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+63	R5	latinworks28wycl=predilexit | johnwiclifspole01wyclgoog=predilexit | tesseract=predilexit		3	plate
+64	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+83	R3	latinworks28wycl=persone | johnwiclifspole01wyclgoog=penone | tesseract=persone		3	plate
+162	R4	latinworks28wycl=nge | johnwiclifspole01wyclgoog=nge | tesseract=longe		3	plate
+170	THIN	latinworks28wycl=colarari | johnwiclifspole01wyclgoog=colarari		2	plate
+171	EDGE	latinworks28wycl=ut | johnwiclifspole01wyclgoog=ut		2	accept

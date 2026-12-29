@@ -1,0 +1,28 @@
+pos	rule	forms	support	voters	resolution
+1	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+6	R5	latinworks28wycl=indefectibiliter | johnwiclifspole01wyclgoog=indefectibiliter | tesseract=indefectibiliter		3	plate
+8	R2	latinworks28wycl=secundum | johnwiclifspole01wyclgoog=8ecuiidum | tesseract=secundum		3	accept
+23	R2	latinworks28wycl=nod | johnwiclifspole01wyclgoog=non | tesseract=non		3	accept
+24	R2	latinworks28wycl=est | johnwiclifspole01wyclgoog=eit | tesseract=est		3	accept
+30	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+38	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+54	R3	latinworks28wycl=ac | johnwiclifspole01wyclgoog=ac | tesseract=ae		3	plate
+59	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+70	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+89	DEL	latinworks28wycl=i | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+90	R2	latinworks28wycl=quia | johnwiclifspole01wyclgoog=quia | tesseract=∅		3	accept
+94	THIN	latinworks28wycl=uoluntate0 | tesseract=uoluntate		2	plate
+95	THIN	latinworks28wycl=et | tesseract=et		2	plate
+96	THIN	latinworks28wycl=hinc | tesseract=hinc		2	plate
+97	THIN	latinworks28wycl=mendicacio | tesseract=mendieacio		2	plate
+102	R5	latinworks28wycl=luc | johnwiclifspole01wyclgoog=luc | tesseract=luc		3	plate
+103	R3	latinworks28wycl=ls26c | johnwiclifspole01wyclgoog=18 | tesseract=187		3	plate
+116	R3	latinworks28wycl=hinc | johnwiclifspole01wyclgoog=hinc | tesseract=hine		3	plate
+121	R5	latinworks28wycl=philemd | johnwiclifspole01wyclgoog=philem | tesseract=philem		3	plate
+128	R5	latinworks28wycl=onesimo2 | johnwiclifspole01wyclgoog=onesimo | tesseract=onesimo		3	plate
+129	R3	latinworks28wycl=sifc | johnwiclifspole01wyclgoog=sit | tesseract=si		3	plate
+134	R3	latinworks28wycl=sit | johnwiclifspole01wyclgoog=mi | tesseract=sit		3	plate
+141	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+152	R3	latinworks28wycl=3033 | johnwiclifspole01wyclgoog=30 | tesseract=307		3	plate
+162	R3	latinworks28wycl=dederis | johnwiclifspole01wyclgoog=lederis | tesseract=dederis		3	plate
+171	EDGE	latinworks28wycl=saciatus | tesseract=saciatus		2	accept

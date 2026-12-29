@@ -1,0 +1,9 @@
+pos	rule	forms	support	voters	resolution
+45	R2	latinworks28wycl=nrandana | johnwiclifspole01wyclgoog=mundana | tesseract=mundana		3	accept
+47	R2	latinworks28wycl=non | johnwiclifspole01wyclgoog=xon | tesseract=non		3	accept
+73	R5	latinworks28wycl=cesare | johnwiclifspole01wyclgoog=cesare | tesseract=cesare		3	plate
+76	R3	latinworks28wycl=nec | johnwiclifspole01wyclgoog=nec | tesseract=nee		3	plate
+112	R3	latinworks28wycl=aliis | johnwiclifspole01wyclgoog=aliis | tesseract=alis		3	plate
+131	R2	latinworks28wycl=sed | johnwiclifspole01wyclgoog=8ed | tesseract=sed		3	accept
+160	R2	latinworks28wycl=moderate | johnwiclifspole01wyclgoog=∅ | tesseract=moderate		3	accept
+167	THIN	latinworks28wycl=ecclesiarum25		1	plate

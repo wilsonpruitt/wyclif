@@ -1,0 +1,14 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks28wycl=fidem3		1	plate
+7	R2	latinworks28wycl=aufferunt | johnwiclifspole01wyclgoog=aufienmt | tesseract=aufferunt		3	accept
+10	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+34	R3	latinworks28wycl=30 | johnwiclifspole01wyclgoog=30 | tesseract=305		3	plate
+55	R3	latinworks28wycl=65 | johnwiclifspole01wyclgoog=mendax | tesseract=mendax		3	plate
+56	DEL	latinworks28wycl=mendax6 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+105	R5	latinworks28wycl=ewangelizet | johnwiclifspole01wyclgoog=ewangelizet | tesseract=ewangelizet		3	plate
+110	R5	latinworks28wycl=ewangelizauimus | johnwiclifspole01wyclgoog=ewangelizauimus | tesseract=ewangelizauimus		3	plate
+119	R5	latinworks28wycl=ewangelizauerit | johnwiclifspole01wyclgoog=ewangelizauerit | tesseract=ewangelizauerit		3	plate
+121	R2	latinworks28wycl=iliud7 | johnwiclifspole01wyclgoog=iliud | tesseract=illud		3	accept
+131	R2	latinworks28wycl=integram | johnwiclifspole01wyclgoog=in5 | tesseract=integram		3	accept
+144	R5	latinworks28wycl=ewangelizauerit | johnwiclifspole01wyclgoog=ewangelizauerit | tesseract=ewangelizauerit		3	plate
+149	R2	latinworks28wycl=uel | johnwiclifspole01wyclgoog=uef | tesseract=uel		3	accept

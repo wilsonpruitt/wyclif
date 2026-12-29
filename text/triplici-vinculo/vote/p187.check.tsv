@@ -1,0 +1,9 @@
+pos	rule	forms	support	voters	resolution
+34	R4a	latinworks28wycl=iac | johnwiclifspole01wyclgoog=lac | tesseract=iac		3	accept
+35	R2	latinworks28wycl=1 | johnwiclifspole01wyclgoog=l | tesseract=1		3	accept
+52	R3	latinworks28wycl=nec | johnwiclifspole01wyclgoog=nec | tesseract=nee		3	plate
+65	R2	latinworks28wycl=tradicionibus | johnwiclifspole01wyclgoog=∅ | tesseract=tradieionibus		3	accept
+66	R2	latinworks28wycl=anticristi | johnwiclifspole01wyclgoog=∅ | tesseract=anticristi		3	accept
+67	HEAD	CAP. VIII.1			plate
+86	R4	latinworks28wycl=quamur | johnwiclifspole01wyclgoog=quamur | tesseract=loquamur		3	plate
+114	R5	latinworks28wycl=innuitiua | johnwiclifspole01wyclgoog=innuitiua | tesseract=innuitiua		3	plate

@@ -1,0 +1,47 @@
+pos	rule	forms	support	voters	resolution
+3	DEL	latinworks28wycl=36 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+29	R4a	latinworks28wycl=iesu | johnwiclifspole01wyclgoog=lesu | tesseract=iesu		3	accept
+46	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo		3	plate
+48	R5	latinworks28wycl=oneracionem | johnwiclifspole01wyclgoog=oneracionem | tesseract=oneracionem		3	plate
+60	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+75	R4	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristil | tesseract=cristus		3	plate
+86	R3	latinworks28wycl=spirituales | johnwiclifspole01wyclgoog=spirituale | tesseract=spirituales		3	plate
+101	R4a	latinworks28wycl=marc | johnwiclifspole01wyclgoog=marc | tesseract=mare		3	accept
+102	R2	latinworks28wycl=6 | johnwiclifspole01wyclgoog=g | tesseract=6		3	accept
+103	DEL	latinworks28wycl=r | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+105	R2	latinworks28wycl=8g | johnwiclifspole01wyclgoog=8 | tesseract=8		3	accept
+119	R5	latinworks28wycl=laboraie | johnwiclifspole01wyclgoog=laboraie | tesseract=laboraie		3	plate
+128	R2	latinworks28wycl=11 | johnwiclifspole01wyclgoog=u | tesseract=11		3	accept
+135	THIN	latinworks28wycl=stipendium | tesseract=stipendium		2	plate
+136	THIN	latinworks28wycl=uestrum | tesseract=uestrum		2	plate
+147	R2	latinworks28wycl=xam | johnwiclifspole01wyclgoog=nam | tesseract=nam		3	accept
+156	R5	latinworks28wycl=macedonia | johnwiclifspole01wyclgoog=macedonia | tesseract=macedonia		3	plate
+177	THIN	latinworks28wycl=plus59 | johnwiclifspole01wyclgoog=plus		2	plate
+178	EDGE	latinworks28wycl=quam | johnwiclifspole01wyclgoog=quam		2	accept
+179	EDGE	latinworks28wycl=40 | johnwiclifspole01wyclgoog=40		2	accept
+180	EDGE	latinworks28wycl=milia | johnwiclifspole01wyclgoog=milia		2	accept
+181	THIN	latinworks28wycl=librarumi		1	plate
+182	THIN	latinworks28wycl=acci35		1	plate
+183	THIN	latinworks28wycl=illiciarbrt		1	plate
+184	EDGE	latinworks28wycl=eliciar		1	accept
+185	THIN	latinworks28wycl=cde2		1	plate
+186	EDGE	latinworks28wycl=in		1	accept
+187	EDGE	latinworks28wycl=mar		1	accept
+188	THIN	latinworks28wycl=eiciaturfr		1	plate
+189	EDGE	latinworks28wycl=out		1	accept
+190	THIN	latinworks28wycl=ie		1	plate
+191	EDGE	latinworks28wycl=99		1	accept
+192	THIN	latinworks28wycl=negandnm		1	plate
+193	THIN	latinworks28wycl=scda		1	plate
+194	EDGE	latinworks28wycl=rogandum		1	accept
+195	EDGE	latinworks28wycl=e		1	accept
+196	EDGE	latinworks28wycl=37		1	accept
+197	EDGE	latinworks28wycl=deus		1	accept
+198	THIN	latinworks28wycl=ibcdu		1	plate
+199	EDGE	latinworks28wycl=dominus		1	accept
+200	THIN	latinworks28wycl=ie		1	plate
+201	EDGE	latinworks28wycl=38		1	accept
+202	EDGE	latinworks28wycl=periurem		1	accept
+203	THIN	latinworks28wycl=bdu		1	plate
+204	EDGE	latinworks28wycl=periurer		1	accept
+205	EDGE	latinworks28wycl=iec		1	accept

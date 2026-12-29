@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=quidam		1	accept
+1	THIN	latinworks28wycl=dicimt		1	plate
+8	R3	latinworks28wycl=egencias | johnwiclifspole01wyclgoog=egencia | tesseract=egencias		3	plate
+18	R2	latinworks28wycl=h | johnwiclifspole01wyclgoog=loh | tesseract=ioh		3	accept
+19	R2	latinworks28wycl=2c | johnwiclifspole01wyclgoog=2 | tesseract=2		3	accept
+27	R5	latinworks28wycl=innuitiua | johnwiclifspole01wyclgoog=innuitiua | tesseract=innuitiua		3	plate
+29	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+30	R5	latinworks28wycl=mendicassse | johnwiclifspole01wyclgoog=mendicassse | tesseract=mendieassse		3	plate
+50	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+71	R3	latinworks28wycl=factus | johnwiclifspole01wyclgoog=factus | tesseract=facetus		3	plate
+77	R2	latinworks28wycl=8e | johnwiclifspole01wyclgoog=8 | tesseract=8		3	accept
+86	R3	latinworks28wycl=ut | johnwiclifspole01wyclgoog=at | tesseract=ut		3	plate
+88	R5	latinworks28wycl=luc | johnwiclifspole01wyclgoog=luc | tesseract=luc		3	plate
+89	R2	latinworks28wycl=sed | johnwiclifspole01wyclgoog=8ed | tesseract=sed		3	accept
+94	R5	latinworks28wycl=declamatiua | johnwiclifspole01wyclgoog=declamatiua | tesseract=declamatiua		3	plate
+95	R3	latinworks28wycl=facta | johnwiclifspole01wyclgoog=facta | tesseract=7		3	plate
+136	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+159	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+171	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate

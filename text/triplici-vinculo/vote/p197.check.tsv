@@ -1,0 +1,9 @@
+pos	rule	forms	support	voters	resolution
+9	R2	latinworks28wycl=in5i | johnwiclifspole01wyclgoog=in | tesseract=in		3	accept
+53	R4a	latinworks28wycl=ierusalem | johnwiclifspole01wyclgoog=lerusalem | tesseract=lerusalem		3	accept
+70	R3	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=tunc | tesseract=tune		3	plate
+79	R4	latinworks28wycl=70tunc | johnwiclifspole01wyclgoog=otunc | tesseract=tune		3	plate
+93	R2	latinworks28wycl=tg0 | johnwiclifspole01wyclgoog=ut | tesseract=ut		3	accept
+99	R5	latinworks28wycl=ewangelizat | johnwiclifspole01wyclgoog=ewangelizat | tesseract=ewangelizat		3	plate
+108	R5	latinworks28wycl=ewangelizant | johnwiclifspole01wyclgoog=ewangelizant | tesseract=ewangelizant		3	plate
+137	R5	latinworks28wycl=conuenticulam | johnwiclifspole01wyclgoog=conuenticulam | tesseract=conuenticulam		3	plate

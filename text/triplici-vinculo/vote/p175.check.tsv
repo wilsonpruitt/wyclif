@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=notet | tesseract=notet		2	accept
+1	EDGE	latinworks28wycl=homo | tesseract=homo		2	accept
+2	EDGE	latinworks28wycl=longitudinem | tesseract=longitudinem		2	accept
+3	EDGE	latinworks28wycl=temporis | tesseract=temporis		2	accept
+4	EDGE	latinworks28wycl=secte | tesseract=secte		2	accept
+5	EDGE	latinworks28wycl=fratrum | tesseract=fratrum		2	accept
+23	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+55	R2	latinworks28wycl=non | johnwiclifspole01wyclgoog=don | tesseract=non		3	accept
+59	R3	latinworks28wycl=nec | johnwiclifspole01wyclgoog=nec | tesseract=nee		3	plate
+71	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+73	R2	latinworks28wycl=eis4i | johnwiclifspole01wyclgoog=m | tesseract=eis		3	accept
+115	R2	latinworks28wycl=earum | johnwiclifspole01wyclgoog=eanim | tesseract=earum		3	accept
+123	R2	latinworks28wycl=per | johnwiclifspole01wyclgoog=5r | tesseract=per		3	accept
+127	DEL	latinworks28wycl=m | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+177	THIN	latinworks28wycl=d		1	plate
+178	EDGE	latinworks28wycl=mentem		1	accept
+179	EDGE	latinworks28wycl=domini		1	accept

@@ -1,0 +1,7 @@
+# RESUME — Polemical Works I, tract 4 (`triplici-vinculo`; ed. Buddensieg 1883; B+)
+
+*Wilson 2026-12-29: "Go" for tracts 2–11 (≈10M tokens; Opus, Sonnet for transcription + connectives; book order; cost reported after each).
+Deploy HELD until the whole volume is done; pushes need his own OK.*
+
+- `latinworks28wycl`, leaf = page + 119. Tooling from `scripts/w3/port_tract.py`; ledger prefix **QD**.
+- 2B DONE 2026-12-29: 4 Sonnet ≈ 0.50M, both foot tiers copied; bplus queue 14, all read on the plate, all print = bt.

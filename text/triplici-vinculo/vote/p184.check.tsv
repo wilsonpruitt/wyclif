@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=tales		1	accept
+1	THIN	latinworks28wycl=sunt105		1	plate
+10	HEAD	CAP. VII.1			plate
+40	R3	latinworks28wycl=cui | johnwiclifspole01wyclgoog=cui | tesseract=eui		3	plate
+63	R5	latinworks28wycl=caiphas | johnwiclifspole01wyclgoog=caiphas | tesseract=caiphas		3	plate
+77	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+85	R3	latinworks28wycl=suis | johnwiclifspole01wyclgoog=sui | tesseract=suis		3	plate
+88	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+102	R2	latinworks28wycl=obligantur | johnwiclifspole01wyclgoog=ohlisimiliter | tesseract=obligantur		3	accept
+103	R2	latinworks28wycl=similiter | johnwiclifspole01wyclgoog=∅ | tesseract=similiter		3	accept
+106	R2	latinworks28wycl=siif | johnwiclifspole01wyclgoog=si | tesseract=si		3	accept
+133	R2	latinworks28wycl=sit | johnwiclifspole01wyclgoog=eit | tesseract=sit		3	accept
+155	EDGE	latinworks28wycl=nisi | johnwiclifspole01wyclgoog=nisi		2	accept
+156	EDGE	latinworks28wycl=incurrendo		1	accept

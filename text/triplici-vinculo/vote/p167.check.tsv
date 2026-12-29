@@ -1,0 +1,26 @@
+pos	rule	forms	support	voters	resolution
+11	R5	latinworks28wycl=adam | johnwiclifspole01wyclgoog=adam | tesseract=adam		3	plate
+33	R5	latinworks28wycl=abraham | johnwiclifspole01wyclgoog=abraham | tesseract=abraham		3	plate
+46	R5	latinworks28wycl=gen | johnwiclifspole01wyclgoog=gen | tesseract=gen		3	plate
+66	R5	latinworks28wycl=mesopotamiam | johnwiclifspole01wyclgoog=mesopotamiam | tesseract=mesopotamiam		3	plate
+69	R2	latinworks28wycl=domum32 | johnwiclifspole01wyclgoog=domiun | tesseract=domum		3	accept
+70	R5	latinworks28wycl=betuel | johnwiclifspole01wyclgoog=betuel | tesseract=betuel		3	plate
+81	R5	latinworks28wycl=laban | johnwiclifspole01wyclgoog=laban | tesseract=laban		3	plate
+82	R5	latinworks28wycl=awunculi | johnwiclifspole01wyclgoog=awunculi | tesseract=awuneuli		3	plate
+90	R5	latinworks28wycl=abraham | johnwiclifspole01wyclgoog=abraham | tesseract=abraham		3	plate
+100	R5	latinworks28wycl=gen | johnwiclifspole01wyclgoog=gen | tesseract=gen		3	plate
+102	DEL	latinworks28wycl=e | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+104	R5	latinworks28wycl=abraham | johnwiclifspole01wyclgoog=abraham | tesseract=abraham		3	plate
+106	R5	latinworks28wycl=sara | johnwiclifspole01wyclgoog=sara | tesseract=sara		3	plate
+109	R5	latinworks28wycl=abimelech | johnwiclifspole01wyclgoog=abimelech | tesseract=abimelech		3	plate
+119	R5	latinworks28wycl=gen | johnwiclifspole01wyclgoog=gen | tesseract=gen		3	plate
+120	R3	latinworks28wycl=240 | johnwiclifspole01wyclgoog=24 | tesseract=247		3	plate
+127	R5	latinworks28wycl=rebecce61 | johnwiclifspole01wyclgoog=rebecce | tesseract=rebecce		3	plate
+132	R5	latinworks28wycl=mosaica | johnwiclifspole01wyclgoog=mosaica | tesseract=mosaiea		3	plate
+134	R2	latinworks28wycl=tali | johnwiclifspole01wyclgoog=tak | tesseract=tali		3	accept
+141	DEL	latinworks28wycl=33 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+142	DEL	latinworks28wycl=h | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+166	R3	latinworks28wycl=consocii | johnwiclifspole01wyclgoog=consocii | tesseract=consoci		3	plate
+169	R5	latinworks28wycl=gen | johnwiclifspole01wyclgoog=gen | tesseract=gen		3	plate
+170	R3	latinworks28wycl=2 | johnwiclifspole01wyclgoog=2 | tesseract=27		3	plate
+171	DEL	latinworks28wycl=1 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept

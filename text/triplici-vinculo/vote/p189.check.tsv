@@ -1,0 +1,29 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=uniuersalia		1	accept
+1	EDGE	latinworks28wycl=21		1	accept
+6	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+9	R5	latinworks28wycl=indiuiduatas | johnwiclifspole01wyclgoog=indiuiduatas | tesseract=indiuiduatas		3	plate
+11	R5	latinworks28wycl=improporcione | johnwiclifspole01wyclgoog=improporcione | tesseract=improporeione		3	plate
+25	R2	latinworks28wycl=collisorum | johnwiclifspole01wyclgoog=couisoraro | tesseract=collisorum		3	accept
+39	R5	latinworks28wycl=exod | johnwiclifspole01wyclgoog=exod | tesseract=exod		3	plate
+40	R3	latinworks28wycl=28k | johnwiclifspole01wyclgoog=12 | tesseract=125		3	plate
+44	R2	latinworks28wycl=comminuetis2t | johnwiclifspole01wyclgoog=∅ | tesseract=comminuetis		3	accept
+47	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+76	THIN	latinworks28wycl=sunt | johnwiclifspole01wyclgoog=sunt		2	plate
+77	THIN	latinworks28wycl=sanande6 | johnwiclifspole01wyclgoog=oganande		2	plate
+78	THIN	latinworks28wycl=modo | johnwiclifspole01wyclgoog=modo		2	plate
+79	THIN	latinworks28wycl=quo | johnwiclifspole01wyclgoog=quo		2	plate
+80	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+82	R2	latinworks28wycl=marc55 | johnwiclifspole01wyclgoog=marc | tesseract=mare		3	accept
+93	R3	latinworks28wycl=iudeis | johnwiclifspole01wyclgoog=ludeis | tesseract=iudeis		3	plate
+112	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+119	R2	latinworks28wycl=tam | johnwiclifspole01wyclgoog=tyn | tesseract=tam		3	accept
+125	R2	latinworks28wycl=sed | johnwiclifspole01wyclgoog=8ed | tesseract=sed		3	accept
+133	R3	latinworks28wycl=loquitur | johnwiclifspole01wyclgoog=quitur | tesseract=loquitur		3	plate
+180	THIN	latinworks28wycl=u		1	plate
+181	EDGE	latinworks28wycl=33		1	accept
+182	THIN	latinworks28wycl=k		1	plate
+183	THIN	latinworks28wycl=u		1	plate
+184	EDGE	latinworks28wycl=461		1	accept
+185	THIN	latinworks28wycl=u		1	plate
+186	EDGE	latinworks28wycl=15		1	accept

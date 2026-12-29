@@ -1,0 +1,13 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=sit | tesseract=sit		2	accept
+1	EDGE	latinworks28wycl=premium | tesseract=premium		2	accept
+2	EDGE	latinworks28wycl=uirtutis | tesseract=uirtutis		2	accept
+3	EDGE	latinworks28wycl=et | tesseract=et		2	accept
+4	THIN	latinworks28wycl=secimdum | tesseract=secundum		2	plate
+82	R2	latinworks28wycl=ih | johnwiclifspole01wyclgoog=in | tesseract=in		3	accept
+84	R2	latinworks28wycl=sunfr5 | johnwiclifspole01wyclgoog=sunt | tesseract=sunt		3	accept
+87	R2	latinworks28wycl=simt6 | johnwiclifspole01wyclgoog=sunt | tesseract=sunt		3	accept
+155	R2	latinworks28wycl=assunirito | johnwiclifspole01wyclgoog=assumpto | tesseract=assumpto		3	accept
+157	R5	latinworks28wycl=deut | johnwiclifspole01wyclgoog=deut | tesseract=deut		3	plate
+158	R2	latinworks28wycl=5ie | johnwiclifspole01wyclgoog=4 | tesseract=4		3	accept
+180	R5	latinworks28wycl=hee | johnwiclifspole01wyclgoog=hee | tesseract=hee		3	plate

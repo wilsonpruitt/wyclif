@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+13	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+16	R2	latinworks28wycl=10fc | johnwiclifspole01wyclgoog=10 | tesseract=10		3	accept
+35	R2	latinworks28wycl=non | johnwiclifspole01wyclgoog=nod | tesseract=non		3	accept
+39	R5	latinworks28wycl=condicionatus | johnwiclifspole01wyclgoog=condicionatus | tesseract=condicionatus		3	plate
+54	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+66	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+78	R5	latinworks28wycl=saulem | johnwiclifspole01wyclgoog=saulem | tesseract=saulem		3	plate
+108	R2	latinworks28wycl=biemiiimi73 | johnwiclifspole01wyclgoog=biennium | tesseract=biennium		3	accept
+153	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+158	R5	latinworks28wycl=dignificandum | johnwiclifspole01wyclgoog=dignificandum | tesseract=dignificandum		3	plate
+164	R3	latinworks28wycl=sic7y | johnwiclifspole01wyclgoog=sic | tesseract=ic		3	plate
+170	R2	latinworks28wycl=honnni | johnwiclifspole01wyclgoog=homini | tesseract=homini		3	accept
+182	THIN	latinworks28wycl=k | johnwiclifspole01wyclgoog=3		2	plate
+183	THIN	latinworks28wycl=u | johnwiclifspole01wyclgoog=∅		2	plate
+184	THIN	latinworks28wycl=381 | johnwiclifspole01wyclgoog=∅		2	plate
+185	EDGE	latinworks28wycl=lac | johnwiclifspole01wyclgoog=lac		2	accept
+186	EDGE	latinworks28wycl=2 | johnwiclifspole01wyclgoog=2		2	accept
+187	EDGE	latinworks28wycl=2 | johnwiclifspole01wyclgoog=2		2	accept
+188	THIN	latinworks28wycl=f		1	plate

@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks28wycl=que2e		1	plate
+1	EDGE	latinworks28wycl=ex		1	accept
+2	EDGE	latinworks28wycl=ypocrisi		1	accept
+3	THIN	latinworks28wycl=iime		1	plate
+36	THIN	latinworks28wycl=duplicitas | johnwiclifspole01wyclgoog=duplicitas		2	plate
+37	THIN	latinworks28wycl=fundamentum | johnwiclifspole01wyclgoog=fiindamentum		2	plate
+84	R3	latinworks28wycl=colorantes | johnwiclifspole01wyclgoog=colorante | tesseract=colorantes		3	plate
+94	R3	latinworks28wycl=quod | johnwiclifspole01wyclgoog=quid | tesseract=quod		3	plate
+101	R5	latinworks28wycl=lazarus | johnwiclifspole01wyclgoog=lazarus | tesseract=lazarus		3	plate
+107	R5	latinworks28wycl=abrahe | johnwiclifspole01wyclgoog=abrahe | tesseract=abrahe		3	plate
+112	R5	latinworks28wycl=luc57 | johnwiclifspole01wyclgoog=luc | tesseract=luc		3	plate
+118	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo		3	plate
+120	R3	latinworks28wycl=commendatus | johnwiclifspole01wyclgoog=commendatu | tesseract=commendatus		3	plate
+123	R5	latinworks28wycl=luc | johnwiclifspole01wyclgoog=luc | tesseract=luc		3	plate
+125	R2	latinworks28wycl=illnd2 | johnwiclifspole01wyclgoog=illud | tesseract=illud		3	accept
+170	THIN	latinworks28wycl=commendata5		1	plate

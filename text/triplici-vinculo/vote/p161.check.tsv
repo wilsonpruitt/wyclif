@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks28wycl=ie		1	plate
+4	R5	latinworks28wycl=plexitic | johnwiclifspole01wyclgoog=plexitic | tesseract=plexitie		3	plate
+5	R5	latinworks28wycl=tuscatarc | johnwiclifspole01wyclgoog=tuscatarc | tesseract=tuscatare		3	plate
+7	R5	latinworks28wycl=temsep | johnwiclifspole01wyclgoog=temsep | tesseract=temsep		3	plate
+8	R5	latinworks28wycl=snido | johnwiclifspole01wyclgoog=snido | tesseract=snido		3	plate
+9	R5	latinworks28wycl=sps | johnwiclifspole01wyclgoog=sps | tesseract=sps		3	plate
+11	HEAD	CAP. I.			plate
+13	R3	latinworks28wycl=ii | johnwiclifspole01wyclgoog=ii | tesseract=tria		3	plate
+14	R4	latinworks28wycl=2tria | johnwiclifspole01wyclgoog=rria | tesseract=∅		3	plate
+26	R5	latinworks28wycl=consangwineitatis | johnwiclifspole01wyclgoog=consangwineitatis | tesseract=consangwineitatis		3	plate
+28	R2	latinworks28wycl=affini | johnwiclifspole01wyclgoog=afbniitatis | tesseract=affini		3	accept
+29	R2	latinworks28wycl=tatis | johnwiclifspole01wyclgoog=∅ | tesseract=tatis		3	accept
+52	R2	latinworks28wycl=autem | johnwiclifspole01wyclgoog=autera | tesseract=autem		3	accept
+54	R5	latinworks28wycl=correspondenciam | johnwiclifspole01wyclgoog=correspondenciam | tesseract=correspondeneiam		3	plate
+59	DEL	latinworks28wycl=6 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+69	R5	latinworks28wycl=correspondenciam | johnwiclifspole01wyclgoog=correspondenciam | tesseract=correspondeneiam		3	plate
+82	R5	latinworks28wycl=correspondenciam | johnwiclifspole01wyclgoog=correspondenciam | tesseract=correspondenciam		3	plate

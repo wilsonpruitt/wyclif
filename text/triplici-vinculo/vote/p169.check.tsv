@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+0	HEAD	cap. m*			plate
+2	EDGE	latinworks28wycl=tercium | johnwiclifspole01wyclgoog=tercium		2	accept
+3	EDGE	latinworks28wycl=autem | johnwiclifspole01wyclgoog=autem		2	accept
+4	EDGE	latinworks28wycl=uinculum | johnwiclifspole01wyclgoog=uinculum		2	accept
+10	R3	latinworks28wycl=tres | johnwiclifspole01wyclgoog=tre | tesseract=ires		3	plate
+48	DEL	latinworks28wycl=h | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+85	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+87	R2	latinworks28wycl=10rf | johnwiclifspole01wyclgoog=10 | tesseract=10		3	accept
+103	R3	latinworks28wycl=eti | johnwiclifspole01wyclgoog=et | tesseract=et		3	plate
+124	R3	latinworks28wycl=plus | johnwiclifspole01wyclgoog=pluu | tesseract=plus		3	plate
+133	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+134	R3	latinworks28wycl=est | johnwiclifspole01wyclgoog=et | tesseract=est		3	plate
+136	R4a	latinworks28wycl=ioh | johnwiclifspole01wyclgoog=loh | tesseract=loh		3	accept
+145	DEL	latinworks28wycl=r | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+148	R4	latinworks28wycl=legistei5r | johnwiclifspole01wyclgoog=legiste | tesseract=legiste77		3	plate
+165	EDGE	latinworks28wycl=practizarent | tesseract=practizarent		2	accept
