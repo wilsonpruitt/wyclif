@@ -155,6 +155,15 @@ close-out readers were run.
 counted: ≈ 10.33M ≈ 45k per page, B+ Latin included (estimate 10M, approved to 10.5M). With tract 1: **the volume ≈ 13.2M**. What
 saved: pairing the final checks of two to four short tracts under one checker; one ledger check per tract, at the end.
 
+**Scoped, not started: *Polemical Works* II (`latinworks29wycl`; 2026-12-29).** Fifteen pieces, XII–XXVI, text on about 230 of
+pp. 385–714 (paging runs on from volume I), ≈ 43,000 Latin words (OCR count calibrated on volume I; ±10%), three quarters of
+volume I. XII De solutione Satanae 391–400 · XIII De mendaciis fratrum 405–406 · XIV Descriptio fratris 409 (one sentence) · XV De
+daemonio meridiano 417–425 · XVI De duobus generibus haereticorum 431–432 · XVII De religionibus vanis monachorum 437–440 ·
+XVIII De perfectione statuum 449–482 · XIX De religione privata I 491–518 · XX De religione privata II 524–536 · XXI De citationibus
+frivolis 546–564 · XXII De dissensione paparum 570–576 · XXIII Cruciata 588–632 · XXIV De Christo et suo adversario Antichristo
+653–692 · XXV De contrarietate duorum dominorum 698–713 · XXVI Quattuor imprecationes 713–714. ⚠ XIX: Buddensieg doubts it is
+Wyclif's (pp. 486–488). Estimate ≈ 10–11.5M (230 per Latin word; more tracts, so more set-up). Waiting on "which model, and go?".
+
 At that rate: **Tier 1 (~4,400 pp.) ≈ 215M; whole corpus (~12,000 pp.) ≈ 590M.** That is ~10× the
 estimate below. Why it is higher:
 - NOT the context files: measured 2026-09-29, card ~2k + glossary ~6k + scaffold 3–9k = ~11–17k tokens per
