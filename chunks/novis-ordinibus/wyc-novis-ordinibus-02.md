@@ -69,7 +69,7 @@ And the faith teaches us to grant that no one shall be perpetually punished exce
 
 [^7]: **S/C.** *Consensus*: six kinds, by working with the sinner, defending, counselling, authorizing, not helping and not rebuking. The scribe of β ends his copy with a verse on them: *Consentit cooperans, defendens, consilium dans, Ac auctorisans, non iuvans, non reprehendens* (LEDGER QH02-2). *Differendo* is putting off, and not refusing.
 
-[^8]: **S/C.** Eli: 1 Sam. 2:12–25 and 3:13. *Factus est humana species*: Christ took the nature common to all men, and so is, in a manner, the race that sinned; it is the realist reading of Porphyry's saying in chapter 1. *Summe … criminibus est* is β; Eγ have only *summe est punitus*, "was punished in the highest degree".
+[^8]: **S/C.** Eli: 1 Kings 2:12–25 and 3:13 (1 Samuel in modern Bibles). *Factus est humana species*: Christ took the nature common to all men, and so is, in a manner, the race that sinned; it is the realist reading of Porphyry's saying in chapter 1. *Summe … criminibus est* is β; Eγ have only *summe est punitus*, "was punished in the highest degree".
 
 [^9]: **C.** *Cum Cristus elongancius*: Christ was further removed from the guilt than any wayfarer, and yet was punished. *Penarum* is taken with *proporcionabiliter*, "in proportion to". *Plebi* here is God's people, not the commons as an estate.
 

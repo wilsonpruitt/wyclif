@@ -49,6 +49,7 @@ construal ("Buddensieg's summary").
 ## Settled in this tract, wave by wave
 
    Wave lines (added by coord.py):
+   **Wave 1 (01–03, whole tract):** *sophisma* sophism; *exercitus* army, *armatura* armament / armour; *secundum partem* as to a part; *participare* partake; *affeccio superaddita* affection added over and above; six kinds of *consensus*; *exteri* outsiders; *ludus estivus tortorum* summer game of the torturers; emendation 331.11 *iudicio*.
 
 ## The job
 
