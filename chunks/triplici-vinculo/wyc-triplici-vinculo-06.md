@@ -12,80 +12,107 @@ witnesses: [johnwiclifspole01wyclgoog, latinworks28wycl, tesseract]
 check: "785 words; 778 confirmed by Fordham or the vote; 6 runs stood by rule (both witnesses garbled); 1 read on the plate (see Transcription notes)"
 italics: none
 plates: "archive.org latinworks28wycl, leaves n298–n303 (printed p. = leaf − 119)"
-status: draft
+status: translated
 ---
 
-# *De triplici vinculo amoris*, chapter 6: [TITLE]
+# *De triplici vinculo amoris*, chapter 6: the four sects are contrary to the sect of Christ: they add their rules to the law of God, and take away from it
 
 ## ¶1 · 179.15–180.3
 
 > [p. 179] Sed cum conversantes, quorum opera et gesta sunt eis cognita, non debent ipsa² accipere tamquam neutra, videtur considerandum sollicite, quod iste quatuor sunt³ contrarie secte Cristi.⁴ Qui⁵ autem ex gracia habent⁶ in fine dierum suorum resipiscenciam, quod tam ingrate deserunt⁷ sectam Cristi et quod fuerunt involuti tot erroribus, nullus debet temere diffinire.⁸ Sed licet arguere, quod una pars sit magis probabilis⁹ propter maiora pericula precavenda [p. 180] semper tenendo fidem scripture ut¹⁰ basim et veritates condicionatas, quod si tales sic¹¹ vel sic discesserint,¹² tunc sunt salvati in beatitudine¹³ vel dampnati.
 
-[ENGLISH]
+But since those who live among them, to whom their works and deeds are known, ought not to take these as [neutral]{g:neutra}, it seems that this is to be carefully considered: that these four are contrary to the [sect of Christ]{g:secta-cristi}.[^1] And who of them by [grace]{g:gracia} have, at the end of their days, repentance that they so ungratefully desert the sect of Christ, and that they were wrapped in so many errors, no one ought rashly to define. But it is lawful to argue that one side is more probable, because of the greater dangers that are to be guarded against, [180] always holding the faith of scripture as a base, and conditional truths: that if such men have departed in this way or in that, then they are saved in blessedness, or damned.
 
 ## ¶2 · 180.4–180.15
 
 > [p. 180] Videtur ergo, quod iste quatuor secte et specialiter secta¹⁴ fratrum de dampnacionis periculo¹⁵ sunt suspecte, quia iuxta dicta¹⁶ superius non in toto corpore sacre scripture¹⁷ vel topice sunt fundate et tunc erunt¹⁸ fures et latrones, tamquam aborigines in ecclesia condempnande et ille, cui evidet,¹⁹ quod in²⁰ fine ab istis erroribus resipiscunt,²¹ habet evidenciam, quod iste secte et persone earum sunt infallibiliter condempnande et sic nullum aut paucum²² honorem facit²³ hiis sectis vel principibus eorundem, licet multum honorarent²⁴ illos, dum sectas illas novellas desererent et caperent fideliter sectam Cristi. Et genus perfeccionis²⁵ laudabilis,²⁶ latens in istis personis, quas reputamus reprobas, honoramus²⁷ ut naturam humanam et subtilitatem ingenii, laudamus supra bestias in dampnatis.
 
-[ENGLISH]
+It seems, then, that these four [sects]{g:secta}, and specially the sect of the [friars]{g:fratres}, are suspect of the danger of [damnation]{g:dampnacio}, because, according to what was said above, they are not [founded]{g:fundare} in the whole body of sacred scripture, nor topically; and then they will be [thieves and robbers]{g:latro}, to be condemned as aborigines in the [church]{g:ecclesia}.[^2] And he to whom it is evident that at the end they repent of these errors has [evidence]{g:evidencia} that these sects and their persons are infallibly to be condemned; and so he does no honour, or little, to these sects or to their princes, although they would greatly honour those men, provided that these deserted those newer sects and faithfully took up the sect of Christ.[^3] And the kind of praiseworthy perfection that lies hidden in these persons, whom we reckon reprobate, we honour, as we do human nature; and subtlety of wit we praise, above the beasts, in the damned.[^4]
 
 ## ¶3 · 180.16–181.2
 
 > [p. 180] Et sic intelligunt²⁸ quidam illud I Pet. 2: omnes honorate, sed equivocum valde est hoc individuum secundum racionem sibi propriam²⁹ honorare³⁰ et genus vel racionem consequentem in ipso absconditam honorare.³¹ Ideo dicunt periti logici, quod non repugnat eandem personam secundum racionem³² unam contempnere et secundum aliam honorare,³³ cum secundum peritos³⁴ philosophos honor [p. 181] sit premium virtutis et secundum theologos omnis prescitus est contemptibilis³⁵ secundum quod est proditor dei sui.
 
-[ENGLISH]
+And so some understand that text of 1 Peter 2: "[Honour]{g:honorificare} all men." Now it is a very equivocal thing to honour this [individual]{g:individuum} according to the [aspect]{g:racio} proper to him, and to honour the genus, or a consequent aspect, hidden in him. Therefore skilled logicians say that it is not [incompatible]{g:repugnare} to despise the same [person]{g:persona} according to one aspect and to honour him according to another, since, according to skilled philosophers, honour [181] is the reward of [virtue]{g:virtus}, and, according to the theologians, everyone [foreknown]{g:prescitus} is contemptible insofar as he is a [traitor]{g:proditor} to his God.[^5]
 
 ## ¶4 · 181.3–181.9
 
 > [p. 181] Sed dimissis istis aliis³⁶ addenda videtur alia racio, que dat fidem fidelibus, ut despiciant³⁷ istas sectas et specialiter quartam sectam fratrum, que videtur cum fundacione maiori³⁸ et subtiliori³⁹ cautela⁴⁰ dyaboli introducta.⁴¹ Nam non licet aliquid legi dei⁴² superaddere vel subtrahere,⁴³ quo inficiat⁴⁴ vel diminuat illam legem. Sed sic faciunt omnes iste secte, et fratrum specialiter, ergo de tanto sunt odibiles legi dei.
 
-[ENGLISH]
+But, these other things being dismissed, it seems that another reason is to be added, which gives the faithful faith, that they should despise these sects, and specially the fourth sect, of the friars, which seems to have been brought in with a greater foundation and a subtler [wile]{g:cautela} of the devil.[^6] For it is not lawful to add anything to [God's law]{g:lex-dei}, or to take anything away, whereby one may [infect]{g:inficere} or diminish that law. Now all these sects do so, and that of the friars specially; therefore they are to that extent hateful to God's law.
 
 ## ¶5 · 181.10–181.14
 
 > [p. 181] Ex quo sequitur, si in isto sunt⁴⁵ pertinaces, quod sunt⁴⁶ manifesti heretici.⁴⁷ Omnes enim observant et defendunt suas regulas,⁴⁸ ac si forent lex dei, sed manifestum est, quod ab hac lege deficiunt, cum aliter non forent a superioribus, ut papis, taliter⁴⁹ confirmande.
 
-[ENGLISH]
+From which it follows, if they are pertinacious in this, that they are manifest heretics. For they all observe and defend their rules as if they were God's law; but it is manifest that these fall short of that law, since otherwise they would not have to be confirmed in such a way by superiors, such as [popes]{g:papa}.
 
 ## ¶6 · 181.15–182.7
 
 > [p. 181] Ideo videtur, quod superaddunt tamquam⁵⁰ sibi⁵¹ equivalens legi dei⁵² nec aliter specialiter observarent suam regulam, sed indifferenter foret a cristiano quolibet observanda. Cui sentencie secte iste contradicunt reciproce, et contradicit⁵³ patule fides Cristi. Unde pro assumpto scribitur Deut. 4:⁵⁴ non addetis⁵⁵ ad verbum, quod ego⁵⁶ vobis loquor, nec auferetis ex⁵⁷ eo, et idem 12 in fine, ubi manifestum est, quod hee secte addunt ad verbum domini tamquam [p. 182] fidem, nec dubium, quin⁵⁸ a verbis suis aufferunt effectualiter observanda,⁵⁹ cum ex fide scripture⁶⁰ sit tota capacitas hominis occupanda. Ipsi autem superaddunt novas regulas, quas diligencius quam fidem ewangelicam se asserunt servaturos⁶¹ et Prov. 30⁶² sic scribitur: omnis sermo domini ignitus clipeus est omnibus sperantibus in se, nec⁶³ addas quidquam verbis illius, ne arguaris⁶⁴ inveniarisque⁶⁵ mendax.⁶⁶
 
-[ENGLISH]
+Therefore it seems that they add [their rule] over and above, as a thing equivalent, for them, to God's law; nor would they otherwise observe their own rule specially, but it would be for any Christian to observe indifferently. And this [teaching]{g:sentencia} these sects contradict in their turn, and the faith of Christ plainly contradicts it.[^7] Hence for the [assumption]{g:assumptum} it is written in Deuteronomy 4: "You shall not add to the word that I speak to you, neither shall you take away from it"; and the same in chapter 12, at the end. There it is manifest that these sects add to the Lord's word, as [182] faith; nor is there doubt that they effectually take away from his words things that are to be observed, since, [from the faith of scripture]{g:ex-fide}, the whole capacity of man is to be [occupied]{g:occupare}. But they add new rules over and above, which they assert that they will keep more diligently than the gospel faith; and in Proverbs 30 it is written thus: "Every word of the Lord, fire tried, is a buckler to all that hope in him; neither add thou any thing to his words, lest thou be reproved and found a liar."[^8]
 
 ## ¶7 · 182.8–182.19
 
 > [p. 182] Quamvis autem glosa consona posset⁶⁷ addi verbis domini⁶⁸ et alie veritates extranee a lege domini possunt dici, tamen blasphemum est asserere quidquam contrarium illis⁶⁹ addi⁷⁰ vel pacificari illis in auctoritate aliam extraneam veritatem. Et ad idem vadit Pauli sentencia Gal. 1: sed licet nos⁷¹ aut angelus de celo ewangelizet vobis preter quam quod⁷² ewangelizavimus vobis, anathema sit, et sequitur: si quis vobis⁷³ ewangelizaverit preter illud,⁷⁴ quod accepistis, anathema sit, ubi patet, apostolum intendere, quod integram fidem catholicam⁷⁵ illis sicut aliis gentibus predicarunt; intelligit⁷⁶ eciam per ‘aliud quam ewangelizaverit⁷⁷ illi populo’⁷⁸ contrarium sentencie vel⁷⁹ ab illa extraneum, quam illi populo predicavit.
 
-[ENGLISH]
+And although a [gloss]{g:glosa} in harmony with them could be added to the Lord's words, and other truths that are [strange]{g:extraneus} to the Lord's law can be spoken, yet it is [blasphemous]{g:blasphemia} to assert that anything contrary to them is added, or that another, strange truth is [put on a level]{g:parificari} with them in [authority]{g:auctoritas}.[^9] And Paul's teaching goes to the same point in Galatians 1: "But though we, or an angel from heaven, preach a gospel to you besides that which we have preached to you, let him be [anathema]{g:anathema}"; and it follows: "If any one preach to you a gospel, besides that which you have received, let him be anathema." There it is clear that the apostle [maintains]{g:intendere} that they preached the whole catholic faith to them, as to the other gentiles; he also [means by]{g:intelligere-per} "something other than he preached to that people" what is contrary to the teaching which he preached to that people, or strange to it.
 
 ## ¶8 · 182.20–183.12
 
 > [p. 182] Et cum patet, quod fratrum regula et regule alie in illis sectis [p. 183] noviter introducte sunt ad illum⁸⁰ sensum alie, quam ewangelizacio ab apostolo⁸¹ predicata, ymo presumpta⁸² parificari⁸³ ewangeliis apostolicis⁸⁴ et sub tanta pena⁸⁵ illis hominibus observanda, videtur, quod sunt contrarie fidei scripture apostoli in hac parte. Et Apoc. ultimo fides scripture sic loquitur: si quis apposuerit ad hoc,⁸⁶ apponet deus super illum plagas scriptas⁸⁷ in libro isto, si⁸⁸ quis diminuerit⁸⁹ de verbis libri prophecie huius, aufferet deus partem eius de libro vite. Sed creditur⁹⁰ ex facto⁹¹ patente, quod secte iste addunt fabulas mendaces⁹² tamquam propheticas,⁹³ ut Apokalipsim domini observandas.⁹⁴ Sed quis dubitat, quin tunc sunt secte iste,⁹⁵ ut hic dicitur, puniende et⁹⁶ pari evidencia, qua sic addunt vel minuunt a parte aliqua⁹⁷ legis domini dei?⁹⁸
 
-[ENGLISH]
+And since it is clear that the friars' rule and the other rules in those sects, [183] newly brought in, are, to that sense, other than the [preaching of the gospel]{g:ewangelisacio} preached by the apostle, indeed are presumed to be put on a level with the apostolic gospels, and to be observed by those men under so great a penalty, it seems that they are contrary in this part to the faith of the apostle's scripture.[^10] And in the last chapter of the Apocalypse the faith of scripture speaks thus: "If any man shall add to this, God shall add unto him the plagues written in this book; if any man shall take away from the words of the book of this prophecy, God shall take away his part out of the book of life." Now it is believed from the plain fact that these sects add lying fables as prophetic, to be observed as the Apocalypse of the Lord. But who doubts that then these sects are to be punished as is said here, and on the like evidence, by which they thus add to, or diminish from, any part of the law of the Lord God?
 
 ## ¶9 · 183.13–183.17
 
 > [p. 183] Cum ergo regule⁹⁹ sue sunt tam enormiter addite¹⁰⁰ legi dei et sue observancie innuunt alia subtrahenda, manifeste videtur, quod sunt effectualiter contrarie legi dei,¹⁰¹ et sic secte iste videntur esse¹⁰² manifeste heretice, cum effectualiter parificant, sed blaspheme, patronorum¹⁰³ suorum regulas regulis salvatoris.
 
-[ENGLISH]
+Since, then, their rules are so enormously added to God's law, and their [observances]{g:observancia} imply that other things are to be taken away, it manifestly seems that they are effectually contrary to God's law; and so these sects seem to be manifestly heretical, since they effectually, but blasphemously, put the rules of their [patrons]{g:patronus} on a level with the rules of the Saviour.
 
 ## ¶10 · 183.18–183.19
 
 > [p. 183] Et idem¹⁰⁴ videtur de presumptis suis eleccionibus, quibus postposito mandato domini preferunt minus bonum.
 
-[ENGLISH]
+And the same seems true of their presumptuous [choices]{g:eleccio}, by which, the Lord's commandment being [set aside]{g:postponere}, they prefer the lesser good.
 
 ## ¶11 · 184.1–184.2
 
 > [p. 184] Tales sunt¹⁰⁵ multe evidencie fideles, que¹⁰⁶ racionabiliter despicerent istas sectas.
 
-[ENGLISH]
+Such are the many faithful pieces of evidence which would with reason despise these sects.[^11]
 
 ## Notes
+
+[^1]: **C.** *Conversantes*: those who live their life among the sects, and so know them; the relative *quorum* is loosely attached, and *eis* is taken of the *conversantes*. *Iste quatuor*: the sects (Buddensieg; so Dα in full). Against the reserve of chapter 5 Wyclif sets what is known from their works.
+
+[^2]: **S/C.** *Superius*: chapter 4, 174–175, and with it the whole of *De fundatione sectarum* (Buddensieg; LEDGER QD06-1). *Topice*: by a probable argument; "topically" goes with *fundate*. *Aborigines*: a rare word, kept; the sense seems to be men with no known origin in the church, who did not enter by the door. John 10:1 and 8.
+
+[^3]: **T/C.** *In fine*: so BCE, "at the end they repent": their repentance itself would show the sects condemned. Dα have *non in fine*, "that they do not repent at the end", which gives an easier sense. *Honorarent* has no expressed subject; E has the singular, "he would greatly honour".
+
+[^4]: **C.** The print has a comma before *laudamus*. The construal makes two parallel clauses, "we honour … we praise"; *subtilitatem ingenii* could instead stand beside *naturam humanam* as an object of *honoramus*. D has *laudantes*, "praising", for *laudabilis*.
+
+[^5]: **S/C/G.** 1 Pet. 2:17. *Honor … premium virtutis*: Aristotle, *Nicomachean Ethics* 4.3, 1123b35; to be checked (LEDGER QD06-2). *Prescitus*, "the foreknown": Wyclif's term for those whom God foreknows will be damned. *Racio* (CONTEXTUAL): here the aspect under which a man is honoured. *Consequentem*: an aspect that follows on the genus.
+
+[^6]: **T/S.** *Maiori et subtiliori*: BD have nominatives, "which, with its foundation, seems greater and subtler, brought in by the devil's wile" (B as corrected). Buddensieg compares *De fundatione sectarum* p. 57 and Arnold, *Select English Works* I, p. 274 (LEDGER QD06-3).
+
+[^7]: **C.** *Cui sentencie*: either that their rule is equal to God's law, which they would disown, or that any Christian might keep it indifferently. The second is nearer, but the next words prove the charge of adding. *Reciproce*, "in their turn", is obscure. *Sentencia* (CONTEXTUAL): teaching.
+
+[^8]: **S/T.** Deut. 4:2 and 12:32; BCE wrongly give chapter 6 for 4. Prov. 30:5–6: the Vulgate has *Omnis sermo Dei ignitus: clypeus est sperantibus in se. Ne addas quidquam verbis illius, et arguaris, inveniarisque mendax*. Douay: "Every word of God is fire tried: he is a buckler to them that hope in him". *Tota capacitas hominis*: the whole of man's power is owed to God's words, so that none is left over for a new rule.
+
+[^9]: **T.** *Pacificari*, "be made at peace", is so printed (182.10), with no variant. *Parificari*, "be put on a level", is translated (our emendation): the same charge has that verb at 183.2 and 183.16. *Extraneas a lege*: true things that lie outside scripture, against things contrary to it.
+
+[^10]: **C/T.** Gal. 1:8–9 (above). *Presumpta* and *observanda* agree in the Latin with *ewangelizacio*, but the sense asks for the rules, and they are so taken. *Apostolo* is C's correction, with E; BDα have *apostolis*, "by the apostles". Apoc. 22:18–19, where the Vulgate has *ad hæc*, "to these things", and *Et si quis*.
+
+[^11]: **C/T.** *Que … despicerent*: so BCE, with the evidence itself as subject; Dα have *qua*, "whereby". The meaning must be that on such evidence the faithful would despise them. *Presumptis suis eleccionibus* (183.18): what they have chosen for themselves beyond the command; "elections" to office are not in view.
 
 ## Transcription notes
 
 - **Plate readings** (CONVENTIONS §3.4; page · reading · note):
   - 180: *dicta* (print = bt (coordinator, plate 2026-12-29)) [SUB]
+- **Variants** (complete against the page-foot apparatus; the reading printed stands first, and the manuscripts not named agree with it): chapter number, before 179.15: C *6ᵐ*, B *cap. sextum*, E *6* in the margin, Dα om.; 179.16 *ipsa*: E *ipsam*; 179.17 *sunt*: Dα *secte sunt*; *secte Cristi*: E *Cristo*; *Qui*: E *Quod*; 179.18 *ex gracia habent*: E *habent ex gracia*; 179.19 *deserunt*: B *deseruerunt*; 179.20 *diffinire*: E¹ below the column *Temere diffinire periculosum de sectis*; 179.21 *probabilis*: E *probabiliter*; 180.1 *ut*: E *et*; 180.2 *sic* (first): E *sit*; *discesserint*: B *decesserunt*; 180.3 *in beatitudine*: so BCDα and, in the margin, E²; E *multitudine* (crossed out and underdotted); 180.4 *secta*: E *secte*; 180.5 *periculo*: D om.; *dicta*: E² *scripta*; 180.5–6 *quia iuxta dicta … scripture*: E om., supplied above the column by E²; 180.7 *erunt*: so E and, in the margin, C¹; D *sunt*, BCα om.; 180.8 *et ille cui evidet*: so BCDα and, in the margin, E²; E om.; *in*: Dα *non in* (n. 3); 180.9 *resipiscunt*: E *resipiscent*; 180.10 *nullum aut paucum*: E *paucum aut nullum*; 180.11 *facit*: so BCDα and, in the margin, E²; E *faciunt* (crossed out); 180.12 *honorarent*: E *honoraret* (n. 3); 180.13 *perfeccionis*: E *perfeccicionis*; *laudabilis*: D *laudantes* (n. 4); 180.14 *honoramus*: B *honoravimus*; 180.16 *intelligunt*: E *intelligit*, D *intelligut*; 180.18 *propriam*: D *impropriam*; *honorare* (first): E *honoare*; 180.19 *honorare*: B *in ipso honorare*; 180.20 *racionem*: E *racioni*; 180.21 *honorare*: D¹ above the column *Honor quid sit*, E¹ below the column *Honorare licet secundum unam racionem et secundum aliam non*; *peritos*: B om.; 181.2 *contemptibilis*: so BE and C¹; Dα *contempnibilis*, and C; 181.3 *dimissis istis aliis*: E *istis aliis dimissis*; 181.4 *despiciant*: D *despiciat*; 181.5 *maiori*: BD *maior*; *subtiliori*: BD *subtilior* (n. 6); 181.6 *cautela*: B *et sub* (crossed out) *cautela*; *introducta*: E³ in the margin *Fratrum secta infundabilior*; *dei*: so E and C¹; BDα *communi*, and C, underdotted; 181.7 *subtrahere*: D¹ below the column *Non licet aliquid legi communi superaddere vel subtrahere*; *inficiat*: so E and C (?); BDα *imperficiat*, "make imperfect", and C, with *per* underdotted; 181.10 *sunt* (first): BE *sint*; *sunt* (second): E *sint*; 181.11 *manifesti heretici*: E *heretici manifesti*; *regulas*: E³ in the margin *Regule defenduntur scilicet* (?); 181.13 *taliter*: so CDEα and, in the margin, B¹; B om.; 181.15 *tamquam*: in E corrected into the text in a new ink; *sibi*: in α added later by the text hand; 181.16 *dei*: E³ in the margin *Superaddicio mala*; 181.18 *contradicit*: D *contradicet*; 181.19 *4*: so Dα; BCE *6*; *addetis*: D² in the margin *Addere*; 181.20 *ego*: E om.; *ex*: E *ab*; 182.1 *quin*: E om.; 182.2 *observanda*: D *observandi* (or *observande*); *scripture*: so BCDα and, in the margin, E²; E om.; 182.4 *servaturos*: C *servaturas*; *30*: E *3*; 182.6 *nec*: so E and, corrected from *ne*, C¹; B *non*, CDα *ne*; *ne arguaris*: so E² in the margin and, corrected, C¹; CDα *et arguaris*, B *et arguatis* (?), E *armiens* (?, crossed out); 182.7 *inveniarisque*: so D; Cα *invenierisque*, E *et inveniaris*, B *invenieris*; *mendax*: B *quod mendax*; 182.8 *posset*: E *possit*; *domini*: E¹ above the column *Gloza consona, veritates non contrarie possunt addi legi*; 182.10 *illis*: B *illi*, the final *s* erased, E *illis v* (*v* crossed out); *addi*: E³ in the margin *Blasphemum contrarium addere*; 182.12 *nos*: so Dα; BCE om.; 182.13 *quod*: so BCD and, in the margin, E², and in α added later by the text hand; E om.; 182.14 *vobis*: so BCDα and, in the margin, E²; E om.; *illud*: Dα *id*; 182.16 *catholicam*: E³ in the margin *Integram fidem docuit* (or *docet*) *apostolus*; *intelligit*: so E and, in the margin, C¹; BCDα *intendit*; 182.17 *ewangelizaverit*: E *ewangelizat*; *populo*: so BCDα and, in the margin, E²; E om.; 182.18 *vel*: E *ut*; 183.1 *ad illum*: so CDEα and, in the margin, B¹; B om.; 183.2 *apostolo*: so E and C¹; BDα *apostolis*, and C, with *is* underdotted (n. 10); *predicata ymo presumpta*: D *predicanda* (crossed out and underdotted) *predicata presumpta*, E *predicata Immo pre assumpta*; *parificari*: E *parificavi*; 183.3 *apostolicis*: E¹ below the column *Parificari ewangeliis nulla regula fratrum potest*; *pena*: so CDEα and, in the margin, B¹; B om.; 183.5–6 *ad hoc*: so CE and, in the margin, B¹; Dα *ad hec*, B om.; 183.6 *scriptas*: BE *suas scriptas*; *si*: E *Et si*; 183.7 *diminuerit*: D *diminuet*; 183.8 *creditur*: E *credunt*; *facto*: E *sco* (crossed out); 183.9 *fabulas mendaces*: E *fabulas et mendacia*; *propheticas*: BE *prophecias*; E¹ above the column *Addunt secte fabulas, mendacia*; 183.10 *observandas*: E *dicitur* (underdotted) *observandas*; 183.11 *iste*: so E and, corrected into the text, C¹; BCDα om.; *et*: E *vel*; 183.12 *aliqua*: so E and, corrected into the text, C¹; BCDα om. ("from the part of the law"); *domini dei*: BE *dei*; 183.13 *regule*: the foot gives *regula* for BCDα and, in the margin, E², and *regule*, crossed out, for E; *addite*: so BE; CDα *abdite*, "hidden from"; 183.14–15 *et sue observancie … legi dei*: E om.; 183.16 *esse*: so BCDα and, in the margin, E²; E om.; 183.17 *patronorum*: so BCDα and, in the margin, E²; E *paternorum* (crossed out); 183.18 *idem*: E *illud*; 184.1 *sunt*: E *aut*; *que*: Dα *qua* (n. 11).
+- **Print kept:** 182.10 *pacificari* (read on the plate, broken *paci-ficari* at the line end; n. 9).
+- **Editor's source notes:** 179.17 *quatuor*, the sects; 180.6 *superius*, chapter 4, pp. 174–175, and *De fundatione sectarum*; 181.6 *introducta*, *De fundatione sectarum* p. 57.17 ff. and Arnold I, 274; 182.1 *fidem*, their traditions and rules, as 182.3, 183.8 ff. and chapter 4, p. 173; the rest are the scripture verses.
+- **Stood by rule** (both OCR witnesses garbled; the blind transcription stands; none longer than a line): 179 *VI.* (heading); 180 *secundum*; 181 *secundum*; 182 *fidem,*; 183 *noviter*, *Apoc.*; 184 *sunt*, *VII.* (heading of chapter 7).
+- The edition prints no side-notes and sets quotations in roman; the quotation bounds in the English are ours, except the single quotation marks at 182.17, which are the editor's.
