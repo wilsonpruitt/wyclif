@@ -1,6 +1,6 @@
 """Build witness token streams for one volume (CONVENTIONS §3.1).
 
-    .venv/bin/python scripts/w3/witness.py SLUG
+    .venv/bin/python scripts/w3/witness.py SLUG [--measure FIRSTLEAF-LASTLEAF] [--keep-xml]
 
 For the primary scan and every other free archive.org scan of the volume: download
 _djvu.xml, split each leaf into main text / margin / apparatus (djvu.py), join
@@ -16,6 +16,7 @@ import json, os, re, sys, subprocess, html
 sys.path.insert(0, os.path.dirname(__file__))
 import djvu
 
+MEASURE = tuple(int(x) for x in sys.argv[sys.argv.index('--measure') + 1].split('-')) if '--measure' in sys.argv else (0, 10**6)
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 
 
@@ -35,7 +36,8 @@ def fetch(ident, dest):
 
 def stream_from_scan(path):
     leaves = list(djvu.parse(path))
-    W = djvu.measure(leaves)
+    # a two-column index at the back halves the measured width: --measure 30-330 takes it from those leaves only (Pol. Works II)
+    W = djvu.measure([lf for lf in leaves if MEASURE[0] <= lf['leaf'] <= MEASURE[1]])
     out, notes, app = [], [], {}
     for lf in leaves:
         sp = djvu.split_leaf(lf, W)
@@ -153,7 +155,7 @@ def main(slug):
                     f.write('\t'.join(str(x) for x in n) + '\n')
             with open(f'{base}/apparatus.json', 'w') as f:        # the editor's page-foot apparatus, by leaf (briefs use it)
                 json.dump(app, f, ensure_ascii=False, indent=0)
-        os.remove(xml)
+        if '--keep-xml' not in sys.argv: os.remove(xml)
         print(f'{ident}: {len(toks)} tokens, measure {W}')
     fs = fordham_stream(slug)
     if fs:

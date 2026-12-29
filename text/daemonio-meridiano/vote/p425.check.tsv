@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks29wycl=gratis		1	accept
+1	EDGE	latinworks29wycl=predicare		1	accept
+2	THIN	latinworks29wycl=ewanarelium		1	plate
+3	THIN	latinworks29wycl=iesu | 11663456bsb=iesu		2	plate
+8	R2	latinworks29wycl=predicare | 11663456bsb=predicare | johnwiclifspole00wyclgoog=prein | johnwiclifspole02wyclgoog=predicare | johnwiclifspolem02wycluoft=predicare | polemicalworksin02wycl=predicare		6	accept
+9	R3a	latinworks29wycl=iu | 11663456bsb=in | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=in | johnwiclifspolem02wycluoft=iii | polemicalworksin02wycl=in		6	accept
+11	NW	latinworks29wycl=dyocesi | 11663456bsb=dyocesi | johnwiclifspole00wyclgoog=dyocesi | johnwiclifspole02wyclgoog=dyocesi | johnwiclifspolem02wycluoft=dyocesi | polemicalworksin02wycl=dyocesi		6	plate
+22	R3a	latinworks29wycl=iu | 11663456bsb=in | johnwiclifspole00wyclgoog=in | johnwiclifspole02wyclgoog=in | johnwiclifspolem02wycluoft=in | polemicalworksin02wycl=in		6	accept
+26	R3	latinworks29wycl=nec | 11663456bsb=nee | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=nec | johnwiclifspolem02wycluoft=nec | polemicalworksin02wycl=nee		6	plate
+28	R3a	latinworks29wycl=fidem | 11663456bsb=fidem | johnwiclifspole00wyclgoog=iidem | johnwiclifspole02wyclgoog=fidem | johnwiclifspolem02wycluoft=fidem | polemicalworksin02wycl=fideni		6	accept
+30	R3b	latinworks29wycl=nec | 11663456bsb=nee | johnwiclifspole00wyclgoog=nec | johnwiclifspole02wyclgoog=nec | johnwiclifspolem02wycluoft=nec | polemicalworksin02wycl=nee		6	accept
+36	R2	latinworks29wycl=et | 11663456bsb=kit | johnwiclifspole00wyclgoog=et | johnwiclifspole02wyclgoog=et | johnwiclifspolem02wycluoft=et | polemicalworksin02wycl=et		6	accept
+51	NW	latinworks29wycl=comt | 11663456bsb=comt | johnwiclifspole00wyclgoog=coint | johnwiclifspole02wyclgoog=coint | johnwiclifspolem02wycluoft=comt | polemicalworksin02wycl=comt		6	plate
+57	THIN	latinworks29wycl=lppo		1	plate
+58	THIN	latinworks29wycl=gnire		1	plate
+59	THIN	latinworks29wycl=nri3		1	plate

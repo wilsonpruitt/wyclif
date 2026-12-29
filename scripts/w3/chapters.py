@@ -436,7 +436,7 @@ def main(slug, force=False):
         out = ['---', f'chunk_id: wyc-{slug}-{cid}', f"work_la: {meta['work_la']}", f"work_en: {meta['work_en']}",
                f'volume_slug: {slug}', f"editor: {meta['editor']}", f"year: {meta['year']}", f'pages: "{span}"',
                f'divisions: "{divs}"', source, f'witnesses: [{", ".join(witnesses)}]', check,
-               'italics: none', f'plates: "archive.org {item}, leaves n{leaves[0]}–n{leaves[-1]} (printed p. = leaf − {offset})"',
+               'italics: none', f'plates: "archive.org {item}, leaves n{leaves[0]}–n{leaves[-1]} (printed p. = leaf {'−' if int(offset) >= 0 else '+'} {abs(int(offset))})"',
                'status: draft', '---', '', f"# *{meta['label']}*, {lab}: [TITLE]", '']
         if cid == sections[0][0]:
             out += ['## Headnote', '', f"[HEADNOTE: see {meta.get('pilot', 'pilots/wyc-dialogus-01.md')}]", '']

@@ -1,0 +1,24 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks29wycl=direxerit5		1	plate
+4	R2	latinworks29wycl=aut | 11663456bsb=aut | johnwiclifspole00wyclgoog=aut | johnwiclifspole02wyclgoog=aut | johnwiclifspolem02wycluoft=aut | polemicalworksin02wycl=aiit		6	accept
+10	R2	latinworks29wycl=ad | 11663456bsb=ad | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=ad | johnwiclifspolem02wycluoft=ad | polemicalworksin02wycl=ad		6	accept
+11	R2	latinworks29wycl=synodum | 11663456bsb=synodum | johnwiclifspole00wyclgoog=synodum | johnwiclifspole02wyclgoog=synqdura | johnwiclifspolem02wycluoft=synodum | polemicalworksin02wycl=synodum		6	accept
+13	INS?	h	2	6	plate
+13	R2	latinworks29wycl=postpositis | 11663456bsb=postpositis | johnwiclifspole00wyclgoog=postpositis | johnwiclifspole02wyclgoog=postpositis | johnwiclifspolem02wycluoft=postpositis | polemicalworksin02wycl=h		6	accept
+18	R2	latinworks29wycl=uel | 11663456bsb=uel | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=uel | johnwiclifspolem02wycluoft=uel | polemicalworksin02wycl=yel		6	accept
+26	R2	latinworks29wycl=diem | 11663456bsb=diem | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=diem | johnwiclifspolem02wycluoft=diem | polemicalworksin02wycl=diem		6	accept
+85	R2	latinworks29wycl=laborandumii | 11663456bsb=laborandum | johnwiclifspole00wyclgoog=labonmdwn | johnwiclifspole02wyclgoog=laborandum | johnwiclifspolem02wycluoft=laborandum | polemicalworksin02wycl=laborandum		6	accept
+94	R2	latinworks29wycl=sicut | 11663456bsb=sicut | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=sicut | johnwiclifspolem02wycluoft=sicut | polemicalworksin02wycl=sicut		6	accept
+103	R3a	latinworks29wycl=superflue | 11663456bsb=superflue | johnwiclifspole00wyclgoog=superflue | johnwiclifspolem02wycluoft=superflue | polemicalworksin02wycl=superfiue		5	accept
+104	R2	latinworks29wycl=euagetur | 11663456bsb=euagetur | johnwiclifspole00wyclgoog=∅ | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=euagetur		5	accept
+115	R2	latinworks29wycl=citacione | 11663456bsb=citacione | johnwiclifspole00wyclgoog=citahuiusmodi | johnwiclifspole02wyclgoog=citadcione | johnwiclifspolem02wycluoft=citacione | polemicalworksin02wycl=citaclone		6	accept
+116	R2	latinworks29wycl=huiusmodi | 11663456bsb=huiusmodi | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=huiusmodi | johnwiclifspolem02wycluoft=huiusmodi | polemicalworksin02wycl=huiusmodi		6	accept
+124	R2	latinworks29wycl=prohibeat | 11663456bsb=prohibeat | johnwiclifspole00wyclgoog=proubeat | johnwiclifspole02wyclgoog=prohibeat | johnwiclifspolem02wycluoft=prohibeat | polemicalworksin02wycl=iroliibeat		6	accept
+132	R2	latinworks29wycl=qui | 11663456bsb=qui | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=qui | johnwiclifspolem02wycluoft=qui | polemicalworksin02wycl=qui		6	accept
+134	R5a	latinworks29wycl=cristus | 11663456bsb=cristus | johnwiclifspole00wyclgoog=cristus | johnwiclifspole02wyclgoog=cristus | johnwiclifspolem02wycluoft=cristus | polemicalworksin02wycl=cristus		6	accept
+141	R5a	latinworks29wycl=cristum | 11663456bsb=cristum | johnwiclifspole00wyclgoog=cristum | johnwiclifspole02wyclgoog=cristum | johnwiclifspolem02wycluoft=cristum | polemicalworksin02wycl=cristum		6	accept
+143	R3a	latinworks29wycl=uiantes | 11663456bsb=yiantes | johnwiclifspole00wyclgoog=uiantes | johnwiclifspole02wyclgoog=uiantes | johnwiclifspolem02wycluoft=dantes | polemicalworksin02wycl=uiantes		6	accept
+149	R2	latinworks29wycl=humanis | 11663456bsb=humanis | johnwiclifspole00wyclgoog=hubaanib | johnwiclifspole02wyclgoog=humanis | johnwiclifspolem02wycluoft=humanis | polemicalworksin02wycl=humanis		6	accept
+162	R2	latinworks29wycl=deum | 11663456bsb=deum | johnwiclifspole00wyclgoog=deum | johnwiclifspole02wyclgoog=deum | johnwiclifspolem02wycluoft=deifm | polemicalworksin02wycl=deum		6	accept
+185	R2	latinworks29wycl=friuola | 11663456bsb=friuola | johnwiclifspole00wyclgoog=wuola | johnwiclifspole02wyclgoog=friuola | johnwiclifspolem02wycluoft=friuola | polemicalworksin02wycl=friuola		6	accept
+190	THIN	latinworks29wycl=adimletur		1	plate

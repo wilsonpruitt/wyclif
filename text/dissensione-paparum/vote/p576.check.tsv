@@ -1,0 +1,7 @@
+pos	rule	forms	support	voters	resolution
+6	R2	latinworks29wycl=acquirere | 11663456bsb=acquirere | johnwiclifspole00wyclgoog=adquir | johnwiclifspole02wyclgoog=acquirere | johnwiclifspolem02wycluoft=acquirere | polemicalworksin02wycl=acquirere		6	accept
+11	R3a	latinworks29wycl=fidem52 | 11663456bsb=fidem7 | johnwiclifspole02wyclgoog=fidem | johnwiclifspolem02wycluoft=iidem | polemicalworksin02wycl=fideiii		5	accept
+16	EDGE	latinworks29wycl=episcopum		1	accept
+17	THIN	latinworks29wycl=nortwicensem		1	plate
+18	EDGE	latinworks29wycl=propter		1	accept
+19	THIN	latinworks29wycl=cruciatam52		1	plate

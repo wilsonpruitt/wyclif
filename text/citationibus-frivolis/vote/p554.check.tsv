@@ -1,0 +1,36 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks29wycl=raniur		1	plate
+1	THIN	latinworks29wycl=tereio		1	plate
+2	EDGE	latinworks29wycl=sustinent		1	accept
+3	THIN	latinworks29wycl=niagis		1	plate
+4	THIN	latinworks29wycl=patenter2		1	plate
+5	THIN	latinworks29wycl=stultieiam		1	plate
+9	R2	latinworks29wycl=euni | 11663456bsb=cum | johnwiclifspolem02wycluoft=cum		3	accept
+13	DEL	latinworks29wycl=4 | 11663456bsb=∅ | johnwiclifspolem02wycluoft=∅		3	accept
+26	R3a	latinworks29wycl=et | 11663456bsb=et | johnwiclifspole00wyclgoog=ai | johnwiclifspole02wyclgoog=t | johnwiclifspolem02wycluoft=et | polemicalworksin02wycl=cipum		6	accept
+27	R2	latinworks29wycl=quarto | 11663456bsb=quarto | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=quarto | johnwiclifspolem02wycluoft=quarto | polemicalworksin02wycl=∅		6	accept
+29	R3a	latinworks29wycl=ypoerisim | 11663456bsb=ypocrisim | johnwiclifspole00wyclgoog=ypocrisira | johnwiclifspole02wyclgoog=ypocrisim | johnwiclifspolem02wycluoft=yidocrisim | polemicalworksin02wycl=anticristi		6	accept
+30	R2	latinworks29wycl=antieristi | 11663456bsb=anticristi | johnwiclifspole00wyclgoog=anticristi | johnwiclifspole02wyclgoog=anticristi | johnwiclifspolem02wycluoft=anticristi | polemicalworksin02wycl=∅		6	accept
+35	R2	latinworks29wycl=ultra | 11663456bsb=ultra | johnwiclifspole00wyclgoog=uha | johnwiclifspole02wyclgoog=ultra | johnwiclifspolem02wycluoft=ultra | polemicalworksin02wycl=ultra		6	accept
+36	R2	latinworks29wycl=cristi | 11663456bsb=cristi | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=cristi | johnwiclifspolem02wycluoft=cristi | polemicalworksin02wycl=cristi		6	accept
+49	R5a	latinworks29wycl=cristum | 11663456bsb=cristum | johnwiclifspole00wyclgoog=cristum | johnwiclifspole02wyclgoog=cristum | johnwiclifspolem02wycluoft=cristum | polemicalworksin02wycl=cristum		6	accept
+55	R2	latinworks29wycl=eelestium | 11663456bsb=celestium | johnwiclifspole00wyclgoog=ielestiura | johnwiclifspole02wyclgoog=celestium | johnwiclifspolem02wycluoft=celestium | polemicalworksin02wycl=celestium		6	accept
+62	R2	latinworks29wycl=imperare | 11663456bsb=imperare | johnwiclifspole00wyclgoog=impmn | johnwiclifspole02wyclgoog=iraperare | johnwiclifspolem02wycluoft=imperare | polemicalworksin02wycl=imperare		6	accept
+72	R2	latinworks29wycl=fingimt | 11663456bsb=fingunt | johnwiclifspole00wyclgoog=fingunt | johnwiclifspole02wyclgoog=fingunt | johnwiclifspolem02wycluoft=fingunt | polemicalworksin02wycl=finunt		6	accept
+73	R2	latinworks29wycl=eeiam | 11663456bsb=eciam | johnwiclifspole00wyclgoog=eciara | johnwiclifspole02wyclgoog=eciam | johnwiclifspolem02wycluoft=eciam | polemicalworksin02wycl=eciam		6	accept
+80	R3a	latinworks29wycl=imperandi | 11663456bsb=imperandi | johnwiclifspole00wyclgoog=imperandi | johnwiclifspole02wyclgoog=imperandi | johnwiclifspolem02wycluoft=imperandi | polemicalworksin02wycl=eciam		6	accept
+81	R2	latinworks29wycl=eeiam | 11663456bsb=eciam | johnwiclifspole00wyclgoog=eciam | johnwiclifspole02wyclgoog=eciam | johnwiclifspolem02wycluoft=eciam | polemicalworksin02wycl=∅		6	accept
+82	R2	latinworks29wycl=imperatoribus | 11663456bsb=imperatoribus | johnwiclifspole00wyclgoog=iniperatoribus | johnwiclifspole02wyclgoog=imperatoribus | johnwiclifspolem02wycluoft=imperatoribus | polemicalworksin02wycl=∅		6	accept
+89	R4	latinworks29wycl=genuneetant43 | 11663456bsb=genuflectant4 | johnwiclifspole02wyclgoog=genuic | johnwiclifspolem02wycluoft=genuio		4	plate
+90	INS?	flectant	2	6	plate
+96	R2	latinworks29wycl=ne | 11663456bsb=ne | johnwiclifspole00wyclgoog=m | johnwiclifspole02wyclgoog=ne | johnwiclifspolem02wycluoft=ne | polemicalworksin02wycl=∅		6	accept
+97	R2	latinworks29wycl=ipsis | 11663456bsb=ipsis | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=ipsis | johnwiclifspolem02wycluoft=ipsis | polemicalworksin02wycl=ipsis		6	accept
+111	R5a	latinworks29wycl=philocapti | 11663456bsb=philocapti | johnwiclifspole00wyclgoog=philocapti | johnwiclifspole02wyclgoog=philocapti | johnwiclifspolem02wycluoft=philocapti | polemicalworksin02wycl=philocapti		6	accept
+124	R2	latinworks29wycl=causa | 11663456bsb=causa | johnwiclifspole00wyclgoog=caiut | johnwiclifspole02wyclgoog=causa | johnwiclifspolem02wycluoft=causa | polemicalworksin02wycl=causa		6	accept
+125	R2	latinworks29wycl=cristi | 11663456bsb=cristi | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=cristi | johnwiclifspolem02wycluoft=cristi | polemicalworksin02wycl=cristi		6	accept
+131	R2	latinworks29wycl=sunt | 11663456bsb=sunt | johnwiclifspole00wyclgoog=sunt | johnwiclifspole02wyclgoog=simt | johnwiclifspolem02wycluoft=sunt | polemicalworksin02wycl=sunt		6	accept
+133	HEAD	CAP. IV.			plate
+143	R2	latinworks29wycl=se | 11663456bsb=se | johnwiclifspole00wyclgoog=w | johnwiclifspole02wyclgoog=ge | johnwiclifspolem02wycluoft=se | polemicalworksin02wycl=se		6	accept
+144	R2	latinworks29wycl=ipsos | 11663456bsb=ipsos | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=ipsos | johnwiclifspolem02wycluoft=ipsos | polemicalworksin02wycl=ipsos		6	accept
+153	R3a	latinworks29wycl=papa | 11663456bsb=papa | johnwiclifspole00wyclgoog=pp | johnwiclifspole02wyclgoog=papa | johnwiclifspolem02wycluoft=papa | polemicalworksin02wycl=papa		6	accept
+158	R2	latinworks29wycl=xani | 11663456bsb=nam | johnwiclifspole00wyclgoog=nam | johnwiclifspole02wyclgoog=nam | johnwiclifspolem02wycluoft=nam | polemicalworksin02wycl=nam		6	accept

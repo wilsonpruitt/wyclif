@@ -1,0 +1,98 @@
+page	pos	rule	forms	leaf	box
+698	1	THIN	latinworks29wycl=contbabietate | johnwiclifspolem02wycluoft=contbabietate	327	694,1347,1507,1407
+698	2	THIN	latinworks29wycl=duobum | johnwiclifspolem02wycluoft=duobum	327	1507,1348,1953,1407
+698	3	R5	latinworks29wycl=dominobum | johnwiclifspolem02wycluoft=dominobum | polemicalworksin02wycl=dominobum	327	1953,1348,2536,1407
+698	4	HEAD	CAP. I.	327	1423,1697,1611,1745
+698	6	THIN	latinworks29wycl=4i | polemicalworksin02wycl=gicut	327	443,1846,660,1886
+698	40	R3	latinworks29wycl=14 | 11663456bsb=14 | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=li | johnwiclifspolem02wycluoft=∅	327	2442,2018,2541,2063
+698	71	NW	latinworks29wycl=hii | 11663456bsb=hii | johnwiclifspole00wyclgoog=hii | johnwiclifspole02wyclgoog=hii | johnwiclifspolem02wycluoft=hii | polemicalworksin02wycl=hii	327	1148,2364,1259,2412
+698	112	NW	latinworks29wycl=hii | 11663456bsb=hii | johnwiclifspole00wyclgoog=hii | johnwiclifspole02wyclgoog=hii | johnwiclifspolem02wycluoft=hii | polemicalworksin02wycl=hii	327	953,2800,1064,2848
+699	115	THIN	latinworks29wycl=exuobis | johnwiclifspole00wyclgoog=ex	328	1802,1619,2091,1670
+699	116	THIN	latinworks29wycl=dyasbolus | johnwiclifspole00wyclgoog=uobis	328	2091,1620,2211,1683
+699	164	R4	latinworks29wycl=4e | 11663456bsb=4 | johnwiclifspole00wyclgoog=bcribitur | johnwiclifspole02wyclgoog=iuysic | johnwiclifspolem02wycluoft=∅	328	2148,2058,2211,2104
+699	165	DEL	latinworks29wycl=sic | 11663456bsb=sic | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅	328	123,2144,304,2196
+699	175	INS?	est	328	2108,2149,2264,2202
+699	191	HEAD	CAP. II.	328	1078,2522,1262,2570
+699	231	NW	latinworks29wycl=hii | 11663456bsb=hii | johnwiclifspole00wyclgoog=hii | johnwiclifspole02wyclgoog=hii | johnwiclifspolem02wycluoft=hii | polemicalworksin02wycl=hii	328	707,3012,820,3062
+699	266	NW	latinworks29wycl=odiunt | 11663456bsb=odiunt | johnwiclifspole00wyclgoog=odiunt | johnwiclifspole02wyclgoog=odiunt | johnwiclifspolem02wycluoft=odiunt | polemicalworksin02wycl=odiunt	328	1655,3276,1879,3324
+700	65	R3	latinworks29wycl=primus | 11663456bsb=primus | johnwiclifspole00wyclgoog=irimus | johnwiclifspole02wyclgoog=primus | johnwiclifspolem02wycluoft=rimus | polemicalworksin02wycl=irimus	329	1333,1093,1567,1158
+700	212	R3	latinworks29wycl=anti25 | 11663456bsb=anticristi | johnwiclifspole00wyclgoog=antimi | johnwiclifspole02wyclgoog=anti | johnwiclifspolem02wycluoft=anti25 | polemicalworksin02wycl=anti2	329	2410,2620,2607,2671
+700	218	R4	latinworks29wycl=m | 11663456bsb=∅ | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=44 | polemicalworksin02wycl=ma	329	428,2804,661,2855
+701	22	HEAD	CAP. III.	330	1057,783,1242,831
+701	126	NW	latinworks29wycl=coraula | 11663456bsb=coraula | johnwiclifspole00wyclgoog=coraula | johnwiclifspole02wyclgoog=coraula | johnwiclifspolem02wycluoft=coraula | polemicalworksin02wycl=coraula	330	892,1882,1128,1933
+701	163	R3	latinworks29wycl=iesum | 11663456bsb=tesum | johnwiclifspole00wyclgoog=eauni | johnwiclifspole02wyclgoog=iiesum | johnwiclifspolem02wycluoft=iesuni | polemicalworksin02wycl=lesum	330	112,2313,393,2368
+701	256	THIN	latinworks29wycl=domiwnuni	330	2042,3104,2199,3152
+701	257	THIN	latinworks29wycl=iesum	330	343,3181,554,3232
+701	258	THIN	latinworks29wycl=cristum	330	554,3183,791,3235
+702	27	INS?	h	331	933,702,1076,752
+702	216	HEAD	CAP. IV.	331	1410,2725,1592,2774
+703	2	INS?	quod clerici cristi taliter sunt ditandi arguit enim	332	753,388,870,437
+703	3	THIN	latinworks29wycl=iurameuto	332	870,388,1210,436
+703	253	R3	latinworks29wycl=cognatis | 11663456bsb=cognatis | johnwiclifspole00wyclgoog=coimatis | johnwiclifspole02wyclgoog=eoirnatis | johnwiclifspolem02wycluoft=cognatis | polemicalworksin02wycl=cognatis	332	212,2740,479,2804
+703	307	THIN	latinworks29wycl=h	332	579,3356,626,3399
+703	308	THIN	latinworks29wycl=the	332	626,3361,712,3399
+703	309	THIN	latinworks29wycl=quotation	332	712,3363,943,3411
+703	311	THIN	latinworks29wycl=not	332	998,3365,1082,3400
+703	314	THIN	latinworks29wycl=luke	332	1386,3361,1525,3400
+703	317	THIN	latinworks29wycl=u	332	1797,3362,1852,3399
+703	319	THIN	latinworks29wycl=d	332	1995,3354,2046,3399
+703	320	THIN	latinworks29wycl=u	332	2046,3360,2106,3399
+703	324	THIN	latinworks29wycl=ucl	332	555,3433,655,3481
+704	1	THIN	latinworks29wycl=douacio	333	684,453,935,504
+704	40	NW	latinworks29wycl=ostencio | 11663456bsb=ostencio | johnwiclifspole00wyclgoog=ostencio | johnwiclifspole02wyclgoog=ostencio | johnwiclifspolem02wycluoft=ostencio | polemicalworksin02wycl=ostencio	333	2105,805,2378,854
+704	80	HEAD	GAP. V.	333	1406,1499,1605,1550
+704	121	INS?	h	333	806,1978,1144,2039
+704	163	R4	latinworks29wycl=cri20 | 11663456bsb=cristum | johnwiclifspole02wyclgoog=cnf | johnwiclifspolem02wycluoft=cri20	333	2436,2328,2614,2383
+704	210	INS?	dinacio	333	766,2851,994,2901
+705	41	R3	latinworks29wycl=nec | 11663456bsb=nee | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=nec | johnwiclifspolem02wycluoft=nec | polemicalworksin02wycl=nee	334	199,841,332,890
+705	174	HEAD	CAP. VI.	334	1071,2346,1268,2394
+706	79	R4	latinworks29wycl=beatfei | 11663456bsb=beate | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=beatei | johnwiclifspolem02wycluoft=heaxfe | polemicalworksin02wycl=beatfei	335	505,1270,774,1336
+706	192	INS?	manciam	335	805,2231,964,2281
+706	263	R4	latinworks29wycl=1 | 11663456bsb=∅ | johnwiclifspole00wyclgoog=l | johnwiclifspole02wyclgoog=l | johnwiclifspolem02wycluoft=l | polemicalworksin02wycl=∅	335	1062,3015,1087,3058
+707	49	THIN	latinworks29wycl=sieut | johnwiclifspole00wyclgoog=8iqut	336	2085,805,2227,854
+707	50	THIN	latinworks29wycl=enimethiops | johnwiclifspole00wyclgoog=ethiops	336	208,901,594,965
+707	149	R4	latinworks29wycl=hemiaphrodilas | 11663456bsb=iermaphroditis | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=hermaphroai | johnwiclifspolem02wycluoft=hqymaphyodt8 | polemicalworksin02wycl=hqyuaphyodith	336	541,1851,1116,1919
+707	282	THIN	latinworks29wycl=kom	336	1619,3067,1812,3115
+707	284	THIN	latinworks29wycl=l	336	1891,3063,1969,3124
+708	1	THIN	latinworks29wycl=qiiia	337	682,484,841,551
+708	48	HEAD	CAP. VII.	337	1386,1035,1585,1084
+708	119	R3	latinworks29wycl=laborantes | 11663456bsb=laborantes | johnwiclifspole00wyclgoog=laborantee | johnwiclifspole02wyclgoog=laborante | johnwiclifspolem02wycluoft=laborantes | polemicalworksin02wycl=laborantes	337	2239,1788,2547,1838
+708	226	R3	latinworks29wycl=2b | 11663456bsb=2 | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=2i | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=∅	337	2490,2826,2621,2878
+708	257	THIN	latinworks29wycl=m	337	892,3255,954,3289
+708	258	THIN	latinworks29wycl=t	337	954,3256,1013,3292
+708	261	THIN	latinworks29wycl=auerroes	337	1337,3253,1590,3305
+708	262	THIN	latinworks29wycl=commenf	337	1590,3253,1838,3291
+708	263	THIN	latinworks29wycl=m	337	1838,3250,1901,3290
+708	264	THIN	latinworks29wycl=arist	337	1901,3250,2068,3291
+708	265	THIN	latinworks29wycl=op	337	2068,3250,2169,3300
+708	267	THIN	latinworks29wycl=uenet	337	2258,3248,2420,3289
+708	268	THIN	latinworks29wycl=comment	337	822,3325,1068,3364
+708	270	THIN	latinworks29wycl=metaph	337	1142,3325,1372,3376
+708	271	THIN	latinworks29wycl=uii	337	1372,3325,1500,3363
+708	274	THIN	latinworks29wycl=uol	337	1706,3323,1824,3363
+708	275	THIN	latinworks29wycl=uiii	337	1824,3323,1996,3368
+708	279	THIN	latinworks29wycl=uii	337	1060,3396,1227,3436
+708	281	THIN	latinworks29wycl=u	337	1276,3401,1334,3436
+708	283	THIN	latinworks29wycl=b	337	1507,3393,1557,3435
+708	284	THIN	latinworks29wycl=u	337	1557,3401,1616,3436
+708	286	THIN	latinworks29wycl=c	337	1787,3399,1832,3435
+708	287	THIN	latinworks29wycl=u	337	1832,3399,1894,3435
+709	1	THIN	latinworks29wycl=saddueeos	338	546,465,870,516
+709	255	NW	latinworks29wycl=subticere | 11663456bsb=subticere | johnwiclifspole02wyclgoog=subticere | johnwiclifspolem02wycluoft=subticere | polemicalworksin02wycl=subticere	338	630,2982,897,3032
+709	273	THIN	latinworks29wycl=du24ff | johnwiclifspolem02wycluoft=u2dff	338	590,3294,962,3352
+709	274	THIN	latinworks29wycl=e | johnwiclifspolem02wycluoft=∅	338	962,3302,1006,3339
+709	275	THIN	latinworks29wycl=u | johnwiclifspolem02wycluoft=u	338	1006,3303,1065,3339
+709	278	THIN	latinworks29wycl=fu23	338	1330,3296,1680,3342
+709	280	THIN	latinworks29wycl=u	338	1728,3305,1789,3340
+709	283	THIN	latinworks29wycl=hul14	338	2001,3297,2243,3347
+710	111	R3	latinworks29wycl=nec | 11663456bsb=nee | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=nec | johnwiclifspolem02wycluoft=nec | polemicalworksin02wycl=nee	339	2060,1491,2194,1523
+710	162	HEAD	GAR VIII.	339	1352,2285,1551,2337
+710	202	R4	latinworks29wycl=4a | 11663456bsb=∅ | johnwiclifspole00wyclgoog=ashfoii | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=o	339	417,2867,648,2910
+711	244	R3	latinworks29wycl=nec | 11663456bsb=nee | johnwiclifspole02wyclgoog=nec | johnwiclifspolem02wycluoft=nec | polemicalworksin02wycl=nee	340	873,2881,1039,2931
+711	261	R3	latinworks29wycl=a | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=ciy	340	957,3127,1010,3166
+711	298	R5	latinworks29wycl=ripinisata | johnwiclifspole02wyclgoog=ripinisata | polemicalworksin02wycl=ripinisata	340	229,3396,466,3448
+712	64	R3	latinworks29wycl=nec | 11663456bsb=nee | johnwiclifspole00wyclgoog=nec | johnwiclifspole02wyclgoog=nee | johnwiclifspolem02wycluoft=nec | polemicalworksin02wycl=nee	341	2280,975,2423,1011
+712	115	R3	latinworks29wycl=deitatis | 11663456bsb=deitatis | johnwiclifspole00wyclgoog=deitati | johnwiclifspole02wyclgoog=deitatii | johnwiclifspolem02wycluoft=deitatis | polemicalworksin02wycl=deitatis	341	2325,1481,2528,1530
+712	223	R3	latinworks29wycl=statu | 11663456bsb=statu | johnwiclifspole00wyclgoog=statui | johnwiclifspole02wyclgoog=statii | johnwiclifspolem02wycluoft=statu | polemicalworksin02wycl=statu	341	2396,2530,2602,2574
+712	262	R3	latinworks29wycl=nec | 11663456bsb=nee | johnwiclifspole00wyclgoog=eat | johnwiclifspole02wyclgoog=nec | johnwiclifspolem02wycluoft=nec | polemicalworksin02wycl=nee	341	651,2967,805,3016
+713	67	HEAD	XXVI.	342	1132,1684,1298,1738

@@ -1,0 +1,49 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks29wycl=de		1	accept
+1	EDGE	latinworks29wycl=demo		1	accept
+2	THIN	latinworks29wycl=nio		1	plate
+3	THIN	latinworks29wycl=mebidiano1		1	plate
+4	EDGE	latinworks29wycl=uerbum | johnwiclifspolem02wycluoft=uerbum		2	accept
+11	R3a	latinworks29wycl=regni | johnwiclifspole02wyclgoog=rei | johnwiclifspolem02wycluoft=regni | polemicalworksin02wycl=regui		4	accept
+13	HEAD	CAP. I.||			plate
+15	R4	latinworks29wycl=3 | johnwiclifspole02wyclgoog=f | johnwiclifspolem02wycluoft=∅		3	plate
+24	R3a	latinworks29wycl=nec | johnwiclifspole02wyclgoog=nec | johnwiclifspolem02wycluoft=nec | polemicalworksin02wycl=nee		4	accept
+60	R3a	latinworks29wycl=predictum | johnwiclifspole02wyclgoog=predictum | johnwiclifspolem02wycluoft=predictum | polemicalworksin02wycl=predictura		4	accept
+63	R2	latinworks29wycl=a | johnwiclifspole02wyclgoog=a | johnwiclifspolem02wycluoft=a | polemicalworksin02wycl=∅		4	accept
+64	R2	latinworks29wycl=a | johnwiclifspole02wyclgoog=phrate | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=a		4	accept
+65	R2	latinworks29wycl=phrase | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=phrase | polemicalworksin02wycl=phrase		4	accept
+66	R5a	latinworks29wycl=often | johnwiclifspole02wyclgoog=often | johnwiclifspolem02wycluoft=often | polemicalworksin02wycl=often		4	accept
+68	R3	latinworks29wycl=use | johnwiclifspole02wyclgoog=we | johnwiclifspolem02wycluoft=me | polemicalworksin02wycl=tise		4	plate
+69	R5a	latinworks29wycl=of | johnwiclifspole02wyclgoog=of | johnwiclifspolem02wycluoft=of | polemicalworksin02wycl=of		4	accept
+71	R5a	latinworks29wycl=w | johnwiclifspole02wyclgoog=w | johnwiclifspolem02wycluoft=w | polemicalworksin02wycl=w		4	accept
+73	R5a	latinworks29wycl=for | johnwiclifspole02wyclgoog=for | johnwiclifspolem02wycluoft=for | polemicalworksin02wycl=for		4	accept
+75	R5a	latinworks29wycl=dialog | johnwiclifspole02wyclgoog=dialog | johnwiclifspolem02wycluoft=dialog | polemicalworksin02wycl=dialog		4	accept
+77	R2	latinworks29wycl=3 | johnwiclifspole02wyclgoog=d | johnwiclifspolem02wycluoft=3 | polemicalworksin02wycl=3		4	accept
+81	R2	latinworks29wycl=libri | johnwiclifspole02wyclgoog=ubr | johnwiclifspolem02wycluoft=lihr | polemicalworksin02wycl=libri		4	accept
+82	R5a	latinworks29wycl=fol | johnwiclifspole02wyclgoog=fol | johnwiclifspolem02wycluoft=fol | polemicalworksin02wycl=fol		4	accept
+86	R2	latinworks29wycl=meretricis | johnwiclifspole02wyclgoog=meremci | johnwiclifspolem02wycluoft=meretricis | polemicalworksin02wycl=meretricis		4	accept
+88	R2	latinworks29wycl=est | johnwiclifspole02wyclgoog=ett | johnwiclifspolem02wycluoft=est | polemicalworksin02wycl=est		4	accept
+89	R2	latinworks29wycl=illi | johnwiclifspole02wyclgoog=uli | johnwiclifspolem02wycluoft=illi | polemicalworksin02wycl=hit		4	accept
+92	R3a	latinworks29wycl=est | johnwiclifspole02wyclgoog=eat | johnwiclifspolem02wycluoft=est | polemicalworksin02wycl=est		4	accept
+93	R2	latinworks29wycl=signum | johnwiclifspole02wyclgoog=signum | johnwiclifspolem02wycluoft=signrnn | polemicalworksin02wycl=slgnwn		4	accept
+96	R3a	latinworks29wycl=sit | johnwiclifspole02wyclgoog=ait | johnwiclifspolem02wycluoft=sit | polemicalworksin02wycl=sit		4	accept
+97	R2	latinworks29wycl=dyabolus | johnwiclifspole02wyclgoog=dgaholus | johnwiclifspolem02wycluoft=dyaholm | polemicalworksin02wycl=dyaholus		4	accept
+98	R2	latinworks29wycl=induratus | johnwiclifspole02wyclgoog=mmratus | johnwiclifspolem02wycluoft=induratm | polemicalworksin02wycl=induratus		4	accept
+99	R3a	latinworks29wycl=nec | johnwiclifspole02wyclgoog=nec | johnwiclifspolem02wycluoft=nec | polemicalworksin02wycl=nee		4	accept
+101	R2	latinworks29wycl=excusacio | johnwiclifspole02wyclgoog=ibxcutacio | johnwiclifspolem02wycluoft=excmacio | polemicalworksin02wycl=excusacio		4	accept
+105	R2	latinworks29wycl=sunt | johnwiclifspole02wyclgoog=eutu | johnwiclifspolem02wycluoft=sunt | polemicalworksin02wycl=sunt		4	accept
+106	R2	latinworks29wycl=heretici | johnwiclifspole02wyclgoog=kerehci | johnwiclifspolem02wycluoft=heretici | polemicalworksin02wycl=heretlci		4	accept
+107	R3a	latinworks29wycl=nisi | johnwiclifspole02wyclgoog=mei | johnwiclifspolem02wycluoft=nisi | polemicalworksin02wycl=nisi		4	accept
+108	R2	latinworks29wycl=probatum | johnwiclifspole02wyclgoog=probatum | johnwiclifspolem02wycluoft=prohatum | polemicalworksin02wycl=prohattim		4	accept
+113	R5a	latinworks29wycl=to | johnwiclifspole02wyclgoog=to | johnwiclifspolem02wycluoft=to | polemicalworksin02wycl=to		4	accept
+114	R5a	latinworks29wycl=the | johnwiclifspole02wyclgoog=the | johnwiclifspolem02wycluoft=the | polemicalworksin02wycl=the		4	accept
+120	DEL	latinworks29wycl=h | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=∅		4	accept
+122	R5a	latinworks29wycl=the | johnwiclifspole02wyclgoog=the | johnwiclifspolem02wycluoft=the | polemicalworksin02wycl=the		4	accept
+123	R5a	latinworks29wycl=chronicon | johnwiclifspole02wyclgoog=chronicon | johnwiclifspolem02wycluoft=chronicon | polemicalworksin02wycl=chronicon		4	accept
+126	R5a	latinworks29wycl=m | johnwiclifspole02wyclgoog=m | johnwiclifspolem02wycluoft=m | polemicalworksin02wycl=m		4	accept
+129	R6a	latinworks29wycl=his | johnwiclifspole02wyclgoog=hig | johnwiclifspolem02wycluoft=his | polemicalworksin02wycl=his		4	accept
+130	R5a	latinworks29wycl=last | johnwiclifspole02wyclgoog=laat | johnwiclifspolem02wycluoft=last | polemicalworksin02wycl=last		4	accept
+133	R5a	latinworks29wycl=preserued | johnwiclifspole02wyclgoog=pregerued | johnwiclifspolem02wycluoft=preserued | polemicalworksin02wycl=preserued		4	accept
+135	R2	latinworks29wycl=ualedicturus | johnwiclifspole02wyclgoog=ualedictarus | johnwiclifspolem02wycluoft=ualedieturus | polemicalworksin02wycl=u		4	accept
+139	EDGE	latinworks29wycl=moriturus | polemicalworksin02wycl=moriturus		2	accept
+140	EDGE	latinworks29wycl=obiit | polemicalworksin02wycl=obiit		2	accept

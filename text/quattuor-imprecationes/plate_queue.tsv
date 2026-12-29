@@ -1,0 +1,23 @@
+page	pos	rule	forms	leaf	box
+713	67	HEAD	XXVI.	342	1132,1684,1298,1738
+714	53	R3	latinworks29wycl=12 | 11663456bsb=∅ | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=2 | polemicalworksin02wycl=2	343	640,1140,706,1177
+714	62	R4	latinworks29wycl=cffikol | johnwiclifspole00wyclgoog=cefikol | johnwiclifspole02wyclgoog=cefikol | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=cffikol	343	1864,1135,2167,1177
+714	69	R4	latinworks29wycl=fk | 11663456bsb=ek | johnwiclifspole02wyclgoog=ek | johnwiclifspolem02wycluoft=∅	343	1285,1208,1519,1251
+714	76	R4	latinworks29wycl=cffk | 11663456bsb=cefik | johnwiclifspole00wyclgoog=cefik | johnwiclifspole02wyclgoog=cefik | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=cffk	343	525,1287,741,1327
+714	77	GAP	quia HOL Quod CEFK	343	741,1285,885,1327
+714	86	R3	latinworks29wycl=cf | johnwiclifspole00wyclgoog=fo | johnwiclifspolem02wycluoft=oicf	343	2038,1276,2298,1331
+714	91	R4	latinworks29wycl=ff | johnwiclifspole00wyclgoog=ef | johnwiclifspole02wyclgoog=ef | johnwiclifspolem02wycluoft=ff | polemicalworksin02wycl=ff	343	975,1353,1215,1398
+714	94	R4	latinworks29wycl=cffik | johnwiclifspole00wyclgoog=cefik | johnwiclifspole02wyclgoog=cefik | johnwiclifspolem02wycluoft=cffik | polemicalworksin02wycl=cffik	343	1460,1352,1744,1395
+714	105	R4	latinworks29wycl=fiued | johnwiclifspole02wyclgoog=filfed | johnwiclifspolem02wycluoft=is	343	957,1430,1117,1486
+714	118	R4	latinworks29wycl=cffhiol | 11663456bsb=cefhio | johnwiclifspole00wyclgoog=cefhiol | johnwiclifspole02wyclgoog=cefhiol | johnwiclifspolem02wycluoft=cffhiol | polemicalworksin02wycl=cefhiol	343	798,1502,1121,1543
+714	130	INS?	2	343	592,1577,704,1617
+714	130	NW	latinworks29wycl=rac | 11663456bsb=rac | johnwiclifspole02wyclgoog=rac | johnwiclifspolem02wycluoft=rac | polemicalworksin02wycl=rac	343	592,1577,704,1617
+714	132	NW	latinworks29wycl=hut | 11663456bsb=but | johnwiclifspole02wyclgoog=hut | johnwiclifspolem02wycluoft=hut | polemicalworksin02wycl=hut	343	983,1577,1083,1615
+714	135	THIN	latinworks29wycl=huinsim	343	1291,1569,1579,1615
+714	136	THIN	latinworks29wycl=lmius	343	1579,1572,1738,1612
+714	137	THIN	latinworks29wycl=yrqik	343	1738,1569,2044,1612
+714	138	THIN	latinworks29wycl=22	343	2044,1569,2112,1612
+714	140	R4	latinworks29wycl=cfhi | 11663456bsb=cfhi | johnwiclifspole00wyclgoog=cfhiol | johnwiclifspole02wyclgoog=cfitio | polemicalworksin02wycl=cfhiol	343	2342,1571,2497,1609
+714	143	R4	latinworks29wycl=f | 11663456bsb=∅ | johnwiclifspole00wyclgoog=e | johnwiclifspole02wyclgoog=e | johnwiclifspolem02wycluoft=f | polemicalworksin02wycl=f	343	926,1648,1046,1688
+714	152	NW	latinworks29wycl=runs | 11663456bsb=runs | johnwiclifspole02wyclgoog=rmns | johnwiclifspolem02wycluoft=runs | polemicalworksin02wycl=runs	343	2364,1656,2502,1685
+714	170	INS?	i	343	902,1796,1026,1834

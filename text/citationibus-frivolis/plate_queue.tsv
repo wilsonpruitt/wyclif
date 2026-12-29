@@ -1,0 +1,75 @@
+page	pos	rule	forms	leaf	box
+546	1	THIN	latinworks29wycl=citac	175	895,1290,1194,1349
+546	2	THIN	latinworks29wycl=ionibus	175	1213,1286,1733,1349
+546	3	THIN	latinworks29wycl=friuolis1	175	1733,1286,2268,1349
+546	11	HEAD	CAP. I.	175	1356,1784,1543,1833
+546	13	R3	latinworks29wycl=5 | 11663456bsb=∅ | johnwiclifspole02wyclgoog=z | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=01212	175	600,1927,673,1999
+546	21	NW	latinworks29wycl=legium | 11663456bsb=legium | johnwiclifspole00wyclgoog=legium | johnwiclifspole02wyclgoog=legium | johnwiclifspolem02wycluoft=legium | polemicalworksin02wycl=legium	175	1989,1928,2219,1992
+546	25	INS?	i	175	800,2033,1010,2066
+547	92	NW	latinworks29wycl=legium | 11663456bsb=legium | johnwiclifspole00wyclgoog=legium | johnwiclifspole02wyclgoog=legium | johnwiclifspolem02wycluoft=legium | polemicalworksin02wycl=legium	176	1950,1411,2170,1476
+547	117	NW	latinworks29wycl=legium2i | 11663456bsb=legium | johnwiclifspole00wyclgoog=legium | johnwiclifspole02wyclgoog=legium | johnwiclifspolem02wycluoft=legium | polemicalworksin02wycl=legium	176	1634,1667,1921,1735
+548	0	THIN	latinworks29wycl=legiuni	177	512,502,766,567
+548	103	NW	latinworks29wycl=legium | 11663456bsb=legium | johnwiclifspole00wyclgoog=leg | johnwiclifspole02wyclgoog=legium | johnwiclifspolem02wycluoft=legium | polemicalworksin02wycl=legium	177	2350,1454,2541,1519
+548	170	INS?	tet	177	631,2231,860,2286
+549	79	R3	latinworks29wycl=ii | 11663456bsb=ii | johnwiclifspole00wyclgoog=11 | johnwiclifspole02wyclgoog=11 | johnwiclifspolem02wycluoft=ii | polemicalworksin02wycl=ii	178	1383,1219,1486,1268
+550	22	R3	latinworks29wycl=senit | 11663456bsb=seruit | johnwiclifspole00wyclgoog=seruit | johnwiclifspole02wyclgoog=1 | johnwiclifspolem02wycluoft=1 | polemicalworksin02wycl=seruit	179	717,651,911,700
+550	23	INS?	seruit	179	911,648,1086,716
+550	69	HEAD	CAP. II.	179	1383,1143,1569,1192
+550	99	R3	latinworks29wycl=nono | 11663456bsb=non | johnwiclifspole00wyclgoog=n | johnwiclifspole02wyclgoog=non | johnwiclifspolem02wycluoft=nono | polemicalworksin02wycl=nono	179	2413,1439,2587,1485
+551	159	INS?	ut	180	1224,1987,1342,2035
+552	0	HEAD	CAP. III.	181	1338,544,1523,594
+552	2	THIN	latinworks29wycl=possimt | johnwiclifspolem02wycluoft=possimt	181	613,679,888,728
+552	8	R4	latinworks29wycl=a | 11663456bsb=yidere | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅	181	2116,670,2185,722
+552	134	R4	latinworks29wycl=sibi5 | 11663456bsb=sibi | johnwiclifspole02wyclgoog=sibi | johnwiclifspolem02wycluoft=sibi5 | polemicalworksin02wycl=sibi5	181	2400,1886,2565,1936
+552	182	R3	latinworks29wycl=et | 11663456bsb=et | johnwiclifspole02wyclgoog=et | johnwiclifspolem02wycluoft=eto | polemicalworksin02wycl=eto	181	2444,2323,2565,2370
+552	192	THIN	latinworks29wycl=scintillai2c	181	2187,2403,2494,2458
+553	119	NW	latinworks29wycl=contratarum | 11663456bsb=contratarum | johnwiclifspole02wyclgoog=contratarum | johnwiclifspolem02wycluoft=contratarum | polemicalworksin02wycl=contratarum	182	200,1722,622,1778
+553	128	NW	latinworks29wycl=legiorum25 | 11663456bsb=legiorum | johnwiclifspole00wyclgoog=legiorum | johnwiclifspole02wyclgoog=legiorum | johnwiclifspolem02wycluoft=legiorum | polemicalworksin02wycl=legiorum	182	497,1810,814,1879
+553	213	THIN	latinworks29wycl=deuo13	182	2068,2599,2216,2648
+553	215	THIN	latinworks29wycl=cfaasii	182	568,2896,830,2939
+553	220	THIN	latinworks29wycl=af	182	1300,2900,1417,2939
+553	227	THIN	latinworks29wycl=mstolariter	182	300,2966,567,3010
+553	228	THIN	latinworks29wycl=ash	182	567,2969,729,3010
+553	230	THIN	latinworks29wycl=acct	182	1049,2970,1223,3012
+553	232	THIN	latinworks29wycl=f	182	1544,2971,1690,3012
+553	235	THIN	latinworks29wycl=aa	182	1855,2977,1988,3022
+553	237	THIN	latinworks29wycl=into	182	2129,2977,2212,3014
+553	238	THIN	latinworks29wycl=the	182	194,3039,279,3082
+553	240	THIN	latinworks29wycl=om	182	413,3040,506,3082
+553	241	THIN	latinworks29wycl=cfask	182	506,3038,785,3082
+553	244	THIN	latinworks29wycl=acfa	182	1094,3043,1299,3084
+553	246	THIN	latinworks29wycl=ash	182	1597,3043,1786,3086
+553	249	THIN	latinworks29wycl=acaasli	182	2007,3048,2212,3089
+554	0	THIN	latinworks29wycl=raniur	183	407,508,701,558
+554	1	THIN	latinworks29wycl=tereio	183	701,508,944,557
+554	3	THIN	latinworks29wycl=niagis	183	1253,504,1474,571
+554	4	THIN	latinworks29wycl=patenter2	183	1474,504,1829,573
+554	5	THIN	latinworks29wycl=stultieiam	183	1829,507,2167,557
+554	89	R4	latinworks29wycl=genuneetant43 | 11663456bsb=genuflectant4 | johnwiclifspole02wyclgoog=genuic | johnwiclifspolem02wycluoft=genuio	183	2276,1304,2430,1352
+554	90	INS?	flectant	183	775,1375,923,1425
+554	133	HEAD	CAP. IV.	183	1283,1927,1470,1975
+555	0	THIN	latinworks29wycl=direxerit5	184	173,509,500,571
+555	13	INS?	h	184	869,592,1228,660
+555	190	THIN	latinworks29wycl=adimletur	184	1410,2417,1734,2483
+556	2	THIN	latinworks29wycl=dicit3	185	827,507,1047,564
+556	57	HEAD	CAP. V.	185	1336,1194,1534,1242
+556	102	R3	latinworks29wycl=preio | 11663456bsb=presenciam | johnwiclifspole00wyclgoog=scnciara | johnwiclifspole02wyclgoog=preit | johnwiclifspolem02wycluoft=preio | polemicalworksin02wycl=preio	185	2359,1644,2544,1692
+556	131	INS?	ii	185	649,1977,779,2027
+556	148	R4	latinworks29wycl=pei | johnwiclifspolem02wycluoft=pei | polemicalworksin02wycl=eduales	185	2387,2079,2542,2126
+556	199	THIN	latinworks29wycl=non2i	185	2368,2511,2542,2549
+557	0	THIN	latinworks29wycl=dyaboli5	186	195,499,520,570
+558	12	INS?	i	187	1100,610,1212,659
+558	51	HEAD	CAP. VI.	187	1323,1146,1523,1194
+559	162	HEAD	CAP. VII.	188	1028,2089,1226,2138
+560	218	INS?	h	189	1446,2568,1583,2617
+561	0	THIN	latinworks29wycl=analogam7	190	152,530,529,597
+561	125	R3	latinworks29wycl=uolu5tabro | 11663456bsb=uolutabro | johnwiclifspole00wyclgoog=uolucriminis | johnwiclifspole02wyclgoog=uolutabro | johnwiclifspolem02wycluoft=uolu5tabro | polemicalworksin02wycl=uolui	190	2028,1663,2168,1711
+561	143	R3	latinworks29wycl=uiam | 11663456bsb=uiam | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=nam | johnwiclifspolem02wycluoft=nam | polemicalworksin02wycl=uiam	190	153,1921,326,1970
+561	176	HEAD	CAP. VIII.	190	993,2330,1191,2378
+562	0	THIN	latinworks29wycl=cimdum | johnwiclifspole02wyclgoog=cimdum	191	492,521,765,574
+562	51	NW	latinworks29wycl=legiste | 11663456bsb=legiste | johnwiclifspole02wyclgoog=legiste | johnwiclifspolem02wycluoft=legiste | polemicalworksin02wycl=legiste	191	1278,955,1528,1022
+562	71	R3	latinworks29wycl=ii | 11663456bsb=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=1 | polemicalworksin02wycl=h	191	1276,1132,1330,1188
+563	3	THIN	latinworks29wycl=m | 11663456bsb=in	192	909,528,1015,562
+563	93	R3	latinworks29wycl=non | 11663456bsb=non | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=non | johnwiclifspolem02wycluoft=nou | polemicalworksin02wycl=nou	192	335,1387,476,1428
+563	177	R4	latinworks29wycl=apostolorum | 11663456bsb=apostolorum | johnwiclifspole00wyclgoog=apostonim | johnwiclifspole02wyclgoog=apostorum | johnwiclifspolem02wycluoft=apostorum	192	2007,2310,2204,2367
+564	176	THIN	latinworks29wycl=friuolis2	193	2088,2331,2348,2384

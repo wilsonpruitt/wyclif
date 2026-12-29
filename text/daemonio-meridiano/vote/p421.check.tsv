@@ -1,0 +1,22 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks29wycl=tantum		1	accept
+1	THIN	latinworks29wycl=deficit5		1	plate
+15	R3a	latinworks29wycl=hinc | 11663456bsb=hine | johnwiclifspole00wyclgoog=hinc | johnwiclifspole02wyclgoog=hinc | johnwiclifspolem02wycluoft=liinc | polemicalworksin02wycl=hinc		6	accept
+18	R2	latinworks29wycl=nostri | 11663456bsb=nostri | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=nostri | johnwiclifspolem02wycluoft=nostri | polemicalworksin02wycl=nostri		6	accept
+33	R2	latinworks29wycl=incarceracionebs | 11663456bsb=inearceraciones | johnwiclifspole00wyclgoog=incarcepnuiones | johnwiclifspole02wyclgoog=incarceraciones | johnwiclifspolem02wycluoft=incarcesraciones | polemicalworksin02wycl=incarce		6	accept
+41	R2	latinworks29wycl=predicaciones | 11663456bsb=predicaciones | johnwiclifspole00wyclgoog=predicaewangelii | johnwiclifspole02wyclgoog=predicaciones | johnwiclifspolem02wycluoft=predicaciones | polemicalworksin02wycl=predicaciones		6	accept
+42	R2	latinworks29wycl=ewangelii | 11663456bsb=ewangelii | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=ewangelii | johnwiclifspolem02wycluoft=ewangelii | polemicalworksin02wycl=ewangelii		6	accept
+57	R2	latinworks29wycl=cum | 11663456bsb=cum | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=cum | johnwiclifspolem02wycluoft=cum | polemicalworksin02wycl=cum		6	accept
+67	INS?	a	2	6	plate
+72	R3a	latinworks29wycl=nec | 11663456bsb=nec | johnwiclifspole00wyclgoog=nec | johnwiclifspole02wyclgoog=nec | johnwiclifspolem02wycluoft=nec | polemicalworksin02wycl=nee		6	accept
+75	R2	latinworks29wycl=in | 11663456bsb=in | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=n | johnwiclifspolem02wycluoft=in | polemicalworksin02wycl=olii		6	accept
+91	R2	latinworks29wycl=ut | 11663456bsb=ut | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=ut | johnwiclifspolem02wycluoft=ut | polemicalworksin02wycl=ut		6	accept
+120	R2	latinworks29wycl=quid | 11663456bsb=quid | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=5quid | johnwiclifspolem02wycluoft=quid | polemicalworksin02wycl=iquid		6	accept
+145	R2	latinworks29wycl=dominorum | 11663456bsb=dominorum | johnwiclifspole00wyclgoog=domiiwnim | johnwiclifspole02wyclgoog=dominorum | johnwiclifspolem02wycluoft=dominorum | polemicalworksin02wycl=dominorum		6	accept
+148	R5a	latinworks29wycl=romane | 11663456bsb=romane | johnwiclifspole00wyclgoog=romane | johnwiclifspole02wyclgoog=romane | johnwiclifspolem02wycluoft=romane | polemicalworksin02wycl=romane		6	accept
+152	R3a	latinworks29wycl=pauperes | 11663456bsb=pauperes | johnwiclifspole00wyclgoog=paueres | johnwiclifspole02wyclgoog=pauperes | johnwiclifspolem02wycluoft=pauperes | polemicalworksin02wycl=pauperes		6	accept
+162	R2	latinworks29wycl=uel | 11663456bsb=uel | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=uei | johnwiclifspolem02wycluoft=ueh | polemicalworksin02wycl=uel		6	accept
+174	DEL	latinworks29wycl=23 | 11663456bsb=∅ | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=∅		6	accept
+181	R2	latinworks29wycl=onerum | 11663456bsb=onerum | johnwiclifspole00wyclgoog=onenmi | johnwiclifspole02wyclgoog=onenim | johnwiclifspolem02wycluoft=onerum | polemicalworksin02wycl=onerum		6	accept
+191	DEL	latinworks29wycl=27 | 11663456bsb=∅ | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=∅		6	accept
+198	EDGE	latinworks29wycl=delicere		1	accept

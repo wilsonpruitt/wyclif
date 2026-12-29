@@ -1,0 +1,47 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks29wycl=de		1	accept
+1	EDGE	latinworks29wycl=solu		1	accept
+2	THIN	latinworks29wycl=c		1	plate
+3	THIN	latinworks29wycl=lonli		1	plate
+4	EDGE	latinworks29wycl=si		1	accept
+5	THIN	latinworks29wycl=t		1	plate
+6	THIN	latinworks29wycl=ha		1	plate
+7	THIN	latinworks29wycl=nr		1	plate
+8	R5a	latinworks29wycl=pexlitic | 11663456bsb=pexlitic | johnwiclifspole02wyclgoog=pexlitic | johnwiclifspolem02wycluoft=pexlitic		4	accept
+9	R5a	latinworks29wycl=responosi | 11663456bsb=responosi | johnwiclifspole02wyclgoog=responosi | johnwiclifspolem02wycluoft=responosi		4	accept
+10	R5a	latinworks29wycl=soihnnai | 11663456bsb=soihnnai | johnwiclifspole02wyclgoog=soihnnai | johnwiclifspolem02wycluoft=soihnnai		4	accept
+11	R5a	latinworks29wycl=giamtris | 11663456bsb=giamtris | johnwiclifspole02wyclgoog=giamtris | johnwiclifspolem02wycluoft=giamtris		4	accept
+14	NW	latinworks29wycl=metan | 11663456bsb=metan | johnwiclifspole02wyclgoog=metan | johnwiclifspolem02wycluoft=nietan		4	plate
+15	R5a	latinworks29wycl=cusiudma | 11663456bsb=cusiudma | johnwiclifspole02wyclgoog=cusitulma | johnwiclifspolem02wycluoft=cusiuclma		4	accept
+16	R5a	latinworks29wycl=liemu | 11663456bsb=liemu | johnwiclifspole02wyclgoog=liemu | johnwiclifspolem02wycluoft=liemu		4	accept
+17	R5a	latinworks29wycl=tisuetari3 | 11663456bsb=tisuetari | johnwiclifspole02wyclgoog=tihuotari | johnwiclifspolem02wycluoft=tisuetari		4	accept
+18	HEAD	CAP. I.||			plate
+20	R3	latinworks29wycl=4 | 11663456bsb=∅ | johnwiclifspole02wyclgoog=ii | johnwiclifspolem02wycluoft=ii		4	plate
+35	R2	latinworks29wycl=annos5 | 11663456bsb=annos | johnwiclifspole00wyclgoog=annos | johnwiclifspole02wyclgoog=annos | johnwiclifspolem02wycluoft=annos | polemicalworksin02wycl=aiiiios		6	accept
+39	R3a	latinworks29wycl=legitur | 11663456bsb=legitur | johnwiclifspole00wyclgoog=i | johnwiclifspole02wyclgoog=legitur | johnwiclifspolem02wycluoft=legitur | polemicalworksin02wycl=legitnr		6	accept
+40	INS?	i	2	6	plate
+44	R2	latinworks29wycl=18morakume | 11663456bsb=18 | johnwiclifspole00wyclgoog=ihmoralium | johnwiclifspole02wyclgoog=18moraliura | johnwiclifspolem02wycluoft=ismoralium | polemicalworksin02wycl=ibmoralium		6	accept
+48	R2	latinworks29wycl=ui | 11663456bsb=ui | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=ui | johnwiclifspolem02wycluoft=ui | polemicalworksin02wycl=ui		6	accept
+49	INS?	i	3	6	plate
+56	R3	latinworks29wycl=ligauit | 11663456bsb=ligayit | johnwiclifspole00wyclgoog=ligait | johnwiclifspole02wyclgoog=ligauit | johnwiclifspolem02wycluoft=ligauit | polemicalworksin02wycl=litiauit		6	plate
+57	R2	latinworks29wycl=sathanam | 11663456bsb=sathanam | johnwiclifspole00wyclgoog=sathanam | johnwiclifspole02wyclgoog=sathanam | johnwiclifspolem02wycluoft=sathanam | polemicalworksin02wycl=satlianani		6	accept
+58	R2	latinworks29wycl=per | 11663456bsb=per | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=per | johnwiclifspolem02wycluoft=per | polemicalworksin02wycl=per		6	accept
+70	R5a	latinworks29wycl=quaregnat | 11663456bsb=quaregnat | johnwiclifspole00wyclgoog=quaregnat | johnwiclifspole02wyclgoog=quaregnat | johnwiclifspolem02wycluoft=quaregnat | polemicalworksin02wycl=quaregnat		6	accept
+74	R2	latinworks29wycl=cap | johnwiclifspolem02wycluoft=caf | polemicalworksin02wycl=cap		3	accept
+76	THIN	latinworks29wycl=a | johnwiclifspolem02wycluoft=∅		2	plate
+77	EDGE	latinworks29wycl=cap | johnwiclifspolem02wycluoft=cap		2	accept
+78	EDGE	latinworks29wycl=20 | johnwiclifspolem02wycluoft=20		2	accept
+79	EDGE	latinworks29wycl=12 | johnwiclifspolem02wycluoft=12		2	accept
+80	THIN	latinworks29wycl=h		1	plate
+81	EDGE	latinworks29wycl=cp		1	accept
+82	EDGE	latinworks29wycl=greg		1	accept
+83	EDGE	latinworks29wycl=opp		1	accept
+84	THIN	latinworks29wycl=mdit		1	plate
+85	THIN	latinworks29wycl=of		1	plate
+86	THIN	latinworks29wycl=the		1	plate
+87	THIN	latinworks29wycl=benedict		1	plate
+88	EDGE	latinworks29wycl=paris		1	accept
+89	EDGE	latinworks29wycl=1705		1	accept
+90	EDGE	latinworks29wycl=tom		1	accept
+91	EDGE	latinworks29wycl=i		1	accept
+92	EDGE	latinworks29wycl=588		1	accept

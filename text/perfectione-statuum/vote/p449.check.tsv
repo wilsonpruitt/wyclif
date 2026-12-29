@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks29wycl=de		1	accept
+1	EDGE	latinworks29wycl=perfeccione		1	accept
+3	HEAD	CAP. V||			plate
+5	R3	latinworks29wycl=2 | johnwiclifspolem02wycluoft=ii | polemicalworksin02wycl=ii		3	plate
+21	R2	latinworks29wycl=eorum | 11663456bsb=eorum | johnwiclifspole00wyclgoog=q | johnwiclifspole02wyclgoog=eorum | johnwiclifspolem02wycluoft=eorum | polemicalworksin02wycl=eorum		6	accept
+28	R2	latinworks29wycl=tractandum | 11663456bsb=tractandum | johnwiclifspole00wyclgoog=tracira | johnwiclifspole02wyclgoog=tractandum | johnwiclifspolem02wycluoft=tractandum | polemicalworksin02wycl=tractaiidum		6	accept
+38	R2	latinworks29wycl=contendere | 11663456bsb=contendere | johnwiclifspole00wyclgoog=gontmdcre | johnwiclifspole02wyclgoog=gontmdere | johnwiclifspolem02wycluoft=gontendere | polemicalworksin02wycl=contendere		6	accept
+42	R2	latinworks29wycl=statum | 11663456bsb=statum | johnwiclifspole00wyclgoog=m | johnwiclifspole02wyclgoog=statum | johnwiclifspolem02wycluoft=statum | polemicalworksin02wycl=statum		6	accept
+44	R3a	latinworks29wycl=super | 11663456bsb=super | johnwiclifspole00wyclgoog=super | johnwiclifspole02wyclgoog=super | johnwiclifspolem02wycluoft=super | polemicalworksin02wycl=suier		6	accept
+52	R2	latinworks29wycl=ordinem | 11663456bsb=ordinem | johnwiclifspole00wyclgoog=orn | johnwiclifspole02wyclgoog=ordinem | johnwiclifspolem02wycluoft=ordinem | polemicalworksin02wycl=ordinem		6	accept
+60	R3a	latinworks29wycl=aliquem | 11663456bsb=aliquem | johnwiclifspole00wyclgoog=lera | johnwiclifspole02wyclgoog=aliquem | johnwiclifspolem02wycluoft=aliquem | polemicalworksin02wycl=aliquera		6	accept
+70	R3a	latinworks29wycl=debet | 11663456bsb=debet | johnwiclifspole00wyclgoog=5t | johnwiclifspole02wyclgoog=debet | johnwiclifspolem02wycluoft=debet | polemicalworksin02wycl=debet		6	accept
+79	R3a	latinworks29wycl=demcretum | 11663456bsb=decretum | johnwiclifspole00wyclgoog=deum | johnwiclifspole02wyclgoog=decretum | johnwiclifspolem02wycluoft=deocretum | polemicalworksin02wycl=deocretum		6	accept
+81	R5a	latinworks29wycl=hieronymi | 11663456bsb=hieronymi | johnwiclifspole00wyclgoog=hieronymi | johnwiclifspole02wyclgoog=hieronymi | johnwiclifspolem02wycluoft=hieronymi | polemicalworksin02wycl=hieronymi		6	accept
+86	THIN	latinworks29wycl=medioeriter		1	plate

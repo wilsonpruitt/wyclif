@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks29wycl=descripcio		1	accept
+1	EDGE	latinworks29wycl=fratris		1	accept
+2	EDGE	latinworks29wycl=descripcio | polemicalworksin02wycl=descripcio		2	accept
+3	EDGE	latinworks29wycl=fratris | polemicalworksin02wycl=fratris		2	accept
+4	EDGE	latinworks29wycl=i | polemicalworksin02wycl=i		2	accept
+5	THIN	latinworks29wycl=2 | polemicalworksin02wycl=e		2	plate
+6	R5	latinworks29wycl=pseudofrater | 11663456bsb=pseudofrater | polemicalworksin02wycl=pseudofrater		3	plate
+8	R3	latinworks29wycl=in | 11663456bsb=in | polemicalworksin02wycl=iu		3	plate
+9	EDGE	latinworks29wycl=seculo | polemicalworksin02wycl=seculo		2	accept
+10	EDGE	latinworks29wycl=est | polemicalworksin02wycl=est		2	accept
+15	R2	latinworks29wycl=desponisatus | 11663456bsb=∅ | johnwiclifspole02wyclgoog=dibcordias | polemicalworksin02wycl=desponsatus		4	accept
+16	R2	latinworks29wycl=discordias | 11663456bsb=discordias | johnwiclifspole02wyclgoog=∅ | polemicalworksin02wycl=discordias		4	accept
+21	EDGE	latinworks29wycl=summa | polemicalworksin02wycl=summa		2	accept
+22	EDGE	latinworks29wycl=natus | polemicalworksin02wycl=natus		2	accept
+23	EDGE	latinworks29wycl=conclus | polemicalworksin02wycl=conclus		2	accept

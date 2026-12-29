@@ -1,0 +1,30 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks29wycl=de | 11663456bsb=de		2	accept
+4	HEAD	SIVJB			plate
+5	HEAD	DE FUNDATORE BELIGIONIS.1			plate
+8	R2	latinworks29wycl=tractatus | 11663456bsb=tractatus | polemicalworksin02wycl=tniftntus		3	accept
+9	R3	latinworks29wycl=de | 11663456bsb=de | polemicalworksin02wycl=1		3	plate
+10	R2	latinworks29wycl=fimdatore | 11663456bsb=fundatore | polemicalworksin02wycl=tuiidatore		3	accept
+13	R5a	latinworks29wycl=nofter | 11663456bsb=nofter | johnwiclifspole00wyclgoog=nofter | johnwiclifspole02wyclgoog=nofter | johnwiclifspolem02wycluoft=nofter | polemicalworksin02wycl=noiter		6	accept
+16	R4	latinworks29wycl=reli | 11663456bsb=reli | johnwiclifspole00wyclgoog=religioni | johnwiclifspole02wyclgoog=religioni | johnwiclifspolem02wycluoft=reli | polemicalworksin02wycl=reli		6	plate
+17	R6a	latinworks29wycl=gionis4 | 11663456bsb=gionis | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=gionis | polemicalworksin02wycl=gionis		6	accept
+20	R5a	latinworks29wycl=pharifeicas | 11663456bsb=pharifeicas | johnwiclifspole00wyclgoog=pnanfeicas | johnwiclifspole02wyclgoog=pharifeicas | johnwiclifspolem02wycluoft=pharifeicas | polemicalworksin02wycl=pharifeicas		6	accept
+22	INS	i	4	6	accept
+24	NW	latinworks29wycl=fno | 11663456bsb=fuo | johnwiclifspole00wyclgoog=fuo | johnwiclifspole02wyclgoog=fuo | johnwiclifspolem02wycluoft=fuo | polemicalworksin02wycl=iiio		6	plate
+27	R6a	latinworks29wycl=eft | 11663456bsb=eft | johnwiclifspole00wyclgoog=ell | johnwiclifspole02wyclgoog=eft | johnwiclifspolem02wycluoft=eft | polemicalworksin02wycl=eft		6	accept
+28	R6a	latinworks29wycl=fufficiens | 11663456bsb=fufficiens | johnwiclifspole00wyclgoog=fufficiens | johnwiclifspole02wyclgoog=ftifficiens | johnwiclifspolem02wycluoft=fufficiens | polemicalworksin02wycl=ilifficieiis		6	accept
+29	R3	latinworks29wycl=regulai | 11663456bsb=regula | johnwiclifspole00wyclgoog=regula | johnwiclifspole02wyclgoog=regula | johnwiclifspolem02wycluoft=regulai | polemicalworksin02wycl=regulai		6	plate
+30	NW	latinworks29wycl=fue | 11663456bsb=fue | johnwiclifspole00wyclgoog=e | johnwiclifspole02wyclgoog=fue | johnwiclifspolem02wycluoft=fue | polemicalworksin02wycl=fue		6	plate
+32	R5a	latinworks29wycl=mt | 11663456bsb=mt | johnwiclifspole00wyclgoog=mt | johnwiclifspole02wyclgoog=mt | johnwiclifspolem02wycluoft=mt | polemicalworksin02wycl=mt		6	accept
+34	DEL	latinworks29wycl=6a | 11663456bsb=∅ | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=∅		6	accept
+41	R3a	latinworks29wycl=meus | 11663456bsb=meus | johnwiclifspole00wyclgoog=meus | johnwiclifspole02wyclgoog=meus | johnwiclifspolem02wycluoft=meus | polemicalworksin02wycl=mens		6	accept
+42	R5a	latinworks29wycl=celeftis | 11663456bsb=celeftis | johnwiclifspole00wyclgoog=celeftis | johnwiclifspole02wyclgoog=celeftis | johnwiclifspolem02wycluoft=celeftis | polemicalworksin02wycl=celeftis		6	accept
+45	R2	latinworks29wycl=autem | 11663456bsb=autem | johnwiclifspole00wyclgoog=autem | johnwiclifspole02wyclgoog=autem | johnwiclifspolem02wycluoft=autem | polemicalworksin02wycl=aiitem		6	accept
+47	R4	latinworks29wycl=eft | 11663456bsb=eft | johnwiclifspole00wyclgoog=elt | johnwiclifspole02wyclgoog=eft | johnwiclifspolem02wycluoft=eft | polemicalworksin02wycl=elt		6	plate
+49	R3a	latinworks29wycl=religio | 11663456bsb=sreligio | johnwiclifspole00wyclgoog=i | johnwiclifspole02wyclgoog=religio | johnwiclifspolem02wycluoft=religio | polemicalworksin02wycl=religio		6	accept
+51	NW	latinworks29wycl=fecta | 11663456bsb=fecta | johnwiclifspole00wyclgoog=fecta | johnwiclifspole02wyclgoog=fecta | johnwiclifspolem02wycluoft=fecta | polemicalworksin02wycl=fecta		6	plate
+52	R2	latinworks29wycl=humanitus | 11663456bsb=humanitus | johnwiclifspole00wyclgoog=hunmnitus | johnwiclifspole02wyclgoog=humanitus | johnwiclifspolem02wycluoft=humanitus | polemicalworksin02wycl=hiinianitus		6	accept
+55	NW	latinworks29wycl=fonat | 11663456bsb=fonat | johnwiclifspole00wyclgoog=fonat | johnwiclifspole02wyclgoog=fonat | johnwiclifspolem02wycluoft=fonat | polemicalworksin02wycl=fonat		6	plate
+57	R5a	latinworks29wycl=diuifionem | 11663456bsb=diuifionem | johnwiclifspole00wyclgoog=diuifionem | johnwiclifspole02wyclgoog=diuifionem | johnwiclifspolem02wycluoft=diuifionem | polemicalworksin02wycl=diuifionem		6	accept
+58	R3a	latinworks29wycl=criftiane | 11663456bsb=criftiane | johnwiclifspole00wyclgoog=iane | johnwiclifspole02wyclgoog=crlftiane | johnwiclifspolem02wycluoft=criftiane | polemicalworksin02wycl=criftiane		6	accept
+62	R6a	latinworks29wycl=diuilio | 11663456bsb=diuifio | johnwiclifspole00wyclgoog=diuilio | johnwiclifspole02wyclgoog=diuillo | johnwiclifspolem02wycluoft=diuifio | polemicalworksin02wycl=diuifio		6	accept

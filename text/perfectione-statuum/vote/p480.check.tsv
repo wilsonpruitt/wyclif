@@ -1,0 +1,24 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks29wycl=ordinem		1	accept
+1	THIN	latinworks29wycl=inclinare55		1	plate
+8	R2	latinworks29wycl=repugnantem | 11663456bsb=repugnantem | johnwiclifspole00wyclgoog=ugnantera | johnwiclifspole02wyclgoog=repugnantem | johnwiclifspolem02wycluoft=repugnantem | polemicalworksin02wycl=repugnantem		6	accept
+16	R2	latinworks29wycl=istum | 11663456bsb=istum | johnwiclifspole00wyclgoog=istum | johnwiclifspole02wyclgoog=istum | johnwiclifspolem02wycluoft=istum | polemicalworksin02wycl=istura		6	accept
+17	R2	latinworks29wycl=et | 11663456bsb=et | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=et | johnwiclifspolem02wycluoft=et | polemicalworksin02wycl=et		6	accept
+27	R2	latinworks29wycl=et | 11663456bsb=et | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=et | johnwiclifspolem02wycluoft=et | polemicalworksin02wycl=et		6	accept
+63	R2	latinworks29wycl=sic | 11663456bsb=sic | johnwiclifspole00wyclgoog=flie | johnwiclifspole02wyclgoog=sic | johnwiclifspolem02wycluoft=sic | polemicalworksin02wycl=sic		6	accept
+73	R2	latinworks29wycl=celata | 11663456bsb=celata | johnwiclifspole00wyclgoog=8i | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=celata | polemicalworksin02wycl=celata		6	accept
+74	R2	latinworks29wycl=si | 11663456bsb=si | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=si | johnwiclifspolem02wycluoft=si | polemicalworksin02wycl=si		6	accept
+81	R3a	latinworks29wycl=traxit92 | 11663456bsb=traxi | johnwiclifspole00wyclgoog=traxit | johnwiclifspole02wyclgoog=traxit | johnwiclifspolem02wycluoft=traxit | polemicalworksin02wycl=traxit		6	accept
+93	R2	latinworks29wycl=perdicio | 11663456bsb=perdicio | johnwiclifspole00wyclgoog=pe | johnwiclifspole02wyclgoog=perdicio | johnwiclifspolem02wycluoft=perdicio | polemicalworksin02wycl=perdicio		6	accept
+102	R2	latinworks29wycl=ut | 11663456bsb=ut | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=ut | johnwiclifspolem02wycluoft=ut | polemicalworksin02wycl=ut		6	accept
+111	R2	latinworks29wycl=scarioth | 11663456bsb=searioth | johnwiclifspole00wyclgoog=sctduxit | johnwiclifspole02wyclgoog=scarioth | johnwiclifspolem02wycluoft=scarioth | polemicalworksin02wycl=scarioth		6	accept
+112	R2	latinworks29wycl=duxit | 11663456bsb=duxit | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=duxit | johnwiclifspolem02wycluoft=duxit | polemicalworksin02wycl=duxit		6	accept
+121	R2	latinworks29wycl=ubi | 11663456bsb=ubi | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=ubi | johnwiclifspolem02wycluoft=ubi | polemicalworksin02wycl=ubi		6	accept
+123	R3a	latinworks29wycl=que | 11663456bsb=que | johnwiclifspole00wyclgoog=ue | johnwiclifspole02wyclgoog=que | johnwiclifspolem02wycluoft=que | polemicalworksin02wycl=que		6	accept
+132	R2	latinworks29wycl=plus | 11663456bsb=plus | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=plus | johnwiclifspolem02wycluoft=plus | polemicalworksin02wycl=plus		6	accept
+157	R2	latinworks29wycl=ueritatem | 11663456bsb=ueritatem | johnwiclifspole00wyclgoog=ueritain | johnwiclifspole02wyclgoog=ueritatem | johnwiclifspolem02wycluoft=ueritatem | polemicalworksin02wycl=ueritatem		6	accept
+158	R2	latinworks29wycl=in | 11663456bsb=in | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=in | johnwiclifspolem02wycluoft=in | polemicalworksin02wycl=in		6	accept
+168	R2	latinworks29wycl=istis | 11663456bsb=istis | johnwiclifspole00wyclgoog=isdi | johnwiclifspole02wyclgoog=istis | johnwiclifspolem02wycluoft=istis | polemicalworksin02wycl=istis		6	accept
+177	R2	latinworks29wycl=suorumo | 11663456bsb=suorum | johnwiclifspole00wyclgoog=suorumfi | johnwiclifspole02wyclgoog=suonmi | johnwiclifspolem02wycluoft=suorumo | polemicalworksin02wycl=suorum		6	accept
+184	R5a	latinworks29wycl=cristus | 11663456bsb=cristus | johnwiclifspole00wyclgoog=cristus | johnwiclifspole02wyclgoog=cristus | johnwiclifspolem02wycluoft=cristus | polemicalworksin02wycl=cristus		6	accept
+191	R2	latinworks29wycl=conuersans | 11663456bsb=conyersans | johnwiclifspole00wyclgoog=eonuei | johnwiclifspole02wyclgoog=conuersans | johnwiclifspolem02wycluoft=conuersans | polemicalworksin02wycl=conuersans		6	accept

@@ -1,0 +1,61 @@
+pos	rule	forms	support	voters	resolution
+8	R2	latinworks29wycl=instar | 11663456bsb=instar | johnwiclifspole00wyclgoog=incristi | johnwiclifspole02wyclgoog=in9tar | johnwiclifspolem02wycluoft=instar | polemicalworksin02wycl=instar		6	accept
+9	R2	latinworks29wycl=cristi | 11663456bsb=cristi | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=cristi | johnwiclifspolem02wycluoft=cristi | polemicalworksin02wycl=cristi		6	accept
+17	R2	latinworks29wycl=sed | 11663456bsb=sed | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=sed | johnwiclifspolem02wycluoft=sed | polemicalworksin02wycl=sed		6	accept
+34	R3a	latinworks29wycl=fidem | 11663456bsb=fidem | johnwiclifspole00wyclgoog=fidem | johnwiclifspole02wyclgoog=fidem | johnwiclifspolem02wycluoft=iidem | polemicalworksin02wycl=fidem		6	accept
+37	R3a	latinworks29wycl=de | 11663456bsb=de | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=de | johnwiclifspolem02wycluoft=de | polemicalworksin02wycl=ode		6	accept
+46	R2	latinworks29wycl=causam | 11663456bsb=causam | johnwiclifspole00wyclgoog=eauam | johnwiclifspole02wyclgoog=causam | johnwiclifspolem02wycluoft=causam | polemicalworksin02wycl=causam		6	accept
+47	R3a	latinworks29wycl=dyabolicam | 11663456bsb=dyabolicam | johnwiclifspole00wyclgoog=diabolicam | johnwiclifspole02wyclgoog=dyabolicam | johnwiclifspolem02wycluoft=dyabolicam | polemicalworksin02wycl=dyabolicam		6	accept
+73	R5a	latinworks29wycl=cristum | 11663456bsb=cristum | johnwiclifspole00wyclgoog=cristum | johnwiclifspole02wyclgoog=cristum | johnwiclifspolem02wycluoft=cristum | polemicalworksin02wycl=cristum		6	accept
+77	R2	latinworks29wycl=cum | 11663456bsb=cum | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=cum | johnwiclifspolem02wycluoft=cum | polemicalworksin02wycl=cum		6	accept
+82	R5a	latinworks29wycl=coagentes | 11663456bsb=coagentes | johnwiclifspole00wyclgoog=coagentes | johnwiclifspole02wyclgoog=coagentes | johnwiclifspolem02wycluoft=coagentes | polemicalworksin02wycl=coagentes		6	accept
+83	R3a	latinworks29wycl=eya | 11663456bsb=eya | johnwiclifspole00wyclgoog=eya | johnwiclifspole02wyclgoog=eya | johnwiclifspolem02wycluoft=eya | polemicalworksin02wycl=eua		6	accept
+91	R5a	latinworks29wycl=cristum | 11663456bsb=cristum | johnwiclifspole00wyclgoog=cristum | johnwiclifspole02wyclgoog=cristum | johnwiclifspolem02wycluoft=cristum | polemicalworksin02wycl=cristum		6	accept
+110	R2	latinworks29wycl=enim | 11663456bsb=enim | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=enim | johnwiclifspolem02wycluoft=enim | polemicalworksin02wycl=enim		6	accept
+119	NW	latinworks29wycl=contratarum | 11663456bsb=contratarum | johnwiclifspole02wyclgoog=contratarum | johnwiclifspolem02wycluoft=contratarum | polemicalworksin02wycl=contratarum		5	plate
+128	NW	latinworks29wycl=legiorum25 | 11663456bsb=legiorum | johnwiclifspole00wyclgoog=legiorum | johnwiclifspole02wyclgoog=legiorum | johnwiclifspolem02wycluoft=legiorum | polemicalworksin02wycl=legiorum		6	plate
+145	R2	latinworks29wycl=ii2e | 11663456bsb=i1 | johnwiclifspole00wyclgoog=11 | johnwiclifspole02wyclgoog=11 | johnwiclifspolem02wycluoft=11 | polemicalworksin02wycl=11		6	accept
+147	R3a	latinworks29wycl=1127 | 11663456bsb=1177 | johnwiclifspole00wyclgoog=ll | johnwiclifspole02wyclgoog=11 | johnwiclifspolem02wycluoft=11 | polemicalworksin02wycl=11		6	accept
+149	R2	latinworks29wycl=dicit | 11663456bsb=dicit | johnwiclifspole00wyclgoog=fficit | johnwiclifspole02wyclgoog=dicit | johnwiclifspolem02wycluoft=dicit | polemicalworksin02wycl=dicit		6	accept
+158	R2	latinworks29wycl=enim | 11663456bsb=enim | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=enimy | johnwiclifspolem02wycluoft=enim | polemicalworksin02wycl=enim		6	accept
+172	R3a	latinworks29wycl=sis | 11663456bsb=si | johnwiclifspole00wyclgoog=si | johnwiclifspole02wyclgoog=si | johnwiclifspolem02wycluoft=si | polemicalworksin02wycl=si		6	accept
+175	R5a	latinworks29wycl=stultificatos | 11663456bsb=stultificatos | johnwiclifspole00wyclgoog=stultificatos | johnwiclifspole02wyclgoog=stultificatos | johnwiclifspolem02wycluoft=stultificatos | polemicalworksin02wycl=stultificatos		6	accept
+181	R3a	latinworks29wycl=uocare | 11663456bsb=yocare | johnwiclifspole00wyclgoog=uocare | johnwiclifspole02wyclgoog=uocare | johnwiclifspolem02wycluoft=uocare | polemicalworksin02wycl=uocare		6	accept
+205	R2	latinworks29wycl=debent | 11663456bsb=debent | johnwiclifspole00wyclgoog=7delnt | johnwiclifspole02wyclgoog=i5debent | johnwiclifspolem02wycluoft=debent | polemicalworksin02wycl=debent		6	accept
+213	THIN	latinworks29wycl=deuo13		1	plate
+214	EDGE	latinworks29wycl=uigeret		1	accept
+215	THIN	latinworks29wycl=cfaasii		1	plate
+216	EDGE	latinworks29wycl=uiget		1	accept
+217	EDGE	latinworks29wycl=a		1	accept
+218	EDGE	latinworks29wycl=14		1	accept
+219	EDGE	latinworks29wycl=in		1	accept
+220	THIN	latinworks29wycl=af		1	plate
+221	EDGE	latinworks29wycl=is		1	accept
+222	EDGE	latinworks29wycl=add		1	accept
+223	EDGE	latinworks29wycl=in		1	accept
+224	EDGE	latinworks29wycl=mar		1	accept
+225	EDGE	latinworks29wycl=uisitacio		1	accept
+226	EDGE	latinworks29wycl=ais		1	accept
+227	THIN	latinworks29wycl=mstolariter		1	plate
+228	THIN	latinworks29wycl=ash		1	plate
+229	EDGE	latinworks29wycl=exemplariter		1	accept
+230	THIN	latinworks29wycl=acct		1	plate
+231	EDGE	latinworks29wycl=episcopaliter		1	accept
+232	THIN	latinworks29wycl=f		1	plate
+233	EDGE	latinworks29wycl=16		1	accept
+234	EDGE	latinworks29wycl=sibi		1	accept
+235	THIN	latinworks29wycl=aa		1	plate
+236	EDGE	latinworks29wycl=corr		1	accept
+237	THIN	latinworks29wycl=into		1	plate
+238	THIN	latinworks29wycl=the		1	plate
+239	EDGE	latinworks29wycl=text		1	accept
+240	THIN	latinworks29wycl=om		1	plate
+241	THIN	latinworks29wycl=cfask		1	plate
+242	EDGE	latinworks29wycl=17		1	accept
+243	EDGE	latinworks29wycl=literaliter		1	accept
+244	THIN	latinworks29wycl=acfa		1	plate
+245	EDGE	latinworks29wycl=habitualiter		1	accept
+246	THIN	latinworks29wycl=ash		1	plate
+247	EDGE	latinworks29wycl=18		1	accept
+248	EDGE	latinworks29wycl=eciam		1	accept
+249	THIN	latinworks29wycl=acaasli		1	plate

@@ -1,0 +1,27 @@
+page	pos	rule	forms	leaf	box
+524	0	HEAD	DE RELIGIONE PRIVATA1	153	792,928,982,989
+524	3	HEAD	CAP. I.	153	1359,1379,1545,1428
+524	5	THIN	latinworks29wycl=202a | polemicalworksin02wycl=202a	153	363,1521,611,1570
+524	6	THIN	latinworks29wycl=xitrum | polemicalworksin02wycl=xitrum	153	611,1521,840,1571
+525	2	THIN	latinworks29wycl=dicatur6	154	538,435,834,502
+525	5	THIN	latinworks29wycl=uutriant	154	1361,440,1628,488
+525	162	R4	latinworks29wycl=iacohumd | 11663456bsb=iacobum | johnwiclifspole00wyclgoog=lacohomo | johnwiclifspole02wyclgoog=lacobum | johnwiclifspolem02wycluoft=lacobum | polemicalworksin02wycl=lacobum	154	2084,1909,2226,1959
+526	1	THIN	latinworks29wycl=yino	155	1165,446,1357,498
+526	84	NW	latinworks29wycl=fiendi | 11663456bsb=fiendi | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=rendi | johnwiclifspolem02wycluoft=fiendi | polemicalworksin02wycl=fiendi	155	449,1408,658,1459
+526	229	R4	latinworks29wycl=uel | 11663456bsb=uel | johnwiclifspole00wyclgoog=ueh | johnwiclifspole02wyclgoog=uef | johnwiclifspolem02wycluoft=uep | polemicalworksin02wycl=uep	155	1158,2705,1337,2763
+526	253	THIN	latinworks29wycl=fimdamento | johnwiclifspole00wyclgoog=fimdamento	155	2150,2880,2485,2928
+527	76	HEAD	CAP. II.	156	1054,1331,1240,1380
+529	2	THIN	latinworks29wycl=hcenciaret	158	519,475,865,524
+529	3	THIN	latinworks29wycl=nofl	158	865,477,993,526
+530	54	INS?	a	159	570,1104,721,1162
+530	180	HEAD	GAP. III.	159	1365,2512,1552,2560
+530	191	NW	latinworks29wycl=merdosas | 11663456bsb=merdosas | johnwiclifspole00wyclgoog=merdosas | johnwiclifspole02wyclgoog=merdosas | johnwiclifspolem02wycluoft=merdosas | polemicalworksin02wycl=merdosas	159	712,2744,1014,2792
+531	190	NW	latinworks29wycl=edificiisc | 11663456bsb=edificiis | johnwiclifspole00wyclgoog=edificiis | johnwiclifspole02wyclgoog=edificiis | johnwiclifspolem02wycluoft=edificiis | polemicalworksin02wycl=edificiis	160	459,2397,736,2446
+531	193	NW	latinworks29wycl=ordinanciam | 11663456bsb=ordinanciam | johnwiclifspole00wyclgoog=ordinanciam | johnwiclifspole02wyclgoog=ordinanciam | johnwiclifspolem02wycluoft=ordinanciam | polemicalworksin02wycl=ordinanciam	160	1145,2397,1535,2446
+533	121	R4	latinworks29wycl=5a | 11663456bsb=∅ | johnwiclifspole02wyclgoog=5a | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=a	162	62,1663,201,1711
+534	0	HEAD	CAP. IV.	163	1361,540,1548,589
+534	211	THIN	latinworks29wycl=m	163	2469,2953,2520,2986
+535	0	THIN	latinworks29wycl=claustro6	164	206,433,521,499
+535	39	DEL	latinworks29wycl=fundabunt | 11663456bsb=∅ | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=fundabunt | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=∅	164	202,783,507,835
+535	123	R4	latinworks29wycl=uel | 11663456bsb=uel | johnwiclifspole02wyclgoog=ueh | johnwiclifspolem02wycluoft=ueh | polemicalworksin02wycl=ueh	164	678,1735,872,1790
+536	128	THIN	latinworks29wycl=priuata7	165	2086,1712,2355,1782

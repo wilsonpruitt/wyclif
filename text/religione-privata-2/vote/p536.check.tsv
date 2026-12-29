@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+25	R2	latinworks29wycl=numerum | 11663456bsb=numerum | johnwiclifspole02wyclgoog=numenini | johnwiclifspolem02wycluoft=numerum | polemicalworksin02wycl=numerum		5	accept
+34	R2	latinworks29wycl=cum | 11663456bsb=cum | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=cum | johnwiclifspolem02wycluoft=cum | polemicalworksin02wycl=cum		6	accept
+39	R2	latinworks29wycl=lnensurain | 11663456bsb=mensuram | johnwiclifspole00wyclgoog=mensuram | johnwiclifspole02wyclgoog=mensuram | johnwiclifspolem02wycluoft=mensuram | polemicalworksin02wycl=mensuram		6	accept
+42	R3a	latinworks29wycl=limitari | 11663456bsb=limitari | johnwiclifspole00wyclgoog=lirait | johnwiclifspole02wyclgoog=limitan | johnwiclifspolem02wycluoft=limitari | polemicalworksin02wycl=liraitari		6	accept
+43	R2	latinworks29wycl=et | 11663456bsb=et | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=et | johnwiclifspolem02wycluoft=et | polemicalworksin02wycl=et		6	accept
+64	R2	latinworks29wycl=profecerit | 11663456bsb=profecerit | johnwiclifspole00wyclgoog=profc | johnwiclifspole02wyclgoog=profecerii | johnwiclifspolem02wycluoft=profecerit | polemicalworksin02wycl=profecerit		6	accept
+65	R2	latinworks29wycl=in | 11663456bsb=in | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=in | johnwiclifspolem02wycluoft=in | polemicalworksin02wycl=in		6	accept
+77	R2	latinworks29wycl=burgunl | 11663456bsb=surgunt | johnwiclifspole02wyclgoog=surgunt | johnwiclifspolem02wycluoft=surgunt | polemicalworksin02wycl=surgunt		5	accept
+87	R3a	latinworks29wycl=psalmos | 11663456bsb=psalmos | johnwiclifspole00wyclgoog=psal | johnwiclifspole02wyclgoog=psalmo | johnwiclifspolem02wycluoft=psalmos | polemicalworksin02wycl=psalmos		6	accept
+88	R2	latinworks29wycl=sub | 11663456bsb=sub | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=sub | johnwiclifspolem02wycluoft=sub | polemicalworksin02wycl=sub		6	accept
+98	R2	latinworks29wycl=profectus | 11663456bsb=profectus | johnwiclifspole00wyclgoog=pnh | johnwiclifspole02wyclgoog=profectus | johnwiclifspolem02wycluoft=profectus | polemicalworksin02wycl=profectus		6	accept
+110	R2	latinworks29wycl=quomodo | 11663456bsb=quomodo | johnwiclifspole00wyclgoog=quo1 | johnwiclifspole02wyclgoog=quomodo | johnwiclifspolem02wycluoft=quomodo | polemicalworksin02wycl=quomodo		6	accept
+113	R3a	latinworks29wycl=in | 11663456bsb=in | johnwiclifspole00wyclgoog=iti | johnwiclifspole02wyclgoog=in | johnwiclifspolem02wycluoft=in | polemicalworksin02wycl=in		6	accept
+114	R2	latinworks29wycl=stiis | 11663456bsb=suis | johnwiclifspole00wyclgoog=suis | johnwiclifspole02wyclgoog=suis | johnwiclifspolem02wycluoft=suis | polemicalworksin02wycl=suis		6	accept
+115	R3a	latinworks29wycl=descripciombus | 11663456bsb=deseripcionibus | johnwiclifspole00wyclgoog=descripcionibus | johnwiclifspole02wyclgoog=descripcionibus | johnwiclifspolem02wycluoft=descripcionibus | polemicalworksin02wycl=descripcionibus		6	accept
+118	R2	latinworks29wycl=quare | 11663456bsb=quare | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=quare | johnwiclifspolem02wycluoft=quare | polemicalworksin02wycl=quare		6	accept
+123	DEL	latinworks29wycl=t | 11663456bsb=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=∅		5	accept
+127	R5a	latinworks29wycl=ligerenoe | 11663456bsb=ligerenoe | johnwiclifspole02wyclgoog=ligerenoe | johnwiclifspolem02wycluoft=ligerenoe | polemicalworksin02wycl=ligerenoe		5	accept
+128	THIN	latinworks29wycl=priuata7		1	plate

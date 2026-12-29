@@ -1,0 +1,5 @@
+page	pos	rule	forms	reading	note
+405	0	SUB	bt=JOHANNIS WICLIF DE MENDACIIS FRATRUM. | fordham= | vote=d e m enda c ii s fratbum1 ii 2	JOHANNIS WICLIF DE MENDACIIS FRATRUM.	print = bt (coordinator, plate 2026-12-29)
+405	37	BT-ONLY	bt=5 | fordham= | vote=	5	print = bt (coordinator, plate 2026-12-29)
+405	80	BT-ONLY	bt=10 | fordham= | vote=	10	print = bt (coordinator, plate 2026-12-29)
+406	53	SUB	bt=fine etc. | fordham= | vote=finem etc1	fine etc.	print = bt (coordinator, plate 2026-12-29)

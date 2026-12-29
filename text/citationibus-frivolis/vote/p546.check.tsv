@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks29wycl=de		1	accept
+1	THIN	latinworks29wycl=citac		1	plate
+2	THIN	latinworks29wycl=ionibus		1	plate
+3	THIN	latinworks29wycl=friuolis1		1	plate
+10	R3a	latinworks29wycl=sancti2 | 11663456bsb=sancti | johnwiclifspole00wyclgoog=sanctl | johnwiclifspole02wyclgoog=mincti | johnwiclifspolem02wycluoft=saucti | polemicalworksin02wycl=saiicti		6	accept
+11	HEAD	CAP. I.			plate
+13	R3	latinworks29wycl=5 | 11663456bsb=∅ | johnwiclifspole02wyclgoog=z | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=01212		5	plate
+21	NW	latinworks29wycl=legium | 11663456bsb=legium | johnwiclifspole00wyclgoog=legium | johnwiclifspole02wyclgoog=legium | johnwiclifspolem02wycluoft=legium | polemicalworksin02wycl=legium		6	plate
+23	R2	latinworks29wycl=ut | 11663456bsb=ut | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=ut | johnwiclifspolem02wycluoft=ut | polemicalworksin02wycl=ut		6	accept
+25	INS?	i	3	6	plate
+33	R2	latinworks29wycl=uoluit | 11663456bsb=uoluit | johnwiclifspole00wyclgoog=uolinl | johnwiclifspole02wyclgoog=uoluit | johnwiclifspolem02wycluoft=uoluit | polemicalworksin02wycl=uoluit		6	accept
+34	R2	latinworks29wycl=limitare | 11663456bsb=limitare | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=limitare | johnwiclifspolem02wycluoft=limitare | polemicalworksin02wycl=limitare		6	accept
+35	R3a	latinworks29wycl=dum | 11663456bsb=dum | johnwiclifspole00wyclgoog=dum | johnwiclifspole02wyclgoog=dum | johnwiclifspolem02wycluoft=dum | polemicalworksin02wycl=dura		6	accept
+38	R5a	latinworks29wycl=licenciauerit | 11663456bsb=licenciauerit | johnwiclifspole00wyclgoog=licenciauerit | johnwiclifspole02wyclgoog=licenciauerit | johnwiclifspolem02wycluoft=licenciauerit | polemicalworksin02wycl=licenciauerit		6	accept
+43	R2	latinworks29wycl=teneatur | 11663456bsb=teneatur | johnwiclifspole00wyclgoog=ten | johnwiclifspole02wyclgoog=teneatur | johnwiclifspolem02wycluoft=teneatur | polemicalworksin02wycl=teneatur		6	accept
+44	R2	latinworks29wycl=sub | 11663456bsb=sub | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=sub | johnwiclifspolem02wycluoft=sub | polemicalworksin02wycl=sub		6	accept
+56	R2	latinworks29wycl=et | 11663456bsb=et | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=et | johnwiclifspolem02wycluoft=et | polemicalworksin02wycl=et		6	accept

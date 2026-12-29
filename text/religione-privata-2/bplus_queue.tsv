@@ -1,0 +1,6 @@
+page	pos	rule	forms	leaf	box
+524	0	BT-ONLY	bt=JOHANNIS WICLIF | fordham= | vote=	153	792,928,2145,991
+526	76	BT-ONLY	bt=vel | fordham= | vote=	155	640,1228,2504,1297
+529	1	SUB	bt=tunc licenciaret nos | fordham= | vote=tune hcenciaret nofl	158	155,470,2169,541
+530	55	BT-ONLY	bt=a | fordham= | vote=	159	631,1009,2518,1077
+531	129	SUB	bt=religionis | fordham= | vote=sreligionis	160	87,1698,2177,1767

@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+3	R2	latinworks29wycl=maior | 11663456bsb=maior | johnwiclifspole02wyclgoog=maior | johnwiclifspolem02wycluoft=raaior | polemicalworksin02wycl=maior		5	accept
+9	R5a	latinworks29wycl=gilbonensi | 11663456bsb=gilbonensi | johnwiclifspole02wyclgoog=gilbonensi | johnwiclifspolem02wycluoft=gilbonensi | polemicalworksin02wycl=gilboneiisi		5	accept
+80	R5a	latinworks29wycl=depauperant | 11663456bsb=depauperant | johnwiclifspole02wyclgoog=depauperant | johnwiclifspolem02wycluoft=depauperant | polemicalworksin02wycl=depauperant		5	accept
+81	R2	latinworks29wycl=et | 11663456bsb=et | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=et | polemicalworksin02wycl=et		5	accept
+90	INS?	ii	2	5	plate
+106	R2	latinworks29wycl=ioliticis | 11663456bsb=politicis | johnwiclifspole02wyclgoog=politicis | johnwiclifspolem02wycluoft=politicis | polemicalworksin02wycl=ioliticis		5	accept
+170	R3a	latinworks29wycl=nec | 11663456bsb=nec | johnwiclifspole02wyclgoog=nec | johnwiclifspolem02wycluoft=nec | polemicalworksin02wycl=nee		5	accept
+182	R5a	latinworks29wycl=pseudopaparum | 11663456bsb=pseudopaparum | johnwiclifspole02wyclgoog=pseudopaparum | johnwiclifspolem02wycluoft=pseudopaparum | polemicalworksin02wycl=pseudopaparum		5	accept
+187	R2	latinworks29wycl=imgna | 11663456bsb=pugna | johnwiclifspole02wyclgoog=pugna | johnwiclifspolem02wycluoft=pugna | polemicalworksin02wycl=iougna		5	accept
+188	R2	latinworks29wycl=ftut | 11663456bsb=fuit | johnwiclifspole02wyclgoog=fuit | johnwiclifspolem02wycluoft=fuit | polemicalworksin02wycl=fuit		5	accept
+215	DEL	latinworks29wycl=16 | 11663456bsb=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=∅		5	accept
+220	R3a	latinworks29wycl=militante | 11663456bsb=mi | johnwiclifspole02wyclgoog=mis | johnwiclifspolem02wycluoft=militante | polemicalworksin02wycl=militante		5	accept
+228	R2	latinworks29wycl=expectare | 11663456bsb=expectare | johnwiclifspole02wyclgoog=exad | johnwiclifspolem02wycluoft=expectare | polemicalworksin02wycl=expectare		5	accept
+229	R2	latinworks29wycl=ad | 11663456bsb=ad | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=ad | polemicalworksin02wycl=ad		5	accept
+232	NW	latinworks29wycl=merdosas | 11663456bsb=merdosas | johnwiclifspole02wyclgoog=merdosas | johnwiclifspolem02wycluoft=merdosas | polemicalworksin02wycl=merdosas		5	plate

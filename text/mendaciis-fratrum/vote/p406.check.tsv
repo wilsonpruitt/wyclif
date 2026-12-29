@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+5	R2	latinworks29wycl=seminare | 11663456bsb=seminare | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=seminare | johnwiclifspolem02wycluoft=seminare | polemicalworksin02wycl=seminare		6	accept
+6	R2	latinworks29wycl=mendacia | 11663456bsb=mendacia | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=mendacia | johnwiclifspolem02wycluoft=mendacia | polemicalworksin02wycl=mendacia		6	accept
+14	R2	latinworks29wycl=qui | 11663456bsb=qui | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=qui | johnwiclifspolem02wycluoft=qui | polemicalworksin02wycl=qui		6	accept
+15	R2	latinworks29wycl=est | 11663456bsb=est | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=est | johnwiclifspolem02wycluoft=est | polemicalworksin02wycl=est		6	accept
+16	R2	latinworks29wycl=specialis | 11663456bsb=specialis | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=specialis | johnwiclifspolem02wycluoft=specialis | polemicalworksin02wycl=specialis		6	accept
+22	R2	latinworks29wycl=auctoritas | 11663456bsb=auctoritas | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=auctoritas | johnwiclifspolem02wycluoft=auctoritas | polemicalworksin02wycl=auctoritas		6	accept
+23	R6a	latinworks29wycl=marc | 11663456bsb=mare | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=marc | johnwiclifspolem02wycluoft=marc | polemicalworksin02wycl=marc		6	accept
+25	R5a	latinworks29wycl=luc | 11663456bsb=luc | johnwiclifspole00wyclgoog=luc | johnwiclifspole02wyclgoog=luc | johnwiclifspolem02wycluoft=luc | polemicalworksin02wycl=luc		6	accept
+26	R2	latinworks29wycl=107t | 11663456bsb=10 | johnwiclifspole00wyclgoog=10 | johnwiclifspole02wyclgoog=10 | johnwiclifspolem02wycluoft=10 | polemicalworksin02wycl=10		6	accept
+31	R2	latinworks29wycl=gregornu | 11663456bsb=gregorii | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=gregorii | johnwiclifspolem02wycluoft=gregorii | polemicalworksin02wycl=gregorii		6	accept
+32	R2	latinworks29wycl=xliii25 | 11663456bsb=xlhi | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=xlin | johnwiclifspolem02wycluoft=xliii | polemicalworksin02wycl=xliii		6	accept
+35	R3a	latinworks29wycl=siti | 11663456bsb=sit | johnwiclifspole00wyclgoog=sit | johnwiclifspole02wyclgoog=sit | johnwiclifspolem02wycluoft=sit | polemicalworksin02wycl=sit		6	accept
+41	R2	latinworks29wycl=ego | 11663456bsb=ego | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=ego | johnwiclifspolem02wycluoft=ego | polemicalworksin02wycl=ego		6	accept
+42	R2	latinworks29wycl=hieronymusi | 11663456bsb=hieronymus | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=hieronymus | johnwiclifspolem02wycluoft=hieronymus | polemicalworksin02wycl=hieronymus		6	accept
+48	EDGE	latinworks29wycl=finem		1	accept
+49	THIN	latinworks29wycl=etc1		1	plate

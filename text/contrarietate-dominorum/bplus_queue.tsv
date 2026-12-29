@@ -1,0 +1,10 @@
+page	pos	rule	forms	leaf	box
+698	0	BT-ONLY	bt=JOHANNIS WICLIF | fordham= | vote=	327	523,1347,2536,1407
+699	176	SUB	bt=est; | fordham= | vote=et	328	123,2143,2264,2211
+703	1	SUB	bt=enim | fordham= | vote=euira	332	328,383,2196,455
+704	162	SUB	bt=Iesum Cristum. — | fordham= | vote=lesum cri20 stum	333	522,2328,2614,2388
+706	89	BT-ONLY	bt=3 | fordham= | vote=	335	505,1267,2554,1338
+707	139	SUB	bt=grama(t)ici | fordham= | vote=gramafiici	336	207,1674,2228,1743
+708	20	BT-ONLY	bt=22. | fordham= | vote=	337	523,570,2545,636
+709	110	BT-ONLY	bt=20. | fordham= | vote=	338	224,1503,1025,1558
+709	123	SUB	bt=Ma(tth.) | fordham= | vote=maftth	338	226,1678,2243,1746

@@ -1,0 +1,133 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks29wycl=i		1	accept
+1	EDGE	latinworks29wycl=e		1	accept
+2	EDGE	latinworks29wycl=i		1	accept
+3	EDGE	latinworks29wycl=i		1	accept
+4	EDGE	latinworks29wycl=ss		1	accept
+5	EDGE	latinworks29wycl=ens		1	accept
+6	EDGE	latinworks29wycl=10		1	accept
+7	THIN	latinworks29wycl=n		1	plate
+8	EDGE	latinworks29wycl=e		1	accept
+9	EDGE	latinworks29wycl=pa		1	accept
+10	EDGE	latinworks29wycl=pa		1	accept
+11	THIN	latinworks29wycl=r		1	plate
+12	THIN	latinworks29wycl=u		1	plate
+13	THIN	latinworks29wycl=ma		1	plate
+19	R4a	latinworks29wycl=diseipuli | 11663456bsb=discipuli | polemicalworksin02wycl=diseipuli		3	accept
+21	R2	latinworks29wycl=iohannis | 11663456bsb=iohannis | polemicalworksin02wycl=ioliaiinis		3	accept
+22	R6a	latinworks29wycl=wygleph | 11663456bsb=wygleph | johnwiclifspolem02wycluoft=wygleph | polemicalworksin02wycl=auyglepli		4	accept
+35	R3	latinworks29wycl=2 | 11663456bsb=∅ | johnwiclifspole02wyclgoog=i | polemicalworksin02wycl=2		4	plate
+41	R2	latinworks29wycl=papas | 11663456bsb=papas | johnwiclifspole02wyclgoog=papas | johnwiclifspolem02wycluoft=papas | polemicalworksin02wycl=paixis		5	accept
+49	R2	latinworks29wycl=nouissunis | 11663456bsb=nouissimis | johnwiclifspole02wyclgoog=muissiinb | johnwiclifspolem02wycluoft=nouissimis | polemicalworksin02wycl=nouissimis		5	accept
+52	R3a	latinworks29wycl=futura | 11663456bsb=futura | johnwiclifspole02wyclgoog=iutura | johnwiclifspolem02wycluoft=futura | polemicalworksin02wycl=futura		5	accept
+59	DEL	latinworks29wycl=c | 11663456bsb=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=∅		5	accept
+61	R6a	latinworks29wycl=the | 11663456bsb=the | johnwiclifspole02wyclgoog=7 | johnwiclifspolem02wycluoft=the | polemicalworksin02wycl=the		5	accept
+62	R5a	latinworks29wycl=tract | 11663456bsb=tract | johnwiclifspole02wyclgoog=tract | johnwiclifspolem02wycluoft=tract | polemicalworksin02wycl=tract		5	accept
+63	R5a	latinworks29wycl=bears | 11663456bsb=bears | johnwiclifspole02wyclgoog=bears | johnwiclifspolem02wycluoft=tears | polemicalworksin02wycl=hears		5	accept
+64	R3a	latinworks29wycl=also | 11663456bsb=also | johnwiclifspole02wyclgoog=alto | johnwiclifspolem02wycluoft=also | polemicalworksin02wycl=also		5	accept
+65	R6a	latinworks29wycl=the | 11663456bsb=the | johnwiclifspole02wyclgoog=fhe | johnwiclifspolem02wycluoft=the | polemicalworksin02wycl=ihe		5	accept
+66	R2	latinworks29wycl=title | 11663456bsb=title | johnwiclifspole02wyclgoog=htfe | johnwiclifspolem02wycluoft=title | polemicalworksin02wycl=iitle		5	accept
+69	R3a	latinworks29wycl=cp | 11663456bsb=cp | johnwiclifspole02wyclgoog=up | johnwiclifspolem02wycluoft=cp | polemicalworksin02wycl=cp		5	accept
+70	R5a	latinworks29wycl=shirley | 11663456bsb=shirley | johnwiclifspole02wyclgoog=shirley | johnwiclifspolem02wycluoft=shirley | polemicalworksin02wycl=shirley		5	accept
+71	R5a	latinworks29wycl=gatal | 11663456bsb=catal | johnwiclifspole02wyclgoog=caial | johnwiclifspolem02wycluoft=catal | polemicalworksin02wycl=catal		5	accept
+72	R5a	latinworks29wycl=p | 11663456bsb=p | johnwiclifspole02wyclgoog=p | johnwiclifspolem02wycluoft=p | polemicalworksin02wycl=p		5	accept
+74	R3a	latinworks29wycl=no | 11663456bsb=no | johnwiclifspole02wyclgoog=aly | johnwiclifspolem02wycluoft=no | polemicalworksin02wycl=iso		5	accept
+76	R5a	latinworks29wycl=and | 11663456bsb=and | johnwiclifspole02wyclgoog=and | johnwiclifspolem02wycluoft=and | polemicalworksin02wycl=and		5	accept
+77	R5a	latinworks29wycl=the | 11663456bsb=the | johnwiclifspole02wyclgoog=the | johnwiclifspolem02wycluoft=the | polemicalworksin02wycl=the		5	accept
+80	R5a	latinworks29wycl=iames | 11663456bsb=iames | johnwiclifspole02wyclgoog=iames | johnwiclifspolem02wycluoft=iames | polemicalworksin02wycl=iames		5	accept
+81	R6a	latinworks29wycl=iuho | 11663456bsb=who | johnwiclifspole02wyclgoog=who | johnwiclifspolem02wycluoft=who | polemicalworksin02wycl=uoho		5	accept
+83	R6a	latinworks29wycl=the | 11663456bsb=the | johnwiclifspole02wyclgoog=ihe | johnwiclifspolem02wycluoft=the | polemicalworksin02wycl=the		5	accept
+84	R5a	latinworks29wycl=seuenteenth | 11663456bsb=seuenteenth | johnwiclifspole02wyclgoog=secenteemth | johnwiclifspolem02wycluoft=seuenteenth		4	accept
+85	R4	latinworks29wycl=centwry | 11663456bsb=cuentury | johnwiclifspole02wyclgoog=teatury | johnwiclifspolem02wycluoft=century		4	plate
+86	R2	latinworks29wycl=rnade | 11663456bsb=made | johnwiclifspole02wyclgoog=tnade | johnwiclifspolem02wycluoft=made		4	accept
+87	R5a	latinworks29wycl=extracts | 11663456bsb=extracts | johnwiclifspole02wyclgoog=extracts | johnwiclifspolem02wycluoft=extracts | polemicalworksin02wycl=extracts		5	accept
+88	R5a	latinworks29wycl=of | 11663456bsb=of | johnwiclifspole02wyclgoog=of | johnwiclifspolem02wycluoft=of | polemicalworksin02wycl=of		5	accept
+90	R2	latinworks29wycl=nmriber | 11663456bsb=number | johnwiclifspole02wyclgoog=numher | johnwiclifspolem02wycluoft=nmnher | polemicalworksin02wycl=number		5	accept
+91	R5a	latinworks29wycl=of | 11663456bsb=of | johnwiclifspole02wyclgoog=of | johnwiclifspolem02wycluoft=of | polemicalworksin02wycl=of		5	accept
+92	R5a	latinworks29wycl=mss | 11663456bsb=mss | johnwiclifspole02wyclgoog=mss | johnwiclifspolem02wycluoft=mss | polemicalworksin02wycl=mss		5	accept
+94	R5a	latinworks29wycl=the | 11663456bsb=the | johnwiclifspole02wyclgoog=the | johnwiclifspolem02wycluoft=the | polemicalworksin02wycl=the		5	accept
+95	R5a	latinworks29wycl=bodleyan | 11663456bsb=bodleyan | johnwiclifspole02wyclgoog=bodleyan | johnwiclifspolem02wycluoft=bodleyan | polemicalworksin02wycl=bodleyan		5	accept
+96	R5a	latinworks29wycl=and | 11663456bsb=and | johnwiclifspole02wyclgoog=and | johnwiclifspolem02wycluoft=and | polemicalworksin02wycl=and		5	accept
+98	R5a	latinworks29wycl=royal | 11663456bsb=royal | johnwiclifspole02wyclgoog=roial | johnwiclifspolem02wycluoft=royal | polemicalworksin02wycl=royal		5	accept
+99	R5a	latinworks29wycl=collection | 11663456bsb=collection | johnwiclifspole02wyclgoog=colleetion | johnwiclifspolem02wycluoft=collection | polemicalworksin02wycl=collection		5	accept
+101	R5a	latinworks29wycl=owford | 11663456bsb=oxford | johnwiclifspole02wyclgoog=oxford | johnwiclifspolem02wycluoft=oxford | polemicalworksin02wycl=oxford		5	accept
+102	R6a	latinworks29wycl=sce | 11663456bsb=see | johnwiclifspole02wyclgoog=tee | johnwiclifspolem02wycluoft=see | polemicalworksin02wycl=see		5	accept
+103	R5a	latinworks29wycl=shirley | 11663456bsb=shirley | johnwiclifspole02wyclgoog=shirly | johnwiclifspolem02wycluoft=shirley | polemicalworksin02wycl=shirley		5	accept
+104	R5a	latinworks29wycl=catal | 11663456bsb=catal | johnwiclifspole02wyclgoog=caial | johnwiclifspolem02wycluoft=catal | polemicalworksin02wycl=catal		5	accept
+105	R5a	latinworks29wycl=p | 11663456bsb=p | johnwiclifspole02wyclgoog=p | johnwiclifspolem02wycluoft=p | polemicalworksin02wycl=p		5	accept
+107	R5a	latinworks29wycl=the | 11663456bsb=the | johnwiclifspole02wyclgoog=the | johnwiclifspolem02wycluoft=the | polemicalworksin02wycl=the		5	accept
+108	R2	latinworks29wycl=tsxplidt | 11663456bsb=bxplicit | johnwiclifspole02wyclgoog=sxpiirif | johnwiclifspolem02wycluoft=isxplicit | polemicalworksin02wycl=explicit		5	accept
+110	NW	latinworks29wycl=runs | 11663456bsb=runs | johnwiclifspole02wyclgoog=runs | johnwiclifspolem02wycluoft=runs | polemicalworksin02wycl=runs		5	plate
+111	R2	latinworks29wycl=thtts | 11663456bsb=thus | johnwiclifspole02wyclgoog=thm | johnwiclifspolem02wycluoft=thus | polemicalworksin02wycl=thus		5	accept
+112	R5a	latinworks29wycl=p | 11663456bsb=p | johnwiclifspole02wyclgoog=p | johnwiclifspolem02wycluoft=p | polemicalworksin02wycl=p		5	accept
+113	R2	latinworks29wycl=228 | 11663456bsb=228 | johnwiclifspolem02wycluoft=228 | polemicalworksin02wycl=2is		4	accept
+114	R2	latinworks29wycl=iswplicit | 11663456bsb=dxplicit | johnwiclifspolem02wycluoft=explicit | polemicalworksin02wycl=explicit		4	accept
+118	INS	w	3	5	accept
+119	R5a	latinworks29wycl=cismate | 11663456bsb=cismate | johnwiclifspole02wyclgoog=ciamate | johnwiclifspolem02wycluoft=cismate | polemicalworksin02wycl=cismate		5	accept
+122	R4	latinworks29wycl=yratias | 11663456bsb=gratias | johnwiclifspole02wyclgoog=fratiaa | johnwiclifspolem02wycluoft=gratias | polemicalworksin02wycl=yratias		5	plate
+124	R5a	latinworks29wycl=to | 11663456bsb=to | johnwiclifspole02wyclgoog=to | johnwiclifspolem02wycluoft=to | polemicalworksin02wycl=to		5	accept
+125	R6a	latinworks29wycl=bate | 11663456bsb=bale | johnwiclifspole02wyclgoog=bafe | johnwiclifspolem02wycluoft=bale | polemicalworksin02wycl=bale		5	accept
+126	R5a	latinworks29wycl=iii | 11663456bsb=ill | johnwiclifspole02wyclgoog=iii | johnwiclifspolem02wycluoft=iii | polemicalworksin02wycl=iii		5	accept
+128	R5a	latinworks29wycl=summ | 11663456bsb=summ | johnwiclifspole02wyclgoog=summ | johnwiclifspolem02wycluoft=summ | polemicalworksin02wycl=summ		5	accept
+129	R5a	latinworks29wycl=fol | 11663456bsb=fol | johnwiclifspole02wyclgoog=fol | johnwiclifspolem02wycluoft=fol | polemicalworksin02wycl=fol		5	accept
+130	R5a	latinworks29wycl=the | 11663456bsb=the | johnwiclifspole02wyclgoog=the | johnwiclifspolem02wycluoft=the | polemicalworksin02wycl=the		5	accept
+132	R3a	latinworks29wycl=is | 11663456bsb=is | johnwiclifspole02wyclgoog=ia | johnwiclifspolem02wycluoft=is | polemicalworksin02wycl=is		5	accept
+133	R5a	latinworks29wycl=either | 11663456bsb=either | johnwiclifspole02wyclgoog=either | johnwiclifspolem02wycluoft=either | polemicalworksin02wycl=either		5	accept
+136	R5a	latinworks29wycl=romano | 11663456bsb=romano | johnwiclifspole02wyclgoog=romano | johnwiclifspolem02wycluoft=romano | polemicalworksin02wycl=romano		5	accept
+137	R6a	latinworks29wycl=since | 11663456bsb=since | johnwiclifspole02wyclgoog=trince | johnwiclifspolem02wycluoft=since | polemicalworksin02wycl=since		5	accept
+138	R6a	latinworks29wycl=bate | 11663456bsb=bale | johnwiclifspole02wyclgoog=bale | johnwiclifspolem02wycluoft=bale | polemicalworksin02wycl=bale		5	accept
+140	R6a	latinworks29wycl=his | 11663456bsb=his | johnwiclifspole02wyclgoog=hit | johnwiclifspolem02wycluoft=his | polemicalworksin02wycl=his		5	accept
+141	NW	latinworks29wycl=list | 11663456bsb=list | johnwiclifspole02wyclgoog=titt | johnwiclifspolem02wycluoft=list | polemicalworksin02wycl=list		5	plate
+142	R4	latinworks29wycl=yiues | 11663456bsb=giues | johnwiclifspole02wyclgoog=gim | johnwiclifspolem02wycluoft=giues | polemicalworksin02wycl=yiues		5	plate
+143	R5a	latinworks29wycl=this | 11663456bsb=this | johnwiclifspole02wyclgoog=tmis | johnwiclifspolem02wycluoft=this | polemicalworksin02wycl=this		5	accept
+144	R5a	latinworks29wycl=tract | 11663456bsb=tract | johnwiclifspole02wyclgoog=tract | johnwiclifspolem02wycluoft=tract | polemicalworksin02wycl=tract		5	accept
+145	R5a	latinworks29wycl=the | 11663456bsb=the | johnwiclifspole02wyclgoog=the | johnwiclifspolem02wycluoft=the | polemicalworksin02wycl=the		5	accept
+153	R5a	latinworks29wycl=or | 11663456bsb=or | johnwiclifspole02wyclgoog=or | johnwiclifspolem02wycluoft=or | polemicalworksin02wycl=or		5	accept
+154	R2	latinworks29wycl=de | 11663456bsb=de | johnwiclifspole02wyclgoog=ie | johnwiclifspolem02wycluoft=de | polemicalworksin02wycl=de		5	accept
+155	R2	latinworks29wycl=ponli1 | johnwiclifspole02wyclgoog=ponii | johnwiclifspolem02wycluoft=ponti | polemicalworksin02wycl=ponti		4	accept
+156	R5a	latinworks29wycl=this | johnwiclifspole02wyclgoog=this | johnwiclifspolem02wycluoft=this | polemicalworksin02wycl=this		4	accept
+157	R3a	latinworks29wycl=is | johnwiclifspole02wyclgoog=i | johnwiclifspolem02wycluoft=is | polemicalworksin02wycl=is		4	accept
+158	R5a	latinworks29wycl=the | johnwiclifspole02wyclgoog=the | johnwiclifspolem02wycluoft=the | polemicalworksin02wycl=the		4	accept
+160	R5a	latinworks29wycl=of | johnwiclifspole02wyclgoog=of | johnwiclifspolem02wycluoft=of | polemicalworksin02wycl=of		4	accept
+161	R5a	latinworks29wycl=precediny | johnwiclifspole02wyclgoog=precedim | johnwiclifspolem02wycluoft=preceding | polemicalworksin02wycl=precediny		4	accept
+162	R5a	latinworks29wycl=tract | johnwiclifspole02wyclgoog=tract | johnwiclifspolem02wycluoft=tract | polemicalworksin02wycl=tract		4	accept
+166	R5a	latinworks29wycl=fol | johnwiclifspole02wyclgoog=fol | johnwiclifspolem02wycluoft=fol | polemicalworksin02wycl=fol		4	accept
+167	R3a	latinworks29wycl=207i | johnwiclifspole02wyclgoog=201 | johnwiclifspolem02wycluoft=207 | polemicalworksin02wycl=207		4	accept
+168	DEL	latinworks29wycl=i | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=∅		4	accept
+170	R5a	latinworks29wycl=c | johnwiclifspole02wyclgoog=c | johnwiclifspolem02wycluoft=c | polemicalworksin02wycl=c		4	accept
+171	R5a	latinworks29wycl=fol | johnwiclifspole02wyclgoog=fol | johnwiclifspolem02wycluoft=fol | polemicalworksin02wycl=fol		4	accept
+173	NW	latinworks29wycl=tin | johnwiclifspole02wyclgoog=lin | johnwiclifspolem02wycluoft=lin | polemicalworksin02wycl=lin		4	plate
+177	R6a	latinworks29wycl=fot | johnwiclifspole02wyclgoog=fol | johnwiclifspolem02wycluoft=fol | polemicalworksin02wycl=fol		4	accept
+179	NW	latinworks29wycl=lin | johnwiclifspole02wyclgoog=lin | johnwiclifspolem02wycluoft=lin | polemicalworksin02wycl=tin		4	plate
+182	R2	latinworks29wycl=e | johnwiclifspole02wyclgoog=e | johnwiclifspolem02wycluoft=u | polemicalworksin02wycl=e		4	accept
+183	R6a	latinworks29wycl=fot | johnwiclifspole02wyclgoog=fol | johnwiclifspolem02wycluoft=fol | polemicalworksin02wycl=fol		4	accept
+185	R4	latinworks29wycl=tin | johnwiclifspole02wyclgoog=lin | johnwiclifspolem02wycluoft=lin | polemicalworksin02wycl=tin		4	plate
+186	R3a	latinworks29wycl=363 | johnwiclifspole02wyclgoog=36 | johnwiclifspolem02wycluoft=36 | polemicalworksin02wycl=36		4	accept
+187	R2	latinworks29wycl=uia | johnwiclifspole02wyclgoog=yir | johnwiclifspolem02wycluoft=uia | polemicalworksin02wycl=uia		4	accept
+188	R5a	latinworks29wycl=c | johnwiclifspole02wyclgoog=c | johnwiclifspolem02wycluoft=c | polemicalworksin02wycl=c		4	accept
+189	R4	latinworks29wycl=the | johnwiclifspole02wyclgoog=tie | johnwiclifspolem02wycluoft=tke | polemicalworksin02wycl=the		4	plate
+190	R4	latinworks29wycl=unitial | johnwiclifspole02wyclgoog=itial | johnwiclifspolem02wycluoft=initial | polemicalworksin02wycl=initialq		4	plate
+191	R6a	latinworks29wycl=q | johnwiclifspole02wyclgoog=q | johnwiclifspolem02wycluoft=q | polemicalworksin02wycl=∅		4	accept
+192	R3a	latinworks29wycl=has | johnwiclifspole02wyclgoog=hae | johnwiclifspolem02wycluoft=has | polemicalworksin02wycl=has		4	accept
+196	R5a	latinworks29wycl=the | johnwiclifspole02wyclgoog=the | johnwiclifspolem02wycluoft=the | polemicalworksin02wycl=the		4	accept
+199	R5a	latinworks29wycl=aea | johnwiclifspole02wyclgoog=aea | johnwiclifspolem02wycluoft=aea | polemicalworksin02wycl=aea		4	accept
+203	R6a	latinworks29wycl=the | johnwiclifspole02wyclgoog=ihe | johnwiclifspolem02wycluoft=the | polemicalworksin02wycl=the		4	accept
+204	R5a	latinworks29wycl=first | johnwiclifspole02wyclgoog=firtt | johnwiclifspolem02wycluoft=first | polemicalworksin02wycl=first		4	accept
+205	R2	latinworks29wycl=line | johnwiclifspole02wyclgoog=litf | johnwiclifspolem02wycluoft=line | polemicalworksin02wycl=line		4	accept
+210	R5a	latinworks29wycl=the | johnwiclifspole02wyclgoog=the | johnwiclifspolem02wycluoft=the | polemicalworksin02wycl=the		4	accept
+211	R5	latinworks29wycl=tract | johnwiclifspolem02wycluoft=tract | polemicalworksin02wycl=tract		3	plate
+212	R5	latinworks29wycl=after | johnwiclifspolem02wycluoft=after | polemicalworksin02wycl=after		3	plate
+213	R4	latinworks29wycl=hauiny | johnwiclifspolem02wycluoft=hamng | polemicalworksin02wycl=hauing		3	plate
+214	R4a	latinworks29wycl=been | johnwiclifspolem02wycluoft=heen | polemicalworksin02wycl=heen		3	accept
+215	R5	latinworks29wycl=finished | johnwiclifspolem02wycluoft=finished | polemicalworksin02wycl=punished		3	plate
+217	R5	latinworks29wycl=the | johnwiclifspolem02wycluoft=the | polemicalworksin02wycl=the		3	plate
+218	R4	latinworks29wycl=first | johnwiclifspolem02wycluoft=prst | polemicalworksin02wycl=first		3	plate
+221	R5	latinworks29wycl=underyone | johnwiclifspolem02wycluoft=undergone | polemicalworksin02wycl=undergone		3	plate
+223	R5	latinworks29wycl=correction | johnwiclifspolem02wycluoft=correction | polemicalworksin02wycl=correction		3	plate
+224	DEL	latinworks29wycl=4 | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=∅		3	accept
+226	EDGE	latinworks29wycl=ace | johnwiclifspolem02wycluoft=ace		2	accept
+227	THIN	latinworks29wycl=monstrosai | johnwiclifspolem02wycluoft=monstrosa		2	plate
+228	THIN	latinworks29wycl=5 | johnwiclifspolem02wycluoft=a		2	plate
+230	R3	latinworks29wycl=ace | johnwiclifspolem02wycluoft=ace | polemicalworksin02wycl=ci		3	plate
+233	R4	latinworks29wycl=6 | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=propliecia		3	plate
+234	R2	latinworks29wycl=prophecia | johnwiclifspolem02wycluoft=prophecia | polemicalworksin02wycl=∅		3	accept

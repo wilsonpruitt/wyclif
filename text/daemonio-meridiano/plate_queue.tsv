@@ -1,0 +1,24 @@
+page	pos	rule	forms	leaf	box
+417	2	THIN	latinworks29wycl=nio	46	922,1254,1168,1316
+417	3	THIN	latinworks29wycl=mebidiano1	46	1168,1254,1836,1316
+417	13	HEAD	CAP. I.||	46	1011,1794,1195,1842
+417	15	R4	latinworks29wycl=3 | johnwiclifspole02wyclgoog=f | johnwiclifspolem02wycluoft=∅	46	295,1951,343,2002
+417	68	R3	latinworks29wycl=use | johnwiclifspole02wyclgoog=we | johnwiclifspolem02wycluoft=me | polemicalworksin02wycl=tise	46	1337,2447,1445,2486
+419	112	THIN	latinworks29wycl=infimdabiliter	48	324,1608,712,1658
+419	113	THIN	latinworks29wycl=35	48	725,1605,826,1656
+419	114	THIN	latinworks29wycl=cumulato56	48	826,1605,1242,1660
+420	90	HEAD	CAP. II.	49	1248,1529,1434,1578
+421	1	THIN	latinworks29wycl=deficit5	50	372,397,635,458
+421	67	INS?	a	50	205,1095,433,1143
+422	150	HEAD	CAP. III.	51	1236,2243,1423,2291
+423	124	R4	latinworks29wycl=z5nec | 11663456bsb=nec | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=6nec | johnwiclifspolem02wycluoft=5nec | polemicalworksin02wycl=5nec	52	86,1750,299,1800
+424	119	R3	latinworks29wycl=prelato | 11663456bsb=prelato | johnwiclifspole00wyclgoog=pre | johnwiclifspole02wyclgoog=prelato | johnwiclifspolem02wycluoft=prelato | polemicalworksin02wycl=pre	53	2279,1592,2389,1640
+424	219	THIN	latinworks29wycl=uolens5	53	2224,2619,2467,2668
+425	2	THIN	latinworks29wycl=ewanarelium	54	671,519,1043,572
+425	3	THIN	latinworks29wycl=iesu | 11663456bsb=iesu	54	1043,518,1199,569
+425	11	NW	latinworks29wycl=dyocesi | 11663456bsb=dyocesi | johnwiclifspole00wyclgoog=dyocesi | johnwiclifspole02wyclgoog=dyocesi | johnwiclifspolem02wycluoft=dyocesi | polemicalworksin02wycl=dyocesi	54	630,605,924,671
+425	26	R3	latinworks29wycl=nec | 11663456bsb=nee | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=nec | johnwiclifspolem02wycluoft=nec | polemicalworksin02wycl=nee	54	151,781,280,831
+425	51	NW	latinworks29wycl=comt | 11663456bsb=comt | johnwiclifspole00wyclgoog=coint | johnwiclifspole02wyclgoog=coint | johnwiclifspolem02wycluoft=comt | polemicalworksin02wycl=comt	54	1632,1125,1809,1175
+425	57	THIN	latinworks29wycl=lppo	54	1482,1213,1644,1278
+425	58	THIN	latinworks29wycl=gnire	54	1644,1207,1825,1277
+425	59	THIN	latinworks29wycl=nri3	54	1825,1207,1959,1262

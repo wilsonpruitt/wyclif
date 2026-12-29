@@ -1,0 +1,28 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks29wycl=d		1	plate
+1	EDGE	latinworks29wycl=e		1	accept
+2	THIN	latinworks29wycl=m		1	plate
+3	THIN	latinworks29wycl=enda		1	plate
+4	THIN	latinworks29wycl=c		1	plate
+5	EDGE	latinworks29wycl=ii		1	accept
+6	THIN	latinworks29wycl=s		1	plate
+7	THIN	latinworks29wycl=fratbum1		1	plate
+8	EDGE	latinworks29wycl=ii		1	accept
+9	EDGE	latinworks29wycl=2		1	accept
+10	EDGE	latinworks29wycl=pseudofratres		1	accept
+11	THIN	latinworks29wycl=publicant5		1	plate
+19	INS?	i	2	6	plate
+22	R2	latinworks29wycl=licenciam | 11663456bsb=licenciam | johnwiclifspole00wyclgoog=licenciam | johnwiclifspole02wyclgoog=licenciam | johnwiclifspolem02wycluoft=licenciam | polemicalworksin02wycl=liceiiciara		6	accept
+26	R2	latinworks29wycl=papa | 11663456bsb=papa | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=papa | johnwiclifspolem02wycluoft=papa | polemicalworksin02wycl=papa		6	accept
+35	R2	latinworks29wycl=licenciam | 11663456bsb=licenciam | johnwiclifspole00wyclgoog=licensic | johnwiclifspole02wyclgoog=licenciam | johnwiclifspolem02wycluoft=licenciam | polemicalworksin02wycl=licenciam		6	accept
+36	R2	latinworks29wycl=sic | 11663456bsb=sic | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=sic | johnwiclifspolem02wycluoft=sic | polemicalworksin02wycl=sic		6	accept
+42	R2	latinworks29wycl=utrumque | 11663456bsb=utrumque | johnwiclifspole00wyclgoog=utrumquei | johnwiclifspole02wyclgoog=utrumque | johnwiclifspolem02wycluoft=utrumque | polemicalworksin02wycl=utrumquei		6	accept
+63	R2	latinworks29wycl=in | 11663456bsb=in | johnwiclifspole00wyclgoog=suifl | johnwiclifspole02wyclgoog=in | johnwiclifspolem02wycluoft=in | polemicalworksin02wycl=in		6	accept
+64	R2	latinworks29wycl=suis | 11663456bsb=suis | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=suis | johnwiclifspolem02wycluoft=suis | polemicalworksin02wycl=suis		6	accept
+74	R2	latinworks29wycl=specialema | 11663456bsb=specialem | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=specialem		6	accept
+90	R5a	latinworks29wycl=petrum | 11663456bsb=petrum | johnwiclifspole00wyclgoog=petrum | johnwiclifspole02wyclgoog=petrum | johnwiclifspolem02wycluoft=petrum | polemicalworksin02wycl=petrum		6	accept
+92	R3a	latinworks29wycl=gal | 11663456bsb=gal | johnwiclifspole00wyclgoog=2 | johnwiclifspole02wyclgoog=gal | johnwiclifspolem02wycluoft=gal | polemicalworksin02wycl=gal		6	accept
+93	R2	latinworks29wycl=2c | 11663456bsb=2 | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=2 | johnwiclifspolem02wycluoft=2 | polemicalworksin02wycl=2		6	accept
+95	R3a	latinworks29wycl=9d | 11663456bsb=94 | johnwiclifspole00wyclgoog=9 | johnwiclifspole02wyclgoog=9 | johnwiclifspolem02wycluoft=9 | polemicalworksin02wycl=9		6	accept
+96	R3b	latinworks29wycl=nec | 11663456bsb=nee | johnwiclifspole00wyclgoog=nec | johnwiclifspole02wyclgoog=nec | johnwiclifspolem02wycluoft=nec | polemicalworksin02wycl=nee		6	accept
+107	THIN	latinworks29wycl=opuse		1	plate

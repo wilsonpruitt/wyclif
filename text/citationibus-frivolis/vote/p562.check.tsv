@@ -1,0 +1,23 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks29wycl=cimdum | johnwiclifspole02wyclgoog=cimdum		2	plate
+3	R5a	latinworks29wycl=cristus | 11663456bsb=cristus | johnwiclifspole02wyclgoog=cristus | polemicalworksin02wycl=cristus		4	accept
+10	R3a	latinworks29wycl=non | 11663456bsb=non | johnwiclifspole02wyclgoog=iion | johnwiclifspolem02wycluoft=non | polemicalworksin02wycl=11011		5	accept
+12	R2	latinworks29wycl=cum | 11663456bsb=cum | johnwiclifspole02wyclgoog=cum | johnwiclifspolem02wycluoft=cum | polemicalworksin02wycl=ciiin		5	accept
+13	R3a	latinworks29wycl=istis | 11663456bsb=istis | johnwiclifspole02wyclgoog=istis | johnwiclifspolem02wycluoft=istis | polemicalworksin02wycl=iustis		5	accept
+18	R2	latinworks29wycl=quidam | 11663456bsb=quidam | johnwiclifspole02wyclgoog=quidam | johnwiclifspolem02wycluoft=quidam | polemicalworksin02wycl=quidaiii		5	accept
+24	R2	latinworks29wycl=plus | 11663456bsb=plus | johnwiclifspole02wyclgoog=us | johnwiclifspolem02wycluoft=plus | polemicalworksin02wycl=plus		5	accept
+26	R3a	latinworks29wycl=ex | 11663456bsb=ex | johnwiclifspole02wyclgoog=ex | johnwiclifspolem02wycluoft=ex | polemicalworksin02wycl=ix		5	accept
+31	DEL	latinworks29wycl=2 | 11663456bsb=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=∅		5	accept
+36	R5a	latinworks29wycl=anticristiana | 11663456bsb=anticristiana | johnwiclifspole02wyclgoog=anticristiana | johnwiclifspolem02wycluoft=anticristiana | polemicalworksin02wycl=anticristiana		5	accept
+51	NW	latinworks29wycl=legiste | 11663456bsb=legiste | johnwiclifspole02wyclgoog=legiste | johnwiclifspolem02wycluoft=legiste | polemicalworksin02wycl=legiste		5	plate
+58	R5a	latinworks29wycl=cristus | 11663456bsb=cristus | johnwiclifspole02wyclgoog=cristus | johnwiclifspolem02wycluoft=cristus | polemicalworksin02wycl=cristus		5	accept
+71	R3	latinworks29wycl=ii | 11663456bsb=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=1 | polemicalworksin02wycl=h		5	plate
+94	R3a	latinworks29wycl=hanc | 11663456bsb=hance | johnwiclifspole02wyclgoog=hanc | johnwiclifspolem02wycluoft=hanc | polemicalworksin02wycl=banc		5	accept
+183	R5a	latinworks29wycl=cristus | 11663456bsb=cristus | johnwiclifspole02wyclgoog=cristus | johnwiclifspolem02wycluoft=cristus | polemicalworksin02wycl=cristus		5	accept
+188	R5a	latinworks29wycl=luc | 11663456bsb=luc | johnwiclifspole02wyclgoog=luc | johnwiclifspolem02wycluoft=luc | polemicalworksin02wycl=luc		5	accept
+190	DEL	latinworks29wycl=1 | 11663456bsb=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=∅		5	accept
+193	R5a	latinworks29wycl=cristum | 11663456bsb=cristum | johnwiclifspole02wyclgoog=cristum | johnwiclifspolem02wycluoft=cristum | polemicalworksin02wycl=cristum		5	accept
+215	R5a	latinworks29wycl=cristus | 11663456bsb=cristus | johnwiclifspole02wyclgoog=cristus | johnwiclifspolem02wycluoft=cristus | polemicalworksin02wycl=cristus		5	accept
+229	R5a	latinworks29wycl=cristo | 11663456bsb=cristo | johnwiclifspole02wyclgoog=cristo | johnwiclifspolem02wycluoft=cristo | polemicalworksin02wycl=cristo		5	accept
+234	R3a	latinworks29wycl=iudicium | 11663456bsb=iudicium | johnwiclifspole02wyclgoog=iudicium | johnwiclifspolem02wycluoft=iudicium | polemicalworksin02wycl=indicium		5	accept
+244	R5a	latinworks29wycl=cristus | 11663456bsb=cristus | johnwiclifspole02wyclgoog=cmstus | johnwiclifspolem02wycluoft=cristus | polemicalworksin02wycl=cristus		5	accept

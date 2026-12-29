@@ -1,0 +1,8 @@
+n	page	pos	rule	forms
+2.1	468	60	SUB	bt=quod | fordham= | vote=iquod
+2.2	469	20	SUB	bt=vel | fordham= | vote=ueli
+2.3	472	134	BT-ONLY	bt=a | fordham= | vote=
+2.4	473	89	SUB	bt=sua | fordham= | vote=osua
+2.5	479	130	BT-ONLY	bt=ᵒ | fordham= | vote=
+2.6	481	85	BT-ONLY	bt=discrepacio? | fordham= | vote=
+2.7	481	124	SUB	bt=tardant | fordham= | vote=tardanti
