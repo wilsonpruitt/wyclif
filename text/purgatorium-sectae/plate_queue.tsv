@@ -1,0 +1,210 @@
+page	pos	rule	forms	leaf	box
+298	0	THIN	latinworks28wycl=p	417	538,1304,625,1362
+298	1	THIN	latinworks28wycl=c	417	625,1304,689,1361
+298	2	THIN	latinworks28wycl=b	417	689,1305,773,1361
+298	3	THIN	latinworks28wycl=gato	417	773,1304,1052,1362
+298	4	THIN	latinworks28wycl=b	417	1052,1304,1109,1360
+298	8	THIN	latinworks28wycl=chbistl	417	1868,1304,2318,1363
+298	9	HEAD	CAR I1||	417	1314,1621,1500,1673
+298	13	THIN	latinworks28wycl=esr	417	1166,1796,1294,1833
+298	18	THIN	latinworks28wycl=cristus | tesseract=cristus	417	2084,1783,2326,1834
+298	33	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus	417	1123,1957,1359,2007
+298	58	R3	latinworks28wycl=siue | johnwiclifspole01wyclgoog=sine | tesseract=sine	417	2342,2134,2497,2182
+298	66	R3	latinworks28wycl=iu | johnwiclifspole01wyclgoog=in | tesseract=in	417	2263,2221,2353,2268
+298	70	R3	latinworks28wycl=iu | johnwiclifspole01wyclgoog=in | tesseract=in	417	853,2308,943,2356
+298	73	R3	latinworks28wycl=bouum | johnwiclifspole01wyclgoog=bonum | tesseract=bonum	417	1293,2307,1523,2356
+298	88	R4	latinworks28wycl=sadulteriuis | johnwiclifspole01wyclgoog=saduiterinis | tesseract=sadulterinis	417	2283,2394,2449,2444
+298	104	R3	latinworks28wycl=quiu | johnwiclifspole01wyclgoog=quin | tesseract=quin	417	2182,2568,2349,2634
+298	107	R3	latinworks28wycl=iu | johnwiclifspole01wyclgoog=in | tesseract=in	417	721,2655,812,2704
+298	109	R4	latinworks28wycl=paruipeuciouem | johnwiclifspole01wyclgoog=paruipencionem | tesseract=paruipeneionem	417	1206,2655,1698,2719
+298	112	R3	latinworks28wycl=uostri | johnwiclifspole01wyclgoog=nostri | tesseract=nostri	417	2047,2656,2234,2704
+298	121	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus	417	429,2828,663,2878
+298	122	R3	latinworks28wycl=uou | johnwiclifspole01wyclgoog=non | tesseract=non	417	663,2830,806,2877
+298	123	R5	latinworks28wycl=auctorizat | johnwiclifspole01wyclgoog=auctorizat | tesseract=auctorizat	417	806,2830,1124,2878
+298	138	R3	latinworks28wycl=iu | johnwiclifspole01wyclgoog=in | tesseract=in	417	2042,2915,2144,2964
+298	173	R5	latinworks28wycl=consecuntur | johnwiclifspole01wyclgoog=consecuntur | tesseract=consecuntur	417	1355,3271,1759,3313
+298	177	R5	latinworks28wycl=thesaurizata | johnwiclifspole01wyclgoog=thesaurizata | tesseract=thesaurizata	417	632,3349,1015,3397
+298	183	THIN	latinworks28wycl=fuudamentum	417	1750,3348,2185,3397
+299	1	THIN	latinworks28wycl=ordiuis	418	245,534,473,584
+299	2	GAP	religioni^ vel ordinis	418	473,534,791,583
+299	74	R5	latinworks28wycl=eliam | johnwiclifspole01wyclgoog=eliam | tesseract=eliam	418	880,1226,1154,1276
+299	76	R5	latinworks28wycl=eliseum | johnwiclifspole01wyclgoog=eliseum | tesseract=eliseum	418	1294,1226,1605,1285
+299	130	R4	latinworks28wycl=2c | johnwiclifspole01wyclgoog=idelias | tesseract=2	418	2080,1664,2138,1707
+299	131	R6	latinworks28wycl=elias | johnwiclifspole01wyclgoog=∅ | tesseract=elias	418	51,1747,318,1795
+299	134	R5	latinworks28wycl=eliseum | johnwiclifspole01wyclgoog=eliseum | tesseract=eliseum	418	750,1747,1019,1796
+299	137	R5	latinworks28wycl=eliseus | johnwiclifspole01wyclgoog=eliseus | tesseract=eliseus	418	1545,1746,1790,1796
+299	152	R5	latinworks28wycl=elie | johnwiclifspole01wyclgoog=elie | tesseract=elie	418	828,1919,983,1969
+299	174	R5	latinworks28wycl=resistiua | johnwiclifspole01wyclgoog=resistiua | tesseract=resistiua	418	1452,2094,1720,2144
+299	188	R5	latinworks28wycl=elias | johnwiclifspole01wyclgoog=elias | tesseract=elias	418	605,2267,788,2316
+299	192	R3	latinworks28wycl=quatere | johnwiclifspole01wyclgoog=quater | tesseract=quater	418	1392,2268,1651,2335
+299	201	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum	418	1259,2354,1521,2403
+299	217	R4	latinworks28wycl=xam | johnwiclifspole01wyclgoog=xam | tesseract=nam	418	130,2613,302,2662
+299	223	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum	418	1679,2614,1941,2664
+299	236	R4	latinworks28wycl=lg | johnwiclifspole01wyclgoog=∅ | tesseract=17	418	2068,2708,2140,2761
+299	249	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum	418	554,2871,868,2922
+299	273	THIN	latinworks28wycl=iesu | tesseract=iesu	418	2020,3048,2138,3097
+300	0	THIN	latinworks28wycl=itenmi	419	574,478,808,530
+300	65	R5	latinworks28wycl=crisrum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum	419	432,1085,748,1137
+300	80	HEAD	CAP. II.	419	1314,1395,1502,1444
+300	89	R4	latinworks28wycl=principa7 | johnwiclifspole01wyclgoog=prineipai | tesseract=principaliter	419	2198,1541,2525,1605
+300	118	R5	latinworks28wycl=ruditer | johnwiclifspole01wyclgoog=ruditer | tesseract=ruditer	419	555,1886,790,1935
+300	131	R5	latinworks28wycl=crisrum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum	419	1346,1972,1629,2032
+300	147	R4	latinworks28wycl=lla | johnwiclifspole01wyclgoog=∅ | tesseract=117	419	659,2153,772,2195
+300	201	R3	latinworks28wycl=nee | johnwiclifspole01wyclgoog=nec | tesseract=nec	419	1133,2756,1268,2805
+300	250	R5	latinworks28wycl=crisrum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum	419	429,3187,727,3247
+300	268	R3	latinworks28wycl=quod | johnwiclifspole01wyclgoog=quodi | tesseract=quod	419	2311,3273,2463,3338
+301	5	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum	420	1361,554,1677,605
+301	8	R3	latinworks28wycl=ut | johnwiclifspole01wyclgoog=at | tesseract=ut	420	101,647,196,695
+301	15	R4	latinworks28wycl=iesaia2 | johnwiclifspole01wyclgoog=lesaia | tesseract=iesaia	420	1105,639,1356,702
+301	91	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum	420	534,1423,849,1473
+301	102	R3	latinworks28wycl=11 | johnwiclifspole01wyclgoog=11 | tesseract=117	420	603,1514,685,1570
+301	121	R3	latinworks28wycl=fuerit | johnwiclifspole01wyclgoog=erit | tesseract=fuerit	420	103,1684,284,1732
+301	124	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum	420	772,1681,1061,1744
+301	135	HEAD	CAP. III.	420	987,1929,1173,1978
+301	149	R5	latinworks28wycl=resistiua6 | johnwiclifspole01wyclgoog=resistiua | tesseract=resistiua	420	344,2127,666,2191
+301	181	R4	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hus | tesseract=hiis	420	743,2390,865,2440
+301	232	R5	latinworks28wycl=putaciis | johnwiclifspole01wyclgoog=putaciis | tesseract=putaciis	420	1355,2826,1572,2890
+302	3	R3	latinworks28wycl=et2 | johnwiclifspole01wyclgoog=et | tesseract=e	421	973,512,1125,580
+302	43	R5	latinworks28wycl=notfidelis | johnwiclifspole01wyclgoog=notfidelis | tesseract=notfidelis	421	1983,865,2288,915
+302	91	R3	latinworks28wycl=si | johnwiclifspole01wyclgoog=si | tesseract=i	421	649,1385,758,1435
+302	106	R5	latinworks28wycl=orologium | johnwiclifspole01wyclgoog=orologium | tesseract=orologium	421	1517,1472,1833,1537
+302	118	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo	421	2270,1559,2452,1621
+302	156	R5	latinworks28wycl=uiacione | johnwiclifspole01wyclgoog=uiacione | tesseract=uiacione	421	2110,1907,2388,1958
+302	166	R5	latinworks28wycl=orologio | johnwiclifspole01wyclgoog=orologio | tesseract=orologio	421	1610,2081,1862,2146
+302	170	R3	latinworks28wycl=ac | johnwiclifspole01wyclgoog=ac | tesseract=ae	421	674,2187,774,2219
+302	178	R3	latinworks28wycl=princip | johnwiclifspole01wyclgoog=princip | tesseract=principio	421	2203,2169,2471,2233
+302	182	R5	latinworks28wycl=orologii | johnwiclifspole01wyclgoog=orologii | tesseract=orologii	421	955,2255,1204,2320
+302	195	R3	latinworks28wycl=istas | johnwiclifspole01wyclgoog=iu | tesseract=istas	421	2333,2342,2457,2390
+302	197	THIN	latinworks28wycl=fugi | tesseract=fugi	421	849,2430,963,2494
+302	198	THIN	latinworks28wycl=endum | tesseract=endum	421	963,2430,1149,2478
+302	199	THIN	latinworks28wycl=sunt | tesseract=sunt	421	579,2519,764,2579
+302	202	R5	latinworks28wycl=orologia | johnwiclifspole01wyclgoog=orologia | tesseract=orologia	421	1191,2516,1467,2581
+302	217	R3	latinworks28wycl=ec25 | johnwiclifspole01wyclgoog=ec | tesseract=ecclesie	421	2378,2617,2525,2655
+302	218	R6	latinworks28wycl=clesie | johnwiclifspole01wyclgoog=clesie | tesseract=∅	421	434,2693,626,2742
+302	228	R5	latinworks28wycl=dampnifere | johnwiclifspole01wyclgoog=dampnifere | tesseract=dampnifere	421	637,2779,998,2843
+302	234	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus	421	2029,2774,2265,2825
+302	240	R5	latinworks28wycl=sophisticatis | johnwiclifspole01wyclgoog=sophisticatis | tesseract=sophisticatis	421	1391,2862,1767,2928
+302	243	R3	latinworks28wycl=magnates | johnwiclifspole01wyclgoog=magnatos | tesseract=magnates	421	2190,2870,2456,2926
+302	244	R5	latinworks28wycl=depauperant | johnwiclifspole01wyclgoog=depauperant | tesseract=depauperant	421	435,2954,827,3018
+302	255	R5	latinworks28wycl=talliagiis | johnwiclifspole01wyclgoog=talliagiis | tesseract=talliagiis	421	854,3037,1137,3102
+303	3	THIN	latinworks28wycl=pecoatum | tesseract=peccatum	422	877,582,1241,647
+303	181	HEAD	CAP. IV.	422	960,2495,1145,2545
+303	208	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum	422	1160,2811,1441,2871
+303	211	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus	422	1693,2810,1928,2860
+303	239	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum	422	1446,3072,1599,3122
+303	246	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus	422	712,3158,944,3209
+303	253	R4	latinworks28wycl=kam | johnwiclifspole01wyclgoog=xam | tesseract=nam	422	21,3242,265,3294
+304	27	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristab | tesseract=cristus	423	2080,673,2319,724
+304	46	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis	423	2158,849,2293,898
+304	53	R5	latinworks28wycl=apocrifum | johnwiclifspole01wyclgoog=apocrifum | tesseract=apocrifum	423	1315,936,1642,1000
+304	143	R4	latinworks28wycl=d | johnwiclifspole01wyclgoog=sei | tesseract=∅	423	2296,1799,2377,1864
+304	207	R3	latinworks28wycl=ordines | johnwiclifspole01wyclgoog=ordine | tesseract=ordines	423	2268,2325,2469,2374
+305	42	R5	latinworks28wycl=hillaratores | johnwiclifspole01wyclgoog=hillaratores | tesseract=hillaratores	424	451,888,828,939
+305	79	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus	424	290,1236,524,1286
+305	82	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum	424	1056,1252,1213,1285
+305	94	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis	424	2039,1323,2135,1371
+305	122	R5	latinworks28wycl=religiosarcha | johnwiclifspole01wyclgoog=religiosarcha | tesseract=religiosarcha	424	1910,1583,2135,1647
+305	124	R5	latinworks28wycl=u | johnwiclifspole01wyclgoog=u | tesseract=u	424	430,1678,482,1718
+305	125	R5	latinworks28wycl=ta | johnwiclifspole01wyclgoog=ta | tesseract=ta	424	482,1677,575,1718
+305	137	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo	424	802,1751,1013,1805
+305	138	HEAD	CAP. V.	424	998,1930,1195,1978
+306	36	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus	425	2139,731,2375,782
+306	46	R3	latinworks28wycl=ordines | johnwiclifspole01wyclgoog=ordinet | tesseract=ordines	425	2258,820,2504,869
+306	57	R3	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=tunc | tesseract=tune	425	432,1003,595,1043
+306	125	R5	latinworks28wycl=hee | johnwiclifspole01wyclgoog=hee | tesseract=hee	425	1021,1602,1156,1650
+306	133	R5	latinworks28wycl=onustacionem | johnwiclifspole01wyclgoog=onustacionem | tesseract=onustacionem	425	799,1689,1219,1738
+306	173	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum	425	1662,2054,1817,2086
+306	185	R5	latinworks28wycl=exhonerarent | johnwiclifspole01wyclgoog=exhonerarent | tesseract=exhonerarent	425	440,2210,855,2260
+306	207	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis	425	1123,2383,1258,2433
+306	218	HEAD	CAP. VI.	425	1319,2688,1516,2736
+306	265	R3	latinworks28wycl=ideo | johnwiclifspole01wyclgoog=ideo | tesseract=deo	425	1075,3265,1238,3314
+306	272	THIN	latinworks28wycl=so30	425	2386,3276,2531,3313
+307	0	THIN	latinworks28wycl=lum | johnwiclifspole01wyclgoog=lum	426	100,540,243,589
+307	97	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus	426	763,1492,998,1543
+307	126	R3	latinworks28wycl=qb | johnwiclifspole01wyclgoog=6 | tesseract=65	426	1463,1750,1594,1814
+307	161	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum	426	604,2098,899,2161
+307	189	R3	latinworks28wycl=in | johnwiclifspole01wyclgoog=iu | tesseract=in	426	756,2360,863,2409
+307	285	R5	latinworks28wycl=suarumdomorum | johnwiclifspole01wyclgoog=suarumdomorum | tesseract=suarumdomorum	426	586,3224,1102,3284
+308	3	R5	latinworks28wycl=habundat | johnwiclifspole01wyclgoog=habundat | tesseract=habundat	427	940,470,1247,523
+308	22	R5	latinworks28wycl=luc | johnwiclifspole01wyclgoog=luc | tesseract=luc	427	1485,645,1658,695
+308	61	HEAD	CAP. VII.	427	1310,1240,1511,1289
+308	73	R5	latinworks28wycl=ypocriticum | johnwiclifspole01wyclgoog=ypocriticum | tesseract=ypocritieum	427	449,1485,844,1552
+308	90	R3	latinworks28wycl=persona | johnwiclifspole01wyclgoog=personai | tesseract=persona	427	2259,1588,2547,1640
+308	106	R4	latinworks28wycl=hii | johnwiclifspole01wyclgoog=hii | tesseract=hi	427	1482,1834,1600,1882
+308	213	R5	latinworks28wycl=repensione | johnwiclifspole01wyclgoog=repensione | tesseract=repensione	427	2046,2789,2385,2852
+308	239	R3	latinworks28wycl=illudunt | johnwiclifspole01wyclgoog=illudunt | tesseract=ludunt	427	446,3135,721,3184
+308	241	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo	427	894,3135,1113,3185
+308	252	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum	427	1047,3220,1326,3271
+309	2	THIN	latinworks28wycl=eeclesiam	428	402,585,728,642
+309	53	R3	latinworks28wycl=aliis | johnwiclifspole01wyclgoog=aliis | tesseract=alis	428	825,1015,988,1064
+309	69	R5	latinworks28wycl=auffugium | johnwiclifspole01wyclgoog=auftugium | tesseract=auffugium	428	1015,1188,1340,1252
+309	83	R4	latinworks28wycl=proditou | johnwiclifspole01wyclgoog=proditot | tesseract=proditoret	428	1936,1274,2103,1338
+309	94	HEAD	CAP. VIII.	428	919,1565,1119,1613
+309	104	R3	latinworks28wycl=istis | johnwiclifspole01wyclgoog=istis | tesseract=lstis	428	198,1827,345,1876
+309	146	R5	latinworks28wycl=paranimphus | johnwiclifspole01wyclgoog=paranimphus | tesseract=paranimphus	428	1004,2346,1412,2410
+309	170	R3	latinworks28wycl=nec | johnwiclifspole01wyclgoog=nec | tesseract=nee	428	1783,2538,1918,2571
+309	216	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus	428	713,2950,950,3003
+309	245	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo	428	169,3209,374,3261
+310	20	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus	429	1459,692,1706,746
+310	77	R5	latinworks28wycl=dogmatizacio | johnwiclifspole01wyclgoog=dogmatizacio | tesseract=dogmatizacio	429	1569,1217,1979,1281
+310	85	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus	429	1195,1303,1458,1355
+310	88	R3	latinworks28wycl=gratis | johnwiclifspole01wyclgoog=gratis | tesseract=eratis	429	1997,1309,2196,1369
+310	125	R5	latinworks28wycl=petrus | johnwiclifspole01wyclgoog=petrus | tesseract=petrus	429	1928,1656,2150,1706
+310	128	R4	latinworks28wycl=4rf | johnwiclifspole01wyclgoog=∅ | tesseract=4	429	2344,1654,2436,1707
+310	179	R5	latinworks28wycl=iudaicam | johnwiclifspole01wyclgoog=iudaicam | tesseract=iudaicam	429	1865,2179,2171,2228
+310	188	R3	latinworks28wycl=13e | johnwiclifspole01wyclgoog=13 | tesseract=15	429	1724,2268,1832,2313
+310	253	R3	latinworks28wycl=questum | johnwiclifspole01wyclgoog=questura | tesseract=questum	429	412,2962,684,3028
+310	271	R4	latinworks28wycl=de30 | johnwiclifspole01wyclgoog=de30 | tesseract=de	429	2350,3050,2505,3099
+310	300	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis	429	1233,3394,1367,3444
+311	1	THIN	latinworks28wycl=priucipalior	430	246,569,611,635
+311	8	R3	latinworks28wycl=gracia | johnwiclifspole01wyclgoog=rracia | tesseract=eracia	430	146,658,359,722
+311	27	HEAD	CAP. IX.	430	1014,1077,1200,1126
+311	37	R3	latinworks28wycl=hac | johnwiclifspole01wyclgoog=hac | tesseract=hae	430	144,1325,279,1373
+311	58	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum	430	613,1497,756,1546
+311	92	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus	430	147,1844,386,1894
+311	106	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus	430	1974,1929,2170,1980
+311	121	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus	430	1763,2104,2011,2155
+311	127	R5	latinworks28wycl=luc | johnwiclifspole01wyclgoog=luc | tesseract=luc	430	1089,2193,1262,2242
+311	145	R4	latinworks28wycl=ypocriticus | johnwiclifspole01wyclgoog=ipocriticus | tesseract=ypocritieus	430	1460,2366,1848,2431
+311	149	R5	latinworks28wycl=regraciacio | johnwiclifspole01wyclgoog=regraciacio | tesseract=regraciacio	430	411,2453,761,2516
+311	162	R4	latinworks28wycl=angiicanus | johnwiclifspole01wyclgoog=anglicanus | tesseract=anglieanus	430	1494,2540,1870,2604
+311	202	R5	latinworks28wycl=repensionis | johnwiclifspole01wyclgoog=repen8ioni | tesseract=repensionis	430	2097,2905,2171,2936
+311	215	R5	latinworks28wycl=necessitent | johnwiclifspole01wyclgoog=necessitent | tesseract=necessitent	430	805,3060,1141,3109
+312	4	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum	431	1323,542,1479,592
+312	16	R3	latinworks28wycl=ii | johnwiclifspole01wyclgoog=11 | tesseract=ii	431	2042,630,2137,678
+312	43	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cribtum | tesseract=cristum	431	2209,899,2479,954
+312	78	HEAD	CAP. X.	431	1291,1443,1479,1491
+312	104	R5	latinworks28wycl=edificia | johnwiclifspole01wyclgoog=ediiicia | tesseract=edificia	431	1465,1863,1704,1912
+312	126	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cuni | tesseract=eum	431	2313,2063,2448,2100
+312	150	R4	latinworks28wycl=f0i53b | johnwiclifspole01wyclgoog=ii | tesseract=seimus	431	235,2419,538,2466
+312	155	R5	latinworks28wycl=saracenica | johnwiclifspole01wyclgoog=saracenica | tesseract=saraceniea	431	1434,2413,1777,2463
+313	16	R3	latinworks28wycl=cape | johnwiclifspole01wyclgoog=cap | tesseract=cap	432	1270,693,1472,757
+313	24	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum	432	559,781,729,829
+313	25	R3	latinworks28wycl=aliis | johnwiclifspole01wyclgoog=aliis | tesseract=alis	432	729,780,895,829
+313	27	R3	latinworks28wycl=commendatoriis | johnwiclifspole01wyclgoog=commendatoriis | tesseract=commendatoris	432	1118,779,1615,828
+313	38	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum	432	1509,864,1772,914
+313	40	R4	latinworks28wycl=llr | johnwiclifspole01wyclgoog=ll | tesseract=11	432	2003,866,2133,914
+313	49	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus	432	2003,950,2197,1002
+313	120	R3	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=tunc | tesseract=tune	432	326,1646,489,1694
+313	202	HEAD	CAP. XI.	432	1035,2628,1223,2677
+313	224	R4	latinworks28wycl=01ymft | johnwiclifspole01wyclgoog=01ym | tesseract=olym	432	1855,2859,2139,2925
+313	231	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis	432	1073,2944,1209,2993
+314	6	R5	latinworks28wycl=ewangelizando | johnwiclifspole01wyclgoog=ewangelizaddo | tesseract=ewangelizando	433	1979,527,2392,591
+314	67	R3	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=tunc | tesseract=tune	433	1941,1136,2133,1185
+314	88	R5	latinworks28wycl=luc | johnwiclifspole01wyclgoog=luc | tesseract=luc	433	369,1395,543,1445
+314	144	R3	latinworks28wycl=ier | johnwiclifspole01wyclgoog=per | tesseract=per	433	1372,1833,1517,1897
+314	172	HEAD	CAP. XII.	433	1241,2384,1428,2432
+314	219	R4	latinworks28wycl=episco20 | johnwiclifspole01wyclgoog=episco | tesseract=episcopatum	433	2217,2900,2478,2965
+314	220	R6	latinworks28wycl=patum | johnwiclifspole01wyclgoog=patum | tesseract=∅	433	384,3008,603,3066
+314	237	R3	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=tunc | tesseract=tune	433	1503,3087,1666,3127
+314	249	R3	latinworks28wycl=hieronymus | johnwiclifspole01wyclgoog=ieronymus | tesseract=hieronymus	433	1226,3265,1649,3331
+314	254	THIN	latinworks28wycl=m	433	2358,3278,2406,3307
+315	4	R3	latinworks28wycl=dicita | johnwiclifspole01wyclgoog=dicit | tesseract=dicit	434	959,586,1170,645
+315	11	R3	latinworks28wycl=iu | johnwiclifspole01wyclgoog=in | tesseract=in	434	207,679,309,727
+315	21	R3	latinworks28wycl=nec | johnwiclifspole01wyclgoog=nec | tesseract=nee	434	207,765,339,813
+315	38	R5	latinworks28wycl=ludicrium | johnwiclifspole01wyclgoog=ludicrium | tesseract=ludierium	434	432,936,769,994
+315	69	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum	434	776,1293,1055,1343
+315	94	R5	latinworks28wycl=augmentatum | johnwiclifspole01wyclgoog=augmentatum | tesseract=augmentatum	434	1054,1561,1457,1617
+315	112	R3	latinworks28wycl=curam | johnwiclifspole01wyclgoog=curam | tesseract=euram	434	319,1829,533,1878
+315	132	R3	latinworks28wycl=cristi | johnwiclifspole01wyclgoog=cristi | tesseract=crist	434	340,2001,584,2051
+315	236	THIN	latinworks28wycl=sofidei	434	118,3155,344,3209

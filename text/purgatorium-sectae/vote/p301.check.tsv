@@ -1,0 +1,26 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=disponunt | tesseract=disponunt		2	accept
+5	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+8	R3	latinworks28wycl=ut | johnwiclifspole01wyclgoog=at | tesseract=ut		3	plate
+11	R2	latinworks28wycl=i6 | johnwiclifspole01wyclgoog=1 | tesseract=1		3	accept
+15	R4	latinworks28wycl=iesaia2 | johnwiclifspole01wyclgoog=lesaia | tesseract=iesaia		3	plate
+37	R4a	latinworks28wycl=iesu | johnwiclifspole01wyclgoog=lesu | tesseract=iesu		3	accept
+70	R4a	latinworks28wycl=iesu | johnwiclifspole01wyclgoog=lesu | tesseract=iesu		3	accept
+79	R2	latinworks28wycl=fuit | johnwiclifspole01wyclgoog=fiiit | tesseract=fuit		3	accept
+91	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+100	R2	latinworks28wycl=i2 | johnwiclifspole01wyclgoog=i | tesseract=i		3	accept
+102	R3	latinworks28wycl=11 | johnwiclifspole01wyclgoog=11 | tesseract=117		3	plate
+103	DEL	latinworks28wycl=d | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+121	R3	latinworks28wycl=fuerit | johnwiclifspole01wyclgoog=erit | tesseract=fuerit		3	plate
+123	R4a	latinworks28wycl=iesum | johnwiclifspole01wyclgoog=lesum | tesseract=iesum		3	accept
+124	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+135	HEAD	CAP. III.			plate
+143	R2	latinworks28wycl=i | johnwiclifspole01wyclgoog=i | tesseract=∅		3	accept
+149	R5	latinworks28wycl=resistiua6 | johnwiclifspole01wyclgoog=resistiua | tesseract=resistiua		3	plate
+151	R2	latinworks28wycl=dum | johnwiclifspole01wyclgoog=diun | tesseract=dum		3	accept
+181	R4	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hus | tesseract=hiis		3	plate
+206	R2	latinworks28wycl=5e | johnwiclifspole01wyclgoog=5 | tesseract=5		3	accept
+232	R5	latinworks28wycl=putaciis | johnwiclifspole01wyclgoog=putaciis | tesseract=putaciis		3	plate
+233	EDGE	latinworks28wycl=1		1	accept
+234	EDGE	latinworks28wycl=adinuentis		1	accept
+235	EDGE	latinworks28wycl=ideo		1	accept

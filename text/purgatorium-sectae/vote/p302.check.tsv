@@ -1,0 +1,30 @@
+pos	rule	forms	support	voters	resolution
+3	R3	latinworks28wycl=et2 | johnwiclifspole01wyclgoog=et | tesseract=e		3	plate
+43	R5	latinworks28wycl=notfidelis | johnwiclifspole01wyclgoog=notfidelis | tesseract=notfidelis		3	plate
+91	R3	latinworks28wycl=si | johnwiclifspole01wyclgoog=si | tesseract=i		3	plate
+106	R5	latinworks28wycl=orologium | johnwiclifspole01wyclgoog=orologium | tesseract=orologium		3	plate
+117	R4a	latinworks28wycl=iesu | johnwiclifspole01wyclgoog=lesu | tesseract=iesu		3	accept
+118	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo		3	plate
+139	R2	latinworks28wycl=secta | johnwiclifspole01wyclgoog=sqctsln | tesseract=secta		3	accept
+151	R2	latinworks28wycl=ipsam | johnwiclifspole01wyclgoog=iisara | tesseract=ipsam		3	accept
+156	R5	latinworks28wycl=uiacione | johnwiclifspole01wyclgoog=uiacione | tesseract=uiacione		3	plate
+160	R2	latinworks28wycl=possunt | johnwiclifspole01wyclgoog=possimt | tesseract=possunt		3	accept
+166	R5	latinworks28wycl=orologio | johnwiclifspole01wyclgoog=orologio | tesseract=orologio		3	plate
+170	R3	latinworks28wycl=ac | johnwiclifspole01wyclgoog=ac | tesseract=ae		3	plate
+178	R3	latinworks28wycl=princip | johnwiclifspole01wyclgoog=princip | tesseract=principio		3	plate
+182	R5	latinworks28wycl=orologii | johnwiclifspole01wyclgoog=orologii | tesseract=orologii		3	plate
+195	R3	latinworks28wycl=istas | johnwiclifspole01wyclgoog=iu | tesseract=istas		3	plate
+197	THIN	latinworks28wycl=fugi | tesseract=fugi		2	plate
+198	THIN	latinworks28wycl=endum | tesseract=endum		2	plate
+199	THIN	latinworks28wycl=sunt | tesseract=sunt		2	plate
+202	R5	latinworks28wycl=orologia | johnwiclifspole01wyclgoog=orologia | tesseract=orologia		3	plate
+217	R3	latinworks28wycl=ec25 | johnwiclifspole01wyclgoog=ec | tesseract=ecclesie		3	plate
+218	R6	latinworks28wycl=clesie | johnwiclifspole01wyclgoog=clesie | tesseract=∅		3	plate
+228	R5	latinworks28wycl=dampnifere | johnwiclifspole01wyclgoog=dampnifere | tesseract=dampnifere		3	plate
+234	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+240	R5	latinworks28wycl=sophisticatis | johnwiclifspole01wyclgoog=sophisticatis | tesseract=sophisticatis		3	plate
+243	R3	latinworks28wycl=magnates | johnwiclifspole01wyclgoog=magnatos | tesseract=magnates		3	plate
+244	R5	latinworks28wycl=depauperant | johnwiclifspole01wyclgoog=depauperant | tesseract=depauperant		3	plate
+255	R5	latinworks28wycl=talliagiis | johnwiclifspole01wyclgoog=talliagiis | tesseract=talliagiis		3	plate
+276	EDGE	latinworks28wycl=hoc | johnwiclifspole01wyclgoog=hoc		2	accept
+277	EDGE	latinworks28wycl=lucrantur		1	accept

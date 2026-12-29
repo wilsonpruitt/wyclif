@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+20	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+77	R5	latinworks28wycl=dogmatizacio | johnwiclifspole01wyclgoog=dogmatizacio | tesseract=dogmatizacio		3	plate
+79	R2	latinworks28wycl=lucrum | johnwiclifspole01wyclgoog=lucnim | tesseract=luerum		3	accept
+83	DEL	latinworks28wycl=c | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+85	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+88	R3	latinworks28wycl=gratis | johnwiclifspole01wyclgoog=gratis | tesseract=eratis		3	plate
+125	R5	latinworks28wycl=petrus | johnwiclifspole01wyclgoog=petrus | tesseract=petrus		3	plate
+128	R4	latinworks28wycl=4rf | johnwiclifspole01wyclgoog=∅ | tesseract=4		3	plate
+171	R2	latinworks28wycl=congrue | johnwiclifspole01wyclgoog=congnie | tesseract=congrue		3	accept
+179	R5	latinworks28wycl=iudaicam | johnwiclifspole01wyclgoog=iudaicam | tesseract=iudaicam		3	plate
+188	R3	latinworks28wycl=13e | johnwiclifspole01wyclgoog=13 | tesseract=15		3	plate
+253	R3	latinworks28wycl=questum | johnwiclifspole01wyclgoog=questura | tesseract=questum		3	plate
+271	R4	latinworks28wycl=de30 | johnwiclifspole01wyclgoog=de30 | tesseract=de		3	plate
+300	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate

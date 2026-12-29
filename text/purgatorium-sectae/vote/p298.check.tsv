@@ -1,0 +1,39 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks28wycl=p		1	plate
+1	THIN	latinworks28wycl=c		1	plate
+2	THIN	latinworks28wycl=b		1	plate
+3	THIN	latinworks28wycl=gato		1	plate
+4	THIN	latinworks28wycl=b		1	plate
+5	EDGE	latinworks28wycl=i		1	accept
+6	EDGE	latinworks28wycl=tim		1	accept
+7	EDGE	latinworks28wycl=sectae		1	accept
+8	THIN	latinworks28wycl=chbistl		1	plate
+9	HEAD	CAR I1||			plate
+11	EDGE	latinworks28wycl=sepe		1	accept
+12	EDGE	latinworks28wycl=assumptum		1	accept
+13	THIN	latinworks28wycl=esr		1	plate
+14	EDGE	latinworks28wycl=ut | tesseract=ut		2	accept
+15	EDGE	latinworks28wycl=fides | tesseract=fides		2	accept
+16	EDGE	latinworks28wycl=catholica | tesseract=catholica		2	accept
+17	EDGE	latinworks28wycl=quod | tesseract=quod		2	accept
+18	THIN	latinworks28wycl=cristus | tesseract=cristus		2	plate
+19	EDGE	latinworks28wycl=deus | tesseract=deus		2	accept
+33	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+58	R3	latinworks28wycl=siue | johnwiclifspole01wyclgoog=sine | tesseract=sine		3	plate
+66	R3	latinworks28wycl=iu | johnwiclifspole01wyclgoog=in | tesseract=in		3	plate
+70	R3	latinworks28wycl=iu | johnwiclifspole01wyclgoog=in | tesseract=in		3	plate
+73	R3	latinworks28wycl=bouum | johnwiclifspole01wyclgoog=bonum | tesseract=bonum		3	plate
+88	R4	latinworks28wycl=sadulteriuis | johnwiclifspole01wyclgoog=saduiterinis | tesseract=sadulterinis		3	plate
+104	R3	latinworks28wycl=quiu | johnwiclifspole01wyclgoog=quin | tesseract=quin		3	plate
+107	R3	latinworks28wycl=iu | johnwiclifspole01wyclgoog=in | tesseract=in		3	plate
+109	R4	latinworks28wycl=paruipeuciouem | johnwiclifspole01wyclgoog=paruipencionem | tesseract=paruipeneionem		3	plate
+112	R3	latinworks28wycl=uostri | johnwiclifspole01wyclgoog=nostri | tesseract=nostri		3	plate
+121	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+122	R3	latinworks28wycl=uou | johnwiclifspole01wyclgoog=non | tesseract=non		3	plate
+123	R5	latinworks28wycl=auctorizat | johnwiclifspole01wyclgoog=auctorizat | tesseract=auctorizat		3	plate
+138	R3	latinworks28wycl=iu | johnwiclifspole01wyclgoog=in | tesseract=in		3	plate
+173	R5	latinworks28wycl=consecuntur | johnwiclifspole01wyclgoog=consecuntur | tesseract=consecuntur		3	plate
+176	R2	latinworks28wycl=conseruacio | johnwiclifspole01wyclgoog=conse | tesseract=conseruacio		3	accept
+177	R5	latinworks28wycl=thesaurizata | johnwiclifspole01wyclgoog=thesaurizata | tesseract=thesaurizata		3	plate
+183	THIN	latinworks28wycl=fuudamentum		1	plate
+184	EDGE	latinworks28wycl=religionis		1	accept

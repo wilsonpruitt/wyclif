@@ -7,3 +7,4 @@ Deploy HELD until the whole volume is done; pushes need his own OK.*
 - 2B DONE 2026-12-29: 4 Sonnet ≈ 0.50M, both foot tiers copied; bplus queue 14, all read on the plate, all print = bt.
 - Wave 1 (01–04) DONE and read 2026-12-29 (241k). Wave 2 = 05–08 out.
 - Wave 2 (05–08) DONE and read 2026-12-29 (282k); all eight chapters translated. Out: connectives (Sonnet, W = all), ledger check (Opus, W = all).
+- Connectives, W = all, DONE 2026-12-29 (Sonnet 114k): 77 occurrences, 77 right, 0 changes, 6 doubtful left.

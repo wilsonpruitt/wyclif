@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks28wycl=itenmi		1	plate
+7	R4a	latinworks28wycl=eeclesia | johnwiclifspole01wyclgoog=ecclesia | tesseract=eeclesia		3	accept
+65	R5	latinworks28wycl=crisrum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+80	HEAD	CAP. II.			plate
+89	R4	latinworks28wycl=principa7 | johnwiclifspole01wyclgoog=prineipai | tesseract=principaliter		3	plate
+90	R2	latinworks28wycl=liter | johnwiclifspole01wyclgoog=liter | tesseract=∅		3	accept
+99	R2	latinworks28wycl=ipbofl | johnwiclifspole01wyclgoog=ipsos | tesseract=ipsos		3	accept
+118	R5	latinworks28wycl=ruditer | johnwiclifspole01wyclgoog=ruditer | tesseract=ruditer		3	plate
+131	R5	latinworks28wycl=crisrum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+137	R4a	latinworks28wycl=profieiant | johnwiclifspole01wyclgoog=proficiant | tesseract=profieiant		3	accept
+146	R2	latinworks28wycl=manh | johnwiclifspole01wyclgoog=matth | tesseract=matth		3	accept
+147	R4	latinworks28wycl=lla | johnwiclifspole01wyclgoog=∅ | tesseract=117		3	plate
+152	R4a	latinworks28wycl=iohannes | johnwiclifspole01wyclgoog=lohannes | tesseract=lohannes		3	accept
+179	R2	latinworks28wycl=sed | johnwiclifspole01wyclgoog=8ed | tesseract=sed		3	accept
+201	R3	latinworks28wycl=nee | johnwiclifspole01wyclgoog=nec | tesseract=nec		3	plate
+250	R5	latinworks28wycl=crisrum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+264	R2	latinworks28wycl=umo | johnwiclifspole01wyclgoog=ymo | tesseract=ymo		3	accept
+268	R3	latinworks28wycl=quod | johnwiclifspole01wyclgoog=quodi | tesseract=quod		3	plate

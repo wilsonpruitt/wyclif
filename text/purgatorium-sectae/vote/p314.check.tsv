@@ -1,0 +1,14 @@
+pos	rule	forms	support	voters	resolution
+6	R5	latinworks28wycl=ewangelizando | johnwiclifspole01wyclgoog=ewangelizaddo | tesseract=ewangelizando		3	plate
+67	R3	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=tunc | tesseract=tune		3	plate
+88	R5	latinworks28wycl=luc | johnwiclifspole01wyclgoog=luc | tesseract=luc		3	plate
+144	R3	latinworks28wycl=ier | johnwiclifspole01wyclgoog=per | tesseract=per		3	plate
+172	HEAD	CAP. XII.			plate
+219	R4	latinworks28wycl=episco20 | johnwiclifspole01wyclgoog=episco | tesseract=episcopatum		3	plate
+220	R6	latinworks28wycl=patum | johnwiclifspole01wyclgoog=patum | tesseract=∅		3	plate
+237	R3	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=tunc | tesseract=tune		3	plate
+249	R3	latinworks28wycl=hieronymus | johnwiclifspole01wyclgoog=ieronymus | tesseract=hieronymus		3	plate
+251	EDGE	latinworks28wycl=dicit | johnwiclifspole01wyclgoog=dicit		2	accept
+252	EDGE	latinworks28wycl=ut | johnwiclifspole01wyclgoog=ut		2	accept
+253	EDGE	latinworks28wycl=recitatur | johnwiclifspole01wyclgoog=recitatur		2	accept
+254	THIN	latinworks28wycl=m		1	plate

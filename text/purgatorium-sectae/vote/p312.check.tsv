@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=uel | tesseract=uel		2	accept
+1	EDGE	latinworks28wycl=alia | tesseract=alia		2	accept
+2	EDGE	latinworks28wycl=corporalia | tesseract=corporalia		2	accept
+4	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+16	R3	latinworks28wycl=ii | johnwiclifspole01wyclgoog=11 | tesseract=ii		3	plate
+43	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cribtum | tesseract=cristum		3	plate
+78	HEAD	CAP. X.			plate
+104	R5	latinworks28wycl=edificia | johnwiclifspole01wyclgoog=ediiicia | tesseract=edificia		3	plate
+126	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cuni | tesseract=eum		3	plate
+143	R2	latinworks28wycl=totura | johnwiclifspole01wyclgoog=totum | tesseract=totum		3	accept
+150	R4	latinworks28wycl=f0i53b | johnwiclifspole01wyclgoog=ii | tesseract=seimus		3	plate
+151	R2	latinworks28wycl=scimus | johnwiclifspole01wyclgoog=scimus | tesseract=∅		3	accept
+155	R5	latinworks28wycl=saracenica | johnwiclifspole01wyclgoog=saracenica | tesseract=saraceniea		3	plate
+168	R2	latinworks28wycl=t20 | johnwiclifspole01wyclgoog=att | tesseract=at		3	accept
+228	EDGE	latinworks28wycl=ioh | tesseract=ioh		2	accept
+229	EDGE	latinworks28wycl=1 | tesseract=1		2	accept

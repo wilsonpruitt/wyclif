@@ -1,0 +1,24 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=uel		1	accept
+1	THIN	latinworks28wycl=ordiuis		1	plate
+2	GAP	religioni^ vel ordinis	2	3	plate
+68	R4a	latinworks28wycl=iesu | johnwiclifspole01wyclgoog=lesu | tesseract=iesu		3	accept
+74	R5	latinworks28wycl=eliam | johnwiclifspole01wyclgoog=eliam | tesseract=eliam		3	plate
+76	R5	latinworks28wycl=eliseum | johnwiclifspole01wyclgoog=eliseum | tesseract=eliseum		3	plate
+114	R2	latinworks28wycl=cum | johnwiclifspole01wyclgoog=ciun | tesseract=cum		3	accept
+125	R2	latinworks28wycl=xam | johnwiclifspole01wyclgoog=nam | tesseract=nam		3	accept
+130	R4	latinworks28wycl=2c | johnwiclifspole01wyclgoog=idelias | tesseract=2		3	plate
+131	R6	latinworks28wycl=elias | johnwiclifspole01wyclgoog=∅ | tesseract=elias		3	plate
+134	R5	latinworks28wycl=eliseum | johnwiclifspole01wyclgoog=eliseum | tesseract=eliseum		3	plate
+137	R5	latinworks28wycl=eliseus | johnwiclifspole01wyclgoog=eliseus | tesseract=eliseus		3	plate
+152	R5	latinworks28wycl=elie | johnwiclifspole01wyclgoog=elie | tesseract=elie		3	plate
+174	R5	latinworks28wycl=resistiua | johnwiclifspole01wyclgoog=resistiua | tesseract=resistiua		3	plate
+188	R5	latinworks28wycl=elias | johnwiclifspole01wyclgoog=elias | tesseract=elias		3	plate
+192	R3	latinworks28wycl=quatere | johnwiclifspole01wyclgoog=quater | tesseract=quater		3	plate
+201	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+217	R4	latinworks28wycl=xam | johnwiclifspole01wyclgoog=xam | tesseract=nam		3	plate
+223	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+236	R4	latinworks28wycl=lg | johnwiclifspole01wyclgoog=∅ | tesseract=17		3	plate
+249	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+273	THIN	latinworks28wycl=iesu | tesseract=iesu		2	plate
+274	EDGE	latinworks28wycl=cristi | tesseract=cristi		2	accept

@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+3	R5	latinworks28wycl=habundat | johnwiclifspole01wyclgoog=habundat | tesseract=habundat		3	plate
+22	R5	latinworks28wycl=luc | johnwiclifspole01wyclgoog=luc | tesseract=luc		3	plate
+24	DEL	latinworks28wycl=c | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+61	HEAD	CAP. VII.			plate
+73	R5	latinworks28wycl=ypocriticum | johnwiclifspole01wyclgoog=ypocriticum | tesseract=ypocritieum		3	plate
+90	R3	latinworks28wycl=persona | johnwiclifspole01wyclgoog=personai | tesseract=persona		3	plate
+106	R4	latinworks28wycl=hii | johnwiclifspole01wyclgoog=hii | tesseract=hi		3	plate
+213	R5	latinworks28wycl=repensione | johnwiclifspole01wyclgoog=repensione | tesseract=repensione		3	plate
+239	R3	latinworks28wycl=illudunt | johnwiclifspole01wyclgoog=illudunt | tesseract=ludunt		3	plate
+241	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo		3	plate
+252	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate

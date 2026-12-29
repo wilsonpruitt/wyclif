@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=decretis | tesseract=decretis		2	accept
+4	R3	latinworks28wycl=dicita | johnwiclifspole01wyclgoog=dicit | tesseract=dicit		3	plate
+11	R3	latinworks28wycl=iu | johnwiclifspole01wyclgoog=in | tesseract=in		3	plate
+21	R3	latinworks28wycl=nec | johnwiclifspole01wyclgoog=nec | tesseract=nee		3	plate
+30	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+37	R2	latinworks28wycl=nouura | johnwiclifspole01wyclgoog=snouum | tesseract=nouum		3	accept
+38	R5	latinworks28wycl=ludicrium | johnwiclifspole01wyclgoog=ludicrium | tesseract=ludierium		3	plate
+69	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+94	R5	latinworks28wycl=augmentatum | johnwiclifspole01wyclgoog=augmentatum | tesseract=augmentatum		3	plate
+100	R2	latinworks28wycl=sicut | johnwiclifspole01wyclgoog=sicut | tesseract=gieut		3	accept
+112	R3	latinworks28wycl=curam | johnwiclifspole01wyclgoog=curam | tesseract=euram		3	plate
+132	R3	latinworks28wycl=cristi | johnwiclifspole01wyclgoog=cristi | tesseract=crist		3	plate
+187	R2	latinworks28wycl=hanc | johnwiclifspole01wyclgoog=∅ | tesseract=hane		3	accept
+188	R2	latinworks28wycl=uitam | johnwiclifspole01wyclgoog=∅ | tesseract=uitam		3	accept
+236	THIN	latinworks28wycl=sofidei		1	plate
+237	EDGE	latinworks28wycl=fundamentum		1	accept
