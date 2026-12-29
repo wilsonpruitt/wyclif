@@ -67,7 +67,7 @@ And much more evidently is the [Roman curia]{g:curia-romana}, by reason of this 
 
 ## Notes
 
-[^1]: **C/T.** *Sentencia* (CONTEXTUAL): the position taught in chapters 1–4; at 607.18 the teaching that a speaker utters. *Singulares*: standing alone, against the *multitudo*. *Graciose* is the objector's word for the crusade absolution; G has *gloriose*. For *vox* the manuscripts AB have *lex*, here and at 606.3: "the law of the people is the law of God". The proverb *vox populi, vox dei* is older than Wyclif (LEDGER QW05-1).
+[^1]: **C/T.** *Sentencia* (CONTEXTUAL): the position taught in chapters 1–4; at 607.18 the teaching that a speaker utters. *Singulares*: standing alone, against the *multitudo*. *Graciose* is the objector's word for the crusade absolution; G has *gloriose*. For *vox* the manuscripts AB have *lex*, here and at 606.3: "the law of the people is the law of God". The proverb *vox populi, vox dei* is older than Wyclif: Alcuin already warns Charlemagne against those who say it, since the tumult of the crowd is always near to madness (LEDGER QW05-1).
 
 [^2]: **S/C.** *Informis*: without the form of a valid argument. Eccles. 1:15; Matt. 22:14 and 22:15–16 (the number without a book is Matthew's); AE have 20 for the second 22. The Vulgate has the Pharisees send "their disciples", not "ministers". *Multitudine testium falsorum*: Matt. 26:59–60. 3 Kings (1 Kings) 18:22, where the prophets of Baal are four hundred and fifty.
 
@@ -85,7 +85,7 @@ And much more evidently is the [Roman curia]{g:curia-romana}, by reason of this 
 
 [^9]: **T/C.** *In adepcione positus* (CDG) is literally "placed in an attaining", which does not suit the two alternatives that follow. ABE have *adopcione*, which we translate, taken as *opcio*, "choice". *Primum donum*: so C alone, "the first gift", that is, of shunning secular state; AE have *dominum*, B *deum*, DG *dominium*. *Fugiendo a Cristo* is C's and in effect G's reading; ABDE have *fugiendo anticristo*, which spoils the contrast.
 
-[^10]: **S/G.** John 10:11, Douay "giveth his life for his sheep". *Anima* is both "life" and "soul": the shepherd lays down his own *anima*, this prelate the *anime* of others. The last sentence is a rule of the schools (LEDGER QW05-2): contrary attributes belong to contrary subjects, so that he who does the opposite of the good shepherd is the opposite of Christ.
+[^10]: **S/G.** John 10:11, Douay "giveth his life for his sheep". *Anima* is both "life" and "soul": the shepherd lays down his own *anima*, this prelate the *anime* of others. The last sentence is a rule of the schools, from Aristotle, *Topics* V, on the properties of contraries (LEDGER QW05-2): contrary attributes belong to contrary subjects, so that he who does the opposite of the good shepherd is the opposite of Christ.
 
 ## Transcription notes
 

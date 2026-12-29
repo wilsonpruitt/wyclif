@@ -205,8 +205,67 @@ about {words:,} words of English.'''),
                        card='A short tract with one proposal: let the realm require the four sects to say, under seal, what they believe the consecrated host to be. Written between 1382 and 1384;',
                        lede='''The church has one faith, one hope and one charity, and Wyclif finds the four sects dividing all three. He proposes a test: let the king require them to declare, under their common seal, what the consecrated host is. Three evasions are answered in advance. The Latin of Rudolf Buddensieg’s edition (<i>Polemical Works</i> I, 1883), from three manuscripts, with a new English translation and notes: one undivided chapter, about {words:,} words of English.'''),
 }
-# the tracts of Polemical Works I that can be read here, in the book's order: one card each, one entry in the works menu
+def pol2(tract, n, name, sub, year, mss, card, lede, tail):
+    """A tract of Polemical Works II (XII-XXVI of the edition). `tail` closes the lede: the size of the piece."""
+    return dict(n=n, editor='Buddensieg', name=name, year=year, offset=-371,
+                plate='https://archive.org/details/latinworks29wycl/page/n{leaf}/mode/1up',
+                title_re=rf'^\*{re.escape(name)}\*,\s*chapter \d+(?:,\s*part \d+)?\s*[:.]\s*',
+                sub=sub, tract=tract, card=card,
+                lede=f'{lede} The Latin of Rudolf Buddensieg’s edition (<i>Polemical Works</i> II, 1883), from {mss}, with a new English translation and notes: {tail}.')
+
+
+MANY = '{chapters} chapters, about {words:,} words of English'
+WORKS |= {
+    'solutione-satanae': pol2(12, 2, 'De solutione Satanae', 'On the Loosing of Satan', 'after October 1383', 'six manuscripts',
+        'Is the millennium of the Apocalypse a number of years, or the whole time of the church? Wyclif grants Gregory’s reading as far as he can, and finds Satan loosed when the orders came in. Written after October 1383;',
+        'The friars had answered Wyclif’s use of Apocalypse 20 with Gregory the Great, who takes the thousand years for the whole time of the church. Wyclif admits Gregory as far as scripture and reason go, and still finds the devil loosed: when the four sects were brought in, under the names of Gog and Magog. He tests the finding with one question, what the consecrated host is.', 'two chapters, about {words:,} words of English'),
+    'mendaciis-fratrum': pol2(13, 1, 'De mendaciis fratrum', 'On the Lies of the Friars', 'c. 1382', 'four manuscripts',
+        'Does a priest need a bishop’s licence to preach? Friars preach by their own chapters’ leave, and Paul preached before he had met Peter. Written about 1382;',
+        'The friars say that no priest may preach without special licence. Wyclif gives their two grounds, meets each with one fact, and asks them who licensed the friars.', 'a single short chapter'),
+    'descriptio-fratris': pol2(14, 1, 'Descriptio fratris', 'A Description of a Friar', 'undated', 'two manuscripts',
+        'A definition in the manner of the schools, in one sentence: what a friar is, by his kind, his marks, his end and his maker. Undated;',
+        'One sentence, in the form of a definition in the schools: the thing, its kind, its marks, its end, and last its maker.', 'the whole of it on one page'),
+    'daemonio-meridiano': pol2(15, 3, 'De daemonio meridiano', 'On the Noonday Devil', 'uncertain, perhaps 1382', 'four manuscripts',
+        'A word to the clergy, lords and people of England together: the endowed clergy charged with unbelief in the Father’s power, the Son’s wisdom and the Spirit’s clemency. The date is uncertain;',
+        'A word to be spoken to the clergy, the lords and the people of England together. It opens with the Black Prince and his devotion to the Trinity, states three things that must be believed, one for each person, and turns the complaint against the endowed clergy into a charge of unbelief, a chapter to each.', 'three chapters, about {words:,} words of English'),
+    'duobus-haereticis': pol2(16, 1, 'De duobus generibus haereticorum', 'On the Two Kinds of Heretics', 'perhaps before 1380', 'the one known manuscript',
+        'The simoniac trades in the patrimony of Christ; the apostate does not believe that he was poor. Clergy, lords and commons each have a duty to purge them. Written perhaps before 1380;',
+        'Two kinds of heretics, and both go wrong over the poverty of Christ: the simoniac trades in his patrimony, the apostate does not believe that he was poor. Wyclif then turns to those who let them alone, clergy, lords and commons, and gives each its duty.', 'a single short chapter'),
+    'religionibus-vanis': pol2(17, 1, 'De religionibus vanis monachorum', 'On the Vain Religions of the Monks', 'undated', 'the Vienna manuscript that he printed letter for letter',
+        'If Paul would not let Christians be called after himself or Peter, no later saint can be the founder of a religion; two passages of Augustine are brought in evidence. Undated;',
+        'Paul would not let the Corinthians name themselves from himself or from Peter. How much less may anyone be named from a later saint, whom scripture does not mention? Two passages of Augustine turn one of the founders into a witness against the founders, and a charge of division ends as a charge of idolatry.', 'a single short chapter'),
+    'perfectione-statuum': pol2(18, 8, 'De perfectione statuum', 'On the Perfection of the States of Life', 'spring 1383', 'five manuscripts',
+        'The friars say that their state is the most perfect. Wyclif takes them, and the bulls for the Flanders crusade, at their word, and draws out what follows. Oxford condemned nine passages in 1412. Written in the spring of 1383;',
+        'The friars claim that their state is more perfect than any other. Wyclif accepts the boast and asks what it commits them to; then he takes the bulls for the crusade against the rival pope at their word, and finds in them a duty to kill one’s brother, and a duty of every friar to leave for the war. He ends with what a good friar should do. Oxford condemned nine passages as heretical in 1412.', MANY),
+    'religione-privata-1': pol2(19, 8, 'De religione privata I', 'On Private Religion, I', 'undated', 'four manuscripts',
+        'Ten syllogisms to show that every religious order is faulty in its very essence, and answers to a monk’s eight objections. It is not certain that Wyclif wrote it. Undated;',
+        'We do not know that this tract is Wyclif’s: its editor calls it the least authenticated of the polemical writings. It is a disputation of the schools. Ten arguments hold that every private religion has an essential defect; then a “reverend monk” makes eight objections, and each is answered, chiefly by one distinction, between what in a rule is founded in scripture and what is not.', MANY),
+    'religione-privata-2': pol2(20, 4, 'De religione privata II', 'On Private Religion, II', 'undated, perhaps 1382–84', 'three manuscripts',
+        'Are the religious orders a gift of God? If they were, the gospel would say so. The other side’s own definitions are tested by asking what follows when a monk sins. Written perhaps in Wyclif’s last years;',
+        'Are the private religions, the religious orders, a gift of God? What God gives, Wyclif holds, the gospel would express. He tests his opponent’s own definitions as a logician does, by asking what follows if a monk sins; answers three arguments for the orders; and passes at the end from logic to satire, on habit, boots and dishes.', MANY),
+    'citationibus-frivolis': pol2(21, 9, 'De citationibus frivolis', 'On Frivolous Citations', '1383–84', 'five manuscripts',
+        'Must a man come when the pope cites him to Rome? God cites too, by sickness, and so does the king; and Christ and Peter never cited anyone. Written late in 1383 or early in 1384;',
+        'Is the king’s liege man bound to appear when the pope cites him? Wyclif lets the pope’s side argue first, and then sets other summonses against the pope’s: God cites too, by sickness, and so does the king. He asks who could have given such a power, what good it does, and what excuses the law itself allows. A “feeble and lame man cited to this curia” may be Wyclif himself.', MANY),
+    'dissensione-paparum': pol2(22, 2, 'De dissensione paparum', 'On the Schism of the Popes', '1382–83', 'four manuscripts',
+        'Two popes are at war, and greed for the endowment made the quarrel; so those who gave the endowment can end it. A first sketch of the <i>Cruciata</i>. Written late in 1382 or early in 1383;',
+        'Urban VI and Clement VII are at war, and the friars are preaching Urban’s crusade in England. Wyclif makes eight points, each resting on the one before. If greed for the endowment made the quarrel, those who gave the endowment can end it; and no pardon from Christ can be earned by fighting for either side. Much of it returns in the <i>Cruciata</i>.', 'one chapter in two parts, about {words:,} words of English'),
+    'cruciata': pol2(23, 12, 'Cruciata', 'The Crusade', 'summer 1383', 'six manuscripts',
+        'Against the crusade that the bishop of Norwich led to Flanders for one pope against the other: what it shows of both popes, and five defences of it answered. Written in the summer of 1383;',
+        'In 1383 Henry Despenser, bishop of Norwich, led a crusade to Flanders for Urban VI against the followers of Clement VII, with a plenary indulgence for all who helped. Wyclif begins from Paul, that all things work together for good, and asks what good this can do: it shows what the popes are. Then he meets the defence, objection by objection, down to the sword that Christ told his disciples to buy.', MANY),
+    'christo-et-adversario': pol2(24, 15, 'De Christo et suo adversario Antichristo', 'On Christ and His Adversary Antichrist', '1383–84', 'six manuscripts',
+        'What the church is, whether Peter was its head, and twelve contrasts between Christ and the pope, each argued from scripture. Written late in 1383 or early in 1384;',
+        'Wyclif does not begin with the pope. He begins with what the church is, draws from it the one demand of unity, and measures the four “sects” against that. He asks whether Peter was head of the church, whether the pope is, whether the cardinals can make him so, and whether he can err; and only then sets Christ and the pope side by side, in twelve contrasts.', MANY),
+    'contrarietate-dominorum': pol2(25, 8, 'De contrarietate duorum dominorum', 'On the Contrariety of Two Lords', 'undated', 'the one manuscript he knew',
+        'Christ and Satan, each with a law and with members. Every art not founded in Christ’s law is a kind of necromancy, and the endowment is tried as one. Undated;',
+        'Two lords stand side by side, Christ and Satan, each with a law and with members, so that whatever is said of the one has its opposite in the other. The enemy’s arts are necromancy and philomancy, and Wyclif stretches the first name over every art not founded in the Lord’s law. Then he tries the arguments for endowment and for the orders as pieces of it, and answers a friar who denies the old division of the church into clergy, lords and labourers.', MANY),
+    'quattuor-imprecationes': pol2(26, 1, 'Quattuor imprecationes', 'Four Imprecations', 'undated', 'seven manuscripts',
+        'Four short demands, each with its reason: three on the clergy, and one on the friars, which the lords are asked to enforce. Undated;',
+        'Four short demands, each with its reason. The first three fall on the clergy and rest on what Christ ordained; the fourth falls on the friars and asks the lords to act.', 'the whole of it on one page'),
+}
+# the tracts of Polemical Works I and II that can be read here, in the book's order: one card each, one entry in the works menu
 TRACTS = sorted((w for w in WORKS if 'tract' in WORKS[w]), key=lambda w: WORKS[w]['tract'])
+TRACTS_2 = [w for w in TRACTS if WORKS[w]['tract'] > 11]
+TRACTS_1 = [w for w in TRACTS if WORKS[w]['tract'] <= 11]
 NUMBER = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven']
 WORK = WOUT = CHUNKS = PLATE = EDITOR = TITLE_RE = None
 LEAF_OFFSET = 0
@@ -510,7 +569,7 @@ NAV_LABEL = {'incarnacione': 'De incarnacione'}          # the menu's short form
 def nav_works(up):
     """The works menu: every volume in READ_NOW (the live works), in that order, as italic titles."""
     return ''.join(f'<a href="{up}{path}"><i>{NAV_LABEL.get(w, WORKS[w]["name"])}</i></a>' for w, path in READ_NOW.items() if w not in TRACTS) \
-        + f'<a href="{up}#polemical-1"><i>Polemical Works</i> I</a>'
+        + f'<a href="{up}#polemical-1"><i>Polemical Works</i> I</a><a href="{up}#polemical-2"><i>Polemical Works</i> II</a>'
 
 
 def page(title, body, depth, desc='', canonical=''):
@@ -749,7 +808,7 @@ def render_work_ecclesia(chunks):
         def item(c):                                                # the label inside a group: Part 2 / Chapter 3 / the single text
             ch_, part = cparts(c['fm']['chunk_id'])
             return f'Chapter {int(part)}' if ch_ == 'pen' else 'Text' if ch_ == 'quest' else f'Part {ord(part) - 96}' if part else 'Whole chapter'
-        toc.append(f'<h3>{ch if isinstance(ch, str) else f"Chapter {ch}"}<span class="range"> · {EDITOR} pp. {p0}–{p1}</span></h3><ol class="toc">' + ''.join(
+        toc.append(f'<h3>{ch if isinstance(ch, str) else f"Chapter {ch}"}<span class="range"> · {EDITOR} {f"p. {p0}" if p0 == p1 else f"pp. {p0}–{p1}"}</span></h3><ol class="toc">' + ''.join(
             f'<li><a href="{c["slug"]}/"><span class="toc-n">{item(c)}</span> '
             f'<span>{html.escape(short_title(c))}</span></a></li>' for c in cs) + '</ol>')
     w = WORKS[WORK]
@@ -781,8 +840,8 @@ PARTIAL = set()                                      # works with only part tran
 READ_NOW = {'dialogus': 'dialogus/', 'ecclesia': 'ecclesia/', 'potestate-pape': 'potestate-pape/', 'incarnacione': 'incarnacione/', 'eucharistia': 'eucharistia/', 'civ-dom-1': 'civ-dom-1/', 'officio-regis': 'officio-regis/', 'apostasia': 'apostasia/', 'civ-dom-3a': 'civ-dom-3a/', 'civ-dom-3b': 'civ-dom-3b/', 'blasphemia': 'blasphemia/'}
 READ_NOW |= {w: f'{w}/' for w in TRACTS}
 # a volume of several works, some of them here: shelf slug -> (address, what can be read)
-SHELF_PART = {'polemical-1': ('#polemical-1', 'All eleven tracts in Latin and English' if len(TRACTS) == 11 else
-                             f'The first {NUMBER[len(TRACTS)]} tracts in Latin and English' if len(TRACTS) > 1 else 'The first tract in Latin and English')}
+SHELF_PART = {'polemical-1': ('#polemical-1', 'All eleven tracts in Latin and English'),
+              'polemical-2': ('#polemical-2', 'All fifteen tracts in Latin and English')}
 
 
 def render_home(built):
@@ -821,21 +880,20 @@ def render_home(built):
     bl_words = sum(sum(c['words'].values()) for c in built['blasphemia'][0])
     def tract_card(w):
         words = sum(sum(c['words'].values()) for c in built[w][0])
-        chs = len({cparts(c['fm']['chunk_id'])[0] for c in built[w][0]})
+        chs = len({cparts(c['fm']['chunk_id'].removeprefix(f'wyc-{w}-'))[0] for c in built[w][0]})
         return (f'<a class="work-card" href="{w}/"><span class="wc-t"><i>{WORKS[w]["name"]}</i></span><span class="wc-s">{WORKS[w]["sub"]}</span>\n'
-                f'<span class="wc-d">{WORKS[w]["card"]}\n{chs} chapters, about {round(words, -2):,} words of English.</span></a>')
-    tract_cards = '\n'.join(tract_card(w) for w in TRACTS)
-    tract_links = ', '.join(f'<a href="{w}/"><i>{WORKS[w]["name"]}</i></a>' for w in TRACTS)
+                f'<span class="wc-d">{WORKS[w]["card"]}\n{"one chapter" if chs == 1 else f"{chs} chapters"}, about {round(words, -2 if words > 950 else -1):,} words of English.</span></a>')
+    tract_cards, tract_cards_2 = ('\n'.join(tract_card(w) for w in ts) for ts in (TRACTS_1, TRACTS_2))
     body = f"""<section class="hero">
 <h1 class="title"><span class="t-la">Wyclif</span><span class="t-sub">The Latin works, in English</span></h1>
 <p class="lede">John Wyclif (c. 1330–1384) wrote in Latin. The Wyclif Society printed his Latin works in {len(vols)} volumes
 between 1883 and 1922, and most of them have never been translated into English in full. This site sets the Society’s
-Latin beside a new English translation, one work at a time. Ten are ready to read now, below, <i>De civili dominio</i> III in both of its volumes (chapters I–XVIII and XIX–XXVII), and {NUMBER[len(TRACTS)]} of the short tracts of the <i>Polemical Works</i>.</p>
+Latin beside a new English translation, one work at a time. Ten are ready to read now, below, <i>De civili dominio</i> III in both of its volumes (chapters I–XVIII and XIX–XXVII), and all twenty-six tracts of the <i>Polemical Works</i>, in two volumes.</p>
 <figure class="shelf" aria-label="The Wyclif Society edition as a shelf of {len(vols)} volumes">
 <div class="spines">{''.join(spines)}</div>
 <figcaption>The Society’s edition on one shelf, in order of publication, each volume as thick as it is long
 (about {round(total, -3):,} scanned pages in all). The dark spines can be read here now: <a href="ecclesia/"><i>De ecclesia</i></a>
-(Loserth, 1886), the <a href="dialogus/"><i>Dialogus</i></a> (Pollard, 1886), <a href="incarnacione/"><i>De benedicta incarnacione</i></a> (Harris, 1886), <a href="eucharistia/"><i>De eucharistia</i></a> (Loserth, 1892), <a href="potestate-pape/"><i>De potestate pape</i></a> (Loserth, 1907), <a href="civ-dom-1/"><i>De civili dominio</i> I</a> (Poole, 1885), <a href="officio-regis/"><i>De officio regis</i></a> (Pollard and Sayle, 1887), <a href="apostasia/"><i>De apostasia</i></a> (Dziewicki, 1889), <a href="blasphemia/"><i>De blasphemia</i></a> (Dziewicki, 1893), the first {NUMBER[len(TRACTS)]} tracts of the <i>Polemical Works</i> (Buddensieg, 1883), {tract_links}, and both volumes of <i>De civili dominio</i> III, <a href="civ-dom-3a/">chapters I–XVIII</a> (Loserth, 1903) and <a href="civ-dom-3b/">chapters XIX–XXVII</a> (Loserth, 1904).</figcaption>
+(Loserth, 1886), the <a href="dialogus/"><i>Dialogus</i></a> (Pollard, 1886), <a href="incarnacione/"><i>De benedicta incarnacione</i></a> (Harris, 1886), <a href="eucharistia/"><i>De eucharistia</i></a> (Loserth, 1892), <a href="potestate-pape/"><i>De potestate pape</i></a> (Loserth, 1907), <a href="civ-dom-1/"><i>De civili dominio</i> I</a> (Poole, 1885), <a href="officio-regis/"><i>De officio regis</i></a> (Pollard and Sayle, 1887), <a href="apostasia/"><i>De apostasia</i></a> (Dziewicki, 1889), <a href="blasphemia/"><i>De blasphemia</i></a> (Dziewicki, 1893), the tracts of the <i>Polemical Works</i>, <a href="#polemical-1">volume I</a> and <a href="#polemical-2">volume II</a> (Buddensieg, 1883), and both volumes of <i>De civili dominio</i> III, <a href="civ-dom-3a/">chapters I–XVIII</a> (Loserth, 1903) and <a href="civ-dom-3b/">chapters XIX–XXVII</a> (Loserth, 1904).</figcaption>
 </figure></section>
 <section class="now"><h2>Read now</h2>
 <div class="now-cards">
@@ -876,6 +934,10 @@ Loserth’s second volume and the manuscript’s table of chapters, about {t2_wo
 <section class="now" id="polemical-1"><h2>The tracts of <i>Polemical Works</i> I</h2>
 <div class="now-cards">
 {tract_cards}
+</div></section>
+<section class="now" id="polemical-2"><h2>The tracts of <i>Polemical Works</i> II</h2>
+<div class="now-cards">
+{tract_cards_2}
 </div></section>
 <section class="catalogue"><h2>The Wyclif Society edition</h2>
 <table class="vols"><thead><tr><th>Year</th><th>Volume</th><th>Editor</th><th>On this site</th></tr></thead><tbody>{''.join(rows)}</tbody></table>

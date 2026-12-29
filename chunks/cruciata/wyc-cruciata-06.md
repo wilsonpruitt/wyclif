@@ -55,7 +55,7 @@ For so the devil, despairing of his own correction, mocks, does evil to, and lie
 
 ## Notes
 
-[^1]: **S/C/T.** Matt. 16:23; Gal. 2:11. *Dominum anteire*, "to go before the Lord", glosses Christ's "Go behind me". *Reprehendere* and *reprehensibilis* are one word; Douay has "to be blamed". *Personas acceptavit*: the biblical respect of persons; *acceptat causam propriam* plays on it, and E has *attemptat*. *Tantum* could also be "only". *Nimis* is "too much" here, since excess is the charge. On Bernard and Eugenius III Buddensieg quotes the English tract (Arnold, *S. E. W.* III, 250), "for he was to worldly, and left þe office of apostil", and cites Bernard, *Epist.* 268, on an unworthy appointment (LEDGER QW06-1).
+[^1]: **S/C/T.** Matt. 16:23; Gal. 2:11. *Dominum anteire*, "to go before the Lord", glosses Christ's "Go behind me". *Reprehendere* and *reprehensibilis* are one word; Douay has "to be blamed". *Personas acceptavit*: the biblical respect of persons; *acceptat causam propriam* plays on it, and E has *attemptat*. *Tantum* could also be "only". *Nimis* is "too much" here, since excess is the charge. On Bernard and Eugenius III Buddensieg quotes the English tract (Arnold, *S. E. W.* III, 250), "for he was to worldly, and left þe office of apostil", and cites Bernard, *Epist.* 268; but that letter is only on an unworthy appointment, and the charge is rather that of *De consideratione* IV.3, where Eugenius in his pomp is the successor "not of Peter but of Constantine" (LEDGER QW06-1).
 
 [^2]: **S/C.** Luke 19:40 and Num. 22:28–30. *Autem* continues the argument: if lords and people are silent, the stones will speak, as a beast has done before. *Yprocrisim*: so printed, for *ypocrisim*.
 

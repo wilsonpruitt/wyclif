@@ -57,7 +57,7 @@ Here ends the *Crusade*, etc.
 
 [^4]: **S/C/T.** Luke 22:38. If Christ knew they had two swords and called them enough, he was not telling them to buy more. *Gladio spiritus sancti*: Eph. 6:17, "the sword of the Spirit (which is the word of God)"; *bisacuto*: Heb. 4:12. *Pallidus* is taken with *in hoc puncto*, pale with fear of the argument. *Amicicie*: CDG; ABE have *miticie*, "gentleness".
 
-[^5]: **S/C.** Heb. 4:12; Luke 14:26, 33. *Finguntur*: the explanation that the swords were knives for the paschal lamb is an old one, found in Chrysostom on Matthew (LEDGER QW10b-2). *Agnum anniculum*: Exod. 12:5; DG have *agniculum*, "little lamb".
+[^5]: **S/C.** Heb. 4:12; Luke 14:26, 33. *Finguntur*: the explanation is an old one: Chrysostom, Homily 84 on Matthew, says that the swords were there because of the paschal lamb, and Wyclif himself, in *De civili dominio* III, ch. 18, had cited him for "large knives" (LEDGER QW10b-2). *Agnum anniculum*: Exod. 12:5; DG have *agniculum*, "little lamb".
 
 [^6]: **S/T.** Rom. 13:4. The two swords as the two powers: Bernard, *De consideratione* IV.3, is the usual source (LEDGER QW10b-3). *Exciplit taciacru*: so the print, from C, the scribe's scrambling of *Explicit cruciata* (the editor's foot). A adds "of the venerable and evangelical doctor, Master John Wyclif"; E "that is, against the wars of clerics"; G calls it "the tract against the crusade".
 
