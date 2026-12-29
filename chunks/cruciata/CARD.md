@@ -52,6 +52,7 @@ construal ("Buddensieg's summary").
 ## Settled in this tract, wave by wave
 
    Wave lines (added by coord.py):
+   *Cruciata* wave 2 (ch. 5–7): voice of the people; solitary adversaries; priests of blood; homicide; deserter; modelled on Christ (*exemplari a*); raising of the cross (*ereccio crucis*); dungy porism; suffrages; to go before (*anteire*).
 
 ## The job
 

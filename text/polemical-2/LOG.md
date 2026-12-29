@@ -12,6 +12,7 @@
 | Citationibus frivolis 06–09, translation | 226 | 5,037 |
 | Solutione Satanae and Daemonio meridiano, translation | 303 | 5,340 |
 | Christo 01–05, translation | 322 | 5,662 |
+| Cruciata 05–07, translation | 247 | 5,909 |
 
 - Order: XIX (*De religione privata* I, authorship doubted) last; its headnote says so.
 - Witnesses: six scans; the column width must be measured on leaves 30–330 only (`witness.py polemical-2 --measure 30-330`), or the two-column index halves it.

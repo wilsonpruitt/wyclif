@@ -2917,6 +2917,32 @@ otherwise.
 | reatus (of the persons rebuked) | guilt | as at 24.13; the reatus rows have liability, so untagged. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
 | perfidus (gens perfida) | perfidious | adjective of perfidia perfidy. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
 | prepositum (for propositum) | purpose | a spelling, not the superior of the prepositi row. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| informis (argucia) | formless | an argument without valid form; the rows' unformed is of faith and power. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
+| singularis (adversarius) | solitary | standing alone against the multitude; the singulariter row does not cover it. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
+| indiffinite (dicitur) | indefinitely | the logician's indefinite proposition (no quantifier); the row's without fixed bounds does not fit; G note. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
+| vir sangwinum / sacerdos sangwinum | man of blood / priest of blood | Douay at 2 Kings 16:7; one phrase for the echo. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
+| homicida | homicide | kept apart from occisor killer and interemptor slayer. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
+| inconsentaneus | who does not consent to | opposite of the consentaneus row. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
+| execrabilis / execrare | to be abhorred / abhor | one family; abhorrere shares the English at 608.4. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
+| opcio (printed adepcio, ABE adopcio) | choice | T note. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
+| Scarioth | Iscariot | as in De blasphemia 05-b. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
+| anteire (dominum) | go before | kept with antecedere, since Peter's fault returns as the pope's. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
+| acceptare (causam, personas) | accept | the respect-of-persons sense; the acceptare row is of a patron. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
+| neutri (homines) | men of neither side | belonging to neither pope; not the neutra row. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
+| inerrabilis | unable to err | after the peccabilis row. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
+| incorrigibilis (of a prelate) | beyond correction | ironic; the incorrigibiliter row's unerringly does not fit. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
+| axioma | axiom | no row. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
+| cum datis | with the things given | the granted premisses. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
+| attemptare (ut fundamentum) | attempt | doubtful reading, T note. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
+| citra deum | short of God | below God; beside the citra condignum row. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
+| garricio | prattling | noun of the garrire row. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
+| asinare | ride an ass | no row; T note. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
+| equitatura | riding | the prelates' mounted state; no row. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
+| exemplari a | be modelled on | the exemplari row, with its preposition. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
+| imprecari pacem | invoke peace upon | no row for the verb; the imprecacio row is the title word. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
+| mandatorie | by way of mandate | no row. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
+| dominatissime | in most lordly fashion | superlative beside the dominanter row. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
+| satelles | satellite | after the pseudosatellites row. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
 | communitas regni | the community of the kingdom | beside communitas (bonorum). Ruled 2026-12-29 (coordinator, delegated; *Daem. merid.* wave 1, proposed by the translator). |
 | clerus intrinsecus / extrinsecus | the clergy within / without | home clergy and that of the curia; the caput intrinsecum row is another sense. Ruled 2026-12-29 (coordinator, delegated; *Daem. merid.* wave 1, proposed by the translator). |
 | canes extrinseci | the dogs without | the curia's agents. Ruled 2026-12-29 (coordinator, delegated; *Daem. merid.* wave 1, proposed by the translator). |
