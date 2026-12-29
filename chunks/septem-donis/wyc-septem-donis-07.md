@@ -51,7 +51,7 @@ Hence it is commonly doubted what is to be held on the point proposed. And some 
 
 > [p. 224] Sed contra illud quidam obiciunt, quod per idem quecunque persona peccaverit, puniri debet tota religio cristiana. Sed quid iniquius, cum deus, qui est prima³² iusticia, contradicit faciendo unumquemque portare onus proprium, quia aliter iustus propter dyabolum puniretur.
 
-But against this some object that, by the same token, whatever person has sinned, the whole Christian religion ought to be punished. Now what is more [wicked]{g:iniquus} than this, since God, who is the first [justice]{g:iusticia}, speaks against it, making each one bear his own burden, because otherwise the [just man]{g:iustus} would be punished on account of the devil?[^4]
+But against this some object that, by the same token, whatever person has sinned, the whole Christian religion ought to be punished. But what is more [wicked]{g:iniquus} than this, since God, who is the first [justice]{g:iusticia}, speaks against it, making each one bear his own burden, because otherwise the [just man]{g:iustus} would be punished on account of the devil?[^4]
 
 ## ¶7 · 224.25–225.5
 

@@ -126,6 +126,11 @@ META = {  # per volume: what the scaffold cannot derive
                          label='De novis ordinibus', pilot='pilots/wyc-ecclesia-01a.md',
                          # Polemical Works I, tract 8 (pp. 323-336), three chapters, three manuscripts (E, beta, gamma)
                          sidenotes=False),
+    'oratione-et-purgatione': dict(work_la='De oratione et ecclesiae purgatione', work_en='On Prayer and the Purging of the Church',
+                         short='Orat.', editor='Rudolf Buddensieg', year=1883,
+                         label='De oratione et ecclesiae purgatione', pilot='pilots/wyc-ecclesia-01a.md',
+                         # Polemical Works I, tract 9 (pp. 342-354), five chapters, one manuscript (E)
+                         sidenotes=False),
     'civ-dom-3a': dict(work_la='Tractatus de civili dominio, liber tercius', work_en='On Civil Lordship, Book III',
                        short='De civ. dom. III', editor='Johann Loserth', year=1903, label='De civili dominio III',
                        pilot='pilots/wyc-ecclesia-01a.md',

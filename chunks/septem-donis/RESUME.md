@@ -8,3 +8,4 @@ Deploy HELD until the whole volume is done; pushes need his own OK.*
   owed a transcription note: 211.2 raised 2 for 21 (chunk 02); foot p. 216, second "3" = 4 (chunk 05). Kept as printed: 214 *ncosilium*.
 - Wave 1 (01–05) DONE and read 2026-12-29 (296k). Wave 2 = 06–09 out.
 - Wave 2 (06–09) DONE and read 2026-12-29 (231k); all nine chapters translated. Out: connectives (Sonnet), ledger check (Opus), W = all.
+- Connectives W = all DONE (Sonnet 93k): 52 occurrences, 1 change (07 p. 224), 4 doubtful left.
