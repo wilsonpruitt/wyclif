@@ -91,4 +91,3 @@ status: draft
   - 76: *I* (the print, read on the plate) [BT-ONLY]
   - 76: *accipimus,* (the print, read on the plate) [SUB]
   - 78: *accusacio* (the print, read on the plate) [SUB]
-- **Omitted per §3.5 / kept in the English** (margin matter): reference c cp. Phili. 3, (74.20).

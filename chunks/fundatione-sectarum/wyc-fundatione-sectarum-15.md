@@ -101,4 +101,3 @@ status: draft
 
 - **Plate readings** (CONVENTIONS §3.4; page · reading · note):
   - 72: *cupidine* (the print, read on the plate) [SUB]
-- **Omitted per §3.5 / kept in the English** (margin matter): reference c cp. Phili. 3, (74.20).
