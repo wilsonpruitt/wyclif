@@ -21,7 +21,7 @@ pollucio, pollutus — pollution, polluted — 261.3, 261.8, 261.14 — no row
 coniuracio (with the holy name) — conjuring — 262.10 — beside the coniurator conjurer row; not the coniuracio conspiracy row
 facilitare (ecclesiam) — make things easy for — 262.12 — opposite of difficultare encumber
 sigillacio — sealing — 262.2 — a declaration under the bishop's seal
-hillatores (domus) — roofers (of the house) — 263.19 — doubtful word; ledger QF06-6
+hillatores (domus divitis) — merrymakers (of the rich man's house) — 263.19 — for hillaratores, our emendation, by the hillarator row; ledger QF06-6
 clerus sophisticus — sophistical clergy — 263.17 — with predicatores sophistici sophistical preachers (263.21)
 sophisticari per — be met with sophistry by — 263.17 — of the devil outdone by Christ; not the play the sophist row
 via publica — the public way — 264.4 — against the way to the homeland; the broad way of Matt. 7:13

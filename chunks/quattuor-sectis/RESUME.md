@@ -10,3 +10,6 @@ Deploy HELD until the whole volume is done; pushes need his own OK.*
   transcription note): 265.13 *procucarunt*, 269.1–2 *tractan-tandum*, 271 *eum peccatis* (for *cum*), 276.20 *clercis*, 276.21 *piostmodum*,
   285 *cxcuciendo*, *secundu racionemm*. Put right: 277.9 the hyphen of *perfunc-toriam*, 247.24 the doubled comma.
 - Wave 1 (01–03) back 2026-12-29 (286k).
+- Wave 2 (04–06) DONE and read 2026-12-29 (206k). One change: 263.19 *hillatores domus dicti* "roofers" → "merrymakers of the rich man's house" (06 n. 11).
+- For the ledger checker: hillator in DMLBS; QF04-8 to be limited by John XXII's *Ad conditorem* (1322); *zokolkow*.
+- Wave 3 (07–09) out.
