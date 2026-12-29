@@ -243,7 +243,7 @@ WORKS |= {
     'religione-privata-2': pol2(20, 4, 'De religione privata II', 'On Private Religion, II', 'undated, perhaps 1382–84', 'three manuscripts',
         'Are the religious orders a gift of God? If they were, the gospel would say so. The other side’s own definitions are tested by asking what follows when a monk sins. Written perhaps in Wyclif’s last years;',
         'Are the private religions, the religious orders, a gift of God? What God gives, Wyclif holds, the gospel would express. He tests his opponent’s own definitions as a logician does, by asking what follows if a monk sins; answers three arguments for the orders; and passes at the end from logic to satire, on habit, boots and dishes.', MANY),
-    'citationibus-frivolis': pol2(21, 9, 'De citationibus frivolis', 'On Frivolous Citations', '1383–84', 'five manuscripts',
+    'citationibus-frivolis': pol2(21, 9, 'De citationibus frivolis', 'On Frivolous Citations', 'disputed: 1383–84, or about 1378', 'five manuscripts',
         'Must a man come when the pope cites him to Rome? God cites too, by sickness, and so does the king; and Christ and Peter never cited anyone. Written late in 1383 or early in 1384;',
         'Is the king’s liege man bound to appear when the pope cites him? Wyclif lets the pope’s side argue first, and then sets other summonses against the pope’s: God cites too, by sickness, and so does the king. He asks who could have given such a power, what good it does, and what excuses the law itself allows. A “feeble and lame man cited to this curia” may be Wyclif himself.', MANY),
     'dissensione-paparum': pol2(22, 2, 'De dissensione paparum', 'On the Schism of the Popes', '1382–83', 'four manuscripts',
