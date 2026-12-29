@@ -58,6 +58,7 @@ construal ("Buddensieg's summary").
 ## Settled in this tract, wave by wave
 
    Wave lines (added by coord.py):
+   **Wave 1 (01–04):** *desponsare* espouse, *sponsacio* betrothing (Christ and the church; kindred), against *desponsari cum* be wedded to (sects, vices); *consangwineitas* blood-kinship, *affinitas* affinity, *cognacio* kinship/kindred; *funiculus* cord; *preponere* set before others; *facere fidem* produce faith; *evidencia topica* topical evidence; *remurmurare* murmur back.
 
 ## The job
 

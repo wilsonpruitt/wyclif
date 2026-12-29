@@ -5,3 +5,4 @@ Deploy HELD until the whole volume is done; pushes need his own OK.*
 
 - `latinworks28wycl`, leaf = page + 119. Tooling from `scripts/w3/port_tract.py`; ledger prefix **QD**.
 - 2B DONE 2026-12-29: 4 Sonnet ≈ 0.50M, both foot tiers copied; bplus queue 14, all read on the plate, all print = bt.
+- Wave 1 (01–04) DONE and read 2026-12-29 (300k). Wave 2 = 05–07, wave 3 = 08–10.

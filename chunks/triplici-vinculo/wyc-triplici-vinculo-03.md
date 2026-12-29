@@ -12,74 +12,101 @@ witnesses: [johnwiclifspole01wyclgoog, latinworks28wycl, tesseract]
 check: "798 words; 792 confirmed by Fordham or the vote; 5 runs stood by rule (both witnesses garbled); 1 read on the plate (see Transcription notes)"
 italics: none
 plates: "archive.org latinworks28wycl, leaves n288–n292 (printed p. = leaf − 119)"
-status: draft
+status: translated
 ---
 
-# *De triplici vinculo amoris*, chapter 3: [TITLE]
+# *De triplici vinculo amoris*, chapter 3: charity, the strongest bond; respect of persons, and with what caution men are to be honoured
 
 ## ¶1 · 169.1–169.3
 
 > [p. 169] Tercium autem vinculum caritatis debet esse fortissimum, licet tres² persone divine sint pares, quia in isto vinculo contrahitur³ racio duplicis prioris vinculi.
 
-[ENGLISH]
+And the third [bond]{g:vinculum}, that of [charity]{g:caritas}, ought to be the strongest, although the three divine [persons]{g:persona} are equal, because in this bond the ground of the twofold prior bond is drawn together.[^1]
 
 ## ¶2 · 169.4–169.11
 
 > [p. 169] Omnes enim homines⁴ debent esse filii Cristi et sue ecclesie, et hoc est plus quam cognacio naturalis.⁵ Cristiani eciam secundum fidem ewangelii Matth. 12 faciendo voluntatem divinam sunt fratres, sorores et matres domini⁶ Iesu Cristi, ut supra exponitur. Et propter istud vinculum caritatis et non per se⁷ propter duo⁸ vincula priora sunt homines deo in patria coniugandi.⁹ Ideo signanter dicit Cristus Matth. 10: qui amat patrem¹⁰ aut matrem, fratrem vel¹¹ sororem plus, quam me, non est me dignus.
 
-[ENGLISH]
+For all men ought to be sons of Christ and of his [church]{g:ecclesia}, and this is more than natural [kinship]{g:cognacio}. Christians too, according to the faith of the gospel, Matthew 12, by doing the divine will are brothers, sisters and mothers of the Lord Jesus Christ, as is expounded above. And it is on account of this bond of charity, and not, [of itself]{g:per-se}, on account of the two prior bonds, that men are to be joined in marriage to God in the [homeland]{g:patria}. Therefore Christ [pointedly]{g:signanter} says in Matthew 10: "He that loveth father or mother, brother or sister, more than me, is not worthy of me."[^2]
 
 ## ¶3 · 169.12–170.15
 
 > [p. 169] Et¹² ex ista sentencia colligitur ista benedicta conclusio, quod in quocunque contractu vel causa humana lex dei et causa sua est plus quam lex vel racio alia ponderanda.¹³ Nam sicut Cristus est veritas Ioh. 14, sic est¹⁴ et caritas I Ioh. 4. Et utinam legiste¹⁵ intromittentes se de humanis legibus et alii ponentes intromittentes se de humanis¹⁶ contractibus debite crederent et practizarent¹⁷ [p. 170] hanc fidem ewangelii¹⁸ in suis operibus. Tunc enim non foret tanta accepcio personarum. Scribit enim¹⁹ Iacobus 2° cap.: fratres²⁰ mei, nolite in personarum accepcione habere fidem domini nostri Iesu Cristi glorie, etenim²¹ si introierit in conventum vestrum vir, annulum aureum²² habens in veste candida, introierit autem²³ et pauper in sordido habitu et intendatis in eum, qui indutus est veste preclara et si ei²⁴ dixeritis:²⁵ tu sede hic bene,²⁶ pauperi autem dicatis: tu sta illic aut sede sub scabello pedum nostrorum,²⁷ nonne iudicatis apud vosmet ipsos et²⁸ facti estis iudices cogitacionum iniquarum? Audite, fratres mei dilectissimi, nonne deus²⁹ elegit pauperes in hoc mundo divites in fide et heredes regni, quod³⁰ repromisit deus diligentibus se. Vos autem exhonorastis³¹ pauperem. Nonne divites per potenciam opprimunt³² vos³³ et ipsi trahunt³⁴ vos ad iudicia? Nonne ipsi blasphemant bonum nomen, quod invocatum est super vos?
 
-[ENGLISH]
+And from this [teaching]{g:sentencia} is gathered this blessed [conclusion]{g:conclusio}, that in every contract or human cause whatever [God's law]{g:lex-dei} and his cause are to be weighed more than any other law or reason. For just as Christ is truth, John 14, so he is also charity, 1 John 4. And would that the [legists]{g:legiste}, who busy themselves with human laws, and others who lay down [rules], busying themselves with human contracts, duly believed and [put into practice]{g:practizare} [170] this faith of the gospel in their works.[^3] For then there would not be so great a [respect of persons]{g:accepcio-personarum}. For James writes, chapter 2: "My brethren, have not the faith of our Lord Jesus Christ of glory, with respect of persons. For if there shall come into your assembly a man having a golden ring, in fine apparel; and there shall come in also a poor man in mean attire: And you have respect to him that is clothed with the fine apparel and shall say to him: Sit thou here well: but say to the poor man: Stand thou there, or: Sit under our footstool: Do you not judge within yourselves, and are become judges of unjust thoughts? Hearken, my dearest brethren: Hath not God chosen the poor in this world, rich in faith and heirs of the [kingdom]{g:regnum} which God hath promised to them that love him? But you have dishonoured the poor man. Do not the rich oppress you by might? And do not they draw you before the judgment seats? Do not they blaspheme the good name that is invoked upon you?"[^4]
 
 ## ¶4 · 170.16–171.4
 
 > [p. 170] Ex ista fide scripture colligitur cum facto³⁵ hominum, quod personarum accepcio est peccatum absconditum,³⁶ licet publicum nimis perturbans ecclesiam militantem. Que, rogo, racio apud fideles, quod plus ponderant aureum³⁷ annulum vel aliud sensibile ornamentum, quam ponderant fidem vel aliam virtutem anime, que infinitum preciosior est³⁸ quam illud? Aut que cecitas, quod homo preponderet in amore sepe filium dyboli et heredem regni ac dei filium [p. 171] inhonorat?³⁹ — Non dubium, quin istud⁴⁰ sit peccatum⁴¹ abhominabile apud deum. Ideo dicit Petrus Act. 10: in veritate comperi, quoniam non est personarum acceptor deus, sed in omni gente, qui timet deum⁴² et operatur iusticiam, acceptus est illi.
 
-[ENGLISH]
+From this faith of scripture, together with what men do, it is gathered that respect of persons is a hidden sin, although a public one, [exceedingly]{g:nimis} disturbing the [church militant]{g:ecclesia-militans}. What reason, I ask, is there among the faithful, that they weigh a gold ring or some other [perceptible]{g:sensibilis} ornament more than they weigh faith or another [virtue]{g:virtus} of the soul, which is infinitely more precious than it? Or what blindness, that a man should often [give the greater weight]{g:preponderare} in love to a [son of the devil]{g:filius-dyaboli}, and [171] dishonours the heir of the kingdom and son of God? — There is no doubt that this is an abominable sin with God. Therefore Peter says in Acts 10: "in very deed I perceive that God is not a [respecter of persons]{g:acceptor-personarum}. But in every nation, he that feareth God and worketh [justice]{g:iusticia} is acceptable to him."[^5]
 
 ## ¶5 · 171.5–171.7
 
 > [p. 171] Cum ergo omnes cristiani debent sequi Cristum in moribus et non potest esse personarum accepcio apud deum,⁴³ omnes homines debent illud⁴⁴ peccatum, quod est personarum accepcio, precavere.
 
-[ENGLISH]
+Since, therefore, all Christians ought to follow Christ in their morals, and there cannot be respect of persons with God, all men ought to guard against that sin which is respect of persons.
 
 ## ¶6 · 171.8–171.14
 
 > [p. 171] Unde quidam dubitant, quid est personarum accepcio ad mentem scripture. Et dicitur communiter, quod personarum accepcio⁴⁵ est preponderancia unius persone in amore⁴⁶ supra aliam, contraria legi dei, et sumitur ‘amor’ in proposito non solum pro affeccione mentis abscondita, sed pro beneficencia in signo sensibili, sicut est honor, munere vel⁴⁷ dignitate impensa homini. Et istarum⁴⁸ personarum accepcio est in humanis tradicionibus nimium usitata.
 
-[ENGLISH]
+Hence some are in doubt what respect of persons is according to the mind of scripture. And it is commonly said that respect of persons is a [preponderance]{g:preponderancia} of one person in love over another, contrary to God's law; and "love" is taken in the present case not only for the hidden [affection]{g:affeccio} of the mind, but for beneficence bestowed on a man in a perceptible sign, such as honour, by a gift or by a dignity. And the respect of such persons is exceedingly in use in [human traditions]{g:tradiciones-humane}.[^6]
 
 ## ¶7 · 171.15–171.19
 
 > [p. 171] Unde si nullum aliud est⁴⁹ periculum, concernens statum pape⁵⁰ instituendo provisiones beneficiorum in ecclesia et alia, que papa sibi vendicat tamquam specialis Cristi vicarius, status iste cum suo nomine expiraret. Nam si alicubi sit personarum accepcio, ipsa est originaliter in⁵¹ hoc statu.
 
-[ENGLISH]
+Hence, if there is no other peril concerning the [state]{g:status} of the [pope]{g:papa}, in instituting [provisions]{g:provisio} of [benefices]{g:beneficium} in the church and other things which the pope [claims]{g:vendicare} for himself as the special [vicar of Christ]{g:vicarius-christi}, that state, together with its name, would expire. For if there is respect of persons anywhere, it is in this state as in its origin.[^7]
 
 ## ¶8 · 171.20–171.23
 
 > [p. 171] Modicum autem est⁵² preponere personas in honore mundano, cum omnes⁵³ tales honores⁵⁴ sacerdotes auffugerent, sed preponere ypocritas in dignitate prepositure est nimis realis preponderancia, inficiens ecclesiam militantem.
 
-[ENGLISH]
+And it is a small thing to set persons before others in worldly honour, since [priests]{g:sacerdos} should flee all such honours; but to set [hypocrites]{g:ypocrita} before others in the dignity of a [superior's office]{g:prepositura} is an exceedingly real preponderance, [infecting]{g:inficere} the church militant.[^8]
 
 ## ¶9 · 171.24–172.15
 
 > [p. 171] Sed duo sunt, que moverent⁵⁵ moderate talem⁵⁶ preposicionem,⁵⁷ [p. 172] scilicet iusticia operis⁵⁸ in vivendo et dignitas hominis in ecclesiam⁵⁹ regulando. Sicut enim Cristus dicit Ioh. 10: operibus credite, sic prudens qualitas iustorum operum moneret⁶⁰ ad hominem honorandum, sed honor talis debet esse cum moderamine non mundanus et semper condicionatus cum supposicione probabili citra fidem. Reges autem et maiores in seculo debet⁶¹ eciam homo cum prudencia honorare,⁶² cum deus instituit⁶³ ipsos deitatis vicarios ad subditos ecclesie cum austeritate et cum moderata potencia mundana⁶⁴ regulandum. Et sic⁶⁵ David honoravit Saulem⁶⁶ racione dignitatis regalis,⁶⁷ licet supposuerit⁶⁸ hunc⁶⁹ dampnandum. Electus est enim in regem⁷⁰ ex ordinacione divina ultra papas ex humanis institucionibus introductos⁷¹ et regnavit⁷² in gracia secundum presentem iusticiam per biennium,⁷³ ut dicitur ex scriptura, et postmodum ex simulacione⁷⁴ sui officii, licet male fecerit fidelibus multa bona, patet historia I Reg. 15 et 23.
 
-[ENGLISH]
+But there are two things which might, with moderation, urge such a preferring, [172] namely justice of work in living, and a man's dignity in ruling the church. For just as Christ says, John 10: "believe the works", so the prudent quality of just works would admonish [us] to honour a man; but such honour ought to be [with moderation]{g:cum-moderamine}, not worldly, and always conditioned by a probable supposition [short of faith]{g:citra-fidem}.[^9] And kings and the great [in the world]{g:in-seculo} a man ought also to honour with prudence, since God has instituted them [vicars of the Godhead]{g:vicarius-deitatis}, to rule the subjects of the church with austerity and with moderated worldly [power]{g:potencia}. And so David honoured Saul by reason of the royal dignity, although he supposed that he was to be damned. For he was chosen king by divine [ordinance]{g:ordinacio}, beyond the popes brought in by human institutions, and he reigned in [grace]{g:gracia} [according to present justice]{g:secundum-presentem-iusticiam} for two years, as is said from scripture, and afterwards by a pretence of his office, although he did the faithful many good things, and did them ill: the history is clear, 1 Kings 15 and 23.[^10]
 
 ## ¶10 · 172.16–173.6
 
 > [p. 172] Unde sacerdotes fideles domini reges⁷⁵ honorificant prudenter ex doctrina Petri et a statu nimium necessitante ad illam honorificenciam propter periculum⁷⁶ se excludunt, cum habeant probabilem suspicionem⁷⁷ ad dignificandum sic⁷⁸ homines citra fidem. Et sic⁷⁹ Iacobus prohibet honores faciendos proporcionaliter homini, ut splendide est ornatus, quia sepe sic ornantur reprobi⁸⁰ et in [p. 173] operibus iniusti, ideo ista non est bona regula ad homines honorandum, quia pocius tunc honoraret homo⁸¹ huiusmodi ornamenta, quam vitam vel opera, que a iusto statu hominis secundum legem domini producuntur. Et tamen⁸² debemus ut fidem accipere, quod in omnibus talibus honoribus vicariis debemus deum principaliter honorare.
 
-[ENGLISH]
+Hence the Lord's faithful priests [honour]{g:honorificare} kings prudently, from the [doctrine]{g:doctrina} of Peter, and shut themselves out, on account of the peril, from a state that too much compels to that [honouring]{g:honorificencia}, since they have a probable surmise, short of faith, for [making men worthy]{g:dignificare} so. And so James forbids honours to be paid to a man in proportion as he is splendidly adorned, because the reprobate, and men unjust in [173] their works, are often so adorned; therefore this is not a good rule for honouring men, because a man would then honour ornaments of this kind rather than the life or the works which are brought forth from a man's just state according to the law of the Lord. And yet we ought to take it as faith that in all such [vicarial honours]{g:honor-vicarius} we ought [principally]{g:principaliter} to honour God.[^11]
 
 ## Notes
+
+[^1]: **T/C.** *Contrahitur*, "is drawn together", is E's reading, added in C by its corrector; BCDα have *contrariatur*, "is contradicted". *Racio*: the ground, what makes the first two to be bonds at all. *Licet … pares*: the bonds answer to the three persons (161–162), but their strength is not graded by them.
+
+[^2]: **S/T.** Matt. 12:50, expounded at 164.6 ff. Matt. 10:37 in the Vulgate goes on to son and daughter; "brother or sister" recalls Luke 14:26. *Per se*: in virtue of what they are; EDα have *persone*, "the persons of men". *Coniugandi*, "joined in marriage", is the reading of BE and C's corrector; CDα have *coniungendi*, "joined". The first carries on the figure of the bonds.
+
+[^3]: **C/T.** *Sentencia* (CONTEXTUAL): the teaching of ¶2. *Alii ponentes intromittentes se*: *ponentes* has no object, and one of the two participles may be a copyist's double; "[rules]" is our supply. E passes from the first *humanis* to the second and leaves the whole clause out. Legists were the teachers of Roman law, as decretalists were of canon law (Buddensieg; LEDGER QD03-1). John 14:6; 1 John 4:8 and 16.
+
+[^4]: **S/T.** James 2:1–7. *Scabello pedum nostrorum*, "our footstool", is the reading of CE; BDα have *meorum* with the Vulgate, "my footstool". *Quod repromisit* is likewise CE's, with the Vulgate.
+
+[^5]: **S/C.** Acts 10:34–35, where the Vulgate and E have *eum*, "him", for the second *deum*. *Absconditum, licet publicum*: hidden as a sin, though done openly. *Heredem regni ac dei filium*: the poor man of James 2:5. *Preponderet … inhonorat*: the Latin passes from subjunctive to indicative.
+
+[^6]: **C/T.** *Impensa* agrees with *beneficencia*, so that honour is one form of the beneficence, and *munere vel dignitate* its means. *Istarum personarum*, "such persons", is Cα's reading; BDE have *ista*, "this respect of persons". *Dubitant*: they raise the question.
+
+[^7]: **T/C.** *Est* is the reading of BDα; E's corrector and C as corrected have *esset*, "if there were no other peril". On either reading this one peril is enough to end the papal state. *Originaliter*: there as in its source, from which it spreads. *Provisiones*: papal appointments to benefices.
+
+[^8]: **C.** *Auffugerent*: "should flee", a potential subjunctive; "would flee" is possible. *Modicum* is said by comparison: worldly precedence is the lesser matter, spiritual office the greater. *Realis*: a preponderance in the thing itself, not in outward honour only.
+
+[^9]: **S/C.** John 10:38. *In ecclesiam regulando* is taken as "in ruling the church". *Supposicio probabilis citra fidem*: one honours a man on the reasonable supposition that he is just, which is never held as an article of faith. *Supposicio* is not here the logicians' term.
+
+[^10]: **S/T/C.** 1 Sam. 13:1 (two years), 15:26–30, 23:17. "1 Kings" is the Vulgate's name for 1 Samuel. *Ex simulacione*: from E and the correctors of B and C; BCDα om., "and afterwards in his office". *Male fecerit … multa bona*: the deeds were good, the manner of doing them was not, since he had fallen from grace. *Ultra papas*: his title was better than theirs.
+
+[^11]: **S/C/T.** 1 Pet. 2:17, *regem honorificate*; James 2:2 ff. *Dignificandum*: treating as worthy, not conferring worth. *Suspicionem*, "surmise", is Cα's; BE have *supposicionem*, the word of ¶9. *A statu nimium necessitante*: a post, such as a place at court, that would oblige them to pay such honours. *Et sic Iacobus*: CDα have *si*, "and if James forbids".
 
 ## Transcription notes
 
 - **Plate readings** (CONVENTIONS §3.4; page · reading · note):
   - 172: *23.* (print = bt (coordinator, plate 2026-12-29)) [BT-ONLY]
+  - 170.22: *dyboli* (so the print, for *dyaboli*)
+- **Variants** (complete against the page-foot apparatus, read on the plate; the reading printed stands first, and the manuscripts not named agree with it): 169, before ¶1: α and D mark no new chapter; 169.2 *tres*: B *triplices*; *contrahitur*: so E and, in the margin, C¹; BCDα *contrariatur* (n. 1); 169.4 *homines*: E *filii* (crossed out) *homines*; 169.5: E¹ above the column *Cognacio fraternalis caritativa antecellit naturalem*; 169.7 *domini*: so CDEα and, in the margin, B¹; B om.; 169.8 *per se*: EDα *persone* (n. 2); *duo*: E om., *2ᵈᵒ* in the margin (E²); 169.9 *coniugandi*: so BE and, in the margin, C¹; CDα *coniungendi* (n. 2); 169.10 *patrem*: so BDE and, in the margin, C¹α¹; Cα om.; 169.11 *fratrem vel*: E *et*; 169.12 *Et*: B om.; 169.14: E³ in the margin *Lex dei preponderanda in omnibus*; 169.15 *est*: in α corrected into the text; 169.16: E¹ below the column *Legiste videntur acceptores personarum*; 169.16–17 *legibus et alii ponentes intromittentes se de humanis*: E om. (n. 3); 169.17–170.1 *practizarent*: E *baptizarent*, crossed out, *practicarent* in the margin (E²); 170.1 *ewangelii*: E *ewangelicam*; 170.2 *enim*: E *autem*; 170.3 *fratres*: E *Ego* (crossed out) *fratres*; 170.4 *etenim*: E *item*; 170.5 *annulum aureum*: E *aureum annulum*; 170.6 *introierit autem*: E *et* (erased) *introierit*, with *autem* in the margin (E²); 170.7 *ei*: C¹ in the margin only; BCDEα om.; *dixeritis*: E *dicatis*; *bene*: D *bone*, E om.; 170.9 *nostrorum*: so CE; BDα *meorum* (n. 4); *et*: D *eciam*; 170.11 *deus*: so BCDα and, in the margin, E²; E *deuus*, crossed out; 170.12 *quod*: so CE; BDα *quibus*; 170.12–13 *exhonorastis*: so CE; BDα *exhonoratis*; 170.13 *opprimunt*: B *suam opprimunt*; *vos*: so BDEα and, in the margin, C¹; C om.; 170.14 *trahunt*: Dα *trahent*; 170.16 *facto*: so CDEα and, in the margin, B¹ (in α added by the copyist above the line); B om.; 170.17: D¹ above the column *Accepcio personarum est peccatum absconditum*, E¹ *Personarum accepcio peccatum occultum*; 170.19 *aureum*: α *aurum*, D *aure*; 170.21 *preciosior est*: D *est preciosior*; 171.1 *inhonorat*: E *inhonoret*, D *inhonoraret*; *istud*: B *illud*; *sit peccatum*: B *peccatum sit*, E *precium sit*; 171.4 *deum*: E *eum* (n. 5); 171.6 *deum*: BE *eum*; 171.7 *illud*: E *istud*; 171.8–9 *quid est personarum accepcio ad mentem scripture. Et dicitur communiter, quod personarum accepcio*: so CDEα and, above the column, B¹; B om.; C³ in the margin *Accepcio personarum*; 171.10 *in amore*: E om.; 171.13 *honor, munere vel*: E *horarum in numero vel*; *istarum*: so Cα; BDE *ista* (n. 6); 171.15 *est*: so BDα; *esset* E² in the margin (E om.), C *est et*, *et* corrected in later by C² (n. 7); 171.16: E¹ below the column *Accepcio personarum demonstratur prelatis in quo*; 171.19 *in*: E doubles it; 171.20 *autem est*: E *est autem*; 171.21 *omnes*: so E and, in the margin, C¹; CDα om.; *honores*: E *homines* (underdotted) *honores*; 171.24 *moverent*: so BCDα and, in the margin, E²; E *moverunt*; *talem*: so E and, in the margin, C¹; BCDα om.; 171.24–172.1 *preposicionem*: E *prepositum*; 172.1 *operis*: E *hominis* (crossed out) *operis*; C³ in the margin *Nota duo moderancia accepcionem personarum*; 172.1–2 *in ecclesiam*: E om.; 172.3 *moneret*: D *moveret*; 172.6 *debet*: D *debent*; 172.7: E¹ above the column *Reges superiores honorandi prudenter*; *instituit*: C¹α *constituit* (in α with *in* above); 172.9 *mundana*: so E and, in the margin, C¹; BCDα om.; *sic*: D *sicut*, and D² in the margin *Nota*; *Saulem*: E *samuelem*, corrected to *sauelem*; 172.10: E³ in the margin *David honoravit Saul*; *regalis*: E *regularis*, corrected to *regalis*; *supposuerit*: BEα *enim supposuerit*, C with *enim* in the margin (C¹); *hunc*: so CDEα and, in the margin, B¹; B *hoc*; 172.11 *regem*: E *d* (underdotted) *regem*; 172.12 *introductos*: BE *introductas*; *regnavit*: E *regnat*, corrected in the margin by E²; 172.13 *biennium*: E *vigennium*; 172.14 *ex simulacione*: so E and, in the margin, C¹B¹; BCDα om. (n. 10); 172.16 *reges*: so CDEα and, in the margin, B¹; B om.; 172.18: E² in the margin *Periculum*; 172.19 *suspicionem*: so Cα; BE *supposicionem*, D *suspicacionem*, B¹ in the margin *sumpcionem* (n. 11); *sic*: E om.; 172.20 *sic*: so BE; CDα *si* (n. 11); 172.21 *reprobi*: B *sic reprobi*; 173.2 *pocius tunc honoraret homo*: B *tunc pocius honoraret homo*, D *pocius tunc homo honoraret*, E *peius honoraret tunc homo*, α *pocius honoraret homo*; 173.4 *tamen*: so CE; Dα, and perhaps B, *cum*.
+- **Editor's source notes:** 169.3 ch. 1, p. 162.1 ff.; 169.7 ch. 1, p. 164.6 ff.; 169.6, 169.10, 169.15, 170.2, 171.2, 172.2, 172.20 the scripture verses; 169.16 legists and decretalists, with *De Christo et suo adversario* c. 4.
+- **Stood by rule** (both OCR witnesses garbled; the blind transcription stands; none longer than a line): 169 *III.*, *Iesu*, *et*, *legiste*; 170 *Iesu*; 171 *inhonorat?*, *preposicionem,*; 173 *IV.* and *distant.* (chapter 4).
+- The edition prints no side-notes and sets quotations in roman; the quotation bounds in the English are ours.
