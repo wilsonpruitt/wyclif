@@ -69,11 +69,11 @@ Returning, therefore, to the first point proposed, it is clear to logicians that
 
 [^1]: **S/C.** Matt. 16:19, then 16:18 and the beginning of 16:19; Wyclif omits "and the gates of hell shall not prevail against it". *Singulariter* (CONTEXTUAL): the words are addressed to Peter in the singular and to him alone; so again in the last paragraph. *Sentencia* (CONTEXTUAL): the position taught, that Peter was Christ's vicar above the others.
 
-[^2]: **S/R.** Matt. 18:18; John 20:23; Gal. 2:6–14. The Vulgate has "wrought in me also", "the grace that was given to me" (Wyclif adds *dei*, "of God") and *in gentes … in circumcisionem* for his *inter gentes … in circumcisione*. On the apostles' equal power the editor compares *Chronicon Angliae* 395 (LEDGER QX06-1). A's margin adds that Cyprian gives all the apostles equal power after the resurrection, and that Jerome holds priest and bishop to have been once the same, citing the canons *Loquitur* and *Olim* (C. 24 q. 1 c. 18 and D. 95 c. 5, form ours; LEDGER QX06-2).
+[^2]: **S/R.** Matt. 18:18; John 20:23; Gal. 2:6–14. The Vulgate has "wrought in me also", "the grace that was given to me" (Wyclif adds *dei*, "of God") and *in gentes … in circumcisionem* for his *inter gentes … in circumcisione*. On the apostles' equal power the editor compares *Chronicon Angliae* 395, where it is listed among Wyclif's own errors under 1377 (LEDGER QX06-1). A's margin adds that Cyprian gives all the apostles equal power after the resurrection, and that Jerome holds priest and bishop to have been once the same, citing the canons *Loquitur* and *Olim* (C. 24 q. 1 c. 18 and D. 95 c. 5, form ours; LEDGER QX06-2).
 
 [^3]: **C.** *Ewangelium Pauli*: the epistle itself, as gospel; so "in this gospel" in the next two paragraphs. *Fidem historiacam*: the narrative as a thing to be believed.
 
-[^4]: **S/C.** Gal. 2:6; Rom. 2:11. *Potencia* (CONTEXTUAL) is here the same as *potestas* above, "power". For the opinion attacked the editor compares *Ypodigma Neustriae* 324 (LEDGER QX06-3).
+[^4]: **S/C.** Gal. 2:6; Rom. 2:11. *Potencia* (CONTEXTUAL) is here the same as *potestas* above, "power". The editor compares *Ypodigma Neustriae* 324, where Walsingham lists Wyclif's denial of that greater power among his errors (LEDGER QX06-3).
 
 [^5]: **T/C.** "[was]" is our supply: BD, which the print follows, have no verb; C, E and a corrector of A have *erat*. James is "set before" Simon in the order of Gal. 2:9, "James and Cephas and John". *Motum*: the impulse to preach the gospel, as *sensum* is its sense.
 

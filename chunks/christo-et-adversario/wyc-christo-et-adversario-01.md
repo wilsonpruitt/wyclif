@@ -25,7 +25,7 @@ status: translated
 
 **The move.** Wyclif does not begin with the pope. He begins with a definition of the church and draws from it one demand, unity; the four "sects" are measured against that, and the schools' objections to calling the church one body are met before Peter is discussed. Four questions about Peter and the pope follow, and only then the contrasts with Christ, twelve in number, each argued from scripture.
 
-**Where it is answered.** Buddensieg refers to Netter's *Doctrinale* II, 1 as a witness that the tract is Wyclif's (p. 639; LEDGER QX01-3); no answer to it has been traced. No complete English translation is known.
+**Where it is answered.** Netter answers chapter 5 in his *Doctrinale* II, c. 1 (Venice 1757, I, cols. 244–246), which Buddensieg cites as a witness that the tract is Wyclif's (p. 639). He names the book *De Christo et Antichristo*, quotes the denial that Peter is head of the church and the passage on Peter's three names, and replies from Matt. 16:18 and the Fathers that Peter was prince of the apostles and the church's head (LEDGER QX01-3). No complete English translation is known.
 
 ## ¶1 · 653.1–653.4
 
@@ -71,7 +71,7 @@ The third sign, rousing us to unity, is the unity of baptism. For we ought to [s
 
 [^3]: **S/C/T.** Exod. 25:40, "Look, and make it according to the pattern that was shewn thee in the mount"; Wyclif's wording is his own, and near to Heb. 8:5. *Ipsa*: taken as the church militant, the subject of *imitatur*; it may be the church triumphant. *Ut exemplatur inferius*: the editor refers *inferius* to chapter 10; *exemplari* is also "to be modelled". *Ut* is A's reading and *exemplatur* that of AB; CD read *nec exemplatum inferius*, which gives another sense: "it [the church triumphant] will not be able to err, nor will what is modelled on it below, in so far as it duly imitates that exemplar."
 
-[^4]: **S/C.** The first two of the four unities of Eph. 4:5–6, Lord and faith. *Rex regum*: 1 Tim. 6:15; Apoc. 19:16. *Antiocho illustri*: Antiochus Epiphanes, who "wrote to all his kingdom, that all the people should be one" (1 Macc. 1:43); 1 Macc. 1:1 says of Alexander that he "first reigned in Greece". The Greek version of the law is usually credited to Ptolemy Philadelphus, not to Alexander; Wyclif reports it as a thing said (LEDGER QX01-5).
+[^4]: **S/C.** The first two of the four unities of Eph. 4:5–6, Lord and faith. *Rex regum*: 1 Tim. 6:15; Apoc. 19:16. *Antiocho illustri*: Antiochus Epiphanes, who "wrote to all his kingdom, that all the people should be one" (1 Macc. 1:43); 1 Macc. 1:1 says of Alexander that he "first reigned in Greece". The Greek version of the law is usually credited to Ptolemy Philadelphus, not to Alexander; Wyclif reports it as a thing said, and his source is not known. Isidore, *Etymologiae* VI.3.5, names Alexander and his successors together as founders of libraries before he comes to Philadelphus (LEDGER QX01-5).
 
 [^5]: **C/T.** *Influencia viantis*: we take the genitive of the one who receives the influence; for *viantis*, D reads *unitatis*, "an influence of unity". *Recolens … considerans*: participles used as nouns, frequent in Wyclif, as the editor notes. The third and fourth unities of the verse are baptism and "one God".
 

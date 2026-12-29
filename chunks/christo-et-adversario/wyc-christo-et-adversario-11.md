@@ -55,9 +55,9 @@ Fourth, thus, under a grave [anathema]{g:anathema}, [Christ] commanded in Galati
 
 ## Notes
 
-[^1]: **R/T.** *Duodecim casus*: the twelve contrasts fill chapters 11–15: by our count four here, two in chapter 12, three in 13, two in 14 and the last in 15. A's margin has *Duodecim condiciones pape Cristo contrarie*, D's *Papa contrarius Cristo in 12 casibus*. The Prague manuscript (δ, Buddensieg's S) begins here, as a separate piece. For *sancti pape* CD read *facti pape*, "of the pope that has been made". *Quod, si moritur*: we take *quod* as introducing the result.
+[^1]: **R/T.** *Duodecim casus*: the twelve contrasts fill chapters 11–15: by our count four here, two in chapter 12, three in 13, two in 14 and the last in 15. A's margin has *Duodecim condiciones pape Cristo contrarie*, D's *Papa contrarius Cristo in 12 casibus*. The Prague manuscript (δ, Buddensieg's S) begins here, as a separate piece. For *sancti pape* CD read *facti pape*, "of the pope that has been made". *Quod, si moritur*: we take *quod* as introducing the result. Wyclif had made an earlier list of such contrasts, numbered in the same way, in *De potestate pape* c. 6, pp. 122–124; its tenth has the *Deus mixtus* and the laws in the pope's breast that return here in chapter 15 (p. 691).
 
-[^2]: **S/C.** The name read as "contrary to Christ": so Isidore, *Etymologiae* VIII.11 (LEDGER QX11-1). Matt. 10:36. *Conversans cum hominibus*: a devil in human company, as against one in hell.
+[^2]: **S/C.** The name read as "contrary to Christ": so Isidore, *Etymologiae* VIII.11.20, *contrarius Christo* (LEDGER QX11-1). Matt. 10:36. *Conversans cum hominibus*: a devil in human company, as against one in hell.
 
 [^3]: **S/C.** John 14:6; Matt. 24:5, where the Vulgate has *multi enim* and no *quia*. *Seducendo populum, quomodo veniret*: we take *quomodo* as what the people are deceived about; "in the way in which he would come" is possible.
 
@@ -65,7 +65,7 @@ Fourth, thus, under a grave [anathema]{g:anathema}, [Christ] commanded in Galati
 
 [^5]: **S/C/T.** *Secunda condicio*: D has *eciam* for *secunda*, which would lose the count. *Prophetatam*, so the print and the plate, agrees with *pauperiem*; the editor compares Zech. 9:9, *ipse pauper*. 2 Cor. 8:9, where the Vulgate has "your sakes … you" (*vos*) for "our … we". *Pretendit se*: or "makes his claim". *Ioh. decimo septimo*: the editor gives verse 14; the overcoming of the world is John 16:33. Titus 2:12: Douay's "world" is *seculum*, "age", and its "worldly" *secularia*.
 
-[^6]: **S/G/R.** Matt. 11:29, where Douay's "meek" is *mitis*, elsewhere here "mild"; Matt. 12:18–19, from Isa. 42:1–2. *Cruciata*: Despenser's against the followers of Clement VII; the editor dates its start to May or June 1383 and thinks it already being fought (LEDGER QX11-2). *Plus humili* agrees with *pape nostro*: Urban VI, reputed the humbler, as he "seems the better" below. *Proprietatem*: the mark of a good shepherd, not ownership. John 10:11, where the Vulgate has *dat*, "giveth", for *ponit*, "layeth down".
+[^6]: **S/G/R.** Matt. 11:29, where Douay's "meek" is *mitis*, elsewhere here "mild"; Matt. 12:18–19, from Isa. 42:1–2. *Cruciata*: Despenser's against the followers of Clement VII; the editor dates its start to May or June 1383 and takes the words on p. 682 to show that the war itself, not its preparation, is meant (LEDGER QX11-2). *Plus humili* agrees with *pape nostro*: Urban VI, reputed the humbler, as he "seems the better" below. *Proprietatem*: the mark of a good shepherd, not ownership. John 10:11, where the Vulgate has *dat*, "giveth", for *ponit*, "layeth down".
 
 [^7]: **G/C/T.** *Anima* is both "life" (Douay, in the verse) and "soul", and Wyclif's contrast is built on the one word: Christ lays down his *anima*, the pope other men's. *Evasit*, "escaped": so A; BCD *evaserit*, δ *evaserat*. *Seductivas* goes with *fallacias*.
 

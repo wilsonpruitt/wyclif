@@ -63,9 +63,9 @@ Here ends the treatise on Christ and his adversary Antichrist.
 
 [^1]: **C.** *Inferioritatem*: his being, or making himself, lower than others; not the logical term. *Lucrum seculi*: "worldly gain" is the sense. *Ultimo*: the third of the three properties announced at the head of chapter 14, and the twelfth contrast.
 
-[^2]: **S/C/R.** John 8:50. *Deus mixtus, vel deus in terris*: titles Wyclif lays to the canonists' glosses on the pope (LEDGER QX15-1). *Consentiret* governs *vocari*, *acceptare* and *se pompare*. *Potestate incognita*: a power scripture does not know.
+[^2]: **S/C/R.** John 8:50. *Deus mixtus, vel deus in terris*: titles Wyclif lays to the canonists' glosses on the pope; the gloss has not been traced, but he has both titles again in *De potestate pape* c. 6, p. 124 (LEDGER QX15-1). *Consentiret* governs *vocari*, *acceptare* and *se pompare*. *Potestate incognita*: a power scripture does not know.
 
-[^3]: **S/C/T.** Matt. 10:8. That no one may reprove the pope is the canon *Si papa* (D. 40 c. 6), and the laws in the shrine of his breast are from Boniface VIII, *Licet Romanus pontifex* (VI 1.2.1; forms ours; LEDGER QX15-2, QX15-3). *Tunc habet* is A's: the rest have *cum*, "since he has", which makes all that follows the false clerics' reason; on either reading the claims are theirs. For *locucionem*, "speech", ABE have *locacionem*, "placing" or "lease". *Innovare*: or "make anew".
+[^3]: **S/C/T.** Matt. 10:8. That no one may reprove the pope is the canon *Si papa* (D. 40 c. 6), which excepts a pope found astray from the faith, and the laws in the shrine of his breast are from Boniface VIII, *Licet Romanus pontifex* (VI 1.2.1; forms ours; LEDGER QX15-2, QX15-3). *Tunc habet* is A's: the rest have *cum*, "since he has", which makes all that follows the false clerics' reason; on either reading the claims are theirs. For *locucionem*, "speech", ABE have *locacionem*, "placing" or "lease". *Innovare*: or "make anew".
 
 [^4]: **C/T.** *Ista*: offences against the pope's own law, "the former". *Quomodocunque … voluerit adoptare*: BD *adaptare*, "to fit [the matter]". *Quantumcunque inhabilem … habilitare* depends on *potest*. *Si Cristus poterit*: "do it" is our addition to a bare verb; the point is that even in Christ it would be partiality.
 

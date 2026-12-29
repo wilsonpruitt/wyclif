@@ -65,7 +65,7 @@ Likewise the church of Christ could be ruled prosperously and quietly without su
 
 [^2]: **C/R.** The two popes are Urban VI and Clement VII, elected in 1378 (LEDGER QX09-1). *Swadentes eleccionem sibi contrariam*: each party holds the other's election void, and Wyclif allows that both speak truly. *Similiter non procedere … magis patet*: we take the infinitive as subject of *magis patet*, following the print's comma after *meritorior*; the clause is the major premiss, *sed eleccio* the minor and *Ergo* in the next paragraph the conclusion. *Defectu*: CD have *effectu*, "effect".
 
-[^3]: **S/C.** De cons. D. 5 c. 24 (form ours), given by Gratian from a monks' rule compiled out of Jerome: "They err in no small measure who prefer a middling good to a great good" (LEDGER QX09-2). Wyclif has *peccat* for *errant*, and "easier" is his. D ascribes the words to Christ. Rom. 15:18; the verse goes on "for the obedience of the Gentiles". *Sentencia* (CONTEXTUAL): the apostle's teaching.
+[^3]: **S/C.** De cons. D. 5 c. 24 (form ours), given by Gratian from a monks' rule compiled out of Jerome: "They err in no middling way who prefer a middling good to a great good" (LEDGER QX09-2). Wyclif has *peccat* for *errant*, and "easier" is his. D ascribes the words to Christ. Rom. 15:18; the verse goes on "for the obedience of the Gentiles". *Sentencia* (CONTEXTUAL): the apostle's teaching.
 
 [^4]: **S/C.** Acts 1:23–26. In Acts the lot is cast before Pentecost, though Wyclif sets it after the sending of the Spirit; and Paul is not yet an apostle. *Irregularis*: against the rule, perhaps with the canonists' sense also. A second hand in E heads the place: "the pope's election, whence it is rendered insecure and dangerous".
 

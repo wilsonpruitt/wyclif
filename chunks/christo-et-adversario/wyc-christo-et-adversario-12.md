@@ -57,9 +57,9 @@ And as the master of this [endowment]{g:dotacio} is a liar, so too this endowmen
 
 [^1]: **C.** *Alium quaternarium*: another set of four, after the four of chapter 11. Only the first two stand in this chapter; chapter 13 goes on with the rest, without numbering them.
 
-[^2]: **S/R/C.** Mark 16:15. *Fugit latenter ut latro*: from this the editor argues to the tract's date (LEDGER QX12-1). *Regula sibi subdita*: the rule of life lived by those under the pope; or "from what is ruled by him". *Quoad*: in his own person, then in his disciples, the two "sides" of *utrobique*. *Patrimonium crucifixi* is the clergy's own name for church property.
+[^2]: **S/R/C.** Mark 16:15. *Fugit latenter ut latro*: the editor sees here Clement VII's flight from Urban to Avignon after Easter 1379 (Introduction, p. 638); the tract's date he rests on the crusade (LEDGER QX12-1). *Regula sibi subdita*: the rule of life lived by those under the pope; or "from what is ruled by him". *Quoad*: in his own person, then in his disciples, the two "sides" of *utrobique*. *Patrimonium crucifixi* is the clergy's own name for church property.
 
-[^3]: **R/S/C.** The editor names the two popes, Clement VII at Avignon and Urban VI (LEDGER QX12-2), and *Cozdre* as the Persian king Chosroes (Khosrow) II, d. 628. The likeness is probably to the *Golden Legend*, where Chosroes sits enthroned in a tower as a god (LEDGER QX12-3). John 18:1–8. *Orto* is *horto*. *Ministris*: Douay "servants", John 18:3.
+[^3]: **R/S/C.** The editor names the two popes, Clement VII at Avignon and Urban VI (LEDGER QX12-2), and *Cozdre* as the Persian king Chosroes (Khosrow) II, d. 628. The likeness is probably to the *Golden Legend*, c. 137, where *Cosdroe*, as it spells him, sits enthroned in a tower and has himself called God (LEDGER QX12-3). John 18:1–8. *Orto* is *horto*. *Ministris*: Douay "servants", John 18:3.
 
 [^4]: **S/G/C.** John 10:1, where "by the door" (*per ostium*) becomes "after this form", Christ's going on foot. *Latro* is "robber" in Douay and here throughout. *Domino capitali*: the chief lord of whom goods are held, God or Christ; the feudal term prepares ¶6.
 

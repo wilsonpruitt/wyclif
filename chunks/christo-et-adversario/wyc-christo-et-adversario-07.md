@@ -59,13 +59,13 @@ Yet the person who asserts these things [declares solemnly]{g:protestari} that, 
 
 [^2]: **C/S/T.** *Aprte*, so the print, is a misprint for *parte*, which we translate. *Habilitate ecclesie*: A has *humilitate*, "humility". The syllogism's minor, *Sed tunc non reliquit*, is that Christ left no one presiding as head after his ascension. *Socium … nichil sibi contulit … contradixit*: Gal. 2:9, 6, 11–14.
 
-[^3]: **S/C.** The privilege is the Donation of Constantine: "Caesar" is Constantine, and Silvester the pope said to have received it (LEDGER QX07-1). *Extraneam … ab illo officio*: the endowment is strange to the office Christ gave. *Citra fidem*: Silvester's repentance is only a supposition, Peter's (Matt. 26:75) is of faith. *Istam novitatem gentilem*: the primacy, as in the kings of the Gentiles above.
+[^3]: **S/C.** The privilege is the Donation of Constantine: "Caesar" is Constantine, and Silvester the pope said to have received it (Gratian, D. 96 c. 14, form ours; LEDGER QX07-1). *Extraneam … ab illo officio*: the endowment is strange to the office Christ gave. *Citra fidem*: Silvester's repentance is only a supposition, Peter's (Matt. 26:75) is of faith. *Istam novitatem gentilem*: the primacy, as in the kings of the Gentiles above.
 
 [^4]: **C/R.** *Salvacionem seculi*: the good of all men living, for which even so one may not lie. *Romanum curiam* is so printed, for *romanam*; D's margin has the regular form. *Contradicerent*, "would contradict": "ought to contradict" is possible. A's margin: "Rome is a most profane place, which the popes, driven by the devil, chose".
 
 [^5]: **S/C.** Gal. 2:12; 2 Thess. 3:1, *ut sermo dei currat*. *Regis superbie*: Job 41:25, "king over all the children of pride", here of Antichrist. *Sentencia* (CONTEXTUAL): the teaching just set out. "[world]" is our supply.
 
-[^6]: **R/C/S.** The author's submission, an offer to retract. The margins mark it: *Protestacio magistri*, "the master's declaration", in C, *Protestacio doctoris ewangelici* in A, the "Evangelical Doctor" being his followers' title for Wyclif (LEDGER QX07-2). On the appeal to scripture the editor compares Woodford's tract in the *Fasciculus rerum expetendarum* 257 (LEDGER QX07-3). *Aliquis viancium*: anyone in this life. *Et tamen*: CD read *et cum*, "and since". *Alias indulgencias*: or "indulgences and privileges besides".
+[^6]: **R/C/S.** The author's submission, an offer to retract. The margins mark it: *Protestacio magistri*, "the master's declaration", in C, *Protestacio doctoris ewangelici* in A, the "Evangelical Doctor" being his followers' title for Wyclif (LEDGER QX07-2). On the appeal to scripture the editor compares Woodford's tract in the *Fasciculus rerum expetendarum* 257, which answers the article that only what is clearly drawn from scripture is to be believed (LEDGER QX07-3). *Aliquis viancium*: anyone in this life. *Et tamen*: CD read *et cum*, "and since". *Alias indulgencias*: or "indulgences and privileges besides".
 
 ## Transcription notes
 

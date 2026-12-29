@@ -49,11 +49,11 @@ Christ also was familiar with his apostles, in that on the day of his supper he 
 
 ## Notes
 
-[^1]: **S/R/C.** Matt. 15:24. *Limitavit*: here he set bounds, not "assigned". *Mandavit angelis*: a bull credited to Clement VI for the Jubilee of 1350, ordering the angels to take a dead pilgrim's soul straight to paradise, is probably meant (LEDGER QX14-1); *creditur* leaves its authenticity open. *Suffragium*: singular, the pope's grant offered as the church's intercession.
+[^1]: **S/R/C.** Matt. 15:24. *Limitavit*: here he set bounds, not "assigned". *Mandavit angelis*: a bull credited to Clement VI for the Jubilee of 1350, ordering the angels to take a dead pilgrim's soul straight to paradise, is probably meant (LEDGER QX14-1); *creditur* leaves its authenticity open, and it is a forgery (see *De blasphemia* c. 1). *Suffragium*: singular, the pope's grant offered as the church's intercession.
 
 [^2]: **G/C.** *Exteri*, "outsiders": here people of other lands. *Commercantes cum illo symoniace*: the givers themselves will testify against him; BE *symoniaco*, "with that simoniac". *Numquid* leaves the question open.
 
-[^3]: **S/C/R.** Matt. 3:13–15. *Citatos a domino*: God's own summons, sickness or inability, already binds the man to stay where he is, so the pope's writ runs against God's. Cf. Wyclif's *De citationibus frivolis* (Polemical Works II, p. 549; LEDGER QX14-2).
+[^3]: **S/C/R.** Matt. 3:13–15. *Citatos a domino*: God's own summons, sickness or inability, already binds the man to stay where he is, so the pope's writ runs against God's. Cf. Wyclif's *De citationibus frivolis* c. 1 (Polemical Works II, pp. 547–549), which has the same argument, with Christ's coming to John and 1 Cor. 10:13 (LEDGER QX14-2).
 
 [^4]: **S/C.** 1 Cor. 10:13; Acts 5:29. *Ipse* in each contrast is the pope. *Ex sibi dubio*: the pope does not know but that, at the day he fixes, his own spirit will be in hell, and he cites men to where he shall be. *Suus* could be the cited man's spirit, but we take it as the pope's; B has *finis*, "end", for *suus*.
 
@@ -61,7 +61,7 @@ Christ also was familiar with his apostles, in that on the day of his supper he 
 
 [^6]: **S/G/T.** John 13:4–5, where Christ lays aside his garments and girds himself with a towel (*linteum*), not his tunic. *Quod die cene*: we take *quod* as explaining how he was familiar. *Apostolorum*: CD *discipulorum*, as the Vulgate. *Maior*: Aδ *amplior*.
 
-[^7]: **R/S/C.** *Ducendum sibi frenum*: the emperor's service as groom, leading the pope's horse, and the kissing of the pope's foot (LEDGER QX14-3). The equipment may be the emperors' or the pope's. *Cesares*: the emperors, with *cesari* of chapter 13 in view. 2 Cor. 6:15, *conventio* in the Vulgate; Douay's "concord" is kept.
+[^7]: **R/S/C.** *Ducendum sibi frenum*: the emperor's service as groom, leading the pope's horse, which the Donation has Constantine perform for Silvester (*tenentes frenum equi*, D. 96 c. 14, form ours), and the kissing of the pope's foot, attacked also in *De blasphemia* c. 1 (LEDGER QX14-3). The equipment may be the emperors' or the pope's. *Cesares*: the emperors, with *cesari* of chapter 13 in view. 2 Cor. 6:15, *conventio* in the Vulgate; Douay's "concord" is kept.
 
 ## Transcription notes
 

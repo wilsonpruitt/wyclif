@@ -69,7 +69,7 @@ Third, it is said: if Christians adore such an Antichrist as if he were the true
 
 [^1]: **S/C.** 1 Pet. 2:21, where the Vulgate has *vobis … sequamini*, "leaving you an example that you should follow". *Questum*: Christ's winning of the world through his apostles, "acquired" by them as by labour; the word is elsewhere the clergy's "gain". *Ipsos sequentibus*: the shepherds who came after the apostles. *Cuius causa*: the cause of the present narrowing. Hirelings and wolves: John 10:12.
 
-[^2]: **C.** "[or]" is our supply. *Dispersi* is masculine, so that it is the prelates who are "scattered" as they tear the sheep; Wyclif's source, John 10:12, has the wolf scatter the sheep, and that sense lies near. *Altrinsecus*: "on both sides", that is, of the Saracens and of the Christians as they parted; or "from another side". The Saracens are taken as a sect that broke away from the church (LEDGER QX08-1).
+[^2]: **C.** "[or]" is our supply. *Dispersi* is masculine, so that it is the prelates who are "scattered" as they tear the sheep; Wyclif's source, John 10:12, has the wolf scatter the sheep, and that sense lies near. *Altrinsecus*: "on both sides", that is, of the Saracens and of the Christians as they parted; or "from another side". The Saracens are taken as a sect that broke away from the church; in *De cruciata* c. 3, p. 597, it is the monk Sergius who parted them from the faith of Christ (LEDGER QX08-1).
 
 [^3]: **C.** *Casus secundi*: the second falling-away, the schism of East and West, after that of the Saracens; the third is that of the two popes, in the next paragraph. The Latins are the faithful *nominetenus*, "in name only", and the Greeks the faithful. A's *ex fide* for *et fide* would give "from the Greeks, faithful by the faith".
 
