@@ -41,7 +41,7 @@ status: draft
 
 [ENGLISH]
 
-## ¶5 · 279.8–279.16
+## ¶5 · 279.8–279.17
 
 > [p. 279] Et quantum ad ista dominia per anticristum hodie occupata est triplex responsio, prima, quod istud dominium sit manibus secularium, ut antea,²⁰ restitutum, nec²¹ negabit fidelis, quin tale dominium et longe amplius potest meritorie occupari per dominos seculares, ut patet de David et multis aliis regibus, quorum aliquem fides ecclesie canonizat. Plus enim credit fidelis beatitudinem sancti David, quam credit beatitudinem omnium illorum, quos papa a dotacione ecclesie canonizavit, quia fides scripture sonat multipliciter ad primam sentenciam, sed solum wlgaris opinio ad secundam.
 

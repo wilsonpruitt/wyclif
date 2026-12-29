@@ -5,7 +5,7 @@ work_en: On the Four New Sects
 volume_slug: quattuor-sectis
 editor: Rudolf Buddensieg
 year: 1883
-pages: "244.13–247.17"
+pages: "244.14–247.18"
 divisions: "cap. 2 (heading 'CAP. II. 1' at 244.0)"
 latin_source: B+ (blind transcription, checked against Fordham and the vote)
 witnesses: [johnwiclifspole01wyclgoog, latinworks28wycl, tesseract]
@@ -17,19 +17,19 @@ status: draft
 
 # *De quattuor sectis novellis*, chapter 2: [TITLE]
 
-## ¶1 · 244.13–244.14
+## ¶1 · 244.14–244.15
 
 > [p. 244] Secunda secta extravagans est de monachis, cum suis particulis adinventis.
 
 [ENGLISH]
 
-## ¶2 · 244.15–245.5
+## ¶2 · 244.16–245.5
 
 > [p. 244] Notata autem tota dominacione, quam secta ista habet in Anglia, et adiuncta dominacione, quam habent episcopi cum aliis secularibus servitoribus anticristi, pateret luce clarius, quod rex et seculares domini, habentes ista in propriis manibus, possunt multa milia librarum de regno nostro expendere, plus quam modo sufficiunt, annuatim, et tunc non oporteret pauperes regni nostri propter tales incumbentes necessitates preter legem domini onerari. Illi autem, qui culpabiliter consenciunt istis oneribus, in isto conscienciam [p. 245] perdiderunt; nec mirum, quia auferendo ista a dominis reputarent² se prestare deo obsequium et proficere³ utrumque meritum ad spirituale suffragium augmentandum. Et ista cecitas in fide, qua anticristus patrias sic cecavit, excedit dampnum, quo depauperavit dominos per furtivam ablacionem dominii temporalis.
 
 [ENGLISH]
 
-## ¶3 · 245.6–245.13
+## ¶3 · 245.6–245.14
 
 > [p. 245] Constat quidem ex legibus multiplicibus legis veteris, quomodo clerus non debet taliter dominari, sed de parte domini secundum pauperem vitam et humilem contentari. Et istud confirmatur luce clarius ex vita paupere et verbis multiplicibus domini Iesu Cristi, qui non requirebat per contenciones et placita oblaciones et decimas, sicut indigni presbiteri videntur hodie litigare, sed contentus cum suis apostolis de parvis et paucis⁴ elemosinis, quantum⁵ oportuit, ne foret onerosus pauperibus, residuum victus sui per miracula exsupplevit.
 
@@ -65,7 +65,7 @@ status: draft
 
 [ENGLISH]
 
-## ¶9 · 247.8–247.17
+## ¶9 · 247.8–247.18
 
 > [p. 247] Et hec est una causa, quare per conquestus³³ et modos alios talia dominia sunt translata. Deus enim necessario est dominus dominorum, et quando videt, quod ipsi ad suam iniuriam et dispendium proximi abutuntur donatis dominiis, aufert illa ab ipsis et donat aliis facientibus fructus suos. Et sic dileccio parentum et³⁴ dileccio, qua secularis dominus diligit se ipsum et proximum, ymo dileccio, qua diligit sanctam matrem ecclesiam atque regnum, moverent³⁵ ad errorem istum instancius corrigendum. Et sic generaliter evidencie, que movent ad sectam istam continuandum, scrutate³⁶ diligencius, moverent ad istam sectam prudencius terminandum.
 

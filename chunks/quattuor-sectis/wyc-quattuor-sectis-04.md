@@ -23,7 +23,7 @@ status: draft
 
 [ENGLISH]
 
-## ¶2 · 252.12–252.16
+## ¶2 · 252.12–252.17
 
 > [p. 252] Et ex hoc pululant tales hereses, quod quecunque persona mortua fuerit in suis habitibus, numquam erit in locum dyaboli condempnata; quod⁸ quicunque habuerit suffragia literarum sue fraternitatis, erit ultra alia nominata suffragia,⁹ non faciendo mencionem de sua contricione vel fratrum humilitate, spiritualiter suffragatus.
 
@@ -41,7 +41,7 @@ status: draft
 
 [ENGLISH]
 
-## ¶5 · 253.5–253.10
+## ¶5 · 253.5–253.11
 
 > [p. 253] Cum ergo ante introduccionem eorum stetit regnum prosperius tam in temporalibus quam spiritualibus,¹⁵ videtur, quod quantum expendunt¹⁶ et amplius sint¹⁷ regno Anglie onerosi. Sunt enim media tribus sectis superioribus et specialia instrumenta dyaboli ad simplices in fide et temporalibus seducendum, et specialiter sunt habitacula eorum nidi¹⁸ dyaboli ad spolia simplicium colligendum.
 

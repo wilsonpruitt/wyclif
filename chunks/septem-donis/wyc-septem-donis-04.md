@@ -81,7 +81,7 @@ And so it is clear to one who searches diligently that the counsel of the Holy S
 
 [^4]: **C/T.** *A proximis debellantibus … quieta*: undisturbed by neighbours who might make war on them. *Limitata*: assigned to the body, or restricted to it. AE have *prima*, "the first", for *secunda*, in A by a change from *secunda*; that would reverse the order. *Dono* may be an instrument, "by the gift".
 
-[^5]: **C/S/T.** *Religiosi moderni*: Buddensieg refers to his note on 210.8, the monks and, more widely, the four sects (LEDGER QE04-1). *Facili*: compare Matt. 11:30. *Consilium tale*: the counsel by which men bind themselves to such superiors and rules. *Bini et bini*: Mark 6:7; Luke 10:1. *Perfecti* is B, with a corrector of E; the others have *interfecti*, "slain", which H¹ corrects through *inperfecti*.
+[^5]: **C/S/T.** *Religiosi moderni*: Buddensieg refers to his note on 210.8, the monks and, more widely, the four sects (LEDGER QE04-1). *Facili*: compare Matt. 11:30. *Consilium tale*: the counsel by which men bind themselves to such superiors and rules. *Bini et bini*: Mark 6:7; Luke 10:1. *Perfecti* is B, with a corrector of E; ACDEαβ have *interfecti*, "slain", and H *inperfecti*, "imperfect", corrected by H¹.
 
 [^6]: **T/C.** *Consuleris*, "you were counselled" or "you consult", does not agree with *proximus*, and no variant is noted; we translate *consuleret*, "counselled" (our emendation). *Dicit*: Antichrist, whose plea is that a counsel binds nobody. The answer lets him have the name: even as a counsel, it is God's.
 

@@ -29,7 +29,7 @@ status: draft
 
 [ENGLISH]
 
-## ¶3 · 270.4–270.15
+## ¶3 · 270.4–270.16
 
 > [p. 270] Hic locuntur humiles tamquam persone mundo incognite, nec sunt¹⁴ pro publicacione huiusmodi¹⁵ sentencie humanum stipendium exspectantes, sed a deo, qui ex lege sua movet homines ad istam sentenciam tamquam divinam in populo publicandum. Et si non repertet statim sentencie in populo,¹⁶ creditur tamen, quod paulative potest in fructu crescere et finaliter in die iudicii credi et perpetuo observari. Nec est in istis verbis duplicitas, sed secundum fidem¹⁷ et rectam conscienciam sentencie vere sinceritas, et timore ac amore personarum superstitum omnino postpositis, dicitur consequenter, sicut creditur, sequi ex istis principiis.¹⁸ Omnia autem hec tria tacta in perpetuacione seculi videntur ex dictis de statu innocencie et statu post finale iudicium esse cum prudencia terminanda.
 

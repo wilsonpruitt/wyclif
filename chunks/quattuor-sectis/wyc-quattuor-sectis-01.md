@@ -5,7 +5,7 @@ work_en: On the Four New Sects
 volume_slug: quattuor-sectis
 editor: Rudolf Buddensieg
 year: 1883
-pages: "241.1–244.12"
+pages: "241.1–244.13"
 divisions: "cap. 1 (heading 'CAP. I. 1' at 241.0)"
 latin_source: B+ (blind transcription, checked against Fordham and the vote)
 witnesses: [johnwiclifspole01wyclgoog, latinworks28wycl, tesseract]
@@ -45,13 +45,13 @@ status: draft
 
 [ENGLISH]
 
-## ¶5 · 242.14–242.19
+## ¶5 · 242.14–242.20
 
 > [p. 242] Ex quo patet, quod pars tercia ecclesie,¹⁸ ut wlgares, non debet¹⁹ contra legem dei opprimi, sed cum sit²⁰ fundamentum regni, debet secundum legem dei a partibus superioribus stabiliri, a sacerdotibus spiritualiter et a dominis corporaliter, quia aliter necesse est regnum ex defectu sui ipsius corruere, cum secundum sentenciam Salvatoris omne regnum in se ipsum²¹ divisum desolabitur.
 
 [ENGLISH]
 
-## ¶6 · 242.21–242.23
+## ¶6 · 242.21–242.24
 
 > [p. 242] Quatuor autem sunt secte in Angliam et regna alia introducte, et ipse ex defectu²² fundacionis a Cristo sunt ecclesie onerose et per consequens ad stabilicionem regni et ecclesie expurgande.²³
 
@@ -81,7 +81,7 @@ status: draft
 
 [ENGLISH]
 
-## ¶11 · 244.3–244.12
+## ¶11 · 244.3–244.13
 
 > [p. 244] Et istud debet principibus regnorum tamquam principium stabiliri, quod non permittant clericum ultra legem Cristi vel facta sancti Petri regnum, quod regulant, spoliare et multo magis rex non permitteret, clericos suos intrinsecos deferre³⁹ thezaurum suum ad aliquam talem curiam pro beneficiis acquirendis,⁴⁰ cum tunc foret princeps consumpcionis⁴¹ thezauri proprii et auctor symonie et sceleris perpetrati. Et sic si consilium regis notaverit, quanta pecunia a regno pro talibus privilegiis et anticristivis immolacionibus annuatim⁴² per discolos est exhausta, non oporteret pauperes regni pro defensione ipsius vel dominorum secularium supra racionis limites spoliare.
 
