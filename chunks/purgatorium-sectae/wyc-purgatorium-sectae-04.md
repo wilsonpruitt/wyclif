@@ -59,7 +59,7 @@ And the sect of Christ is more secure, because it is impossible for a faithful m
 
 [^2]: **C.** The saints belong to an earlier body than the order that now bears their name, for an order changes with its members and their additions; so *innovant*, "make themselves new". *Aliene*, "in an alien way": as something foreign to Christ's law. It might also go with the present orders' way of keeping the rites. Buddensieg compares p. 144 above, where the saints' membership is likewise called short of faith (LEDGER QG04-2).
 
-[^3]: **S/R.** Matt. 11:30, "For my yoke is sweet and my burden light". "Better, easier and more secure" recurs through these tracts; Buddensieg lists pp. 22, 34, 73, 97 and 139 (LEDGER QG04-3). *Gratis*: freely, with no one forcing him.
+[^3]: **S/R.** Matt. 11:30, "For my yoke is sweet and my burden light". "Better, easier and more secure" is an argument that recurs through these tracts, though not in these three words; Buddensieg lists pp. 22, 34, 73, 97 and 139 (LEDGER QG04-3). *Gratis*: freely, with no one forcing him.
 
 [^4]: **G/R.** *Color vel figura*: the colour and shape of the host, held to remain without the substance of bread. This is the literal colour, not the disputant's *color*, a plausible ground. *Accidentibus* plays on it: the sects flourish in outward signs, as their Eucharist is an outward sign. Buddensieg takes the sentence to show that the tract is later than the opening of the dispute (LEDGER QG04-4), and refers to Lechler on the friars and transubstantiation (LEDGER QG04-5).
 

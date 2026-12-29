@@ -21,13 +21,13 @@ status: translated
 
 **Occasion.** No event is named. Wyclif looks back on a case already argued ("It has often been assumed", 298.1) and restates it. Buddensieg finds no certain date. He places the tract after 1381, from its words on the Eucharist (304.26 ff.), and inclines to about 1383, near *De fundatione sectarum* (Introduction, p. 296; LEDGER QG01-1).
 
-**The text.** Rudolf Buddensieg's edition (*Polemical Works* I, 1883, pp. 298–316), the first printing; the tract had been supposed lost (LEDGER QG01-2). It stands in one manuscript only, Ashburnham XXVII c, fols. 49a–54a (**Ash**), which he printed from F. D. Matthew's copy and collation. Where the text halts there is no second witness to mend it. The chapters are the editor's. Our copy-text is his print.
+**The text.** Rudolf Buddensieg's edition (*Polemical Works* I, 1883, pp. 298–316), the first printing; the tract had been supposed lost (LEDGER QG01-2). It stands in one manuscript only, Ashburnham XXVII c, fols. 49a–54a (**Ash**), which he printed from F. D. Matthew's copy and collation. Where the text halts there is no second manuscript to mend it, and Netter's quotations (below) cover two passages only. The chapters are the editor's. Our copy-text is his print.
 
 **The title.** *Purgatorium* is here a purging or a place of purging: the sect of Christ is to be cleansed of the sects added to it. *Secta* is "sect" throughout, of Christ's following and of the orders alike.
 
 **The move.** Wyclif starts from what every Christian grants, that Christ is most mighty, most wise and most loving, and infers that what Christ left out was not needed. He then makes Christ's own sect the measure, better, easier and more secure, and tries the orders by it: their patrons, their obedience, their preaching and their goods. Practical counsel follows.
 
-**Where it is answered.** Buddensieg lists Netter's *Doctrinale*, chapters 23–24, among the witnesses to the tract (p. 296; LEDGER QG01-3). We have not read them. No English translation is known.
+**Where it is answered.** Thomas Netter answers it by name in his *Doctrinale*, III, cc. 23–24 (Buddensieg, p. 296, lists the chapters without the book). C. 23 quotes 306.22–307.17, with omissions, and defends the vow of obedience from Numbers 30, Origen and Gregory; c. 24 quotes 299.12–20 and holds that Elisha did obey Elijah (LEDGER QG01-3). No English translation is known.
 
 ## ¶1 · 298.1–298.4
 

@@ -168,6 +168,18 @@ knowledge, piety and fear, and holds the four “sects” of the endowed clergy,
 answers those who say that on such grounds gilds, towns and kingdoms would have to go as well. The Latin of Rudolf Buddensieg’s
 edition (<i>Polemical Works</i> I, 1883), from eight manuscripts, with a new English translation and notes: {chapters} chapters,
 about {words:,} words of English.'''),
+    'purgatorium-sectae': dict(n=12, editor='Buddensieg', name='Purgatorium sectae Christi', year='c. 1383', offset=119,
+                       plate='https://archive.org/details/latinworks28wycl/page/n{leaf}/mode/1up',
+                       title_re=r'^\*Purgatorium sectae Christi\*,\s*chapter \d+(?:,\s*part \d+)?\s*[:.]\s*',
+                       sub='The Purging of the Sect of Christ', tract=7,
+                       card='Christ’s own sect is the measure, better, easier and more secure than any added to it; the orders are tried by it in their patrons, their obedience, their preaching and their goods. Written perhaps about 1383;',
+                       lede='''If Christ is most mighty, most wise and most loving, then what he left out was not needed. From that one step Wyclif tries the religious orders: their patrons, their vow of obedience, their preaching and their begging, and he ends with practical counsel for purging them from the church. The Latin of Rudolf Buddensieg’s edition (<i>Polemical Works</i> I, 1883), from the one known manuscript, with a new English translation and notes: {chapters} chapters, about {words:,} words of English.'''),
+    'novis-ordinibus': dict(n=3, editor='Buddensieg', name='De novis ordinibus', year='after 1382', offset=119,
+                       plate='https://archive.org/details/latinworks28wycl/page/n{leaf}/mode/1up',
+                       title_re=r'^\*De novis ordinibus\*,\s*chapter \d+(?:,\s*part \d+)?\s*[:.]\s*',
+                       sub='On the New Orders', tract=8,
+                       card='If one friar’s merit belongs to his whole order, so must his fault: a short tract on how far one man answers for another, and on the six ways of consenting to a sin. Written after 1382;',
+                       lede='''The orders say that the merit of each member belongs to all. Wyclif takes them at their word: then the fault of each belongs to all as well. He asks how far one man can be punished for another, sets out the six kinds of consent, and finds the friars’ very membership a consent. The Latin of Rudolf Buddensieg’s edition (<i>Polemical Works</i> I, 1883), from three manuscripts, with a new English translation and notes: {chapters} chapters, about {words:,} words of English.'''),
 }
 # the tracts of Polemical Works I that can be read here, in the book's order: one card each, one entry in the works menu
 TRACTS = sorted((w for w in WORKS if 'tract' in WORKS[w]), key=lambda w: WORKS[w]['tract'])

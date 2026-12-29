@@ -63,7 +63,7 @@ And thirdly it seems that this bodily alms is to be ministered neither to the [f
 
 [^4]: **S/C/T.** 2 Thess. 3:10, "if any man will not work, neither let him eat"; Wyclif's wording is his own. "In the name of the Lord" is from v. 6. *Indigeno*: "native", against the *curatis forinsecis* of the first point; *indigno*, "unworthy", would also give a sense. *Suffragia* here are material aids, not prayers.
 
-[^5]: **R/C.** For the wealth of the friars Buddensieg refers to p. 47 above, in *De fundatione sectarum* (LEDGER QG09-1). The friars are named apart from "these new sects", though elsewhere they are one of them.
+[^5]: **R/C.** For the wealth of the friars Buddensieg refers to p. 47 above, in *De fundatione sectarum*, on their costly buildings and on what they keep from the feeble, lame and blind (LEDGER QG09-1). The friars are named apart from "these new sects", though elsewhere they are one of them.
 
 ## Transcription notes
 

@@ -67,7 +67,7 @@ And the faith teaches us to grant that no one shall be perpetually punished exce
 
 [^6]: **S/C.** Gal. 6:5 again; for the sin against the Holy Spirit, Matt. 12:31. It is here final impenitence, which alone is punished for ever. *Quo liberati sunt a malo*: the measure of temporal punishment is how far the sinner has been freed, by grace or by penance; the Latin does not say which.
 
-[^7]: **S/C.** *Consensus*: six kinds, by working with the sinner, defending, counselling, authorizing, not helping and not rebuking. The scribe of β ends his copy with a verse on them: *Consentit cooperans, defendens, consilium dans, Ac auctorisans, non iuvans, non reprehendens* (LEDGER QH02-2). *Differendo* is putting off, and not refusing.
+[^7]: **S/C.** *Consensus*: six kinds, by working with the sinner, defending, counselling, authorizing, not helping and not rebuking. The scribe of β ends his copy with a verse on them: *Consentit cooperans, defendens, consilium dans, Ac auctorisans, non iuvans, non reprehendens*. Wyclif quotes it himself, a little differently, in *Sermones* IV, 43 (p. 359; LEDGER QH02-2). *Differendo* is putting off, and not refusing.
 
 [^8]: **S/C.** Eli: 1 Kings 2:12–25 and 3:13 (1 Samuel in modern Bibles). *Factus est humana species*: Christ took the nature common to all men, and so is, in a manner, the race that sinned; it is the realist reading of Porphyry's saying in chapter 1. *Summe … criminibus est* is β; Eγ have only *summe est punitus*, "was punished in the highest degree".
 

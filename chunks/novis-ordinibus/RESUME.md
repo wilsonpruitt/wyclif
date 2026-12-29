@@ -12,3 +12,4 @@
 - Wave 1 DONE and read 2026-12-29 (264k): whole tract. New printer's fault: 331.11 *iusto dei iusticio* for *iudicio* (02 n. 10). Prepared, NOT yet out: connectives and ledger check (W = all), to go with those of tract 9 to save set-up.
 - Checks OUT 2026-12-29, paired with tract 7.
 - Connectives W = all DONE (Sonnet, shared with tract 7): 30 occurrences, 0 changes, 1 doubtful left.
+- Ledger check W = all DONE 2026-12-29 (shared with tract 7): 11 rows (7 verified, 4 editor), 6 note changes; 333.6 *fiunt* from Augustine. Site page built (3 chunks, 0 working marks). TRACT DONE. Not deployed.

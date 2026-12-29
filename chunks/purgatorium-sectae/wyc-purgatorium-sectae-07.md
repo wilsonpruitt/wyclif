@@ -47,7 +47,7 @@ And this [shunning]{g:aufugium} can be [founded]{g:fundare} on manifold scriptur
 
 [^2]: **S/C.** Matt. 4:8–9, where the devil offers Christ the kingdoms of the world. *Capitalis inimici* and *hosti principali* both mean the pope; *capitalis* echoes *capitaliter … contrarius*, 305.15. *Totidem*: "so many", with no number that it answers. *Conferendo* hangs loosely on *colligentes*.
 
-[^3]: **S/R/C.** 1 Cor. 13:4–7; "seeketh not her own" (v. 5) bears on men who love their own sect more. For the forms of consent to sin Buddensieg compares *De fundatione sectarum*, p. 19, and Matthew, *English Works*, pp. 419 and 529 (LEDGER QG07-1). *Illudunt … Cristo*, with the dative: "mock"; *illudere* is elsewhere "delude". *Negande*: to be disowned, refused fellowship; the next chapter takes up the verb (*negabitur*, 309.12).
+[^3]: **S/R/C.** 1 Cor. 13:4–7; "seeketh not her own" (v. 5) bears on men who love their own sect more. For the forms of consent to sin Buddensieg compares *De fundatione sectarum*, p. 19, with the verse on the six kinds in his foot-note there, and Matthew, *English Works*, pp. 419 and 529; the six kinds are on Matthew's p. 417 (LEDGER QG07-1). *Illudunt … Cristo*, with the dative: "mock"; *illudere* is elsewhere "delude". *Negande*: to be disowned, refused fellowship; the next chapter takes up the verb (*negabitur*, 309.12).
 
 [^4]: **C.** *Auffugium*: the avoiding of the sects, implied in *negande*. *Cristi proditor* is singular, and no name is given; the pope of 308.19–20, or the devil, may be meant, or any member of a sect.
 

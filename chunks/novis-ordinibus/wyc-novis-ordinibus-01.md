@@ -65,11 +65,11 @@ There are many such [evidences]{g:evidencia} drawn from the faith, from which we
 
 [^3]: **C.** *Genus ypocrisis*: one kind, hypocrisy, against the six kinds of virtue. *Religiosos possessionatos*: the endowed orders; the propertyless are the friars. *Multos, alienigenas stipendiarios*: many who are hired soldiers from outside. *Prima professione*: we take this of baptism, before the vow of an order.
 
-[^4]: **C/T/R.** *Eius*, "of it", in the singular, is the order, or the army; γ has *eorum*, "of them". *Principium*: the principle has two halves, that fault stays with the man and that merit passes to the order. Buddensieg notes the same claim at 224 and 344.20, at p. 351, and in the *Trialogus*, pp. 371 ff. (LEDGER QH01-3).
+[^4]: **C/T/R.** *Eius*, "of it", in the singular, is the order, or the army; γ has *eorum*, "of them". *Principium*: the principle has two halves, that fault stays with the man and that merit passes to the order. The same claim is reported at 224.9–13. Buddensieg also compares 344.20 and p. 351, where Wyclif gives his own view, that merit and guilt are shared according to desert, and *Trialogus*, pp. 371 ff., on the friars' love of their order (LEDGER QH01-3).
 
 [^5]: **S/C.** *Sagittas acutas*: Ps. 119:4. *Ecclesia malignancium*: Ps. 25:5, where Douay has "assembly". *Cristianismum*: Christendom, the Christian people. *Ex fide militanti*, literally "from the fighting faith": perhaps the faith of the church militant, or the faith just quoted, which speaks of war.
 
-[^6]: **S/C.** Eph. 1:22–23, *ipsum dedit caput supra omnem ecclesiam*; Wyclif adds *Cristum deus*. Col. 1:24, *adimpleo … passionum*: his verb is future, and *passioni* is E's reading (γ *passionum*). Porphyry, *Isagoge*, on the species (LEDGER QH01-4). *Sentencia* (CONTEXTUAL): the position taught.
+[^6]: **S/C.** Eph. 1:22–23, *ipsum dedit caput supra omnem ecclesiam*; Wyclif adds *Cristum deus*. Col. 1:24, *adimpleo … passionum*: his verb is future, and *passioni* is E's reading (γ *passionum*). Porphyry, *Isagoge*, in the chapter on species, in Boethius's words (PL 64, 111; LEDGER QH01-4). *Sentencia* (CONTEXTUAL): the position taught.
 
 [^7]: **C/T.** *Apposito*: the bad work put beside the good one. *Assumptum pecierint*: to have the praise they must beg the premiss that a part's work is the whole's, and that premiss brings the blame as well. *Non tantum conveniunt*: the members do not in fact all act together. *Ordo* is γ; Eβ have *mundus*, "the whole world".
 

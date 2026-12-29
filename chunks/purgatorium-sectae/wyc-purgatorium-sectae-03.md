@@ -61,7 +61,7 @@ What god, then, is he who wills to confound such disparate [natures]{g:natura} o
 
 ## Notes
 
-[^1]: **C/S/R.** *Obediencia resistiva*: obeying God by withstanding a superior who draws his subjects from God's law (299.19–21; 307.24). Buddensieg compares pp. 140–141 above and Matthew, *English Works*, pp. 131 and 416 (LEDGER QG03-1). *Difficultant … a lege*: they make the way hard and so keep men from it. *Hiis tribus*: honours, gain, and this hindering. Acts 5:29, Douay "We ought to obey God rather than men".
+[^1]: **C/S/R.** *Obediencia resistiva*: obeying God by withstanding a superior who draws his subjects from God's law (299.19–21; 307.24). Buddensieg compares pp. 140–141 above and Matthew, *English Works*, p. 131, where feigned obedience to a sinful man undoes obedience to God (LEDGER QG03-1); his p. 416 is on tithes. *Difficultant … a lege*: they make the way hard and so keep men from it. *Hiis tribus*: honours, gain, and this hindering. Acts 5:29, Douay "We ought to obey God rather than men".
 
 [^2]: **T.** The print has *putaciis*, as in Matthew's copy. Buddensieg remarks that the Vienna and Prague manuscripts read as a rule *pictac.*, that is *pictaciis*, "patches" (LEDGER QG03-2), Wyclif's word for the orders' added rules at 144.7. We translate that.
 

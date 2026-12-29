@@ -14,3 +14,4 @@
 - Wave 2 (07–12) out.
 - Wave 2 (07–12) DONE and read 2026-12-29 (222k), no change; the tract is translated. Out: connectives (Sonnet) and ledger check (Opus), W = all, paired with tract 8.
 - Connectives W = all DONE (Sonnet, shared with tract 8): 58 occurrences, 0 changes (1 proposed at p. 299, declined by the coordinator), 4 doubtful left.
+- Ledger check W = all DONE 2026-12-29 (123k, shared with tract 8): 27 rows (21 verified, 5 editor, 1 untraced: QG08-1), 9 note changes; 307 *vitis Patrum* taken from Netter. Site page built (12 chunks, 0 working marks). TRACT DONE. Not deployed.
