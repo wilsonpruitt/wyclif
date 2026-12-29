@@ -83,6 +83,7 @@
 239
 23i
 24
+240c
 241
 242
 243
@@ -324,14 +325,25 @@ abbatis
 abbatum
 abbatus
 abbreuiabit
+abbreuiacionem
 abbreuiare
+abbreuiati
 abbreuiatum
 abbreuiauit
+abc
+abcde
+abcdeg
+abcdg
+abceg
+abcg
+abdc
+abdeg
 abdicare
 abditis
 abduccione
 abducit
 abducuntur
+abe
 abeatis
 abecclesia
 abednago
@@ -544,6 +556,7 @@ absolute
 absoluti
 absolutis
 absoluto
+absolutorie
 absolutum
 absolutus
 absoluunt
@@ -557,6 +570,7 @@ abstergat
 abstergendum
 abstergentem
 abstergere
+absternendum
 abstinendo
 abstinendum
 abstinentibus
@@ -681,12 +695,14 @@ acceptari
 acceptarunt
 acceptas
 acceptasse
+acceptasset
 acceptat
 acceptatis
 acceptatur
 acceptauerant
 acceptauerit
 acceptauit
+acceptent
 acceptet
 accepti
 accepto
@@ -860,11 +876,15 @@ accusauerant
 accusentur
 accuta
 accute
+acd
 acde
+acdeg
+acdegb
 acefacto
 acefalum
 acefieri
 acephala
+acephalum
 acerba
 acerbam
 acerbius
@@ -961,9 +981,11 @@ actui
 actum
 actus
 actuum
+acuatur
 acuciem
 acucies
 acucius
+acueret
 acui
 acuit
 acuta
@@ -1004,6 +1026,7 @@ addetis
 addeum
 addicere
 addicet
+addicionem
 addicit
 addidisse
 addidit
@@ -1021,6 +1044,7 @@ additur
 additus
 addo
 adducam
+adducendas
 adducendo
 adducere
 adducerentur
@@ -1042,6 +1066,7 @@ adduxi
 adduxit
 ade
 adeo
+adepcione
 adepta
 adepto
 adeptum
@@ -1071,6 +1096,7 @@ adherebunt
 adherendo
 adherendum
 adherent
+adherentes
 adherentibus
 adherentis
 adherere
@@ -1133,6 +1159,7 @@ adimplendi
 adimplendo
 adimplendum
 adimplere
+adimpleri
 adinplendum
 adintra
 adinuencio
@@ -1185,6 +1212,7 @@ adiuuans
 adiuuant
 adiuuante
 adiuuantes
+adiuuanti
 adiuuantur
 adiuuare
 adiuuaret
@@ -1192,6 +1220,7 @@ adiuuari
 adiuuat
 adiuuentus
 adiuuerint
+adiuuerit
 adiuuet
 adminiculo
 administrabuntur
@@ -1211,10 +1240,12 @@ admisissent
 admisit
 admissa
 admissas
+admissi
 admissio
 admissione
 admissionem
 admisso
+admittantur
 admittas
 admittat
 admittatur
@@ -1311,6 +1342,7 @@ adoraueris
 adorauerit
 adorauerunt
 adorauit
+adorent
 adoret
 adquiescat
 adquirant
@@ -1342,7 +1374,9 @@ adtestimonium
 adtingere
 aduena
 aduene
+aduenerat
 adueneris
+aduenerit
 adueniens
 adueniente
 aduenientes
@@ -1355,6 +1389,7 @@ aduenticie
 aduenticii
 aduentu
 aduentum
+aduenturam
 aduentus
 aduerbia
 aduerbiis
@@ -1366,6 +1401,7 @@ aduersacione
 aduersacionem
 aduersam
 aduersamur
+aduersancia
 aduersancium
 aduersando
 aduersans
@@ -1403,6 +1439,7 @@ adulacionem
 adulaciones
 adulacionibus
 adulacionis
+adulantes
 adulatoria
 adulatorie
 adultera
@@ -1568,6 +1605,7 @@ agebatur
 agenda
 agendas
 agendi
+agendis
 agendo
 agendum
 agens
@@ -1580,11 +1618,15 @@ agentis
 ager
 agere
 ageret
+aggr
 aggrauandum
 aggrauante
 aggrauantes
 aggrauat
 aggrauatum
+aggrediendum
+aggredientes
+aggredientibus
 aggregacio
 aggregacione
 aggregant
@@ -1609,6 +1651,7 @@ agimus
 agis
 agit
 agitacione
+agitantur
 agitari
 agitati
 agitatum
@@ -1628,6 +1671,7 @@ agnos
 agnoscamus
 agnoscat
 agnosce
+agnoscens
 agnoscerent
 agnosceres
 agnosci
@@ -1695,6 +1739,7 @@ albius
 albo
 alborem
 alborum
+albos
 album
 albus
 alcior
@@ -1885,6 +1930,7 @@ alligabilis
 alligandas
 alligant
 alligata
+alligaueritis
 allocutus
 alloquendo
 alloquens
@@ -2022,6 +2068,7 @@ amauerit
 amauerunt
 amauit
 ambages
+ambarum
 ambas
 ambasiandi
 ambe
@@ -2068,6 +2115,7 @@ ambulans
 ambulantem
 ambulantes
 ambulare
+ambularent
 ambulat
 ambulate
 ambulatis
@@ -2090,6 +2138,7 @@ amice
 amici
 amicicia
 amiciciam
+amicicias
 amicicie
 amicis
 amico
@@ -2350,6 +2399,7 @@ animalium
 animam
 animando
 animandum
+animantur
 animare
 animaret
 animari
@@ -2401,6 +2451,7 @@ annichilationem
 annichilatis
 annichilato
 annichilet
+anniculum
 annis
 anniuersario
 anno
@@ -2456,7 +2507,9 @@ antechristiana
 antedictis
 antedictum
 anteferre
+antefertur
 antefuerant
+anteire
 antem
 antemurale
 anteponi
@@ -2511,6 +2564,7 @@ antifrasim
 antiochia
 antiochiam
 antiochie
+antiocho
 antiochus
 antipapa
 antipapam
@@ -2563,6 +2617,8 @@ anuncciauerit
 anunciamus
 anunciat
 anxie
+anxium
+anxius
 any
 anzhelmus
 ap
@@ -2594,6 +2650,7 @@ aperuit
 apetendum
 aphilippo
 apibus
+apicem
 aplicacionem
 apo
 apobi24dstata
@@ -2605,6 +2662,7 @@ apocalypsis
 apocnra
 apocrifa
 apocrifas
+apocrifi
 apocrifis
 apoftolum
 apoftolus
@@ -2626,6 +2684,7 @@ apostatam
 apostatando
 apostatant
 apostatantes
+apostatantibus
 apostatare
 apostatarum
 apostatas
@@ -2842,6 +2901,7 @@ approbantur
 approbare
 approbarent
 approbaret
+approbari
 approbarunt
 approbasse
 approbassent
@@ -2849,6 +2909,7 @@ approbasset
 approbat
 approbata
 approbatam
+approbatas
 approbati
 approbatioribus
 approbatis
@@ -2857,6 +2918,7 @@ approbatum
 approbatur
 approbatus
 approbauerant
+approbauerunt
 approbauit
 approbet
 approbetur
@@ -3068,6 +3130,7 @@ arguet
 argui
 arguimus
 arguit
+arguitsic
 arguitur
 argumenta
 argumentande
@@ -3098,7 +3161,9 @@ aristotelem
 aristoteles
 aristoteli
 aristotelis
+arithmetice
 arma
+armacanus
 armachano
 armachanum
 armachanus
@@ -3106,6 +3171,7 @@ armagh
 armandum
 armare
 armarent
+armari
 armatam
 armathia
 armatura
@@ -3263,6 +3329,7 @@ asina
 asinam
 asinaria
 asinariam
+asinauit
 asine
 asini
 asinina
@@ -3298,6 +3365,7 @@ aspirans
 aspirant
 aspirante
 aspirantes
+aspirantibus
 aspirare
 aspirarent
 aspiraret
@@ -3314,6 +3382,7 @@ assas
 asscribi
 asse
 assecuracione
+assecurant
 assecurat
 assecuratur
 assecuraturus
@@ -3335,6 +3404,7 @@ asserebant
 asserebat
 asserenda
 asserendo
+asserendum
 asserens
 asserente
 asserentem
@@ -3529,6 +3599,7 @@ atrocissima
 atrocitate
 atrociter
 attamen
+attemptando
 attemptans
 attemptante
 attemptare
@@ -3631,6 +3702,7 @@ auari
 auaricia
 auariciam
 auaricie
+auariciis
 auariores
 auaris
 auaro
@@ -3685,6 +3757,7 @@ auctoritatum
 auctorizabilis
 auctorizacio
 auctorizacionem
+auctorizacionis
 auctorizando
 auctorizans
 auctorizant
@@ -3699,6 +3772,7 @@ auctorum
 audaces
 audacia
 audaciam
+audacior
 audaciter
 audacns
 audacter
@@ -3709,6 +3783,7 @@ audebat
 audebit
 audemus
 audendum
+audens
 audent
 audenter
 audeo
@@ -3757,6 +3832,7 @@ audite
 auditis
 auditiuus
 audito
+auditor
 auditorem
 auditores
 auditoribus
@@ -3898,6 +3974,7 @@ augustus
 auibus
 auicenna
 auicennam
+auida
 auide
 auidi
 auidissime
@@ -4024,6 +4101,7 @@ auxilii
 auxilio
 auxilium
 auxit
+axiomata
 ayt
 azimis
 azimum
@@ -4089,8 +4167,10 @@ baptisaui
 baptisauit
 baptisemus
 baptisetur
+baptisma
 baptismale
 baptismalem
+baptismalis
 baptismate
 baptismatis
 baptismi
@@ -4162,6 +4242,8 @@ bassioris
 batur
 bauxilium
 bayadonia
+bcdega
+bdg
 be
 beaciores
 beacius
@@ -4286,6 +4368,7 @@ benefacere
 benefaceret
 benefaciat
 benefaciendo
+benefaciens
 benefacit
 benefacite
 benefactoribus
@@ -4398,6 +4481,7 @@ bigamia
 bigamiam
 bii4bquod
 bilingues
+bilire
 binario
 binarium
 binarius
@@ -4414,6 +4498,7 @@ bipertito
 bipertitum
 birth
 bis
+bisacuto
 bishop
 bissina
 bissinum
@@ -4421,6 +4506,7 @@ bisso
 bissus
 bitwixe
 blandiatur
+blandiente
 blandimenta
 blandiuntur
 blas
@@ -4474,6 +4560,7 @@ blasphemauit
 blaspheme
 blasphememus
 blasphemet
+blasphemetur
 blasphemi
 blasphemia
 blasphemiam
@@ -4535,6 +4622,7 @@ bonorum
 bonos
 bonum
 bonus
+borans
 borea
 bos
 both
@@ -4577,6 +4665,7 @@ breuioris
 breuis
 breuissima
 breuitas
+breuitate
 breuiter
 breuius
 brigam
@@ -4751,6 +4840,7 @@ candens
 candente
 candentem
 candentis
+candere
 candida
 candidi
 candido
@@ -4896,6 +4986,7 @@ capitaneorum
 capitaneos
 capitaneum
 capitaneus
+capitantem
 capitata
 capitati
 capitatis
@@ -5084,6 +5175,7 @@ cartesii
 cartha
 carthe
 carthule
+carthusienses
 cartis
 cartulis
 cartusienses
@@ -5112,6 +5204,7 @@ cassatis
 cassauit
 castam
 caste
+castella
 castellum
 castigacio
 castigacione
@@ -5172,6 +5265,7 @@ cathay
 cathechizacionem
 cathechizat
 cathecizatur
+catheclismo
 catheclismum
 cathedra
 cathedracionis
@@ -5304,6 +5398,7 @@ ccc
 ccccxx
 ccxcii
 ccxuiii
+cdg
 ce
 ceca
 cecacionem
@@ -5526,6 +5621,7 @@ cercior
 cerciorandum
 cerciorem
 cercius
+cerdotes
 cerebro
 cerebrum
 ceremoniarum
@@ -5557,6 +5653,7 @@ certaminis
 certancia
 certando
 certant
+certantes
 certantibus
 certare
 certas
@@ -5566,6 +5663,7 @@ certet
 certi
 certificacionem
 certificando
+certificandum
 certificare
 certificent
 certificet
@@ -5579,6 +5677,7 @@ certitudine
 certitudinem
 certitudo
 certo
+certos
 certum
 certus
 ceruice
@@ -5649,6 +5748,7 @@ cetus
 cf
 cfhiol
 cfholf
+cg
 ch
 cham
 chananeo
@@ -5707,6 +5807,7 @@ christumsic
 christus
 christuse
 chrisus
+chronicas
 chronicon
 chrsti
 chrysostomum
@@ -5763,10 +5864,12 @@ cipriani
 ciprianus
 circa
 circiter
+circueundo
 circueunt
 circuire
 circuitis
 circuitu
+circuiuit
 circulacione
 circularem
 circularis
@@ -5844,6 +5947,7 @@ citaciones
 citacioni
 citacionibus
 citacionis
+citando
 citandum
 citans
 citante
@@ -5856,6 +5960,7 @@ citata
 citationis
 citatis
 citato
+citatos
 citatus
 citauerunt
 citauit
@@ -5892,6 +5997,7 @@ ciuitatibus
 ciuitatis
 ciuitatum
 ciuium
+cium
 clama
 clamabat
 clamabit
@@ -5902,6 +6008,7 @@ clamando
 clamant
 clamantem
 clamare
+clamarent
 clamasse
 clamat
 clamateuoce
@@ -5939,6 +6046,7 @@ clarius
 claro
 claruerunt
 claruit
+clarum
 claudendum
 claudere
 clauderetur
@@ -5952,6 +6060,7 @@ claudis
 claudit
 claudos
 claudus
+claue
 clauem
 claues
 claui
@@ -6133,6 +6242,7 @@ cogere
 cogerent
 cogi
 cogimur
+cogis
 cogit
 cogitabant
 cogitacio
@@ -6158,6 +6268,7 @@ cogitas
 cogitate
 cogitatum
 cogitatur
+cogitatus
 cogitauerunt
 cogitaui
 cogitauit
@@ -6276,6 +6387,7 @@ coinquinant
 coinquinare
 coinquinat
 coitus
+col
 colamus
 colant
 colaphis
@@ -6347,6 +6459,7 @@ collegn
 collentes
 colles
 collidere
+colliderint
 colliditur
 colligacio
 colligacionem
@@ -6567,6 +6680,7 @@ commemorante
 commemorat
 commencement
 commendabilia
+commendabiliter
 commendacio
 commendacionem
 commendanda
@@ -6612,6 +6726,7 @@ commiscere
 commisceri
 commiscetur
 commiscuit
+commiserant
 commiserat
 commiserunt
 commisit
@@ -6789,6 +6904,7 @@ comparatiuo
 compare
 compareat
 comparem
+comparendum
 comparere
 comparetur
 comparicione
@@ -7149,6 +7265,7 @@ concipit
 concipitis
 concipitur
 concipiunt
+concitare
 concitauerunt
 concito
 concitor
@@ -7157,6 +7274,7 @@ conciuium
 conclamacionem
 conclaui
 concludatur
+concludebant
 concludendi
 concludendo
 concludendum
@@ -7350,6 +7468,7 @@ condita
 conditam
 conditas
 condite
+conditis
 conditor
 conditorem
 conditores
@@ -7360,6 +7479,7 @@ condiuidunt
 condolemus
 condolendum
 condolere
+condolerent
 condonacio
 condonacione
 condonare
@@ -7444,6 +7564,7 @@ confessorum
 confessos
 confessum
 confessus
+confestim
 confibulancia
 conficere
 conficerent
@@ -7565,6 +7686,7 @@ conflictus
 confluencium
 confluere
 confluit
+confluunt
 confluxus
 conformabit
 conformacionem
@@ -7600,6 +7722,7 @@ confortaret
 confortaretur
 confortat
 confortatur
+confortemur
 confortes
 confracti
 confractos
@@ -7650,6 +7773,7 @@ congelat
 congelatum
 congelatur
 congenitis
+congeries
 congerunter
 congestum
 conglobacio
@@ -7852,6 +7976,7 @@ conquirit
 conquiritur
 conquisierunt
 conquisita
+conquisiuit
 conregnantes
 conressionahs
 cons
@@ -7918,8 +8043,10 @@ consecuti
 consecutoribus
 consecuturum
 consecutus
+consedare
 consenciant
 consenciat
+consenciencium
 consenciendo
 consenciendum
 consenciens
@@ -8109,6 +8236,7 @@ consonant
 consonat
 consone
 consonent
+consono
 consonum
 consonus
 consorc
@@ -8212,6 +8340,7 @@ constituistis
 constituit
 constituite
 constituitur
+constitum
 constituta
 constitutam
 constitutas
@@ -8276,6 +8405,7 @@ consulimus
 consulit
 consulite
 consulitur
+consulta
 consultatiue
 consulte
 consulto
@@ -8283,6 +8413,7 @@ consultor
 consultum
 consultus
 consuluerit
+consuluerunt
 consuluisse
 consuluissem
 consuluit
@@ -8326,6 +8457,7 @@ consummatas
 consummate
 consummati
 consummatur
+consummauit
 consumpcio
 consumpcione
 consumpcionem
@@ -8354,6 +8486,8 @@ contagium
 contains
 contaminabilis
 contaminabitur
+contaminacio
+contaminacionem
 contaminarentur
 contaminari
 contaminat
@@ -8392,6 +8526,7 @@ contempnenda
 contempnende
 contempnendi
 contempnendum
+contempnens
 contempnentes
 contempnere
 contempnet
@@ -8484,6 +8619,7 @@ conteritur
 conterunt
 contestantur
 contestatur
+contestentur
 contester
 contestor
 contexens
@@ -8531,6 +8667,7 @@ contingens
 contingentem
 contingenter
 contingentes
+contingentibus
 contingentissime
 contingentissimum
 contingere
@@ -8612,6 +8749,7 @@ contradicente
 contradicentes
 contradicentibus
 contradicere
+contradicerent
 contradiceret
 contradiceretur
 contradicetur
@@ -8628,6 +8766,7 @@ contradictorio
 contradictorium
 contradictorius
 contradicunt
+contradixerit
 contradixit
 contrahant
 contrahat
@@ -8635,6 +8774,7 @@ contrahatur
 contrahendi
 contrahere
 contrahit
+contrahitur
 contrahunt
 contraire
 contrapaccio
@@ -8812,6 +8952,7 @@ conuertatur
 conuerte
 conuertenda
 conuertendas
+conuertende
 conuertendi
 conuertendis
 conuertendo
@@ -8850,6 +8991,7 @@ conuincant
 conuincatur
 conuincenda
 conuincendi
+conuincendo
 conuincendum
 conuincendus
 conuincens
@@ -8898,6 +9040,7 @@ cooperantur
 cooperari
 cooperatores
 cooperatur
+cooperetur
 cooperiat
 cooperta
 cophini
@@ -8951,6 +9094,7 @@ corbonam
 corda
 cordata
 cordate
+cordati
 cordatos
 corde
 cordi
@@ -9035,6 +9179,7 @@ correccionem
 correccioni
 correccionibus
 correccionis
+correciones
 correct
 correcta
 correcti
@@ -9195,6 +9340,7 @@ coxerit
 coxit
 cp
 cquod
+cr
 crapula
 crapulam
 crapulatus
@@ -9257,6 +9403,7 @@ creaui
 creauit
 creberrime
 crebr
+crebra
 crebram
 crebras
 crebrior
@@ -9353,10 +9500,12 @@ crementum
 creomnipotens
 crepuit
 crepusculariter
+crescebat
 crescenciam
 crescencie
 crescencium
 crescendi
+crescendo
 crescens
 crescente
 crescentibus
@@ -9417,6 +9566,7 @@ cristiana
 cristianam
 cristiane
 cristiani
+cristianimus
 cristianis
 cristianismi
 cristianismo
@@ -9468,6 +9618,8 @@ cruciaretur
 cruciari
 cruciarunt
 cruciat
+cruciata
+cruciatam
 cruciati
 cruciatum
 cruciatur
@@ -9581,6 +9733,7 @@ culpatis
 culpe
 culpecomixtum
 cultelli
+cultellos
 cultellus
 culti
 cultibus
@@ -9604,6 +9757,7 @@ cumsciuntquoddeusinfinitum
 cumulacio
 cumulamus
 cumulandam
+cumulandum
 cumulant
 cumulare
 cumulata
@@ -9638,6 +9792,7 @@ cupiditatibus
 cupiditatis
 cupiditatum
 cupido
+cupidos
 cupidus
 cupiebant
 cupiebat
@@ -9663,6 +9818,7 @@ curandum
 curandumque
 curant
 curare
+curarent
 curas
 curat
 curata
@@ -9732,6 +9888,7 @@ custodia
 custodiam
 custodiamus
 custodiat
+custodiatis
 custodie
 custodienda
 custodiendi
@@ -9813,6 +9970,7 @@ damnandi
 damnari
 damnatum
 dampna
+dampnabatur
 dampnabile
 dampnabilem
 dampnabiles
@@ -9989,6 +10147,8 @@ debebatur
 debeio
 debellacio
 debellacionis
+debellandi
+debellando
 debellandos
 debellandum
 debellare
@@ -10011,6 +10171,7 @@ debetur
 debile
 debilem
 debiles
+debili
 debilia
 debilibus
 debiliores
@@ -10166,6 +10327,7 @@ decise
 decisio
 decisiones
 decisionis
+decisiua
 decisum
 decisus
 declamacio
@@ -10175,6 +10337,7 @@ declamatoriis
 declamatur
 declametur
 declarabitur
+declaracio
 declaracione
 declaracionem
 declaracionibus
@@ -10208,6 +10371,7 @@ declarauerunt
 declaraui
 declarauit
 declarende
+declaret
 declaretur
 declinabit
 declinacio
@@ -10298,6 +10462,7 @@ dedecet
 dedecoris
 dedecus
 dederant
+dederat
 dederint
 dederis
 dederit
@@ -10337,6 +10502,7 @@ deducere
 deducetur
 deduci
 deducibile
+deducibilis
 deducit
 deducitur
 deducta
@@ -10607,6 +10773,7 @@ deletur
 deleuit
 deliberacione
 deliberacionis
+deliberaciori
 deliberant
 deliberat
 deliberata
@@ -10641,6 +10808,7 @@ deliquerunt
 deliquit
 deliramenta
 deliramentis
+deliramentorum
 deliramentum
 delirant
 deliros
@@ -10803,6 +10971,7 @@ denuncciant
 denuncciatum
 denuncciauit
 denunciacio
+denunciandum
 denuncians
 denunciare
 denunciat
@@ -10940,6 +11109,7 @@ deputacio
 deputacione
 deputacionem
 deputandis
+deputandum
 deputare
 deputari
 deputat
@@ -11081,6 +11251,7 @@ deserenda
 deserendi
 deserendo
 deserendum
+deserens
 deserentes
 deserentibus
 deserere
@@ -11108,6 +11279,7 @@ desiderant
 desiderare
 desiderat
 desideratis
+desideratum
 desiderauerit
 desideraui
 desiderauit
@@ -11142,9 +11314,12 @@ desint
 desinunt
 desipere
 desipimus
+desipit
 desipiunt
 desipuerunt
+desipuit
 desistemus
+desistendi
 desistere
 desistit
 desit
@@ -11174,10 +11349,12 @@ desperacione
 desperacionem
 desperacionis
 desperando
+desperans
 desperanti
 desperare
 desperarent
 desperaret
+desperata
 desperati
 desperatis
 desperatos
@@ -11187,6 +11364,7 @@ despicere
 despici
 despiciamus
 despiciendos
+despiciens
 despicientes
 despicimus
 despicit
@@ -11429,6 +11607,7 @@ deuiaciones
 deuiancia
 deuians
 deuiant
+deuiare
 deuiasse
 deuiat
 deuiauit
@@ -11504,6 +11683,7 @@ dextre
 dextris
 dextro
 dextrum
+dg
 dhiis
 di
 diaboli
@@ -11755,6 +11935,7 @@ diffinitum
 diffinitur
 diffiniuit
 diffiniunt
+diffiteri
 diffitetur
 difformatur
 difformem
@@ -11942,6 +12123,7 @@ diminuatur
 diminucio
 diminucione
 diminucionem
+diminucionis
 diminuendo
 diminuens
 diminuere
@@ -11999,6 +12181,7 @@ dimitterent
 dimitteret
 dimitteretur
 dimittet
+dimittetur
 dimitti
 dimittimus
 dimittis
@@ -12041,6 +12224,7 @@ dirigente
 dirigentis
 dirigere
 dirigerent
+dirigi
 dirigimus
 dirigit
 dirigitur
@@ -12166,6 +12350,7 @@ discrasiati
 discrasiato
 discrasiauit
 discrasie
+discre
 discrecio
 discrecione
 discrecionem
@@ -12185,6 +12370,7 @@ discreditum
 discredunt
 discrepamus
 discrepancia
+discrepanciam
 discrepancias
 discrepans
 discrepant
@@ -12194,6 +12380,7 @@ discreta
 discrete
 discreti
 discretiue
+discreto
 discretos
 discretum
 discretus
@@ -12290,6 +12477,7 @@ disperse
 disperserant
 dispersi
 dispersionem
+dispersis
 dispersit
 dispersos
 dispersum
@@ -12362,13 +12550,16 @@ dissenciant
 dissenciendo
 dissencientes
 dissencientibus
+dissencio
 dissencionem
 dissenciones
 dissencionis
+dissenserit
 dissensio
 dissensione
 dissensionem
 dissensiones
+dissensionibus
 dissensionis
 dissensit
 dissentire
@@ -12505,6 +12696,7 @@ distinguitur
 distinguntur
 distinguuntur
 distingwantur
+distingwendum
 distingwens
 distingwentem
 distingwerentur
@@ -12512,6 +12704,7 @@ distingwi
 distingwimus
 distingwit
 distingwitur
+distingwunt
 distinximus
 distinxit
 distitit
@@ -12653,6 +12846,7 @@ diuinitatem
 diuinitates
 diuinitati
 diuinitatis
+diuinite
 diuinitus
 diuino
 diuinorum
@@ -12681,6 +12875,7 @@ diuisit
 diuisiuas
 diuisiuis
 diuiso
+diuisor
 diuisorem
 diuisos
 diuisum
@@ -12713,6 +12908,7 @@ diuturnius
 diuulgandum
 diuulgata
 diuulgatam
+diwulgare
 dixerat
 dixerim
 dixerimus
@@ -12879,6 +13075,7 @@ domesticam
 domestice
 domestici
 domesticis
+domesticitas
 domesticitate
 domestico
 domesticorum
@@ -12928,6 +13125,7 @@ dominarum
 dominas
 dominate
 dominati
+dominatissime
 dominatissimus
 dominatiua
 dominatiuam
@@ -13138,6 +13336,7 @@ dubitasti
 dubitat
 dubitatur
 dubitauerit
+dubitent
 dubites
 dubito
 dubium
@@ -13214,6 +13413,7 @@ duodenam
 duodenarios
 duodenas
 duodene
+duodeuicesimo
 duorum
 duos
 duosfratres
@@ -13263,6 +13463,7 @@ duriciam
 duriciem
 duricies
 during
+duris
 durissima
 durissimam
 durissime
@@ -13280,6 +13481,7 @@ dyaboli
 dyabolica
 dyabolicam
 dyabolice
+dyabolico
 dyabolicos
 dyabolicum
 dyabolicus
@@ -13393,6 +13595,7 @@ ecclesiauel
 ecclesie
 ecclesieb
 ecclesiis
+ecclessie
 eccleste
 eccli
 eciam
@@ -13488,6 +13691,7 @@ edos
 educaciosuorum
 educantur
 educati
+educato
 educere
 educi
 educitur
@@ -13568,6 +13772,7 @@ effulserit
 effulserunt
 effundant
 effundatur
+effundendo
 effundere
 effundetur
 effundi
@@ -13581,6 +13786,7 @@ effusionem
 effuso
 effusum
 effusuri
+effusus
 eficaciter
 efncaciorem
 efncaciter
@@ -13650,6 +13856,7 @@ egypto
 egyptus
 ei
 eice
+eicere
 eiciantur
 eiciatur
 eiciente
@@ -13683,6 +13890,7 @@ elaboratam
 elaboratis
 elaboratum
 elacio
+elacione
 elacionem
 elacionis
 elapsa
@@ -13789,6 +13997,7 @@ elencorum
 eleniosinarii
 elerici
 eleuabitur
+eleuacione
 eleuacionem
 eleuans
 eleuant
@@ -13803,6 +14012,7 @@ eleuauit
 eleuet
 eleuetur
 eli
+eliam
 elias
 elicere
 eliceretur
@@ -13849,6 +14059,7 @@ eligunt
 eliguntur
 elimas
 elimosinis
+elizei
 elizeo
 elizeus
 elleccionem
@@ -13864,10 +14075,12 @@ elongari
 elongata
 elongati
 elongatis
+elongato
 elongatum
 elongatur
 elongatus
 elongauit
+elongetur
 eloquencie
 eloquia
 eloquitur
@@ -13885,6 +14098,7 @@ emanant
 emanat
 emanauit
 emat
+ematur
 embriones
 embrionis
 emendabantur
@@ -13910,7 +14124,9 @@ ementes
 ementi
 ementis
 emere
+emerent
 emeret
+emergentibus
 emergit
 emerit
 emeritorum
@@ -13930,6 +14146,7 @@ eminenciori
 eminenter
 eminentissima
 eminet
+emiserunt
 emisisti
 emissa
 emissarii
@@ -13965,6 +14182,7 @@ emuncta
 emundabor
 emundare
 emuneunt
+emungeret
 emunt
 emuntur
 enche
@@ -13982,6 +14200,7 @@ energie
 eneruacio
 eneruacionem
 eneruantur
+eneruare
 eneruaret
 eneruat
 eneruatum
@@ -14011,6 +14230,8 @@ entis
 entitas
 entitatis
 entombment
+enucleacionem
+enucleat
 enucliacio
 enuclietur
 enumerat
@@ -14114,6 +14335,7 @@ equata
 eque
 eques
 equester
+equestribus
 equestrium
 equi
 equinoccialem
@@ -14129,9 +14351,11 @@ equiparat
 equiparatur
 equiperari
 equis
+equitant
 equitate
 equitatem
 equitatis
+equitatura
 equitatus
 equitet
 equiualeat
@@ -14190,7 +14414,9 @@ eras
 erat
 erbum
 ere
+ereccio
 ereccione
+erecta
 erectum
 erencia
 ereo
@@ -14246,6 +14472,7 @@ errat
 errata
 errattalis
 erratur
+erraturi
 errauerant
 errauerat
 errauerint
@@ -14355,6 +14582,7 @@ estimacione
 estimacionem
 estimandus
 estimant
+estimat
 estimatiue
 estimemus
 estimo
@@ -14508,6 +14736,7 @@ euacuauerit
 euacuet
 euadant
 euadat
+euadendi
 euadendum
 euadent
 euadente
@@ -14582,12 +14811,14 @@ euaporancium
 euaserint
 euasio
 euasisse
+euasit
 eucaristia
 eucaristiam
 eucaristie
 eucharist
 eucharistiam
 euclidis
+eudoxium
 euehunt
 euellas
 euellatur
@@ -14603,6 +14834,7 @@ euenirent
 eueniret
 euenit
 eueniunt
+euentate
 euentibus
 euentu
 euentum
@@ -14721,8 +14953,11 @@ ewangeliste
 ewangelistis
 ewangelium
 ewangelizacio
+ewangelizacione
 ewangelizandi
+ewangelizandoetbenefaciendoquibuscunque
 ewangelizandum
+ewangelizans
 ewangelizantibus
 ewangelizare
 ewum
@@ -14763,6 +14998,7 @@ exaltati
 exaltatur
 exaltatus
 exaltauit
+exaltetur
 examen
 exameron
 examinabo
@@ -14922,6 +15158,8 @@ excitauit
 excitet
 excitetur
 excito
+exclaustralis
+exclaustraliter
 excludat
 excludatur
 excludendi
@@ -14954,6 +15192,7 @@ exclusiue
 exclusiuis
 excluso
 exclusus
+excogitata
 excogitator
 excom2municat
 excommunicaberis
@@ -14984,6 +15223,7 @@ excommunicati
 excommunicatis
 excommunicatissime
 excommunicatissimos
+excommunicatissimus
 excommunicato
 excommunicator
 excommunicatorum
@@ -15099,10 +15339,13 @@ excussus
 excutere
 exeant
 exeat
+execrabilem
+execrabiles
 execrabilis
 execracio
 execrant
 execrari
+execrat
 execrata
 execucio
 execucione
@@ -15206,8 +15449,10 @@ exerceri
 exercet
 exercetis
 exercetur
+exerci
 exercic
 exercicia
+exerciciis
 exercicio
 exercicium
 exercita
@@ -15216,6 +15461,7 @@ exercitacio
 exercitacionem
 exercitantes
 exercitantibus
+exercitatus
 exercitet
 exercitu
 exercitum
@@ -15266,6 +15512,7 @@ exhinc
 exhoc
 exhorbitans
 exhorbitant
+exhorbitantibus
 exhorbitat
 exhorrebant
 exhortacio
@@ -15273,6 +15520,7 @@ exhortacione
 exhortacionem
 exhortacionibus
 exhortacionis
+exhortando
 exhylarat
 exi
 exibant
@@ -15322,6 +15570,7 @@ eximie
 eximii
 eximiorum
 eximit
+eximitur
 eximium
 eximius
 eximiussanctus
@@ -15425,6 +15674,7 @@ expectandus
 expectans
 expectant
 expectantem
+expectantes
 expectantibus
 expectare
 expectaremus
@@ -15515,6 +15765,7 @@ expetit
 expetiuit
 expiacionem
 expiari
+expirarunt
 expirata
 expirauit
 explains
@@ -15693,6 +15944,7 @@ expurgauit
 expurget
 expurqui
 exquirunt
+exquisite
 exsangue
 exscreatur
 exsiccat
@@ -15754,14 +16006,17 @@ extensionis
 extensior
 extensiua
 extensiue
+extensiuis
 extensius
 extenso
 extensum
 extensus
+extenuantur
 extenuati
 exteram
 exteras
 extere
+exteri
 exterior
 exteriora
 exteriorem
@@ -16083,6 +16338,7 @@ factas
 facte
 facti
 factibili
+factibilia
 factibilis
 factis
 factisunt
@@ -16104,6 +16360,7 @@ facultatis
 falaci
 falaciis
 falcatis
+falces
 fallacem
 fallaci
 fallacia
@@ -16123,6 +16380,7 @@ fallendum
 fallere
 falleret
 falli
+fallibile
 fallibilem
 fallit
 fallitur
@@ -16134,6 +16392,7 @@ falsam
 falsare
 falsarii
 falsarios
+falsarium
 falsarius
 falsas
 false
@@ -16144,6 +16403,7 @@ falsidicus
 falsificant
 falsificare
 falsificaret
+falsificaretur
 falsificari
 falsificat
 falsigrafos
@@ -16781,6 +17041,7 @@ floribus
 floridis
 floris
 floruerunt
+floruit
 florum
 flos
 fluctibus
@@ -16941,6 +17202,7 @@ fortificabo
 fortificando
 fortificaret
 fortificaretur
+fortificari
 fortificat
 fortis
 fortissimum
@@ -16970,6 +17232,7 @@ foueant
 foueas
 foueat
 foueatur
+fouebat
 fouee
 fouendi
 fouendis
@@ -16986,6 +17249,7 @@ foueretur
 foueri
 fouet
 fouetur
+fouit
 four
 fpirit
 fraccio
@@ -17089,6 +17353,7 @@ fraudulentam
 fraudulentas
 fraudulenter
 fraudulenti
+fraudulentis
 fraudulentus
 fraus
 fregerunt
@@ -17112,6 +17377,7 @@ frequens
 frequentacio
 frequentata
 frequenter
+frequentes
 friend
 frigefaciendi
 frigere
@@ -17133,6 +17399,7 @@ friuola
 friuolam
 friuolas
 friuole
+friuolem
 friuolis
 friuolum
 from
@@ -17141,7 +17408,9 @@ frondibus
 frons
 fronte
 frontem
+frontosa
 frontose
+frontosos
 fruatur
 fructibus
 fructifera
@@ -17219,6 +17488,7 @@ fuero
 fuerunt
 fufficiens
 fuga
+fugam
 fugare
 fugat
 fugatis
@@ -17230,6 +17500,7 @@ fugerent
 fugerunt
 fugetur
 fugiamus
+fugiant
 fugiantur
 fugiat
 fugibile
@@ -17460,6 +17731,7 @@ gandofilus
 gaophilacium
 garbarum
 garriant
+garricio
 garrire
 garritur
 garriunt
@@ -17625,6 +17897,7 @@ genuflecciones
 genuflexio
 genuflexione
 genuflexionibus
+genuflexionis
 genuflexionum
 genui
 genuisse
@@ -17634,6 +17907,7 @@ genus
 geometer
 geometre
 geometricam
+geometrice
 geometrie
 geometro
 geometrorum
@@ -17644,10 +17918,12 @@ gerebant
 gerebat
 gerencium
 gerenda
+gerendo
 gerens
 gerente
 gerentem
 gerentes
+gerenti
 gerentibus
 gerere
 gereret
@@ -17728,6 +18004,7 @@ giratiuas
 giratiue
 giuen
 giues
+gl
 gladii
 gladio
 gladios
@@ -17778,6 +18055,7 @@ gloriosa
 gloriosam
 gloriose
 gloriosi
+gloriosior
 gloriosissima
 gloriosissimi
 gloriosissimo
@@ -17827,7 +18105,9 @@ gomoreorum
 gomorrha
 good
 gorium
+got
 gquod
+gr
 gracia
 graciam
 graciani
@@ -17843,6 +18123,7 @@ graciosam
 graciose
 graciosi
 graciosius
+gracioso
 graciosos
 graciosum
 graciosus
@@ -17851,6 +18132,7 @@ gradatim
 gradiatur
 gradibus
 graditur
+gradiuntur
 gradu
 graduacio
 graduacione
@@ -17888,6 +18170,7 @@ grana
 grande
 grandem
 grandepremium
+grandes
 grandi
 grandia
 grandior
@@ -17921,6 +18204,7 @@ gratus
 grauacio
 grauamen
 grauancius
+grauandas
 grauando
 grauandos
 grauans
@@ -17962,6 +18246,7 @@ grauissima
 grauissime
 grauissimo
 grauissimum
+grauitas
 grauitate
 grauitatem
 grauiter
@@ -17970,6 +18255,7 @@ grauius
 grauiusque
 gre
 greca
+grecam
 grece
 greci
 grecia
@@ -18017,6 +18303,7 @@ gubernacioni
 gubernacionis
 gubernacula
 gubernaculum
+gubernandam
 gubernandis
 gubernandum
 gubernans
@@ -18150,6 +18437,7 @@ habilitare
 habilitaret
 habilitas
 habilitat
+habilitate
 habilitatem
 habilitatis
 habilitauerit
@@ -18207,6 +18495,7 @@ habitudinis
 habitudo
 habitui
 habitum
+habiturum
 habiturus
 habitus
 habituum
@@ -18371,6 +18660,7 @@ herode
 herodes
 herodi
 herodiana
+herodianis
 herodis
 herrii
 hesitacione
@@ -18379,6 +18669,7 @@ hester
 hesterne
 hesternis
 hesternos
+heteromogenum
 heu
 hi
 hibernia
@@ -18389,6 +18680,7 @@ hie
 hieme
 hierarchie
 hieronymi
+hieronymo
 hieronymum
 hieronymus
 highest
@@ -18402,6 +18694,7 @@ hilariter
 hildebrandus
 hildegardis
 hinc
+hipponenses
 hirci
 his
 hispania
@@ -18409,6 +18702,7 @@ hispaniam
 hispanie
 hispaniensis
 historia
+historiacam
 historiaco
 historialibus
 historiam
@@ -18464,6 +18758,7 @@ honestatem
 honeste
 honesti
 honestioribus
+honestioris
 honestis
 honesto
 honestum
@@ -18614,6 +18909,7 @@ hortor
 horum
 hos
 hospiciolum
+hospicium
 hospitales
 hospitaliaria
 hospitalitatem
@@ -18644,6 +18940,7 @@ hostiensis
 hostiis
 hostilem
 hostilis
+hostiliter
 hostis
 hostium
 how
@@ -18733,6 +19030,7 @@ humilitati
 humilitatis
 humiliter
 humilius
+humillima
 humillime
 humillimo
 humillimum
@@ -18848,6 +19146,7 @@ idemptitate
 idemptitatem
 idemque
 identical
+identificacio
 ideo
 ideoque
 idest
@@ -18983,6 +19282,7 @@ ignorentur
 ignoret
 ignoro
 ignorrancia
+ignosce
 ignoscere
 ignota
 ignote
@@ -19052,6 +19352,7 @@ illaudabili
 ille
 illecebris
 illegaliter
+illegios
 illegitima
 illegitimam
 illegitime
@@ -19066,14 +19367,17 @@ illiberius
 illibertando
 illibertans
 illibertant
+illibertantur
 illibertat
 illibertatem
+illibertates
 illibertati
 illibertauit
 illic
 illiceant
 illicita
 illicitam
+illicitas
 illicite
 illicitis
 illicito
@@ -19096,6 +19400,7 @@ illuc
 illucescente
 illud
 illudant
+illudantur
 illudat
 illudatur
 illudebat
@@ -19176,10 +19481,12 @@ imitandi
 imitando
 imitandum
 imitantes
+imitantibus
 imitantur
 imitarentur
 imitaretur
 imitari
+imitata
 imitatores
 imitatoria
 imitatoriam
@@ -19349,6 +19656,7 @@ imperatoris
 imperatorum
 imperauerit
 imperceptibile
+imperceptibili
 imperciamur
 imperciantur
 imperciendi
@@ -19375,6 +19683,7 @@ imperfectibiles
 imperfection
 imperfectis
 imperfecto
+imperfectorum
 imperfectum
 imperfectus
 imperficerent
@@ -19458,9 +19767,11 @@ implebit
 implecio
 implecione
 implecionem
+implencium
 implenda
 implende
 implendo
+implendum
 implens
 implentes
 implere
@@ -19523,6 +19834,7 @@ imposicio
 imposicione
 imposicionem
 imposicioni
+imposicionis
 imposita
 impositam
 imposito
@@ -19537,6 +19849,7 @@ impossibilis
 impossibilitas
 impossibilitat
 impossibilitatem
+impossibilius
 impossible
 imposuerit
 imposuerunt
@@ -19550,7 +19863,9 @@ imprecantur
 imprecarentur
 imprecatum
 imprecatur
+impregnatam
 impregnatur
+impresenciarum
 impressa
 impressam
 impressio
@@ -19627,6 +19942,8 @@ impulsus
 impune
 impunita
 impunitam
+impuri
+impuro
 imputandum
 imputandus
 imputare
@@ -19730,6 +20047,8 @@ incepcio
 incepcione
 incepcionem
 incepcionibus
+incepcionis
+inceperam
 inceperant
 inceperit
 incepisset
@@ -19762,6 +20081,8 @@ incidens
 incident
 incidentalis
 incidente
+incidentem
+inciderant
 incidere
 inciderunt
 incidimus
@@ -19809,6 +20130,7 @@ inclinantur
 inclinare
 inclinaret
 inclinat
+inclinatam
 inclinati
 inclinatus
 inclinent
@@ -19839,6 +20161,8 @@ inclusis
 inclusiue
 inclusum
 inclusus
+inclytos
+inclytum
 incognita
 incognitam
 incognite
@@ -19901,10 +20225,12 @@ incomunicacio
 incon
 inconcusse
 inconcussum
+inconfessus
 inconfracti
 incongrua
 inconiugati
 inconpossibiles
+inconsentaneos
 inconsequencie
 inconsequens
 inconsequenter
@@ -19944,6 +20270,7 @@ incorporari
 incorporat
 incorporata
 incorporate
+incorporatum
 incorporatur
 incorporatus
 incorporea
@@ -19979,6 +20306,7 @@ increpacione
 increpacionem
 increpandi
 increpando
+increpandum
 increpandus
 increpans
 increpare
@@ -20250,6 +20578,7 @@ inducendi
 inducendo
 inducendum
 inducens
+inducentem
 inducentes
 inducentibus
 inducere
@@ -20322,6 +20651,7 @@ induracionem
 induracionis
 indurant
 indurantur
+indurari
 indurata
 induratam
 indurate
@@ -20372,6 +20702,7 @@ ineptis
 ineptos
 ineptum
 ineptus
+inequa
 inequale
 inequales
 inequalibus
@@ -20379,12 +20710,16 @@ inequalitas
 ineque
 inerat
 inercia
+inermes
 inermibus
+inerrabilis
 iners
+inertes
 inesse
 inessent
 inesset
 inest
+inestimabilem
 inestimabilis
 ineuidencius
 ineuidens
@@ -20438,6 +20773,7 @@ infatuatur
 infeccio
 infecit
 infecta
+infectam
 infectas
 infecte
 infecti
@@ -20652,6 +20988,7 @@ informent
 informes
 informet
 informetur
+informi
 informis
 informitate
 informitatem
@@ -20662,6 +20999,7 @@ infregit
 infrenare
 infrigidant
 infringam
+infringantur
 infringas
 infringentes
 infringere
@@ -20751,6 +21089,9 @@ ingrediantur
 ingrediatur
 ingrediencia
 ingrediendo
+ingrediendopeccat
+ingrediens
+ingrediensreligionempriuataminsic
 ingreditur
 ingrediuntur
 ingressi
@@ -20802,6 +21143,7 @@ inherenti
 inherere
 inheresesfaciens
 inheret
+inhiacionem
 inhiant
 inhiantes
 inhiare
@@ -20846,6 +21188,7 @@ inimicos
 inimicum
 inimicus
 inintelligibilem
+inipsum
 iniqua
 iniquam
 iniquarum
@@ -20955,6 +21298,7 @@ inmensitate
 inmensitatem
 inmeritam
 inmerito
+inminendum
 inminet
 inmiscemus
 inmiscent
@@ -21051,11 +21395,13 @@ innuendo
 innuens
 innuere
 innuerent
+innueret
 innui
 innuis
 innuit
 innuitiue
 innuitur
+innumerabilem
 innumerabiles
 innumerabili
 innumerabilibus
@@ -21266,6 +21612,7 @@ inquit
 inquitatum
 inquitfratres
 inquiunt
+inquofouet
 inrite
 insaciabiles
 insaciabili
@@ -21307,8 +21654,10 @@ insculpebatur
 inse
 insectantes
 inseculariter
+insecura
 insecurissimi
 insecuritas
+insecurum
 insensati
 insensibile
 insensibilem
@@ -21334,6 +21683,7 @@ inserendas
 inserendum
 inserere
 insereret
+inserit
 inseritur
 inserta
 inseruiant
@@ -21343,6 +21693,7 @@ insidet
 insidiando
 insidiantur
 insidias
+insidiatur
 insidie
 insidiis
 insignia
@@ -21352,6 +21703,7 @@ insignitus
 insimul
 insin
 insint
+insinuant
 insinuat
 insinuatiuus
 insinuatur
@@ -21481,6 +21833,7 @@ instituencium
 instituende
 instituendi
 instituendo
+instituendum
 instituens
 instituentis
 instituerant
@@ -21497,6 +21850,8 @@ instituti
 institutis
 instituto
 institutor
+institutores
+institutoribus
 institutum
 institutus
 instituunt
@@ -21516,6 +21871,7 @@ instructiua
 instructos
 instructum
 instructus
+instruencium
 instruenda
 instruendi
 instruendo
@@ -21827,6 +22183,7 @@ interroga
 interrogabant
 interrogacio
 interrogacione
+interrogando
 interrogare
 interrogasse
 interrogasti
@@ -21904,6 +22261,7 @@ intrarunt
 intrat
 intrata
 intratur
+intrauerant
 intrauerint
 intrauerit
 intraueritis
@@ -21938,6 +22296,7 @@ intrinsecos
 intrinsecum
 intrinsecus
 introducant
+introducat
 introducatur
 introduccio
 introduccionem
@@ -21949,6 +22308,7 @@ introducendus
 introducens
 introducent
 introducere
+introduceret
 introduceretur
 introduci
 introducit
@@ -22069,6 +22429,7 @@ inuenerant
 inuenerit
 inueneritis
 inuenero
+inuenerunt
 inueni
 inueniant
 inueniar
@@ -22087,6 +22448,7 @@ inuenirent
 inuenirentur
 inuenirenty
 inueniret
+inueniretis
 inueniri
 inuenis
 inuenisse
@@ -22239,6 +22601,7 @@ ios
 ioseph
 iosuas
 iosue
+iota
 iout
 ipfos
 ipitulo
@@ -22320,13 +22683,16 @@ irrascitur
 irreatus
 irrefragabiliter
 irregularem
+irregulares
 irregulari
 irregularibus
 irregularis
 irregularitas
+irregularitate
 irregularitatem
 irregularitatis
 irregulariter
+irregularius
 irreligiones
 irreligiosa
 irreligiosam
@@ -22341,6 +22707,7 @@ irreligiositatis
 irreligiosius
 irreligiosum
 irremediabiliter
+irremissibile
 irremissibili
 irremissibiliter
 irremuneratum
@@ -22368,12 +22735,14 @@ irrisoriis
 irritanda
 irritat
 irritauit
+irritet
 irrogata
 irroget
 irronice
 irrudibile
 irruentibus
 irruere
+irruerent
 irruit
 irrumpere
 iructum
@@ -22606,6 +22975,7 @@ iuridiccionum
 iuridicis
 iuridicus
 iuris
+iuris20
 iurisconsultus
 iurisdiccio
 iurisdiccione
@@ -22659,6 +23029,7 @@ iustificari
 iustificat
 iustificati
 iustificatur
+iustificatus
 iustificauit
 iustificeris
 iustificet
@@ -22702,6 +23073,7 @@ iuuaret
 iuuaretur
 iuuari
 iuuat
+iuuate
 iuuatiua
 iuuatiue
 iuud
@@ -22716,6 +23088,7 @@ iuuenis
 iuuent
 iuuenum
 iuuerint
+iuuerit
 iuuerunt
 iuuet
 iuxta
@@ -22724,7 +23097,9 @@ iuxtaexemplaria
 iuxtaponamus
 iuxtaponant
 iuxtaponendo
+iuxtaponere
 iuxtaposihi58ccionem
+iuxtaposita
 ix
 k
 kalendas
@@ -22781,6 +23156,7 @@ laborant
 laborantem
 laborantes
 laboranti
+laborantibus
 laborantum
 laborare
 laboraremus
@@ -22791,6 +23167,7 @@ laborat
 laborator
 laboratores
 laboratoribus
+laboratorum
 laboratur
 laborauerant
 laborauerim
@@ -22811,6 +23188,7 @@ laboriosam
 laboriosas
 laboriose
 laboriosius
+laboriosum
 laboris
 laborum
 labruscas
@@ -22829,6 +23207,7 @@ lacione
 lacior
 laciora
 lacius
+lacobo
 lacrimam
 lacrimas
 lacrime
@@ -22857,6 +23236,7 @@ laico
 laicorum
 laicos
 laicum
+laicuna
 laicus
 laity
 lam
@@ -22888,6 +23268,8 @@ languide
 languorum
 langwent
 langwidum
+langwores
+laniando
 laniaret
 laniat
 laniate
@@ -22895,6 +23277,7 @@ lanientur
 lanifica
 lanifici
 lapidamus
+lapidandi
 lapidandus
 lapidant
 lapidari
@@ -22985,6 +23368,7 @@ laterem
 lateres
 lateribus
 lateris
+lates
 latet
 latin
 latina
@@ -23410,6 +23794,7 @@ libito
 libitu
 libitum
 libra
+libracio
 libram
 librandi
 librant
@@ -23528,6 +23913,7 @@ limitacius
 limitancia
 limitanda
 limitandam
+limitandi
 limitando
 limitandum
 limitans
@@ -23802,6 +24188,7 @@ loquiturapostolus
 loquntur
 loquor
 loquuntur
+lordanem
 lordanus
 loret
 lortitudmis
@@ -23848,6 +24235,7 @@ lucerne
 luces
 lucescat
 lucescerent
+lucescit
 lucexii
 lucexxii
 luci
@@ -23996,6 +24384,7 @@ lynconiensis
 m
 ma
 macabeis
+macc
 macchabeorum
 macedo
 macedonium
@@ -24263,12 +24652,14 @@ mandanti
 mandantieque
 mandantis
 mandare
+mandaret
 mandarunt
 mandat
 mandata
 mandati
 mandatis
 mandato
+mandatorie
 mandatorum
 mandatum
 mandatur
@@ -24391,8 +24782,10 @@ mansiones
 mansionis
 mansit
 mansuetis
+mansuetissimus
 mansuetudine
 mansuetudo
+mansuetus
 mansuram
 mansure
 mansuro
@@ -24509,6 +24902,7 @@ mathematica
 mathematice
 mathematici
 mathematicis
+mathematicum
 matheus
 mathiam
 mathias
@@ -24840,6 +25234,7 @@ mensurata
 mensurato
 mensuratum
 mensuratur
+mensure
 mensuret
 mensuretur
 mentales
@@ -24887,6 +25282,7 @@ mercedem
 mercedis
 mercenarii
 mercenario
+mercenarios
 mercenarius
 merces
 mercimonia
@@ -24894,6 +25290,7 @@ mercimonio
 mere
 mereamur
 mereantur
+merearis
 mereatur
 merebuntur
 mereest
@@ -25058,6 +25455,7 @@ milite
 militem
 militent
 milites
+militetur
 militi
 militibus
 militis
@@ -25128,6 +25526,7 @@ ministrantem
 ministrantes
 ministranti
 ministrantis
+ministrantur
 ministrare
 ministraremus
 ministrarent
@@ -25137,12 +25536,14 @@ ministrari
 ministrat
 ministrata
 ministratiuior
+ministratiuus
 ministratorie
 ministratum
 ministratur
 ministrauerant
 ministrauerat
 ministrauerint
+ministrauit
 ministrent
 ministret
 ministretur
@@ -25220,10 +25621,12 @@ mirare
 mirarentur
 mirari
 mirata
+miratiue
 miratur
 miratus
 miremur
 mirer
+mirifice
 miro
 miror
 mirre
@@ -25234,6 +25637,7 @@ misceas
 misceatur
 miscebat
 miscent
+miscentur
 misceri
 miscuerunt
 miscuisse
@@ -25323,6 +25727,7 @@ miterabilia
 miti
 miticia
 miticiam
+miticie
 mitigac
 mitigacio
 mitigacione
@@ -25347,6 +25752,8 @@ mitior
 mitis
 mitissima
 mitissimo
+mitissimus
+mititatem
 mitra
 mitram
 mitris
@@ -25443,6 +25850,7 @@ modesti
 modestia
 modestiam
 modestis
+modestius
 modestos
 modestum
 modestus
@@ -25456,6 +25864,7 @@ modico
 modicos
 modicum
 modicus
+modificacio
 modificacione
 modificari
 modificat
@@ -25540,6 +25949,7 @@ monasterium
 monastica
 monasticam
 monastice
+monasticus
 moncium
 moneat
 monendo
@@ -25551,8 +25961,10 @@ moneret
 monet
 monetam
 monete
+moniales
 moniali
 monicionem
+moniciones
 monicionibus
 monicionis
 monimenta
@@ -25569,6 +25981,7 @@ monstracio
 monstracione
 monstrant
 monstraremus
+monstratum
 monstratur
 monstratus
 monstri
@@ -25922,8 +26335,10 @@ multum
 multus
 munda
 mundacione
+mundam
 mundana
 mundanam
+mundanas
 mundane
 mundani
 mundanis
@@ -25968,6 +26383,7 @@ muniant
 municio
 municione
 municionem
+muniendum
 munificencia
 munimus
 munire
@@ -26075,6 +26491,7 @@ nacionibus
 nacionis
 naciter
 nacta
+nadir
 naiura
 nam
 namque
@@ -26101,6 +26518,7 @@ nascebatur
 nascencia
 nascencium
 nascentibus
+nasceremini
 nascetur
 nasci
 nascitur
@@ -26169,6 +26587,7 @@ nauseam
 nauta
 naute
 nazarei
+nazarenum
 nazarenus
 nazareorum
 ncc
@@ -26457,6 +26876,7 @@ nicolaum
 nicolaus
 nidi
 nidis
+nido
 nidos
 nidus
 nigra
@@ -26480,6 +26900,7 @@ nihilum
 nil
 nimia
 nimiam
+nimie
 nimietas
 nimietate
 nimirum
@@ -26531,6 +26952,7 @@ nobiliora
 nobiliori
 nobilioris
 nobilis
+nobilissimum
 nobilissimus
 nobilitas
 nobilitate
@@ -26581,6 +27003,7 @@ nodosam
 noduli
 nodum
 noe
+nofceindi
 nofter
 nolendi
 nolendo
@@ -26991,6 +27414,7 @@ nutrire
 nutriret
 nutriretur
 nutriri
+nutrite
 nutriti
 nutritis
 nutritiuam
@@ -27246,6 +27670,7 @@ obseruamus
 obseruances
 obseruancia
 obseruanciam
+obseruanciarum
 obseruancias
 obseruancie
 obseruanciis
@@ -27261,6 +27686,7 @@ obseruandos
 obseruandum
 obseruans
 obseruant
+obseruante
 obseruantes
 obseruanti
 obseruantur
@@ -27317,6 +27743,7 @@ obstrinxit
 obstruxit
 obsunt
 obtemperare
+obtemperetis
 obtenta
 obtentu
 obtexerant
@@ -27355,6 +27782,7 @@ obuie
 obuiet
 obuio
 obumbrare
+oc
 ocasione
 ocasionem
 occam
@@ -27372,6 +27800,7 @@ occidamus
 occidant
 occidatur
 occide
+occidencium
 occidendi
 occidendis
 occidendo
@@ -27420,6 +27849,7 @@ occiso
 occisor
 occisores
 occisorum
+occisos
 occisum
 occisus
 occulta
@@ -27553,6 +27983,7 @@ odiendo
 odiendus
 odiens
 odiente
+odientem
 odii
 odio
 odiose
@@ -27690,6 +28121,7 @@ omerus
 omilia
 omilie
 omiserant
+omiserint
 omiserunt
 omisissent
 omisisset
@@ -28034,6 +28466,7 @@ orandum
 orans
 orant
 orante
+orantem
 orantes
 oranti
 orare
@@ -28049,6 +28482,7 @@ oratorem
 oratores
 oratoria
 oratoris
+oratorum
 oratur
 orauerint
 orauerit
@@ -28243,6 +28677,7 @@ osculo
 osculum
 osee
 osequuntur
+osse
 ossea
 ossibus
 ossis
@@ -28250,12 +28685,14 @@ ostendam
 ostendant
 ostendat
 ostendatur
+ostendebant
 ostendebantur
 ostendebat
 ostendendam
 ostendendo
 ostendendum
 ostendens
+ostendenssuam
 ostendentes
 ostenderant
 ostenderat
@@ -28319,6 +28756,7 @@ oxoniensi
 oxoniensibus
 p
 pa
+pa20
 pabulo
 pabulum
 pace
@@ -28432,6 +28870,7 @@ palliatus
 palliauerit
 palliauit
 pallidam
+pallidus
 pallient
 pallietur
 palliis
@@ -28447,6 +28886,7 @@ palpabilius
 palpando
 palpant
 palpare
+palpari
 palpate
 palpatus
 palpauit
@@ -28456,6 +28896,7 @@ paludibus
 pandere
 panderetur
 pandet
+pandit
 pane
 panem
 panes
@@ -28545,6 +28986,7 @@ parca
 parcam
 parcant
 parcas
+parcat
 parce
 parcendo
 parceretur
@@ -28628,6 +29070,7 @@ parochia
 parochialem
 parochiales
 parochialibus
+parochialis
 parochialium
 parochiam
 parochiani
@@ -28705,9 +29148,11 @@ particulatim
 particule
 particulis
 partim
+partiri
 partis
 partita
 parturiens
+parturienti
 parturio
 parturire
 parturit
@@ -28773,8 +29218,10 @@ pascere
 pasceret
 pasceretur
 pascha
+paschalem
 paschali
 paschalis
+paschate
 pasche
 pasci
 pascit
@@ -29158,6 +29605,7 @@ pellagius
 pelli
 pellibus
 pellis
+peluim
 pena
 penaexindeeueniat
 penale
@@ -29187,6 +29635,7 @@ pendet
 pendunt
 pene
 penes
+penetrabilem
 penetracionem
 penetrant
 penetrantes
@@ -29199,6 +29648,7 @@ penis
 peniteant
 peniteat
 penitebant
+penitebat
 penitencia
 penitenciales
 penitenciali
@@ -29220,6 +29670,8 @@ penitent
 penitente
 penitentem
 penitentes
+penitenti
+penitentibus
 penitentis
 penitere
 peniterent
@@ -29274,6 +29726,7 @@ peragendum
 peragerent
 perageretur
 peragrarunt
+peragrauit
 peram
 perangariis
 perante
@@ -29291,6 +29744,7 @@ percepit
 percepta
 perceptam
 percepti
+perceptibili
 perceptibilis
 percepto
 perceptum
@@ -29299,6 +29753,7 @@ percipere
 perciperet
 percipi
 percipiatis
+percipiencium
 percipienda
 percipiendi
 percipiendo
@@ -29329,6 +29784,7 @@ percussione
 percussionem
 percussit
 percusso
+percussorem
 percussus
 percutere
 percuterent
@@ -29376,6 +29832,7 @@ perducatur
 perducimur
 perdunt
 perduntur
+perdurantem
 perdurantes
 pere
 pereamus
@@ -29522,6 +29979,7 @@ periculosissimus
 periculositas
 periculosius
 periculoso
+periculosos
 periculosum
 periculosus
 periculum
@@ -29535,6 +29993,7 @@ periodi
 periodice
 periodo
 periodum
+periodus
 periores
 peripatetica
 peripsema
@@ -29557,6 +30016,7 @@ periurium
 periuros
 perk
 perlecto
+perlogizant
 permaneant
 permaneat
 permanebit
@@ -29721,6 +30181,7 @@ persecutorum
 persecutus
 persepe
 persequantur
+persequencium
 persequendam
 persequendi
 persequendo
@@ -29746,6 +30207,7 @@ perseuerantem
 perseueranter
 perseuerantibus
 perseuerare
+perseuerasset
 perseuerat
 perseueraturos
 perseuerauerint
@@ -29754,6 +30216,7 @@ perseuerauit
 perseuerem
 perseuerent
 perseueret
+perseueretis
 persimilem
 persistat
 persistere
@@ -29811,6 +30274,7 @@ pertinacem
 pertinacia
 pertinacior
 pertinaciter
+pertinacius
 pertineant
 pertineat
 pertinebat
@@ -29839,6 +30303,7 @@ pertractantes
 pertractarent
 pertractat
 pertractatum
+pertractatus
 pertransibit
 pertransicione
 pertransiit
@@ -29889,6 +30354,7 @@ peruersionem
 peruersionis
 peruersis
 peruersitas
+peruersitate
 peruersius
 peruerso
 peruersorum
@@ -29940,6 +30406,7 @@ petenda
 petendi
 petendo
 petendum
+petens
 petentes
 petenti
 petentibus
@@ -29986,6 +30453,7 @@ pharaoni
 pharaonis
 pharetra
 pharifeicas
+pharisaica
 pharisaicum
 pharisei
 phariseica
@@ -30005,6 +30473,7 @@ pharone
 pharoni
 pharonis
 phas
+phi
 phil
 philargiam
 philargiria
@@ -30023,7 +30492,9 @@ philippo
 philippus
 philisteis
 philocapti
+philocaptos
 philocaptus
+philogizat
 philomancia
 philomantica
 philomantice
@@ -30157,6 +30628,7 @@ placato
 placatum
 placatus
 placeat
+placeatur
 placebant
 placencia
 placencior
@@ -30391,6 +30863,7 @@ pompaticis
 pompauerant
 pompaueris
 pompauerit
+pompet
 pompis
 pomposa
 pomposam
@@ -30891,6 +31364,7 @@ preaccepta
 preaccepto
 preagendo
 prealiis
+preallegata
 preambulam
 prebe
 prebeat
@@ -31091,6 +31565,7 @@ predecessoribus
 predecessoris
 predecessorum
 predesti7
+predestina
 predestinacio
 predestinacione
 predestinacionem
@@ -31165,6 +31640,7 @@ predicatoribus
 predicatorum
 predicatum
 predicatur
+predicauerat
 predicauerunt
 predicauimus
 predicauit
@@ -31281,6 +31757,7 @@ pregrauantur
 pregrauati
 pregrauatus
 prehabita
+prehilogizant
 preiudicando
 preiudicandum
 preiudicaret
@@ -31294,6 +31771,7 @@ prelaciam
 prelacias
 prelacie
 prelacio
+prelacione
 prelacionis
 preladyabolo
 prelata
@@ -31381,6 +31859,7 @@ preparacionibus
 preparandis
 preparans
 preparant
+preparare
 prepararet
 preparat
 preparata
@@ -31399,6 +31878,7 @@ prepollentes
 prepollere
 prepolleret
 preponat
+preponatis
 preponderabiliter
 preponderacio
 preponderacione
@@ -31551,6 +32031,7 @@ preseruatiuam
 preserued
 preseruo
 presidebat
+presidencia
 presidendi
 presidens
 presidentem
@@ -31674,6 +32155,7 @@ preterea
 pretereundum
 pretereunt
 pretergrediente
+preteribit
 pretericio
 pretericionem
 pretericiones
@@ -31890,6 +32372,7 @@ priuabitur
 priuacio
 priuacionem
 priuacionis
+priuandi
 priuandus
 priuans
 priuant
@@ -31958,6 +32441,7 @@ priuilegiis
 priuilegio
 priuilegiorum
 priuilegiosum
+priuilegis
 priuilegium
 priuilegn
 priuilegu
@@ -32059,6 +32543,7 @@ processerint
 processerit
 processerunt
 processibus
+processionibus
 processisse
 processit
 processu
@@ -32441,6 +32926,7 @@ promociones
 promocionis
 promotarum
 promoti
+promotiua
 promotos
 promotus
 promouencia
@@ -32452,6 +32938,7 @@ promouere
 promouerent
 promoueret
 promoueri
+promouerit
 promouet
 prompcior
 prompciores
@@ -32509,6 +32996,7 @@ properat
 prophana
 prophanas
 prophane
+prophanissimum
 prophano
 prophecia
 propheciam
@@ -32572,6 +33060,7 @@ propinquior
 propinquiores
 propinquiori
 propinquissime
+propinquissimi
 propinquissimus
 propinquitas
 propinquitate
@@ -32698,6 +33187,7 @@ proscripsionem
 proscripta
 proscriptioni
 proscriptis
+prosecucione
 prosecuntur
 prosecutas
 prosecutio
@@ -32744,12 +33234,14 @@ prosperos
 prosperum
 prospicere
 prosternente
+prosternere
 prosterneret
 prostibulum
 prostracionem
 prostrata
 prostrato
 prostratus
+prosua
 prosunt
 proteccio
 proteccione
@@ -32853,6 +33345,7 @@ prouisum
 prounde
 prouocamus
 prouocandum
+prouocans
 prouocant
 prouocaret
 prouocari
@@ -32934,6 +33427,7 @@ pseudocristo
 pseudocristorum
 pseudocristos
 pseudocristus
+pseudodiscipuli
 pseudodiscipulos
 pseudoepiscopis
 pseudoepiscopos
@@ -32972,6 +33466,7 @@ publicandum
 publicandus
 publicanis
 publicano
+publicant
 publicanum
 publicanus
 publicare
@@ -33022,6 +33517,7 @@ pugiles
 pugilis
 pugillo
 pugna
+pugnam
 pugnandi
 pugnando
 pugnandum
@@ -33034,7 +33530,9 @@ pugnarunt
 pugnas
 pugnasse
 pugnat
+pugnatores
 pugnatoribus
+pugnauerint
 pugnauerunt
 pugne
 pugnis
@@ -33064,12 +33562,14 @@ pulcritudo
 pulcrius
 pulcrum
 pullos
+pullulans
 pullulant
 pullulantibus
 pullularunt
 pullulat
 pullulauerint
 pullulauit
+pullum
 pulmo
 pulmone
 pulsare
@@ -33082,6 +33582,8 @@ puluinaribus
 puluis
 pululans
 pululant
+pululante
+pululantem
 pululare
 pulularunt
 pululat
@@ -33146,6 +33648,7 @@ puniti
 punitis
 punitores
 punitoria
+punitorum
 punitum
 punitur
 punitus
@@ -33162,6 +33665,7 @@ pupplicis
 pura
 puram
 pure
+purg
 purgabitur
 purgacio
 purgacione
@@ -33317,6 +33821,7 @@ quadriga
 quadrigenarium
 quadrimembrem
 quadrimembri
+quadringenti
 quadringentos
 quadriuias
 quadrupedia
@@ -33470,6 +33975,7 @@ quassubdole
 quatenus
 quaternarii
 quaternario
+quaternarium
 quaternarius
 quaternitas
 quatinus
@@ -33513,6 +34019,7 @@ querela
 querelas
 querencium
 querenda
+querendam
 querendas
 querendi
 querendo
@@ -33707,6 +34214,7 @@ quodadtantum
 quodam
 quodammodo
 quodamodo
+quodcristus
 quodcumque
 quodcunque
 quoddam
@@ -33782,6 +34290,7 @@ ra
 rabani
 rabanum
 rabanus
+rabbi
 rabbinice
 rabi
 rabidus
@@ -33970,6 +34479,7 @@ rebellantem
 rebellantes
 rebellare
 rebellaremus
+rebellat
 rebellauit
 rebellem
 rebelles
@@ -34032,6 +34542,8 @@ recessum
 rechabitas
 reci1
 recia
+recidiuancia
+recidiuanciam
 recidiuandum
 recidiuant
 recidiuat
@@ -34087,6 +34599,7 @@ recito
 reclamant
 reclamantibus
 reclamare
+reclinaret
 reclinet
 recludetur
 recludi
@@ -34135,7 +34648,9 @@ reconciliacio
 reconciliari
 reconciliato
 reconciliatur
+reconciliatus
 reconcilientur
+reconcilietur
 recondendum
 reconditur
 reconditus
@@ -34456,9 +34971,11 @@ regalis
 regaliter
 regant
 regarriat
+regarriunt
 regat
 regatur
 rege
+regebat
 regebatur
 regem
 regendam
@@ -34471,6 +34988,7 @@ regeneratis
 regens
 regente
 regentem
+regentis
 regere
 regeret
 regeretur
@@ -34717,6 +35235,7 @@ reliquisset
 reliquistis
 reliquit
 reliquo
+reliquos
 reliquum
 reliquus
 reluceat
@@ -34853,7 +35372,9 @@ renouata
 renouatis
 rent
 rentur
+renuat
 renuebat
+renuenda
 renuendam
 renuendus
 renuente
@@ -34866,6 +35387,7 @@ renuet
 renui
 renuisse
 renuit
+renuitum
 renuncciacionis
 renuncciandum
 renuncciant
@@ -34877,6 +35399,7 @@ renuncciauerit
 renuncciet
 renunciacio
 renunciacione
+renunciacionem
 renunciando
 renunciant
 renunciantibus
@@ -34884,8 +35407,10 @@ renunciare
 renunciarent
 renunciaretur
 renunciasse
+renunciat
 renunciauerit
 renunciauerunt
+renunciauit
 renunciet
 renuunt
 reor
@@ -34896,6 +35421,7 @@ reparandam
 reparari
 reparata
 repatitur
+repeated
 repecii
 repeciit
 repellenda
@@ -35006,6 +35532,7 @@ repplicacionibus
 repplicatur
 reprehendens
 reprehendenti
+reprehendere
 reprehenderent
 reprehendimus
 reprehendit
@@ -35015,6 +35542,7 @@ reprehensibilis
 reprehensibiliter
 reprehensione
 reprehensionem
+reprehensionis
 reprehensus
 representant
 representarent
@@ -35065,6 +35593,7 @@ repugnancia
 repugnanciam
 repugnancias
 repugnancie
+repugnancium
 repugnando
 repugnans
 repugnant
@@ -35106,6 +35635,7 @@ reputarunt
 reputasset
 reputat
 reputati
+reputatiua
 reputatiuam
 reputatiue
 reputato
@@ -35138,6 +35668,7 @@ requiritur
 requirunt
 requiruntur
 requisicio
+requisicioni
 requisierant
 requisita
 requisitam
@@ -35203,6 +35734,7 @@ residui
 residuo
 residuos
 residuum
+residuus
 resignarent
 resignasset
 resignauerat
@@ -35237,6 +35769,7 @@ resoluantur
 resoluendo
 resolueret
 resoluti
+resonant
 resonat
 respectibus
 respectiua
@@ -35322,9 +35855,11 @@ respuit
 restant
 restat
 restatut
+restaurare
 restauretur
 restiterint
 restiterit
+restiti
 restitisse
 restitit
 restituam
@@ -35349,6 +35884,7 @@ restitutus
 restituunt
 restriccio
 restriccione
+restriccionem
 restricta
 restrictum
 restringat
@@ -35362,6 +35898,7 @@ restringi
 restringitur
 restringunt
 restrinxerit
+restrorsum
 resultans
 resultante
 resultantem
@@ -35453,6 +35990,7 @@ retractarunt
 retractat
 retractauit
 retractetur
+retractiua
 retrahantur
 retrahendo
 retrahendum
@@ -35471,6 +36009,7 @@ retribuente
 retribuere
 retribui
 retribuimus
+retribuit
 retro
 retrocedat
 retrocedens
@@ -35513,6 +36052,7 @@ reuerendissimi
 reuerendissimum
 reuerendissimus
 reuerendum
+reuerendus
 reuerenter
 reuersa
 reuersi
@@ -35609,6 +36149,7 @@ rituumcontestacionem
 riuales
 riuulis
 rixandi
+rixantibus
 roberti
 roberto
 robertum
@@ -35783,6 +36324,7 @@ sacerdotibus
 sacerdotii
 sacerdotis
 sacerdotum
+sachar
 saciabantur
 saciando
 saciante
@@ -35810,6 +36352,7 @@ sacramentalibus
 sacramentalis
 sacramentaliter
 sacramentalium
+sacramentantem
 sacramentat
 sacramenti
 sacramentis
@@ -35890,6 +36433,7 @@ salice
 salientem
 salis
 salo
+salomo
 salomon
 salomone
 salomonem
@@ -35934,6 +36478,7 @@ saluaretur
 saluari
 saluat
 saluata
+saluate
 saluati
 saluatis
 saluato
@@ -36118,6 +36663,7 @@ sanguisuge
 sangwine
 sangwinem
 sangwinis
+sangwinum
 sangwis
 sani
 sanificam
@@ -36188,6 +36734,8 @@ saporem
 sapuerunt
 sapuit
 sara
+saracenica
+saracenorum
 saracenos
 saracismo
 sarcina
@@ -36202,6 +36750,7 @@ satagerent
 satanas
 satane
 satelitibus
+satellites
 satellitum
 sathan
 sathana
@@ -36212,6 +36761,7 @@ satis
 satisfaccio
 satisfaccione
 satisfaccionem
+satisfaccioni
 satisfaccionis
 satisfaccionum
 satisfacere
@@ -36301,6 +36851,7 @@ scandalosum
 scandalum
 scapulas
 scarioth
+scariothas
 scariothi
 scariothis
 scarioti
@@ -36554,6 +37105,7 @@ secretis
 secreto
 secretorum
 secretum
+sect
 secta
 sectali
 sectam
@@ -36623,12 +37175,14 @@ securas
 securati
 secure
 secureque
+secures
 securi
 securior
 securiorem
 securis
 securissima
 securissimum
+securissimus
 securitas
 securitate
 securitatem
@@ -36693,6 +37247,7 @@ seduccio
 seduccione
 seduccionem
 seduccionis
+seducendi
 seducendo
 seducendum
 seducens
@@ -36712,6 +37267,7 @@ seducta
 seducti
 seductic
 seductiua
+seductiuas
 seductiuius
 seductiuum
 seductiuus
@@ -36739,6 +37295,7 @@ segnes
 segnicies
 segnis
 segniter
+segregabat
 segregacio
 segregant
 segregat
@@ -36756,7 +37313,9 @@ seiuncti
 seiungere
 seiungi
 seiungit
+sella
 sellarius
+sellis
 selmon
 sem
 semei
@@ -36799,6 +37358,7 @@ seminate
 seminati
 seminator
 seminatum
+seminauerat
 seminauerit
 seminauimus
 seminauit
@@ -36953,6 +37513,7 @@ separabit
 separacio
 separacionem
 separacionis
+separandi
 separando
 separandum
 separantur
@@ -37044,6 +37605,7 @@ sepultus
 seqq
 sequaces
 sequacibus
+sequamini
 sequamur
 sequantur
 sequar
@@ -37077,6 +37639,7 @@ sequestratori
 sequestratum
 sequetur
 sequi
+sequimini
 sequimur
 sequitur
 sequiturquod
@@ -37163,6 +37726,7 @@ seruatur
 seruatus
 seruauerint
 seruauerit
+seruauerunt
 seruauimus
 seruauit
 seruemus
@@ -37245,6 +37809,7 @@ seueram
 seuere
 seuerior
 seuerissima
+seuerissime
 seueritate
 seueritatem
 seuerius
@@ -37320,6 +37885,7 @@ sicuti
 sicutihis
 sidera
 sideracionem
+sidonem
 sidrach
 sifacere
 sifuerit
@@ -37438,6 +38004,8 @@ sillaba
 sillogismi
 sillogismis
 sillogismum
+sillogizat
+silogisant
 silua
 siluam
 siluester
@@ -37469,6 +38037,7 @@ similantur
 similatam
 similatur
 similatus
+similauerit
 simile
 similem
 similes
@@ -37529,6 +38098,7 @@ simulacio
 simulacione
 simulacionem
 simulaciones
+simulacioni
 simulacionibus
 simulacior
 simulacius
@@ -37571,6 +38141,7 @@ sinderisim
 sindone
 sine
 sinebn
+sinens
 sinere
 sinerent
 sineret
@@ -37591,6 +38162,7 @@ singularitate
 singulariter
 singularium
 singularius
+singularum
 singulas
 singule
 singuli
@@ -37670,6 +38242,7 @@ soaffirmatiuam
 sobedire
 soboli
 sobria
+sobrie
 sobrietatem
 sobrios
 sobrius
@@ -37688,6 +38261,7 @@ societatum
 socii
 sociis
 socio
+sociorum
 socios
 socium
 socius
@@ -37805,6 +38379,7 @@ solite
 solitissime
 solito
 solitudinem
+solitudinis
 solium
 solius
 sollempnem
@@ -37886,6 +38461,7 @@ solueretur
 soluerint
 solueris
 soluerit
+solueritis
 soluetur
 solui
 soluit
@@ -37916,11 +38492,13 @@ sompniare
 sompniarent
 sompniari
 sompniat
+sompniata
 sompniatam
 sompniate
 sompniati
 sompniatis
 sompniator
+sompniatoribus
 sompniatum
 sompniatur
 sompniauerunt
@@ -37941,6 +38519,7 @@ sompno
 sompnum
 sompnus
 son
+sonabat
 sonabit
 sonacione
 sonandi
@@ -38081,6 +38660,7 @@ sother
 souempnis
 souirtute
 sources
+sp
 spacia
 spacio
 spacium
@@ -38219,6 +38799,7 @@ spinas
 spine
 spinis
 spinosa
+spir
 spiraculum
 spirauit
 spiribe
@@ -38254,12 +38835,14 @@ spissius
 splen
 splendencia
 splendenciam
+splendente
 splendentes
 splenderet
 splendescat
 splendescere
 splendet
 splendida
+splendidas
 splendide
 splendidi
 splendidior
@@ -38337,6 +38920,7 @@ sputum
 sreligionis
 ss
 st
+sta
 stabat
 stabile
 stabili
@@ -38445,6 +39029,7 @@ stellarum
 stellas
 stellis
 stemate
+stemus
 stephani
 stephano
 stephanus
@@ -38499,6 +39084,7 @@ sto
 stola
 stolam
 stolida
+stolidam
 stolidas
 stolidato
 stolide
@@ -38526,6 +39112,7 @@ strenui
 strenuitas
 strenuitatem
 strenuo
+streparum
 strepitu
 strepitus
 striccior
@@ -38593,8 +39180,10 @@ stultos
 stultum
 stultus
 stum
+stupesceret
 stupor
 stupro
+su
 sua
 suacesarea
 suadebat
@@ -38663,6 +39252,7 @@ subdolos
 subdolum
 subdolus
 subdominans
+subdominorum
 subducamus
 subduccionem
 subducere
@@ -38767,6 +39357,7 @@ subintrant
 subintrantes
 subintrare
 subintrarunt
+subintrauit
 subintroduci
 subintroducte
 subintroductus
@@ -38837,6 +39428,7 @@ subordinatum
 subordinatur
 suboriatur
 suboritur
+subpapam
 subpeditata
 subpeditauit
 subquocumque
@@ -38891,6 +39483,8 @@ substantiuante
 substantiue
 substantiuum
 substernat
+substernatur
+substernendis
 substernere
 substerneret
 substernitur
@@ -38910,6 +39504,7 @@ subterfugia
 subterranea
 subterraneas
 subterranei
+subterraneis
 subterraneos
 subterrugiorum
 subtilem
@@ -38937,6 +39532,7 @@ subtilissimus
 subtilitas
 subtilitate
 subtilitatem
+subtilitates
 subtilitatibus
 subtilitatis
 subtiliter
@@ -38957,11 +39553,13 @@ subtrahant
 subtrahantur
 subtrahat
 subtrahatur
+subtrahebat
 subtrahendi
 subtrahendo
 subtrahendum
 subtrahens
 subtrahente
+subtrahentem
 subtrahentes
 subtrahentibus
 subtrahentis
@@ -39162,6 +39760,7 @@ summarum
 summary
 summatrinitate
 summe
+summedomesticus
 summi
 summis
 summitate
@@ -39267,11 +39866,13 @@ superbie
 superbiendi
 superbiendo
 superbientibus
+superbiis
 superbior
 superbire
 superbiret
 superbis
 superbissimos
+superbissimus
 superbit
 superbiunt
 superborum
@@ -39409,6 +40010,7 @@ superscripcio
 supersedere
 supersedit
 superstes
+supersticio
 supersticionibus
 superstite
 superstitem
@@ -39425,6 +40027,7 @@ superueniat
 superueniens
 superuenientibus
 superueniet
+superuiuen
 superuiuente
 supina
 supinum
@@ -39520,6 +40123,7 @@ suppositorum
 suppositum
 supposui
 suppreme
+suppressa
 supprimit
 supra
 supradicta
@@ -39547,6 +40151,7 @@ surgant
 surgat
 surge
 surgemus
+surgendo
 surgent
 surgentibus
 surgere
@@ -39591,6 +40196,7 @@ susciperent
 susciperet
 susciperetur
 suscipiat
+suscipiatis
 suscipienda
 suscipiendo
 suscipiendum
@@ -39606,6 +40212,7 @@ susciquod
 suscitacio
 suscitacione
 suscitandi
+suscitandum
 suscitans
 suscitant
 suscitantur
@@ -39626,6 +40233,7 @@ suspecte
 suspecti
 suspectis
 suspecto
+suspectos
 suspectum
 suspectus
 suspencione
@@ -39659,6 +40267,7 @@ suspensum
 suspensus
 suspicantur
 suspicarentur
+suspicatur
 suspicio
 suspicione
 suspicionem
@@ -39707,6 +40316,7 @@ sutore
 suum
 suus
 swadent
+swadentes
 swadere
 swadetur
 swasa
@@ -39761,7 +40371,9 @@ synodum
 synodus
 synonymice
 syriam
+syrum
 t
+ta
 tabeliionem
 tabernacula
 tabernaculi
@@ -39797,6 +40409,7 @@ tacite
 taciti
 taciturnitas
 taciturnitate
+taciturnitatis
 tacta
 tactis
 tacto
@@ -39867,6 +40480,7 @@ tantis
 tanto
 tanto4x
 tantorum
+tantos
 tantum
 tantumdem
 tantumi
@@ -39874,9 +40488,11 @@ tantummodo
 tantumquod
 tantundem
 tantus
+taquam
 tardacionis
 tardandum
 tardante
+tardantem
 tardantis
 tardarent
 tardaret
@@ -39972,6 +40588,7 @@ temperatam
 temperatis
 temperatum
 temperauit
+temperet
 tempestas
 tempestatibus
 templa
@@ -39998,6 +40615,7 @@ tempori
 temporibus
 temporis
 temporum
+temptabilis
 temptabunt
 temptacio
 temptacione
@@ -40121,6 +40739,7 @@ tentorii
 tentum
 tenua
 tenuem
+tenuerint
 tenuerit
 tenuerunt
 tenui
@@ -40156,6 +40775,7 @@ terminacionem
 terminancium
 terminandas
 terminandi
+terminando
 terminandum
 terminans
 terminante
@@ -40195,6 +40815,7 @@ terreantur
 terrena
 terrenam
 terrenas
+terrendo
 terrendum
 terrendus
 terrene
@@ -40229,6 +40850,7 @@ terrore
 terrorem
 terrores
 terroribus
+terruit
 tersites
 tertia
 tertii
@@ -40245,6 +40867,7 @@ testamento
 testamentorum
 testamentum
 testancium
+testante
 testantibus
 testantur
 testarentur
@@ -40273,6 +40896,7 @@ testificans
 testificare
 testificata
 testificatum
+testificetur
 testimon
 testimonia
 testimonii
@@ -40344,6 +40968,7 @@ theoricam
 theoricum
 theory
 theos
+there
 thereby
 therefore
 thesaurarii
@@ -40461,6 +41086,7 @@ tinde
 tinea
 tingi
 tingueretur
+tinuacionem
 tinxit
 tipapa
 tipico
@@ -40654,6 +41280,7 @@ tractatus
 tractauit
 tractentur
 tracterent
+tractet
 tractetur
 tracts
 tractum
@@ -40731,6 +41358,7 @@ tranquillam
 tranquillior
 tranquillitas
 tranquillitate
+tranquillitatem
 tranquillitatis
 trans
 transaccidentacio
@@ -40741,12 +41369,14 @@ transcendente
 transcendere
 transcendit
 transcurrenda
+transcurrendo
 transcurrendum
 transcurrere
 transeamus
 transeas
 transeat
 transeo
+transeundo
 transeunt
 transeunte
 transeuntem
@@ -40943,6 +41573,7 @@ tributus
 tribuum
 tribuunt
 trica
+tricesimo
 tricesimum
 tridens
 tridentem
@@ -40965,6 +41596,7 @@ trinitate
 trinitatem
 trinitati
 trinitatis
+tripartita
 triplex
 triplicauit
 triplicem
@@ -40975,6 +41607,7 @@ triplicitas
 triplicitate
 triplicitatem
 tripliciter
+tripudiantes
 tripudio
 tripunctalis
 triqua
@@ -40998,6 +41631,7 @@ triuium
 trium
 triumphabit
 triumphalem
+triumphancium
 triumphando
 triumphans
 triumphante
@@ -41166,7 +41800,9 @@ type
 typicus
 typum
 typus
+tyranni
 tyrannice
+tyrannide
 tyrannidem
 tyrannides
 tyrannidi
@@ -41197,6 +41833,7 @@ tyrrannorum
 tyrrannos
 tyrrannum
 tyrrannus
+tyrum
 tyti
 tytum
 u
@@ -41246,6 +41883,7 @@ uadis
 uadit
 uado
 uadunt
+uagacione
 uagam
 uagando
 uagarer
@@ -41271,6 +41909,7 @@ ualeo
 ualere
 ualerent
 ualeret
+ualerianum
 ualet
 ualetudinem
 ualida
@@ -41327,6 +41966,7 @@ uariancia
 uariancium
 uariandi
 uariando
+uariandum
 uariant
 uariantibus
 uariantis
@@ -41442,6 +42082,7 @@ uelint
 uelit
 uelle
 uellem
+uellemus
 uellent
 uellere
 uelles
@@ -41519,6 +42160,7 @@ uendicio
 uendicione
 uendicionem
 uendico
+uendiderunt
 uendidit
 uendiofthe
 uendit
@@ -41656,6 +42298,7 @@ uerbali
 uerbalis
 uerbaliter
 uerberaciones
+uerberando
 uerberant
 uerberat
 uerbere
@@ -41880,6 +42523,7 @@ uexat
 uexatos
 uexatur
 uexatus
+uexet
 uexillo
 uexillum
 ugitiuorum
@@ -41941,6 +42585,7 @@ uicerit
 uicerunt
 uices
 uicesima
+uicesimo
 uici
 uicia
 uiciare
@@ -41960,6 +42605,7 @@ uiciose
 uiciosi
 uiciosis
 uiciosissime
+uiciosius
 uicioso
 uiciosos
 uiciosum
@@ -41990,6 +42636,7 @@ uictoriose
 uictoris
 uictu
 uictualium
+uictum
 uictus
 uicum
 uid
@@ -42015,6 +42662,7 @@ uidebo
 uidebunt
 uidelicet
 uidemus
+uidenda
 uidendi
 uidendo
 uidendum
@@ -42144,6 +42792,7 @@ uindicande
 uindicandi
 uindicando
 uindicandum
+uindicantem
 uindicantes
 uindicare
 uindicaret
@@ -42151,6 +42800,8 @@ uindicari
 uindicasse
 uindicatiua
 uindicatiuam
+uindicatiue
+uindicatiuus
 uindicatus
 uindices
 uindicontra
@@ -42291,6 +42942,7 @@ uisitario
 uisitarunt
 uisitat
 uisitatus
+uisitauerat
 uisitauit
 uisitent
 uisiteret
@@ -42432,6 +43084,7 @@ ultime
 ultimi
 ultimis
 ultimo
+ultimouidetur
 ultimum
 ultimus
 ultra
@@ -42465,6 +43118,7 @@ unccionem
 unccionis
 uncoupe
 unctus
+undantur
 undarum
 unde
 undecim
@@ -42476,6 +43130,7 @@ undeinquit
 undena
 undenarius
 undequaque
+undeuicesimo
 undiquaque
 undique
 ungendo
@@ -42507,6 +43162,7 @@ uniebatur
 uniendi
 uniens
 unientis
+unietur
 uniformem
 uniformes
 uniformis
@@ -42558,6 +43214,7 @@ uniuersaliori
 uniuersalis
 uniuersalissimo
 uniuersalitate
+uniuersalitatis
 uniuersalitatum
 uniuersaliter
 uniuersalium
@@ -42625,6 +43282,7 @@ uocabulum
 uocabuntur
 uocacione
 uocacionem
+uocacionis
 uocale
 uocali
 uocalia
@@ -42675,12 +43333,14 @@ uocibus
 uociferandi
 uocis
 uoco
+uolabitis
 uolancia
 uolancium
 uolans
 uolant
 uolatilia
 uolatus
+uolauit
 uolebant
 uolendi
 uolendo
@@ -42689,6 +43349,7 @@ uolente
 uolentem
 uolentes
 uolenti
+uolentibus
 uolentis
 uoles
 uolet
@@ -42761,6 +43422,7 @@ uolutabro
 uolutandi
 uolutandum
 uolutantes
+uomeres
 uomitum
 uon
 uorabitis
@@ -42813,6 +43475,7 @@ urie
 urina
 uritur
 uronensi
+uror
 urso
 ursonis
 uruntur
@@ -42830,6 +43493,7 @@ usion
 usiosim
 usitabat
 usitacior
+usitanda
 usitare
 usitata
 usitatam
@@ -42906,6 +43570,7 @@ utiliora
 utiliori
 utilis
 utilissima
+utilissime
 utilissimi
 utilissimus
 utilitas
@@ -43041,9 +43706,11 @@ worid
 work
 would
 writen
+wrong
 wrote
 ws
 wulgares
+wulgari
 wulgaribus
 wulgaris
 wulgariter
@@ -43064,6 +43731,7 @@ wultus
 wybertum
 wybertus
 wygleph
+wyklef
 wymundi
 wymundum
 wymundus
@@ -43309,6 +43977,7 @@ ypocritarum
 ypocritas
 ypocrite
 ypocritice
+ypocritico
 ypocritis
 ypostamentis
 ypostases
@@ -43336,6 +44005,7 @@ yppokrisim
 ypponenses
 yppostaticam
 yppostatice
+yprocrisim
 yramo
 yronicam
 yronice
@@ -43386,6 +44056,7 @@ zelo
 zelotis
 zelum
 zelus
+zenith
 zizania
 zizanica
 zizanie
