@@ -2983,6 +2983,28 @@ otherwise.
 | obligaciones (Ps. 124:5) | bonds inside Douay, obligations in the comment | G note. Ruled 2026-12-29 (coordinator, delegated; *Nova praevaricantia mandatorum* wave 1, proposed by the translator). |
 | suscitator (bellorum) | stirrer up | no row. Ruled 2026-12-29 (coordinator, delegated; *Nova praevaricantia mandatorum* wave 1, proposed by the translator). |
 | spoliativus | given to despoiling | adjective of the ruled spoliare. Ruled 2026-12-29 (coordinator, delegated; *Nova praevaricantia mandatorum* wave 1, proposed by the translator). |
+| inviscerare | knit inwardly with | the print's invisc(er)atur; the inviscare row (lime) covers the manuscripts' inviscatur; T note. Ruled 2026-12-29 (coordinator, delegated; *Nova praevaricantia mandatorum* wave 2, proposed by the translator). |
+| basilica | basilica | the building, kept apart from ecclesia church; as already done in Civ. dom. and Blasph.; no row. Ruled 2026-12-29 (coordinator, delegated; *Nova praevaricantia mandatorum* wave 2, proposed by the translator). |
+| frons meretricis (Jer. 3:3) | a harlot's forehead | Douay; S note. Ruled 2026-12-29 (coordinator, delegated; *Nova praevaricantia mandatorum* wave 2, proposed by the translator). |
+| citra honorem dei | short of God's honour | beside the citra fidem row; C note. Ruled 2026-12-29 (coordinator, delegated; *Nova praevaricantia mandatorum* wave 2, proposed by the translator). |
+| appropriator | appropriator | agent noun of appropriare; no row. Ruled 2026-12-29 (coordinator, delegated; *Nova praevaricantia mandatorum* wave 2, proposed by the translator). |
+| gurges | whirlpool | the figure of the rain; no row. Ruled 2026-12-29 (coordinator, delegated; *Nova praevaricantia mandatorum* wave 2, proposed by the translator). |
+| abbacia | abbey | no row. Ruled 2026-12-29 (coordinator, delegated; *Nova praevaricantia mandatorum* wave 2, proposed by the translator). |
+| primitivus (monachi primitivi) | early | by the note in the religio primeva row. Ruled 2026-12-29 (coordinator, delegated; *Nova praevaricantia mandatorum* wave 2, proposed by the translator). |
+| mechari; mechia | commit adultery; adultery | beside fornicacio spiritualis (spiritual fornication); no row. Ruled 2026-12-29 (coordinator, delegated; *Nova praevaricantia mandatorum* wave 2, proposed by the translator). |
+| consciencia (homines habent conscienciam) | scruple of conscience | beside habere conscienciam super; C note. Ruled 2026-12-29 (coordinator, delegated; *Nova praevaricantia mandatorum* wave 2, proposed by the translator). |
+| laxare (membra) | loosen | the laxare rows (loose, let loose) are of powers; C note. Ruled 2026-12-29 (coordinator, delegated; *Nova praevaricantia mandatorum* wave 2, proposed by the translator). |
+| fantastice | fancifully | adverb; the fantasticus row (imaginary, phantastic) has none. Ruled 2026-12-29 (coordinator, delegated; *Nova praevaricantia mandatorum* wave 2, proposed by the translator). |
+| novicius | novice | Christ's disciples as the novices of his order; no row. Ruled 2026-12-29 (coordinator, delegated; *Nova praevaricantia mandatorum* wave 2, proposed by the translator). |
+| elicere (a conclusion) | gather, draw out | the elicere row (elicit) is of an act of the will. Ruled 2026-12-29 (coordinator, delegated; *Nova praevaricantia mandatorum* wave 2, proposed by the translator). |
+| regia secta | the royal sect | Christ's, on the pattern of the king's highway; C note. Ruled 2026-12-29 (coordinator, delegated; *Nova praevaricantia mandatorum* wave 2, proposed by the translator). |
+| regula saracenica | Saracen rule | as secta saracenica in Ord. frat.; C note. Ruled 2026-12-29 (coordinator, delegated; *Nova praevaricantia mandatorum* wave 2, proposed by the translator). |
+| evagancia | straying | no row. Ruled 2026-12-29 (coordinator, delegated; *Nova praevaricantia mandatorum* wave 2, proposed by the translator). |
+| pausacio; pausare | pause | the rest of souls in purgatory; kept apart from requies rest and dormicio sleeping. Ruled 2026-12-29 (coordinator, delegated; *Nova praevaricantia mandatorum* wave 2, proposed by the translator). |
+| forum (indulgenciarum) | market | not the court of the forum rows; C note. Ruled 2026-12-29 (coordinator, delegated; *Nova praevaricantia mandatorum* wave 2, proposed by the translator). |
+| expectacio (beatitudinis) | awaiting | no row. Ruled 2026-12-29 (coordinator, delegated; *Nova praevaricantia mandatorum* wave 2, proposed by the translator). |
+| fastidium | weariness | God's dealing with each person directly; no row. Ruled 2026-12-29 (coordinator, delegated; *Nova praevaricantia mandatorum* wave 2, proposed by the translator). |
+| mercandia (plural) | tradings | by the mercandia row (trading). Ruled 2026-12-29 (coordinator, delegated; *Nova praevaricantia mandatorum* wave 2, proposed by the translator). |
 | inveccio; invehere | invective; inveigh | the critics' speech against the orders; keeps the pair of noun and verb. Ruled 2026-12-29 (coordinator, delegated; *Ordinatione fratrum* wave 1, proposed by the translator). |
 | commissura | piece | Douay's word in Luke 5:36 and Matt. 9:16, kept in the comment. Ruled 2026-12-29 (coordinator, delegated; *Ordinatione fratrum* wave 1, proposed by the translator). |
 | altrinsecus | on both sides | both the old order and the new are lost; C note. Ruled 2026-12-29 (coordinator, delegated; *Ordinatione fratrum* wave 1, proposed by the translator). |

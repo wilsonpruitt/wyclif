@@ -61,6 +61,7 @@ construal ("Buddensieg's summary").
 
    Wave lines (added by coord.py):
    **Wave 1 (01–04):** *servancia* keeping against *observancia* observance; *decalogus* decalogue; *mitigare* (love) slacken; *gratis* wantonly; *superstes* a living man (C note); *morula* little while; *satrapa* satrap; *obligaciones* bonds in Ps. 124:5, obligations in the comment; the pope tried commandment by commandment in ch. 4.
+   **Wave 2 (05–08):** *basilica* basilica (the building, against *ecclesia* church); *appropriacio* appropriation; *conscienciam habere* have a scruple; *forum* (of indulgences) market; *pausare / pausacio* pause, *requies* rest; *sentencia* teaching or sense, C note; 138.18 with Ash *vel legem suam*, T note.
 
 ## The job
 
