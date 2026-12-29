@@ -12,3 +12,4 @@
 - Printer's fault found in wave 1: 298.8–9 *cum isti sadul-/terinis* for *istis adulterinis*; T note in 01, translated as corrected.
 - Wave 1 (01–06) DONE and read 2026-12-29 (292k), no change wanted. For the ledger checker: 01 headnote says of Netter's *Doctrinale* chs. 23–24 "We have not read them"; read them or reword.
 - Wave 2 (07–12) out.
+- Wave 2 (07–12) DONE and read 2026-12-29 (222k), no change; the tract is translated. Out: connectives (Sonnet) and ledger check (Opus), W = all, paired with tract 8.

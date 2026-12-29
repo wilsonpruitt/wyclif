@@ -61,7 +61,7 @@ And thirdly it seems that this bodily alms is to be ministered neither to the [f
 
 [^3]: **T/C.** *Curatis forinsecis*: men abroad who hold English cures. *Repensionis debite* is genitive, so the print says that they are unfit to receive a due repayment; "unfit to make due repayment", the *rependent* of 311.22, may be the sense wanted. With one manuscript we translate the print. *Prepositi* covers pope, cardinals and curates.
 
-[^4]: **S/C/T.** 2 Thess. 3:10, "if any man will not work, neither let him eat"; Wyclif's wording is his own. "In the name of the Lord" is from vv. 6 and 12. *Indigeno*: "native", against the *curatis forinsecis* of the first point; *indigno*, "unworthy", would also give a sense. *Suffragia* here are material aids, not prayers.
+[^4]: **S/C/T.** 2 Thess. 3:10, "if any man will not work, neither let him eat"; Wyclif's wording is his own. "In the name of the Lord" is from v. 6. *Indigeno*: "native", against the *curatis forinsecis* of the first point; *indigno*, "unworthy", would also give a sense. *Suffragia* here are material aids, not prayers.
 
 [^5]: **R/C.** For the wealth of the friars Buddensieg refers to p. 47 above, in *De fundatione sectarum* (LEDGER QG09-1). The friars are named apart from "these new sects", though elsewhere they are one of them.
 
