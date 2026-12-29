@@ -106,6 +106,11 @@ META = {  # per volume: what the scaffold cannot derive
                              label='De triplici vinculo amoris', pilot='pilots/wyc-ecclesia-01a.md',
                              # Polemical Works I, tract 4 (pp. 161-198), ten chapters; scrambled colophon in the column, p. 198
                              sidenotes=False),
+    'septem-donis': dict(work_la='De septem donis spiritus sancti', work_en='On the Seven Gifts of the Holy Spirit',
+                         short='De sept. don.', editor='Rudolf Buddensieg', year=1883,
+                         label='De septem donis Spiritus sancti', pilot='pilots/wyc-ecclesia-01a.md',
+                         # Polemical Works I, tract 5 (pp. 208-230), nine chapters; scrambled colophon in the column, p. 230
+                         sidenotes=False),
     'civ-dom-3a': dict(work_la='Tractatus de civili dominio, liber tercius', work_en='On Civil Lordship, Book III',
                        short='De civ. dom. III', editor='Johann Loserth', year=1903, label='De civili dominio III',
                        pilot='pilots/wyc-ecclesia-01a.md',
