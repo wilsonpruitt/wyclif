@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+1.1	653	0	SUB	bt=JOHANNIS WICLIF DE | fordham= | vote=be
+1.2	653	43	SUB	bt=militancium | fordham= | vote=mi 1 litancium
+1.3	654	129	SUB	bt=locorum | fordham= | vote=corum
+1.4	668	83	SUB	bt=no(ce)ndi | fordham= | vote=nofceindi
+1.5	669	1	SUB	bt=VII. | fordham= | vote=uel
+1.6	672	87	BT-ONLY	bt=Si | fordham= | vote=
+1.7	674	184	SUB	bt=paparum | fordham= | vote=pa20 parum
+1.8	687	138	SUB	bt=d(u)cere | fordham= | vote=dicere

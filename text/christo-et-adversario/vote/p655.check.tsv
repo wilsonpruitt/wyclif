@@ -1,0 +1,22 @@
+pos	rule	forms	support	voters	resolution
+8	R2	latinworks29wycl=docere | 11663456bsb=docere | johnwiclifspole00wyclgoog=doapostolus | johnwiclifspole02wyclgoog=docere | johnwiclifspolem02wycluoft=docere | polemicalworksin02wycl=docere		6	accept
+9	R2	latinworks29wycl=apostolus | 11663456bsb=apostolus | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=apostolus | johnwiclifspolem02wycluoft=apostolus | polemicalworksin02wycl=apostolus		6	accept
+12	R3a	latinworks29wycl=cum | 11663456bsb=cum | johnwiclifspole00wyclgoog=eum | johnwiclifspole02wyclgoog=cum | johnwiclifspolem02wycluoft=cum | polemicalworksin02wycl=cum		6	accept
+15	R3a	latinworks29wycl=imus | 11663456bsb=unus | johnwiclifspole00wyclgoog=unus | johnwiclifspole02wyclgoog=unus | johnwiclifspolem02wycluoft=unus | polemicalworksin02wycl=uiius		6	accept
+19	R3a	latinworks29wycl=unum | 11663456bsb=unum | johnwiclifspole00wyclgoog=imum | johnwiclifspole02wyclgoog=unum | johnwiclifspolem02wycluoft=unum | polemicalworksin02wycl=umim		6	accept
+41	R3a	latinworks29wycl=dominus | 11663456bsb=dominus | johnwiclifspole00wyclgoog=minus | johnwiclifspole02wyclgoog=dozninus | johnwiclifspolem02wycluoft=dominus | polemicalworksin02wycl=dominus		6	accept
+42	R3a	latinworks29wycl=iesus | 11663456bsb=tesus | johnwiclifspole00wyclgoog=lesus | johnwiclifspole02wyclgoog=lesus | johnwiclifspolem02wycluoft=lesus | polemicalworksin02wycl=lesus		6	accept
+43	R5a	latinworks29wycl=cristus | 11663456bsb=cristus | johnwiclifspole00wyclgoog=cristus | johnwiclifspole02wyclgoog=cristus | johnwiclifspolem02wycluoft=cristus | polemicalworksin02wycl=cristus		6	accept
+59	R2	latinworks29wycl=facit | 11663456bsb=facit | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=facit | johnwiclifspolem02wycluoft=facit | polemicalworksin02wycl=facit		6	accept
+67	R2	latinworks29wycl=principes | 11663456bsb=principes | johnwiclifspole00wyclgoog=prinlicet | johnwiclifspole02wyclgoog=principesy | johnwiclifspolem02wycluoft=principes | polemicalworksin02wycl=principes		6	accept
+68	R2	latinworks29wycl=licet | 11663456bsb=licet | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=licet | johnwiclifspolem02wycluoft=licet | polemicalworksin02wycl=licet		6	accept
+76	R3a	latinworks29wycl=prouincias | 11663456bsb=pro | johnwiclifspole00wyclgoog=probcias | johnwiclifspole02wyclgoog=proieiuincias | johnwiclifspolem02wycluoft=prouincias | polemicalworksin02wycl=proiuincias		6	accept
+83	R5a	latinworks29wycl=antiocho | 11663456bsb=antiocho | johnwiclifspole00wyclgoog=antiocho | johnwiclifspole02wyclgoog=antiocho | johnwiclifspolem02wycluoft=antiocho | polemicalworksin02wycl=antiocho		6	accept
+86	R6a	latinworks29wycl=macc29 | 11663456bsb=mace | johnwiclifspole00wyclgoog=acc | johnwiclifspole02wyclgoog=macc | johnwiclifspolem02wycluoft=macc | polemicalworksin02wycl=macc		6	accept
+95	R2	latinworks29wycl=in | 11663456bsb=in | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=in | johnwiclifspolem02wycluoft=in | polemicalworksin02wycl=in		6	accept
+96	R5a	latinworks29wycl=grecia | 11663456bsb=grecia | johnwiclifspole00wyclgoog=grecia | johnwiclifspole02wyclgoog=grecia | johnwiclifspolem02wycluoft=grecia | polemicalworksin02wycl=grecia		6	accept
+109	R5a	latinworks29wycl=grecam | 11663456bsb=grecam | johnwiclifspole00wyclgoog=grecam | johnwiclifspole02wyclgoog=grecam | johnwiclifspolem02wycluoft=grecam | polemicalworksin02wycl=grecam		6	accept
+117	R2	latinworks29wycl=generalius | 11663456bsb=generalius | johnwiclifspole00wyclgoog=mralius | johnwiclifspole02wyclgoog=generalius | johnwiclifspolem02wycluoft=generalius | polemicalworksin02wycl=generalius		6	accept
+126	R5a	latinworks29wycl=baptismalis | 11663456bsb=baptismalis | johnwiclifspole00wyclgoog=baptismalis | johnwiclifspole02wyclgoog=baptismalis | johnwiclifspolem02wycluoft=baptismalis | polemicalworksin02wycl=baptismalis		6	accept
+137	R3a	latinworks29wycl=uiantis34 | 11663456bsb=uiantis | johnwiclifspole00wyclgoog=nantis | johnwiclifspole02wyclgoog=uiantis | johnwiclifspolem02wycluoft=uiantis | polemicalworksin02wycl=uiantis		6	accept
+139	R3a	latinworks29wycl=gracia | 11663456bsb=eracia | johnwiclifspole00wyclgoog=gracia | johnwiclifspole02wyclgoog=gracia | johnwiclifspolem02wycluoft=gracia | polemicalworksin02wycl=gracia		6	accept

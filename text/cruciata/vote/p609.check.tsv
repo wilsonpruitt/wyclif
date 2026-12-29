@@ -1,0 +1,14 @@
+pos	rule	forms	support	voters	resolution
+13	HEAD	CAP. VI.1			plate
+20	R2	latinworks29wycl=iapa | 11663456bsb=papa | johnwiclifspole00wyclgoog=papa | johnwiclifspole02wyclgoog=papa | johnwiclifspolem02wycluoft=iapa | polemicalworksin02wycl=papa		6	accept
+29	R5a	latinworks29wycl=cristum | 11663456bsb=cristum | johnwiclifspole00wyclgoog=cristum | johnwiclifspole02wyclgoog=cristum | johnwiclifspolem02wycluoft=cristum | polemicalworksin02wycl=cristum		6	accept
+48	R5a	latinworks29wycl=cristus | 11663456bsb=cristus | johnwiclifspole00wyclgoog=cristus | johnwiclifspole02wyclgoog=cristus | johnwiclifspolem02wycluoft=cristus | polemicalworksin02wycl=cristus		6	accept
+51	R3a	latinworks29wycl=non | 11663456bsb=non | johnwiclifspole00wyclgoog=poterat | johnwiclifspole02wyclgoog=non | johnwiclifspolem02wycluoft=non | polemicalworksin02wycl=non		6	accept
+52	R2	latinworks29wycl=poterat4 | 11663456bsb=poterat | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=poterat | johnwiclifspolem02wycluoft=poterat | polemicalworksin02wycl=poterat		6	accept
+54	R5a	latinworks29wycl=petrum | 11663456bsb=petrum | johnwiclifspole00wyclgoog=petrum | johnwiclifspole02wyclgoog=petrum | johnwiclifspolem02wycluoft=petrum | polemicalworksin02wycl=petrum		6	accept
+60	R2	latinworks29wycl=ut | 11663456bsb=ut | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=ut | johnwiclifspolem02wycluoft=ut | polemicalworksin02wycl=ut		6	accept
+63	R2	latinworks29wycl=16a | 11663456bsb=16 | johnwiclifspole00wyclgoog=16 | johnwiclifspole02wyclgoog=16 | johnwiclifspolem02wycluoft=16 | polemicalworksin02wycl=ig		6	accept
+76	DEL	latinworks29wycl=h | 11663456bsb=∅ | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=∅		6	accept
+82	R6a	latinworks29wycl=iupetrus | 11663456bsb=petrus | johnwiclifspole00wyclgoog=petnis | johnwiclifspole02wyclgoog=petrus | johnwiclifspolem02wycluoft=petrus | polemicalworksin02wycl=petrus		6	accept
+109	R3a	latinworks29wycl=quodi | 11663456bsb=quoc | johnwiclifspole00wyclgoog=quod | johnwiclifspole02wyclgoog=quod | johnwiclifspolem02wycluoft=quod | polemicalworksin02wycl=quod		6	accept
+113	R2	latinworks29wycl=uixiti | 11663456bsb=uixit | johnwiclifspole00wyclgoog=uodlx | johnwiclifspole02wyclgoog=uixit | johnwiclifspolem02wycluoft=uixit | polemicalworksin02wycl=uixit		6	accept

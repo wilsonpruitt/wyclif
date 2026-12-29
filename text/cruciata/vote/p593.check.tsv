@@ -1,0 +1,27 @@
+pos	rule	forms	support	voters	resolution
+1	R5a	latinworks29wycl=cristus | 11663456bsb=cristus | johnwiclifspole00wyclgoog=cristus | johnwiclifspolem02wycluoft=cristus | polemicalworksin02wycl=cristus		5	accept
+10	R2	latinworks29wycl=ecclesie | 11663456bsb=ecclesie | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=ecclesie | johnwiclifspolem02wycluoft=ecclesie | polemicalworksin02wycl=ecclesie		6	accept
+18	R3a	latinworks29wycl=nec | 11663456bsb=nec | johnwiclifspole00wyclgoog=nec | johnwiclifspole02wyclgoog=nec | johnwiclifspolem02wycluoft=nec | polemicalworksin02wycl=nee		6	accept
+21	R3a	latinworks29wycl=eti | 11663456bsb=et | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=et | johnwiclifspolem02wycluoft=et | polemicalworksin02wycl=et		6	accept
+30	R4a	latinworks29wycl=ioh | 11663456bsb=ioh | johnwiclifspole02wyclgoog=loh | johnwiclifspolem02wycluoft=loh | polemicalworksin02wycl=loh		5	accept
+31	R3a	latinworks29wycl=5 | 11663456bsb=549 | johnwiclifspole00wyclgoog=5 | johnwiclifspole02wyclgoog=5 | johnwiclifspolem02wycluoft=5 | polemicalworksin02wycl=5		6	accept
+32	DEL	latinworks29wycl=g | 11663456bsb=∅ | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=∅		6	accept
+34	R5a	latinworks29wycl=cristus | 11663456bsb=cristus | johnwiclifspole00wyclgoog=cristus | johnwiclifspole02wyclgoog=cristus | johnwiclifspolem02wycluoft=cristus | polemicalworksin02wycl=cristus		6	accept
+42	R2	latinworks29wycl=facere | 11663456bsb=facere | johnwiclifspole00wyclgoog=niai | johnwiclifspole02wyclgoog=facere | johnwiclifspolem02wycluoft=facere | polemicalworksin02wycl=facere		6	accept
+43	R2	latinworks29wycl=nisi | 11663456bsb=nisi | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=nisi | johnwiclifspolem02wycluoft=nisi | polemicalworksin02wycl=nisi		6	accept
+51	R3a	latinworks29wycl=est | 11663456bsb=est | johnwiclifspole00wyclgoog=negatiua | johnwiclifspole02wyclgoog=est | johnwiclifspolem02wycluoft=est | polemicalworksin02wycl=est		6	accept
+52	R2	latinworks29wycl=negatiua5i | 11663456bsb=negatiua | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=negatiua | johnwiclifspolem02wycluoft=negatiua | polemicalworksin02wycl=negatiua		6	accept
+61	R2	latinworks29wycl=fidei | 11663456bsb=fidei | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=fidei | johnwiclifspolem02wycluoft=fidei | polemicalworksin02wycl=fidei		6	accept
+83	R2	latinworks29wycl=noster | 11663456bsb=noster | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=noster | johnwiclifspolem02wycluoft=noster | polemicalworksin02wycl=noster		6	accept
+93	R2	latinworks29wycl=suum | 11663456bsb=suum | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=suum | johnwiclifspolem02wycluoft=suum | polemicalworksin02wycl=suum		6	accept
+101	R2	latinworks29wycl=quod | 11663456bsb=quod | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=quod | johnwiclifspolem02wycluoft=quod | polemicalworksin02wycl=quod		6	accept
+110	R3a	latinworks29wycl=predicacionibus | 11663456bsb=predicacionibus | johnwiclifspole00wyclgoog=prediccionibus | johnwiclifspole02wyclgoog=predicacionibus | johnwiclifspolem02wycluoft=predicacionibus | polemicalworksin02wycl=predicacionibus		6	accept
+119	R2	latinworks29wycl=sunt | 11663456bsb=sunt | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=8unt | johnwiclifspolem02wycluoft=sunt | polemicalworksin02wycl=sunt		6	accept
+128	R2	latinworks29wycl=ablata | 11663456bsb=ablata | johnwiclifspole00wyclgoog=tbuta | johnwiclifspole02wyclgoog=ablata | johnwiclifspolem02wycluoft=ablata | polemicalworksin02wycl=ablata		6	accept
+148	R2	latinworks29wycl=et | 11663456bsb=et | johnwiclifspole00wyclgoog=et | johnwiclifspole02wyclgoog=t | johnwiclifspolem02wycluoft=et | polemicalworksin02wycl=et		6	accept
+155	R2	latinworks29wycl=nostrates | 11663456bsb=nostrates | johnwiclifspole00wyclgoog=notartea | johnwiclifspole02wyclgoog=nostrates | johnwiclifspolem02wycluoft=nostrates | polemicalworksin02wycl=nostrates		6	accept
+166	R3a	latinworks29wycl=quam | 11663456bsb=quam | johnwiclifspole00wyclgoog=consensu | johnwiclifspole02wyclgoog=quam | johnwiclifspolem02wycluoft=quam | polemicalworksin02wycl=quam		6	accept
+167	R2	latinworks29wycl=consensu2 | 11663456bsb=consensu | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=consensu | johnwiclifspolem02wycluoft=consensu | polemicalworksin02wycl=consensu		6	accept
+168	DEL	latinworks29wycl=h | 11663456bsb=∅ | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=∅		6	accept
+174	THIN	latinworks29wycl=rincipium		1	plate
+175	EDGE	latinworks29wycl=augustini		1	accept

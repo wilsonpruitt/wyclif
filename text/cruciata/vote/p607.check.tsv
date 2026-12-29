@@ -1,0 +1,27 @@
+pos	rule	forms	support	voters	resolution
+6	R2	latinworks29wycl=quod | 11663456bsb=quod | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=quod | johnwiclifspolem02wycluoft=quod | polemicalworksin02wycl=quod		6	accept
+14	R2	latinworks29wycl=persona | 11663456bsb=persona | johnwiclifspole00wyclgoog=perex | johnwiclifspole02wyclgoog=persona | johnwiclifspolem02wycluoft=persona | polemicalworksin02wycl=persona		6	accept
+15	R2	latinworks29wycl=ex | 11663456bsb=ex | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=ex | johnwiclifspolem02wycluoft=ex | polemicalworksin02wycl=ex		6	accept
+24	R2	latinworks29wycl=huiusmodi | 11663456bsb=huiusmodi | johnwiclifspole00wyclgoog=kdusmodi | johnwiclifspole02wyclgoog=huiusmodi | johnwiclifspolem02wycluoft=huiusmodi | polemicalworksin02wycl=huiusmodi		6	accept
+36	R2	latinworks29wycl=uexm | 11663456bsb=rex | johnwiclifspole00wyclgoog=rex | johnwiclifspole02wyclgoog=rex | johnwiclifspolem02wycluoft=rex | polemicalworksin02wycl=rex		6	accept
+41	R6a	latinworks29wycl=sangwinum | 11663456bsb=sangwinum | johnwiclifspole00wyclgoog=8ingrinum | johnwiclifspole02wyclgoog=eangwinum | johnwiclifspolem02wycluoft=sangwinum | polemicalworksin02wycl=sangwinum		6	accept
+49	R2	latinworks29wycl=edificacio | 11663456bsb=edificacio | johnwiclifspole00wyclgoog=edifuit | johnwiclifspole02wyclgoog=edificacio | johnwiclifspolem02wycluoft=edificacio | polemicalworksin02wycl=edificacio		6	accept
+50	R2	latinworks29wycl=fuit | 11663456bsb=fuit | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=fuit | johnwiclifspolem02wycluoft=fuit | polemicalworksin02wycl=fuit		6	accept
+58	R2	latinworks29wycl=quod | 11663456bsb=quod | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=quod | johnwiclifspolem02wycluoft=quod | polemicalworksin02wycl=quod		6	accept
+60	R5a	latinworks29wycl=irregularius | 11663456bsb=irregularius | johnwiclifspole00wyclgoog=irregularius | johnwiclifspole02wyclgoog=irregularius | johnwiclifspolem02wycluoft=irregularius | polemicalworksin02wycl=irregularius		6	accept
+66	R2	latinworks29wycl=sunt | 11663456bsb=sunt | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=sunt | johnwiclifspolem02wycluoft=sunt | polemicalworksin02wycl=sunt		6	accept
+74	R2	latinworks29wycl=enim | 11663456bsb=enim | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=enim | johnwiclifspolem02wycluoft=enim | polemicalworksin02wycl=enim		6	accept
+83	R2	latinworks29wycl=racionem | 11663456bsb=racionem | johnwiclifspole00wyclgoog=nuiooem | johnwiclifspole02wyclgoog=racionem | johnwiclifspolem02wycluoft=racionem | polemicalworksin02wycl=racionem		6	accept
+91	R3a	latinworks29wycl=grauius | 11663456bsb=grayius | johnwiclifspole00wyclgoog=grauius | johnwiclifspole02wyclgoog=grauius | johnwiclifspolem02wycluoft=grauius | polemicalworksin02wycl=gradus		6	accept
+100	THIN	latinworks29wycl=49		1	plate
+101	THIN	latinworks29wycl=sangwinum50		1	plate
+102	THIN	latinworks29wycl=eciam5i		1	plate
+106	R3a	latinworks29wycl=ad | 11663456bsb=ad | johnwiclifspole00wyclgoog=uindictam | johnwiclifspole02wyclgoog=ad | johnwiclifspolem02wycluoft=ad | polemicalworksin02wycl=ad		6	accept
+107	R2	latinworks29wycl=uindictam52 | 11663456bsb=uindictam | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=uindictam | johnwiclifspolem02wycluoft=uindictam | polemicalworksin02wycl=uindictam		6	accept
+116	R2	latinworks29wycl=osubditi | 11663456bsb=subditi | johnwiclifspole00wyclgoog=inbditi | johnwiclifspole02wyclgoog=9ubditi | johnwiclifspolem02wycluoft=subditi | polemicalworksin02wycl=osubditi		6	accept
+117	R2	latinworks29wycl=renuunt55 | 11663456bsb=renuunt | johnwiclifspole00wyclgoog=renuunt | johnwiclifspole02wyclgoog=renuimt | johnwiclifspolem02wycluoft=renuunt | polemicalworksin02wycl=renuunt		6	accept
+140	R3a	latinworks29wycl=nec | 11663456bsb=nec | johnwiclifspole00wyclgoog=nec | johnwiclifspole02wyclgoog=nec | johnwiclifspolem02wycluoft=nec | polemicalworksin02wycl=nee		6	accept
+145	R3a	latinworks29wycl=personarum | 11663456bsb=personarum | johnwiclifspole00wyclgoog=peronarum | johnwiclifspole02wyclgoog=perbonarum | johnwiclifspolem02wycluoft=personarum | polemicalworksin02wycl=personarum		6	accept
+173	EDGE	latinworks29wycl=53		1	accept
+174	EDGE	latinworks29wycl=predicare		1	accept
+175	EDGE	latinworks29wycl=et		1	accept

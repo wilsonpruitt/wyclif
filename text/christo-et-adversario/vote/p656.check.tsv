@@ -1,0 +1,24 @@
+pos	rule	forms	support	voters	resolution
+0	HEAD	CAP. II.1			plate
+11	R2	latinworks29wycl=ecclesia | 11663456bsb=ecclesia | johnwiclifspole00wyclgoog=eeolei | johnwiclifspole02wyclgoog=ecclesia | johnwiclifspolem02wycluoft=ecclesia | polemicalworksin02wycl=ecclesia		6	accept
+12	R2	latinworks29wycl=esse | 11663456bsb=esse | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=esse | johnwiclifspolem02wycluoft=esse | polemicalworksin02wycl=esse		6	accept
+21	R2	latinworks29wycl=quatuor | 11663456bsb=quatuor | johnwiclifspole00wyclgoog=quatin | johnwiclifspole02wyclgoog=quatuor | johnwiclifspolem02wycluoft=quatuor | polemicalworksin02wycl=quatuor		6	accept
+22	R2	latinworks29wycl=secte | 11663456bsb=secte | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=secte | johnwiclifspolem02wycluoft=secte | polemicalworksin02wycl=secte		6	accept
+30	R2	latinworks29wycl=cessare | 11663456bsb=cessare | johnwiclifspole00wyclgoog=ceflsai | johnwiclifspole02wyclgoog=cessare | johnwiclifspolem02wycluoft=cessare | polemicalworksin02wycl=cessare		6	accept
+44	R2	latinworks29wycl=clerus | 11663456bsb=clerus | johnwiclifspole00wyclgoog=clen | johnwiclifspole02wyclgoog=clerus | johnwiclifspolem02wycluoft=clerus | polemicalworksin02wycl=clerus		6	accept
+57	R2	latinworks29wycl=dominio | 11663456bsb=dominio | johnwiclifspole00wyclgoog=dc | johnwiclifspole02wyclgoog=dominio | johnwiclifspolem02wycluoft=dominio | polemicalworksin02wycl=dominio		6	accept
+67	R2	latinworks29wycl=regula | 11663456bsb=regula | johnwiclifspole00wyclgoog=n | johnwiclifspole02wyclgoog=regula | johnwiclifspolem02wycluoft=regula | polemicalworksin02wycl=regula		6	accept
+76	R2	latinworks29wycl=cuius | 11663456bsb=cuius | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=cuius | johnwiclifspolem02wycluoft=cuius | polemicalworksin02wycl=cuius		6	accept
+85	R2	latinworks29wycl=eius | 11663456bsb=eius | johnwiclifspole00wyclgoog=eio | johnwiclifspole02wyclgoog=eiu | johnwiclifspolem02wycluoft=eiuso | polemicalworksin02wycl=eius		6	accept
+93	R3a	latinworks29wycl=canonici | 11663456bsb=canonici | johnwiclifspole00wyclgoog=et | johnwiclifspole02wyclgoog=canonici | johnwiclifspolem02wycluoft=canonici | polemicalworksin02wycl=canonici		6	accept
+96	R3a	latinworks29wycl=fingitur | 11663456bsb=fingitur | johnwiclifspole00wyclgoog=fingitur | johnwiclifspole02wyclgoog=fingitur | johnwiclifspolem02wycluoft=fingitur | polemicalworksin02wycl=lingitur		6	accept
+101	R2	latinworks29wycl=sacerdotibus | 11663456bsb=sacerdotibus | johnwiclifspole00wyclgoog=aaon | johnwiclifspole02wyclgoog=sacerdotibus | johnwiclifspolem02wycluoft=sacerdotibus | polemicalworksin02wycl=sacerdotibus		6	accept
+110	R2	latinworks29wycl=concordantem | 11663456bsb=concordantem | johnwiclifspole00wyclgoog=coneoi | johnwiclifspole02wyclgoog=concordantem | johnwiclifspolem02wycluoft=concordantem | polemicalworksin02wycl=concordantem		6	accept
+119	R2	latinworks29wycl=ritibus | 11663456bsb=ritibus | johnwiclifspole00wyclgoog=ritibai | johnwiclifspole02wyclgoog=ritibus | johnwiclifspolem02wycluoft=ritibus | polemicalworksin02wycl=ritibus		6	accept
+120	R2	latinworks29wycl=et | 11663456bsb=et | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=et | johnwiclifspolem02wycluoft=et | polemicalworksin02wycl=et		6	accept
+121	R2	latinworks29wycl=aliis | 11663456bsb=aliis | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=aliis | johnwiclifspolem02wycluoft=aliis | polemicalworksin02wycl=aliis		6	accept
+129	R3	latinworks29wycl=secta | 11663456bsb=secta | johnwiclifspole00wyclgoog=seell | johnwiclifspole02wyclgoog=sectas | johnwiclifspolem02wycluoft=sectas | polemicalworksin02wycl=secta		6	plate
+131	R3a	latinworks29wycl=in | 11663456bsb=in | johnwiclifspole00wyclgoog=iu | johnwiclifspole02wyclgoog=in | johnwiclifspolem02wycluoft=in | polemicalworksin02wycl=in		6	accept
+133	R3a	latinworks29wycl=et | 11663456bsb=ed | johnwiclifspole00wyclgoog=et | johnwiclifspole02wyclgoog=et | johnwiclifspolem02wycluoft=et | polemicalworksin02wycl=et		6	accept
+139	R2	latinworks29wycl=sanctimoniales | 11663456bsb=sanctimoniales | johnwiclifspole00wyclgoog=sanclit | johnwiclifspole02wyclgoog=sanctimoniales | johnwiclifspolem02wycluoft=sanctimoniales | polemicalworksin02wycl=sanctimoniales		6	accept
+158	R2	latinworks29wycl=iesu | 11663456bsb=iesu | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=lesu | johnwiclifspolem02wycluoft=lesu | polemicalworksin02wycl=lesu		6	accept

@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks29wycl=be | polemicalworksin02wycl=be		2	accept
+1	THIN	latinworks29wycl=cristo | polemicalworksin02wycl=cristo		2	plate
+2	EDGE	latinworks29wycl=et | polemicalworksin02wycl=et		2	accept
+3	THIN	latinworks29wycl=suo1 | polemicalworksin02wycl=suo		2	plate
+4	THIN	latinworks29wycl=aduersario2 | polemicalworksin02wycl=aduebsario		2	plate
+5	THIN	latinworks29wycl=anticristo3 | polemicalworksin02wycl=anticristof		2	plate
+14	R6a	latinworks29wycl=wymef4 | 11663456bsb=wyklef4 | johnwiclifspolem02wycluoft=wyklef | polemicalworksin02wycl=wyklef		4	accept
+15	HEAD	CAP. I.			plate
+17	R3	latinworks29wycl=5 | 11663456bsb=∅ | johnwiclifspolem02wycluoft=psecundum | polemicalworksin02wycl=11		4	plate
+18	R2	latinworks29wycl=secundum | 11663456bsb=secundum | johnwiclifspole00wyclgoog=secundum | johnwiclifspole02wyclgoog=secundum | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=secundum		6	accept
+25	R3a	latinworks29wycl=et | 11663456bsb=et | johnwiclifspole00wyclgoog=i | johnwiclifspole02wyclgoog=et | johnwiclifspolem02wycluoft=et | polemicalworksin02wycl=et		6	accept
+36	R3a	latinworks29wycl=mi | 11663456bsb=militancium | johnwiclifspole00wyclgoog=mi | johnwiclifspole02wyclgoog=mi | johnwiclifspolem02wycluoft=mi | polemicalworksin02wycl=mi		6	accept
+37	DEL	latinworks29wycl=1 | 11663456bsb=∅ | johnwiclifspole00wyclgoog=1 | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=∅		6	plate
+38	R2	latinworks29wycl=litancium | 11663456bsb=∅ | johnwiclifspole00wyclgoog=litancium | johnwiclifspole02wyclgoog=litancium | johnwiclifspolem02wycluoft=litancium | polemicalworksin02wycl=litancium		6	accept

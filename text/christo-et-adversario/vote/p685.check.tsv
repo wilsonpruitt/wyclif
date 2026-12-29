@@ -1,0 +1,117 @@
+pos	rule	forms	support	voters	resolution
+15	R2	latinworks29wycl=et | 11663456bsb=kit | johnwiclifspole00wyclgoog=et | johnwiclifspole02wyclgoog=et | johnwiclifspolem02wycluoft=et | polemicalworksin02wycl=et		6	accept
+17	R2	latinworks29wycl=magister | 11663456bsb=magister | johnwiclifspole00wyclgoog=magister | johnwiclifspole02wyclgoog=magister | johnwiclifspolem02wycluoft=magister | polemicalworksin02wycl=ina2ister		6	accept
+34	R2	latinworks29wycl=papa | 11663456bsb=papa | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=papa | johnwiclifspolem02wycluoft=papa | polemicalworksin02wycl=papa		6	accept
+60	R2	latinworks29wycl=istis | 11663456bsb=istis | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=istis | johnwiclifspolem02wycluoft=istis | polemicalworksin02wycl=istis		6	accept
+66	R3a	latinworks29wycl=ii26 | 11663456bsb=ii | johnwiclifspole00wyclgoog=11 | johnwiclifspole02wyclgoog=11 | johnwiclifspolem02wycluoft=11 | polemicalworksin02wycl=11		6	accept
+69	R2	latinworks29wycl=quod | 11663456bsb=quod | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=quod | johnwiclifspolem02wycluoft=quod | polemicalworksin02wycl=quod		6	accept
+72	R3a	latinworks29wycl=supra | 11663456bsb=supra | johnwiclifspole00wyclgoog=supra | johnwiclifspole02wyclgoog=supra | johnwiclifspolem02wycluoft=supra | polemicalworksin02wycl=suina		6	accept
+73	R5a	latinworks29wycl=cristum | 11663456bsb=cristum | johnwiclifspole00wyclgoog=cristum | johnwiclifspole02wyclgoog=cristum | johnwiclifspolem02wycluoft=cristum | polemicalworksin02wycl=cristum		6	accept
+74	R5a	latinworks29wycl=cristus | 11663456bsb=cristus | johnwiclifspole00wyclgoog=cristus | johnwiclifspole02wyclgoog=cristus | johnwiclifspolem02wycluoft=cristus | polemicalworksin02wycl=cristus		6	accept
+77	R2	latinworks29wycl=zohabuit | 11663456bsb=70habuit | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=habuit | johnwiclifspolem02wycluoft=habuit | polemicalworksin02wycl=hiabuit		6	accept
+104	R2	latinworks29wycl=si | 11663456bsb=si | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=si | johnwiclifspolem02wycluoft=si | polemicalworksin02wycl=si		6	accept
+114	R2	latinworks29wycl=in | 11663456bsb=in | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=in | johnwiclifspolem02wycluoft=in | polemicalworksin02wycl=in		6	accept
+135	R3a	latinworks29wycl=super | 11663456bsb=super | johnwiclifspole00wyclgoog=super | johnwiclifspole02wyclgoog=super | johnwiclifspolem02wycluoft=super | polemicalworksin02wycl=suier		6	accept
+142	R2	latinworks29wycl=dominium | 11663456bsb=dominium | johnwiclifspole00wyclgoog=domisuper | johnwiclifspole02wyclgoog=dominium | johnwiclifspolem02wycluoft=dominium | polemicalworksin02wycl=dominium		6	accept
+143	R2	latinworks29wycl=super | 11663456bsb=super | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=super | johnwiclifspolem02wycluoft=super | polemicalworksin02wycl=super		6	accept
+146	R5a	latinworks29wycl=ecclessie | 11663456bsb=ecclessie | johnwiclifspole00wyclgoog=ecclessie | johnwiclifspole02wyclgoog=ecclessie | johnwiclifspolem02wycluoft=ecclessie | polemicalworksin02wycl=ecclessie		6	accept
+151	R4	latinworks29wycl=h | 11663456bsb=∅ | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=h | johnwiclifspolem02wycluoft=h | polemicalworksin02wycl=1		6	plate
+179	R2	latinworks29wycl=ipsum | 11663456bsb=ipsum | johnwiclifspole00wyclgoog=ipbuni | johnwiclifspole02wyclgoog=ipsum | johnwiclifspolem02wycluoft=ipsum | polemicalworksin02wycl=ipsum		6	accept
+188	R3a	latinworks29wycl=habuit | 11663456bsb=habuit | johnwiclifspole00wyclgoog=tabuit | johnwiclifspole02wyclgoog=habuit | johnwiclifspolem02wycluoft=habuit | polemicalworksin02wycl=habuit		6	accept
+197	THIN	latinworks29wycl=regni3		1	plate
+198	EDGE	latinworks29wycl=1		1	accept
+199	THIN	latinworks29wycl=m		1	plate
+200	EDGE	latinworks29wycl=10 | johnwiclifspolem02wycluoft=10		2	accept
+201	THIN	latinworks29wycl=k		1	plate
+202	THIN	latinworks29wycl=u		1	plate
+203	EDGE	latinworks29wycl=41		1	accept
+204	THIN	latinworks29wycl=u | johnwiclifspolem02wycluoft=u		2	plate
+205	EDGE	latinworks29wycl=20 | johnwiclifspolem02wycluoft=20		2	accept
+206	EDGE	latinworks29wycl=22 | johnwiclifspolem02wycluoft=22		2	accept
+207	EDGE	latinworks29wycl=ficticia | johnwiclifspolem02wycluoft=ficticia		2	accept
+208	THIN	latinworks29wycl=ai3cd | johnwiclifspolem02wycluoft=abcd		2	plate
+209	THIN	latinworks29wycl=fictica | johnwiclifspolem02wycluoft=fictica		2	plate
+210	THIN	latinworks29wycl=d | johnwiclifspolem02wycluoft=d		2	plate
+211	THIN	latinworks29wycl=23qiisabd5 | johnwiclifspolem02wycluoft=s		2	plate
+212	EDGE	latinworks29wycl=quin | johnwiclifspolem02wycluoft=quin		2	accept
+213	THIN	latinworks29wycl=c | johnwiclifspolem02wycluoft=c		2	plate
+214	THIN	latinworks29wycl=24 | johnwiclifspolem02wycluoft=4		2	plate
+215	EDGE	latinworks29wycl=cum | johnwiclifspolem02wycluoft=cum		2	accept
+216	THIN	latinworks29wycl=abcd | johnwiclifspolem02wycluoft=abcd		2	plate
+217	THIN	latinworks29wycl=omd		1	plate
+218	EDGE	latinworks29wycl=25		1	accept
+219	THIN	latinworks29wycl=ayostoyi		1	plate
+220	THIN	latinworks29wycl=abcd		1	plate
+221	THIN	latinworks29wycl=om | johnwiclifspolem02wycluoft=om		2	plate
+222	THIN	latinworks29wycl=82 | johnwiclifspolem02wycluoft=8		2	plate
+223	THIN	latinworks29wycl=2a | johnwiclifspolem02wycluoft=2		2	plate
+224	THIN	latinworks29wycl=acd8 | johnwiclifspolem02wycluoft=acd8		2	plate
+225	EDGE	latinworks29wycl=2 | johnwiclifspolem02wycluoft=2		2	accept
+226	THIN	latinworks29wycl=b | johnwiclifspolem02wycluoft=b		2	plate
+227	THIN	latinworks29wycl=27 | johnwiclifspolem02wycluoft=∅		2	plate
+228	EDGE	latinworks29wycl=non | johnwiclifspolem02wycluoft=non		2	accept
+229	THIN	latinworks29wycl=abcd8 | johnwiclifspolem02wycluoft=abcd8		2	plate
+230	THIN	latinworks29wycl=corr | johnwiclifspolem02wycluoft=eorr		2	plate
+231	THIN	latinworks29wycl=into | johnwiclifspolem02wycluoft=into		2	plate
+232	THIN	latinworks29wycl=the | johnwiclifspolem02wycluoft=the		2	plate
+233	EDGE	latinworks29wycl=text | johnwiclifspolem02wycluoft=text		2	accept
+234	THIN	latinworks29wycl=om | johnwiclifspolem02wycluoft=om		2	plate
+235	EDGE	latinworks29wycl=8 | johnwiclifspolem02wycluoft=8		2	accept
+236	THIN	latinworks29wycl=2s | johnwiclifspolem02wycluoft=∅		2	plate
+237	EDGE	latinworks29wycl=dominatur | johnwiclifspolem02wycluoft=dominatur		2	accept
+238	THIN	latinworks29wycl=abcd		1	plate
+239	THIN	latinworks29wycl=domineturd		1	plate
+240	EDGE	latinworks29wycl=29		1	accept
+241	EDGE	latinworks29wycl=supra		1	accept
+242	THIN	latinworks29wycl=acd8		1	plate
+243	EDGE	latinworks29wycl=super | johnwiclifspolem02wycluoft=super		2	accept
+244	THIN	latinworks29wycl=b | johnwiclifspolem02wycluoft=b		2	plate
+245	THIN	latinworks29wycl=30 | johnwiclifspolem02wycluoft=∅		2	plate
+246	EDGE	latinworks29wycl=quod | johnwiclifspolem02wycluoft=quod		2	accept
+247	EDGE	latinworks29wycl=a | johnwiclifspolem02wycluoft=a		2	accept
+248	EDGE	latinworks29wycl=quia | johnwiclifspolem02wycluoft=quia		2	accept
+249	THIN	latinworks29wycl=bcd8 | johnwiclifspolem02wycluoft=bcd8		2	plate
+250	THIN	latinworks29wycl=31 | johnwiclifspolem02wycluoft=∅		2	plate
+251	EDGE	latinworks29wycl=supra | johnwiclifspolem02wycluoft=supra		2	accept
+252	EDGE	latinworks29wycl=a | johnwiclifspolem02wycluoft=a		2	accept
+253	EDGE	latinworks29wycl=super | johnwiclifspolem02wycluoft=super		2	accept
+254	THIN	latinworks29wycl=bcd8 | johnwiclifspolem02wycluoft=bcd8		2	plate
+255	THIN	latinworks29wycl=32 | johnwiclifspolem02wycluoft=∅		2	plate
+256	EDGE	latinworks29wycl=acciperet | johnwiclifspolem02wycluoft=acciperet		2	accept
+257	THIN	latinworks29wycl=abcd | johnwiclifspolem02wycluoft=abcd		2	plate
+258	EDGE	latinworks29wycl=acciperetur | johnwiclifspolem02wycluoft=acciperetur		2	accept
+259	THIN	latinworks29wycl=833 | johnwiclifspolem02wycluoft=8		2	plate
+260	EDGE	latinworks29wycl=isto | johnwiclifspolem02wycluoft=isto		2	accept
+261	THIN	latinworks29wycl=a | johnwiclifspolem02wycluoft=a1b8		2	plate
+262	THIN	latinworks29wycl=ir8 | johnwiclifspolem02wycluoft=∅		2	plate
+263	EDGE	latinworks29wycl=iste | johnwiclifspolem02wycluoft=iste		2	accept
+264	THIN	latinworks29wycl=cd | johnwiclifspolem02wycluoft=cd		2	plate
+265	THIN	latinworks29wycl=34 | johnwiclifspolem02wycluoft=subreguhis		2	plate
+266	THIN	latinworks29wycl=subregulus | johnwiclifspolem02wycluoft=∅		2	plate
+267	THIN	latinworks29wycl=ab8 | johnwiclifspolem02wycluoft=ab8		2	plate
+268	THIN	latinworks29wycl=regiminibus | johnwiclifspolem02wycluoft=reiiminibus		2	plate
+269	THIN	latinworks29wycl=d | johnwiclifspolem02wycluoft=d		2	plate
+270	EDGE	latinworks29wycl=subregulis | johnwiclifspolem02wycluoft=subregulis		2	accept
+271	THIN	latinworks29wycl=035 | johnwiclifspolem02wycluoft=c		2	plate
+272	EDGE	latinworks29wycl=subditus | johnwiclifspolem02wycluoft=subditus		2	accept
+273	THIN	latinworks29wycl=acdd | johnwiclifspolem02wycluoft=acd8		2	plate
+274	EDGE	latinworks29wycl=subditis | johnwiclifspolem02wycluoft=subditis		2	accept
+275	THIN	latinworks29wycl=b | johnwiclifspolem02wycluoft=b		2	plate
+276	THIN	latinworks29wycl=30 | johnwiclifspolem02wycluoft=∅		2	plate
+277	EDGE	latinworks29wycl=sibi | johnwiclifspolem02wycluoft=sibi		2	accept
+278	THIN	latinworks29wycl=abc8 | johnwiclifspolem02wycluoft=abc8		2	plate
+279	EDGE	latinworks29wycl=non | johnwiclifspolem02wycluoft=non		2	accept
+280	EDGE	latinworks29wycl=sibi | johnwiclifspolem02wycluoft=sibi		2	accept
+281	THIN	latinworks29wycl=d | johnwiclifspolem02wycluoft=d		2	plate
+282	THIN	latinworks29wycl=37 | johnwiclifspolem02wycluoft=ipsum		2	plate
+283	THIN	latinworks29wycl=ipsnm | johnwiclifspolem02wycluoft=∅		2	plate
+284	THIN	latinworks29wycl=bcd8 | johnwiclifspolem02wycluoft=bcd8		2	plate
+285	EDGE	latinworks29wycl=ipse | johnwiclifspolem02wycluoft=ipse		2	accept
+286	EDGE	latinworks29wycl=a | johnwiclifspolem02wycluoft=a		2	accept
+287	THIN	latinworks29wycl=38 | johnwiclifspolem02wycluoft=∅		2	plate
+288	EDGE	latinworks29wycl=regni | johnwiclifspolem02wycluoft=regni		2	accept
+289	THIN	latinworks29wycl=abcd | johnwiclifspolem02wycluoft=abcd		2	plate
+290	EDGE	latinworks29wycl=regni | johnwiclifspolem02wycluoft=regni		2	accept
+291	EDGE	latinworks29wycl=sui | johnwiclifspolem02wycluoft=sui		2	accept
+292	EDGE	latinworks29wycl=8 | johnwiclifspolem02wycluoft=8		2	accept
+293	THIN	latinworks29wycl=after | johnwiclifspolem02wycluoft=after		2	plate

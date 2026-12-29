@@ -1,0 +1,11 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks29wycl=simt		1	plate
+1	EDGE	latinworks29wycl=satis		1	accept
+2	EDGE	latinworks29wycl=iu		1	accept
+11	R3a	latinworks29wycl=dicit | 11663456bsb=dicit | johnwiclifspole02wyclgoog=dicit | johnwiclifspolem02wycluoft=dicit | polemicalworksin02wycl=elicit		5	accept
+13	R6a	latinworks29wycl=kom | 11663456bsb=rom | johnwiclifspole02wyclgoog=rom | johnwiclifspolem02wycluoft=rom | polemicalworksin02wycl=rom		5	accept
+14	R3a	latinworks29wycl=13 | 11663456bsb=13 | johnwiclifspole02wyclgoog=13 | johnwiclifspolem02wycluoft=33 | polemicalworksin02wycl=3		5	accept
+19	THIN	latinworks29wycl=deputaudum		1	plate
+20	THIN	latinworks29wycl=exciplit		1	plate
+21	THIN	latinworks29wycl=taciacru		1	plate
+22	THIN	latinworks29wycl=etc91		1	plate

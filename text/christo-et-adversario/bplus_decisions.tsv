@@ -1,0 +1,12 @@
+page	pos	rule	forms	reading	note
+653	0	SUB	bt=JOHANNIS WICLIF DE | fordham= | vote=be	JOHANNIS WICLIF DE	print = bt (coordinator, plate 2026-12-29)
+653	43	SUB	bt=militancium | fordham= | vote=mi 1 litancium	militancium	print = bt (coordinator, plate 2026-12-29)
+654	129	SUB	bt=locorum | fordham= | vote=corum	locorum	print = bt (coordinator, plate 2026-12-29)
+668	83	SUB	bt=no(ce)ndi | fordham= | vote=nofceindi	no(ce)ndi	print = bt (coordinator, plate 2026-12-29)
+669	1	SUB	bt=VII. | fordham= | vote=uel	VII.	print = bt (coordinator, plate 2026-12-29)
+672	87	BT-ONLY	bt=Si | fordham= | vote=	Si	print = bt (coordinator, plate 2026-12-29)
+674	184	SUB	bt=paparum | fordham= | vote=pa20 parum	paparum	print = bt (coordinator, plate 2026-12-29)
+687	138	SUB	bt=d(u)cere | fordham= | vote=dicere	d(u)cere	print = bt (coordinator, plate 2026-12-29)
+688	191	SUB	bt=iurisdiccionis | fordham= | vote=iuris20 diccionis	iurisdiccionis	print = bt (coordinator, plate 2026-12-29)
+688	222	SUB	bt=commercantes | fordham= | vote=commeret et bellorum 4 in mar et er out ncl 838 quod abcd om principians abcd priucipans cap xiu 1 iuxtaponere ap8 imponere cd 2 ex multis acd8 om b perierunt abcd perierant 84 fuit ab fecit cd8 5 sonare a bcd om	commercantes	print = bt (coordinator, plate 2026-12-29)
+689	59	SUB	bt=ad Iordanem | fordham= | vote=a d lordanem	ad Iordanem	print = bt (coordinator, plate 2026-12-29)

@@ -1,0 +1,533 @@
+page	pos	rule	forms	leaf	box
+588	0	HEAD	CRUC IA TA.la	217	1292,1342,1552,1400
+588	3	HEAD	CAP. I.||-	217	1494,1676,1680,1724
+588	5	INS?	ii	217	859,1818,1030,1869
+588	12	INS?	i	217	620,1907,812,1957
+589	0	THIN	latinworks29wycl=euentuuni	218	140,584,455,637
+589	2	THIN	latinworks29wycl=sillogizant | johnwiclifspole02wyclgoog=sillogizant	218	867,582,1206,647
+589	3	THIN	latinworks29wycl=enira | johnwiclifspole02wyclgoog=enira	218	1206,579,1380,632
+589	146	THIN	latinworks29wycl=nuinquam	218	1353,1986,1670,2035
+589	149	THIN	latinworks29wycl=huiusmodi4	218	1994,1969,2162,2017
+590	137	R3	latinworks29wycl=u | 11663456bsb=i | johnwiclifspole00wyclgoog=11 | johnwiclifspole02wyclgoog=il | johnwiclifspolem02wycluoft=ii | polemicalworksin02wycl=11	219	1635,1991,1699,2042
+590	152	THIN	latinworks29wycl=dotauerunt2	219	1786,2176,2173,2240
+591	61	NW	latinworks29wycl=ordinanciam | 11663456bsb=ordinanciam | johnwiclifspole00wyclgoog=ordinanciam | johnwiclifspole02wyclgoog=ordinanciam | johnwiclifspolem02wycluoft=ordinanciam | polemicalworksin02wycl=ordinanciam	220	349,1101,736,1150
+591	72	R4	latinworks29wycl=oh | 11663456bsb=iob7 | johnwiclifspole02wyclgoog=lob | johnwiclifspolem02wycluoft=lob	220	665,1185,860,1237
+591	171	THIN	latinworks29wycl=habiiit	220	2084,2157,2171,2205
+592	11	R4	latinworks29wycl=gristo50 | 11663456bsb=cristo | polemicalworksin02wycl=cristo	221	1187,617,1460,672
+592	25	THIN	latinworks29wycl=cesaream | 11663456bsb=cesaream	221	2124,808,2434,857
+592	26	THIN	latinworks29wycl=dignitatem | 11663456bsb=digniatem	221	2434,808,2594,873
+592	27	THIN	latinworks29wycl=laborat | 11663456bsb=laborat	221	782,897,1023,946
+592	32	R5	latinworks29wycl=cristum | 11663456bsb=cristum | polemicalworksin02wycl=cristurn	221	1776,895,2640,944
+592	33	R5	latinworks29wycl=cristus | 11663456bsb=cristus | polemicalworksin02wycl=cristus	221	716,999,965,1049
+592	90	R5	latinworks29wycl=cristus | 11663456bsb=cristus | polemicalworksin02wycl=cristus	221	1371,1619,1594,1669
+592	107	R3	latinworks29wycl=duaboli | 11663456bsb=dyaboli | polemicalworksin02wycl=diaboli	221	1130,1794,1379,1845
+592	113	R3	latinworks29wycl=tunc | 11663456bsb=tune | polemicalworksin02wycl=tunc	221	2453,1791,2619,1843
+592	115	R5	latinworks29wycl=urban | 11663456bsb=urban | polemicalworksin02wycl=urban	221	990,1981,1153,2024
+592	117	R5	latinworks29wycl=and | 11663456bsb=and | polemicalworksin02wycl=and	221	1262,1983,1369,2022
+592	118	R5	latinworks29wycl=clement | 11663456bsb=clement | polemicalworksin02wycl=clement	221	1369,1981,1569,2021
+592	119	R5	latinworks29wycl=uii | 11663456bsb=uii | polemicalworksin02wycl=uii	221	1569,1976,1759,2020
+592	122	R5	latinworks29wycl=to | 11663456bsb=to | polemicalworksin02wycl=to	221	2081,1979,2149,2020
+592	124	R5	latinworks29wycl=h | 11663456bsb=h | polemicalworksin02wycl=h	221	2467,1978,2545,2020
+592	128	R5	latinworks29wycl=one | 11663456bsb=one | polemicalworksin02wycl=one	221	1058,2056,1162,2096
+592	129	R5	latinworks29wycl=of | 11663456bsb=of | polemicalworksin02wycl=of	221	1162,2056,1247,2109
+592	130	R5	latinworks29wycl=the | 11663456bsb=the | polemicalworksin02wycl=the	221	1247,2055,1335,2095
+592	131	R5	latinworks29wycl=priuileges | 11663456bsb=priuileges | polemicalworksin02wycl=priuileges	221	1335,2054,1590,2107
+592	132	R5	latinworks29wycl=accorded | 11663456bsb=accorded | polemicalworksin02wycl=accorded	221	1590,2053,1827,2092
+592	134	R5	latinworks29wycl=the | 11663456bsb=the | polemicalworksin02wycl=the	221	1906,2053,2000,2092
+592	136	R5	latinworks29wycl=to | 11663456bsb=to | polemicalworksin02wycl=to	221	2155,2052,2229,2092
+592	138	R5	latinworks29wycl=spenser | 11663456bsb=spenser | polemicalworksin02wycl=spenser	221	2424,2050,2602,2102
+592	139	R5	latinworks29wycl=runs | 11663456bsb=runs | polemicalworksin02wycl=runs	221	862,2141,984,2169
+592	141	R4	latinworks29wycl=folloics | 11663456bsb=follows | polemicalworksin02wycl=folloios	221	1059,2128,1279,2181
+592	157	R5	latinworks29wycl=and | 11663456bsb=and | polemicalworksin02wycl=and	221	866,2275,988,2314
+592	158	R5	latinworks29wycl=the | 11663456bsb=the | polemicalworksin02wycl=the	221	988,2275,1090,2314
+592	160	R5	latinworks29wycl=of | 11663456bsb=of | polemicalworksin02wycl=of	221	1242,2273,1319,2325
+592	161	R5	latinworks29wycl=absolution | 11663456bsb=absolution | polemicalworksin02wycl=absolution	221	1319,2273,1596,2311
+592	163	R5	latinworks29wycl=the | 11663456bsb=the | polemicalworksin02wycl=the	221	1677,2271,1779,2310
+592	164	R4	latinworks29wycl=folloiring | 11663456bsb=following | polemicalworksin02wycl=folloioing	221	1779,2269,2062,2323
+592	167	R5	latinworks29wycl=b | 11663456bsb=b | polemicalworksin02wycl=b	221	2236,2268,2330,2309
+592	213	R3	latinworks29wycl=cp | 11663456bsb=ep | polemicalworksin02wycl=cp	221	2277,2630,2372,2682
+592	215	R4	latinworks29wycl=wiltcins | 11663456bsb=wilkins | polemicalworksin02wycl=wilhins	221	2504,2628,2604,2668
+592	217	R4	latinworks29wycl=31 | 11663456bsb=m | polemicalworksin02wycl=m	221	1165,2710,1261,2748
+592	218	R5	latinworks29wycl=brit | 11663456bsb=brit | polemicalworksin02wycl=brit	221	1261,2709,1407,2748
+592	219	R5	latinworks29wycl=iii | 11663456bsb=iii | polemicalworksin02wycl=ill	221	1407,2709,1542,2753
+592	221	THIN	latinworks29wycl=27 | polemicalworksin02wycl=2	221	693,2867,751,2905
+592	222	THIN	latinworks29wycl=po | polemicalworksin02wycl=po	221	751,2871,835,2923
+592	223	THIN	latinworks29wycl=cg | polemicalworksin02wycl=cg	221	835,2869,955,2909
+592	227	R4	latinworks29wycl=28 | 11663456bsb=hee | polemicalworksin02wycl=s	221	1420,2864,1478,2905
+592	228	R4	latinworks29wycl=hec | 11663456bsb=∅ | polemicalworksin02wycl=ig	221	1478,2865,1578,2907
+592	229	R5	latinworks29wycl=bcdeg | 11663456bsb=bcdeg | polemicalworksin02wycl=bcbeg	221	1578,2865,1840,2905
+592	230	THIN	latinworks29wycl=est | polemicalworksin02wycl=est	221	1840,2867,1921,2905
+592	231	THIN	latinworks29wycl=a | polemicalworksin02wycl=a	221	1921,2860,2037,2905
+592	232	THIN	latinworks29wycl=2911011	221	2037,2860,2209,2905
+592	233	THIN	latinworks29wycl=abceg | 11663456bsb=abceg	221	2209,2860,2472,2905
+592	235	R4	latinworks29wycl=d | 11663456bsb=0 | polemicalworksin02wycl=d	221	2561,2860,2604,2898
+592	236	R5	latinworks29wycl=cristo | 11663456bsb=cristo | polemicalworksin02wycl=cristo	221	648,2942,807,2982
+592	237	R5	latinworks29wycl=bcdeg | 11663456bsb=bcdeg | polemicalworksin02wycl=bcdfg	221	807,2942,1078,2982
+592	239	R5	latinworks29wycl=cr | 11663456bsb=cr | polemicalworksin02wycl=cr	221	1189,2942,1300,2991
+592	241	R4	latinworks29wycl=f | 11663456bsb=∅ | polemicalworksin02wycl=sf	221	1393,2938,1452,2991
+592	242	R4	latinworks29wycl=ud | 11663456bsb=ud | polemicalworksin02wycl=udi	221	1452,2938,1596,2989
+592	243	R5	latinworks29wycl=aboue | 11663456bsb=aboue | polemicalworksin02wycl=aboue	221	1596,2938,1739,2977
+592	245	R5	latinworks29wycl=cristo | 11663456bsb=cristo | polemicalworksin02wycl=cristo	221	1794,2936,1950,2977
+592	246	R3	latinworks29wycl=a | 11663456bsb=40 | polemicalworksin02wycl=a	221	1950,2931,2078,2977
+592	247	R3	latinworks29wycl=314 | 11663456bsb=4 | polemicalworksin02wycl=40abce	221	2078,2931,2208,2977
+592	248	R4	latinworks29wycl=abce | 11663456bsb=bo | polemicalworksin02wycl=∅	221	2208,2930,2436,2984
+592	251	THIN	latinworks29wycl=omdg	221	639,3015,879,3061
+592	252	THIN	latinworks29wycl=ichere	221	879,3016,1041,3054
+592	256	R5	latinworks29wycl=begins | 11663456bsb=begins | polemicalworksin02wycl=begins	221	1325,3007,1563,3064
+592	257	THIN	latinworks29wycl=32	221	1563,3007,1632,3049
+592	258	THIN	latinworks29wycl=alteratrum	221	1632,3006,1906,3050
+592	259	THIN	latinworks29wycl=cd | polemicalworksin02wycl=cd	221	1906,3006,2078,3049
+592	260	THIN	latinworks29wycl=alteramtibe	221	2078,3000,2494,3049
+592	261	THIN	latinworks29wycl=33	221	2494,3000,2564,3049
+592	263	R5	latinworks29wycl=abcdeg | 11663456bsb=abcdeg | polemicalworksin02wycl=abcdeg	221	580,3088,926,3128
+592	269	R5	latinworks29wycl=aboue | 11663456bsb=aboue | polemicalworksin02wycl=aboue	221	1358,3085,1514,3124
+592	271	R5	latinworks29wycl=by | 11663456bsb=by | polemicalworksin02wycl=by	221	1588,3079,1667,3136
+592	272	R4	latinworks29wycl=e3 | 11663456bsb=e | polemicalworksin02wycl=u	221	1667,3079,1793,3128
+592	274	R6	latinworks29wycl=aboue | 11663456bsb=aboue | polemicalworksin02wycl=∅	221	1896,3080,2047,3121
+592	275	R6	latinworks29wycl=note | 11663456bsb=note | polemicalworksin02wycl=∅	221	2047,3082,2161,3121
+592	277	R6	latinworks29wycl=and | 11663456bsb=and | polemicalworksin02wycl=∅	221	2248,3079,2363,3121
+592	280	R6	latinworks29wycl=and | 11663456bsb=and | polemicalworksin02wycl=∅	221	580,3162,696,3200
+592	281	R3	latinworks29wycl=2034 | 11663456bsb=20 | polemicalworksin02wycl=∅	221	696,3155,922,3193
+592	283	R6	latinworks29wycl=abcdg | 11663456bsb=abcdg | polemicalworksin02wycl=∅	221	1119,3157,1411,3199
+592	284	THIN	latinworks29wycl=opteutu | polemicalworksin02wycl=∅	221	1411,3157,1611,3210
+592	285	THIN	latinworks29wycl=e | polemicalworksin02wycl=∅	221	1611,3150,1755,3195
+592	286	THIN	latinworks29wycl=35 | polemicalworksin02wycl=∅	221	1755,3150,1822,3193
+592	287	THIN	latinworks29wycl=m | polemicalworksin02wycl=∅	221	1822,3153,1888,3193
+592	288	R6	latinworks29wycl=c | 11663456bsb=c | polemicalworksin02wycl=∅	221	1888,3152,1948,3193
+592	302	R6	latinworks29wycl=abcdeg | 11663456bsb=abcdeg | polemicalworksin02wycl=∅	221	1745,3224,2060,3266
+592	304	R4	latinworks29wycl=e | 11663456bsb=fe | polemicalworksin02wycl=∅	221	2123,3223,2196,3266
+592	308	R6	latinworks29wycl=aboue | 11663456bsb=aboue | polemicalworksin02wycl=∅	221	2484,3221,2608,3259
+592	310	R6	latinworks29wycl=by | 11663456bsb=by | polemicalworksin02wycl=∅	221	656,3300,737,3358
+592	311	R4	latinworks29wycl=e3 | 11663456bsb=b | polemicalworksin02wycl=∅	221	737,3300,849,3350
+592	313	R5	latinworks29wycl=aboue | 11663456bsb=aboue | polemicalworksin02wycl=aboue	221	943,3304,1098,3342
+592	314	R5	latinworks29wycl=note | 11663456bsb=note | polemicalworksin02wycl=note	221	1098,3305,1218,3342
+592	319	R3	latinworks29wycl=14 | 11663456bsb=14 | polemicalworksin02wycl=li	221	1648,3299,1733,3339
+592	320	R5	latinworks29wycl=and | 11663456bsb=and | polemicalworksin02wycl=and	221	1733,3299,1847,3338
+592	321	R3	latinworks29wycl=2037 | 11663456bsb=20 | polemicalworksin02wycl=20	221	1847,3291,2094,3338
+592	323	R4	latinworks29wycl=cdg | 11663456bsb=cdg | polemicalworksin02wycl=ci	221	2303,3292,2483,3338
+592	325	R4	latinworks29wycl=38 | 11663456bsb=abe | polemicalworksin02wycl=abu	221	971,3372,1048,3410
+592	327	R5	latinworks29wycl=g | 11663456bsb=g | polemicalworksin02wycl=g	221	1180,3374,1316,3414
+592	329	R5	latinworks29wycl=abcde | 11663456bsb=abcde | polemicalworksin02wycl=abcdu	221	1459,3366,1819,3412
+592	332	THIN	latinworks29wycl=abcdge3 | polemicalworksin02wycl=abcdgu	221	2089,3363,2423,3412
+592	333	THIN	latinworks29wycl=m | polemicalworksin02wycl=in	221	2423,3376,2504,3410
+592	336	R4	latinworks29wycl=ud | 11663456bsb=ud | polemicalworksin02wycl=fudi	221	843,3449,994,3498
+592	337	R3	latinworks29wycl=e | 11663456bsb=2250 | polemicalworksin02wycl=u	221	994,3444,1172,3488
+592	338	R3	latinworks29wycl=405 | 11663456bsb=∅ | polemicalworksin02wycl=5	221	1172,3444,1306,3487
+592	339	R5	latinworks29wycl=abc | 11663456bsb=abc | polemicalworksin02wycl=abc	221	1306,3447,1507,3485
+592	340	THIN	latinworks29wycl=om | polemicalworksin02wycl=om	221	1507,3444,1600,3484
+592	341	THIN	latinworks29wycl=deg | polemicalworksin02wycl=dug	221	1600,3443,1796,3490
+592	342	THIN	latinworks29wycl=xohere | polemicalworksin02wycl=zuhere	221	1796,3440,1972,3482
+592	343	R5	latinworks29wycl=again | 11663456bsb=again | polemicalworksin02wycl=again	221	1972,3440,2144,3492
+592	347	R5	latinworks29wycl=begins | 11663456bsb=begins | polemicalworksin02wycl=begins	221	2472,3437,2607,3488
+592	348	THIN	latinworks29wycl=41	221	581,3520,653,3556
+592	349	THIN	latinworks29wycl=m	221	653,3520,716,3563
+592	350	THIN	latinworks29wycl=ais	221	716,3520,832,3563
+592	355	THIN	latinworks29wycl=iudulgencie | 11663456bsb=indulgencie	221	1240,3513,1549,3571
+592	356	THIN	latinworks29wycl=ae1 | 11663456bsb=ae	221	1549,3513,1724,3556
+592	357	THIN	latinworks29wycl=ombcdg | 11663456bsb=om	221	1724,3508,2088,3556
+592	358	THIN	latinworks29wycl=42 | 11663456bsb=bcdg	221	2088,3508,2156,3556
+592	360	R5	latinworks29wycl=bcdg | 11663456bsb=bcdg | polemicalworksin02wycl=bcdg	221	2199,3511,2426,3556
+592	361	R5	latinworks29wycl=om | 11663456bsb=om | polemicalworksin02wycl=om	221	2426,3509,2519,3556
+592	365	THIN	latinworks29wycl=abcdge3	221	960,3588,1304,3633
+592	370	THIN	latinworks29wycl=acdeg	221	1942,3583,2213,3628
+592	371	THIN	latinworks29wycl=omb	221	2213,3583,2348,3622
+593	174	THIN	latinworks29wycl=rincipium	222	1542,2201,1876,2268
+594	53	NW	latinworks29wycl=contrata65 | 11663456bsb=contrata | johnwiclifspole00wyclgoog=contrata | johnwiclifspole02wyclgoog=contrata | johnwiclifspolem02wycluoft=contrata | polemicalworksin02wycl=contrata	223	1724,985,2068,1038
+594	94	R3	latinworks29wycl=regni7i | 11663456bsb=regni | johnwiclifspole00wyclgoog=re | johnwiclifspole02wyclgoog=regni | johnwiclifspolem02wycluoft=regniio | polemicalworksin02wycl=regniio	223	2429,1332,2704,1401
+594	169	THIN	latinworks29wycl=nostra5	223	2402,2113,2631,2166
+595	178	NW	latinworks29wycl=horren | 11663456bsb=horren | johnwiclifspole00wyclgoog=horren | johnwiclifspole02wyclgoog=horren | johnwiclifspolem02wycluoft=horren | polemicalworksin02wycl=horren	224	284,2299,495,2350
+596	134	R4	latinworks29wycl=uel2ii | 11663456bsb=uel7 | johnwiclifspole00wyclgoog=ueh | johnwiclifspole02wyclgoog=ueh | johnwiclifspolem02wycluoft=ueh | polemicalworksin02wycl=uep	225	1663,1870,1867,1924
+596	186	THIN	latinworks29wycl=q	225	2452,2314,2473,2344
+597	1	THIN	latinworks29wycl=hecii	226	281,554,510,607
+597	60	HEAD	GAP. III.1	226	1021,1276,1206,1331
+598	2	THIN	latinworks29wycl=uideutes	227	912,547,1198,598
+598	43	NW	latinworks29wycl=sathana | 11663456bsb=sathana | johnwiclifspole00wyclgoog=sathana | johnwiclifspole02wyclgoog=sathana | johnwiclifspolem02wycluoft=sathana | polemicalworksin02wycl=sathana	227	813,895,1102,955
+598	235	THIN	latinworks29wycl=fratresc	227	2520,2544,2621,2592
+599	58	DEL	latinworks29wycl=cristi25 | 11663456bsb=cristi | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=∅	228	1966,1058,2186,1122
+601	68	HEAD	CAP. IV.	230	1049,1395,1238,1444
+601	170	R4	latinworks29wycl=gubernandam | 11663456bsb=gubernandam | johnwiclifspole00wyclgoog=gubernumqmd | johnwiclifspole02wyclgoog=gubernumquid | johnwiclifspolem02wycluoft=gubernumquid | polemicalworksin02wycl=gubernumquid	230	2042,2418,2223,2484
+601	171	DEL	latinworks29wycl=numquid | 11663456bsb=numquid | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=∅	230	340,2594,644,2660
+601	205	R3	latinworks29wycl=62 | 11663456bsb=2 | johnwiclifspole00wyclgoog=iaci | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=2	230	319,3023,385,3065
+601	212	THIN	latinworks29wycl=xota | johnwiclifspole00wyclgoog=∅	230	912,3022,1044,3066
+601	213	THIN	latinworks29wycl=aw | johnwiclifspole00wyclgoog=∅	230	1044,3022,1256,3066
+601	214	THIN	latinworks29wycl=63 | johnwiclifspole00wyclgoog=∅	230	1256,3022,1312,3065
+601	215	THIN	latinworks29wycl=ilu | johnwiclifspole00wyclgoog=∅	230	1312,3025,1397,3065
+601	223	R3	latinworks29wycl=audent | 11663456bsb=audent | johnwiclifspolem02wycluoft=audenti | polemicalworksin02wycl=audentdi	230	430,3098,609,3139
+601	227	R4	latinworks29wycl=abceg | 11663456bsb=4bohg | johnwiclifspole00wyclgoog=iscifg | johnwiclifspolem02wycluoft=ibcg | polemicalworksin02wycl=5c	230	1247,3099,1536,3138
+601	230	R4	latinworks29wycl=d | 11663456bsb=d | johnwiclifspole00wyclgoog=d | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=i	230	1875,3095,2046,3138
+601	233	R4	latinworks29wycl=abcdges | johnwiclifspole00wyclgoog=dgfe | johnwiclifspole02wyclgoog=albcdg | johnwiclifspolem02wycluoft=ascdgis | polemicalworksin02wycl=abcdge	230	204,3167,520,3217
+601	246	R4	latinworks29wycl=abcdh | johnwiclifspole02wyclgoog=abcds | johnwiclifspolem02wycluoft=abcde | polemicalworksin02wycl=abode	230	386,3243,682,3282
+601	252	THIN	latinworks29wycl=cm	230	1769,3241,1863,3282
+601	253	THIN	latinworks29wycl=4mac	230	1863,3244,2104,3282
+601	254	THIN	latinworks29wycl=regn	230	2104,3255,2226,3296
+602	1	THIN	latinworks29wycl=domiui	231	889,550,1142,600
+602	240	THIN	latinworks29wycl=iesu | 11663456bsb=iesu	231	2023,2723,2182,2774
+602	241	THIN	latinworks29wycl=cristo | 11663456bsb=cristo	231	2182,2723,2404,2784
+603	0	THIN	latinworks29wycl=innueiido	232	190,565,487,615
+603	27	R5	latinworks29wycl=cristum | johnwiclifspolem02wycluoft=cristum | polemicalworksin02wycl=cristum	232	669,821,945,871
+603	52	R5	latinworks29wycl=cristus | johnwiclifspolem02wycluoft=cristus | polemicalworksin02wycl=cristus	232	1679,989,1899,1042
+603	76	R5	latinworks29wycl=cristo | johnwiclifspolem02wycluoft=cristo | polemicalworksin02wycl=cristo	232	511,1256,717,1306
+603	77	R5	latinworks29wycl=difformius | johnwiclifspolem02wycluoft=difformius | polemicalworksin02wycl=difformius	232	717,1256,1036,1305
+603	120	R5	latinworks29wycl=cristum | johnwiclifspolem02wycluoft=cristum | polemicalworksin02wycl=cristum	232	1976,1596,2215,1645
+603	160	R5	latinworks29wycl=cristum | johnwiclifspolem02wycluoft=cristum | polemicalworksin02wycl=cristum	232	1730,2033,1969,2082
+603	171	R3	latinworks29wycl=cuni | johnwiclifspolem02wycluoft=cum | polemicalworksin02wycl=cum	232	125,2210,354,2263
+603	191	R5	latinworks29wycl=the | johnwiclifspolem02wycluoft=the | polemicalworksin02wycl=the	232	700,2413,794,2451
+603	192	R5	latinworks29wycl=same | johnwiclifspolem02wycluoft=same | polemicalworksin02wycl=same	232	794,2412,936,2451
+603	197	R5	latinworks29wycl=s | johnwiclifspolem02wycluoft=s | polemicalworksin02wycl=s	232	1471,2411,1525,2449
+603	198	R5	latinworks29wycl=adu | johnwiclifspolem02wycluoft=adu | polemicalworksin02wycl=adu	232	1525,2411,1680,2449
+603	201	R5	latinworks29wycl=and | johnwiclifspolem02wycluoft=and | polemicalworksin02wycl=and	232	1900,2409,2004,2448
+603	205	R5	latinworks29wycl=u | johnwiclifspolem02wycluoft=u | polemicalworksin02wycl=u	232	539,2488,600,2524
+603	229	R5	latinworks29wycl=the | johnwiclifspolem02wycluoft=the | polemicalworksin02wycl=the	232	983,2629,1079,2668
+603	231	R5	latinworks29wycl=friars | johnwiclifspolem02wycluoft=friars | polemicalworksin02wycl=friars	232	1354,2629,1543,2668
+603	233	R5	latinworks29wycl=particular | johnwiclifspolem02wycluoft=particular | polemicalworksin02wycl=particular	232	1616,2626,1893,2679
+603	236	R5	latinworks29wycl=the | johnwiclifspolem02wycluoft=the | polemicalworksin02wycl=the	232	2157,2626,2223,2664
+603	237	R5	latinworks29wycl=crusade | johnwiclifspolem02wycluoft=crusade | polemicalworksin02wycl=crusade	232	487,2703,684,2741
+603	238	R5	latinworks29wycl=the | johnwiclifspolem02wycluoft=the | polemicalworksin02wycl=the	232	684,2701,771,2741
+603	241	R5	latinworks29wycl=of | johnwiclifspolem02wycluoft=of | polemicalworksin02wycl=of	232	1197,2702,1264,2753
+603	242	R5	latinworks29wycl=their | johnwiclifspolem02wycluoft=their | polemicalworksin02wycl=their	232	1264,2703,1390,2741
+603	243	R5	latinworks29wycl=sermons | johnwiclifspolem02wycluoft=sermons | polemicalworksin02wycl=sermons	232	1390,2701,1591,2741
+603	245	R5	latinworks29wycl=order | johnwiclifspolem02wycluoft=order | polemicalworksin02wycl=order	232	1654,2700,1808,2739
+603	246	R5	latinworks29wycl=to | johnwiclifspolem02wycluoft=to | polemicalworksin02wycl=to	232	1808,2698,1881,2739
+603	247	R5	latinworks29wycl=enroll | johnwiclifspolem02wycluoft=enroll | polemicalworksin02wycl=enroll	232	1881,2697,2045,2739
+603	248	R5	latinworks29wycl=soldiers | johnwiclifspolem02wycluoft=soldiers | polemicalworksin02wycl=soldiers	232	2045,2697,2222,2737
+603	249	R5	latinworks29wycl=for | johnwiclifspolem02wycluoft=for | polemicalworksin02wycl=for	232	486,2775,575,2825
+603	254	R5	latinworks29wycl=walsingh | johnwiclifspolem02wycluoft=walsingh | polemicalworksin02wycl=walsingh	232	1088,2774,1340,2826
+603	262	R4	latinworks29wycl=luke | johnwiclifspolem02wycluoft=luice | polemicalworksin02wycl=luke	232	2103,2769,2223,2809
+603	265	R5	latinworks29wycl=c | johnwiclifspolem02wycluoft=c | polemicalworksin02wycl=c	232	723,2948,832,2986
+603	267	R5	latinworks29wycl=abdeg | johnwiclifspolem02wycluoft=abdeg | polemicalworksin02wycl=abdeg	232	1197,2943,1556,2987
+603	270	R5	latinworks29wycl=cdg | johnwiclifspolem02wycluoft=cdg | polemicalworksin02wycl=cdg	232	1762,2944,1963,2986
+603	273	R4	latinworks29wycl=abe | johnwiclifspolem02wycluoft=abu | polemicalworksin02wycl=abe	232	200,3017,420,3060
+603	281	THIN	latinworks29wycl=indulgeiicia	232	1039,3016,1347,3074
+603	282	THIN	latinworks29wycl=a2ie2	232	1347,3015,1562,3059
+603	283	THIN	latinworks29wycl=22	232	1562,3015,1630,3058
+603	284	THIN	latinworks29wycl=quantascunque | johnwiclifspolem02wycluoft=quantascunque	232	1630,3016,2012,3072
+603	285	THIN	latinworks29wycl=acdeg | johnwiclifspolem02wycluoft=acdieg	232	2012,3016,2221,3055
+603	286	THIN	latinworks29wycl=quascunque | johnwiclifspolem02wycluoft=quascunque	232	200,3095,502,3146
+603	288	R3	latinworks29wycl=23 | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=3	232	662,3089,729,3130
+603	292	R5	latinworks29wycl=abd | johnwiclifspolem02wycluoft=abd | polemicalworksin02wycl=abd	232	1197,3089,1436,3132
+603	293	R3	latinworks29wycl=24 | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=4	232	1436,3089,1502,3130
+603	295	R5	latinworks29wycl=bcdega3 | johnwiclifspolem02wycluoft=bcdega | polemicalworksin02wycl=bcdega	232	1688,3086,2007,3136
+603	297	R4	latinworks29wycl=mto | johnwiclifspolem02wycluoft=into | polemicalworksin02wycl=info	232	2138,3089,2219,3129
+603	298	R4	latinworks29wycl=the | johnwiclifspolem02wycluoft=ihe | polemicalworksin02wycl=the	232	201,3167,288,3204
+603	300	R5	latinworks29wycl=om | johnwiclifspolem02wycluoft=om | polemicalworksin02wycl=om	232	431,3167,525,3203
+603	302	R4	latinworks29wycl=25 | johnwiclifspolem02wycluoft=s | polemicalworksin02wycl=∅	232	654,3161,723,3203
+603	303	R3	latinworks29wycl=sed | johnwiclifspolem02wycluoft=gg | polemicalworksin02wycl=sed	232	723,3164,827,3205
+603	304	R5	latinworks29wycl=acdeg | johnwiclifspolem02wycluoft=acdeg | polemicalworksin02wycl=acdeg	232	827,3165,1097,3204
+603	305	R5	latinworks29wycl=om | johnwiclifspolem02wycluoft=om | polemicalworksin02wycl=om	232	1097,3167,1193,3205
+603	306	R5	latinworks29wycl=b | johnwiclifspolem02wycluoft=b | polemicalworksin02wycl=b	232	1193,3162,1329,3204
+603	307	THIN	latinworks29wycl=26 | polemicalworksin02wycl=e	232	1329,3162,1395,3203
+603	308	THIN	latinworks29wycl=fide | polemicalworksin02wycl=∅	232	1395,3164,1504,3205
+603	309	THIN	latinworks29wycl=ii | polemicalworksin02wycl=ii	232	1504,3164,1570,3204
+603	310	THIN	latinworks29wycl=c | polemicalworksin02wycl=q	232	1570,3164,1641,3205
+603	311	THIN	latinworks29wycl=u | polemicalworksin02wycl=∅	232	1641,3177,1706,3203
+603	312	R6	latinworks29wycl=n | johnwiclifspolem02wycluoft=n | polemicalworksin02wycl=∅	232	1706,3162,1773,3203
+603	313	R4	latinworks29wycl=d | johnwiclifspolem02wycluoft=q | polemicalworksin02wycl=∅	232	1773,3162,1835,3203
+603	314	R5	latinworks29wycl=f | johnwiclifspolem02wycluoft=f | polemicalworksin02wycl=f	232	1835,3163,1887,3203
+603	316	R5	latinworks29wycl=p | johnwiclifspolem02wycluoft=p | polemicalworksin02wycl=p	232	1949,3160,2009,3214
+603	317	R5	latinworks29wycl=abcdg | johnwiclifspolem02wycluoft=abcdg | polemicalworksin02wycl=abcdg	232	2009,3160,2222,3199
+603	319	R4	latinworks29wycl=n | johnwiclifspolem02wycluoft=n | polemicalworksin02wycl=11	232	377,3236,453,3276
+603	320	R5	latinworks29wycl=d | johnwiclifspolem02wycluoft=d | polemicalworksin02wycl=d	232	453,3236,525,3276
+603	321	R5	latinworks29wycl=f | johnwiclifspolem02wycluoft=f | polemicalworksin02wycl=f	232	525,3236,576,3276
+603	323	R5	latinworks29wycl=p | johnwiclifspolem02wycluoft=p | polemicalworksin02wycl=p	232	636,3238,699,3291
+603	325	R5	latinworks29wycl=c | johnwiclifspolem02wycluoft=c | polemicalworksin02wycl=c	232	774,3237,842,3277
+603	326	R5	latinworks29wycl=u | johnwiclifspolem02wycluoft=u | polemicalworksin02wycl=u	232	842,3239,902,3277
+603	327	R4	latinworks29wycl=ie | johnwiclifspolem02wycluoft=u | polemicalworksin02wycl=e	232	902,3235,1089,3276
+603	330	R5	latinworks29wycl=d | johnwiclifspolem02wycluoft=d | polemicalworksin02wycl=d	232	1220,3239,1295,3277
+603	333	R5	latinworks29wycl=aboue | johnwiclifspolem02wycluoft=ahoue | polemicalworksin02wycl=aboue	232	1493,3238,1646,3276
+603	334	R5	latinworks29wycl=the | johnwiclifspolem02wycluoft=the | polemicalworksin02wycl=the	232	1646,3236,1740,3275
+603	335	R5	latinworks29wycl=col | johnwiclifspolem02wycluoft=col | polemicalworksin02wycl=col	232	1740,3236,1818,3275
+603	339	R5	latinworks29wycl=f | johnwiclifspolem02wycluoft=f | polemicalworksin02wycl=f	232	328,3308,378,3348
+603	340	R5	latinworks29wycl=p | johnwiclifspolem02wycluoft=p | polemicalworksin02wycl=p	232	378,3322,441,3361
+603	341	R5	latinworks29wycl=n | johnwiclifspolem02wycluoft=n | polemicalworksin02wycl=n	232	441,3309,506,3348
+603	347	R4	latinworks29wycl=d1 | johnwiclifspolem02wycluoft=d | polemicalworksin02wycl=d	232	856,3307,987,3349
+603	353	R5	latinworks29wycl=p | johnwiclifspolem02wycluoft=p | polemicalworksin02wycl=p	232	1280,3309,1344,3363
+603	355	R5	latinworks29wycl=c | johnwiclifspolem02wycluoft=c | polemicalworksin02wycl=c	232	1632,3309,1707,3348
+603	360	R5	latinworks29wycl=p | johnwiclifspolem02wycluoft=p | polemicalworksin02wycl=p	232	1936,3305,1995,3359
+603	361	R5	latinworks29wycl=coll | johnwiclifspolem02wycluoft=cou | polemicalworksin02wycl=coll	232	1995,3305,2115,3348
+603	362	R3	latinworks29wycl=ae | johnwiclifspolem02wycluoft=a | polemicalworksin02wycl=ae	232	2115,3305,2222,3350
+603	363	R5	latinworks29wycl=but | johnwiclifspolem02wycluoft=hut | polemicalworksin02wycl=but	232	202,3382,303,3422
+603	372	R5	latinworks29wycl=p | johnwiclifspolem02wycluoft=p | polemicalworksin02wycl=p	232	1299,3382,1383,3436
+603	374	R5	latinworks29wycl=b | johnwiclifspolem02wycluoft=b | polemicalworksin02wycl=b	232	1680,3382,1812,3420
+603	379	R5	latinworks29wycl=p | johnwiclifspolem02wycluoft=p | polemicalworksin02wycl=p	232	203,3452,270,3507
+603	380	R5	latinworks29wycl=colloberant | johnwiclifspolem02wycluoft=colloberant | polemicalworksin02wycl=colloberant	232	270,3452,554,3493
+603	381	R5	latinworks29wycl=d | johnwiclifspolem02wycluoft=d | polemicalworksin02wycl=d	232	554,3453,648,3493
+603	385	R5	latinworks29wycl=p | johnwiclifspolem02wycluoft=p | polemicalworksin02wycl=p	232	1031,3455,1094,3508
+603	386	R5	latinworks29wycl=tollerant | johnwiclifspolem02wycluoft=touerant | polemicalworksin02wycl=touerant	232	1094,3455,1320,3495
+603	387	R5	latinworks29wycl=g | johnwiclifspolem02wycluoft=g | polemicalworksin02wycl=g	232	1320,3450,1438,3494
+603	391	R4	latinworks29wycl=m | johnwiclifspolem02wycluoft=abcdg | polemicalworksin02wycl=abcdg	232	1889,3449,1971,3502
+603	393	R5	latinworks29wycl=but | johnwiclifspolem02wycluoft=hut | polemicalworksin02wycl=but	232	2155,3449,2221,3487
+603	396	R4	latinworks29wycl=e3 | johnwiclifspolem02wycluoft=h | polemicalworksin02wycl=e	232	356,3521,444,3564
+603	401	R5	latinworks29wycl=abcdg | johnwiclifspolem02wycluoft=abcdg | polemicalworksin02wycl=abcdg	232	914,3526,1186,3565
+603	408	R4	latinworks29wycl=abe | johnwiclifspolem02wycluoft=abi | polemicalworksin02wycl=abe	232	1923,3523,2103,3564
+603	411	R5	latinworks29wycl=cdg | johnwiclifspolem02wycluoft=cdg | polemicalworksin02wycl=cdg	232	535,3595,728,3636
+603	414	R4	latinworks29wycl=bcdieg | johnwiclifspolem02wycluoft=bcdfg | polemicalworksin02wycl=bcdeg	232	1017,3599,1276,3638
+603	416	R5	latinworks29wycl=b | johnwiclifspolem02wycluoft=b | polemicalworksin02wycl=b	232	1497,3600,1582,3643
+603	417	R4	latinworks29wycl=the | johnwiclifspolem02wycluoft=the | polemicalworksin02wycl=fheo	232	1582,3600,1670,3637
+603	420	THIN	latinworks29wycl=by | polemicalworksin02wycl=by	232	1846,3592,1947,3647
+603	421	THIN	latinworks29wycl=b1 | polemicalworksin02wycl=b	232	1947,3592,2023,3636
+603	423	THIN	latinworks29wycl=into | polemicalworksin02wycl=into	232	2090,3595,2196,3636
+604	131	R3	latinworks29wycl=appositus | 11663456bsb=appositus | johnwiclifspole00wyclgoog=appoi | johnwiclifspole02wyclgoog=appositu | johnwiclifspolem02wycluoft=appositus | polemicalworksin02wycl=appositus	233	2308,1772,2592,1837
+604	176	R4	latinworks29wycl=la20 | 11663456bsb=laborans | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=h | johnwiclifspolem02wycluoft=la20 | polemicalworksin02wycl=laborans	233	2499,2204,2642,2256
+604	190	THIN	latinworks29wycl=iesu | 11663456bsb=iesu	233	1463,2378,1622,2434
+604	191	THIN	latinworks29wycl=cristi52 | 11663456bsb=cristi	233	1622,2378,1841,2433
+604	192	THIN	latinworks29wycl=33 | 11663456bsb=∅	233	658,2585,741,2625
+604	196	THIN	latinworks29wycl=ie | 11663456bsb=∅	233	1701,2580,1888,2625
+604	197	THIN	latinworks29wycl=34 | 11663456bsb=∅	233	1888,2580,1971,2625
+604	199	R4	latinworks29wycl=abcdgie | 11663456bsb=abcdge | johnwiclifspole00wyclgoog=abcdoye	233	2131,2580,2442,2628
+604	212	R4	latinworks29wycl=abcdge3 | 11663456bsb=abcdge | johnwiclifspole00wyclgoog=abcdg | johnwiclifspole02wyclgoog=abcdoe | polemicalworksin02wycl=∅	233	1941,2651,2267,2700
+604	216	R3	latinworks29wycl=ud | 11663456bsb=ud | johnwiclifspole00wyclgoog=ud | johnwiclifspole02wyclgoog=fudi | johnwiclifspolem02wycluoft=udi | polemicalworksin02wycl=∅	233	544,2735,630,2784
+604	234	THIN	latinworks29wycl=38 | 11663456bsb=8	233	1534,2799,1602,2842
+604	235	THIN	latinworks29wycl=deum | 11663456bsb=deum	233	1602,2802,1751,2843
+604	236	THIN	latinworks29wycl=a	233	1751,2803,1790,2841
+604	237	THIN	latinworks29wycl=bceg	233	1797,2799,2022,2842
+604	238	THIN	latinworks29wycl=cristumid	233	2022,2793,2397,2842
+604	239	THIN	latinworks29wycl=39	233	2397,2793,2465,2842
+604	241	R4	latinworks29wycl=abcdg | johnwiclifspole00wyclgoog=abcdg | johnwiclifspolem02wycluoft=abcbg | polemicalworksin02wycl=abcbg	233	544,2878,808,2918
+604	255	R4	latinworks29wycl=by | 11663456bsb=by | johnwiclifspole00wyclgoog=h | johnwiclifspole02wyclgoog=bi | polemicalworksin02wycl=hy	233	2437,2864,2502,2922
+604	269	R4	latinworks29wycl=abe | 11663456bsb=4b | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=abe | johnwiclifspolem02wycluoft=bie | polemicalworksin02wycl=abe	233	2440,2942,2574,2980
+604	287	R3	latinworks29wycl=au | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=ae	233	678,3097,794,3135
+604	290	R5	latinworks29wycl=inmar | johnwiclifspolem02wycluoft=inmar | polemicalworksin02wycl=inmar	233	990,3094,1215,3135
+604	293	R4	latinworks29wycl=aie2 | johnwiclifspolem02wycluoft=4e | polemicalworksin02wycl=∅	233	1546,3089,1735,3132
+604	295	R5	latinworks29wycl=c | johnwiclifspolem02wycluoft=c | polemicalworksin02wycl=c	233	1802,3092,1861,3131
+604	301	THIN	latinworks29wycl=abcdgie3 | polemicalworksin02wycl=abcdge	233	547,3164,871,3215
+604	305	R4	latinworks29wycl=ie | johnwiclifspolem02wycluoft=ie | polemicalworksin02wycl=e	233	1306,3162,1461,3206
+604	308	R6	latinworks29wycl=bcdg | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=bcdg	233	1820,3160,2043,3203
+604	309	R6	latinworks29wycl=corditer | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=corditer	233	2043,3159,2245,3203
+604	311	R4	latinworks29wycl=but | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=hut	233	2389,3158,2487,3203
+604	312	R6	latinworks29wycl=con | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=con	233	2487,3169,2570,3196
+604	313	R4	latinworks29wycl=is | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=w	233	546,3242,611,3282
+604	315	R6	latinworks29wycl=aboue | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=aboue	233	741,3240,896,3280
+604	317	THIN	latinworks29wycl=by | johnwiclifspolem02wycluoft=∅	233	1000,3236,1069,3292
+604	318	THIN	latinworks29wycl=ie3 | johnwiclifspolem02wycluoft=∅	233	1069,3235,1244,3279
+604	319	THIN	latinworks29wycl=48 | johnwiclifspolem02wycluoft=∅	233	1244,3235,1311,3276
+604	321	R4	latinworks29wycl=abdieg | johnwiclifspolem02wycluoft=idisig | polemicalworksin02wycl=ibxig	233	1612,3238,1895,3276
+604	322	R5	latinworks29wycl=om | johnwiclifspolem02wycluoft=om | polemicalworksin02wycl=om	233	1895,3235,1996,3276
+604	323	R5	latinworks29wycl=c | johnwiclifspolem02wycluoft=c | polemicalworksin02wycl=c	233	1996,3229,2142,3276
+604	326	THIN	latinworks29wycl=acdieg	233	2360,3229,2569,3269
+604	328	R5	latinworks29wycl=b | johnwiclifspolem02wycluoft=b | polemicalworksin02wycl=b	233	725,3309,911,3351
+604	333	R5	latinworks29wycl=abcdgie3 | johnwiclifspolem02wycluoft=abcdge | polemicalworksin02wycl=abcdge	233	1517,3305,1841,3356
+604	338	THIN	latinworks29wycl=ie | polemicalworksin02wycl=e	233	2526,3301,2572,3340
+604	340	THIN	latinworks29wycl=5m | polemicalworksin02wycl=5m	233	764,3385,842,3425
+604	341	THIN	latinworks29wycl=c | polemicalworksin02wycl=c	233	842,3384,962,3423
+604	343	R5	latinworks29wycl=capm | johnwiclifspolem02wycluoft=capm | polemicalworksin02wycl=capm	233	1119,3382,1274,3437
+604	347	R6	latinworks29wycl=ca | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=ca	233	1588,3381,1717,3422
+604	349	R4	latinworks29wycl=b | johnwiclifspolem02wycluoft=5 | polemicalworksin02wycl=b	233	1939,3376,2061,3420
+604	352	R4	latinworks29wycl=d | johnwiclifspolem02wycluoft=i | polemicalworksin02wycl=d	233	2308,3372,2443,3420
+604	354	R3	latinworks29wycl=capm | johnwiclifspolem02wycluoft=cap | polemicalworksin02wycl=capi	233	547,3458,706,3512
+604	355	R4	latinworks29wycl=5um | johnwiclifspolem02wycluoft=50ni | polemicalworksin02wycl=5i	233	706,3459,814,3498
+604	358	R5	latinworks29wycl=g | johnwiclifspolem02wycluoft=g | polemicalworksin02wycl=g	233	1064,3458,1147,3504
+604	363	R5	latinworks29wycl=g | johnwiclifspolem02wycluoft=g | polemicalworksin02wycl=g	233	1558,3454,1641,3501
+604	364	R5	latinworks29wycl=but | johnwiclifspolem02wycluoft=hut | polemicalworksin02wycl=hut	233	1641,3454,1742,3494
+604	368	THIN	latinworks29wycl=begins	233	2025,3451,2160,3502
+605	0	HEAD	GAP. V.1	234	1088,580,1286,633
+605	83	R3	latinworks29wycl=itfdyaboli | 11663456bsb=dyaboli | johnwiclifspole00wyclgoog=iraboli | johnwiclifspole02wyclgoog=diaboli | johnwiclifspolem02wycluoft=dyaboli | polemicalworksin02wycl=dyaboli	234	136,1495,452,1561
+605	100	R3	latinworks29wycl=miserant2i | 11663456bsb=miserant | johnwiclifspole00wyclgoog=mienmt | johnwiclifspole02wyclgoog=mi | johnwiclifspolem02wycluoft=miserant | polemicalworksin02wycl=miserant	234	2143,1585,2232,1633
+606	159	R4	latinworks29wycl=s | 11663456bsb=ios | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=los | johnwiclifspolem02wycluoft=los | polemicalworksin02wycl=s	235	501,2038,634,2089
+606	208	R4	latinworks29wycl=abcdis | 11663456bsb=abcde | johnwiclifspolem02wycluoft=abcdb | polemicalworksin02wycl=aibcidu	235	917,2722,1204,2762
+606	223	THIN	latinworks29wycl=423 | johnwiclifspole02wyclgoog=4	235	1441,2791,1637,2834
+606	225	THIN	latinworks29wycl=cdg | johnwiclifspole02wyclgoog=cdg	235	1793,2793,1974,2834
+606	227	THIN	latinworks29wycl=abie	235	2173,2791,2394,2834
+606	229	THIN	latinworks29wycl=arhabendo	235	2462,2806,2525,2833
+607	100	THIN	latinworks29wycl=49	236	521,1511,608,1563
+607	101	THIN	latinworks29wycl=sangwinum50	236	608,1511,1033,1579
+607	102	THIN	latinworks29wycl=eciam5i	236	1033,1511,1286,1564
+608	113	INS?	ii	237	741,1514,963,1565
+608	231	R3	latinworks29wycl=e | 11663456bsb=2 | johnwiclifspole00wyclgoog=i | johnwiclifspole02wyclgoog=h | johnwiclifspolem02wycluoft=hut | polemicalworksin02wycl=ie	237	1398,2863,1484,2909
+608	239	R4	latinworks29wycl=e3 | 11663456bsb=b | polemicalworksin02wycl=e	237	2222,2858,2408,2902
+608	242	R3	latinworks29wycl=aciz | 11663456bsb=4cz | johnwiclifspolem02wycluoft=acie | polemicalworksin02wycl=ace	237	660,2935,869,2974
+608	255	NW	latinworks29wycl=pur | 11663456bsb=pur | johnwiclifspole02wyclgoog=pur | johnwiclifspolem02wycluoft=pur | polemicalworksin02wycl=pur	237	1018,3007,1146,3060
+608	262	NW	latinworks29wycl=suffr | 11663456bsb=suffr | johnwiclifspolem02wycluoft=suffr | polemicalworksin02wycl=suffr	237	1919,3007,2057,3047
+608	270	THIN	latinworks29wycl=s	237	997,3074,1060,3119
+608	271	THIN	latinworks29wycl=uciciabcdg	237	1060,3078,1527,3132
+608	272	THIN	latinworks29wycl=pacificatiib	237	1527,3077,1922,3133
+608	274	THIN	latinworks29wycl=abcdge3	237	2062,3076,2387,3125
+608	277	THIN	latinworks29wycl=llo	237	600,3150,698,3192
+608	278	THIN	latinworks29wycl=m	237	698,3147,832,3192
+608	280	THIN	latinworks29wycl=sniit	237	894,3151,1015,3192
+608	281	THIN	latinworks29wycl=cbg	237	1015,3151,1196,3192
+608	283	THIN	latinworks29wycl=abe	237	1300,3149,1527,3192
+608	286	THIN	latinworks29wycl=abcde	237	1636,3153,1906,3192
+608	287	THIN	latinworks29wycl=om	237	1906,3153,2005,3191
+608	288	THIN	latinworks29wycl=g	237	2005,3148,2150,3191
+608	291	THIN	latinworks29wycl=abcdg	237	2351,3152,2564,3191
+609	13	HEAD	CAP. VI.1	238	1019,740,1218,792
+610	69	NW	latinworks29wycl=contratas | 11663456bsb=contratas | johnwiclifspole00wyclgoog=contratas | johnwiclifspole02wyclgoog=contratas | johnwiclifspolem02wycluoft=contratas | polemicalworksin02wycl=contratas	239	1693,1190,2047,1245
+610	176	THIN	latinworks29wycl=2h	239	2394,2146,2515,2211
+610	177	THIN	latinworks29wycl=quisso	239	2515,2151,2695,2218
+611	82	R4	latinworks29wycl=dooniinicam | 11663456bsb=dominicam | johnwiclifspole00wyclgoog=dommicam | johnwiclifspole02wyclgoog=doifminlcam | johnwiclifspolem02wycluoft=doominicam | polemicalworksin02wycl=doominicam	240	2101,1202,2185,1251
+611	148	R3	latinworks29wycl=colorandum2 | 11663456bsb=colorandum | johnwiclifspole00wyclgoog=conndum | johnwiclifspole02wyclgoog=corandum | johnwiclifspolem02wycluoft=corandum | polemicalworksin02wycl=colorandum	240	2106,1827,2184,1858
+611	154	NW	latinworks29wycl=merdoso | 11663456bsb=merdoso | johnwiclifspole00wyclgoog=merdoso | johnwiclifspole02wyclgoog=merdoso | johnwiclifspolem02wycluoft=merdoso | polemicalworksin02wycl=merdoso	240	1581,1894,1902,1947
+611	205	THIN	latinworks29wycl=u	240	568,2479,635,2517
+611	207	THIN	latinworks29wycl=k	240	809,2472,858,2517
+611	208	THIN	latinworks29wycl=u	240	858,2482,925,2517
+611	210	THIN	latinworks29wycl=u	240	1115,2482,1181,2517
+612	196	HEAD	CAP. VII.1	241	1435,2570,1632,2626
+612	217	R4	latinworks29wycl=61 | 11663456bsb=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=exercitusbcdg	241	706,2910,772,2947
+612	223	R3	latinworks29wycl=e | 11663456bsb=l | johnwiclifspole00wyclgoog=e | johnwiclifspole02wyclgoog=e | johnwiclifspolem02wycluoft=i | polemicalworksin02wycl=i	241	1784,2903,1959,2947
+612	226	R4	latinworks29wycl=cd | 11663456bsb=utcd | johnwiclifspole00wyclgoog=cb | johnwiclifspole02wyclgoog=cd | johnwiclifspolem02wycluoft=utcd | polemicalworksin02wycl=cd	241	2367,2907,2502,2947
+612	231	R4	latinworks29wycl=4 | 11663456bsb=4 | johnwiclifspole02wyclgoog=acdeo | johnwiclifspolem02wycluoft=acdug | polemicalworksin02wycl=acdug	241	853,2985,901,3023
+612	235	R4	latinworks29wycl=64 | 11663456bsb=∅ | johnwiclifspole00wyclgoog=ib | johnwiclifspolem02wycluoft=b | polemicalworksin02wycl=b	241	1731,2975,1796,3021
+612	237	R4	latinworks29wycl=abcdg | 11663456bsb=∅ | johnwiclifspolem02wycluoft=abcbg | polemicalworksin02wycl=aiscdg	241	2104,2979,2395,3021
+612	239	R3	latinworks29wycl=e | 11663456bsb=2 | johnwiclifspole02wyclgoog=e | johnwiclifspolem02wycluoft=h | polemicalworksin02wycl=i	241	710,3054,870,3098
+612	265	R3	latinworks29wycl=60 | 11663456bsb=friuolam | johnwiclifspolem02wycluoft=friuolam	241	2337,3121,2403,3166
+612	267	R5	latinworks29wycl=acdeg | 11663456bsb=acdeg | johnwiclifspolem02wycluoft=acdeg	241	591,3202,861,3243
+612	279	THIN	latinworks29wycl=bc	241	2527,3197,2606,3236
+613	65	INS?	l	242	1381,1096,1579,1146
+613	89	R4	latinworks29wycl=l | 11663456bsb=1 | johnwiclifspole00wyclgoog=l | johnwiclifspole02wyclgoog=l | johnwiclifspolem02wycluoft=l | polemicalworksin02wycl=1	242	495,1352,605,1416
+613	218	THIN	latinworks29wycl=dtam	242	2027,2488,2185,2537
+614	183	R4	latinworks29wycl=bcdg | 11663456bsb=bcodg | johnwiclifspolem02wycluoft=bcbg	243	937,2558,1164,2599
+614	185	R3	latinworks29wycl=aie | 11663456bsb=42 | johnwiclifspolem02wycluoft=ae	243	1372,2555,1576,2599
+614	186	R3	latinworks29wycl=21 | 11663456bsb=es | johnwiclifspolem02wycluoft=∅	243	1576,2555,1643,2599
+614	188	R4	latinworks29wycl=bcdie | 11663456bsb=bcde | johnwiclifspolem02wycluoft=bcbie	243	1990,2560,2218,2600
+614	190	R5	latinworks29wycl=ag | 11663456bsb=ag | johnwiclifspolem02wycluoft=ag	243	550,2626,778,2671
+614	191	THIN	latinworks29wycl=22 | johnwiclifspolem02wycluoft=iutwrorwmabcdg	243	778,2626,843,2671
+614	192	THIN	latinworks29wycl=ftlturorum | johnwiclifspolem02wycluoft=∅	243	843,2629,1105,2672
+614	193	THIN	latinworks29wycl=abcdq | johnwiclifspolem02wycluoft=∅	243	1105,2631,1399,2672
+614	195	R4	latinworks29wycl=ie | 11663456bsb=2 | johnwiclifspolem02wycluoft=∅	243	1629,2629,1805,2671
+614	196	R3	latinworks29wycl=23 | 11663456bsb=3 | johnwiclifspolem02wycluoft=∅	243	1805,2629,1871,2671
+614	198	R4	latinworks29wycl=bcdieg | 11663456bsb=bcdeg | johnwiclifspolem02wycluoft=cdg	243	2178,2633,2458,2671
+614	200	R3	latinworks29wycl=24 | 11663456bsb=yel | johnwiclifspolem02wycluoft=e	243	803,2700,870,2744
+614	202	R5	latinworks29wycl=abcdg | 11663456bsb=abcdg | johnwiclifspolem02wycluoft=abcdg	243	960,2703,1233,2744
+614	204	R4	latinworks29wycl=ie | 11663456bsb=∅ | johnwiclifspolem02wycluoft=iei	243	1341,2700,1473,2744
+614	205	R3	latinworks29wycl=25 | 11663456bsb=∅ | johnwiclifspolem02wycluoft=5	243	1473,2700,1539,2744
+614	207	R4	latinworks29wycl=abcdge8 | 11663456bsb=abcdge | johnwiclifspolem02wycluoft=ascdg	243	1816,2700,2145,2753
+614	209	R5	latinworks29wycl=into | 11663456bsb=into | johnwiclifspolem02wycluoft=into	243	2283,2707,2404,2744
+614	210	R5	latinworks29wycl=the | 11663456bsb=the | johnwiclifspolem02wycluoft=the	243	2404,2707,2500,2745
+614	212	THIN	latinworks29wycl=recusanture | johnwiclifspolem02wycluoft=recusanturis	243	550,2772,949,2816
+614	213	THIN	latinworks29wycl=26 | johnwiclifspolem02wycluoft=∅	243	949,2772,1017,2815
+614	215	THIN	latinworks29wycl=abcdie | johnwiclifspolem02wycluoft=bciie	243	1239,2775,1511,2815
+614	217	THIN	latinworks29wycl=g | johnwiclifspolem02wycluoft=g	243	1744,2774,1872,2816
+614	218	THIN	latinworks29wycl=27 | johnwiclifspolem02wycluoft=∅	243	1872,2774,1938,2815
+614	220	R5	latinworks29wycl=d | 11663456bsb=d | johnwiclifspolem02wycluoft=d	243	2002,2778,2077,2816
+614	223	THIN	latinworks29wycl=inmar | johnwiclifspolem02wycluoft=inmar	243	2273,2778,2496,2818
+614	226	THIN	latinworks29wycl=d1	243	987,2845,1168,2888
+614	229	THIN	latinworks29wycl=abcdgie3	243	1370,2844,1688,2894
+614	233	THIN	latinworks29wycl=ie	243	2039,2846,2188,2889
+614	236	THIN	latinworks29wycl=abcdie	243	2371,2851,2586,2889
+614	237	THIN	latinworks29wycl=om | johnwiclifspolem02wycluoft=om	243	607,2922,706,2961
+614	238	THIN	latinworks29wycl=g | johnwiclifspolem02wycluoft=g	243	706,2917,870,2960
+614	239	THIN	latinworks29wycl=30 | johnwiclifspolem02wycluoft=∅	243	870,2917,939,2960
+614	240	THIN	latinworks29wycl=asinauit | johnwiclifspolem02wycluoft=asinauit	243	939,2917,1144,2960
+614	241	THIN	latinworks29wycl=iec2 | johnwiclifspolem02wycluoft=iec	243	1144,2917,1275,2967
+614	244	THIN	latinworks29wycl=asinauit | johnwiclifspolem02wycluoft=asinauit	243	1604,2920,1839,2971
+614	245	THIN	latinworks29wycl=aboue | johnwiclifspolem02wycluoft=ahoue	243	1839,2921,1991,2960
+614	252	THIN	latinworks29wycl=asignauit | johnwiclifspolem02wycluoft=asignauit	243	606,2992,842,3047
+614	253	THIN	latinworks29wycl=bcdg	243	842,2989,1131,3034
+614	256	THIN	latinworks29wycl=abcdgie	243	1323,2989,1604,3038
+614	260	THIN	latinworks29wycl=onlle	243	1905,2991,2042,3038
+614	261	THIN	latinworks29wycl=ud	243	2042,2993,2190,3045
+614	265	THIN	latinworks29wycl=abcdgie3 | johnwiclifspolem02wycluoft=abcdge	243	723,3062,1042,3112
+614	269	THIN	latinworks29wycl=ie | johnwiclifspolem02wycluoft=e	243	1526,3061,1660,3104
+614	270	THIN	latinworks29wycl=33 | johnwiclifspolem02wycluoft=∅	243	1660,3061,1719,3104
+614	272	THIN	latinworks29wycl=abcieg | johnwiclifspolem02wycluoft=abceg	243	1875,3066,2139,3105
+614	274	THIN	latinworks29wycl=d | johnwiclifspolem02wycluoft=d	243	2296,3062,2428,3104
+614	276	THIN	latinworks29wycl=tantnm	243	2486,3069,2578,3105
+614	277	THIN	latinworks29wycl=abcdie	243	653,3139,957,3177
+614	279	THIN	latinworks29wycl=g | johnwiclifspolem02wycluoft=g	243	1067,3134,1239,3178
+614	280	THIN	latinworks29wycl=36 | johnwiclifspolem02wycluoft=∅	243	1239,3134,1309,3176
+614	282	THIN	latinworks29wycl=abcieg	243	1370,3136,1668,3176
+614	284	THIN	latinworks29wycl=d	243	1755,3134,1937,3176
+614	287	THIN	latinworks29wycl=acdg | johnwiclifspolem02wycluoft=acdg	243	2141,3137,2399,3177
+614	289	THIN	latinworks29wycl=b	243	2539,3139,2580,3175
+614	291	THIN	latinworks29wycl=ie	243	747,3206,877,3250
+614	294	THIN	latinworks29wycl=acdieg | johnwiclifspolem02wycluoft=acdeg	243	1124,3208,1396,3248
+614	295	THIN	latinworks29wycl=uacariis | johnwiclifspolem02wycluoft=uacariis	243	1396,3208,1600,3248
+614	296	THIN	latinworks29wycl=b | johnwiclifspolem02wycluoft=b	243	1600,3205,1730,3248
+614	297	THIN	latinworks29wycl=38 | johnwiclifspolem02wycluoft=∅	243	1730,3205,1790,3248
+614	300	THIN	latinworks29wycl=abcdgie3 | johnwiclifspolem02wycluoft=abcdge	243	2092,3206,2411,3257
+614	303	THIN	latinworks29wycl=om | johnwiclifspolem02wycluoft=om	243	609,3285,702,3322
+614	304	THIN	latinworks29wycl=ie | johnwiclifspolem02wycluoft=e	243	702,3279,832,3322
+614	305	THIN	latinworks29wycl=39 | johnwiclifspolem02wycluoft=∅	243	832,3279,901,3321
+614	307	THIN	latinworks29wycl=abcdg | johnwiclifspolem02wycluoft=abcdg	243	1049,3282,1322,3321
+614	310	THIN	latinworks29wycl=ie	243	1600,3277,1737,3321
+614	313	THIN	latinworks29wycl=abcie	243	1896,3282,2123,3321
+614	315	THIN	latinworks29wycl=dg	243	2213,3279,2391,3322
+614	317	THIN	latinworks29wycl=equisuos	243	2460,3281,2576,3335
+615	115	R4	latinworks29wycl=63 | johnwiclifspole00wyclgoog=lo | johnwiclifspolem02wycluoft=p | polemicalworksin02wycl=p	244	904,1671,993,1743
+615	121	R3	latinworks29wycl=105 | 11663456bsb=104 | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=10	244	1501,1671,1728,1724
+617	0	R5	latinworks29wycl=cristus | 11663456bsb=cristus | johnwiclifspole02wyclgoog=cristus	246	335,487,566,540
+617	20	NW	latinworks29wycl=pallacio | 11663456bsb=pallacio | johnwiclifspole00wyclgoog=pallacio | johnwiclifspole02wyclgoog=pallacio | johnwiclifspolem02wycluoft=pallacio | polemicalworksin02wycl=pallacio	246	1489,658,1750,722
+617	31	DEL	latinworks29wycl=acceptare | 11663456bsb=acceptare | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅	246	1907,752,2191,808
+617	44	HEAD	CAP. VIII.1	246	1007,1120,1204,1173
+617	142	INS?	i	246	1776,2139,1967,2204
+617	160	INS?	a	246	239,2399,375,2462
+617	166	THIN	latinworks29wycl=potestatem22	246	1653,2396,2072,2464
+618	210	R3	latinworks29wycl=13 | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=5	247	688,2949,768,2990
+618	211	R5	latinworks29wycl=deducibilis | johnwiclifspolem02wycluoft=deducibilis | polemicalworksin02wycl=deducibilis	247	768,2951,1043,2993
+618	212	R5	latinworks29wycl=aibcdg | johnwiclifspolem02wycluoft=abcdg | polemicalworksin02wycl=abcdg	247	1043,2949,1345,2992
+618	215	R3	latinworks29wycl=14 | johnwiclifspolem02wycluoft=quam | polemicalworksin02wycl=quam	247	1796,2946,1876,2990
+618	216	R4	latinworks29wycl=quxnmbcda | johnwiclifspolem02wycluoft=bcba | polemicalworksin02wycl=bcbg	247	1876,2949,2280,3003
+618	217	R4	latinworks29wycl=quantumi | johnwiclifspolem02wycluoft=quantuni | polemicalworksin02wycl=qnantuin	247	2280,2949,2597,3003
+618	218	R3	latinworks29wycl=15 | johnwiclifspolem02wycluoft=ae | polemicalworksin02wycl=ae	247	572,3022,637,3061
+618	220	R4	latinworks29wycl=bcdhg | johnwiclifspolem02wycluoft=bcdeg | polemicalworksin02wycl=bcdfg	247	871,3023,1142,3063
+618	225	R5	latinworks29wycl=d | johnwiclifspolem02wycluoft=d | polemicalworksin02wycl=d	247	1589,3023,1653,3061
+618	231	THIN	latinworks29wycl=habuerimt	247	2346,3021,2597,3061
+619	79	R4	latinworks29wycl=oldeo | 11663456bsb=ideo | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=oldeo | johnwiclifspolem02wycluoft=zoldeo | polemicalworksin02wycl=yideo	248	124,1285,371,1336
+619	171	THIN	latinworks29wycl=stetm	248	1139,2148,1333,2200
+619	174	THIN	latinworks29wycl=dei45	248	1782,2145,1973,2208
+620	168	NW	latinworks29wycl=contratis5d | 11663456bsb=contratis | johnwiclifspole00wyclgoog=contratis | johnwiclifspole02wyclgoog=contratis | johnwiclifspolem02wycluoft=contratis | polemicalworksin02wycl=contratis	249	801,2063,1149,2118
+621	81	R3	latinworks29wycl=ii | 11663456bsb=ii | johnwiclifspole00wyclgoog=11 | johnwiclifspole02wyclgoog=11 | johnwiclifspolem02wycluoft=ii | polemicalworksin02wycl=ii	250	1811,1285,1867,1334
+622	1	THIN	latinworks29wycl=se7i	251	1056,521,1217,573
+622	2	INS?	manet si enim presbiteri regulariter habent istam inestimabilem potestatem habent ipsam a deo ad edificacionem ecclesie sed que utilitas quod panis usque ad fundamentum in eo destruatur et sensus omnium illud sacramentum percipiencium per se	251	1217,521,1595,572
+622	30	HEAD	CAP. IX.1	251	1418,952,1602,1005
+622	101	R3	latinworks29wycl=processit | 11663456bsb=processit | johnwiclifspole00wyclgoog=cessit | johnwiclifspole02wyclgoog=pncessit | johnwiclifspolem02wycluoft=processit | polemicalworksin02wycl=processit	251	2468,1801,2580,1848
+622	109	R4	latinworks29wycl=c | 11663456bsb=∅ | johnwiclifspole00wyclgoog=confe | johnwiclifspole02wyclgoog=confessust | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=∅	251	2250,1871,2321,1920
+622	172	R3	latinworks29wycl=sunto | 11663456bsb=sunt | johnwiclifspole00wyclgoog=i | johnwiclifspole02wyclgoog=sunt | johnwiclifspolem02wycluoft=sunto | polemicalworksin02wycl=sunt	251	2465,2396,2652,2444
+623	21	NW	latinworks29wycl=solidarie | 11663456bsb=solidarie | johnwiclifspole00wyclgoog=solidarie | johnwiclifspole02wyclgoog=solidarie | johnwiclifspolem02wycluoft=solidarie | polemicalworksin02wycl=solidarie	252	705,701,978,752
+624	80	INS?	lariter	253	798,1386,925,1436
+624	89	DEL	latinworks29wycl=20 | 11663456bsb=20 | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=∅	253	2473,1380,2592,1437
+624	110	R4	latinworks29wycl=ohannes | 11663456bsb=ohannes | johnwiclifspole00wyclgoog=ohannes | johnwiclifspole02wyclgoog=ohannes | johnwiclifspolem02wycluoft=lohannes | polemicalworksin02wycl=lohannes	253	576,1653,864,1701
+625	20	R6	latinworks29wycl=h | 11663456bsb=∅ | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=h | polemicalworksin02wycl=h	254	1520,683,1580,734
+625	169	HEAD	CAP. X.1	254	1036,2468,1222,2520
+625	188	R3	latinworks29wycl=42 | johnwiclifspolem02wycluoft=2 | polemicalworksin02wycl=2	254	275,2814,342,2856
+625	191	R4	latinworks29wycl=bcbg | johnwiclifspole00wyclgoog=bcdo | johnwiclifspole02wyclgoog=bcdo | johnwiclifspolem02wycluoft=cdg | polemicalworksin02wycl=bcidg	254	652,2817,882,2856
+625	194	R3	latinworks29wycl=ae | johnwiclifspole00wyclgoog=ae | johnwiclifspole02wyclgoog=ab | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=ai	254	1188,2812,1391,2857
+625	201	R5	latinworks29wycl=acdeg | johnwiclifspole00wyclgoog=acdeg | polemicalworksin02wycl=acdeg	254	1777,2817,2048,2856
+625	202	R5	latinworks29wycl=om | johnwiclifspole00wyclgoog=om | polemicalworksin02wycl=om	254	2048,2818,2140,2856
+625	203	R5	latinworks29wycl=b | johnwiclifspole00wyclgoog=b | polemicalworksin02wycl=b	254	2140,2818,2183,2856
+626	185	NW	latinworks29wycl=tacio | 11663456bsb=tacio | johnwiclifspole00wyclgoog=tacio | johnwiclifspole02wyclgoog=tacio | johnwiclifspolem02wycluoft=tacio | polemicalworksin02wycl=tacio	255	1508,2374,1682,2423
+626	230	R4	latinworks29wycl=uoluerinti | 11663456bsb=uoluerint | johnwiclifspole02wyclgoog=uoluerinti | polemicalworksin02wycl=uoluerint	255	2338,3034,2619,3075
+626	234	R4	latinworks29wycl=ud | 11663456bsb=ud | johnwiclifspole02wyclgoog=ttdi	255	1206,3114,1355,3163
+626	235	THIN	latinworks29wycl=aggr | johnwiclifspole02wyclgoog=ag	255	1355,3113,1497,3167
+626	236	THIN	latinworks29wycl=c | johnwiclifspole02wyclgoog=c	255	1497,3108,1635,3151
+626	237	THIN	latinworks29wycl=9 | johnwiclifspole02wyclgoog=∅	255	1635,3108,1682,3149
+626	239	THIN	latinworks29wycl=acdeg | johnwiclifspole02wyclgoog=acdeg	255	1945,3110,2207,3149
+626	240	THIN	latinworks29wycl=om | johnwiclifspole02wyclgoog=om	255	2207,3109,2301,3149
+626	241	THIN	latinworks29wycl=b | johnwiclifspole02wyclgoog=b	255	2301,3103,2440,3149
+626	244	THIN	latinworks29wycl=d	255	2570,3106,2614,3144
+627	0	THIN	latinworks29wycl=tibus	256	148,505,379,561
+627	1	THIN	latinworks29wycl=uita0	256	379,502,582,562
+627	2	THIN	latinworks29wycl=coraule2i	256	582,502,874,560
+627	8	THIN	latinworks29wycl=quara	256	1768,513,1961,576
+627	9	THIN	latinworks29wycl=cle	256	1961,513,2062,562
+628	2	THIN	latinworks29wycl=laicis6	257	1170,493,1411,553
+628	123	R3	latinworks29wycl=149 | 11663456bsb=149 | johnwiclifspole00wyclgoog=14 | johnwiclifspole02wyclgoog=14 | johnwiclifspolem02wycluoft=14 | polemicalworksin02wycl=14	257	1127,1715,1303,1759
+628	128	R3	latinworks29wycl=non | 11663456bsb=nun | johnwiclifspole00wyclgoog=non | johnwiclifspole02wyclgoog=non | johnwiclifspolem02wycluoft=non | polemicalworksin02wycl=nun	257	1955,1709,2095,1759
+628	201	NW	latinworks29wycl=pugnar | 11663456bsb=pugnar | johnwiclifspole00wyclgoog=pugnar | johnwiclifspole02wyclgoog=pugnar | johnwiclifspolem02wycluoft=pugnar | polemicalworksin02wycl=pugnar	257	1757,2421,1971,2470
+629	209	R4	latinworks29wycl=fs | johnwiclifspolem02wycluoft=fs | polemicalworksin02wycl=ps	258	510,2649,607,2688
+629	214	R5	latinworks29wycl=acts | johnwiclifspolem02wycluoft=acts | polemicalworksin02wycl=acts	258	1016,2651,1151,2688
+629	217	THIN	latinworks29wycl=u	258	1434,2651,1494,2688
+630	0	THIN	latinworks29wycl=sequitur55	259	619,520,988,589
+630	13	R3	latinworks29wycl=ille | 11663456bsb=ile | johnwiclifspole00wyclgoog=hle | johnwiclifspole02wyclgoog=lue | johnwiclifspolem02wycluoft=ille | polemicalworksin02wycl=lue	259	1363,614,1503,665
+630	116	R3	latinworks29wycl=fratribus | 11663456bsb=fratribus | johnwiclifspole00wyclgoog=tribus | johnwiclifspole02wyclgoog=fratribus | johnwiclifspolem02wycluoft=fr | polemicalworksin02wycl=tribus	259	2543,1487,2640,1536
+631	218	R3	latinworks29wycl=70 | 11663456bsb=∅ | johnwiclifspole00wyclgoog=cristas	260	257,2964,325,3009
+631	219	R6	latinworks29wycl=cristus | 11663456bsb=cristus | johnwiclifspole00wyclgoog=∅	260	325,2966,502,3009
+631	220	R5	latinworks29wycl=acdeg | 11663456bsb=acdeg | johnwiclifspole00wyclgoog=acdeg	260	502,2969,788,3009
+631	225	R3	latinworks29wycl=76 | 11663456bsb=in | johnwiclifspole00wyclgoog=in | johnwiclifspolem02wycluoft=∅	260	1423,2967,1488,3009
+631	226	R4	latinworks29wycl=ind | 11663456bsb=∅ | johnwiclifspole00wyclgoog=d | johnwiclifspolem02wycluoft=ind	260	1488,2971,1622,3010
+631	232	THIN	latinworks29wycl=giadii | johnwiclifspole00wyclgoog=d	260	141,3037,292,3092
+631	233	THIN	latinworks29wycl=d1 | johnwiclifspole00wyclgoog=quod	260	292,3037,501,3081
+631	234	THIN	latinworks29wycl=77 | johnwiclifspole00wyclgoog=cnbtnabcdeg	260	501,3037,571,3081
+631	237	R4	latinworks29wycl=bcdieg | 11663456bsb=bcdeg | johnwiclifspole02wyclgoog=bcdegh | johnwiclifspolem02wycluoft=bcbq	260	898,3042,1213,3081
+631	246	NW	latinworks29wycl=mat | 11663456bsb=mat | johnwiclifspole00wyclgoog=mat | johnwiclifspole02wyclgoog=mat | johnwiclifspolem02wycluoft=mat	260	208,3111,343,3153
+631	250	NW	latinworks29wycl=mat | 11663456bsb=matdg | johnwiclifspole00wyclgoog=mat | johnwiclifspole02wyclgoog=mat | johnwiclifspolem02wycluoft=mat	260	732,3114,851,3153
+631	258	R4	latinworks29wycl=80 | 11663456bsb=∅ | johnwiclifspole00wyclgoog=uibcdega | johnwiclifspolem02wycluoft=∅	260	2030,3112,2097,3153
+631	266	R3	latinworks29wycl=ly | johnwiclifspole00wyclgoog=by | johnwiclifspolem02wycluoft=hy	260	1373,3185,1451,3240
+631	272	INS?	acdegb	260	2115,3188,2156,3226
+631	280	THIN	latinworks29wycl=abe | johnwiclifspole00wyclgoog=abe	260	1238,3256,1504,3299
+631	283	THIN	latinworks29wycl=bcdgr3	260	1909,3256,2156,3305
+632	0	THIN	latinworks29wycl=simt	261	568,492,747,541
+632	19	THIN	latinworks29wycl=deputaudum	261	954,665,1323,731
+632	20	THIN	latinworks29wycl=exciplit	261	1755,753,2022,817
+632	21	THIN	latinworks29wycl=taciacru	261	2022,749,2288,802
+632	22	THIN	latinworks29wycl=etc91	261	2288,749,2434,802

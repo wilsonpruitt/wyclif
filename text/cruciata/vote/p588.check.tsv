@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+0	HEAD	CRUC IA TA.la			plate
+3	HEAD	CAP. I.||-			plate
+5	INS?	ii	2	6	plate
+9	R6a	latinworks29wycl=rom | 11663456bsb=rom | johnwiclifspole02wyclgoog=rom | johnwiclifspolem02wycluoft=kom | polemicalworksin02wycl=rom		5	accept
+12	INS?	i	3	6	plate
+27	DEL	latinworks29wycl=1 | 11663456bsb=∅ | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅ | polemicalworksin02wycl=∅		6	accept
+31	R3a	latinworks29wycl=prouenire | 11663456bsb=prouenire | johnwiclifspole00wyclgoog=uenire | johnwiclifspole02wyclgoog=prouenire | johnwiclifspolem02wycluoft=prouenire | polemicalworksin02wycl=prouenire		6	accept
+40	R2	latinworks29wycl=et | 11663456bsb=et | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=et | johnwiclifspolem02wycluoft=et | polemicalworksin02wycl=et		6	accept
+51	R2	latinworks29wycl=illis | 11663456bsb=illis | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=illis | johnwiclifspolem02wycluoft=illis | polemicalworksin02wycl=illis		6	accept
+63	R2	latinworks29wycl=suo | 11663456bsb=suo | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=suo | johnwiclifspolem02wycluoft=suo | polemicalworksin02wycl=suo		6	accept
+67	R3a	latinworks29wycl=hinc | 11663456bsb=hine | johnwiclifspole00wyclgoog=hinc | johnwiclifspole02wyclgoog=hinc | johnwiclifspolem02wycluoft=hinc | polemicalworksin02wycl=hinc		6	accept

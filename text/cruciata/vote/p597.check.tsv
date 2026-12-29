@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks29wycl=est		1	accept
+1	THIN	latinworks29wycl=hecii		1	plate
+12	R2	latinworks29wycl=uirum | 11663456bsb=uirum | johnwiclifspole00wyclgoog=uirum | johnwiclifspole02wyclgoog=uirum | johnwiclifspolem02wycluoft=uirum | polemicalworksin02wycl=uiriim		6	accept
+34	R3a	latinworks29wycl=illum | 11663456bsb=illum | johnwiclifspole00wyclgoog=illum | johnwiclifspole02wyclgoog=illum | johnwiclifspolem02wycluoft=illum | polemicalworksin02wycl=ilium		6	accept
+38	R2	latinworks29wycl=quem | 11663456bsb=quem | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=quem | johnwiclifspolem02wycluoft=quem | polemicalworksin02wycl=quern		6	accept
+39	R5a	latinworks29wycl=cristus | 11663456bsb=cristus | johnwiclifspole00wyclgoog=cristus | johnwiclifspole02wyclgoog=cristus | johnwiclifspolem02wycluoft=cristus | polemicalworksin02wycl=cristus		6	accept
+53	R5a	latinworks29wycl=restaurare | 11663456bsb=restaurare | johnwiclifspole00wyclgoog=restaurare | johnwiclifspole02wyclgoog=restaurare | johnwiclifspolem02wycluoft=restaurare | polemicalworksin02wycl=restaurare		6	accept
+60	HEAD	GAP. III.1			plate
+62	R2	latinworks29wycl=cum | 11663456bsb=cum | johnwiclifspole00wyclgoog=cum | johnwiclifspole02wyclgoog=cum | johnwiclifspolem02wycluoft=gum | polemicalworksin02wycl=cum		6	accept
+79	R2	latinworks29wycl=stabilitum | 11663456bsb=stabilitum | johnwiclifspole00wyclgoog=stabistat | johnwiclifspole02wyclgoog=stabilitum | johnwiclifspolem02wycluoft=stabilitum | polemicalworksin02wycl=stabiolitum		6	accept
+80	R2	latinworks29wycl=stat | 11663456bsb=stat | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=stat | johnwiclifspolem02wycluoft=stat | polemicalworksin02wycl=stat		6	accept
+87	R2	latinworks29wycl=articulos | 11663456bsb=articulos | johnwiclifspole00wyclgoog=artifidei | johnwiclifspole02wyclgoog=articulos | johnwiclifspolem02wycluoft=articulos | polemicalworksin02wycl=articulos		6	accept
+88	R2	latinworks29wycl=fidei | 11663456bsb=fidei | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=iidei | johnwiclifspolem02wycluoft=fidei | polemicalworksin02wycl=fidei		6	accept
+95	R5a	latinworks29wycl=cristum | 11663456bsb=cristum | johnwiclifspole00wyclgoog=cristum | johnwiclifspole02wyclgoog=cristum | johnwiclifspolem02wycluoft=cristum | polemicalworksin02wycl=cristum		6	accept
+104	R2	latinworks29wycl=et | 11663456bsb=et | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=et | johnwiclifspolem02wycluoft=et | polemicalworksin02wycl=et		6	accept
+117	R5a	latinworks29wycl=saracenorum | 11663456bsb=saracenorum | johnwiclifspole00wyclgoog=saracenorum | johnwiclifspole02wyclgoog=saracenorum | johnwiclifspolem02wycluoft=saracenorum | polemicalworksin02wycl=saracenorum		6	accept

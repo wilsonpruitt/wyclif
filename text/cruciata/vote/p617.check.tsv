@@ -1,0 +1,28 @@
+pos	rule	forms	support	voters	resolution
+0	R5	latinworks29wycl=cristus | 11663456bsb=cristus | johnwiclifspole02wyclgoog=cristus		3	plate
+10	R6a	latinworks29wycl=ewangelizandoetbenefaciendoquibuscunque | 11663456bsb=ewangelizandoetbenefaciendoquibuscunque | johnwiclifspole00wyclgoog=ewangelizandoetbenefaciendoquibuscunque | johnwiclifspole02wyclgoog=ewangelizandoetbenefaciendoquibuscunque | johnwiclifspolem02wycluoft=ewanelizando | polemicalworksin02wycl=ewangelizando		6	accept
+19	R2	latinworks29wycl=tamquam | 11663456bsb=tamquam | johnwiclifspole00wyclgoog=taniquani | johnwiclifspole02wyclgoog=tamquam | johnwiclifspolem02wycluoft=taniquam | polemicalworksin02wycl=taniquain		6	accept
+20	NW	latinworks29wycl=pallacio | 11663456bsb=pallacio | johnwiclifspole00wyclgoog=pallacio | johnwiclifspole02wyclgoog=pallacio | johnwiclifspolem02wycluoft=pallacio | polemicalworksin02wycl=pallacio		6	plate
+29	R2	latinworks29wycl=uoluerint | 11663456bsb=uoluerint | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=uoluerintacceptare		5	accept
+30	DEL	latinworks29wycl=d | 11663456bsb=∅ | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅		5	accept
+31	DEL	latinworks29wycl=acceptare | 11663456bsb=acceptare | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=∅ | johnwiclifspolem02wycluoft=∅		5	plate
+38	R2	latinworks29wycl=hominum | 11663456bsb=hominum | johnwiclifspole00wyclgoog=hominum | johnwiclifspole02wyclgoog=hominum | johnwiclifspolem02wycluoft=hominum | polemicalworksin02wycl=lioniinum		6	accept
+44	HEAD	CAP. VIII.1			plate
+57	R6a	latinworks29wycl=luc | 11663456bsb=lue | johnwiclifspole00wyclgoog=luc | johnwiclifspole02wyclgoog=luc | johnwiclifspolem02wycluoft=luc | polemicalworksin02wycl=luc		6	accept
+58	R2	latinworks29wycl=92a | 11663456bsb=9 | johnwiclifspole00wyclgoog=9 | johnwiclifspole02wyclgoog=9 | johnwiclifspolem02wycluoft=9 | polemicalworksin02wycl=9		6	accept
+69	R5a	latinworks29wycl=langwores | 11663456bsb=langwores | johnwiclifspole00wyclgoog=langwores | johnwiclifspole02wyclgoog=langwores | johnwiclifspolem02wycluoft=langwores | polemicalworksin02wycl=langwores		6	accept
+74	R2	latinworks29wycl=ioista | 11663456bsb=ista | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=oista | johnwiclifspolem02wycluoft=oista | polemicalworksin02wycl=ista		6	accept
+90	R3a	latinworks29wycl=tunc | 11663456bsb=tune | johnwiclifspole00wyclgoog=tunc | johnwiclifspole02wyclgoog=tunc | johnwiclifspolem02wycluoft=tunc | polemicalworksin02wycl=tunc		6	accept
+94	R2	latinworks29wycl=est | 11663456bsb=est | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=est | johnwiclifspolem02wycluoft=est | polemicalworksin02wycl=est		6	accept
+105	R2	latinworks29wycl=usque | 11663456bsb=usque | johnwiclifspole00wyclgoog=ttque | johnwiclifspole02wyclgoog=usque | johnwiclifspolem02wycluoft=usque | polemicalworksin02wycl=usque		6	accept
+116	R5a	latinworks29wycl=cristus | 11663456bsb=cristus | johnwiclifspole00wyclgoog=cristus | johnwiclifspole02wyclgoog=cristus | johnwiclifspolem02wycluoft=cristus | polemicalworksin02wycl=cristus		6	accept
+117	R2	latinworks29wycl=numquam | 11663456bsb=numquam | johnwiclifspole00wyclgoog=numdedit | johnwiclifspole02wyclgoog=numquam | johnwiclifspolem02wycluoft=numquam | polemicalworksin02wycl=numii		6	accept
+118	R2	latinworks29wycl=dedit | 11663456bsb=dedit | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=dedit | johnwiclifspolem02wycluoft=dedit | polemicalworksin02wycl=dedit		6	accept
+129	R5a	latinworks29wycl=cristus | 11663456bsb=cristus | johnwiclifspole00wyclgoog=cristus | johnwiclifspole02wyclgoog=cristus | johnwiclifspolem02wycluoft=cristus | polemicalworksin02wycl=cristus		6	accept
+135	R2	latinworks29wycl=de | 11663456bsb=de | johnwiclifspole00wyclgoog=fiecione | johnwiclifspole02wyclgoog=de | johnwiclifspolem02wycluoft=de | polemicalworksin02wycl=de		6	accept
+136	R2	latinworks29wycl=ficeione | 11663456bsb=fiecione | johnwiclifspole00wyclgoog=∅ | johnwiclifspole02wyclgoog=ficcione | johnwiclifspolem02wycluoft=ficcione | polemicalworksin02wycl=ficcione		6	accept
+142	INS?	i	2	6	plate
+152	R2	latinworks29wycl=hoc | 11663456bsb=hoc | johnwiclifspole00wyclgoog=w | johnwiclifspole02wyclgoog=hoc | johnwiclifspolem02wycluoft=hoc | polemicalworksin02wycl=lioc		6	accept
+160	INS?	a	2	6	plate
+166	THIN	latinworks29wycl=potestatem22		1	plate
+167	EDGE	latinworks29wycl=non		1	accept
