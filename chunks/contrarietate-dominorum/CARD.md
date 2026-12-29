@@ -49,6 +49,7 @@ construal ("Buddensieg's summary").
 ## Settled in this tract, wave by wave
 
    Wave lines (added by coord.py):
+   *Contr. dom.*: two lords; necromancy / necromantic; philomancy; science (*sciencia*) against knowledge (*noticia*); tongue (*lingwa*); disreputable pair; three thirds; second and third peace; *ripinica* kept in Latin.
 
 ## The job
 

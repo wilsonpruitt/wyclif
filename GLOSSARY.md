@@ -2917,6 +2917,71 @@ otherwise.
 | reatus (of the persons rebuked) | guilt | as at 24.13; the reatus rows have liability, so untagged. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
 | perfidus (gens perfida) | perfidious | adjective of perfidia perfidy. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
 | prepositum (for propositum) | purpose | a spelling, not the superior of the prepositi row. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| domesticus (adjective, of Christ) | familiar | at home with his own; the domestici row (those of the household) does not fit; C note. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 3, proposed by the translator). |
+| domesticitas | familiarity | noun of the same; shares its English with familiaritas. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 3, proposed by the translator). |
+| inferioritas (of Christ) | lowliness | the row is for the inferiority of terms; C note. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 3, proposed by the translator). |
+| patulus (anticristus, condicio) | open | extends the error patulus row. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 3, proposed by the translator). |
+| condicio (Cristi, anticristi) | condition | Wyclif's count of the twelve; the condicio caritatis row extended. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 3, proposed by the translator). |
+| inhiacio | gaping (after) | of the pope and his priests after worldly desires. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 3, proposed by the translator). |
+| scrinium pectoris | the shrine of his breast | the canonists' phrase. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 3, proposed by the translator). |
+| exteri (of a papal citation) | outsiders | people of other lands; the row has those outside an order; C note. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 3, proposed by the translator). |
+| villa (parva) | village | beside castrum; the estate row does not fit. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 3, proposed by the translator). |
+| communicacio (Cristi ad belial) | sharing | having part with; Vulgate conventio; C note. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 3, proposed by the translator). |
+| limitacio (pope's, over others) | assignment | the assigning of duties to others, beside obediencia; C note. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 3, proposed by the translator). |
+| penaliter (tractare) | penally | by the penaliter (of a killing) row, not in hardship. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 3, proposed by the translator). |
+| pseudodiscipulus | false disciple | beside pseudoclerici. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 3, proposed by the translator). |
+| nigromanticus (noun and adjective) | necromancer; necromantic | agent and adjective of the nigromancia row; Wyclif's name for the friar. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
+| philomanticus | philomantic | adjective of the philomancia row. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
+| sciencia (of an art, against noticia) | science | noticia keeps knowledge; the gift stays knowledge. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
+| pseudopredicantes | false preachers | no row. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
+| phitonissa | pythoness | beside pythonism (fitonia), De diabolo 367.17. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
+| lingwa (as habitus legis domini) | tongue | a language as the garment of the law; beside lingwa triplex. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
+| filargiria | philargyria, Latin kept in italics and glossed by Wyclif | the play with philomancia. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
+| odium philomanticum | philomantic hatred | no row. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
+| fides elemosinaria | faith given in alms | the donors' pledge; C note. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
+| infamis binarius | disreputable pair | a pair of arguments; the binarius (infamis) row has the number two. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
+| duodenarius | twelve (plural twelves) | duodena has dozen and jury. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
+| tres tercie (ecclesie) | the three thirds | the three estates; beside tercia pars ecclesie. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
+| operarius | workman | beside laborator, labourer. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
+| cultores (of the soil) | tillers | neither worshipper, devotee nor cultivator. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
+| raciones impermixtae | unmixed accounts | racio as account. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
+| omissio (Christi) | omission | a way of teaching, not the sin. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
+| omnisciencia | omniscience | no row. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
+| vocalis nominacio | vocal naming | naming in scripture, specially or generally. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
+| nunciative | by way of announcement | no row. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
+| mania | madness | noun beside maniace, madly. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
+| latrunculus | petty robber | beside latro, robber. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
+| divisio ripinica | left in Latin | perhaps for ripmica = rithmica, rhymed; T/C note. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
+| secunda pax, tercia pax | second peace, third peace | of man with himself, with God (Civ. dom. I, 436–437). Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
+| zizanicus | of cockle | adjective of the zizania row. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
+| superfluitas (sectarum) | superfluity | noun beside superfluere. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
+| capere blasphemiam | take on blasphemy | of a claim that admits blasphemy; C note. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 1, proposed by the translator). |
+| sapere (perfeccionem, imperfeccionem) | savour of | recurs; no row. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 1, proposed by the translator). |
+| retorquere (ad) | bend back to | reducing a claimed perfection to a moral disposition. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 1, proposed by the translator). |
+| limitare (ad sensum) | restrict | the limitare row's restricting sense, beside assigned at 453.9. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 1, proposed by the translator). |
+| pedica | fetter | of the orders' contrivances; snare possible. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 1, proposed by the translator). |
+| suffragari (apostolus sanctis) | aid | not intercession; doubtful, C note. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 1, proposed by the translator). |
+| numen | divine power | of what is imagined in the habits; kept apart from deitas and divinitas. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 1, proposed by the translator). |
+| putativus (pater) | putative | beside the putative row; the play with reputari. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 1, proposed by the translator). |
+| obtentus (sub obtentu beatitudinis, premii) | for the obtaining of | the corpus varies (hope, prospect, for the sake of); pretext also possible; C note. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 1, proposed by the translator). |
+| in articulo (capcionis) | at the point of | beside in necessitatis articulo. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 1, proposed by the translator). |
+| elegit, eleccio (the postulant's; God's) | choice; election | two senses in one tract, C note at 01 n. 4. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 1, proposed by the translator). |
+| octogenarius | more than eighty years old | of the knights. Ruled 2026-12-29 (coordinator, delegated; *Perf. stat.* wave 1, proposed by the translator). |
+| compassibilis | compatible | of the two religions that can stand together; set against contrarie and repugnat. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. II* wave 1, proposed by the translator). |
+| inclaustracio | cloistering | noun beside the inclaustrari row (be cloistered); no row. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. II* wave 1, proposed by the translator). |
+| inclusio (religiosorum) | shutting-up | with includi, be shut up; kept apart from inclaustracio. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. II* wave 1, proposed by the translator). |
+| petulancia (carnis) | wantonness | contrary of the counsel of chastity; no row. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. II* wave 1, proposed by the translator). |
+| stolidatus | turned dolt | participle beside the stolidus row (dolt). Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. II* wave 1, proposed by the translator). |
+| sumule | Summulae (Latin kept) | the logic primers; C note. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. II* wave 1, proposed by the translator). |
+| codex elencorum | the book of the Elenchi | Aristotle; the codex rows have copy and books. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. II* wave 1, proposed by the translator). |
+| legislatum | legislation | what Scotus laid down; sense not certain; C note. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. II* wave 1, proposed by the translator). |
+| diminutus | diminished | of the founders' religion beside Christ's; no row. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. II* wave 1, proposed by the translator). |
+| gugula | cowl | in the couplet, where the other copies have corona. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. II* wave 1, proposed by the translator). |
+| botta | boot | singular under the bottae row. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. II* wave 1, proposed by the translator). |
+| insolencia, insolens | insolence, insolent | of sins and of mind; no row. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. II* wave 1, proposed by the translator). |
+| canonizacio | canonization | spelling of the canonisacio row; tagged there. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. II* wave 1, proposed by the translator). |
+| tradiciones (bare, of the orders) | traditions | tagged under tradiciones humane. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. II* wave 1, proposed by the translator). |
+| quidam dominus | a certain lord | the unnamed opponent; under the dominus row; C note. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. II* wave 1, proposed by the translator). |
 | imprecacio (title) | imprecation | card ruling; the inprecacio row has petition, for the seven of De blasphemia; C note. Ruled 2026-12-29 (coordinator, delegated; *Quatt. impr.* wave 1, proposed by the translator). |
 | patulus anticristus | an open antichrist | lower case, a common noun as the plural row. Ruled 2026-12-29 (coordinator, delegated; *Quatt. impr.* wave 1, proposed by the translator). |
 | incola | inhabitant | of the friars as residents under the lords' protection; no row. Ruled 2026-12-29 (coordinator, delegated; *Quatt. impr.* wave 1, proposed by the translator). |

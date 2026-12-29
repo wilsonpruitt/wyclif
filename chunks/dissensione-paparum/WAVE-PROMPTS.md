@@ -1,4 +1,6 @@
 # Per-wave agent prompts — *De dissensione-paparum* (WORKFLOW stage 8). Fill {…}. Translation and ledger on Opus, connectives on
+
+⚠ **SCRATCH FILES (every agent):** the scratchpad is shared. Work only in your own subfolder of it, `<scratchpad>/<slug>-<W or step>/`; never delete or import anything outside it (2026-12-29: two translators used the same file names, and one cleared the folder).
 # Sonnet; never a check on chunks a translation agent is writing; never alongside `relatin.py`.
 
 Ported 2026-12-24 from `chunks/civ-dom-3b/WAVE-PROMPTS.md`.

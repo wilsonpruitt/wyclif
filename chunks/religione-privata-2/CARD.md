@@ -48,6 +48,7 @@ construal ("Buddensieg's summary").
 ## Settled in this tract, wave by wave
 
    Wave lines (added by coord.py):
+   *Rel. priv.* II: private religion; cloistering / shutting-up; a certain lord (the opponent); religion-founder; compatible; canonization; dungy quibbles.
 
 ## The job
 

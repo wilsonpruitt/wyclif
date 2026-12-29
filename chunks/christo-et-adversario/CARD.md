@@ -52,6 +52,7 @@ construal ("Buddensieg's summary").
 ## Settled in this tract, wave by wave
 
    Wave lines (added by coord.py):
+   *Christo* wave 3 (ch. 11–15): twelve conditions / contrasts; "contrary to Jesus Christ"; condition of Antichrist; open Antichrist; familiar (*domesticus*); lowliness; dung (of temporal goods); shrine of his breast.
 
 ## The job
 

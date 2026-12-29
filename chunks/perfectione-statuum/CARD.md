@@ -50,6 +50,7 @@ construal ("Buddensieg's summary").
 ## Settled in this tract, wave by wave
 
    Wave lines (added by coord.py):
+   *Perf. stat.* wave 1 (ch. 1–3): state; perfection; below any degree (*sub non gradu*); a bulled licence; for the obtaining of blessedness; from punishment and from guilt; choice (of a postulant) / election (of God); dungy order.
 
 ## The job
 

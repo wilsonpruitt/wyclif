@@ -5958,6 +5958,40 @@ identification, carried over) · `to-verify` (from memory or secondhand; not yet
 | QQ01-1 | 01 headnote | Buddensieg: no evidence for the date, probably late; very probably a short fragment from some larger work | editor | Polemical Works II, Introduction, p. 435 (from the card) |
 | QQ01-2 | 01 n. 5 | 439.7–12 Non enim a petro petra … ego vero cephe = Augustine, Sermo 76 c. 1 (PL 38), nearest of the places cited; the form of the reference is ours | to-verify | Buddensieg cites Retract. I c. 20 (modern numbering to be checked) and Sermons 76, 244, 270, 295; not read this session |
 | QQ01-3 | 01 n. 6 | 439.15–19 non sit nobis religio … propter religionem = Augustine, De vera religione 55.108 (PL 34), verbatim | editor | Buddensieg: tom. I § 108, p. 786 B, W. here quotes verbatim; not read this session |
+| QR01-1 | 01 n. 2 | The decree of Jerome (449.10) is Gratian, De cons. D. 5 c. 24 (Mediocre bonum), with non mediocriter errant qui bono magno praeferunt mediocre bonum from a rule compiled out of Jerome (Polycarpus) | editor | Buddensieg, foot of p. 449, letter a (Richter 1839, p. 1235); Gratian not read; modern form ours |
+| QR01-2 | 01 headnote | Date between 10 April 1383 (the archbishop ratifies the bulls) and the middle of May 1383 (the crossing), from licet episcopo Norwicensi (459) | editor | Buddensieg, Introduction p. 445, read in the OCR (Walsingham II, 71 ff., 88; Wilkins III, 171; he adds that Knighton puts the crossing in June) |
+| QR01-3 | 01 headnote | Nine passages condemned as heretical in the letter of the University of Oxford to the archbishop of Canterbury, 1412; nothing else printed before 1883 | editor | Buddensieg, Introduction p. 446 and foot of p. 453, letter b (Wilkins III, 344); Wilkins not read |
+| QR01-4 | 01 n. 4 | The four orders are the Dominicans, Franciscans, Augustinians and Carmelites | editor | Buddensieg, foot of p. 450, letter b |
+| QR02-1 | 02 n. 1 | The derivation of religio from binding follows Lactantius, Inst. IV.28 | editor | Buddensieg, foot of p. 453, letter a; not read |
+| QR02-2 | 02 n. 2 | Three passages of the opening (453.14, 453.17, 454.1) were among those condemned in 1412 | editor | Buddensieg, feet of pp. 453-454, letters b, d, e (Wilkins III, 344); not read |
+| QR02-3 | 02 n. 3 | On the canonized founders compare De nova praevaricantia mandatorum p. 144, and p. 304 | editor | Buddensieg, foot of p. 454, letter f; neither read |
+| QR02-4 | 02 n. 4 | Benedict (D: Bernard) says the monks' order is the same in number with that of the saints in Jerusalem: no place given | to-verify | from the Latin only; look in the Rule, Cassian Coll. 18.5, and Bernard |
+| QR02-5 | 02 n. 5 | Peter Comestor says the canons' order is the same with that of the saints of Jerusalem: no place given; Comestor d. 1179 | to-verify | death from Buddensieg, foot of p. 455, letter h; look in the Historia scholastica on Acts and in the sermons (PL 198) |
+| QR02-6 | 02 n. 5 | White and black are the habits of monks and canons; the editor's note Franciscans and Dominicans does not fit | to-verify | Buddensieg, foot of p. 455, letter k; ours from the sentence (omnes monachi ac canonici, albi vel nigri) |
+| QR02-7 | 02 n. 8 | Augustine, De doctrina christiana III, on Tyconius's second rule: hypocrites are not to be said to be with him; presciti is Wyclif's word | to-verify | Buddensieg, foot of p. 456, letter l, quotes chs. 31 and 37 (by his numbering; III.32.45 in the modern one, from memory); PL 34 not read |
+| QR02-8 | 02 n. 8 | Augustine and Chrysostom on men who are Christians falsely and in name only: no place given | to-verify | from the Latin only; the Opus imperfectum in Matthaeum is likely for Chrysostom |
+| QR02-9 | 02 n. 12 | Trialogus p. 364 puts the knightly order above the mendicants' | editor | Buddensieg, foot of p. 457, letter o; not read |
+| QR03-1 | 03 n. 1 | The two popes are Clement VII and Urban VI; Walsingham II, 72-73 on the absolution; Wilkins III, 177-178 on those who hinder the crusade | editor | Buddensieg, foot of p. 458, letters a, b, c; not read |
+| QR03-2 | 03 n. 3 | The bishop of Norwich is Henry Despenser, set by Urban's bull over the crusade against Clement | editor | Buddensieg, foot of p. 459, letter d (Walsingham II, 72 ff.; Knighton 2672); not read |
+| QR03-3 | 03 n. 3 | No notice in the chronicles of a Scottish prelate empowered to attack England | editor | Buddensieg, foot of p. 459, letter e |
+| QR03-4 | 03 n. 7 | On the sixteen conditions of charity compare Supplementum Trialogi pp. 439 ff. | editor | Buddensieg, foot of p. 460, letter h; not read |
+| QR03-5 | 03 n. 10 | On the noonday devil compare the tract De daemonio meridiano, pp. 417 ff. | editor | Buddensieg, foot of p. 461, letter l |
+| QR03-6 | 03 n. 11 | The three perils aforesaid (461.24) are probably the three of Ps. 90:5-6 that precede the noonday devil | to-verify | our construal from the psalm; see De daemonio meridiano and Bernard, In Cant. 33 (from memory) for the scheme of the church's persecutions |
+| QT01-1 | 01 headnote (n0) | Date: no chronological evidence but refuga (cited at 535.8), Urban VI or Clement VII; from the tone, the last two or three years of Wyclif | editor | Buddensieg, Introduction p. 522, read in the volume OCR (latinworks29wycl); the word stands at 533.9, checked in the transcription |
+| QT01-2 | 01 headnote (n0) | Buddensieg holds Rel. priv. II genuine and doubts I, whose matter is in no way connected with it; three manuscripts, none preferred, D the more corrupt | editor | Introduction p. 523 and n. 1, read in the volume OCR |
+| QT01-3 | 01 n. 2 | Scripture contains all truth, a principle often repeated: De fundatione sectarum pp. 26 and 298 | editor | Foot of p. 524, letter a (which refers p. 298 also simply to above); the pages not read |
+| QT02-1 | 02 n. 1 | On common and private religion compare Trialogus p. 362 and Purgatorium sectae Christi p. 304 | editor | Foot of p. 527, letter a; the pages not read |
+| QT02-2 | 02 n. 12 | Titinillus is the demon Titivillus, who gathers up the syllables clerics mumble | to-verify | From memory |
+| QT02-3 | 02 n. 12 | Sumulas: elementary treatises of logic, as the Summulae of Peter of Spain | to-verify | From memory |
+| QT02-4 | 02 n. 12 | Codex elencorum: Aristotle, Sophistical Refutations | to-verify | From memory; the common medieval title Elenchi |
+| QT03-1 | 03 n. 1 | On the fuller worship compare De perfectione statuum pp. 451 ff.; on Christ and the apostles, Supplementum Trialogi p. 431 | editor | Foot of p. 531, letters a and b; the pages not read |
+| QT03-2 | 03 n. 2 | The assumption is begged from Duns Scotus (legislato doctoris Scoti): place not found | to-verify | Not named by the editor; not searched |
+| QT03-3 | 03 n. 2 | On the buildings compare De fundatione sectarum pp. 28, 47 | editor | Foot of p. 531, letter c; the pages not read |
+| QT03-4 | 03 n. 4 | The same idea in De nova praevaricantia mandatorum p. 120 | editor | Foot of p. 532, letter d; the page not read |
+| QT04-1 | 04 n. 6 | Quidam dicit: the ample garments hide the growth of the belly; author not identified | to-verify | Not named by the editor; not searched |
+| QT04-2 | 04 n. 6 | The couplet stands also in De civ. dom. III c. 23 and De quattuor sectis novellis c. 5, with lata corona | to-verify | Both read this session: latinworks07wycl OCR (Lata corona satis) and chunks/quattuor-sectis 05, 259.4-5 (Lata corona nimis); the chapter number of the first taken from the running head |
+| QT04-3 | 04 n. 6 | Compare the English De papa c. 5, Matthew, English Works p. 467 | editor | Foot of p. 535, letter d; the page not read |
+| QT04-4 | 04 n. 10 | C adds an explicit dated Advent 1410 in the hand of Turnow | editor | Foot of p. 536, n. 18, read on the plate |
 | QU01-1 | 01 headnote | Date end of 1383 or beginning of 1384 (hostia consecrata 553; refuga = Urban VI's removal to Naples, 1383; Hereford's imprisonment 554; the lame man at the end of ch. 4); the passage at 556 proves, against Lechler, that Urban VI cited Wyclif | editor | Buddensieg, Introduction pp. 541-542 and n. 2, read in the OCR (latinworks29wycl.txt, from line 7183); given as his claim |
 | QU01-2 | 01 n. 3 | The Dialogus has the same two citations, Antichrist's to a place the man does not understand and Christ's to the contrary (Pollard p. 56) | verified | Editor's reference (foot of p. 547, letter b: Dialog. cap. 20, cod. 1338); found and read 2026-12-29 in Pollard's text, chunks/dialogus/wyc-dialogus-27.md, p. 56, which has instinctum where Buddensieg prints instrumentum |
 | QU01-3 | 01 n. 7 | Hus repeats the sentence on the places where Christ used citations, saying papa for homo | editor | Buddensieg, foot of p. 549, letter h (De ecclesia, Bautzen MS, fol. 135b-136a); Hus not read |
@@ -5974,5 +6008,43 @@ identification, carried over) · `to-verify` (from memory or secondhand; not yet
 | QV01a-6 | 01-a n. 6 | a pena et a culpa as the formula of the plenary indulgence, used for the crusade of 1383 | to-verify | From memory; compare the texts of Urban VI's bulls in Walsingham |
 | QV01b-1 | 01-b n. 2 | 575.10 on absolution: Trialogus, pp. 356–357 | editor | Buddensieg, foot of p. 575 note p |
 | QV01b-2 | 01-b n. 3 | 576.1–2: cf. Cruciata c. 2, p. 596 | editor | Buddensieg, foot of p. 576 note s |
+| QX11-1 | 11 n. 2 | Antichrist by name = contrary to Christ: Isidore, *Etymologiae* VIII.11 | to-verify | from memory; PL 82 |
+| QX11-2 | 11 n. 6 | the crusade began in May or June 1383 and is already being fought | editor | Buddensieg 681 note l (Walsingham, *Hist. Angl.* II, 88; Knighton col. 2672); Despenser's name is ours |
+| QX11-3 | 11 n. 8 | Augustine on the sufficiency of scripture = *De doctrina christiana* II.42.63 | to-verify | from memory; the same source verified for another passage at E14g-5 |
+| QX11-4 | 11 n. 9 | the penalties of those who resist cardinals = *Felicis*, VI 5.9.5 | to-verify | our identification; canon used in *De blasphemia* 05-b |
+| QX12-1 | 12 n. 2 | the pope fleeing by stealth used by the editor to date the tract | editor | Buddensieg pp. 637-638, as reported in the card; page not read |
+| QX12-2 | 12 n. 3 | the two popes are Clement VII and Urban VI; Cozdre = Chosroes II | editor | Buddensieg 683 notes b, c and 684 note d |
+| QX12-3 | 12 n. 3 | Chosroes enthroned in a tower as a god: *Legenda aurea*, Exaltation of the Cross | to-verify | our identification; legend verified at P06e-6 (Graesse c. 137, p. 606); that Wyclif means it here is inference |
+| QX12-4 | 12 n. 7 | Czech exclamation of the scribe in A and E, with its translation | editor | Buddensieg 685 note 38; his English is quoted |
+| QX13-1 | 13 n. 2 | half of the Roman empire = the Donation of Constantine | to-verify | our identification; Gratian D. 96 c. 14 |
+| QX14-1 | 14 n. 1 | bull credited to Clement VI ordering the angels to take a pilgrim's soul to paradise | to-verify | from memory; Jubilee of 1350, authenticity disputed |
+| QX14-2 | 14 n. 3 | comparison with *De citationibus frivolis*, Polemical Works II, 549 | to-verify | the card gives p. 549 as the editor's comparison for p. 669; its application to 689 is ours |
+| QX14-3 | 14 n. 7 | the emperor's groom service and the kissing of the pope's foot | to-verify | from memory; imperial coronation ceremonial, Donation of Constantine (D. 96 c. 14) |
+| QX15-1 | 15 n. 2 | *deus mixtus, deus in terris* from canonist glosses on the pope | to-verify | attributed by Wyclif to *glosatores*; the gloss not identified |
+| QX15-2 | 15 n. 3 | no one may reprove the pope = *Si papa*, D. 40 c. 6 | to-verify | from memory; Friedberg I |
+| QX15-3 | 15 n. 3 | all laws in the shrine of his breast = VI 1.2.1 *Licet Romanus pontifex* | to-verify | from memory; the canon verified at P06f-1 |
+| QX15-4 | 15 n. 6 | *fidelis quidam* is the author | editor | Buddensieg 692 note c, comparing pp. 671 and 556 |
+| QY01-1 | 01 headnote | Date uncertain; only an argumentum e silentio, transubstantiation being absent from the closing list of heresies | editor | Buddensieg, Introduction, p. 696 (read in the volume OCR) |
+| QY01-2 | 01 headnote | Only in Ashburnham XXVII c, fol. 43a-48b; printed from F. D. Matthew's copy and collation; not printed before | editor | Introduction, p. 697, V-VI (read in the volume OCR) |
+| QY01-3 | 01 headnote | No reply is listed: Vienna catalogue, Bale, Shirley no. 83, Lechler only | editor | Introduction, p. 697, IV (a) (read in the volume OCR) |
+| QY01-4 | 01 n. 2 | Super omnia vincit veritas = 3 Esdras 3:12 (Vulgate appendix) | to-verify | from memory; the editor gives no source |
+| QY01-5 | 01 n. 5 | Antichrist from anti, against: Isidore, Etym. VIII.11.20 | to-verify | from memory; PL 82 |
+| QY02-1 | 02 n. 2 | nigromancia from nigros, dead, and mancia: grammarians' derivation, Greek nekros (Isidore, Etym. VIII.9.11?; Balbus, Catholicon?) | to-verify | from memory; the editor is silent |
+| QY02-2 | 02 n. 2 | Augustine on the pythoness: Ad Simplicianum II.3 leaves it open; C. 26 q. 5 c. 14 (Nec mirum) says flatly that it was the devil | to-verify | from memory; check the wording and the attribution in Gratian (21354.xml) |
+| QY03-1 | 03 n. 1 | binarius = the pair of arguments treated in chapters 3 and 4 | editor | foot of p. 701, note a |
+| QY04-1 | 04 n. 3 | The third epistle of John has no such words; the editor calls the quotation not accurate and compares Luke 12:15 | editor | foot of p. 703, note b |
+| QY04-2 | 04 n. 3 | Nearer is 1 John 5:21 (Filioli, custodite vos a simulacris) | to-verify | our suggestion; verse read with bible.py; is there a gloss that takes the idols of 1 John 5:21 as avarice? |
+| QY04-3 | 04 n. 5 | The sons of Zebedee as Christ's kinsmen: tradition of the three Marys, not in Matt. 20 | to-verify | from memory (Comestor, Hist. schol.; Golden Legend) |
+| QY06-1 | 06 n. 1 | Threefold division of the church militant: De Christo et suo adversario, p. 654 | editor | foot of p. 705, note a; the tract is in this volume |
+| QY06-2 | 06 n. 2 | Porphyry, Isagoge, on species: participatione speciei plures homines sunt unus homo | verified | reuse of LEDGER QH01-4 (Boethius, PL 64, 111C; Trialogus, p. 78), row read this session; the editor's De Genere cap. 2 is the division of the Venice print |
+| QY06-3 | 06 n. 5 | Quicunque vult, first and last verses | to-verify | from memory |
+| QY06-4 | 06 n. 7 | The Ethiopian white in his teeth: Aristotle, Soph. El. 5, 167a | to-verify | from memory; the editor is silent |
+| QY06-5 | 06 n. 8 | Omnis utriusque sexus = X 5.38.12 (Lateran IV c. 21) | verified | reuse of LEDGER Kpen01-3 (Friedberg II, 887-888), row read this session; editor's foot k agrees |
+| QY06-6 | 06 n. 9 | totum est sue partes: Averroes, Comment. in Metaph. VII, cap. 3 | editor | foot of p. 708, note n (Venice 1562, VIII, 162 ff.) |
+| QY08-1 | 08 n. 4 | An English translation of the Bible may be inferred from libri ewangelici | editor | Introduction, p. 696 (slight hints; no date follows), read in the volume OCR |
+| QY08-2 | 08 n. 5 | Gelvos et Gibilanos = Guelfs and Ghibellines, the parties of pope and emperor | to-verify | our identification; the editor is silent |
+| QY08-3 | 08 n. 6 | ripinice so in the MS, perhaps for rabbinice; Ash fol. 75 verba ficta et poemata ripinisata; Matthew, E. W. h. u., p. 532 | editor | foot of p. 711, n. 1 |
+| QY08-4 | 08 n. 7 | The three peaces, and Peace, peace of Jer. 6 as a falling away from the third: De civ. dom. I, 436-437 | verified | read this session in chunks/civ-dom-1/wyc-civ-dom-1-44-k.md (436-437) |
+| QY08-5 | 08 n. 6 | ripinice perhaps for ripmice = rithmice, rhymed (and ripinisata for ripmisata): ripmus as a medieval spelling of rithmus; rhymed divisions in sermons | to-verify | our suggestion (coordinator); check the spelling in a medieval Latin dictionary |
 | QZ01-1 | 01 headnote | Shirley, Catalogue p. 29 no. 93, on the genuineness of the piece | editor | Buddensieg, foot of p. 713 n. 1; what Shirley says is not given |
 | QZ01-2 | 01 n. 2 | 714.3 testimonio duplicis testamenti: texts of the kind of Num. 18:20 and Luke 22:25–26 | to-verify | Our suggestion; both verses read in bible.py; compare the texts Wyclif cites for the point elsewhere |
