@@ -30,7 +30,7 @@ p. 491 = n0120. First printed there. Eight chapters. No English translation is k
 - **The date:** without any clue (p. 486). Give none.
 - **Tone:** polemic. Never soften or heighten it, never endorse it in a note.
 
-**Three manuscripts:** **A** = Vienna 3929, **C** = 4527, **α** = Prague X. E. 9.
+**Four manuscripts:** **A** = Vienna 3929, **C** = 4527, **α** = Prague X. E. 9, **β** = Prague III. G. 11.
 
 **The page foot** (in your brief as "apparatus", READ FROM THE PLATE) has two tiers. Letters: Buddensieg's sources and notes,
 in English, with the word and line each is keyed to (`a [acute, l. 8]: see Matthew, E. W. h. u. 313`): use them for the
@@ -49,6 +49,7 @@ construal ("Buddensieg's summary").
 ## Settled in this tract, wave by wave
 
    Wave lines (added by coord.py):
+   *Rel. priv. I* wave 1 (ch. 1–4): the author; measure; blameworthy; aspect (*racio*); according to its every essential condition; the one who professes it; make things easy for / encumber; most secure state; of the cloister; from the equal; that was to be proved.
 
 ## The job
 

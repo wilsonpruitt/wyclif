@@ -17,6 +17,8 @@
 | Christo 06–10, translation | 276 | 6,478 |
 | Cruciata 08–10, translation | 315 | 6,793 |
 | Perf. stat. 04–06, translation | 350 | 7,143 |
+| Connectives, eleven tracts (Sonnet) | 172 | 7,315 |
+| Rel. priv. I 01–04, translation | 286 | 7,601 |
 
 - Order: XIX (*De religione privata* I, authorship doubted) last; its headnote says so.
 - Witnesses: six scans; the column width must be measured on leaves 30–330 only (`witness.py polemical-2 --measure 30-330`), or the two-column index halves it.

@@ -2917,6 +2917,26 @@ otherwise.
 | reatus (of the persons rebuked) | guilt | as at 24.13; the reatus rows have liability, so untagged. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
 | perfidus (gens perfida) | perfidious | adjective of perfidia perfidy. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
 | prepositum (for propositum) | purpose | a spelling, not the superior of the prepositi row. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| professor (religionis) | the one who professes [a religion] | recurring formula obligans suum professorem; never professor; no row. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 1, proposed by the translator). |
+| dum est subditus in ea | while he is a subject in it | recurring formula. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 1, proposed by the translator). |
+| mensura (of a rule) | measure | the word the ten arguments turn on; the row is only Wis. 11:21. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 1, proposed by the translator). |
+| facilitare ad (observanciam) | make things easy for | the facilitare row with ad. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 1, proposed by the translator). |
+| religio particularis | particular religion | wider than religio privata; may be blameless. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 1, proposed by the translator). |
+| defectus essencialis | essential defect | the thesis; no row for bare defectus. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 1, proposed by the translator). |
+| defectus culpabilis | blameworthy defect | under the culpabilis row. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 1, proposed by the translator). |
+| defectus (artis, sciencie) | defect | want of an art; same English kept, C note. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 1, proposed by the translator). |
+| condicio essencialis | essential condition | secundum omnem suam condicionem essencialem, according to its every essential condition. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 1, proposed by the translator). |
+| racio (regule, secundum racionem illam, qua) | aspect | the author's chief distinction; racio est, quia stays the reason is. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 1, proposed by the translator). |
+| mocio (dei) | motion | inward prompting; C note. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 1, proposed by the translator). |
+| contempnere (with infinitive) | hold in contempt | keeps the tie with contemptus contempt. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 1, proposed by the translator). |
+| excellencius (includere) | more eminently | of degree, not praise. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 1, proposed by the translator). |
+| partes extensive | extensive parts | pair of the partes intensive row. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 1, proposed by the translator). |
+| perceptibilis, imperceptibilis | perceptible, imperceptible | a different word from sensibilis; shares its English. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 1, proposed by the translator). |
+| securissimus (status) | most secure | superlative under the securitas row. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 1, proposed by the translator). |
+| claustralis (adjective, status claustralis) | of the cloister | adjective beside the noun rows. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 1, proposed by the translator). |
+| promotiva, retractiva | things that move forward, things that draw back | of helps to good and from evil; no row. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 1, proposed by the translator). |
+| eventare | give the air to, air | souls let out of the close nest; C note. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 1, proposed by the translator). |
+| antecedens probandum, assumptum probandum, maior probanda | the antecedent, assumption, major that was to be proved | closing formula. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 1, proposed by the translator). |
 | informis (argucia) | formless | an argument without valid form; the rows' unformed is of faith and power. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
 | singularis (adversarius) | solitary | standing alone against the multitude; the singulariter row does not cover it. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
 | indiffinite (dicitur) | indefinitely | the logician's indefinite proposition (no quantifier); the row's without fixed bounds does not fit; G note. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
