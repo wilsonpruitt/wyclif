@@ -5,7 +5,7 @@ REVIEW = set('02-b 02-f 04-b 05-d 05-f 06-a 06-d 06-g 08-f 09-a 09-c 09-e 10-b 1
 here = os.path.dirname(os.path.abspath(__file__))
 files = [f for f in sorted(glob.glob(os.path.join(here, '..', 'wyc-ecclesia-*.md')))
          if os.path.basename(f)[13:-3] not in REVIEW]
-pat = re.compile(r'\b(sed|autem)\b', re.I)
+pat = re.compile(r'\b(sed|autem)(?![^\W⁰¹²³⁴⁵⁶⁷⁸⁹])', re.I)
 blocks, total = [], 0
 for f in files:
     cid = os.path.basename(f)[13:-3]

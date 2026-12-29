@@ -3,7 +3,7 @@ hold sed or autem; notes left out. Usage: extract.py WAVE ID [ID …]  → body-
 import re, sys, os
 here = os.path.dirname(os.path.abspath(__file__))
 wave, ids = sys.argv[1], sys.argv[2:]
-pat = re.compile(r'\b(sed|autem)\b', re.I)
+pat = re.compile(r'\b(sed|autem)(?![^\W⁰¹²³⁴⁵⁶⁷⁸⁹])', re.I)     # a raised figure may follow (missed until 2026-12-29)
 blocks, total = [], 0
 for cid in ids:
     body = open(os.path.join(here, '..', f'wyc-fundatione-sectarum-{cid}.md')).read()
