@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+0	HEAD	CAP. II.			plate
+3	R5	latinworks28wycl=swadere | johnwiclifspole01wyclgoog=swadere | tesseract=swadere		3	plate
+5	DEL	latinworks28wycl=1 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+54	R3	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=tunc | tesseract=tune		3	plate
+77	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+140	THIN	latinworks28wycl=multipliciter | johnwiclifspole01wyclgoog=multipliciter		2	plate
+141	THIN	latinworks28wycl=connrmatus5 | johnwiclifspole01wyclgoog=confirmatus		2	plate
+167	R5	latinworks28wycl=petrus | johnwiclifspole01wyclgoog=petrus | tesseract=petrus		3	plate
+183	R5	latinworks28wycl=petrus | johnwiclifspole01wyclgoog=petrus | tesseract=petrus		3	plate
+191	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate
+198	R3	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=tunc | tesseract=tune		3	plate
+242	EDGE	latinworks28wycl=noscentibus | tesseract=noscentibus		2	accept
+243	EDGE	latinworks28wycl=fidem | tesseract=fidem		2	accept
+244	EDGE	latinworks28wycl=et | tesseract=et		2	accept
+245	EDGE	latinworks28wycl=distinccionem		1	accept

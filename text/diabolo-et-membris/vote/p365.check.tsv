@@ -1,0 +1,34 @@
+pos	rule	forms	support	voters	resolution
+25	R3	latinworks28wycl=aliis | johnwiclifspole01wyclgoog=aliis | tesseract=alis		3	plate
+72	R2	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=timc | tesseract=tunc		3	accept
+90	R2	latinworks28wycl=ex | johnwiclifspole01wyclgoog=∅ | tesseract=ex		3	accept
+106	R4	latinworks28wycl=nge | johnwiclifspole01wyclgoog=nge | tesseract=longe		3	plate
+109	R5	latinworks28wycl=petrus | johnwiclifspole01wyclgoog=petrus | tesseract=petrus		3	plate
+111	R4	latinworks28wycl=indisposiius | johnwiclifspole01wyclgoog=indisposiius | tesseract=indispositus		3	plate
+122	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+131	R2	latinworks28wycl=post | johnwiclifspole01wyclgoog=∅ | tesseract=post		3	accept
+173	R3	latinworks28wycl=diabolus | johnwiclifspole01wyclgoog=dyabolus | tesseract=dyabolus		3	plate
+175	R4a	latinworks28wycl=iudas | johnwiclifspole01wyclgoog=ludas | tesseract=iudas		3	accept
+178	R2	latinworks28wycl=sua | johnwiclifspole01wyclgoog=i8ua | tesseract=sua		3	accept
+199	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+217	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+227	R5	latinworks28wycl=gratitudine | johnwiclifspole01wyclgoog=gratitudine | tesseract=gratitudine		3	plate
+270	R3	latinworks28wycl=d | johnwiclifspole01wyclgoog=fid | tesseract=4		3	plate
+271	R2	latinworks28wycl=fides | johnwiclifspole01wyclgoog=∅ | tesseract=fides		3	accept
+273	R3	latinworks28wycl=spes | johnwiclifspole01wyclgoog=spex | tesseract=spes		3	plate
+274	R5	latinworks28wycl=cp | johnwiclifspole01wyclgoog=cp | tesseract=cp		3	plate
+275	R5	latinworks28wycl=trial | johnwiclifspole01wyclgoog=trial | tesseract=trial		3	plate
+276	R3	latinworks28wycl=128 | johnwiclifspole01wyclgoog=128 | tesseract=198		3	plate
+278	R5	latinworks28wycl=ff | johnwiclifspole01wyclgoog=ff | tesseract=ff		3	plate
+279	R3	latinworks28wycl=e | johnwiclifspole01wyclgoog=r | tesseract=57		3	plate
+280	R6	latinworks28wycl=u | johnwiclifspole01wyclgoog=∅ | tesseract=u		3	plate
+281	THIN	latinworks28wycl=22 | johnwiclifspole01wyclgoog=22		2	plate
+282	THIN	latinworks28wycl=u | johnwiclifspole01wyclgoog=u		2	plate
+283	THIN	latinworks28wycl=23 | johnwiclifspole01wyclgoog=23		2	plate
+284	R5	latinworks28wycl=cp | johnwiclifspole01wyclgoog=cp | tesseract=cp		3	plate
+285	R5	latinworks28wycl=trial | johnwiclifspole01wyclgoog=trial | tesseract=trial		3	plate
+287	R5	latinworks28wycl=ff | johnwiclifspole01wyclgoog=ff | tesseract=ff		3	plate
+290	R5	latinworks28wycl=fratr | johnwiclifspole01wyclgoog=fratr | tesseract=fratr		3	plate
+291	EDGE	latinworks28wycl=cap | johnwiclifspole01wyclgoog=cap		2	accept
+292	THIN	latinworks28wycl=iii | johnwiclifspole01wyclgoog=iii		2	plate
+293	THIN	latinworks28wycl=p | johnwiclifspole01wyclgoog=p		2	plate

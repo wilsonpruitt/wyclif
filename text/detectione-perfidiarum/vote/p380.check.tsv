@@ -1,0 +1,32 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks28wycl=d		1	plate
+1	EDGE	latinworks28wycl=e		1	accept
+2	EDGE	latinworks28wycl=1		1	accept
+3	EDGE	latinworks28wycl=e		1	accept
+4	THIN	latinworks28wycl=t		1	plate
+5	EDGE	latinworks28wycl=e		1	accept
+6	THIN	latinworks28wycl=ccio		1	plate
+7	THIN	latinworks28wycl=n		1	plate
+8	EDGE	latinworks28wycl=e		1	accept
+9	THIN	latinworks28wycl=p		1	plate
+10	EDGE	latinworks28wycl=er		1	accept
+11	THIN	latinworks28wycl=f		1	plate
+12	EDGE	latinworks28wycl=i		1	accept
+13	THIN	latinworks28wycl=d		1	plate
+14	EDGE	latinworks28wycl=ia		1	accept
+15	THIN	latinworks28wycl=r		1	plate
+16	THIN	latinworks28wycl=u		1	plate
+17	THIN	latinworks28wycl=m		1	plate
+18	EDGE	latinworks28wycl=a		1	accept
+19	THIN	latinworks28wycl=n		1	plate
+20	THIN	latinworks28wycl=ticeistl1		1	plate
+21	EDGE	latinworks28wycl=explicit		1	accept
+22	THIN	latinworks28wycl=traetatus		1	plate
+23	EDGE	latinworks28wycl=de		1	accept
+24	THIN	latinworks28wycl=contessionibus2		1	plate
+25	EDGE	latinworks28wycl=3		1	accept
+43	R3	latinworks28wycl=uostri | johnwiclifspole01wyclgoog=nostri | tesseract=nostri		3	plate
+82	R5	latinworks28wycl=his | johnwiclifspole01wyclgoog=his | tesseract=his		3	plate
+83	DEL	latinworks28wycl=7 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+86	R3	latinworks28wycl=theologicis | johnwiclifspole01wyclgoog=theologici | tesseract=theologicis		3	plate
+107	R3	latinworks28wycl=una | johnwiclifspole01wyclgoog=uiui | tesseract=una		3	plate

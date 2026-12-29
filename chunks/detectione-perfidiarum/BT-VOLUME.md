@@ -1,7 +1,7 @@
 # B+ transcription: volume notes for *De detectione perfidiarum Antichristi* (Polemical Works I, ed. R. Buddensieg, 1883)
 
 Read with `scripts/w3/BT-BRIEF.md` (which governs, except where this file adds to it). SLUG `detectione-perfidiarum`,
-OFFSET 119 (p. 380 = n0499). Text pp. 380–384, one chapter.
+OFFSET 121 (p. 380 = n0501). Text pp. 380–384, one chapter.
 
 ## Part 1: the text column → `text/detectione-perfidiarum/bt/pNNN.txt`
 - **The column ends at the first short rule.** Below it come two tiers of footnotes: letters (*a*, *b*: sources), then,
@@ -45,7 +45,7 @@ a [acute, l. 8]: see Matthew, E. W. h. u. 313
 - Unreadable: `[?word]`.
 
 ## Working rules
-- Page image: `text/detectione-perfidiarum/raw/leaves/nLLLL.jpg`, LLLL = page + 119. View a page once; write its two
+- Page image: `text/detectione-perfidiarum/raw/leaves/nLLLL.jpg`, LLLL = page + 121. View a page once; write its two
   files with the Write tool, format settled before writing. If the foot is too small to read, make ONE crop of the
   lower half in your own scratch file and view that.
 - ⛔ Touch only YOUR pages' files; never a command over a glob. Open nothing else in `text/`, `chunks/` or `witnesses/`.

@@ -1,0 +1,37 @@
+page	pos	rule	forms	leaf	box
+380	0	THIN	latinworks28wycl=d	501	538,1087,624,1149
+380	4	THIN	latinworks28wycl=t	501	906,1085,974,1145
+380	6	THIN	latinworks28wycl=ccio	501	1050,1085,1324,1145
+380	7	THIN	latinworks28wycl=n	501	1324,1085,1412,1146
+380	9	THIN	latinworks28wycl=p	501	1530,1088,1605,1145
+380	11	THIN	latinworks28wycl=f	501	1748,1088,1828,1145
+380	13	THIN	latinworks28wycl=d	501	1900,1088,1978,1145
+380	15	THIN	latinworks28wycl=r	501	2112,1089,2195,1146
+380	16	THIN	latinworks28wycl=u	501	2195,1089,2263,1148
+380	17	THIN	latinworks28wycl=m	501	2263,1089,2329,1148
+380	19	THIN	latinworks28wycl=n	501	1175,1185,1268,1252
+380	20	THIN	latinworks28wycl=ticeistl1	501	1268,1185,1794,1246
+380	22	THIN	latinworks28wycl=traetatus	501	1578,1405,1820,1445
+380	24	THIN	latinworks28wycl=contessionibus2	501	1907,1402,2296,1446
+380	43	R3	latinworks28wycl=uostri | johnwiclifspole01wyclgoog=nostri | tesseract=nostri	501	2121,1741,2321,1789
+380	82	R5	latinworks28wycl=his | johnwiclifspole01wyclgoog=his | tesseract=his	501	1472,2089,1573,2140
+380	86	R3	latinworks28wycl=theologicis | johnwiclifspole01wyclgoog=theologici | tesseract=theologicis	501	2135,2090,2431,2153
+380	107	R3	latinworks28wycl=una | johnwiclifspole01wyclgoog=uiui | tesseract=una	501	2329,2281,2429,2312
+381	138	R3	latinworks28wycl=nec | johnwiclifspole01wyclgoog=nec | tesseract=nee	502	1726,1716,1883,1765
+382	8	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum	503	1843,511,2158,563
+382	9	R3	latinworks28wycl=nec | johnwiclifspole01wyclgoog=nec | tesseract=nee	503	2158,513,2309,564
+382	19	R3	latinworks28wycl=in | johnwiclifspole01wyclgoog=ia | tesseract=in	503	2213,603,2291,650
+382	21	R3	latinworks28wycl=deficiunt | johnwiclifspole01wyclgoog=deliciunt | tesseract=defieiunt	503	381,686,678,746
+382	72	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum	503	2181,1123,2401,1174
+382	101	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus	503	2208,1385,2404,1436
+382	109	R5	latinworks28wycl=preamatur | johnwiclifspole01wyclgoog=preamatur | tesseract=preamatur	503	1860,1480,2170,1539
+382	131	R5	latinworks28wycl=legii | johnwiclifspole01wyclgoog=legii | tesseract=egii	503	666,1734,838,1800
+382	157	R3	latinworks28wycl=sit | johnwiclifspole01wyclgoog=sii | tesseract=sit	503	2341,1910,2404,1957
+383	22	R5	latinworks28wycl=reditari | johnwiclifspole01wyclgoog=reditari | tesseract=reditari	504	1127,737,1393,798
+383	180	R3	latinworks28wycl=hac | johnwiclifspole01wyclgoog=hac | tesseract=hae	504	620,2129,757,2178
+383	186	R5	latinworks28wycl=specificacione | johnwiclifspole01wyclgoog=specificaiocione | tesseract=specificacione	504	1922,2129,2175,2194
+383	198	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum	504	510,2303,666,2351
+383	211	THIN	latinworks28wycl=nostri2	504	1581,2385,1849,2442
+383	212	THIN	latinworks28wycl=iesu	504	1849,2388,2006,2439
+384	73	THIN	latinworks28wycl=uentilata6	505	2063,1109,2367,1159
+384	76	THIN	latinworks28wycl=cleri6	505	2138,1193,2326,1246

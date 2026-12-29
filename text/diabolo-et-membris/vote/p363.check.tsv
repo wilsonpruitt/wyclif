@@ -1,0 +1,10 @@
+pos	rule	forms	support	voters	resolution
+19	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo		3	plate
+23	DEL	latinworks28wycl=9 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+64	R3	latinworks28wycl=dyabolos | johnwiclifspole01wyclgoog=diabolos | tesseract=dyabolos		3	plate
+100	R2	latinworks28wycl=illi | johnwiclifspole01wyclgoog=hli | tesseract=illi		3	accept
+129	R5	latinworks28wycl=domesticari | johnwiclifspole01wyclgoog=domesticari | tesseract=domesticar		3	plate
+196	R4	latinworks28wycl=amplectuntur2 | johnwiclifspole01wyclgoog=amplectales | tesseract=amplectuntur5		3	plate
+197	R2	latinworks28wycl=tales | johnwiclifspole01wyclgoog=∅ | tesseract=tales		3	accept
+204	R2	latinworks28wycl=in2s | johnwiclifspole01wyclgoog=in | tesseract=in		3	accept
+228	EDGE	latinworks28wycl=inuoluti		1	accept

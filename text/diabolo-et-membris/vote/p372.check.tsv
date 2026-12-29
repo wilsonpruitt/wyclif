@@ -1,0 +1,9 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=heretici | johnwiclifspole01wyclgoog=heretici		2	accept
+1	EDGE	latinworks28wycl=ydiote | johnwiclifspole01wyclgoog=ydiote		2	accept
+2	EDGE	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum		2	accept
+41	R2	latinworks28wycl=cor | johnwiclifspole01wyclgoog=gor | tesseract=cor		3	accept
+91	R5	latinworks28wycl=ewangelizacionem | johnwiclifspole01wyclgoog=ewangelizacionem | tesseract=ewangelizacionem		3	plate
+134	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+173	R5	latinworks28wycl=illicenter | johnwiclifspole01wyclgoog=illicenter | tesseract=illicenter		3	plate
+180	R5	latinworks28wycl=hillerantes | johnwiclifspole01wyclgoog=hillerantes | tesseract=hillerantes		3	plate

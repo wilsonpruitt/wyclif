@@ -16,7 +16,7 @@ four error classes (below). Your English must survive a hostile reader with the 
 ## The tract
 
 *De detectione perfidiarum Antichristi*, "On the Detection of the Treacheries of Antichrist", ed. Rudolf Buddensieg, *John Wiclif's Polemical
-Works in Latin* I (Wyclif Society, 1883), tract XI, pp. 380–384, from archive.org `latinworks28wycl` (**leaf = page + 119**; p. 380 = n0499).
+Works in Latin* I (Wyclif Society, 1883), tract XI, pp. 380–384, from archive.org `latinworks28wycl` (**leaf = page + 121**; p. 380 = n0501).
 First printed there. One short chapter, the last in the volume. No English translation is known.
 
 - **The argument** (Buddensieg, p. 377): the apostle asks unity of the church, in faith, hope and charity; the four sects divide it, above all
@@ -59,7 +59,7 @@ set `status: translated`; lint; report.
   word in the text) is REPORTED, never repaired in your file: the coordinator repairs the transcription
   (`text/detectione-perfidiarum/bt/pNNN.txt`) and refreshes the chunk's Latin. A word that looks wrong: read the
   apparatus for that line first; then, if still doubtful, the plate (`text/detectione-perfidiarum/raw/leaves/nLEAF.jpg`,
-  LEAF = page + 119 padded to four digits: p. 380 = `n0499.jpg`). **The editor's printed text governs** (as for the
+  LEAF = page + 121 padded to four digits: p. 380 = `n0501.jpg`). **The editor's printed text governs** (as for the
   Loserth and Poole volumes; the manuscripts-outrank-the-print rule is Harris's volumes only): translate it
   unless it will not construe; then the manuscript reading at the foot that gives the sense → translate it + **T**
   note; a compelling emendation → translate it + **T** note "(our emendation)"; a needed word → `[supply]` +

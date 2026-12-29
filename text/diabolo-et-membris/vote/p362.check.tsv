@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=condicio | johnwiclifspole01wyclgoog=condicio		2	accept
+6	R3	latinworks28wycl=dyabolo | johnwiclifspole01wyclgoog=diabolo | tesseract=dyabolo		3	plate
+22	R3	latinworks28wycl=istas | johnwiclifspole01wyclgoog=ista | tesseract=ista		3	plate
+26	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+48	DEL	latinworks28wycl=d | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+116	R5	latinworks28wycl=morsellus | johnwiclifspole01wyclgoog=morsellus | tesseract=morsellus		3	plate
+137	R5	latinworks28wycl=chrysostomif | johnwiclifspole01wyclgoog=chrysostomi | tesseract=chrysostomi		3	plate
+146	R2	latinworks28wycl=se | johnwiclifspole01wyclgoog=9e | tesseract=se		3	accept
+164	R2	latinworks28wycl=incarnatus | johnwiclifspole01wyclgoog=incamatua | tesseract=incarnatus		3	accept
+217	R2	latinworks28wycl=maiorem | johnwiclifspole01wyclgoog=maios | tesseract=maiorem		3	accept
+224	EDGE	latinworks28wycl=spiritus | tesseract=spiritus		2	accept

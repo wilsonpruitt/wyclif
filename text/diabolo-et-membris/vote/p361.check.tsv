@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=de		1	accept
+1	EDGE	latinworks28wycl=dyabolo		1	accept
+2	EDGE	latinworks28wycl=e		1	accept
+3	THIN	latinworks28wycl=t		1	plate
+4	THIN	latinworks28wycl=3leilbbls		1	plate
+5	EDGE	latinworks28wycl=elus		1	accept
+6	HEAD	°CAP. I.1||			plate
+8	EDGE	latinworks28wycl=2		1	accept
+15	R3	latinworks28wycl=ferrea | johnwiclifspole01wyclgoog=ferreii | tesseract=ferre		3	plate
+18	R5	latinworks28wycl=or | johnwiclifspole01wyclgoog=or | tesseract=or		3	plate
+19	R5	latinworks28wycl=thodoxam | johnwiclifspole01wyclgoog=thodoxam | tesseract=thodoxam		3	plate
+20	DEL	latinworks28wycl=3 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+36	R5	latinworks28wycl=dyaborum | johnwiclifspole01wyclgoog=dyaborum | tesseract=dyaborum		3	plate
+41	R5	latinworks28wycl=con | johnwiclifspole01wyclgoog=con | tesseract=con		3	plate

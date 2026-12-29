@@ -3,4 +3,7 @@
 *Wilson 2026-12-29: "Go" for tracts 2–11 (≈10M; he is told ≈12M is likelier: STOP and ask before 10M). Deploy HELD until the whole volume is done;
 pushes need his own OK.*
 
-- `latinworks28wycl`, leaf = page + 119. Ledger prefix **QK**.
+- `latinworks28wycl`, leaf = page + 121. Ledger prefix **QK**.
+- 2B DONE 2026-12-29: ⚠ offset here is **121**, not 119 (two extra leaves before p. 380; first registered wrongly). Pp. 380–382 Sonnet, 383–384 coordinator.
+- Kept as printed, owed a line under Transcription notes: 383.3 *reditari* (for *ditari*?); 384.9 *De Gradibus cleri*, the title of the next tract in F and E, not part of the text; heading *DETECCIONE*.
+- One chapter, one wave.

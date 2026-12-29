@@ -1,0 +1,13 @@
+pos	rule	forms	support	voters	resolution
+0	HEAD	CAP. III.			plate
+6	R3	latinworks28wycl=dyabolica | johnwiclifspole01wyclgoog=diabolica | tesseract=dyabolica		3	plate
+13	R5	latinworks28wycl=conseeuntnr | johnwiclifspole01wyclgoog=consecuntur | tesseract=consecuntur		3	plate
+67	R3	latinworks28wycl=est | johnwiclifspole01wyclgoog=et | tesseract=est		3	plate
+87	R2	latinworks28wycl=mendicantes | johnwiclifspole01wyclgoog=mendiio | tesseract=mendicantes		3	accept
+103	DEL	latinworks28wycl=a | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+107	R5	latinworks28wycl=abrahe | johnwiclifspole01wyclgoog=abrahe | tesseract=abrahe		3	plate
+118	R2	latinworks28wycl=utfi | johnwiclifspole01wyclgoog=ut | tesseract=ut		3	accept
+127	R3	latinworks28wycl=locum | johnwiclifspole01wyclgoog=cum | tesseract=locum		3	plate
+193	R5	latinworks28wycl=deut | johnwiclifspole01wyclgoog=deut | tesseract=deut		3	plate
+194	R3	latinworks28wycl=15 | johnwiclifspole01wyclgoog=lo | tesseract=1553		3	plate
+195	DEL	latinworks28wycl=9b | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept

@@ -1,0 +1,9 @@
+pos	rule	forms	support	voters	resolution
+22	R5	latinworks28wycl=reditari | johnwiclifspole01wyclgoog=reditari | tesseract=reditari		3	plate
+125	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+180	R3	latinworks28wycl=hac | johnwiclifspole01wyclgoog=hac | tesseract=hae		3	plate
+186	R5	latinworks28wycl=specificacione | johnwiclifspole01wyclgoog=specificaiocione | tesseract=specificacione		3	plate
+198	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+211	THIN	latinworks28wycl=nostri2		1	plate
+212	THIN	latinworks28wycl=iesu		1	plate
+213	EDGE	latinworks28wycl=cristi		1	accept

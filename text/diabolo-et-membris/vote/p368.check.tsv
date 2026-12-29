@@ -1,0 +1,8 @@
+pos	rule	forms	support	voters	resolution
+8	R2	latinworks28wycl=sic | johnwiclifspole01wyclgoog=aic | tesseract=sic		3	accept
+22	R5	latinworks28wycl=numerns | johnwiclifspole01wyclgoog=numems | tesseract=numerns		3	plate
+83	R2	latinworks28wycl=irregulariter | johnwiclifspole01wyclgoog=irreguif | tesseract=irregulariter		3	accept
+87	R2	latinworks28wycl=possunt | johnwiclifspole01wyclgoog=possimt | tesseract=possunt		3	accept
+129	R2	latinworks28wycl=crimine | johnwiclifspole01wyclgoog=crii | tesseract=crimine		3	accept
+149	R2	latinworks28wycl=loco | johnwiclifspole01wyclgoog=co | tesseract=loco		3	accept
+185	HEAD	CAP. IV.			plate

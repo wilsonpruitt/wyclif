@@ -1,0 +1,10 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=queratur | tesseract=queratur		2	accept
+1	EDGE	latinworks28wycl=ab | tesseract=ab		2	accept
+2	EDGE	latinworks28wycl=ipsis | tesseract=ipsis		2	accept
+25	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+52	R2	latinworks28wycl=sed | johnwiclifspole01wyclgoog=8ed | tesseract=sed		3	accept
+73	THIN	latinworks28wycl=uentilata6		1	plate
+74	EDGE	latinworks28wycl=de		1	accept
+75	EDGE	latinworks28wycl=gradibus		1	accept
+76	THIN	latinworks28wycl=cleri6		1	plate
