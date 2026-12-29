@@ -23,3 +23,6 @@ and show the measured cost. Push and deploy each need his own OK. Each tract of 
   61.5 *differencie* kept as printed, flagged in 12 n. 8. Ranges corrected: 11 ¶2 → 54.21, 13 ¶10 → 64.25; STILL TO DO 16-a ¶2 → 74.20.
 - W5 (14–16-b) running. Then: connectives 06–16-b (Sonnet, extract.py W=5), ledger check over all Q rows (Opus), close-out, site entry, local build, STOP with cost.
 - Site entry DONE and test-built 2026-12-29 (WORKS, READ_NOW, SHELF_PART for polemical-1, card, 'Eleven'). Two `[verify]` marks in the 01 headnote show on the page: settle at the ledger check, then remove. NOT pushed, NOT deployed.
+- W5 (14–16-b) DONE, read by the coordinator, 0 errors. Changed at review: 53.7–8 *non* restored (our emendation, from 73.16; 10 n. 10); hymn line 1
+  ("Take ye …"). Running: connectives 06–16-b (RESULTS-5), ledger 64 rows (_verify/RESULTS-all). After: apply both, settle the two [verify] marks in the 01
+  headnote and add that the 1409 copy is C, four-class review of the longest chunks, rebuild, STOP with the cost.

@@ -87,7 +87,7 @@ And again James commands in the third chapter: "Be ye not many masters, my breth
 
 > [p. 53] Et iterum cum fratres Cristi pauperiem⁶⁰ in suo ordine profitentur et laborant multipliciter, ut fiant mundo divites, patet, quod sunt discipuli patris mendacii et non Cristi, in quo fuerunt est et non.
 
-And again, since the friars of Christ profess [poverty]{g:pauperies} in their order, and labour in many ways to become [rich to the world]{g:mundo-divites}, it is clear that they are disciples, not of Christ, but of the father of lying, in whom there were "It is" and "It is not".[^10]
+And again, since the friars of Christ profess [poverty]{g:pauperies} in their order, and labour in many ways to become [rich to the world]{g:mundo-divites}, it is clear that they are disciples of the father of lying, and not of Christ, in whom there were not "It is" and "It is not".[^10]
 
 ## ¶13 · 53.9–53.14
 
@@ -139,7 +139,7 @@ Therefore, if God of his grace shall will it, both we and the friars can become 
 
 [^9]: **S/T/C.** James 3:1. *In fructu*, "in the fruit", is the reading of E, γ and the margin of F; the print has *fruitu*, from CDG, "in the enjoyment". *Religiosius* is ironic: they sink as men of religion, and so the deeper. *Recompensant*: for the cost and labour of the degree.
 
-[^10]: **C/S.** As printed, *non Cristi, in quo fuerunt est et non* would say of Christ what 2 Cor. 1:19 denies of him ("was not, It is and It is not"). We refer *in quo* to the father of lying, and have turned the order of the phrases to show it; a *non* may have been lost before *fuerunt*. *Fratres Cristi*: "brethren of Christ" is possible.
+[^10]: **T/S/C.** The print has *in quo fuerunt est et non*, "in whom there were", which would say of Christ what 2 Cor. 1:19 denies of him ("was not, It is and It is not"). We restore *non* before *fuerunt* (our emendation), as Wyclif has the phrase at 73.16, *in quo non fuerunt est et non*. *Fratres Cristi*: "brethren of Christ" is possible.
 
 [^11]: **S/C/T.** James 5:1–3 (¶13); 4:1, 2 and 4. Wyclif omits *hinc*, "hence", and *Dei*. *Inimicicia est deo*: so CF; DEFG and γ, in Buddensieg's note, have *inimica*, "is hostile to God" (Vulgate *inimica est Dei*). *Carencia*: their lack of the riches others have.
 

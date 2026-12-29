@@ -41,7 +41,7 @@ And if by the [gloss]{g:glosa} of [sacred]{g:sacer} scripture, and the expositio
 
 And it is clear in part how in the whole body of the scripture of the [law of grace]{g:lex-gracie} there is no mention of these [sects]{g:secta}, unless a mention [by way of reproof]{g:reprobative} be called a direct one. For so it is told that a certain witty scholar replied to one who opposed him: "I wonder", he said, "how it is that in this hymn of All Saints, 'Christe redemptor omnium', there is express mention of apostles, martyrs, confessors and virgins, but of the friars there is none"; and the said scholar replied, saying: "It is not so"; and when the hymnal had been shown him, he turned to this verse:[^3]
 
-"The perfidious people take away
+"Take ye the perfidious people away
 
 From the borders of believers,
 
