@@ -55,6 +55,7 @@ construal ("Buddensieg's summary").
 ## Settled in this tract, wave by wave
 
    Wave lines (added by coord.py):
+   **Wave 1 (01–03):** *wlgares* the commons; *distemperancia* ill-tempering, *discrasiare* distemper; *extravagans* straying out of bounds; *forisfacere* + object make forfeit; *vicaria* vicarship; *fratres sui* (of all the sects) their brethren; *participacio* sharing-out; emendations, each with its T note: 246.16, 249.5 *concessio* for *confessio*, 249.7 *domino*, 249.11 *licenciam* for *scienciam*.
 
 ## The job
 
