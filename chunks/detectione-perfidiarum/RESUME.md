@@ -7,3 +7,4 @@ pushes need his own OK.*
 - 2B DONE 2026-12-29: ⚠ offset here is **121**, not 119 (two extra leaves before p. 380; first registered wrongly). Pp. 380–382 Sonnet, 383–384 coordinator.
 - Kept as printed, owed a line under Transcription notes: 383.3 *reditari* (for *ditari*?); 384.9 *De Gradibus cleri*, the title of the next tract in F and E, not part of the text; heading *DETECCIONE*.
 - One chapter, one wave.
+- Wave 1 DONE and read 2026-12-29 (310k for tracts 10 and 11 together): whole tract translated; emendations accepted. Prepared, NOT out: connectives and ledger check (W = all); they wait for the OK to pass 10M tokens.

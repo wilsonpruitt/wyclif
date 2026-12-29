@@ -2917,6 +2917,39 @@ otherwise.
 | reatus (of the persons rebuked) | guilt | as at 24.13; the reatus rows have liability, so untagged. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
 | perfidus (gens perfida) | perfidious | adjective of perfidia perfidy. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
 | prepositum (for propositum) | purpose | a spelling, not the superior of the prepositi row. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| perfidia (title and 381.6) | treachery | the card's ruling for this tract; GLOSSARY row has perfidy, and the hover will say so: a contextual sense may be added. Ruled 2026-12-29 (coordinator, delegated; *Detect.* wave 1, proposed by the translator). |
+| detectio | detection | the card's rendering; the deteccio (sensus doctorum) row has laying open. Ruled 2026-12-29 (coordinator, delegated; *Detect.* wave 1, proposed by the translator). |
+| innominabile | unnameable thing | what the schools make of the host; no row. Ruled 2026-12-29 (coordinator, delegated; *Detect.* wave 1, proposed by the translator). |
+| album et rotundum | white and round thing | as already in Apost., Euch. quest., Blasph.; no row. Ruled 2026-12-29 (coordinator, delegated; *Detect.* wave 1, proposed by the translator). |
+| declaracio (fidei) | clearing | of the faith by the lords' office; noun of the declarare row (make clear). Ruled 2026-12-29 (coordinator, delegated; *Detect.* wave 1, proposed by the translator). |
+| reditare | enrich again | re-ditare; perhaps ditare; T note. Ruled 2026-12-29 (coordinator, delegated; *Detect.* wave 1, proposed by the translator). |
+| preamare | love before | rendered loved before Christ; no row. Ruled 2026-12-29 (coordinator, delegated; *Detect.* wave 1, proposed by the translator). |
+| specificacio | specification | no row. Ruled 2026-12-29 (coordinator, delegated; *Detect.* wave 1, proposed by the translator). |
+| sigillum generale | general seal | the common seal of an order; no row. Ruled 2026-12-29 (coordinator, delegated; *Detect.* wave 1, proposed by the translator). |
+| fides (dare fidem suam) | give one's faith | belief and pledge at once; C note. Ruled 2026-12-29 (coordinator, delegated; *Detect.* wave 1, proposed by the translator). |
+| inibi (in ibi) | therein | printed as two words. Ruled 2026-12-29 (coordinator, delegated; *Detect.* wave 1, proposed by the translator). |
+| scrutinium (veritatis) | scrutiny | no row. Ruled 2026-12-29 (coordinator, delegated; *Detect.* wave 1, proposed by the translator). |
+| corrodere | gnaw away | of the sects and the realm's goods; no row. Ruled 2026-12-29 (coordinator, delegated; *Detect.* wave 1, proposed by the translator). |
+| dyabolus larvatus | masked devil | beside dyabolus incarnatus; no row. Ruled 2026-12-29 (coordinator, delegated; *Diab.* wave 1, proposed by the translator). |
+| iuvenis dyabolus / inveteratus dyabolus | young devil / inveterate devil | Wyclif's pair for the foreknown before and after hardening. Ruled 2026-12-29 (coordinator, delegated; *Diab.* wave 1, proposed by the translator). |
+| spiritus dyabolus | spirit devil | against dyabolus incarnatus. Ruled 2026-12-29 (coordinator, delegated; *Diab.* wave 1, proposed by the translator). |
+| morsellus | morsel | in the etymology of dyabolus. Ruled 2026-12-29 (coordinator, delegated; *Diab.* wave 1, proposed by the translator). |
+| domesticari | be tamed | beside domestici, of the household (370.28); no row. Ruled 2026-12-29 (coordinator, delegated; *Diab.* wave 1, proposed by the translator). |
+| gratitudo (religionis Cristi) | gratitude | the row has kindness received; here the pair of ingratitudo; G note. Ruled 2026-12-29 (coordinator, delegated; *Diab.* wave 1, proposed by the translator). |
+| sathan / sathanas | Satan | the adversary, set apart from dyabolus; no row. Ruled 2026-12-29 (coordinator, delegated; *Diab.* wave 1, proposed by the translator). |
+| simulari (for assimilari) | be made like | C note; not simulare, feign. Ruled 2026-12-29 (coordinator, delegated; *Diab.* wave 1, proposed by the translator). |
+| fitonia | pythonism | the art of the pythoness (phitonissa, Eccl., Pot. pape); no row. Ruled 2026-12-29 (coordinator, delegated; *Diab.* wave 1, proposed by the translator). |
+| augurium / aruspicium | augury / haruspicy | in the list of the devil's arts; no row. Ruled 2026-12-29 (coordinator, delegated; *Diab.* wave 1, proposed by the translator). |
+| coniurare (tales dyabolicos) | conjure | verb of the coniurator row. Ruled 2026-12-29 (coordinator, delegated; *Diab.* wave 1, proposed by the translator). |
+| cristianismus | Christendom | what the apostles built up; no row. Ruled 2026-12-29 (coordinator, delegated; *Diab.* wave 1, proposed by the translator). |
+| stercora temporalium | the dung of temporal goods | Phil. 3:8; as in Fund. sect. and Apost. Ruled 2026-12-29 (coordinator, delegated; *Diab.* wave 1, proposed by the translator). |
+| scarletum | scarlet | the cloth; no row. Ruled 2026-12-29 (coordinator, delegated; *Diab.* wave 1, proposed by the translator). |
+| hillerare (hilarare) | make merry | with hillaratores merrymakers, Purg. sect. 305.5. Ruled 2026-12-29 (coordinator, delegated; *Diab.* wave 1, proposed by the translator). |
+| innovacio | innovation | beside the innovare row; no row for the noun. Ruled 2026-12-29 (coordinator, delegated; *Diab.* wave 1, proposed by the translator). |
+| depravator | depraver | noun of the depravare row. Ruled 2026-12-29 (coordinator, delegated; *Diab.* wave 1, proposed by the translator). |
+| particio (temporalium) | sharing-out | the particio triplex row has distribution; kept apart here from distribucio, which stands beside it. Ruled 2026-12-29 (coordinator, delegated; *Diab.* wave 1, proposed by the translator). |
+| adiutores (dei) | coadjutors, after 1 Cor. 3:9 (Douay); helpers elsewhere | no row. Ruled 2026-12-29 (coordinator, delegated; *Diab.* wave 1, proposed by the translator). |
+| dorsum (in dorsis) | back | perhaps a garment or fur; C note. Ruled 2026-12-29 (coordinator, delegated; *Diab.* wave 1, proposed by the translator). |
 | oracio mentalis, vocalis, vitalis | prayer of the mind, of the voice, of life | the tract's division; the card has prayer of life; no row. Ruled 2026-12-29 (coordinator, delegated; *Orat.* wave 1, proposed by the translator). |
 | oracio realis | real prayer | the third kind under its other name; the card's rendering; no row. Ruled 2026-12-29 (coordinator, delegated; *Orat.* wave 1, proposed by the translator). |
 | dimittere, dimissio (oracionem, Usum) | lay aside, the laying aside | kept apart from omittere omit (350.1); the rows cover only the nature and the forgiving of sins. Ruled 2026-12-29 (coordinator, delegated; *Orat.* wave 1, proposed by the translator). |

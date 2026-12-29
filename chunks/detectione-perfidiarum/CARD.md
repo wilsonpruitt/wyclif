@@ -46,6 +46,7 @@ construal ("Buddensieg's summary").
 ## Settled in this tract, wave by wave
 
    Wave lines (added by coord.py):
+   **Wave 1 (01, whole tract):** *perfidia* treachery here (perfidy elsewhere); *album et rotundum* white and round thing; *sigillum generale* general seal; emendation 381.6 *subiecta*.
 
 ## The job
 

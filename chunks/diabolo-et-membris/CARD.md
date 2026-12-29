@@ -49,6 +49,7 @@ construal ("Buddensieg's summary").
 ## Settled in this tract, wave by wave
 
    Wave lines (added by coord.py):
+   **Wave 1 (01–05, whole tract):** *dyabolus incarnatus / larvatus / iuvenis / inveteratus* devil incarnate, masked, young, inveterate; *stercora temporalium* dung of temporal goods; *adiutores dei* coadjutors; emendations 366.25 *voluerint*, 372.14 *ditant*.
 
 ## The job
 
