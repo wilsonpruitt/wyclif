@@ -71,7 +71,7 @@ Likewise, since in 1 John 3 it is written: "Whosoever hateth his brother is a mu
 
 How, then, do they not divide Jesus, and are they not consequently [Antichrist]{g:anticristus}? And although many persons may be our helpers, brethren and fellows, yet I do not dare to say that they are [heads]{g:caput} of holy mother [church]{g:ecclesia}, or ours, because then the church would be [exceedingly]{g:nimis} [monstrous]{g:monstruosus}, since it would often have the devil as its head, and the [opinion]{g:opinio} of those who err would set up a [superior]{g:prepositi} as its head, one which God has not set up. But I would grant, if need be, that such a superior is prior or [captain]{g:capitaneus} of such a sect; but the name of head I will keep for the Lord Jesus Christ, since the head ought to be raised [without intermediary]{g:immediate} above the body, which is the church.[^8]
 
-## ¶10 · 64.22–64.24
+## ¶10 · 64.22–64.25
 
 > [p. 64] Non autem scio fundare, quod⁵⁰ papa sit caput ecclesie, vel quod⁵¹ aliquis prior secte private sit patronus, qui tante⁵² colitur in sermonibus, nisi solvero⁵³ Iesum et per consequens fuero⁵⁴ anticristus.
 

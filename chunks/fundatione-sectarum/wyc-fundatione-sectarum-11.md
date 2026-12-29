@@ -23,7 +23,7 @@ status: translated
 
 [54] Besides the aforesaid prophetic words of Peter, others can be applied to the [friars]{g:fratres}.[^1]
 
-## ¶2 · 54.13–54.20
+## ¶2 · 54.13–54.21
 
 > [p. 54] Mandat enim Petrus I Pet. 4, quod cristiani sint hospitabiles¹ invicem² sine murmuracione,³ sed fratres nedum secularibus peregrinantibus et pauperibus⁴ in isto deficiunt, sed fratribus de sectis aliis pauperibus et forte extraneis fratribus de secta propria, divitibus autem,⁵ de quibus lucrum sperant, eciam dominabus hospicia meliora gratanter⁶ annuunt.⁷ Numquid⁸ credimus, quod ista dampnanda personarum accepcio in ista deridenda spoliacione pauperum, ex qua sic monstruose edificant,⁹ coram supremo iudice excusatur?
 

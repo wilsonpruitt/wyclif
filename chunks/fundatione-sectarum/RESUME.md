@@ -19,3 +19,6 @@ and show the measured cost. Push and deploy each need his own OK. Each tract of 
   officio-regis p. 214, not regenerated: a re-run there shifts that page's positions in bplus_decisions by one).
 - `chapters.py` ends a ¶ range at the line where its last word BEGINS; five ranges corrected by hand (05, 08, 12, 14 ×2).
 - W3 (06–09) DONE, read by the coordinator, 0 errors. False 'Omitted per §3.5' lines (page-foot notes taken for margin matter) deleted from 05, 06, 15, 16-a. Connectives for 06–16 in ONE pass after W5.
+- W4 (10–13) DONE, read by the coordinator, 0 errors. Doubled/omitted sigla in the feet of pp. 51, 52, 54, 56 are the PRINT's own (checked on the plates).
+  61.5 *differencie* kept as printed, flagged in 12 n. 8. Ranges corrected: 11 ¶2 → 54.21, 13 ¶10 → 64.25; STILL TO DO 16-a ¶2 → 74.20.
+- W5 (14–16-b) running. Then: connectives 06–16-b (Sonnet, extract.py W=5), ledger check over all Q rows (Opus), close-out, site entry, local build, STOP with cost.
