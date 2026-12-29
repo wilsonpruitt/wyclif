@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+7	R2	latinworks28wycl=introductas | johnwiclifspole01wyclgoog=introxam | tesseract=introduetas		3	accept
+8	R3	latinworks28wycl=nara | johnwiclifspole01wyclgoog=∅ | tesseract=nam		3	plate
+36	R3	latinworks28wycl=deus | johnwiclifspole01wyclgoog=deua | tesseract=deus		3	plate
+44	R3	latinworks28wycl=sic | johnwiclifspole01wyclgoog=gic | tesseract=sie		3	plate
+116	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+135	R2	latinworks28wycl=deum | johnwiclifspole01wyclgoog=deiun | tesseract=deum		3	accept
+150	R5	latinworks28wycl=edificiis | johnwiclifspole01wyclgoog=edificiis | tesseract=edificiis		3	plate
+173	EDGE	latinworks28wycl=29		1	accept
+174	EDGE	latinworks28wycl=docent		1	accept
+175	EDGE	latinworks28wycl=expresse		1	accept
+176	THIN	latinworks28wycl=oppositum50		1	plate

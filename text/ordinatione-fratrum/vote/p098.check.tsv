@@ -1,0 +1,42 @@
+pos	rule	forms	support	voters	resolution
+9	R2	latinworks28wycl=omnes | johnwiclifspole01wyclgoog=oranes | tesseract=omnes		3	accept
+10	R5	latinworks28wycl=hii | johnwiclifspole01wyclgoog=hii | tesseract=hii		3	plate
+37	R4	latinworks28wycl=nge | johnwiclifspole01wyclgoog=nge | tesseract=longe		3	plate
+40	R5	latinworks28wycl=liii | johnwiclifspole01wyclgoog=hii | tesseract=hii		3	plate
+52	R5	latinworks28wycl=stultificati | johnwiclifspole01wyclgoog=stultificati | tesseract=stultificati		3	plate
+77	R2	latinworks28wycl=inuoluti7 | johnwiclifspole01wyclgoog=inuo | tesseract=inuoluti		3	accept
+87	R3	latinworks28wycl=status | johnwiclifspole01wyclgoog=statu | tesseract=status		3	plate
+122	R3	latinworks28wycl=est | johnwiclifspole01wyclgoog=et | tesseract=est		3	plate
+128	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+155	R5	latinworks28wycl=c | johnwiclifspole01wyclgoog=c | tesseract=c		3	plate
+156	R5	latinworks28wycl=ristus | johnwiclifspole01wyclgoog=ristus | tesseract=ristus		3	plate
+165	R5	latinworks28wycl=nigromanciam5i | johnwiclifspole01wyclgoog=nigromanciam | tesseract=nigromanciam		3	plate
+180	R5	latinworks28wycl=ypocriticis | johnwiclifspole01wyclgoog=ypocriticis | tesseract=ypocriticis		3	plate
+204	R2	latinworks28wycl=eirim | johnwiclifspole01wyclgoog=enim | tesseract=enim		3	accept
+208	R4	latinworks28wycl=g | johnwiclifspole01wyclgoog=∅ | tesseract=9		3	plate
+209	R2	latinworks28wycl=an | johnwiclifspole01wyclgoog=an | tesseract=am		3	accept
+210	R5	latinworks28wycl=assertion | johnwiclifspole01wyclgoog=assertion | tesseract=assertion		3	plate
+211	R5	latinworks28wycl=freqitently | johnwiclifspole01wyclgoog=frequently | tesseract=frequently		3	plate
+212	R5	latinworks28wycl=repeated | johnwiclifspole01wyclgoog=repeated | tesseract=repeated		3	plate
+213	R4	latinworks28wycl=by | johnwiclifspole01wyclgoog=inf | tesseract=by		3	plate
+214	R5	latinworks28wycl=w | johnwiclifspole01wyclgoog=w | tesseract=w		3	plate
+215	R5	latinworks28wycl=see | johnwiclifspole01wyclgoog=see | tesseract=see		3	plate
+216	R5	latinworks28wycl=for | johnwiclifspole01wyclgoog=for | tesseract=for		3	plate
+217	R5	latinworks28wycl=instance | johnwiclifspole01wyclgoog=inhance | tesseract=instance		3	plate
+218	R5	latinworks28wycl=trial | johnwiclifspole01wyclgoog=trinl | tesseract=trial		3	plate
+220	R5	latinworks28wycl=ff | johnwiclifspole01wyclgoog=ff | tesseract=ff		3	plate
+221	DEL	latinworks28wycl=h | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+222	R5	latinworks28wycl=with | johnwiclifspole01wyclgoog=with | tesseract=with		3	plate
+224	R5	latinworks28wycl=to | johnwiclifspole01wyclgoog=to | tesseract=to		3	plate
+225	R5	latinworks28wycl=this | johnwiclifspole01wyclgoog=this | tesseract=this		3	plate
+226	R5	latinworks28wycl=cp | johnwiclifspole01wyclgoog=cp | tesseract=cp		3	plate
+227	R2	latinworks28wycl=belotu | johnwiclifspole01wyclgoog=helow | tesseract=below		3	accept
+228	R5	latinworks28wycl=the | johnwiclifspole01wyclgoog=the | tesseract=the		3	plate
+229	R5	latinworks28wycl=tract | johnwiclifspole01wyclgoog=tuact | tesseract=tract		3	plate
+234	R5	latinworks28wycl=which | johnwiclifspole01wyclgoog=which | tesseract=which		3	plate
+235	R5	latinworks28wycl=this | johnwiclifspole01wyclgoog=this | tesseract=this		3	plate
+236	R5	latinworks28wycl=question | johnwiclifspole01wyclgoog=question | tesseract=question		3	plate
+238	R5	latinworks28wycl=treated | johnwiclifspole01wyclgoog=treated | tesseract=treated		3	plate
+239	R5	latinworks28wycl=of | johnwiclifspole01wyclgoog=of | tesseract=of		3	plate
+240	THIN	latinworks28wycl=unore		1	plate
+241	THIN	latinworks28wycl=aunply		1	plate

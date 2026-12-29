@@ -1,0 +1,22 @@
+pos	rule	forms	support	voters	resolution
+18	R5	latinworks28wycl=indiuiduans | johnwiclifspole01wyclgoog=indiuiduans | tesseract=indiuiduans		3	plate
+42	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+57	R5	latinworks28wycl=luc | johnwiclifspole01wyclgoog=luc | tesseract=luc		3	plate
+58	R2	latinworks28wycl=14 | johnwiclifspole01wyclgoog=∅ | tesseract=14		3	accept
+59	R4	latinworks28wycl=b | johnwiclifspole01wyclgoog=∅ | tesseract=edoceere		3	plate
+60	R2	latinworks28wycl=edocere | johnwiclifspole01wyclgoog=edocere | tesseract=∅		3	accept
+86	R2	latinworks28wycl=cristi | johnwiclifspole01wyclgoog=crisd | tesseract=cristi		3	accept
+95	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+107	R5	latinworks28wycl=luc | johnwiclifspole01wyclgoog=luc | tesseract=luc		3	plate
+111	R5	latinworks28wycl=hii | johnwiclifspole01wyclgoog=hii | tesseract=hii		3	plate
+141	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+146	R3	latinworks28wycl=cunctis | johnwiclifspole01wyclgoog=cunctis | tesseract=a		3	plate
+155	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+171	R3	latinworks28wycl=debenti | johnwiclifspole01wyclgoog=debent | tesseract=debent		3	plate
+180	R3	latinworks28wycl=cleri | johnwiclifspole01wyclgoog=cleri | tesseract=celeri		3	plate
+181	R5	latinworks28wycl=satisforet | johnwiclifspole01wyclgoog=satisforet | tesseract=satisforet		3	plate
+188	THIN	latinworks28wycl=secundum | johnwiclifspole01wyclgoog=secundum		2	plate
+189	THIN	latinworks28wycl=hieronymum7 | johnwiclifspole01wyclgoog=hieronymum		2	plate
+190	THIN	latinworks28wycl=e | johnwiclifspole01wyclgoog=∅		2	plate
+196	INS	sade papa autem et cardinalibus monachis canonicis atque fratribus non recolo quod sit mencio in scriptura concedo tamen quod deus wlt esse ordinem clericorum quia wlt quod unus	2	3	accept
+196	EDGE	latinworks28wycl=sacerdos		1	accept

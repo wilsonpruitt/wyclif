@@ -1,0 +1,47 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=seduccio | johnwiclifspole01wyclgoog=seduccio		2	accept
+1	EDGE	latinworks28wycl=qua | johnwiclifspole01wyclgoog=qua		2	accept
+2	EDGE	latinworks28wycl=fratres | johnwiclifspole01wyclgoog=fratres		2	accept
+3	THIN	latinworks28wycl=presumpserint2 | johnwiclifspole01wyclgoog=presumpserint		2	plate
+14	R5	latinworks28wycl=ypocriticam | johnwiclifspole01wyclgoog=ypocriticam | tesseract=ypocritieam		3	plate
+16	R2	latinworks28wycl=inuenire6 | johnwiclifspole01wyclgoog=∅ | tesseract=inuenire		3	accept
+17	R3	latinworks28wycl=nec | johnwiclifspole01wyclgoog=nec | tesseract=nee		3	plate
+33	R2	latinworks28wycl=magis | johnwiclifspole01wyclgoog=maa | tesseract=magis		3	accept
+54	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+73	R5	latinworks28wycl=hii | johnwiclifspole01wyclgoog=hii | tesseract=hii		3	plate
+91	R3	latinworks28wycl=nec | johnwiclifspole01wyclgoog=nec | tesseract=nee		3	plate
+104	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+107	DEL	latinworks28wycl=6 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+110	R2	latinworks28wycl=immittit | johnwiclifspole01wyclgoog=inmiittii | tesseract=immittit		3	accept
+127	R2	latinworks28wycl=nouitas | johnwiclifspole01wyclgoog=nouitaautem | tesseract=nouitas		3	accept
+128	R2	latinworks28wycl=autem | johnwiclifspole01wyclgoog=∅ | tesseract=autem		3	accept
+134	R3	latinworks28wycl=leuis | johnwiclifspole01wyclgoog=hili | tesseract=leyis		3	plate
+158	THIN	latinworks28wycl=iesu | tesseract=lesu		2	plate
+159	EDGE	latinworks28wycl=cristi | tesseract=cristi		2	accept
+160	THIN	latinworks28wycl=capiii | tesseract=cap		2	plate
+161	EDGE	latinworks28wycl=a | tesseract=a		2	accept
+162	THIN	latinworks28wycl=a | tesseract=reproach		2	plate
+163	THIN	latinworks28wycl=reproack | tesseract=∅		2	plate
+164	THIN	latinworks28wycl=frequently | tesseract=frequently		2	plate
+165	THIN	latinworks28wycl=made | tesseract=iade		2	plate
+166	THIN	latinworks28wycl=by | tesseract=by		2	plate
+167	THIN	latinworks28wycl=w | tesseract=w		2	plate
+168	EDGE	latinworks28wycl=against | tesseract=against		2	accept
+169	THIN	latinworks28wycl=the | tesseract=the		2	plate
+170	THIN	latinworks28wycl=friarp | tesseract=friaus		2	plate
+171	THIN	latinworks28wycl=cp | tesseract=cp		2	plate
+172	EDGE	latinworks28wycl=e | tesseract=e		2	accept
+173	THIN	latinworks28wycl=g | tesseract=g		2	plate
+174	THIN	latinworks28wycl=trial | tesseract=trial		2	plate
+175	EDGE	latinworks28wycl=367 | tesseract=367		2	accept
+176	EDGE	latinworks28wycl=371 | tesseract=371		2	accept
+177	THIN	latinworks28wycl=abore | tesseract=aboue		2	plate
+178	THIN	latinworks28wycl=p | tesseract=p		2	plate
+179	EDGE	latinworks28wycl=34 | tesseract=34		2	accept
+180	THIN	latinworks28wycl=l | tesseract=l		2	plate
+181	EDGE	latinworks28wycl=12		1	accept
+182	EDGE	latinworks28wycl=26		1	accept
+183	EDGE	latinworks28wycl=1		1	accept
+184	EDGE	latinworks28wycl=156		1	accept
+185	THIN	latinworks28wycl=u		1	plate
+186	EDGE	latinworks28wycl=16		1	accept

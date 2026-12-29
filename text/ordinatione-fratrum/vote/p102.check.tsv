@@ -1,0 +1,31 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks28wycl=tribuenda54		1	plate
+1	EDGE	latinworks28wycl=et		1	accept
+2	EDGE	latinworks28wycl=obscurato		1	accept
+3	EDGE	latinworks28wycl=hoc | johnwiclifspole01wyclgoog=hoc		2	accept
+4	EDGE	latinworks28wycl=fonte | johnwiclifspole01wyclgoog=fonte		2	accept
+5	EDGE	latinworks28wycl=sic | johnwiclifspole01wyclgoog=sic		2	accept
+6	THIN	latinworks28wycl=scaturiente7 | johnwiclifspole01wyclgoog=scaturiente		2	plate
+20	R3	latinworks28wycl=ergo | johnwiclifspole01wyclgoog=eri | tesseract=ergo		3	plate
+26	R5	latinworks28wycl=saraceni | johnwiclifspole01wyclgoog=saraceni | tesseract=saraceni		3	plate
+27	R3	latinworks28wycl=iudei | johnwiclifspole01wyclgoog=ludei | tesseract=iudei		3	plate
+66	R4a	latinworks28wycl=iesu | johnwiclifspole01wyclgoog=lesu | tesseract=iesu		3	accept
+78	THIN	latinworks28wycl=uoluntaria | tesseract=uoluntaria		2	plate
+79	THIN	latinworks28wycl=inducti		1	plate
+80	THIN	latinworks28wycl=ua		1	plate
+81	THIN	latinworks28wycl=i		1	plate
+82	THIN	latinworks28wycl=78		1	plate
+83	THIN	latinworks28wycl=uocantur | johnwiclifspole01wyclgoog=uocantur		2	plate
+95	R2	latinworks28wycl=paululum | johnwiclifspole01wyclgoog=pauhdum | tesseract=paululum		3	accept
+106	R2	latinworks28wycl=sic | johnwiclifspole01wyclgoog=c | tesseract=sic		3	accept
+109	R2	latinworks28wycl=campo | johnwiclifspole01wyclgoog=camix | tesseract=campo		3	accept
+113	R2	latinworks28wycl=legem | johnwiclifspole01wyclgoog=leorem | tesseract=legem		3	accept
+115	R2	latinworks28wycl=multis | johnwiclifspole01wyclgoog=muiti | tesseract=multis		3	accept
+147	R5	latinworks28wycl=indutilatis | johnwiclifspole01wyclgoog=indutilatis | tesseract=indutilatis		3	plate
+156	R2	latinworks28wycl=domini | johnwiclifspole01wyclgoog=donuni | tesseract=domini		3	accept
+181	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cmstus | tesseract=cristus		3	plate
+187	R5	latinworks28wycl=mussitarunt57 | johnwiclifspole01wyclgoog=mussitarunt | tesseract=mussitarunt		3	plate
+192	R4	latinworks28wycl=legii | johnwiclifspole01wyclgoog=leirii | tesseract=legii		3	plate
+202	THIN	latinworks28wycl=ho25		1	plate
+203	EDGE	latinworks28wycl=minum		1	accept
+204	EDGE	latinworks28wycl=compellendi		1	accept

@@ -1,0 +1,101 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=de		1	accept
+1	THIN	latinworks28wycl=ordinacioxe		1	plate
+2	THIN	latinworks28wycl=fratrum1		1	plate
+3	HEAD	CAP. I.||			plate
+5	THIN	latinworks28wycl=2cum		1	plate
+6	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+31	R3	latinworks28wycl=eciclesia | johnwiclifspole01wyclgoog=ec | tesseract=ecclesia		3	plate
+41	R3	latinworks28wycl=i | johnwiclifspole01wyclgoog=1 | tesseract=i		3	plate
+42	R2	latinworks28wycl=as | johnwiclifspole01wyclgoog=aa | tesseract=as		3	accept
+43	R5	latinworks28wycl=to | johnwiclifspole01wyclgoog=to | tesseract=to		3	plate
+44	R4	latinworks28wycl=this | johnwiclifspole01wyclgoog=thus | tesseract=this		3	plate
+46	R5	latinworks28wycl=cp | johnwiclifspole01wyclgoog=cp | tesseract=cp		3	plate
+48	R2	latinworks28wycl=dissensione | johnwiclifspole01wyclgoog=dibaemione | tesseract=dissensione		3	accept
+51	R5	latinworks28wycl=and | johnwiclifspole01wyclgoog=and | tesseract=and		3	plate
+52	R5	latinworks28wycl=trial | johnwiclifspole01wyclgoog=trial | tesseract=trial		3	plate
+54	DEL	latinworks28wycl=b | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+55	R5	latinworks28wycl=see | johnwiclifspole01wyclgoog=see | tesseract=see		3	plate
+56	R3	latinworks28wycl=ps | johnwiclifspole01wyclgoog=pa | tesseract=ps		3	plate
+57	R2	latinworks28wycl=45 | johnwiclifspole01wyclgoog=∅ | tesseract=45		3	accept
+58	R2	latinworks28wycl=10 | johnwiclifspole01wyclgoog=∅ | tesseract=10		3	accept
+61	DEL	latinworks28wycl=1 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+63	R5	latinworks28wycl=and | johnwiclifspole01wyclgoog=and | tesseract=and		3	plate
+65	R5	latinworks28wycl=om | johnwiclifspole01wyclgoog=om | tesseract=om		3	plate
+67	R5	latinworks28wycl=cd | johnwiclifspole01wyclgoog=cd | tesseract=cd		3	plate
+68	R5	latinworks28wycl=pilextic | johnwiclifspole01wyclgoog=pilextic | tesseract=pilextic		3	plate
+69	R5	latinworks28wycl=tustactra | johnwiclifspole01wyclgoog=tustactra | tesseract=tustactra		3	plate
+70	R3	latinworks28wycl=ed | johnwiclifspole01wyclgoog=od | tesseract=ed		3	plate
+71	R5	latinworks28wycl=diorcoinena | johnwiclifspole01wyclgoog=diorcoinena | tesseract=diorcoinena		3	plate
+72	R5	latinworks28wycl=trnfram | johnwiclifspole01wyclgoog=trufram | tesseract=trufram		3	plate
+73	R4a	latinworks28wycl=etc | johnwiclifspole01wyclgoog=ete | tesseract=ete		3	accept
+74	R5	latinworks28wycl=c | johnwiclifspole01wyclgoog=c | tesseract=c		3	plate
+75	R2	latinworks28wycl=in | johnwiclifspole01wyclgoog=in | tesseract=i2		3	accept
+76	R4	latinworks28wycl=the | johnwiclifspole01wyclgoog=ihe | tesseract=the		3	plate
+77	R5	latinworks28wycl=expl | johnwiclifspole01wyclgoog=expl | tesseract=expl		3	plate
+86	R5	latinworks28wycl=codi | johnwiclifspole01wyclgoog=codi | tesseract=codi		3	plate
+87	R3	latinworks28wycl=fratrnm | johnwiclifspole01wyclgoog=1 | tesseract=7		3	plate
+88	INS	fratrum	2	3	accept
+89	R5	latinworks28wycl=df | johnwiclifspole01wyclgoog=df | tesseract=df		3	plate
+90	R3	latinworks28wycl=in | johnwiclifspole01wyclgoog=in | tesseract=i		3	plate
+91	R5	latinworks28wycl=the | johnwiclifspole01wyclgoog=the | tesseract=the		3	plate
+92	R5	latinworks28wycl=expl | johnwiclifspole01wyclgoog=expl | tesseract=expl		3	plate
+94	R3	latinworks28wycl=concordacione | johnwiclifspole01wyclgoog=concordacioue | tesseract=concordacione		3	plate
+96	R5	latinworks28wycl=f | johnwiclifspole01wyclgoog=f | tesseract=f		3	plate
+104	R2	latinworks28wycl=e | johnwiclifspole01wyclgoog=∅ | tesseract=e		3	accept
+105	R3	latinworks28wycl=in | johnwiclifspole01wyclgoog=in | tesseract=i		3	plate
+107	R5	latinworks28wycl=manner | johnwiclifspole01wyclgoog=manner | tesseract=manner		3	plate
+108	R5	latinworks28wycl=shirley | johnwiclifspole01wyclgoog=shirl | tesseract=shirley		3	plate
+109	R5	latinworks28wycl=catal | johnwiclifspole01wyclgoog=catal | tesseract=catal		3	plate
+110	R5	latinworks28wycl=p | johnwiclifspole01wyclgoog=p | tesseract=p		3	plate
+111	R3	latinworks28wycl=27 | johnwiclifspole01wyclgoog=27 | tesseract=91		3	plate
+112	R5	latinworks28wycl=nr | johnwiclifspole01wyclgoog=nr | tesseract=nr		3	plate
+114	R5	latinworks28wycl=whereas | johnwiclifspole01wyclgoog=wherea | tesseract=whereas		3	plate
+115	R5	latinworks28wycl=the | johnwiclifspole01wyclgoog=the | tesseract=the		3	plate
+116	R4	latinworks28wycl=neuyienna | johnwiclifspole01wyclgoog=netudenna | tesseract=newuienna		3	plate
+118	R4	latinworks28wycl=iii | johnwiclifspole01wyclgoog=iii | tesseract=i11		3	plate
+121	R5	latinworks28wycl=to | johnwiclifspole01wyclgoog=to | tesseract=to		3	plate
+122	R5	latinworks28wycl=theexpl | johnwiclifspole01wyclgoog=theexpl | tesseract=theexpl		3	plate
+123	R5	latinworks28wycl=of | johnwiclifspole01wyclgoog=of | tesseract=of		3	plate
+124	R5	latinworks28wycl=c | johnwiclifspole01wyclgoog=c | tesseract=c		3	plate
+125	R5	latinworks28wycl=reads | johnwiclifspole01wyclgoog=reads | tesseract=reads		3	plate
+128	R2	latinworks28wycl=fratrnm | johnwiclifspole01wyclgoog=fratnim | tesseract=fratrum		3	accept
+131	THIN	latinworks28wycl=sectis | tesseract=sectis		2	plate
+132	THIN	latinworks28wycl=monachornm		1	plate
+133	THIN	latinworks28wycl=2		1	plate
+134	THIN	latinworks28wycl=d | johnwiclifspole01wyclgoog=d		2	plate
+135	THIN	latinworks28wycl=fol | tesseract=fol		2	plate
+136	THIN	latinworks28wycl=192r		1	plate
+137	THIN	latinworks28wycl=in		1	plate
+138	THIN	latinworks28wycl=19 | johnwiclifspole01wyclgoog=19		2	plate
+139	THIN	latinworks28wycl=ffoh | johnwiclifspole01wyclgoog=bfol		2	plate
+140	THIN	latinworks28wycl=39c | johnwiclifspole01wyclgoog=39		2	plate
+141	THIN	latinworks28wycl=un | johnwiclifspole01wyclgoog=hn		2	plate
+143	R5	latinworks28wycl=f | johnwiclifspole01wyclgoog=f | tesseract=f		3	plate
+144	R5	latinworks28wycl=fol | johnwiclifspole01wyclgoog=fol | tesseract=fol		3	plate
+145	R3	latinworks28wycl=la | johnwiclifspole01wyclgoog=i | tesseract=1		3	plate
+146	R5	latinworks28wycl=lin | johnwiclifspole01wyclgoog=lin | tesseract=lin		3	plate
+147	R3	latinworks28wycl=13 | johnwiclifspole01wyclgoog=1 | tesseract=1		3	plate
+149	R2	latinworks28wycl=f | johnwiclifspole01wyclgoog=e | tesseract=e		3	accept
+152	THIN	latinworks28wycl=courectus | tesseract=cor		2	plate
+153	THIN	latinworks28wycl=is | tesseract=is		2	plate
+154	THIN	latinworks28wycl=three | tesseract=three		2	plate
+155	THIN	latinworks28wycl=times | tesseract=tines		2	plate
+156	R5	latinworks28wycl=added | johnwiclifspole01wyclgoog=added | tesseract=added		3	plate
+157	R4a	latinworks28wycl=by | johnwiclifspole01wyclgoog=hy | tesseract=by		3	accept
+160	R5	latinworks28wycl=hands | johnwiclifspole01wyclgoog=handt | tesseract=hands		3	plate
+161	DEL	latinworks28wycl=4 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+163	R4	latinworks28wycl=f | johnwiclifspole01wyclgoog=f | tesseract=e		3	plate
+165	R2	latinworks28wycl=word | johnwiclifspole01wyclgoog=icord | tesseract=word		3	accept
+166	DEL	latinworks28wycl=5 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+168	R5	latinworks28wycl=d | johnwiclifspole01wyclgoog=d | tesseract=d		3	plate
+170	THIN	latinworks28wycl=cff | tesseract=cef		2	plate
+171	THIN	latinworks28wycl=6 | tesseract=5		2	plate
+172	THIN	latinworks28wycl=astans | tesseract=astans		2	plate
+173	R4	latinworks28wycl=ff | johnwiclifspole01wyclgoog=ff | tesseract=ef		3	plate
+175	R5	latinworks28wycl=dc | johnwiclifspole01wyclgoog=dc | tesseract=dc		3	plate
+176	R5	latinworks28wycl=but | johnwiclifspole01wyclgoog=but | tesseract=but		3	plate
+177	R2	latinworks28wycl=a | johnwiclifspole01wyclgoog=a | tesseract=∅		3	accept
+179	R5	latinworks28wycl=aboue | johnwiclifspole01wyclgoog=aboue | tesseract=aboue		3	plate
+181	THIN	latinworks28wycl=by | tesseract=by		2	plate
+182	THIN	latinworks28wycl=c1		1	plate

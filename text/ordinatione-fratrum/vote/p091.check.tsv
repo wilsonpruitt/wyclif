@@ -1,0 +1,76 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=et | tesseract=et		2	accept
+1	EDGE	latinworks28wycl=iacobus | tesseract=iacobus		2	accept
+2	THIN	latinworks28wycl=hierosolymitanus | tesseract=hierosolymitanus		2	plate
+7	R3	latinworks28wycl=gentes | johnwiclifspole01wyclgoog=entes | tesseract=centes		3	plate
+10	R3	latinworks28wycl=iudei | johnwiclifspole01wyclgoog=ludei | tesseract=iudei		3	plate
+16	R5	latinworks28wycl=iudaicis | johnwiclifspole01wyclgoog=iudaicis | tesseract=iudaicis		3	plate
+39	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+65	THIN	latinworks28wycl=gloriam54 | johnwiclifspole01wyclgoog=gloriam		2	plate
+66	HEAD	CAP. II.			plate
+110	R2	latinworks28wycl=licet | johnwiclifspole01wyclgoog=islioet | tesseract=licet		3	accept
+113	R3	latinworks28wycl=alii | johnwiclifspole01wyclgoog=alii | tesseract=ali		3	plate
+119	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+127	R5	latinworks28wycl=saracenica | johnwiclifspole01wyclgoog=saracenica | tesseract=saracenica		3	plate
+130	R3	latinworks28wycl=aliis | johnwiclifspole01wyclgoog=aliid | tesseract=alis		3	plate
+137	R4	latinworks28wycl=xec | johnwiclifspole01wyclgoog=xec | tesseract=nec		3	plate
+149	R5	latinworks28wycl=armacanus | johnwiclifspole01wyclgoog=armacanus | tesseract=armacanus		3	plate
+153	R5	latinworks28wycl=purcapii | johnwiclifspole01wyclgoog=purcapii | tesseract=purcap1i		3	plate
+154	DEL	latinworks28wycl=a | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+155	R5	latinworks28wycl=cp | johnwiclifspole01wyclgoog=cp | tesseract=cp		3	plate
+158	R5	latinworks28wycl=iii | johnwiclifspole01wyclgoog=iii | tesseract=iii		3	plate
+160	R5	latinworks28wycl=amold | johnwiclifspole01wyclgoog=amold | tesseract=arnold		3	plate
+161	R5	latinworks28wycl=s | johnwiclifspole01wyclgoog=s | tesseract=s		3	plate
+163	R5	latinworks28wycl=w | johnwiclifspole01wyclgoog=w | tesseract=w		3	plate
+164	R4	latinworks28wycl=iii | johnwiclifspole01wyclgoog=2i5y | tesseract=i11		3	plate
+165	R2	latinworks28wycl=245 | johnwiclifspole01wyclgoog=∅ | tesseract=245		3	accept
+167	R5	latinworks28wycl=and | johnwiclifspole01wyclgoog=and | tesseract=and		3	plate
+168	R2	latinworks28wycl=ftus | johnwiclifspole01wyclgoog=pus | tesseract=pus		3	accept
+169	R5	latinworks28wycl=dude | johnwiclifspole01wyclgoog=dude | tesseract=dude		3	plate
+170	R4a	latinworks28wycl=fie | johnwiclifspole01wyclgoog=fie | tesseract=be		3	accept
+171	R5	latinworks28wycl=ilachamete | johnwiclifspole01wyclgoog=machamete | tesseract=machamete		3	plate
+172	R4	latinworks28wycl=ond | johnwiclifspole01wyclgoog=and | tesseract=and		3	plate
+173	R5	latinworks28wycl=surgeus | johnwiclifspole01wyclgoog=surgeus | tesseract=surgeus		3	plate
+174	R4	latinworks28wycl=pe | johnwiclifspole01wyclgoog=fe | tesseract=pe		3	plate
+175	R4	latinworks28wycl=monk | johnwiclifspole01wyclgoog=tnonk | tesseract=mouk		3	plate
+176	R5	latinworks28wycl=whanne | johnwiclifspole01wyclgoog=iuhanne | tesseract=whanne		3	plate
+177	R4	latinworks28wycl=fey | johnwiclifspole01wyclgoog=fteg | tesseract=dey		3	plate
+180	R4	latinworks28wycl=laue | johnwiclifspole01wyclgoog=lawe | tesseract=lawe		3	plate
+181	R5	latinworks28wycl=after | johnwiclifspole01wyclgoog=after | tesseract=after		3	plate
+182	R3	latinworks28wycl=fter | johnwiclifspole01wyclgoog=er | tesseract=der		3	plate
+183	R4	latinworks28wycl=oiuene | johnwiclifspole01wyclgoog=owene | tesseract=owene		3	plate
+184	R2	latinworks28wycl=malys | johnwiclifspole01wyclgoog=fnalgii | tesseract=malys		3	accept
+185	R5	latinworks28wycl=and | johnwiclifspole01wyclgoog=and | tesseract=and		3	plate
+186	R4	latinworks28wycl=toke | johnwiclifspole01wyclgoog=toice | tesseract=toke		3	plate
+187	R4	latinworks28wycl=somichot | johnwiclifspole01wyclgoog=somtchat | tesseract=somwhat		3	plate
+188	R5	latinworks28wycl=of | johnwiclifspole01wyclgoog=of | tesseract=of		3	plate
+189	R3	latinworks28wycl=pe | johnwiclifspole01wyclgoog=e | tesseract=be		3	plate
+190	R5	latinworks28wycl=gospel | johnwiclifspole01wyclgoog=goaipel | tesseract=gospel		3	plate
+191	R5	latinworks28wycl=to | johnwiclifspole01wyclgoog=to | tesseract=to		3	plate
+193	R5	latinworks28wycl=fleschlgche | johnwiclifspole01wyclgoog=fleschlyche | tesseract=fleschlyche		3	plate
+194	R4	latinworks28wycl=understondgng | johnwiclifspole01wyclgoog=underetondgng | tesseract=understondyng		3	plate
+195	R5	latinworks28wycl=so | johnwiclifspole01wyclgoog=so | tesseract=so		3	plate
+196	R3	latinworks28wycl=ftat | johnwiclifspole01wyclgoog=fiat | tesseract=pat		3	plate
+197	R4	latinworks28wycl=itwghe | johnwiclifspole01wyclgoog=purghe | tesseract=durghe		3	plate
+198	R4	latinworks28wycl=fie | johnwiclifspole01wyclgoog=fe | tesseract=de		3	plate
+200	R5	latinworks28wycl=of | johnwiclifspole01wyclgoog=of | tesseract=of		3	plate
+202	R5	latinworks28wycl=hepene | johnwiclifspole01wyclgoog=hepene | tesseract=hepene		3	plate
+203	R5	latinworks28wycl=folk | johnwiclifspole01wyclgoog=fofk | tesseract=folk		3	plate
+204	R5	latinworks28wycl=to | johnwiclifspole01wyclgoog=to | tesseract=to		3	plate
+205	R2	latinworks28wycl=pis | johnwiclifspole01wyclgoog=pit | tesseract=pis		3	accept
+206	R4	latinworks28wycl=day | johnwiclifspole01wyclgoog=dag | tesseract=day		3	plate
+207	R4	latinworks28wycl=bep | johnwiclifspole01wyclgoog=bef | tesseract=bep		3	plate
+208	R5	latinworks28wycl=oute | johnwiclifspole01wyclgoog=oute | tesseract=oute		3	plate
+209	R5	latinworks28wycl=of | johnwiclifspole01wyclgoog=of | tesseract=of		3	plate
+211	R3	latinworks28wycl=bgleue | johnwiclifspole01wyclgoog=hyleue | tesseract=byleue		3	plate
+212	DEL	latinworks28wycl=b | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+214	R5	latinworks28wycl=fitzralph | johnwiclifspole01wyclgoog=fitzralph | tesseract=fitzralph		3	plate
+215	R5	latinworks28wycl=chancellor | johnwiclifspole01wyclgoog=chancellor | tesseract=chancellor		3	plate
+216	R5	latinworks28wycl=of | johnwiclifspole01wyclgoog=of | tesseract=of		3	plate
+217	R5	latinworks28wycl=the | johnwiclifspole01wyclgoog=the | tesseract=the		3	plate
+218	R4	latinworks28wycl=uniuersitg | johnwiclifspole01wyclgoog=unimershy | tesseract=umiuersity		3	plate
+219	R5	latinworks28wycl=of | johnwiclifspole01wyclgoog=of | tesseract=of		3	plate
+220	R5	latinworks28wycl=oxford | johnwiclifspole01wyclgoog=oxford | tesseract=oxford		3	plate
+224	R5	latinworks28wycl=of | johnwiclifspole01wyclgoog=of | tesseract=of		3	plate
+225	EDGE	latinworks28wycl=armagh | tesseract=armagh		2	accept
+226	EDGE	latinworks28wycl=in | tesseract=in		2	accept

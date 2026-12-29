@@ -1,0 +1,30 @@
+pos	rule	forms	support	voters	resolution
+18	R2	latinworks28wycl=fcanta | johnwiclifspole01wyclgoog=taiita | tesseract=tanta		3	accept
+26	R3	latinworks28wycl=tx | johnwiclifspole01wyclgoog=ei | tesseract=et		3	plate
+30	R3	latinworks28wycl=ac | johnwiclifspole01wyclgoog=ac | tesseract=ae		3	plate
+36	R3	latinworks28wycl=inferunt | johnwiclifspole01wyclgoog=interunt | tesseract=inferunt		3	plate
+39	R2	latinworks28wycl=quis | johnwiclifspole01wyclgoog=qiiig | tesseract=quis		3	accept
+49	R3	latinworks28wycl=dei | johnwiclifspole01wyclgoog=flei | tesseract=dei		3	plate
+91	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+92	R3	latinworks28wycl=siti | johnwiclifspole01wyclgoog=sit | tesseract=sit		3	plate
+93	R3	latinworks28wycl=uerus | johnwiclifspole01wyclgoog=ueru | tesseract=uerus		3	plate
+96	R3	latinworks28wycl=uerus | johnwiclifspole01wyclgoog=uenis | tesseract=uerus		3	plate
+126	R5	latinworks28wycl=sentiremus | johnwiclifspole01wyclgoog=sentiremus | tesseract=sentiremus		3	plate
+136	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+165	R4a	latinworks28wycl=iesu | johnwiclifspole01wyclgoog=lesu | tesseract=iesu		3	accept
+166	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo		3	plate
+169	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+188	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristiis | tesseract=cristus		3	plate
+193	DEL	latinworks28wycl=d | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+212	THIN	latinworks28wycl=c		1	plate
+213	EDGE	latinworks28wycl=uery		1	accept
+214	THIN	latinworks28wycl=prohably		1	plate
+215	EDGE	latinworks28wycl=de | tesseract=de		2	accept
+216	EDGE	latinworks28wycl=fund | tesseract=fund		2	accept
+217	EDGE	latinworks28wycl=sect | tesseract=sect		2	accept
+218	EDGE	latinworks28wycl=is | tesseract=is		2	accept
+219	EDGE	latinworks28wycl=meant | tesseract=meant		2	accept
+220	EDGE	latinworks28wycl=here | tesseract=here		2	accept
+221	THIN	latinworks28wycl=d		1	plate
+222	THIN	latinworks28wycl=u		1	plate
+223	EDGE	latinworks28wycl=1		1	accept

@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=incolens | johnwiclifspole01wyclgoog=incolens		2	accept
+7	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+11	R5	latinworks28wycl=cesaris | johnwiclifspole01wyclgoog=cesaris | tesseract=cesaris		3	plate
+15	R5	latinworks28wycl=legii | johnwiclifspole01wyclgoog=legii | tesseract=legii		3	plate
+32	R5	latinworks28wycl=uespilioni | johnwiclifspole01wyclgoog=uespilioni | tesseract=uespilioni		3	plate
+49	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+60	R3	latinworks28wycl=dyaboli | johnwiclifspole01wyclgoog=diaboli | tesseract=dyaboli		3	plate
+70	THIN	latinworks28wycl=ses		1	plate
+71	THIN	latinworks28wycl=totas5uel		1	plate
+76	R2	latinworks28wycl=legi | johnwiclifspole01wyclgoog=leiri | tesseract=legi		3	accept
+83	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+116	R5	latinworks28wycl=legii | johnwiclifspole01wyclgoog=legii | tesseract=legii		3	plate
+126	R3	latinworks28wycl=msb | johnwiclifspole01wyclgoog=in | tesseract=ini		3	plate
+133	R5	latinworks28wycl=saul | johnwiclifspole01wyclgoog=saul | tesseract=saul		3	plate
+151	THIN	latinworks28wycl=i55 | johnwiclifspole01wyclgoog=i		2	plate
+152	THIN	latinworks28wycl=keg | johnwiclifspole01wyclgoog=reg		2	plate
+197	THIN	latinworks28wycl=docuerhny		1	plate
+198	EDGE	latinworks28wycl=quod		1	accept
+199	THIN	latinworks28wycl=cristus		1	plate
