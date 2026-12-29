@@ -53,6 +53,7 @@ construal ("Buddensieg's summary").
 
    Wave lines (added by coord.py):
    *Christo* wave 3 (ch. 11–15): twelve conditions / contrasts; "contrary to Jesus Christ"; condition of Antichrist; open Antichrist; familiar (*domesticus*); lowliness; dung (of temporal goods); shrine of his breast.
+   *Christo* wave 1 (ch. 1–5): one single sect; totality of the predestinate; things without quantity (*non quanta*); continuum; numerical part; bulk; lordly man (*homo dominicus*); account of a head; to head from within / without; craves unity.
 
 ## The job
 

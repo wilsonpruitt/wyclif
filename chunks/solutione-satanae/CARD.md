@@ -49,6 +49,7 @@ construal ("Buddensieg's summary").
 ## Settled in this tract, wave by wave
 
    Wave lines (added by coord.py):
+   *Sol. Sat.*: tools (*instrumenta*) against instruments (*organa*); more fully loosed; four sects; Gog and Magog, roof and from the roof; deserters; Tartarus; perceptible things; inner men.
 
 ## The job
 

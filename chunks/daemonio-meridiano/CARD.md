@@ -15,7 +15,7 @@ four error classes (below). Your English must survive a hostile reader with the 
 
 ## The tract
 
-*De daemonio meridiano*, "On the Noonday Demon" (Ps. 90:6 Vulg.), ed. Rudolf Buddensieg, *John Wiclif's Polemical Works in Latin* II (Wyclif Society, 1883; paging runs on from volume I), tract XV, pp. 417–425, from archive.org `latinworks29wycl` (**leaf = page − 371**); p. 417 = n0046.
+*De daemonio meridiano*, "On the Noonday Devil" (Ps. 90:6 Vulg.), ed. Rudolf Buddensieg, *John Wiclif's Polemical Works in Latin* II (Wyclif Society, 1883; paging runs on from volume I), tract XV, pp. 417–425, from archive.org `latinworks29wycl` (**leaf = page − 371**); p. 417 = n0046.
 First printed there. Three chapters. Rubric: "a word to be spoken in common to the clergy, lords and people of our realm". No English translation is known.
 Volume I's eleven tracts (`chunks/fundatione-sectarum/` … `detectione-perfidiarum/`) go before it: same opponents, same words, same renderings.
 
@@ -51,6 +51,7 @@ construal ("Buddensieg's summary").
 ## Settled in this tract, wave by wave
 
    Wave lines (added by coord.py):
+   *Daem. merid.*: triplicity; clergy within / without; the community of the kingdom; common folk (*wlgus*) and commons; relief; benignity (of the Spirit) against clemency; the noonday devil.
 
 ## The job
 

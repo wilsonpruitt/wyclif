@@ -2917,6 +2917,26 @@ otherwise.
 | reatus (of the persons rebuked) | guilt | as at 24.13; the reatus rows have liability, so untagged. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
 | perfidus (gens perfida) | perfidious | adjective of perfidia perfidy. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
 | prepositum (for propositum) | purpose | a spelling, not the superior of the prepositi row. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| communitas regni | the community of the kingdom | beside communitas (bonorum). Ruled 2026-12-29 (coordinator, delegated; *Daem. merid.* wave 1, proposed by the translator). |
+| clerus intrinsecus / extrinsecus | the clergy within / without | home clergy and that of the curia; the caput intrinsecum row is another sense. Ruled 2026-12-29 (coordinator, delegated; *Daem. merid.* wave 1, proposed by the translator). |
+| canes extrinseci | the dogs without | the curia's agents. Ruled 2026-12-29 (coordinator, delegated; *Daem. merid.* wave 1, proposed by the translator). |
+| magnanimitas (dei) | magnanimity | with our emendation misericordie. Ruled 2026-12-29 (coordinator, delegated; *Daem. merid.* wave 1, proposed by the translator). |
+| crimen omissionis | the crime of omission | beside peccatum omissionis the sin of omission. Ruled 2026-12-29 (coordinator, delegated; *Daem. merid.* wave 1, proposed by the translator). |
+| benignitas (spiritus sancti) | benignity | kept apart from clemencia clemency and benivolencia benevolence. Ruled 2026-12-29 (coordinator, delegated; *Daem. merid.* wave 1, proposed by the translator). |
+| sonare (in caritatem, in iudicium) | sound of; accord with | no row. Ruled 2026-12-29 (coordinator, delegated; *Daem. merid.* wave 1, proposed by the translator). |
+| privacio (a censure) | deprivation | the privacio row is the scholastic term; C note 03 n. 6. Ruled 2026-12-29 (coordinator, delegated; *Daem. merid.* wave 1, proposed by the translator). |
+| magnificencia (inanis) | magnificence | no row. Ruled 2026-12-29 (coordinator, delegated; *Daem. merid.* wave 1, proposed by the translator). |
+| relevamen; relevare | relief; relieve | set against onustare burden. Ruled 2026-12-29 (coordinator, delegated; *Daem. merid.* wave 1, proposed by the translator). |
+| instrumentum (the devil's) | tool | kept apart from organum instrument in the same sentences; G note 01 n. 5. Ruled 2026-12-29 (coordinator, delegated; *Sol. Sath.* wave 1, proposed by the translator). |
+| tartarus, tartara | Tartarus | as in earlier volumes; not infernus hell. Ruled 2026-12-29 (coordinator, delegated; *Sol. Sath.* wave 1, proposed by the translator). |
+| profectus (militancium) | progress | what torments Satan; no row. Ruled 2026-12-29 (coordinator, delegated; *Sol. Sath.* wave 1, proposed by the translator). |
+| Gog; Magog | Gog, interpreted housetop or roof; Magog, from the housetop or from the roof | doma housetop, tectum roof (Douay housetops for tecta at Matt. 10:27). Ruled 2026-12-29 (coordinator, delegated; *Sol. Sath.* wave 1, proposed by the translator). |
+| tegere (of Magog) | roof over | keeps the play on tectum; C note 01 n. 13. Ruled 2026-12-29 (coordinator, delegated; *Sol. Sath.* wave 1, proposed by the translator). |
+| angulus (Apoc. 20:7) | quarter in the Douay verse; corner in the comment | the corner row is Bernard's nook; G note 01 n. 10. Ruled 2026-12-29 (coordinator, delegated; *Sol. Sath.* wave 1, proposed by the translator). |
+| sigillum commune | common seal | beside sigillum generale general seal. Ruled 2026-12-29 (coordinator, delegated; *Sol. Sath.* wave 1, proposed by the translator). |
+| prodere (fidem) | declare | not betray here. Ruled 2026-12-29 (coordinator, delegated; *Sol. Sath.* wave 1, proposed by the translator). |
+| instancia (multorum) | urgency | the row's second sense, C note 02 n. 11. Ruled 2026-12-29 (coordinator, delegated; *Sol. Sath.* wave 1, proposed by the translator). |
+| homines interiores | the inner men | against bodily persecution; no row. Ruled 2026-12-29 (coordinator, delegated; *Sol. Sath.* wave 1, proposed by the translator). |
 | domesticus (adjective, of Christ) | familiar | at home with his own; the domestici row (those of the household) does not fit; C note. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 3, proposed by the translator). |
 | domesticitas | familiarity | noun of the same; shares its English with familiaritas. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 3, proposed by the translator). |
 | inferioritas (of Christ) | lowliness | the row is for the inferiority of terms; C note. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 3, proposed by the translator). |
@@ -2930,6 +2950,22 @@ otherwise.
 | limitacio (pope's, over others) | assignment | the assigning of duties to others, beside obediencia; C note. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 3, proposed by the translator). |
 | penaliter (tractare) | penally | by the penaliter (of a killing) row, not in hardship. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 3, proposed by the translator). |
 | pseudodiscipulus | false disciple | beside pseudoclerici. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 3, proposed by the translator). |
+| ex non quantis | of things without quantity | as De ecclesia p. 69; Pot. pape p. 127 has non-quantities; one rendering should be ruled. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 1, proposed by the translator). |
+| continuum | continuum | noun of the continuacio rows; no row. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 1, proposed by the translator). |
+| pars numeralis | numerical part | an aliquot part in ch. 3, any countable part in ch. 4; C note. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 1, proposed by the translator). |
+| quantitas discreta / continua; discrete / continue | discrete / continuous quantity; discretely / continuously | arithmetic against geometry; no row. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 1, proposed by the translator). |
+| corpus misticum | mystical body | of any multitude of spirits; the row has only corpus Christi misticum. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 1, proposed by the translator). |
+| corpus iuris | the body of law | the legists' phrase as a parallel; no row. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 1, proposed by the translator). |
+| homo dominicus | lordly man | Augustine's phrase, customary English; the sense is man of the Lord; kept apart from corpus dominicum the Lord's body. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 1, proposed by the translator). |
+| predestinacio | predestination | only predestinatus and gracia predestinacionis have rows. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 1, proposed by the translator). |
+| racio (corporis ecclesie) | aspect | what makes the church a body; C note. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 1, proposed by the translator). |
+| racio (capitis) | account | as racio individui. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 1, proposed by the translator). |
+| unica secta | one single sect | the thesis; no row. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 1, proposed by the translator). |
+| patronus instabilis | unstable patron | the pope; no row. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 1, proposed by the translator). |
+| extrinsecus / intrinsecus capitare | head from without / from within | verb of the caput intrinsecum / extrinsecum row. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 1, proposed by the translator). |
+| principalitas (Peter's) | principality | the row is of the body's presence; here a being first in ruling. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 1, proposed by the translator). |
+| frontosus | brazen | adjective of the frontose row. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 1, proposed by the translator). |
+| baptizacio spiritualis | spiritual baptizing | under the baptisacio row. Ruled 2026-12-29 (coordinator, delegated; *Christ. adv.* wave 1, proposed by the translator). |
 | nigromanticus (noun and adjective) | necromancer; necromantic | agent and adjective of the nigromancia row; Wyclif's name for the friar. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
 | philomanticus | philomantic | adjective of the philomancia row. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
 | sciencia (of an art, against noticia) | science | noticia keeps knowledge; the gift stays knowledge. Ruled 2026-12-29 (coordinator, delegated; *Contr. dom.* wave 1, proposed by the translator). |
