@@ -58,6 +58,7 @@ construal ("Buddensieg's summary").
    **Wave 1 (01–03):** *wlgares* the commons; *distemperancia* ill-tempering, *discrasiare* distemper; *extravagans* straying out of bounds; *forisfacere* + object make forfeit; *vicaria* vicarship; *fratres sui* (of all the sects) their brethren; *participacio* sharing-out; emendations, each with its T note: 246.16, 249.5 *concessio* for *confessio*, 249.7 *domino*, 249.11 *licenciam* for *scienciam*.
    **Wave 2 (04–06):** *acephala* acephalous; *stipendia* (masses) wages; *collacio ordinum* conferral; *pontificale* pontifical (book); *superaltare* portable altar; *hillaratores* merrymakers; *illibertare* rob of liberty; *difficultare* encumber / *facilitare* make things easy for; *racio vivax* living reason; emendations 255.22 *fratres*, 260.3 *discuti*, 263.19 *hillaratores … divitis*, 256.20 *tunc* with Cγ.
    **Wave 3 (07–09):** *studium generale* general school; *patronus / patronissa* patron / patroness; *arcere* constrain; *securitas* (temporal) security; *donare iniuriam* forgive a wrong; *elemosina perpetua* perpetual alms; *invisc(er)atas* knit inwardly, as in *De nova praevaricantia* 131.4; emendations 270.8 *reportet* + [fructum], 272.21 *quantum ad*.
+   **Wave 4 (10–12-b):** *coniunccio* conjunction (not eclipse); *manus mortua / viva* dead / living hand; *Boni Homines* the Good Men (Bonshommes); *irritare votum* annul; *referendarius* referendary; *larva dyaboli* the devil's mask; emendation 289.10 *onerat*.
 
 ## The job
 

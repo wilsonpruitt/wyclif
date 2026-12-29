@@ -16,3 +16,4 @@ Deploy HELD until the whole volume is done; pushes need his own OK.*
 - Wave 3 (07–09) DONE and read 2026-12-29 (246k), no change to the English; headnote of 01: date qualified from 265.14 and 281.4.
 - For the ledger checker also: QF07-7 (blind Bayard), QF07-8 (the seventy-two as deacons), QF08-6 (FitzRalph, 30,000 students).
 - Wave 4 (10, 11, 12-a, 12-b) out.
+- Wave 4 (10, 11, 12-a, 12-b) DONE and read 2026-12-29 (274k), no change to the English; headnote: the text says conjunction, the eclipse is Buddensieg. THE TRACT IS TRANSLATED. Prepared, NOT out: connectives and ledger check (W = all); they wait for the OK to pass 10M tokens (running total ≈9.63M). For the checker also: QF10-1 (Saturn–Jupiter 1385 as a rival), QF10-2 (Gower), QF11-2, QF11-4, QF12-1 to QF12-4.

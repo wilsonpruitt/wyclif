@@ -3109,6 +3109,25 @@ otherwise.
 | necessitatus (a Cristo) | put under a necessity | no row. Ruled 2026-12-29 (coordinator, delegated; *Quattuor sectis novellis* wave 3, proposed by the translator). |
 | impietas | impiety | opposite of pietas piety; no row. Ruled 2026-12-29 (coordinator, delegated; *Quattuor sectis novellis* wave 3, proposed by the translator). |
 | donare iniuriam | forgive a wrong | 2 Cor. 12:13, Douay pardon me this injury; iniuria keeps its row. Ruled 2026-12-29 (coordinator, delegated; *Quattuor sectis novellis* wave 3, proposed by the translator). |
+| coniunccio (planetarum) | conjunction | astronomical; no row; C note, not eclipse. Ruled 2026-12-29 (coordinator, delegated; *Quattuor sectis novellis* wave 4, proposed by the translator). |
+| redditus tenuare | make revenues thinner | lower the rents; no row for tenuare. Ruled 2026-12-29 (coordinator, delegated; *Quattuor sectis novellis* wave 4, proposed by the translator). |
+| marchie | marches | beside confinia borderlands; no row. Ruled 2026-12-29 (coordinator, delegated; *Quattuor sectis novellis* wave 4, proposed by the translator). |
+| manus viva | the living hand | pair of manus mortua the dead hand. Ruled 2026-12-29 (coordinator, delegated; *Quattuor sectis novellis* wave 4, proposed by the translator). |
+| satisfaccionem restituere | restore satisfaction | to king and kingdom; by the satisfaccio row. Ruled 2026-12-29 (coordinator, delegated; *Quattuor sectis novellis* wave 4, proposed by the translator). |
+| defendere, quin | gainsay | medieval sense forbid; C note. Ruled 2026-12-29 (coordinator, delegated; *Quattuor sectis novellis* wave 4, proposed by the translator). |
+| referendarius | referendary | the king's officer who lays business before him; no row. Ruled 2026-12-29 (coordinator, delegated; *Quattuor sectis novellis* wave 4, proposed by the translator). |
+| Boni Homines (secta Bonorum Hominum) | the Good Men | the English Bonshommes; Dialogus 39.6. Ruled 2026-12-29 (coordinator, delegated; *Quattuor sectis novellis* wave 4, proposed by the translator). |
+| Sanctimoniales | Nuns | no row for the noun; sanctimonia is holiness. Ruled 2026-12-29 (coordinator, delegated; *Quattuor sectis novellis* wave 4, proposed by the translator). |
+| capacitas (hominum) | capacity | all that a man can do for God; no row. Ruled 2026-12-29 (coordinator, delegated; *Quattuor sectis novellis* wave 4, proposed by the translator). |
+| habilior, inhabilior | better qualified, less qualified | by the habilis and inhabilis rows. Ruled 2026-12-29 (coordinator, delegated; *Quattuor sectis novellis* wave 4, proposed by the translator). |
+| expuere (vestem) | spit out | perhaps for exuere put off; C note. Ruled 2026-12-29 (coordinator, delegated; *Quattuor sectis novellis* wave 4, proposed by the translator). |
+| larva dyaboli | the devil's mask | beside larvacio masking. Ruled 2026-12-29 (coordinator, delegated; *Quattuor sectis novellis* wave 4, proposed by the translator). |
+| saltus (a sensu literali) | leap | in argument; not the saltus romepetarum rush row. Ruled 2026-12-29 (coordinator, delegated; *Quattuor sectis novellis* wave 4, proposed by the translator). |
+| consilium privatum | private counsel | advice to one man on his way of life. Ruled 2026-12-29 (coordinator, delegated; *Quattuor sectis novellis* wave 4, proposed by the translator). |
+| irritare (votum) | annul | law of vows, Num. 30; no row. Ruled 2026-12-29 (coordinator, delegated; *Quattuor sectis novellis* wave 4, proposed by the translator). |
+| simpliciter (adherere) | plainly | by the simpliciter viventes row, not the logical one. Ruled 2026-12-29 (coordinator, delegated; *Quattuor sectis novellis* wave 4, proposed by the translator). |
+| balbutire, balbutitus | stammer, stammered out | of the friars' phrase and of his own tract; no row. Ruled 2026-12-29 (coordinator, delegated; *Quattuor sectis novellis* wave 4, proposed by the translator). |
+| infectivus | which infect | by the inficere family. Ruled 2026-12-29 (coordinator, delegated; *Quattuor sectis novellis* wave 4, proposed by the translator). |
 | sapiencia (the gift) | wisdom | fixed by the card from Isa. 11:2; no row. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 1, proposed by the translator). |
 | intellectus (the gift) | understanding | card ruling; the existing rows give the understanding of a proposition and intellect elsewhere; C note at 03 n. 1. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 1, proposed by the translator). |
 | consilium (the gift; against preceptum) | counsel | card ruling; the existing rows are for special senses. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 1, proposed by the translator). |
