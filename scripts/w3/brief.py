@@ -52,6 +52,7 @@ Standing rules (from the *De ecclesia* briefs, 2026-10-02):
 def glossary_rows(latin):
     """GLOSSARY rows (with their section headings) whose Latin forms occur in the batch's Latin."""
     lat = latin.lower().replace('j', 'i').replace('v', 'u')
+    starts = {w[:n] for w in re.findall(r'[a-z]+', lat) for n in range(3, 6)}
     out, section_head, header_done = [], None, False
     lines = open(os.path.join(ROOT, 'GLOSSARY.md')).read().split('\n')
     head = []
@@ -67,8 +68,10 @@ def glossary_rows(latin):
             continue
         cell = re.sub(r'\(.*?\)', '', l.split('|')[1].lower())
         forms = [re.sub(r'[^a-z ]', '', f).strip() for f in re.split(r'[;/,]', cell)]
-        stems = [f.split()[0][:5].replace('j', 'i').replace('v', 'u') for f in forms if f]
-        if any(s and s in lat for s in stems):
+        # a form counts when EVERY word of it (first 5 letters) begins some word of the batch (2026-12-29: was the first
+        # word only, as a substring anywhere, which let in ~3x the rows)
+        stems = [[w[:5].replace('j', 'i').replace('v', 'u') for w in f.split() if len(w) > 2] for f in forms if f]
+        if any(st and all(w in starts for w in st) for st in stems):
             if not header_done:
                 out += ['', section_head, '', '| Latin | English | Note |', '|---|---|---|']; header_done = True
             out.append(l); kept += 1

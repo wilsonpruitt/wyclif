@@ -77,6 +77,7 @@ set `status: translated`; lint; report.
   where the source shows otherwise (say so in a note). Reviews do not check quotation bounds against the
   italics. Italicised scripture inside indirect speech is quoted too; where quoting would garble the
   sentence, leave it unquoted and give the reference in an **S** note.
+- **Note letters (this edition):** a raised letter after a chapter number is the editor's source-note letter, and the note letter *o* looks just like a degree sign (16.14 *Tim. 4°* = Tim. 4, note o). Check the page's letter sequence before reporting a dropped °.
 - **Ordinals:** a degree-sign ordinal can print or OCR like a two-digit number (*30 et 10* = 3° and 1°).
   Read both forms the same way, and check the plate when a citation looks impossible.
 - **Formulae of the disputation** (ruled 2026-10-01; fixed renderings, tagged only where GLOSSARY has a
@@ -136,6 +137,7 @@ set `status: translated`; lint; report.
    civilly / evangelically · *lex caritatis* the law of charity · *ius divinum / canonicum / civile / humanum* ·
    *appreciari* value (not appreciate) · full list in GLOSSARY.
    Wave 0 (rulings made for this tract; each wave adds its line here):
+   **Wave 1 (01):** *dure* = sharply (Titus 1:13, Douay), sharing its English with *acute*; *falsi fratres* false brethren, *pseudofratres* false friars; *demonium* demon, *dyabolus* devil; plural *anticristi* lower-case antichrists; *organum* instrument; *desponsari cum* be wedded to; *Lincolniensis* Lincoln.
    **This tract's own words, each with its GLOSSARY row where one exists; propose the rest:** *secta* sect · *secta Cristi*
    the sect of Christ (⛔ never softened to "following": the pun is the thesis, chs. III–IV) · *quattuor secte* the four
    sects (endowed clergy, monks, canons, friars) · *fundacio / fundare* foundation / found (in scripture; the title word) ·
