@@ -45,7 +45,7 @@ And as to Christ's church, it is clear from their [manner of life]{g:conversacio
 
 > [p. 132] Ideo mirantur quidam, quomodo hec secta tam attente exequitur debitum temporale secundum tradiciones humanas, que sepe deviant a iusticie complemento et tamen¹² parvipendit dei iusticiam et continuat eius iniuriam dictatam non humanis tradicionibus, sed expressius lege dei. Et sic frons meretricis facta est secundum induracionem dampnabilem isti secte. Colant quidem culicem et degluciunt camelum, sicut Cristus Matth. 23 recitat de ypocritis phariseis.
 
-Therefore certain men marvel how this sect so attentively pursues a [temporal debt]{g:debitum} according to human traditions, which often deviate from the fulfilment of justice, and yet makes little of God's justice and continues the wrong against it, a wrong so pronounced not by human traditions but, more expressly, by [God's law]{g:lex-dei}. And so, according to a damnable [hardening]{g:induracio}, a harlot's forehead is made for this sect. They strain out, indeed, a gnat and swallow a camel, as Christ [recites]{g:recitare} in Matthew 23 of the [hypocrite]{g:ypocrita} Pharisees.[^4]
+Therefore certain men marvel how this sect so attentively pursues a temporal debt according to human traditions, which often deviate from the fulfilment of justice, and yet makes little of God's justice and continues the wrong against it, a wrong so pronounced not by human traditions but, more expressly, by [God's law]{g:lex-dei}. And so, according to a damnable [hardening]{g:induracio}, a harlot's forehead is made for this sect. They strain out, indeed, a gnat and swallow a camel, as Christ [recites]{g:recitare} in Matthew 23 of the [hypocrite]{g:ypocrita} Pharisees.[^4]
 
 ## ¶6 · 132.14–132.19
 

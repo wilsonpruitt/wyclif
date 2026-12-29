@@ -116,6 +116,11 @@ META = {  # per volume: what the scaffold cannot derive
                          label='De quattuor sectis novellis', pilot='pilots/wyc-ecclesia-01a.md',
                          # Polemical Works I, tract 6 (pp. 241-290), twelve chapters
                          sidenotes=False),
+    'purgatorium-sectae': dict(work_la='Purgatorium sectae Christi', work_en='The Purgatory of the Sect of Christ',
+                         short='Purg. sect.', editor='Rudolf Buddensieg', year=1883,
+                         label='Purgatorium sectae Christi', pilot='pilots/wyc-ecclesia-01a.md',
+                         # Polemical Works I, tract 7 (pp. 298-316), twelve chapters, one manuscript (Ash)
+                         sidenotes=False),
     'civ-dom-3a': dict(work_la='Tractatus de civili dominio, liber tercius', work_en='On Civil Lordship, Book III',
                        short='De civ. dom. III', editor='Johann Loserth', year=1903, label='De civili dominio III',
                        pilot='pilots/wyc-ecclesia-01a.md',
