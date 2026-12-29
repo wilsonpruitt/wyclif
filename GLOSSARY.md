@@ -2809,6 +2809,36 @@ otherwise.
 | exhorbitare a | stray from | as in De blasphemia 73.2; no row. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 1, proposed by the translator). |
 | perversus | perverse | against fideles in domino. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 1, proposed by the translator). |
 | ve octuplex | eightfold woe | Matt. 23; also the title of a tract of Wyclif's. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 1, proposed by the translator). |
+| contestari | take to witness | Douay at Acts 20:26; kept apart from protestari declare solemnly. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| subterfugere (dicere) | shrink from (telling) | Paul's non subterfugi is Douay have not spared; G note. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| approbative; reprobative | by way of approval; by way of reproof | the two ways scripture speaks of a man. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| cruciata | crusade | Despenser's, 1383; no row. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| pugna | fight | the crusade; kept apart from bellum war and cruciata. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| participem se constituere | make oneself a partaker | the common saying on consent. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| lupi rapaces; meridiani lupi | ravening wolves; noonday wolves | Douay at Acts 20:29, joined with Ps. 90:6. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| rapina wlpina | foxy robbery | robbery by fraud against robbery by force. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| elemosinans populus | the people who give alms | verbal use, beside the noun elemosinans almsgiver. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| patronus (of an order) | patron | the founder whom the order follows; third sense beside the benefice and the saint. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| persona sectaliter sequens | follow after the manner of a sect | adverb of secta; keeps the word visible. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| coniurator | conjurer | one who conjures by holy names; not coniuracio conspiracy. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| probabilis racio | probable reason | a reason that can be shown and commends assent; adjective beside probabiliter. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| analogum entis | the analogue of being | the whole range of being said by analogy; the row analogum analogous term is too narrow here. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| ens racionis | being of reason | beside ens loycum and res racionis. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| prenosticare | foretoken | of the habit as a sign of its wearer. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| habitus (friars' dress, in the play with habitus mentis) | habit | one English word keeps the pun; G note. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| figura (of a habit or the host) | shape | not figure, the thing prefigured. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| russetum | russet | cloth and colour; no row. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| pixis | box | for letters; also the vessel of the host, G note. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| speculatores (discreti) | observers | those who reckon the friars' cost; not the bishop as watchman. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| illator | bringer-in | one who brings something in upon others; echoes introducti. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| novelle secte | the newer sects | under the novelli row. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| negociari de | make merchandise of | Douay at 2 Pet. 2:3, kept wherever the lemma returns; the row negociacio dealing stands for the noun. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| obsequium (deo) | service | John 16:2, Douay; a third English beside duty and obeisance, G note. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| redimere quoad sufficienciam / in effectu | redeem with respect to sufficiency / in actual fact | the scholastic distinction on the price of Christ. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| limitator | limiter | friar licensed to beg in a set district (Chaucer's limitour); beside limitare assign. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| patria (of a limiter) | district | not homeland; contracta has the same English. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| callide / subdole, subdolus | cunningly / craftily, crafty | kept apart. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| pertinere (indirecte) | pertain | of a saying that touches the sects; no row. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
 | inercia | ineptitude | Want of skill (*in-ars*), of an argument (*patet inercia … concludere*, "it is plainly inept to conclude"); not *accidia* "sloth". Ruled 2026-12-01 (coordinator, delegated; *Apost.* stage 9, R04). |
 | emuli (Scripture's) | opponents | The opponents of Scripture (44-h). Ruled 2026-11-24 (coordinator, stage 9). |
 | perplexus | perplexed | The moral-theology sense: bound to sin whichever way one turns. Ruled 2026-09-28. |

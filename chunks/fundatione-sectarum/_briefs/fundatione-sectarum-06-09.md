@@ -174,6 +174,7 @@ set `status: translated`; lint; report.
    civilly / evangelically · *lex caritatis* the law of charity · *ius divinum / canonicum / civile / humanum* ·
    *appreciari* value (not appreciate) · full list in GLOSSARY.
    Wave 0 (rulings made for this tract; each wave adds its line here):
+   **Wave 2 (02–05):** *negociari de* = make merchandise of (2 Pet. 2:3), kept wherever the lemma returns; *cruciata* crusade, *pugna* fight; *patronus* of an order = patron; *speculatores* 28.14 observers; *limitator* limiter, his *patria* district; *habitus* habit (dress and disposition, one word for the pun); *figura* of a habit = shape; *analogum entis* the analogue of being; *obsequium deo* service.
    **Wave 1 (01):** *dure* = sharply (Titus 1:13, Douay), sharing its English with *acute*; *falsi fratres* false brethren, *pseudofratres* false friars; *demonium* demon, *dyabolus* devil; plural *anticristi* lower-case antichrists; *organum* instrument; *desponsari cum* be wedded to; *Lincolniensis* Lincoln.
    **This tract's own words, each with its GLOSSARY row where one exists; propose the rest:** *secta* sect · *secta Cristi*
    the sect of Christ (⛔ never softened to "following": the pun is the thesis, chs. III–IV) · *quattuor secte* the four
@@ -280,7 +281,7 @@ there.
 - **Glossary proposals:** Latin · proposed English · where · why.
 - **Latin doubts:** page.line · printed · suspicion · settled on the plate?
 
-## Glossary (the 989 rows these chunks use; the full file is GLOSSARY.md)
+## Glossary (the 1001 rows these chunks use; the full file is GLOSSARY.md)
 
 # GLOSSARY — FROZEN 2026-09-28 (Wilson's pilot review)
 
@@ -1159,6 +1160,18 @@ otherwise.
 | demonium | demon | kept apart from dyabolus devil; Douay devils at 1 Tim. 4:1, G note. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 1, proposed by the translator). |
 | exhorbitare a | stray from | as in De blasphemia 73.2; no row. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 1, proposed by the translator). |
 | perversus | perverse | against fideles in domino. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 1, proposed by the translator). |
+| contestari | take to witness | Douay at Acts 20:26; kept apart from protestari declare solemnly. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| approbative; reprobative | by way of approval; by way of reproof | the two ways scripture speaks of a man. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| participem se constituere | make oneself a partaker | the common saying on consent. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| elemosinans populus | the people who give alms | verbal use, beside the noun elemosinans almsgiver. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| patronus (of an order) | patron | the founder whom the order follows; third sense beside the benefice and the saint. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| probabilis racio | probable reason | a reason that can be shown and commends assent; adjective beside probabiliter. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| habitus (friars' dress, in the play with habitus mentis) | habit | one English word keeps the pun; G note. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| novelle secte | the newer sects | under the novelli row. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| obsequium (deo) | service | John 16:2, Douay; a third English beside duty and obeisance, G note. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| patria (of a limiter) | district | not homeland; contracta has the same English. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| callide / subdole, subdolus | cunningly / craftily, crafty | kept apart. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
+| pertinere (indirecte) | pertain | of a saying that touches the sects; no row. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 2, proposed by the translator). |
 | discoli | froward | Douay–Rheims (1 Pet. 2:18). Ruled 2026-09-28 (coordinator, delegated). |
 | magisterium | rule; of teaching, the teaching office; *quale magisterium* "what a feat of mastery" (*Incarn.* 137.14) | Provisional; by context, C note (*Dial.* 83.15). Ruled 2026-09-28 (coordinator, delegated). |
 | subtiliare | to lighten; to refine (argue subtly) | CONTEXTUAL. "Lighten" provisional in *Dial.* 67.19, 68.11 (C note); "refine, argue subtly" of argument (*Pot. pape* 260.8, 2026-10-08). |
@@ -1346,7 +1359,7 @@ status: draft
 
 ## ¶2 · 33.18–34.4
 
-> [p. 33] Scribit enim I Tim. 4: spiritus autem manifeste dicit, quia⁴ in novissimis temporibus discedent quidam⁵ a fide, attendentes spiritibus erroris et doctrinis demoniorum in ypocrisi loquencium mendacium et cauteriatam⁶ habencium conscienciam suam, prohibencium [p. 34] nubere, abstinere a cibis, quos deus creavit ad percipiendum cum graciarum accione fidelibus et hiis, qui cognoverunt veritatem, quia omnis creatura dei bona est et nichil reiciendum est, quod cum graciarum⁸ accione percipitur.
+> [p. 33] Scribit enim I Tim. 4: spiritus autem manifeste dicit, quia⁴ in novissimis temporibus discedent quidam⁵ a fide, attendentes spiritibus erroris et doctrinis demoniorum in ypocrisi loquencium mendacium et cauteriatam⁶ habencium conscienciam suam, prohibencium⁷ [p. 34] nubere, abstinere a cibis, quos deus creavit ad percipiendum cum graciarum accione fidelibus et hiis, qui cognoverunt veritatem, quia omnis creatura dei bona est et nichil reiciendum est, quod cum graciarum⁸ accione percipitur.
 
 [ENGLISH]
 
@@ -1376,7 +1389,7 @@ status: draft
 
 ## ¶7 · 35.11–36.2
 
-> [p. 35] Videtur ulterius, quod apostolus vocat eos spiritus erroris³³ atque demonia, quia constat ex fide scripture, quod homines secundum animam et specialiter fingentes se vivere spiritualiter, vere sunt spiritus iuxta illud Luc. 9: nescitis, cuius spiritus estis?³⁴ Sed sunt spiritus erroris propter nova dogmata, que seminant contra fidem catholicam. Et per idem intelliguntur³⁵ magis perversi eorum demonia.³⁶ Demon enim interpretatur sufficiens iniquitas eorum, et probabiliter convincitur, quod Paulus non intelligit demones in inferno, quia illi demones³⁷ non sic docent nec sunt sic ypocrite, cauteriatam [p. 36] habentes conscienciam, loquentes mendacium³⁹ et cibaria ac nupcias pro⁴⁰ sanctitatis apparencia⁴¹ prohibentes.
+> [p. 35] Videtur ulterius, quod apostolus vocat eos spiritus erroris³³ atque demonia, quia constat ex fide scripture, quod homines secundum animam et specialiter fingentes se vivere spiritualiter, vere sunt spiritus iuxta illud Luc. 9: nescitis, cuius spiritus estis?³⁴ Sed sunt spiritus erroris propter nova dogmata, que seminant contra fidem catholicam. Et per idem intelliguntur³⁵ magis perversi eorum demonia.³⁶ Demon enim interpretatur sufficiens iniquitas eorum, et probabiliter convincitur, quod Paulus non intelligit demones in inferno, quia illi demones³⁷ non sic docent nec sunt sic ypocrite, cauteriatam³⁸ [p. 36] habentes conscienciam, loquentes mendacium³⁹ et cibaria ac nupcias pro⁴⁰ sanctitatis apparencia⁴¹ prohibentes.
 
 [ENGLISH]
 
@@ -1793,7 +1806,7 @@ status: draft
 
 [ENGLISH]
 
-## ¶3 · 42.19–43.4
+## ¶3 · 42.19–43.5
 
 > [p. 42] Persone autem huius secundi conventus tercio sunt proterve, cum¹⁴ ex cautela dyaboli sciunt cum generali sui ordinis vel aliis [p. 43] personis mediis taliter convenire,¹⁵ quod quemcunque¹⁶ priorem vel quantumcunque¹⁷ potentem in seculo tam in statu scolastico quam¹⁸ dignitate ordinis subdole volunt prosternere et tamen¹⁹ iustificando hoc facinus volunt cum quocunque intrinseco²⁰ aut extrinseco²¹ protervire.
 

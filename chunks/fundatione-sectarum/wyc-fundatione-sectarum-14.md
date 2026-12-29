@@ -35,7 +35,7 @@ status: draft
 
 [ENGLISH]
 
-## ¶4 · 66.10–66.14
+## ¶4 · 66.10–66.15
 
 > [p. 66] Numquid credimus istas sectas esse¹¹ murmuratores querulosos,¹² cum contra suam paupertatem remurmurant, licet false dicant, se ipsam gratis diligere,¹³ et tamen per fictam¹⁴ mendicacionem continue nituntur¹⁵ ipsam extingwere? Et sic de sua pauperie conqueruntur continue¹⁶ mendicando, cum pretextu illius inopie sic mendicant.
 
@@ -59,7 +59,7 @@ status: draft
 
 [ENGLISH]
 
-## ¶8 · 67.1–67.5
+## ¶8 · 67.1–67.6
 
 > [p. 67] Et sequitur in textu Iude: vos autem, carissimi, memores estote verborum, que predicta sunt ab apostolis²³ domini nostri Iesu Cristi, qui dicebant vobis, quoniam in novissimis temporibus²⁴ venient illusores,²⁵ secundum desideria sua ambulantes in impietatate. Hii sunt, qui²⁶ segregant semet ipsos, animales, spiritum non habentes.
 

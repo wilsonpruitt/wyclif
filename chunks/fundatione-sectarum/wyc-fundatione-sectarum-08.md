@@ -29,7 +29,7 @@ status: draft
 
 [ENGLISH]
 
-## ¶3 · 42.19–43.4
+## ¶3 · 42.19–43.5
 
 > [p. 42] Persone autem huius secundi conventus tercio sunt proterve, cum¹⁴ ex cautela dyaboli sciunt cum generali sui ordinis vel aliis [p. 43] personis mediis taliter convenire,¹⁵ quod quemcunque¹⁶ priorem vel quantumcunque¹⁷ potentem in seculo tam in statu scolastico quam¹⁸ dignitate ordinis subdole volunt prosternere et tamen¹⁹ iustificando hoc facinus volunt cum quocunque intrinseco²⁰ aut extrinseco²¹ protervire.
 

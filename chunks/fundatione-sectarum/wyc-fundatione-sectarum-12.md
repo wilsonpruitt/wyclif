@@ -35,7 +35,7 @@ status: draft
 
 [ENGLISH]
 
-## ¶4 · 59.13–59.20
+## ¶4 · 59.13–59.21
 
 > [p. 59] Sed hic credi potest probabiliter ex effectu, quod singulus istorum privatorum ordinum, ut²³ monachi tam albi quam nigri, Carthusienses et reliqui canonici, eciam tam albi quam nigri, et singuli quatuor ordinum mendicancium²⁴ dicunt singuli, quod²⁵ ordo suus²⁶ sit perfectissimus et aliter²⁷ intrarent²⁸ ordinem plus perfectum. Et cum manifestum sit, quod multi eorum vel singuli menciuntur,²⁹ opus foret potentis principis,³⁰ in isto puncto discutere veritatem, cum Psal. 5³¹ dicitur: perdes omnes, qui locuntur mendacium.
 

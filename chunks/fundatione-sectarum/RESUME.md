@@ -13,3 +13,8 @@ and show the measured cost. Push and deploy each need his own OK. Each tract of 
   Cristo in oppositum introductarum*, 1409 (decoded by the coordinator; check against the foot, n. 124).
 - Scaffolds: 17 chunks `01 … 15, 16-a, 16-b`. Ledger prefix **Q**. Later tracts: copy `witnesses/`, new row in plate_offsets.tsv, META entry.
 - Waves: W1 = 01 (review gate) · W2 = 02–05 · W3 = 06–09 · W4 = 10–13 · W5 = 14–16-b.
+- W1 (01) and W2 (02–05) DONE and read by the coordinator against the Latin, 0 errors. Connectives for 01–05 = RESULTS-2. Ledger check:
+  ONE Opus pass over all Q rows after W5 (cheaper than one per wave; same coverage).
+- 2026-12-29: `bplus.py` dropped a footnote figure on a word split over a page break; fixed (4 here; one each in incarnacione p. 36 and
+  officio-regis p. 214, not regenerated: a re-run there shifts that page's positions in bplus_decisions by one).
+- `chapters.py` ends a ¶ range at the line where its last word BEGINS; five ranges corrected by hand (05, 08, 12, 14 ×2).

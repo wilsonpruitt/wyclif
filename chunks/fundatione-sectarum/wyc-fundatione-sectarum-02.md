@@ -12,74 +12,98 @@ witnesses: [johnwiclifspole01wyclgoog, latinworks28wycl, tesseract]
 check: "787 words; 770 confirmed by the OCR vote; 16 runs stood by rule (the OCR garbled); 1 read on the plate (see Transcription notes)"
 italics: none
 plates: "archive.org latinworks28wycl, leaves n136–n140 (printed p. = leaf − 119)"
-status: draft
+status: translated
 ---
 
-# *De fundatione sectarum*, chapter 2: [TITLE]
+# *De fundatione sectarum*, chapter 2: Paul's farewell at Miletus, read of the friars; their part in the blood of the crusade
 
 ## ¶1 · 17.1–17.5
 
 > [p. 17] Restat videre ulterius supponendo primum principium, si fides scripture alicubi loquitur de hiis sectis, quia certum est, quod ut spiritus sanctus sectas¹ ponderat, sic de ipsis loquitur specialiter sive communiter, cum sit summe sapiens et tantum diligens suam ecclesiam instruendam.
 
-[ENGLISH]
+It remains to see further, supposing the first principle, whether the faith of scripture anywhere speaks of these [sects]{g:secta}; for it is certain that, as the Holy Spirit weighs the sects, so he speaks of them, in particular or in common, since he is wise in the highest degree and so greatly loves his [church]{g:ecclesia}, which is to be instructed.[^1]
 
 ## ¶2 · 17.6–17.22
 
 > [p. 17] Primo autem applicari potest illud Act.² 20: nunc, inquit, ecce³ ego scio, quia amplius non videbitis faciem meam vos omnes, per quos transivi predicans regnum⁴ dei. Quapropter contestor vos hodierna die, quia mundus sum a sangwine omnium. Non enim subterfugi, quominus annunciarem⁵ omne consilium dei vobis. Attendite vobis et universo gregi, in quo vos⁶ spiritus sanctus posuit episcopos⁷ regere ecclesiam dei, quam acquisivit sangwine suo. Ego scio, quoniam⁸ intrabunt post discessionem meam lupi rapaces in vos, non parcentes gregi, et ex vobis ipsis⁹ exsurgent¹⁰ viri loquentes perversa, ut abducant¹¹ discipulos post se. Propter quod vigilate, in¹² memoria retinentes, quoniam¹³ per triennium¹⁴ nocte et die non cessavi, cum lacrimis monens unumquemque vestrum. Et nunc commendo vos deo et verbo gracie ipsius, qui potens est edificare et dare hereditatem in sanctificatis¹⁵ omnibus. Argentum autem¹⁶ et aurum aut vestem¹⁷ nullius¹⁸ concupivi, sicut ipsi¹⁹ scitis, quoniam²⁰ ad ea, que opus michi erant²¹ et hiis, qui mecum sunt, ministraverunt manus iste.
 
-[ENGLISH]
+And first there can be applied that text of Acts 20: "Now", he says, "behold, I know that all you, among whom I have gone preaching the [kingdom]{g:regnum} of God, shall see my face no more. Wherefore I take you to witness this day that I am clear from the blood of all men. For I have not spared to declare unto you all the counsel of God. Take heed to yourselves and to the whole flock, wherein the Holy Ghost hath placed you [bishops]{g:episcopus}, to rule the Church of God which he hath purchased with his own blood. I know that after my departure ravening wolves will enter in among you, not sparing the flock. And of your own selves shall arise men speaking perverse things, to draw away disciples after them. Therefore watch, keeping in memory that for three years I ceased not with tears to admonish every one of you, night and day. And now I commend you to God and to the word of his grace, who is able to build up and to give an inheritance among all the sanctified. And I have not coveted any man's silver, gold or apparel, as you yourselves know. For such things as were needful for me and them that are with me, these hands have furnished."[^2]
 
 ## ¶3 · 18.1–18.2
 
 > [p. 18] Ex isto textu huius vasis eleccionis manifestum videtur, quod iste doctor gencium loquitur prophetice de hiis sectis.
 
-[ENGLISH]
+[18] From this text of this vessel of election it seems manifest that this doctor of the Gentiles speaks prophetically of these sects.[^3]
 
 ## ¶4 · 18.3–18.10
 
 > [p. 18] Sed ut planius procedamus, sine calumpnia suppono, quod deus vel organum suum loquitur²² de homine dupliciter²³ in scriptura, scilicet approbative, sicut scriptura loquitur de Cristo et suis apostolis, et reprobative,²⁴ sicut loquitur de pseudoapostolis et prophetis. Manifestat autem Paulus imprimis spiritum suum propheticum: ego, inquit, scio, quia amplius non²⁵ videbitis faciem meam, quod oportet intelligere in hac vita. Et debet fidelis credere dicto, quod tantus apostolus dixerit in hac forma.
 
-[ENGLISH]
+Now, that we may proceed more plainly, I suppose, without [challenge]{g:calumpnia}, that God or his [instrument]{g:organum} speaks of a man in two ways in scripture: namely by way of approval, as scripture speaks of Christ and his apostles, and by way of reproof, as it speaks of [false apostles]{g:pseudoapostoli} and false prophets. And Paul makes manifest first of all his prophetic spirit: "I know", he says, "that you shall see my face no more", which must be understood of this life. And the faithful man ought to believe the saying, because so great an apostle has said it in this form.[^4]
 
 ## ¶5 · 18.11–18.15
 
 > [p. 18] Protestacio²⁶ autem apostoli indirecte pertinet istis sectis. Apostolus autem contestatus fuit, ut debuit, quod mundus²⁷ sit²⁸ a sangwine omnium²⁹ illorum³⁰ propter duo,³¹ primo, quia annunciavit³² fideliter ex integro consilium dei ipsis, secundo, quia non fuit ipsis³³ in bonis corporalibus onerosus.
 
-[ENGLISH]
+And the apostle's [declaration]{g:protestacio} pertains indirectly to these sects. Now the apostle took them to witness, as he ought, that he is clear from the blood of all of them, on account of two things: first, because he faithfully declared to them in full the counsel of God; secondly, because he was not burdensome to them in bodily goods.[^5]
 
 ## ¶6 · 18.16–19.12
 
 > [p. 18] Cum ergo³⁴ fratres in utroque istorum agunt³⁵ oppositum, quis negaret, quin³⁶ spiritus sanctus hic de hiis fratribus loquitur indirecte. Scio, inquit, quoniam intrabunt post discessionem³⁷ meam lupi rapaces in vos, non parcentes gregi. Cum, inquam,³⁸ spiritus sanctus³⁹ istud futurum satis clare cognovit de fratribus, quo spiritu fidelis⁴⁰ negaret⁴¹ ipsum notificare⁴² hoc suo apostolo⁴³ de hiis [p. 19] sectis, cum ille⁴⁴ magis inter homines ad dampnum ecclesie faciunt oppositum verbis Pauli. Sunt autem propter hanc causam duplicem rei sangwinis plebis, quam visitant, sicut particulariter⁴⁵ patet de⁴⁶ nostro exercitu, qui in ista cruciata⁴⁷ exivit Angliam. Subterfugerunt⁴⁸ enim dicere huic populo veritatem catholicam in hac parte. Et cum multi eorum sunt mortui, ut probabiliter creditur, in ista perfidia, ex isto consensu fratrum proditorio manifestum⁴⁹ videtur, quod non mundi sunt a sangwine eorum, cum iuxta dicta communia de consensu, qui emendare⁵⁰ potest et negligit, absque dubio delicti participem se constituit. Fratres autem in ista materia nedum dicere veritatem fidei vecorditer differebant,⁵¹ sed per multas hereses ad istam pugnam proditorie hortabantur. —
 
-[ENGLISH]
+Since, therefore, the [friars]{g:fratres} do the opposite in both of these, who would deny that the Holy Spirit is here speaking indirectly of these friars? "I know", he says, "that after my departure ravening wolves will enter in among you, not sparing the flock." Since, I say, the Holy Spirit knew this future thing clearly enough concerning the friars, by what spirit would a faithful man deny that he makes this known to his apostle concerning these [19] sects, since they, more than others among men, do the opposite of Paul's words, to the loss of the church? And they are on account of this twofold cause guilty of the blood of the [commons]{g:plebs} whom they visit, as is clear in particular of our army, which in this crusade went out of England. For they did shrink from telling this [people]{g:populus} the [catholic]{g:catholicus} truth in this matter. And since many of them are dead, as is believed [with probability]{g:probabiliter}, in this [perfidy]{g:perfidia}, it seems manifest from this traitorous [consent]{g:consensus} of the friars that they are not clear from their blood, since, according to the common sayings on consent, he who can amend and neglects to do so without doubt makes himself a partaker of the [offence]{g:delictum}. Now the friars in this matter not only [faint-heartedly]{g:vecorditer} put off telling the truth of the faith, but through many heresies [traitorously]{g:proditorie} exhorted men to this fight.[^6]
 
 ## ¶7 · 19.13–20.5
 
 > [p. 19] Quis igitur foret reus sangwinis utriusque⁵² partis populi, si non illi, et eo dampnabilius, quo participant lucro furato⁵³ tam in [p. 20] Anglia quam eciam⁵⁴ extra illam.⁵⁵ — Et sic totum⁵⁶ dictum apostoli de lupis rapacibus verificatur dampnabiliter⁵⁷ de hiis⁵⁸ sectis. Non enim parcunt ovibus transmarinis vel cismarinis vel pugnatoribus, quoad corpus vel⁵⁹ animam, sed consensu multiplici perpetrant istam culpam.
 
-[ENGLISH]
+Who, then, would be guilty of the blood of both parts of the people, if not they, and the more damnably in that they share in the stolen gain both in [20] England and also outside it? And so the apostle's whole saying on ravening wolves [is damnably true]{g:verificari} of these sects. For they do not spare the sheep beyond the sea or on this side of the sea, or the [fighters]{g:pugnatores}, [with respect to]{g:quoad} body or soul, but by manifold consent they perpetrate this [fault]{g:culpa}.[^7]
 
 ## ¶8 · 20.6–21.8
 
 > [p. 20] Et cum apostolus doceat, quod non debet esse populo onerosus,⁶⁰ sed vivere laboricio manuali,⁶¹ quod fratres fugiunt ut venenum, patet, quod multiplicius culpa eorum gravatur in ficticia huius pugne. Quodsi in personis propriis ipsam aggrediuntur horrendum facinus committendo, tunc sunt meridiani lupi rapaces, et iste textus fidei verbis huius apostoli excellit regulas omnium harum sectarum noviter introductas.⁶² Non enim indiget hec regula confirmacione papali,⁶³ nec racione patronorum culpabilium est suscepta.⁶⁴ Probat autem apostolus hanc regulam per hoc, quod dominus Iesus Cristus dixit, quod⁶⁵ beacius est magis dare,⁶⁶ quam accipere.⁶⁷ Secte autem iste⁶⁸ affirmant oppositum ex⁶⁹ mendicacione ficta de dominio⁷⁰ in blasphemo mendacio se fundantes.⁷¹ Condicionem ergo⁷² [p. 21] dandi laudabilem acceptarent, si darent copiose doctrinam fidei in hac parte et non⁷³ forent populo elemosinanti nec ipsis pugnatoribus onerosi. Nec dubium, quin talis rapina per ficta mendacia et signa subdola excedit violentam rapinam demonii meridiani, cum sic rapit fidem ab anima et non solum argentum, aurum aut⁷⁴ vestes, sed cum in⁷⁵ hiis habundant⁷⁶ fratres et plebs pro se et suis familiaribus tantum egent,⁷⁷ patet, quam⁷⁸ impia est ista rapina wlpina et vite ac verbis apostolorum contraria.
 
-[ENGLISH]
+And since the apostle teaches that one ought not to be burdensome to the people, but to live by manual [labour]{g:laboricium}, which the friars flee like poison, it is clear that their fault is made heavier in more ways in the [fiction]{g:ficticia} of this fight. And if in their own persons they enter upon it, committing a horrible [misdeed]{g:facinus}, then they are noonday ravening wolves, and this text of faith, in the words of this apostle, excels the newly introduced rules of all these sects. For this rule does not need papal confirmation, nor was it taken up by reason of blameworthy [patrons]{g:patronus}. And the apostle proves this rule by this, that the Lord Jesus Christ said that "It is a more blessed thing to give, rather than to receive." But these sects affirm the opposite, founding themselves in blasphemous [lying]{g:mendacium}, out of a [begging]{g:mendicacio} feigned in the matter of [lordship]{g:dominium}.[^8] They would, therefore, be accepting [21] the praiseworthy condition of giving, if they gave plenteously the [doctrine]{g:doctrina} of the faith in this matter, and were not burdensome to the people who give [alms]{g:elemosina}, nor to the fighters themselves. Nor is it doubtful that such [robbery]{g:rapina}, through feigned lies and crafty signs, exceeds the violent robbery of the [noonday devil]{g:demonium-meridianum}, since it so robs the soul of faith, and not only of silver, gold or garments; but since the friars abound in these, and the commons are in such want for themselves and for those of their households, it is clear how impious this foxy robbery is, and how contrary to the life and words of the apostles.[^9]
 
 ## ¶9 · 21.9–21.13
 
 > [p. 21] Ideo⁷⁹ secundum consilium Pauli fideles debent esse memores, quoniam⁸⁰ beacius est magis⁸¹ dare quam accipere, et ad imitacionem Cristi dare largiter et gratis doctrinam spiritualem et iterum de parca⁸² et pauca corporali elemosina quando est necesse accipere,⁸³ contentari.
 
-[ENGLISH]
+Therefore, according to Paul's counsel, the faithful ought to be mindful that "it is a more blessed thing to give, rather than to receive", and, in imitation of Christ, to give spiritual doctrine liberally and freely, and again, when it is necessary to receive, to be content with sparing and scanty bodily alms.[^10]
 
 ## ¶10 · 21.14–21.16
 
 > [p. 21] Istam ergo doctrinam, quam Paulus de Cristo acceperat, iste secte implerent in opere, cum sit pocior quam omnes sue regule noviter introducte.⁸⁴
 
-[ENGLISH]
+This doctrine, therefore, which Paul had received from Christ, these sects would fulfil in work, since it is better than all their newly introduced rules.
 
 ## Notes
+
+[^1]: **C.** *Primum principium*: not said which; most naturally the first of the two foundations of 14.2–4, that Christ is God and man, almighty and all-knowing. *Tantum diligens suam ecclesiam instruendam*: *tantum* is taken with *diligens*, answering *summe*; "so careful that his church be instructed" is also possible.
+
+[^2]: **S/T.** Acts 20:25–34, in Douay's wording. The *Argentum autem* is Wyclif's; the Vulgate joins *sicut ipsi scitis* to the next verse. *In sanctificatis omnibus*, "among all the sanctified", is the Vulgate's and stands in E only: the other six manuscripts have *iustificatis*, "among all the justified".
+
+[^3]: **S/C.** Acts 9:15, *vas eleccionis*; 1 Tim. 2:7, *doctor gencium*: Paul, as Buddensieg notes. *Prophetice* carries the argument: what the apostle says of men to come can be read of the friars.
+
+[^4]: **C/G.** *Sine calumpnia*: "without challenge", without laying the claim open to a formal objection. *Pseudoapostolis et prophetis*: the *pseudo-* is taken with both. *Quod … dixerit*: "because he has said it"; it could be "believe the saying, that so great an apostle said it in this form".
+
+[^5]: **G/C.** *Protestacio* and *contestatus fuit* take up Paul's *contestor*, "I take you to witness"; *mundus a sangwine* is Douay's "clear from the blood". *Indirecte* recurs at 18.17: Paul speaks of himself, and the sects are touched because they do the opposite.
+
+[^6]: **G/S/C.** *Subterfugerunt … dicere*, "they did shrink from telling", turns round Paul's *Non enim subterfugi*, Douay "For I have not spared": one verb in the Latin, and the friars did what he did not. *Nostro exercitu*: Bishop Despenser's crusade in Flanders against the adherents of Clement VII, May to October 1383 (Buddensieg; LEDGER Q02-1), which he says the mendicants above all preached (LEDGER Q02-2). *Ille*, feminine, is the sects. *Dicta communia de consensu*: sayings of the canonists (LEDGER Q02-3); Buddensieg prints verses on the six kinds of consent, among them that of one who "neither helps nor reproves" (LEDGER Q02-4).
+
+[^7]: **C.** *Utriusque partis populi*: probably the two sides in the war, or those who went and those they fought; the next lines speak of sheep "beyond the sea" (the crusaders in Flanders, Buddensieg) and "on this side of the sea". *Quoad corpus vel animam* goes with *parcunt*.
+
+[^8]: **T/S.** Acts 20:35. *De dominio* is Buddensieg's reading, from E and a corrector of α: a begging feigned about lordship. CDFGγ, and α before correction, read *de domino*: "out of a begging feigned of the Lord", that is, the claim that Christ himself begged, which agrees well with *blasphemo mendacio* and with the saying of Christ just quoted.
+
+[^9]: **S/C.** Ps. 90:6, *demonio meridiano*, Douay "the noonday devil"; hence *meridiani lupi*, wolves who ravage in open day. *Violentam rapinam*: open robbery by force, set against robbery by fraud, which is the fox's (*wlpina*). *Quodsi … aggrediuntur*: if friars themselves go to the war.
+
+[^10]: **C.** *Largiter et gratis*: "freely" as in Matt. 10:8, *gratis date*. *Implerent* (21.15): "would fulfil"; it can also be read "ought to fulfil", or as the end of an unspoken condition, if they were what they claim to be.
 
 ## Transcription notes
 
 - **Plate readings** (CONVENTIONS §3.4; page · reading · note):
   - 21: *dandi* (the print, read on the plate) [BT-ONLY]
+- **Variants** (complete against the page-foot apparatus, read on the plate; the reading printed stands first, and the manuscripts not named agree with it): 17.3 *sectas*: G *sectat*; 17.6 *Act.*: EF *apostoli Act.*; 17.7 *ecce*: DEFG om.; 17.8 *regnum*: γ *verbum*, corrected in the margin by γ¹; 17.10 *annunciarem*: E *nuncciarem*, F *necessitarem*; 17.11 *vos*: F om.; 17.12 in the lower margin of C, fol. 19ᵇ, stands *Pseudofrater degens etc. — machinatus*, the sentence which α adds at 16.17 (see 01 n. 9); 17.13 *quoniam*: EF *quod*; 17.14 *ipsis*: D om.; *exsurgent*: F *exsurgunt*; 17.15 *abducant*: F *adducant*; 17.16 *in*: EF om.; *quoniam*: E *quia*, F *ex* (?); *triennium*: EF *trigennium*; 17.19 *dare hereditatem in sanctificatis omnibus*: so E; F *dare hereditatem iustificatis omnibus*; CDGαγ *dare iustificatis omnibus hereditatem* (n. 2); 17.20 *autem*: Fγ om.; *aut vestem*: G *vestrum*; *nullius*: F *in nullis*; *ipsi*: γ om.; 17.21 *quoniam*: E *quomodo*; *erant*: F *erat*; 18.4 *loquitur*: E *loquatur*; *dupliciter*: EF om.; 18.6 after *suis apostolis* EF bring in *Paulus imprimis spiritum suum propheticum. ego, inquit, scio quia* from 18.7–8; D³ in the margin *Deus dupliciter loquitur de homine in scriptura*; 18.8 *Paulus imprimis … amplius non*: EF *Paulus amplius non*; 18.11 *Protestacio*: EF *pro testamento* (?); 18.12 *quod mundus*: E *esse mundus*, F *ex mundus*; *sit*: EF *sic*; 18.13 *omnium*: α om.; *illorum*: γ *istorum*; D¹ in the margin *Apostolus contestatus fuit, ut debuit, quod mundus sit a sangwine omnium illorum*; *annunciavit*: E *annunciat*; 18.14 *ipsis*: F om.; 18.16 *ergo*: F *igitur*; *agunt*: G *agant*; 18.17 *quin*: E *quium* (?), corrected in the margin by E²; 18.18 *discessionem*: F *decessionem*; 18.19 *inquam*: E *in quam*, corrected in the margin; 18.20 before *sanctus* γ has an illegible correction; 18.21 *fidelis*: F *fidele*; *negaret*: D *negare*; *notificare*: G om.; *apostolo*: E *populo*; 19.1 *ille*: EF *illi*; 19.3 *particulariter*: EF *pertinenter*; 19.4 *de*: G *ex*; *ista cruciata*: EF *isto cruciatu*; 19.5 *subterfugerunt*: EF *subterfugiunt*; 19.8 *manifestum*: F *malum*; 19.9 *emendare*: F *enim dare*; 19.11 *vecorditer differebant*: so G, αC; a corrector of each writes an *e* above the *i*; D *vecorditer defferebant*, γ *vecorditer deserebant*, EF *deferebant vecorditer*; 19.13 *utriusque*: EF *in utriusque*; 19.14 *furato*: F *servato*; 20.1 *eciam*: EF om.; *illam*: DGαγ *ipsam*; *totum*: γ *tota*; 20.2 *dampnabiliter*: EF *dampnatur*; *hiis*: E *suis* (?), corrected in the margin by E²; 20.4 *vel*: F *et*; 20.6 *Et cum apostolus doceat, quod non debet esse populo onerosus*: so Cαγ; DFG, and above the line in C and in the margin of α (α¹), *Et cum apostolum deceat non esse populo onerosum*, "since it becomes the apostle not to be burdensome to the people", E the same with *populo non esse onerosum*; 20.7 *laboricio manuali*: EF *labori conmanuali*; 20.12 *introductas*: Eγ *introductarum*; 20.13 *papali*: E *populi*; *suscepta*: α, and C (crossed out), *suspecta*, "suspect", corrected in both margins; 20.15 *quod*: γ om.; *beacius est magis dare*: EF *magis beacius est dare*; D¹ above the column *Beacius est magis dare quam accipere*; 20.16 *iste*: E om.; *ex*: E writes *quis negaret* before it, cancelled; 20.17 *dominio*: so E, and α as corrected by α¹; CDFGγ, and α at first, *domino* (n. 8); *mendacio se fundantes*: E *mendiciose fundamento*; *ergo*: EF *igitur*; 21.2 *et non*: α *nec*; 21.5 *aut*: α *et*; 21.6 *in*: E om.; *habundant*: D *habundat*; 21.7 *egent*: α *egeret* (?); γ has a correction before the word; *quam*: F *quod*; 21.9 *Ideo*: E *non*, crossed out, corrected in the margin (*idem* ?) by E¹; 21.10 *quoniam*: EF *quomodo* (the foot prints *EE*), γ *quam*; *magis*: EF om.; 21.12 *parca*: F *pauca*; *accipere*: γ om.; 21.16 after *introducte* C adds *cap. 3ᵐ*, D *etc.*, E *etc. sequitur*, F *cap. secundum*.
+- **Editor's source notes:** 17.6, 18.8, 18.18, 20.11 and 20.15 the verses of Acts 20; 18.1 the vessel of election is St Paul; 19.4 Despenser's crusade; 19.7 the mendicants and the crusade: Matthew p. 491, Lechler, *J. v. Wiclif* I, 706, Walsingham, *Hist. Angl.* II, 78 and 95, Wilkins, *Concilia* III, 177, Knighton (Twysden) col. 2671; 19.9 the verses on consent, *Consentit cooperans, defendens, consilium dans / Ac auctorisans, non iuvans nec reprehendens*, from cod. C fol. 145ᵇ, D fol. 166ᶜ, H fol. 84ᵇ; 19.12 the agitation for the crusade: Wilkins III, 176 ff., Walsingham II, 72 ff.; 20.3 *transmarinis*: the crusaders in Flanders.
+- **Stood by rule** (both OCR witnesses garbled; the blind transcription stands; none longer than a line): 17 *nunc*; 19 *particulariter*, *manifestum*, *consensu,*, *differebant,*, *hortabantur. —*, *partis*; 20 *Anglia*, *eciam*, *illam.*, *sic*, *dictum*, *ficticia*, *Iesus*; 21 *acceptarent,*, *Nec*.
+- The edition prints no side-notes and sets quotations in roman; the quotation bounds in the English are ours.

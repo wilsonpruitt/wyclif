@@ -25,7 +25,7 @@ status: draft
 
 ## ¶2 · 33.18–34.4
 
-> [p. 33] Scribit enim I Tim. 4: spiritus autem manifeste dicit, quia⁴ in novissimis temporibus discedent quidam⁵ a fide, attendentes spiritibus erroris et doctrinis demoniorum in ypocrisi loquencium mendacium et cauteriatam⁶ habencium conscienciam suam, prohibencium [p. 34] nubere, abstinere a cibis, quos deus creavit ad percipiendum cum graciarum accione fidelibus et hiis, qui cognoverunt veritatem, quia omnis creatura dei bona est et nichil reiciendum est, quod cum graciarum⁸ accione percipitur.
+> [p. 33] Scribit enim I Tim. 4: spiritus autem manifeste dicit, quia⁴ in novissimis temporibus discedent quidam⁵ a fide, attendentes spiritibus erroris et doctrinis demoniorum in ypocrisi loquencium mendacium et cauteriatam⁶ habencium conscienciam suam, prohibencium⁷ [p. 34] nubere, abstinere a cibis, quos deus creavit ad percipiendum cum graciarum accione fidelibus et hiis, qui cognoverunt veritatem, quia omnis creatura dei bona est et nichil reiciendum est, quod cum graciarum⁸ accione percipitur.
 
 [ENGLISH]
 
@@ -55,7 +55,7 @@ status: draft
 
 ## ¶7 · 35.11–36.2
 
-> [p. 35] Videtur ulterius, quod apostolus vocat eos spiritus erroris³³ atque demonia, quia constat ex fide scripture, quod homines secundum animam et specialiter fingentes se vivere spiritualiter, vere sunt spiritus iuxta illud Luc. 9: nescitis, cuius spiritus estis?³⁴ Sed sunt spiritus erroris propter nova dogmata, que seminant contra fidem catholicam. Et per idem intelliguntur³⁵ magis perversi eorum demonia.³⁶ Demon enim interpretatur sufficiens iniquitas eorum, et probabiliter convincitur, quod Paulus non intelligit demones in inferno, quia illi demones³⁷ non sic docent nec sunt sic ypocrite, cauteriatam [p. 36] habentes conscienciam, loquentes mendacium³⁹ et cibaria ac nupcias pro⁴⁰ sanctitatis apparencia⁴¹ prohibentes.
+> [p. 35] Videtur ulterius, quod apostolus vocat eos spiritus erroris³³ atque demonia, quia constat ex fide scripture, quod homines secundum animam et specialiter fingentes se vivere spiritualiter, vere sunt spiritus iuxta illud Luc. 9: nescitis, cuius spiritus estis?³⁴ Sed sunt spiritus erroris propter nova dogmata, que seminant contra fidem catholicam. Et per idem intelliguntur³⁵ magis perversi eorum demonia.³⁶ Demon enim interpretatur sufficiens iniquitas eorum, et probabiliter convincitur, quod Paulus non intelligit demones in inferno, quia illi demones³⁷ non sic docent nec sunt sic ypocrite, cauteriatam³⁸ [p. 36] habentes conscienciam, loquentes mendacium³⁹ et cibaria ac nupcias pro⁴⁰ sanctitatis apparencia⁴¹ prohibentes.
 
 [ENGLISH]
 

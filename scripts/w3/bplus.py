@@ -213,7 +213,12 @@ def main(slug, first=None, last=None):
             k = next(i for i, t in enumerate(nxt) if not t['foot'])
             carry['t'] += nxt[k]['t']
             moved[pg + 1] = fold(nxt[k]['t'])      # the witnesses still have it at the head of the next page
-            del nxt[k]
+            n = k + 1                              # its footnote figure goes with it (was dropped until 2026-12-29)
+            while n < len(nxt) and nxt[n]['foot']:
+                n += 1
+            at = next(i for i, t in enumerate(toks) if t is carry) + 1
+            toks[at:at] = nxt[k + 1:n]
+            del nxt[k:n]
 
     queue, rules, stats = [], [], defaultdict(int)
     for pg in pages:

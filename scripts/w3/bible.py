@@ -27,6 +27,7 @@ KINGS = {'1 reg': 'I Samuel', '2 reg': 'II Samuel', '3 reg': 'I Kings', '4 reg':
 # Known faults in the scrollmapper DRC text, corrected to Challoner (reported by De off. reg. translators, 2026-11-28)
 DR_FIX = {('Romans', 13, 1): 'Let every soul be subject to higher powers. For there is no power but from God: '
                               'and those that are, are ordained of God.',
+          ('Acts', 20, 27): 'For I have not spared to declare unto you all the counsel of God.',
           ('Ephesians', 4, 12): 'For the perfecting of the saints, for the work of the ministry, '
                                 'for the edifying of the body of Christ:'}
 
