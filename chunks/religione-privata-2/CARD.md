@@ -19,7 +19,7 @@ four error classes (below). Your English must survive a hostile reader with the 
 p. 524 = n0153. First printed there. Four chapters. No English translation is known. Volume I's eleven tracts (`chunks/fundatione-sectarum/` … `detectione-perfidiarum/`) go before it: same opponents, same words, same renderings.
 
 - **The argument** (pp. 521–522): is the founding of private religious orders a divine good work? I, no: Christ would have put it in the gospel, and
-  would not have sent his disciples out but shut them in. II, against *quidam dominus* ("a certain lord / master", the opponent, letter-spaced in print): the
+  would not have sent his disciples out but shut them in. II, against *quidam dominus* ("a certain Dom" (a monk; *dompnus* in the parallel sermon), the opponent, letter-spaced in print): the
   common Christian religion binds to counsels as well as precepts. III, three claims of the private orders refuted (their worship nobler; Christ and
   the twelve of a private religion; the orders differ only accidentally). IV, that it is easier to be saved in an order; cut and colour of the habit.
 - **The date** (p. 522): no evidence but the pope as *refuga* (533.9 in the text; he cites 535.8), "Urban VI or Clement VII"; his last two or three years. `editor`. ⚠ Our volume I found
@@ -48,7 +48,7 @@ construal ("Buddensieg's summary").
 ## Settled in this tract, wave by wave
 
    Wave lines (added by coord.py):
-   *Rel. priv.* II: private religion; cloistering / shutting-up; a certain lord (the opponent); religion-founder; compatible; canonization; dungy quibbles.
+   *Rel. priv.* II: private religion; cloistering / shutting-up; a certain Dom (the opponent); religion-founder; compatible; canonization; dungy quibbles.
 
 ## The job
 

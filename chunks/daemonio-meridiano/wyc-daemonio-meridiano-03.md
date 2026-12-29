@@ -73,7 +73,7 @@ Here ends the word to be spoken in common to the clergy and the lords and the pe
 
 [^3]: **S/T.** 2 John 10, Douay "nor say to him: God speed you", for *ave*. *Affert*, "brings", is γ's reading; CE have *aufert*, "takes away". *Pro sequendo*: censures laid on men because they follow the faith.
 
-[^4]: **S/C.** Power given for building up: 2 Cor. 10:8 and 13:10, Douay "unto edification". *Non credere omni spiritui*: 1 John 4:1. The editor compares p. 256 of his first volume and *De Christo et suo adversario Antichristo*, ch. VII (LEDGER QO03-1). *Manus mortua*: mortmain; the revenues of the church would pay for the defence of the borders.
+[^4]: **S/C.** Power given for building up: 2 Cor. 10:8 and 13:10, Douay "unto edification". *Non credere omni spiritui*: 1 John 4:1. For reason and scripture as the two tests the editor compares *De quattuor sectis novellis*, ch. V (p. 256 of his first volume) and *De Christo et suo adversario Antichristo*, ch. VII (LEDGER QO03-1). *Manus mortua*: mortmain; the revenues of the church would pay for the defence of the borders.
 
 [^5]: **T/C.** The print has C's plural *deveniant*, "they become", with the singular *procurator*; F has the singular *eveniat*, and we translate *deveniat*, with the kingdom as its subject (our emendation). *Nimis sit*: "it is too much", the excess being the point.
 

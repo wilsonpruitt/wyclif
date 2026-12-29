@@ -50,6 +50,7 @@ construal ("Buddensieg's summary").
 
    Wave lines (added by coord.py):
    *Rel. priv. I* wave 1 (ch. 1–4): the author; measure; blameworthy; aspect (*racio*); according to its every essential condition; the one who professes it; make things easy for / encumber; most secure state; of the cloister; from the equal; that was to be proved.
+   W2 (05–08, end) read against the Latin by the coordinator 2026-12-29; 503.18 follows A¹'s margin *prelacie*; 516.8 *non inveni* (αβ) kept.
 
 ## The job
 

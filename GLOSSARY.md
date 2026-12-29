@@ -2937,6 +2937,23 @@ otherwise.
 | promotiva, retractiva | things that move forward, things that draw back | of helps to good and from evil; no row. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 1, proposed by the translator). |
 | eventare | give the air to, air | souls let out of the close nest; C note. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 1, proposed by the translator). |
 | antecedens probandum, assumptum probandum, maior probanda | the antecedent, assumption, major that was to be proved | closing formula. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 1, proposed by the translator). |
+| status prelacie | the state of prelacy | the prelacia row is for caesarean prelacy only; left untagged. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 2, proposed by the translator). |
+| status prelacie primo / secundo modo dictus | the state of prelacy as said in the first / second way | rank alone against rank with good life; the answer rests on it. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 2, proposed by the translator). |
+| personaliter (capi) | personally | of the standing a person holds, against the aggregate. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 2, proposed by the translator). |
+| gerere vicem | hold the place of | also of the priest's deputy, 508.13. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 2, proposed by the translator). |
+| alienus sacerdos | another priest | as in Blasph. 08-c, against one's own priest. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 2, proposed by the translator). |
+| contempnere finaliter | hold finally in contempt | contempt kept until death. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 2, proposed by the translator). |
+| de necessitate salutis | necessary to salvation | recurring formula. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 2, proposed by the translator). |
+| integer (satisfaccio, sacramentum) | entire | against parcialis partial. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 2, proposed by the translator). |
+| denunciare, denunciacio (absolucionis) | announce, announcement | the priest declares God's absolution; the denunciacio row is of excommunication; declare not used because declarare is make clear. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 2, proposed by the translator). |
+| periodus (penitencie, pene) | period | the whole measured course; the row term of life is of vows, and term is needed for terminus at 511.5. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 2, proposed by the translator). |
+| subpapa | subpope | the pope as under Christ; no row. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 2, proposed by the translator). |
+| a forciori | from the stronger | pair of a pari from the equal. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 2, proposed by the translator). |
+| certa remissio | certain remission | against reputativa remissio reputed remission; plays on certos annos certain years. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 2, proposed by the translator). |
+| status secularis | the secular state | against status claustralis the state of the cloister. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 2, proposed by the translator). |
+| status supererogacionis | a state of supererogation | under the supererogacio row. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 2, proposed by the translator). |
+| exclaustraliter, exclaustralis | outside the cloister | adverb and adjective beside the exclaustrales row. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 2, proposed by the translator). |
+| communissima religio cristianorum | the most common religion of Christians | beside religio communis. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. I* wave 2, proposed by the translator). |
 | informis (argucia) | formless | an argument without valid form; the rows' unformed is of faith and power. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
 | singularis (adversarius) | solitary | standing alone against the multitude; the singulariter row does not cover it. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
 | indiffinite (dicitur) | indefinitely | the logician's indefinite proposition (no quantifier); the row's without fixed bounds does not fit; G note. Ruled 2026-12-29 (coordinator, delegated; *Cruc.* wave 2, proposed by the translator). |
@@ -3127,7 +3144,7 @@ otherwise.
 | insolencia, insolens | insolence, insolent | of sins and of mind; no row. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. II* wave 1, proposed by the translator). |
 | canonizacio | canonization | spelling of the canonisacio row; tagged there. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. II* wave 1, proposed by the translator). |
 | tradiciones (bare, of the orders) | traditions | tagged under tradiciones humane. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. II* wave 1, proposed by the translator). |
-| quidam dominus | a certain lord | the unnamed opponent; under the dominus row; C note. Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. II* wave 1, proposed by the translator). |
+| quidam dominus (dompnus) | a certain Dom | the unnamed opponent of *Rel. priv. II*, a monk: *dompnus* in the parallel text, *Sermones* III no. 29; under the dominus row; T note. Revised 2026-12-29, was "a certain lord". Ruled 2026-12-29 (coordinator, delegated; *Rel. priv. II* wave 1, proposed by the translator). |
 | imprecacio (title) | imprecation | card ruling; the inprecacio row has petition, for the seven of De blasphemia; C note. Ruled 2026-12-29 (coordinator, delegated; *Quatt. impr.* wave 1, proposed by the translator). |
 | patulus anticristus | an open antichrist | lower case, a common noun as the plural row. Ruled 2026-12-29 (coordinator, delegated; *Quatt. impr.* wave 1, proposed by the translator). |
 | incola | inhabitant | of the friars as residents under the lords' protection; no row. Ruled 2026-12-29 (coordinator, delegated; *Quatt. impr.* wave 1, proposed by the translator). |

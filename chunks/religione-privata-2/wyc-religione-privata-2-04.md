@@ -21,7 +21,7 @@ status: translated
 
 > [p. 534] Secundo modo arguit¹ ad exaltacionem sui ordinis isto modo: beatitudo intensior² nata est argui per essencialia private religionis quam per essencialia communis religionis, ergo privata est perfeccior quam communis. Medicina, inquit, est reliqua perfeccior, per quam nata est acquiri per se sanitas intensior. Sed oppositum illius³ argucie dicitur esse post crapulam et ebrietatem monachi sompniatum.
 
-In a second way he argues for the exaltation of his order in this manner: a more [intense]{g:intendi} [blessedness]{g:beatitudo} is of a nature to be argued by the essentials of [private religion]{g:religio-privata} than by the essentials of the [common religion]{g:religio-communis}; therefore the private is more perfect than the common. A medicine, he says, is more perfect than another when by it a more intense health is of a nature to be acquired [of itself]{g:per-se}. But the opposite of that [quibble]{g:argucia} is said to have been dreamed after a monk's surfeiting and drunkenness.[^1]
+In a second way he argues for the exaltation of his order in this manner: a more [intense]{g:intendi} [blessedness]{g:beatitudo} is of a nature to be acquired by the essentials of [private religion]{g:religio-privata} than by the essentials of the [common religion]{g:religio-communis}; therefore the private is more perfect than the common. A medicine, he says, is more perfect than another when by it a more intense health is of a nature to be acquired [of itself]{g:per-se}. But the [assumption]{g:assumptum} of that [quibble]{g:argucia} is said to have been dreamed after a monk's surfeiting and drunkenness.[^1]
 
 ## ¶2 · 534.8–534.12
 
@@ -33,7 +33,7 @@ One thing, however, I know: that such dreams do not acquire blessedness, but rat
 
 > [p. 534] Ideo ex miraculis patentibus in vita, quorum pauci vel nulli de istis ordinibus sunt beati. Nam empcio canonizacionis⁴ apud Romanam Curiam fratris vel monachi ex hoc, quod comederit⁵ lampredam integram sine potu, vel ex hoc, quod corpus suum movit feretrum agitatum a demone, cum similibus illusionibus dyaboli vel precipitacionibus sompniatis non constituit beatum in ecclesia triumphante.
 
-Therefore, by the miracles manifest in [their] life, few of them, or none, from these orders are blessed. For the buying of [canonization]{g:canonisacio} at the [Roman curia]{g:curia-romana} for a friar or a monk, on the ground that he ate a whole lamprey without drink, or on the ground that his body moved the bier, [which was] shaken by a [demon]{g:demonium}, with similar [illusions]{g:illusio} of the devil or dreamed-of downfalls, does not make him one of the blessed in the [church triumphant]{g:ecclesia-triumphans}.[^2]
+Therefore, by the miracles manifest in [their] life, few of them, or none, from these orders are blessed. For the buying of [canonization]{g:canonisacio} at the [Roman curia]{g:curia-romana} for a friar or a monk, on the ground that he ate a whole lamprey without drink, or on the ground that his body moved the bier, [which was] shaken by a [demon]{g:demonium}, with similar [illusions]{g:illusio} of the devil or dreamed-of apparitions, does not make him one of the blessed in the [church triumphant]{g:ecclesia-triumphans}.[^2]
 
 ## ¶4 · 534.20–534.21
 
@@ -51,7 +51,7 @@ Thirdly he argues from a like rotten [assumption]{g:assumptum}, namely from this
 
 > [p. 535] Si enim volunt esse seculares penitencie, cum Baptista petant heremum habitantes sub divo,¹⁰ et non abutantur artificialibus nostris ad onus ecclesie plus quam illi.
 
-For if they wish to be [seculars]{g:secularis} of [penance]{g:penitencia}, let them with the Baptist seek the desert, dwelling [in the open air]{g:sub-divo}, and not misuse our things made by art, to the [burden of the church]{g:onus-ecclesie}, more than those men did.[^4]
+For if they wish to be scholars of [penance]{g:penitencia}, let them with the Baptist seek the desert, dwelling [in the open air]{g:sub-divo}, and not misuse our things made by art, to the [burden of the church]{g:onus-ecclesie}, more than he did.[^4]
 
 ## ¶7 · 535.9–535.14
 
@@ -69,7 +69,7 @@ What, I ask, does it profit a monk or a friar to have a distinction of colour or
 
 > [p. 536] Quid, rogo, valet ad refrenandum carnem vel cavendum quecunque peccata requirere, quod tantus potus et panis ministretur monacho indiges(?) sub debita qualitate, aut quid valet numerum ovorum mensurare, numerum ad locum et ferculorum carnium¹⁵ cum aliis monachorum eduliis ad mensuram et numerum limitari et plus pro illis, quam propter observanciam ewangelii litigare?
 
-What, I ask, does it avail, for bridling the flesh or for avoiding any sins whatever, to require that so much drink and bread be ministered to a monk in need, under due quality; or what does it avail to measure the number of eggs, [and] that the number of dishes of meats also, with the other victuals of the monks, be assigned to a place, to measure and to number, and to [go to law]{g:litigare} more for those things than for the observance of the gospel?[^7]
+What, I ask, does it avail, for bridling the flesh or for avoiding any sins whatever, to require that so much drink and bread be ministered to a monk every day, under due quality; or what does it avail that the number of eggs be measured by a hole, that the number of herrings and of dishes of meats, with the other victuals of the monks, be limited to measure and to number, and to [go to law]{g:litigare} more for those things than for the observance of the gospel?[^7]
 
 ## ¶10 · 536.7–536.7
 
@@ -87,7 +87,7 @@ And that one subject to these religious signs has at some time made progress in 
 
 > [p. 536] Et patet falsitas assumpcionis domini in suis arguciis, et quomodo vendicat¹⁶ mendacia in suis descripcionibus et racionibus, quare ordines sunt privati etc.¹⁷
 
-And it is clear how false is the assumption of the [lord]{g:dominus} in his quibbles, and how he [claims]{g:vendicare} lies in his [definitions]{g:descripcio} and reasons why the orders are private, etc.[^9]
+And it is clear how false is the assumption of the [Dom]{g:dominus} in his quibbles, and how he [claims]{g:vendicare} lies in his [definitions]{g:descripcio} and reasons why the orders are private, etc.[^9]
 
 ## ¶13 · 536.16–536.16
 
@@ -97,23 +97,23 @@ Here ends the question on private religion.[^10]
 
 ## Notes
 
-[^1]: **C/T/S.** *Nata est argui*: "is of a nature to be argued"; the medicine has *acquiri*, "acquired", and *argui* may be a slip for it. *Oppositum … sompniatum*: so the print; one expects that the quibble itself, not its opposite, was dreamed. D has *alius* for *illius*, "of another quibble". *Post crapulam et ebrietatem*: compare Luke 21:34, "surfeiting and drunkenness".
+[^1]: **C/T/S.** Twice we follow the parallel sermon (*Sermones* III, no. 29, pp. 237–238). *Adquiri*, "to be acquired", as of the medicine just below, stands there for the print's *argui*, "to be argued"; and *assumptum*, "the assumption", for *oppositum*, "the opposite", which would have the monk dream the contrary of his own argument. D has *alius* for *illius*, "of another quibble". *Post crapulam et ebrietatem*: compare Luke 21:34, "surfeiting and drunkenness".
 
-[^2]: **C.** *Quorum pauci vel nulli*: the first sentence has no antecedent for *quorum*; we take it of the men of the orders. *Per miracula in vita*: Wyclif allows a saint proved by his life, not by a bought process. *Corpus suum movit feretrum*: we take the body as subject and the bier as moved; the demon is then the true mover. *Precipitacionibus sompniatis*: "dreamed-of downfalls", probably false visions of falling or being cast down; it echoes *precipitant*, 534.10.
+[^2]: **C/T.** *Quorum pauci vel nulli*: the first sentence has no antecedent for *quorum*; the parallel sermon (p. 238) has *in vita eorum*, "in their life", and so we take it. *Ex miraculis … in vita*: Wyclif allows a saint proved by his life, not by a bought process. *Corpus suum movit feretrum*: we take the body as subject and the bier as moved; the demon is then the true mover. "Apparitions" is the sermon's *apparicionibus sompniatis*; the print has *precipitacionibus*, "downfalls", perhaps an echo of *precipitant*, 534.10.
 
 [^3]: **S/T.** The words are those of Mark 16:15, "Go ye into the whole world and preach the gospel to every creature"; Wyclif gives Matthew's last chapter, and Buddensieg Matt. 28:19. The same command opened the case at 524.9. *Suos*: CD have *suas*. *Assumpto putrido*: the premiss, as at 531.13.
 
-[^4]: **C/T.** *Seculares penitencie*: so the print; probably men of the world who live in penance outside a cloister, as John did. *Plus quam illi*: "those" has no plural antecedent, and is taken of the Baptist and his like. *Artificialibus nostris*: things made by craft, buildings above all. *Sub divo*: D, and correctors of C and α, gloss it *in planicie*, "on the plain".
+[^4]: **C/T.** "Scholars of penance", men in the school of penance, is *scolares penitencie*, the reading of the parallel sermon (p. 238); the print has *seculares*, "seculars of penance". "More than he did", than the Baptist, is likewise the sermon's *ille*, as Loserth corrects his manuscript; the print has *illi*, "those", with nothing to refer to. *Artificialibus nostris*: things made by craft, buildings above all. *Sub divo*: D, and correctors of C and α, gloss it *in planicie*, "on the plain".
 
 [^5]: **S/C.** Matt. 12:39, "An evil and adulterous generation seeketh a sign"; compare 16:4. The saying is turned on the orders and their outward signs, dress, gesture and diet; the one sign set against theirs is the cross. *Gignunt* plays on *generacio*. *Sit pocior*: the verb is singular, with law and sign as one.
 
-[^6]: **S/C/T.** *Quidam dicit*: not identified (LEDGER QT04-1). *Cuius sunt filii*: the devil's, by the sense. *Circulariter … laxata*: the round boot figures affection let loose around fleshly things. The couplet stands also in *De civili dominio* III, c. 23, and *De quattuor sectis novellis*, c. 5, there with *lata corona*, "a broad crown", for *ampla gugula*, "an ample cowl" (LEDGER QT04-2); its maker is not known to us. "Nothing" is *nichil*; Cα have an unmeaning *vach*, corrected in C. For *adolescat* DC² gloss *crescat*. Buddensieg compares the English *De papa*, c. 5 (LEDGER QT04-3).
+[^6]: **S/C/T.** *Quidam dicit*: not identified (LEDGER QT04-1). *Cuius sunt filii*: the devil's, by the sense. *Circulariter … laxata*: the round boot figures affection let loose around fleshly things. The couplet stands also in *De civili dominio* III, c. 23, and *De quattuor sectis novellis*, c. 5, there with *lata corona*, "a broad crown", for *ampla gugula*, "an ample cowl" (LEDGER QT04-2); its maker is not known to us, and Wyclif calls him elsewhere *rudis metricus*, an unpolished versifier (*Sermones* II, p. 101, with *ampla cuculla* as here). "Nothing" is *nichil*; Cα have an unmeaning *vach*, corrected in C. For *adolescat* DC² gloss *crescat*. Buddensieg compares the English *De papa*, c. 5 (LEDGER QT04-3).
 
-[^7]: **T/C.** "In need" stands for *indiges (?)*, the editor's own doubtful reading; *indigenti*, "to a needy monk", would be regular. *Numerum ad locum et ferculorum carnium*: the words are out of order or defective; we take *numerum* as the subject of *limitari* and supply "and". α has *carnificum* (?), "of butchers", for *carnium*. *Litigare*: monks went to law over their allowances.
+[^7]: **T/C.** The print is defective here, and we follow the parallel sermon (p. 239). For *indiges (?)*, the editor's own doubtful reading, it has *in dies*, "every day". For *numerum ovorum mensurare, numerum ad locum et ferculorum carnium* it has *numerum ovorum foramine mensurari, numerum allecum et ferculorum carnium*: *ad locum* is a misreading of *allecum*, "of herrings". *Foramine*, "by a hole": probably a gauge through which eggs were passed to try their size. α has *carnificum* (?), "of butchers", for *carnium*. *Litigare*: monks went to law over their allowances.
 
 [^8]: **S.** James 1:26, "this man's religion is vain", with *huiusmodi*, "of such a man", for *huius*; what was said of seculars in the opponent's scheme (529.3–4) is here said of the monk.
 
-[^9]: **C/T.** *Patet falsitas assumpcionis*: "the falsity of the assumption is clear". *Domini*: the "certain lord" of 527.21, not God. *Vendicat*: he claims lies as his own; D has the plural. *Etc.* is in C alone.
+[^9]: **C/T.** *Patet falsitas assumpcionis*: "the falsity of the assumption is clear". *Domini*: the "certain Dom" of 527.21, not God; the parallel sermon has *dompni*. *Vendicat*: he claims lies as his own; D has the plural, and the sermon *mendicat mendacia*, "begs lies". *Etc.* is in C alone.
 
 [^10]: **T/R.** *Ligerenoe* is *religione* with its letters turned about, a scribe's game: *Explicit questio de religione privata*. Below it C adds that the little work was finished in Advent 1410, in a hand the editor names as Turnow's (LEDGER QT04-4).
 
@@ -125,3 +125,4 @@ Here ends the question on private religion.[^10]
 - **Stood by rule** (both OCR witnesses garbled; the blind transcription stands; none longer than a line): 534 *Iesus*, *in*; 535 *claustro,*; 536 *priuata.*
 - Read on the plate for this translation, and as printed: 536 entire (nn. 7, 10).
 - The edition prints no side-notes and sets quotations in roman; the quotation bounds in the English are ours.
+- **Parallel text:** the English follows the sermon (*Sermones* III, no. 29, ed. Loserth, pp. 230–239) against the print where the notes say so; the Latin given is Buddensieg's throughout. The sermon was read in the machine text of the 1889 volume, and pp. 231, 237 and 239 on the page image.

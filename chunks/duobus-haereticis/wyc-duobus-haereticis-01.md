@@ -19,7 +19,7 @@ status: translated
 
 ## Headnote
 
-**Occasion.** None is named. With Thomas Arnold, Buddensieg puts the piece before 1380. He thinks it probably an extract from one of Wyclif's sermons, or perhaps from *Opus evangelicum* IV, chapter 11 (Introduction, pp. 429–430; LEDGER QP01-1). Its opening agrees with the English tract *Of two heresies* (Arnold, *Select English Works* III, 211 ff.); then the two part (LEDGER QP01-2).
+**Occasion.** None is named. With Thomas Arnold, Buddensieg puts the piece before 1380. He thinks it probably an extract from one of Wyclif's sermons, or perhaps from *Opus evangelicum* IV, chapter 11 (Introduction, pp. 429–430); but in the printed *Opus evangelicum* it does not stand there, and we have not found it elsewhere in that work (LEDGER QP01-1). Its opening agrees with the English tract *Of two heresies* (Arnold, *Select English Works* III, 211 ff.); then the two part (LEDGER QP01-2).
 
 **The text.** Buddensieg's edition (*Polemical Works* II, 1883, pp. 431–432), the first printing, from one uncorrected manuscript, Vienna 1337 (**E**), fol. 181c–d. There is no second copy to test it by.
 
@@ -53,11 +53,11 @@ status: translated
 
 ## Notes
 
-[^1]: **C/T.** *Expurganda*, "to be purged": the print sets the bar for the manuscript's line-end inside the word, *ex | purganda*. *Omnes pape … qui occupant*: we read the relative as limiting, all those popes and others who hold by simony; it could be a charge against all of them, and so with *omnes clerici … qui discredunt*. *Occupare* is holding in fact. *Curati*: priests with a cure of souls. *Viavit* is the verb of *viator*, "wayfarer". *Penalem*: hard, a life of hardship. Buddensieg compares the view of the strict Franciscans on the poverty of Christ (LEDGER QP01-3).
+[^1]: **C/T.** *Expurganda*, "to be purged": the print sets the bar for the manuscript's line-end inside the word, *ex | purganda*, which the *Corrigenda* of the volume put right. *Omnes pape … qui occupant*: we read the relative as limiting, all those popes and others who hold by simony; it could be a charge against all of them, and so with *omnes clerici … qui discredunt*. *Occupare* is holding in fact. *Curati*: priests with a cure of souls. *Viavit* is the verb of *viator*, "wayfarer". *Penalem*: hard, a life of hardship. Buddensieg compares the view of the strict Franciscans on the poverty of Christ (LEDGER QP01-3).
 
 [^2]: **S/T/C.** Buddensieg refers *Luc. 14* to Luke 14:21 ff., the supper to which the poor and lame are brought in; it has no lepers. The lepers who *steterunt a longe* are at Luke 17:12, and *extra castra* is the law of the leper, Lev. 13:46. *Si sit* is the editor's; the manuscript has *as. sit* (431.7). *Contingit* may be *convenit*: the abbreviation is not clear (431.12). Before *consentire* the scribe left too large a space, and *duplicitate* was written in afterwards. *Secundum deum et hominem*: a disorder toward God and toward men.
 
-[^3]: **S/C.** Gratian, D. 83 c. 3 *Error* (the form is ours), which Wyclif cites by that number elsewhere; Buddensieg gives the same words from what seems to be C. 2 q. 7 c. 55 *Negligere* and from a letter of Atto of Vercelli (LEDGER QP01-4). The canon has *scrupulo* for *scripulo*. *Societatis occulte*: a secret share in the wrong.
+[^3]: **S/C.** Gratian, D. 83 c. 3 *Error* (the form is ours), which Wyclif cites by that number elsewhere; Buddensieg gives the same words from C. 2 q. 7 c. 55 *Negligere* and from Atto of Vercelli, *Letter* 10 (PL 134, 119D; LEDGER QP01-4). The canon has *scrupulo* for *scripulo*. *Societatis occulte*: a secret share in the wrong.
 
 [^4]: **S/C/T.** *Principis huius mundi*: John 12:31. *Tenentes eius*: those who hold with him; "his tenants" is possible, those who hold of him as lord, and the pun may be meant. *Viatoris colleccio*, in the singular: a company met on the road, or perhaps a gathering of any men on their way through this life. *Milicia* is the second estate, the knights. *Prevalerent* and *perficeretur* are the editor's for the manuscript's *prevaleret* and *pficeretur*. *Observiat paciendo*: he who will not serve God by doing serves him by being punished.
 
@@ -67,7 +67,7 @@ status: translated
 
 - **Plate readings** (CONVENTIONS §3.4; page · reading · note):
   - 431: *14* (print = bt (coordinator, plate 2026-12-29)) [BT-ONLY]
-- **Line-end bar:** 431.1 *ex purganda* is *ex | purganda* on the plate, one word divided at a line of the manuscript (*expurganda*).
+- **Line-end bar:** 431.1 *ex purganda* is *ex | purganda* on the plate, one word (*expurganda*); the *Corrigenda* of the volume print it whole and move the bar, which marks a line of the manuscript, to stand after *quibus*.
 - **Variants** (complete against the page-foot apparatus, read on the plate; the one manuscript is E): 431.7 *si sit*: E *as. sit*; 431.12 a blank space between *duplicitate* and *consentire* (n. 2); 431.12 *contingit*: or *convenit*; 432.13 *perficeretur*: E *pficeretur*, the stroke of the *p* omitted; 432.17 *prevalerent*: E *prevaleret*.
 - **Editor's source notes:** 431.7 (n. 1), with Milman, *Latin Christianity* VII c. 6; 431.9 Luke 14:21 ff.; 432.6 (n. 3).
 - **Stood by rule** (both OCR witnesses garbled; the blind transcription stands; none longer than a line): 431 *ex purganda.*; 432 *enim*, *Iesu*.

@@ -49,9 +49,9 @@ status: translated
 
 [^4]: **S/C.** 1 Cor. 3:6–7, with Wyclif's glosses set in after each clause. He repeats *est aliquid* and carries the last clause on into his own: God is the foundation. *Per graciam fidem*: so the print, with no conjunction; "the grace of faith" (*fidei*) would be easier, but no manuscript is reported for it. *Supra quod*: the *aliquid* which none but God is.
 
-[^5]: **S/T.** 1 Cor. 3:4–5 and 10–11; Matt. 16:18. *Vere* (439.1) is the reading of AD; the others have *vero*, the Vulgate's, which we follow. *D. b.* is *dicens beato* (so CDJ). The Augustine is nearest to *Sermon* 76, which Buddensieg quotes, with *Retractations* I and *Sermons* 244, 270 and 295 (LEDGER QQ01-2); *petra autem erat cristus* is 1 Cor. 10:4. *Edificare*: "to build", where the sense may be "to be built". *Fundamentnm* (439.4) is the print's own slip for *fundamentum*.
+[^5]: **S/T.** 1 Cor. 3:4–5 and 10–11; Matt. 16:18. *Vere* (439.1) is the reading of AD; the others have *vero*, the Vulgate's, which we follow. *D. b.* is *dicens beato* (so CDJ). The Augustine is two passages joined: down to *a cristo vocatur*, *Tractates on John* 124, 5 (PL 35, 1973), and from *non ergo edificabo*, *Sermon* 76, 1–2 (PL 38, 479), which Buddensieg cites (LEDGER QQ01-2); *petra autem erat cristus* is 1 Cor. 10:4. *Edificare*: "to build", where Augustine has the passive *aedificari*, "to be built". *Fundamentnm* (439.4) is the print's own slip for *fundamentum*.
 
-[^6]: **S.** Augustine, *De vera religione* 55.108, quoted, says Buddensieg, verbatim (LEDGER QQ01-3). *Religio* is there the worship owed to God, the sense on which Wyclif's next sentence depends.
+[^6]: **S.** Augustine, *De vera religione* 55.108 (PL 34, 169), quoted verbatim (LEDGER QQ01-3). *Religio* is there the worship owed to God, the sense on which Wyclif's next sentence depends.
 
 [^7]: **S/G/T.** Rom. 1:32, shortened, and Matt. 15:14. *Latria* is the theologians' word for the worship due to God alone; to give it to a creature is idolatry. For *igitur* (440.1) D has *ergo*, and HOl omit it. *Siue … siue … aut*: monks, canons and friars, three of the four sects.
 

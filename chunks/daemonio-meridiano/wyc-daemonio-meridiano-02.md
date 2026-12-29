@@ -39,11 +39,11 @@ And so the sin committed against the wisdom of the Word of God makes many [unbel
 
 [^1]: **S/C.** Wis. 11:21, "thou hast ordered all things in measure, and number, and weight"; the editor compares *Trialogus* 390 (LEDGER QO02-1). Measure is appropriated to the Father, number to the Son and weight to the Holy Spirit: the clergy has failed in the first two (419 and here), and so fails in the third. *Deficit* and *deficiat* have no subject of their own; we take it to be the clergy. *In pondere librandi deum* is literally "in the weight of balancing God".
 
-[^2]: **C/S/T.** *Clerus antiquus intrinsecus*: the endowed clergy at home, older than the three sects. *Qualis pater, talis filius* is a proverb, but in this chapter on the Son also the wording of the Athanasian Creed, *qualis Pater, talis Filius*, to be checked (LEDGER QO02-2). *Pro timore dyaboli*: C first wrote *favore*, "for favour of the devil".
+[^2]: **C/S/T.** *Clerus antiquus intrinsecus*: the endowed clergy at home, older than the three sects. *Qualis pater, talis filius* is a proverb, but in this chapter on the Son also the wording of the Athanasian Creed, *qualis Pater, talis Filius, talis et Spiritus sanctus* (LEDGER QO02-2). *Pro timore dyaboli*: C first wrote *favore*, "for favour of the devil".
 
 [^3]: **C/R.** The triplicity within is the monks, canons and friars; that without seems to be the cardinals as prebendaries, rectors and archdeacons. *Ab ipsis*: from the poor. That the orders burden the poor of England is a thought Wyclif often repeats, as the editor notes, with places in Arnold and Matthew (LEDGER QO02-3).
 
-[^4]: **C/S.** *Suam iniuriam*: the Lord's own wrong, suffered in his poor, or the wrong of the poor. The sins that cry to God: cf. Exod. 3:9 and James 5:4; the oppression of the poor is one of the catechists' four, to be checked (LEDGER QO02-4).
+[^4]: **C/S.** *Suam iniuriam*: the Lord's own wrong, suffered in his poor, or the wrong of the poor. The sins that cry to God: cf. Exod. 2:23 and 3:9, and James 5:4. The preachers' handbooks counted four, homicide, sodomy, the oppression of the poor and the withholding of wages; Wyclif elsewhere puts homicide first (*Sermones* I, 17; LEDGER QO02-4).
 
 ## Transcription notes
 

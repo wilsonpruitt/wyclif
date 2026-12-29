@@ -49,7 +49,7 @@ status: translated
 
 > [p. 406] Quis igitur¹³ licenciavit pseudofratres sic seminare mendacia inter gentes? Revera, nullus nisi pater mendacii, qui est specialis patronus omnium talium pseudofratrum. Patet auctoritas Marc. ultimo, Luc. 10, XXI¹⁴ dist. cap.: Clericos Gregorii, XLIII¹⁵ dist. cap.: Sit¹⁶ rector, XCV¹⁷ dist. cap.: Ecce, ego, Hieronymus et Gregorii omelia VI in fine etc.¹⁸
 
-[406] Who then licensed the false friars so to sow lies among the nations? [In truth]{g:revera}, none but the father of lies, who is the special [patron]{g:patronus} of all such false friars. The [authority]{g:auctoritas} is clear: Mark, the last chapter; Luke 10; distinction 21, chapter *Clericos*, of Gregory; distinction 43, chapter *Sit rector*; distinction 95, chapter *Ecce ego*, Jerome; and Gregory's homily 6, at the end, etc.[^3]
+[406] Who then licensed the false friars so to sow lies among the nations? [In truth]{g:revera}, none but the father of lies, who is the special [patron]{g:patronus} of all such false friars. The [authority]{g:auctoritas} is clear: Mark, the last chapter; Luke 10; distinction 21, chapter *Clericos*; Gregory's, distinction 43, chapter *Sit rector*; distinction 95, chapter *Ecce ego*, Jerome; and Gregory's homily 6, at the end, etc.[^3]
 
 ## Notes
 
@@ -57,7 +57,7 @@ status: translated
 
 [^2]: **S/C.** *Vas eleccionis*, "a vessel of election": Paul, Acts 9:15. He preached at once, Acts 9:20; he saw Peter only after three years, Gal. 1:17–18. Wyclif's *ad Gal. 2* is the later visit, "after fourteen years" (2:1). For *vidit Petrum* J and K omit the verb, and J has *Petrus*.
 
-[^3]: **S/T.** *Pater mendacii*: John 8:44. Mark 16:15, "preach the gospel to every creature"; Luke 10:1–2, the sending of the seventy-two. The canons are Gratian, D. 21 (its first chapter begins *Cleros*, and is Isidore's), D. 43 c. 1 *Sit rector*, from Gregory's *Pastoral Rule*, and D. 95 c. 6 *Ecce ego*, from Jerome; the forms are ours. The print's comma after *Ecce* would divide the incipit. The homily is Gregory's sixth on the Gospels (LEDGER QM01-2). For *XXI* J and K have *441*; for *XCV* J has *et V*, K *CV*.
+[^3]: **S/T.** *Pater mendacii*: John 8:44. Mark 16:15, "preach the gospel to every creature"; Luke 10:1–2, the sending of the seventy-two. The canons are Gratian, D. 21 c. 1 *Cleros et clericos*, which is Isidore's (c. 2 says that the other apostles received equal honour and power with Peter), D. 43 c. 1 *Sit rector*, from Gregory's *Pastoral Rule* II, 4, and D. 95 c. 6 *Ecce ego*, from Jerome, that priests may preach before their bishops; the forms are ours. We take *Gregorii* with *Sit rector*, which follows it and is his, and not with *Clericos*, as the print points it. Buddensieg's reference for *Clericos*, Friedberg I, 853, is to C. 21 q. 1 c. 2, on clerics enrolled in two churches, which does not fit. The print's comma after *Ecce* would divide the incipit. The homily is Gregory's sixth on the Gospels, whose end bids everyone who can to announce the word to his neighbour (PL 76, 1098–1099; LEDGER QM01-2). For *XXI* J and K have *441*; for *XCV* J has *et V*, K *CV*.
 
 ## Transcription notes
 

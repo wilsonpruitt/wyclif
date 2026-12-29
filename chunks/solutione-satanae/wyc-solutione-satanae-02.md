@@ -79,15 +79,15 @@ Come then, [soldiers]{g:milites} of Christ, walk "as children of the light", as 
 
 [^6]: **C/R.** The four opinions are not given names here; for *quantitas*, *qualitas* and *aggregacio accidencium* the editor's Introduction compares only *Trialogus* 153 and 249, on this error as one with the loosing of Satan (LEDGER QL02-2). *Quod heretici … nesciunt* may also be "because the heretics do not know". *Materna lingwa*: English.
 
-[^7]: **S/C.** Matt. 26:26, but in the words of the canon of the Mass, *accipite et manducate ex hoc omnes*, to be checked (LEDGER QL02-3). *Illam panem*, with the feminine pronoun, is so printed. *Naturaliter … figuraliter*: bread by its nature, the body by figure and by the power of the words; the editor compares *Trialogus* 249 and 251 (LEDGER QL02-4). *Sua perfidia*: the sects' perfidy, which has reached the faithful, or the faithful's own.
+[^7]: **S/C.** Matt. 26:26, but in the words of the canon of the Mass, *accipite et manducate ex hoc omnes* (LEDGER QL02-3). *Illam panem*, with the feminine pronoun, is so printed. *Naturaliter … figuraliter*: bread by its nature, the body by figure and by the power of the words; the editor compares *Trialogus* 249 and 251 (LEDGER QL02-4). *Sua perfidia*: the sects' perfidy, which has reached the faithful, or the faithful's own.
 
 [^8]: **S/R.** John 18:20 (Wyclif *convenerant*, "had come together"); Matt. 5:16 and 15. *Sub sigillo communi*: in a document under an order's common seal. On the duty to make the faith public the editor compares *De Christo et suo adversario Antichristo*, ch. VII, and p. 126 of his first volume (LEDGER QL02-5).
 
 [^9]: **S/C.** Matt. 10:27; its *tecta*, "housetops", take up the name of Magog. The print sets a comma after *suggerit* and so joins *discipulis suis fidelibus*: "the falsehood which he suggests, to his faithful disciples". We take *discipulis suis* with *suggerit*, because *fidelibus* is everywhere else in the chapter "the faithful" from whom the thing is hidden.
 
-[^10]: **C/S.** *Subducta mania anticristiva*: an ablative absolute, which we take with *inquireret* (England is to inquire when the madness is put away) and not with *expendat*. For *mania* the editor refers to *De quattuor sectis novellis*, ch. II, p. 244 note a (LEDGER QL02-6).
+[^10]: **C/S.** *Subducta mania anticristiva*: an ablative absolute, which we take with *inquireret* (England is to inquire when the madness is put away) and not with *expendat*. For the yearly cost the editor refers to his note on *De quattuor sectis novellis*, ch. II, p. 244, where Wyclif's figures are 40,000 and 60,000 marks (LEDGER QL02-6).
 
-[^11]: **S/C.** *Gutta cavat lapidem* is a proverb, in Ovid, *Ex Ponto* IV, 10, 5, to be checked (LEDGER QL02-7). *Instancia* is here insistence, not an objection in the schools. *In ista perfidia*: in the matter of the host.
+[^11]: **S/C.** *Gutta cavat lapidem* is a proverb, as in Ovid, *Ex Ponto* IV, 10, 5 (LEDGER QL02-7). *Instancia* is here insistence, not an objection in the schools. *In ista perfidia*: in the matter of the host.
 
 [^12]: **S/C.** Eph. 5:8; the editor adds 1 Thess. 5:5. *Communicacio* is here fellowship with those shunned, not the sharing of goods; the *temporale suffragium* is their support. *Excutite*: as a spark is struck from flint.
 

@@ -55,7 +55,7 @@ And this Satan, as the principal devil, will seduce principally the [western]{g:
 
 ## Notes
 
-[^1]: **S/T.** Apoc. 20:1–2; Gregory, *Moralia in Job* XVIII, by Buddensieg's reference (LEDGER QL01-5). The print has *universitatem, qua regnat ecclesiam*, with no variant for *ecclesiam*: "the whole by which he reigns, the church". We translate *ecclesia* (our emendation), the subject of *regnat*. *Hic* and what follows may be Gregory's words or the friars' report of them. The sentence has no main verb.
+[^1]: **S/T.** Apoc. 20:1–2; Gregory, *Moralia in Job* XVIII, on Job 28:14 (PL 76, 77A; LEDGER QL01-5). The print has *universitatem, qua regnat ecclesiam*, with no variant for *ecclesiam*: "the whole by which he reigns, the church". We translate *ecclesia* (our emendation), the subject of *regnat*, and Gregory has it so: *Millenario etenim numero non quantitatem temporis, sed universitatem, qua regnat Ecclesia, designavit*. Only *hic oportet* and the passive *designari* are the friars' own. The sentence has no main verb.
 
 [^2]: **S/C.** *Refuga*: one who has deserted Christ's religion for a private one, here the friars. For Augustine the editor compares *De baptismo contra Donatistas* II, 3 (LEDGER QL01-6). *Citra auctores scripture*: the saints who stand below the writers of scripture.
 
@@ -75,11 +75,11 @@ And this Satan, as the principal devil, will seduce principally the [western]{g:
 
 [^10]: **S/G.** Apoc. 20:7. *Angulos* is "quarters" in the Douay verse, and "corners" below, where Wyclif argues from the corner as an angle.
 
-[^11]: **S/T/C.** *(Go)moreorum*, "of the Gomorrhites", is Buddensieg's conjecture; all the manuscripts have *amor reorum*, "love of the guilty". We translate *Amorreorum*, "of the Amorrhites" (our emendation), of which that is a wrong division: the words are those of Gen. 15:16, "as yet the iniquities of the Amorrhites are not at the full". *Invidia*: envy, the devil's own sin (cf. Wis. 2:24).
+[^11]: **S/T/C.** *(Go)moreorum*, "of the Gomorrhites", is Buddensieg's first conjecture; all the manuscripts have *amor reorum*, "love of the guilty". We translate *Amorreorum*, "of the Amorrhites", which he puts in its place in the *Corrigenda* of the volume, and of which the manuscripts have a wrong division: the words are those of Gen. 15:16, "as yet the iniquities of the Amorrhites are not at the full". *Invidia*: envy, the devil's own sin (cf. Wis. 2:24).
 
-[^12]: **S/C.** *Angulus* is both "corner" and "angle". The definition resembles the one with which the Latin Euclid opens (*Elements* I, def. 8), to be checked (LEDGER QL01-8). *Alternus* may also be "alternate"; Aβ have *alterius*, "of the other". The sects are earthly because they are tied to each other by temporal goods, as lines meet at a corner.
+[^12]: **S/C.** *Angulus* is both "corner" and "angle". The definition is Euclid's (*Elements* I, def. 8), as Wyclif knew it in Latin: in his *Logic* he argues from Euclid's definition that an angle is both a *contactus* and an *applicacio* of lines (*De logica* III, c. 9, p. 48; LEDGER QL01-8). *Alternus* may also be "alternate"; Aβ have *alterius*, "of the other". The sects are earthly because they are tied to each other by temporal goods, as lines meet at a corner.
 
-[^13]: **S/C.** The interpretation of Gog as "roof" and Magog as "from the roof" is Jerome's, and Augustine has it in *De civitate Dei* XX, 11; both to be checked (LEDGER QL01-9). The play is on *tectum* and *tegere*, which the English keeps with "roof" and "roof over"; the plain sense of the verb is "cover". *Tres secte sequentes*: the monks, canons and friars, who follow the first sect in the list.
+[^13]: **S/C.** The interpretation of Gog as "roof" and Magog as "from the roof" is Jerome's, on Ezekiel 38 (PL 25, 356D), where both *doma* and *tectum* stand and the names are applied to pride; Augustine has it, on this chapter of the Apocalypse, in *De civitate Dei* XX, 11 (PL 41, 676; LEDGER QL01-9). The play is on *tectum* and *tegere*, which the English keeps with "roof" and "roof over"; the plain sense of the verb is "cover". *Tres secte sequentes*: the monks, canons and friars, who follow the first sect in the list.
 
 ## Transcription notes
 

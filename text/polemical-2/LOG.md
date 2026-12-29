@@ -23,6 +23,8 @@
 | Ledger check, Cruciata | 281 | 8,041 |
 | Ledger check, Perf. stat. | 350 | 8,391 |
 | Ledger check, Christo | 282 | 8,673 |
+| Ledger check, tracts XII, XIII, XV, XVI, XVII, XX | 123 | 8,796 |
+| Rel. priv. I 05–08, translation | 284 | 9,080 |
 
 - Order: XIX (*De religione privata* I, authorship doubted) last; its headnote says so.
 - Witnesses: six scans; the column width must be measured on leaves 30–330 only (`witness.py polemical-2 --measure 30-330`), or the two-column index halves it.
@@ -37,3 +39,8 @@
   683 foot "61" for 51; 685 fig. 35 twice (36 omitted); 686 foot letter e for c; 690 fig. 2 where note a belongs; 691 fig. 3 twice; 692 foot "2" for 42.
 - **religione-privata-1:** 498 foot *von β²*, *but in in brackets*; 505 two notes g at the foot (the first, on *Eudoxium*, has no letter in the text); 508 *non sit* and 509.8 *satisfaccione* in damaged type.
   511 *constitum*; 516 foot "52" for 25, note c without a letter in the text; 518 fig. 55 twice, foot *it is de ninth book*.
+
+## Second witness for *De religione privata* II, and the volume's own corrections
+
+- The whole of XX stands in *Sermones* III, no. 29 (Loserth, pp. 230–239). Where Buddensieg's text halts and the sermon gives sense, the English follows the sermon with a T note; the Latin stays Buddensieg's. Found by the ledger checker, corrected by the coordinator 2026-12-29. Lesson: before a tract is translated, search the *Sermones* and *Opera minora* for its opening words.
+- The volume has a *Corrigenda* leaf (n11) and an English slip (n12). All entries that touch the text were compared with our chapters: the two transposed lines at p. 561 and every misprint had already been translated rightly; the notes now cite the leaf.
