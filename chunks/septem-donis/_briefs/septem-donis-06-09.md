@@ -94,6 +94,7 @@ construal ("Buddensieg's summary").
 ## Settled in this tract, wave by wave
 
    Wave lines (added by coord.py):
+   **Wave 1 (01–05):** the gifts as fixed above; *fortis* strong beside *fortitudo* fortitude; *clemencia* clemency; *noticia* knowledge (*sciencie* in the plural sciences); *gravedo* gravity of sin, heaviness of hearts; *carneus* (pleasures) fleshly; *universitates* totalities; emendations, each with its T note: 209.4 *dirivatum*, 216.8 *consuleret*, 219.6 *avis*.
 
 ## The job
 
@@ -290,7 +291,7 @@ there.
 - **Glossary proposals:** Latin · proposed English · where · why.
 - **Latin doubts:** page.line · printed · suspicion · settled on the plate?
 
-## Glossary (the 862 rows these chunks use; the full file is GLOSSARY.md)
+## Glossary (the 872 rows these chunks use; the full file is GLOSSARY.md)
 
 # GLOSSARY — FROZEN 2026-09-28 (Wilson's pilot review)
 
@@ -1056,6 +1057,16 @@ otherwise.
 | ex pertinaci proposito | out of a pertinacious purpose | beside pertinaciter pertinaciously. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
 | intencio communis | common intention | the common concept; no bare intencio row. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
 | confundere (actum intellectus) | make indistinct | under confuse, not confound or trouble. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| sapiencia (the gift) | wisdom | fixed by the card from Isa. 11:2; no row. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 1, proposed by the translator). |
+| intellectus (the gift) | understanding | card ruling; the existing rows give the understanding of a proposition and intellect elsewhere; C note at 03 n. 1. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 1, proposed by the translator). |
+| consilium (the gift; against preceptum) | counsel | card ruling; the existing rows are for special senses. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 1, proposed by the translator). |
+| noticia | knowledge | one word with sciencia as the gift; science kept for other scienciae (210.7, 210.10); G note 02 n. 1. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 1, proposed by the translator). |
+| universitates (the gifts as wholes) | totalities | under the universitas rows; each gift a whole of its kind; C note. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 1, proposed by the translator). |
+| sapiencialis (noticia) | that belongs to wisdom | adjective of the gift; no row. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 1, proposed by the translator). |
+| curiositas (sciencie) | curiosity | beside the curiositas superflua row; no bare row. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 1, proposed by the translator). |
+| dona speculativa / practica | speculative / practical gifts | wisdom and understanding against counsel and fortitude. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 1, proposed by the translator). |
+| pax corporalis / spiritualis | bodily / spiritual peace | the twofold peace that answers Antichrist. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 1, proposed by the translator). |
+| subintrare | enter in | of statutes and of the sects; one word for the echo. Ruled 2026-12-29 (coordinator, delegated; *Triplici vinculo amoris* wave 1, proposed by the translator). |
 | observancia | observance | beside servancia; observare = observe, servare = keep; no row. Ruled 2026-12-29 (coordinator, delegated; *Nova praevaricantia mandatorum* wave 1, proposed by the translator). |
 | moraliter | morally | no row but the pair iuste moraliter; untagged. Ruled 2026-12-29 (coordinator, delegated; *Nova praevaricantia mandatorum* wave 1, proposed by the translator). |
 | occisor | killer | agent noun of the ruled occisio (killing); interemptor is slayer. Ruled 2026-12-29 (coordinator, delegated; *Nova praevaricantia mandatorum* wave 1, proposed by the translator). |

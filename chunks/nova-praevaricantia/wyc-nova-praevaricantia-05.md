@@ -97,7 +97,7 @@ And the judgement is the same of the four other commandments, here passed over.[
 
 [^3]: **C/T.** *Appropriatis basilicis*: parish churches annexed to an abbey, which takes their revenues. Buddensieg collects Wyclif's English complaints of the practice, and of the decay of the buildings that followed (LEDGER QC05-1). *Iniuriatur*, singular, is CG, and we supply [the sect]; the rest have the plural, "they wrong".
 
-[^4]: **C/S.** *Eius iniuriam*: the wrong against God's justice; *eius* could also be God. *Dictatam*: declared to be such; the *dictated* wrong is the one God's law condemns. *Frons meretricis*: Jer. 3:3, "thou hadst a harlot's forehead, thou wouldst not blush". Matt. 23:24, Douay "who strain out a gnat and swallow a camel". Buddensieg refers for this sect to the opening of *De daemonio meridiano* (LEDGER QC05-2).
+[^4]: **C/S.** *Eius iniuriam*: the wrong against God's justice; *eius* could also be God. *Dictatam*: pronounced to be a wrong, by God's law rather than by men's. *Frons meretricis*: Jer. 3:3, "thou hadst a harlot's forehead, thou wouldst not blush". Matt. 23:24, Douay "who strain out a gnat and swallow a camel". Buddensieg refers for this sect to the opening of *De daemonio meridiano* (LEDGER QC05-2).
 
 [^5]: **C.** *Citra honorem dei*: "short of God's honour", as far as they can go without trenching on it.
 
