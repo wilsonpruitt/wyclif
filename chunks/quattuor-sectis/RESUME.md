@@ -9,3 +9,4 @@ Deploy HELD until the whole volume is done; pushes need his own OK.*
 - 2B DONE 2026-12-29: 6 Sonnet = 0.70M; bplus queue 15, all read on the plate, all print = bt. Kept as printed (checked on the plate; each owed a
   transcription note): 265.13 *procucarunt*, 269.1–2 *tractan-tandum*, 271 *eum peccatis* (for *cum*), 276.20 *clercis*, 276.21 *piostmodum*,
   285 *cxcuciendo*, *secundu racionemm*. Put right: 277.9 the hyphen of *perfunc-toriam*, 247.24 the doubled comma.
+- Wave 1 (01–03) back 2026-12-29 (286k).

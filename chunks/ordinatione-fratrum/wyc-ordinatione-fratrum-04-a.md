@@ -113,9 +113,9 @@ Since, therefore, they take more from the kingdom of England than Christ and all
 
 [^8]: **T/C.** *Indutilatis* is a word we cannot find; the plate has it, and no variant is reported. We take it as from *indutus*, "put on"; *dilatatis*, "widened", after Matt. 23:5, is possible. *Ipsos*: the friars.
 
-[^9]: **C/S.** *Hospites et advene*: Eph. 2:19, in Douay's words. *Habitabilem* lacks its noun: "world" is our supply. *Ex regni operacione* is obscure: perhaps the work, or trade, which they carry on in the kingdom. *Mediate / immediate*: feudal tenure through a lord between, or directly. At "temporal lord" Buddensieg sees an allusion to the Cluniacs (LEDGER QB04a-3).
+[^9]: **C/S.** *Hospites et advene*: Eph. 2:19, in Douay's words. *Habitabilem* lacks its noun: "world" is our supply. *Ex regni operacione* is obscure: perhaps the work, or trade, which they carry on in the kingdom. *Mediate / immediate*: feudal tenure through a lord between, or directly. At "temporal lord" Buddensieg sees an allusion to the Cluniacs, though the claim is here the friars' own (LEDGER QB04a-3).
 
-[^10]: **S.** Matt. 17:23–26, where Christ has the didrachma paid for himself and Peter. For what the friars took, Buddensieg cites 60,000 marks from *Trialogus*, p. 369, and 40,000 from *De fundatione sectarum*, where the text (28.18) has pounds, not marks (LEDGER QB04a-4).
+[^10]: **S.** Matt. 17:23–26, where Christ has the didrachma paid for himself and Peter. For what the friars took, Buddensieg cites 60,000 marks from *Trialogus*, p. 369, and 40,000 from *De fundatione sectarum*, where the text (28.18) has pounds, not marks: the same sum, since three marks make two pounds (LEDGER QB04a-4).
 
 ## Transcription notes
 

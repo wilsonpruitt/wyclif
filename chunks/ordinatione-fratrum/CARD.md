@@ -55,7 +55,7 @@ construal ("Buddensieg's summary").
 ## Settled in this tract, wave by wave
 
    Wave lines (added by coord.py):
-   **Wave 1 (01–04-b, the whole tract):** *inveccio* invective / *invehere* inveigh; *commissura* piece (Luke 5:36); *sepes* hedges (Luke 14:23) against *sepe* often; *tuncio* pounding; *homo legius* liege man; *vespilio* night-robber.
+   **Wave 1 (01–04-b, the whole tract):** *inveccio* invective / *invehere* inveigh; *commissura* piece (Luke 5:36); *sepes* hedges (Luke 14:23) against *sepe* often; *tuncio* pounding; *homo legius* liege man; *vespilio* plunderer.
 
 ## The job
 

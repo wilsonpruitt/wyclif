@@ -19,7 +19,7 @@ status: translated
 
 ## Headnote
 
-**Occasion.** A tract against the friars, by name. Buddensieg calls its date uncertain and inclines to the end of 1382 (Introduction, p. 84), because Wyclif sets the friars against his own poor priests, whose persecution began in June of that year. The "treatise on the friars" cited in chapter 1 he takes to be *De fundatione sectarum*, which he himself dates to the summer of 1383 (pp. 6–7); he does not reconcile the two. A closer date, he adds, might be had if the friars' conspiracy against the duke of Lancaster (95.1–2) could be fixed (LEDGER QB01-1).
+**Occasion.** A tract against the friars, by name. Buddensieg calls its date uncertain and inclines to the end of 1382 (Introduction, p. 84), because Wyclif sets the friars against his own poor priests, whose persecution began in June of that year. The "treatise on the friars" cited in chapter 1 he thinks very probably *De fundatione sectarum*, and he counts this among his grounds; yet he dates that tract between the end of July and Michaelmas 1383 (p. 7). The two dates do not agree, and he does not remark on it: if the identification holds, this tract is the later. A closer date, he adds, might be had if the friars' conspiracy against the duke of Lancaster (95.1–2) could be fixed; elsewhere he inclines to put the plot in 1377 (p. 320; LEDGER QB01-1).
 
 **The text.** Buddensieg's edition (*Polemical Works* I, 1883), the first printing, from four manuscripts at Vienna: 4527 (**C**, his base), 3930 (**D**), 1337 (**E**) and 3927 (**F**), in two families, C–D and E–F. The title is that of C's colophon, *De ordinacione fratrum*; E and F call it *De concordacione fratrum*, "On the Concord of the Friars" (E adds "with the simple sect of Christ"), the title Shirley preferred. Our copy-text is Buddensieg's print, read from the plates. Chapter numbers of scripture are Wyclif's; the verses are supplied.
 
@@ -101,7 +101,7 @@ And so, in brief, all the new traditions of these four sects do much harm to the
 
 ## Notes
 
-[^1]: **S/C.** The case of the friars' defenders, given in their own terms down to ¶4: "it seems to many". Rev. 1:17 and 22:13; Deut. 32:4, *Dei perfecta sunt opera*; Ps. 44:10, where the Vulgate has *astitit*. *Novissimus … ex novitate … novissimis … novos*: the last, the latest and the new are one play. For the thought Buddensieg compares *De dissensione paparum*, beginning, and *Trialogus*, pp. 385–86 (LEDGER QB01-2). Chapter 3 answers the psalm (97.14).
+[^1]: **S/C.** The case of the friars' defenders, given in their own terms down to ¶4: "it seems to many". Rev. 1:17 and 22:13; Deut. 32:4, *Dei perfecta sunt opera*; Ps. 44:10, where the Vulgate has *astitit*. *Novissimus … ex novitate … novissimis … novos*: the last, the latest and the new are one play. For the last times Buddensieg compares *De dissensione paparum*, beginning, and *Trialogus*, pp. 385–86 (LEDGER QB01-2). Chapter 3 answers the psalm (97.14).
 
 [^2]: **C/T.** *Supposita*: put forward without ground, or spurious; not "supposed" in the sense of ¶5. *Inveccio*, "invective", is the noun of *invehere*, "inveigh". *Cum … paciencia*: the wise and the holy bore with the orders. *Quam … inferunt*: which benefit the orders bring; "their mother" is the church.
 
@@ -109,11 +109,11 @@ And so, in brief, all the new traditions of these four sects do much harm to the
 
 [^4]: **C/S.** *Earum subversionem*: the subverting which they do; "their being overthrown" is possible, but *subdolam*, "crafty", is against it. *Specialiter* may also go with *ipsas*, "against them in particular". *Fratribus* (CONTEXTUAL): the friars. Buddensieg thinks the treatise very probably *De fundatione sectarum* (LEDGER QB01-3).
 
-[^5]: **S/C/G.** John 10:1 and 7–9. *Fur* and *latro* have Douay's "thief and a robber"; their nouns *furtum* and *latrocinium* keep our "theft and brigandage". *Fratres fingunt*: the friars pretend that their lasting on is such a help. Buddensieg notes that Wyclif often says so, as at *Trialogus*, p. 384 (LEDGER QB01-4).
+[^5]: **S/C/G.** John 10:1 and 7–9. *Fur* and *latro* have Douay's "thief and a robber"; their nouns *furtum* and *latrocinium* keep our "theft and brigandage". *Fratres fingunt*: the friars pretend that their lasting on is such a help. The argument, that Christ, knowing and willing all things, would have given his church what it needs, returns at *De fundatione sectarum*, p. 14, and *Supplementum Trialogi*, p. 437, both cited by Buddensieg (LEDGER QB01-4).
 
 [^6]: **S/C.** Luke 5:36, in the Vulgate *commissuram a novo vestimento*; for the fasting, Luke 5:33–35. *Ex hoc … quare*: the parable is the ground on which Christ defends them. *Sentencia* (CONTEXTUAL): the position taught.
 
-[^7]: **S/C.** Acts 15:7–29, where Peter and James speak in turn; the letter there is written to the Gentiles, and the Jews are Wyclif's addition. That James was bishop of Jerusalem is not in the chapter (LEDGER QB01-5). *Permittit* has no subject: we supply God.
+[^7]: **S/C.** Acts 15:7–29, where Peter and James speak in turn; the letter there is written to the Gentiles, and the Jews are Wyclif's addition. That James was bishop of Jerusalem is not in the chapter; it is the tradition in Jerome, *De viris illustribus* 2 (PL 23, 609; LEDGER QB01-5). *Permittit* has no subject: we supply God.
 
 ## Transcription notes
 

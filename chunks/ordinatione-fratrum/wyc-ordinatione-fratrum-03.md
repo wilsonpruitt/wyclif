@@ -103,13 +103,13 @@ But who knows if God wills that these [strange]{g:extraneus} orders, through the
 
 [^3]: **S/C.** Matt. 9:16. *Autem* after the verse brings the application. *Rudis*, "raw", is the unfulled cloth of the verse and stands for the friars' rule.
 
-[^4]: **T/C/S.** *Aliam limitatoris frivolam* has no noun: "work" is our supply. *Limitatoris … limitantur*: the limiter is the friar assigned a district for his begging; the play is lost in English. *Disrumpitur*, "is burst", is said of the wine, where Matt. 9:17 says it of the skins ("bottles" in Douay). *Menciendi ac mendicandi*: Buddensieg cites the same phrase from *Supplementum Trialogi*, pp. 435–36 (LEDGER QB03-2).
+[^4]: **T/C/S.** *Aliam limitatoris frivolam* has no noun: "work" is our supply. *Limitatoris … limitantur*: the limiter is the friar assigned a district for his begging; the play is lost in English. *Disrumpitur*, "is burst", is said of the wine, where Matt. 9:17 says it of the skins ("bottles" in Douay). *Menciendi ac mendicandi*: Buddensieg compares *Supplementum Trialogi*, pp. 435–36, where the friars' begging and lying are likewise coupled (LEDGER QB03-2).
 
 [^5]: **S/C.** Ps. 44:10, the text of 88.1–4. *Gulosorum*: the friars who urge it. *Ista religio*: the friars' religion, which the psalm does not support. *Membris triplicibus*: the three parts of the church (100.17). *Subtiliavit* (CONTEXTUAL): made fine by dividing, against the "wholeness" of ¶7; there is a play on refining an argument.
 
 [^6]: **S/C.** 1 Cor. 3:19, "the wisdom of this world is foolishness with God". *Limitavit*, "limited", is the verb behind "limits" in ¶¶2 and 8. *Dimittere … eligere* repeats the choice of ¶2.
 
-[^7]: **C/T.** *Videntur … excedere* is ironical: they go beyond Christ's sect only in bondage. *Uni dyabolo*: the text does not say who is meant. From *ut, quod* the print has no stop: we end the heresy at *facit bonum* and supply "while" (our supply), with *in signis sensibilibus* taken with both nouns. It could also run "on the ground that the holiness does good to some, or the state in perceptible signs leads many astray". Buddensieg refers to *De perfectione statuum* (LEDGER QB03-3).
+[^7]: **C/T.** *Videntur … excedere* is ironical: they go beyond Christ's sect only in bondage. *Uni dyabolo*: the text does not say who is meant. From *ut, quod* the print has no stop: we end the heresy at *facit bonum* and supply "while" (our supply), with *in signis sensibilibus* taken with both nouns. It could also run "on the ground that the holiness does good to some, or the state in perceptible signs leads many astray". Buddensieg refers to *De perfectione statuum*, where c. 1 reports a friar who set his order above the bishop's and the pope's (LEDGER QB03-3).
 
 [^8]: **C/T.** *Reducendum* lacks its noun: we supply *populum* from 99.4 (our supply). *Assumitur non fundatum, quod*: the friars take for granted what has no ground in scripture. *Nigromanciam*: black art, of the friars' power to deceive. For *sunt bona* EF have *non sunt bona*, "that they are not good".
 

@@ -12,88 +12,119 @@ witnesses: [johnwiclifspole01wyclgoog, latinworks28wycl, tesseract]
 check: "971 words; 961 confirmed by Fordham or the vote; 8 runs stood by rule (both witnesses garbled); 2 read on the plate (see Transcription notes)"
 italics: none
 plates: "archive.org latinworks28wycl, leaves n366–n370 (printed p. = leaf − 119)"
-status: draft
+status: translated
 ---
 
-# *De quattuor sectis novellis*, chapter 3: [TITLE]
+# *De quattuor sectis novellis*, chapter 3: the third sect, the canons: Augustine did not found them, their endowment is void before God, and their saints and miracles prove nothing
 
 ## ¶1 · 247.19–247.22
 
 > [p. 247] Tercia secta, scilicet canonicorum, multiformiter laborat in eodem crimine, quo secunda et specialiter in hoc communi, quod omnes iste secte originantur² ex mendacio et sic sunt opposite veritati.
 
-[ENGLISH]
+The third [sect]{g:secta}, namely that of the canons, labours in many ways under the same crime as the second, and specially in this common point, that all these sects take their origin from [lying]{g:mendacium} and so are opposed to the truth.
 
 ## ¶2 · 247.23–248.5
 
 > [p. 247] Fingunt autem canonici atque fratres, quod sanctus Augustinus eos fundaverit, cum tamen certum sit, quod fuit regularis canonicus atque monachus et vivens secundum regulam Cristi, sicut debent vivere alii prelati canonici et monachi seculares. Non enim [p. 248] fuit desponsatus cum ritu vel regula adinventa, sed consuetudinem honestam habuit citra sectam, ut ipsi et alii virtuosi gratis conviverent et dum fuerunt³ viciosi⁴ vel aliomodo magis proficerent vel ad talem exitum liberum⁵ arceantur,⁶ vel ad sanctum propositum racione multiplici moveantur.
 
-[ENGLISH]
+For the canons and the [friars]{g:frater} feign that Saint Augustine [founded]{g:fundare} them, although it is certain that he was a canon regular and a monk, and one living according to the rule of Christ, as other [prelates]{g:prelatus}, canons and secular monks, ought to live.[^1] For he was [248] not [wedded]{g:desponsari-cum} to a [rite]{g:ritus} or a contrived rule, but had a decent [custom]{g:consuetudo}, short of a sect, that they and other [virtuous]{g:virtuosus} men should live together freely, and that, while they were vicious, or would profit more in another way, they should either be constrained to such a free departure or be moved by manifold reason to a holy purpose.[^2]
 
 ## ¶3 · 248.6–248.27
 
 > [p. 248] Et isto modo debent hee secte vivere, dum preponderaverint tradicioni sue frivole racionem.⁷ Ideo menciuntur, quod Augustinus esset⁸ eorum patronus ad tam arte secundum istam regulam convivendum. Augustinus enim condescendit communi sensui⁹ terminorum, quod ille sit monachus, qui custodit spiritualiter se ipsum secundum vitam et regulam Iesu Cristi. Et sic ille vocari potest¹⁰ regularis canonicus, qui vivit regulariter secundum canones apostolicos,¹¹ ad quod Augustinus specialiter sathagebat. — Habitus autem et ritus alii, de quibus gaudent modo canonici, dicuntur esse noviter adinventi, et sic obligantur in¹² adinvenciones humanas, regulis scripture sacre,¹³ in quibus staret fides ecclesie, pretermissis. Ideo non sint regulatores istorum ordinum colantes culicem et deglucientes camelum, sic quod propter fucum talem sophisticum timeant reducere has sectas ad canonem et ordinacionem liberam, factam per dominum Iesum Cristum. Non enim moverent¹⁴ conscienciam dominorum secularium in ista parte capere, quod est suum,¹⁵ quia, ut iam proximo dictum est, proficerent sic tam vivis quam mortuis, ymo toti ecclesie militanti. Quis ergo timeret sic¹⁶ matri sue proficere, cum non timuit contra legem dei ex stulticia dyaboli parum sibi officere? Tales ergo¹⁷ cecati per dyabolum timuerunt, ubi non erat timor, cum sint audaces, ut faciant mala, sed benefacere nimis timent¹⁸ sub proteccione regule¹⁹ domini Iesu Cristi.
 
-[ENGLISH]
+And in this way these sects ought to live, so long as they [give the greater weight]{g:preponderare} to reason over their own [frivolous]{g:frivolus} tradition. Therefore they lie [in saying] that Augustine was their [patron]{g:patronus} for living together so strictly according to this rule. For Augustine accommodates himself to the common [meaning]{g:sensus} of the terms: that he is a monk who guards himself [spiritually]{g:spiritualiter} according to the life and rule of Jesus Christ. And so he can be called a canon regular who lives [according to rule]{g:regulariter}, after the canons of the apostles, for which Augustine specially strove. — But the [habit]{g:habitus} and the other rites in which the canons now rejoice are said to be newly contrived; and so they are bound to [human contrivances]{g:adinvenciones-hominum}, while the rules of holy scripture, in which the faith of the [church]{g:ecclesia} would stand, are passed over. Therefore let the rulers of these [orders]{g:ordo} not be men who strain out a gnat and swallow a camel, so that on account of such [sophistical pretence]{g:fucus-sophisticus} they fear to bring these sects back to the canon and the free [ordinance]{g:ordinacio} made by the Lord Jesus Christ.[^3] For they would not trouble the conscience of the [secular lords]{g:seculares-domini} at taking, in this matter, what is their own, because, as has just been said, they would so profit the living as well as the dead, indeed the whole [church militant]{g:ecclesia-militans}.[^4] Who, therefore, would fear so to profit his mother, when he did not fear, against [God's law]{g:lex-dei}, out of the folly of the devil, to do her some harm? Such men, therefore, blinded by the devil, have feared where there was no fear, since they are bold to do evil things, but fear [exceedingly]{g:nimis} to do good under the protection of the rule of the Lord Jesus Christ.[^5]
 
 ## ¶4 · 249.1–249.3
 
 > [p. 249] Constat quidem, quod ista dotacio fuit culpabilis atque stulta; cum ergo ex perversa vita dotatorum sit magis culpabilis,²⁰ videtur, quod hodie ex maioritate perversitatis debet error iste pocius terminari.
 
-[ENGLISH]
+[249] It is evident indeed that this [endowment]{g:dotacio} was [blameworthy]{g:culpabilis} and foolish; since, therefore, from the [perverse]{g:perversus} life of the endowed it is the more blameworthy, it seems that today, from the greater degree of the perversity, this error ought the rather to be ended.
 
 ## ¶5 · 249.4–249.18
 
 > [p. 249] Similiter ex principio communi legum hominum non valet dotacio vel confessio, quam fecerit inferior dominus, nisi habita fuerit a supremo²¹ domino licencia specialis, ymo lex communis tale²² donatum capitali domini forisfacit. Quomodocunque ergo fuerit de ista iustificacione legum hominum, certum est ex fide, quod hoc verum de deo, qui est dominus dominorum. Cum ergo deus prohibuit dotacionem huiusmodi et numquam postmodum²³ ad hoc dedit scienciam, videtur, quod minister suus, qui secundum Augustinum est rex, debet totum tale forisfacere deo domino capitali. Et cum suum sit, racione vicarie talia dominia disponere conformiter legi Cristi, videtur, quod debet omnia ista dominia sic stulte donata reddere ordinacioni Cristi²⁴ conformiter brachio seculari. Et heretici, qui contra istud remurmurant, vel ostendant²⁵ dei licenciam vel racionem, quod sic licuit facere contrarie legi Cristi. —
 
-[ENGLISH]
+Likewise, from the common principle of the laws of men, an endowment or [grant] which an inferior lord has made has no force, unless special [licence]{g:licencia} has been had from the supreme lord; indeed the common law makes such a thing bestowed [forfeit]{g:forisfacere} to the [chief lord]{g:capitalis-dominus}.[^6] However it may be, therefore, with this justification of the laws of men, it is certain, [as faith teaches]{g:ex-fide}, that this [is] true of God, who is the Lord of lords. Since, therefore, God prohibited an endowment of this kind, and never afterwards gave [licence] for this, it seems that his [minister]{g:minister}, who according to Augustine is the king, ought to make all such [endowment] forfeit to God, the chief lord. And since it is his part, by reason of his vicarship, to dispose of such [lordships]{g:dominium} in conformity with the [law of Christ]{g:lex-christi}, it seems that he ought to restore all these lordships, so foolishly bestowed, in conformity with the ordinance of Christ, to the [secular arm]{g:brachium-seculare}. And let the heretics who [murmur back against]{g:remurmurare-contra} this show either God's licence, or a reason, that it was lawful to act so, contrary to the law of Christ. —[^7]
 
 ## ¶6 · 249.19–249.20
 
 > [p. 249] Nec valent ficticie ad excusandum vel confirmandum istam stulticiam hodie machinate.
 
-[ENGLISH]
+Nor have the [fictions]{g:ficticia} any force which are devised today for excusing or confirming this folly.
 
 ## ¶7 · 249.21–249.23
 
 > [p. 249] Dicunt enim primo, quod ista ex antiquitate et colore elemosine contrahunt robur suum, sed malicia dyaboli et sectarum aliarum infidelium fuit longe²⁶ diucius indurata.
 
-[ENGLISH]
+For they say, first, that these things draw their strength from antiquity and from the [colour]{g:color} of [alms]{g:elemosina}; but the malice of the devil and of the other, unbelieving sects was hardened far longer.[^8]
 
 ## ¶8 · 249.24–250.3
 
 > [p. 249] Ideo secundo confirmant istum errorem ex²⁷ confirmacione papali,²⁸ que equivalet confirmacioni²⁹ domini Iesu Cristi. Et ista excusacio in peccatis hodie per hoc³⁰ patenter destruitur,³¹ quod unus papa destruit tamquam hereticum, quod alius confirmavit.³² [p. 250] Ideo cum ipsi sint persone peccabiles legis et voluntatis dei sepe ignari, idem est ac si diceretur: anticristus sive dyabolus sic asserit, ergo verum.
 
-[ENGLISH]
+Therefore, secondly, they confirm this error from the [pope's]{g:papa} confirmation, which is equivalent to the confirmation of the Lord Jesus Christ. And this [excuse in sins]{g:excusaciones-in-peccatis} is plainly destroyed today by this, that one pope destroys as heretical what another has confirmed. [250] Therefore, since they are persons [able to sin]{g:peccabilis}, often ignorant of the law and the will of God, it is the same as if it were said: "[Antichrist]{g:anticristus} or the devil asserts it so, therefore it is true."[^9]
 
 ## ¶9 · 250.4–250.8
 
 > [p. 250] Erubescunt enim iste secte, capere³³ fratres suos occisos in isto bello Flandrie tamquam martires,³⁴ licet ex promulgacione, edita ex parte pape, evidenter pateat, quod sunt. Ideo³⁵ concedat nobis deus aliud auxilium spiritale,³⁶ quam de illis credimus in ecclesia triumphante.
 
-[ENGLISH]
+For these sects blush to take their brethren who were slain in this war of Flanders for [martyrs]{g:martir}, although from the promulgation put out on the pope's part it is evidently clear that they are. Therefore may God grant us other spiritual help than that which we believe [we have] from them in the [church triumphant]{g:ecclesia-triumphans}.[^10]
 
 ## ¶10 · 250.9–251.5
 
 > [p. 250] Ideo tercio dicitur, quod sancti de istis ordinibus sic³⁷ dotatis per multa tempora claruerunt miraculis et sunt ad hoc apocrifa³⁸ et sompnia cum aliis ludicriis allegata. — Sed hic dicitur, quod inter omnes fallacias dyaboli hec est una, quod ex talibus signis nec³⁹ fide credatur perfidie, quam post fingit. Credibile quidem est, quod omnes patroni⁴⁰ in istis sectis, qui per curiam romanam sanctorum catalogo sunt adscripti, non istam sectam construxerant, nec homines sic viventes, ut modo vivant, dilexerant,⁴¹ sed oderunt, ymo a papa et falsis fratribus istum ordinem fabricarunt, et fundamentum maximum de sanctitate patroni et frequencia miraculi potest esse ex illusione dyaboli. Operibus itaque vivacibus, conformiter⁴² legi dei,⁴³ debemus credere et alias miraculorum ficticias prudenter respuere. Dicit enim apostolus I Cor. 13: si habuero omnem fidem, ita ut montes transferam, caritatem autem non habuero,⁴⁴ nichil sum. Ecce, quod non solum per dyabolum, sed per ypocritam conviventem socium, ymo per cadaver mortuum,⁴⁵ a dyabolo agitatum, potest in penam peccati vivencium fieri talis illusio, vocata miraculum. Non seducat ergo fideles tale sompnium. [p. 251] Nam de Alexandro Magno legitur,⁴⁶ quod magnos montes ad includendum filios Israel⁴⁷ coniungebat. Numquid ex tali mirabili sit⁴⁸ sanctorum catalogo deputandus? Tunc enim foret facile per signa ista apocrifa et falsa testimonia cum pecunia symoniaca dyabolos ponere in catalogo beatorum.⁴⁹
 
-[ENGLISH]
+Therefore, thirdly, it is said that [saints]{g:sancti} of these orders, so endowed, have shone with miracles through many ages; and for this there are alleged [apocrypha]{g:apocrifa} and [dreams]{g:sompnium}, with other mockeries. — But to this [the answer is]{g:dicitur} that among all the [fallacies]{g:fallacia} of the devil this is one, that from such [signs]{g:signum}, and not by faith, belief is given to the [perfidy]{g:perfidia} which he afterwards feigns. It is credible indeed that all the patrons in these sects who have been enrolled by the [Roman curia]{g:curia-romana} in the catalogue of the saints had not built this sect, nor had loved men living as they now live, but hated them; indeed, it was from the pope and from [false brethren]{g:falsi-fratres} that [men] fabricated this order; and the greatest foundation, about the holiness of a patron and the frequency of a miracle, can be from an [illusion]{g:illusio} of the devil.[^11] And so we ought to believe living works, in conformity with God's law, and prudently to reject the rest, the fictions of miracles. For the apostle says in 1 Corinthians 13: "If I should have all faith, so that I could remove mountains, and have not [charity]{g:caritas}, I am nothing." See, not only through the devil, but through a [hypocrite]{g:ypocrita} who lives in one's company, indeed through a dead corpse, set in motion by the devil, there can be made, as a penalty for the sin of the living, such an illusion, called a miracle. Let not such a dream, therefore, seduce the faithful. [251] For it is read of Alexander the Great that he joined great mountains together to shut in the children of Israel. Is he, from such a wonder, to be assigned to the catalogue of the saints? For then it would be easy, through these apocryphal signs and false testimonies, with simoniacal money, to put devils in the catalogue of the blessed.[^12]
 
 ## ¶11 · 251.6–251.22
 
 > [p. 251] Signa autem ista, cum sint mortua et sepe⁵⁰ dyabolica, non concludunt virum istum, quem homines iudicaverint⁵¹ esse sanctum, cum operibus vivis et caritativis pocius est credendum. Catheclismus eciam fidei est in hiis testibus,⁵² cum adduci possunt faciliter ad testificandum falsum eis incognitum, dum pro competenti precio sint conducti. Et empcio ista symoniaca persone canonizande, sicut et finis, pro quo canonizantur, et fundacio canonizacionis ex defectu racionis et scripture⁵³ a catholicis sunt⁵⁴ suspecta. Et sic contingit regna illudi ex hoc, quod plus attenditur ad sequelam talis patroni, qui fingitur, quam ad sequelam domini Iesu Cristi; plus creditur hiis falsis signis et scelestibus,⁵⁵ quam infringibili legi domini Iesu Cristi,⁵⁶ et plus applauditur tali ficcioni sensibili, quam caritati insensibili, que proficeret regnis et toti ecclesie militanti. Nec dubium, quin tales fallacie⁵⁷ anticristi inducunt⁵⁸ perfidiam et blasphemiam contra dominum Iesum Cristum, et talis seduccio dominorum secularium inducit rapinam et onustacionem⁵⁹ indebitam⁶⁰ pauperum plebeorum.
 
-[ENGLISH]
+And these signs, since they are dead and often devilish, do not allow us to [infer]{g:concludere} that this man, whom men have judged to be a saint, is one, since living and charitable works are rather to be believed. There is also a cataclysm of faith in these witnesses, since they can easily be brought to testify to a falsehood unknown to them, so long as they have been [hired]{g:conducere} for a suitable [price]{g:precium}. And this simoniacal [buying]{g:empcio} of the person to be [canonized]{g:canonizare}, as also the end for which they are canonized, and the [foundation]{g:fundacio} of the [canonization]{g:canonisacio}, are suspect to catholics from the lack of reason and of scripture. And so it comes about that [kingdoms]{g:regnum} are [deluded]{g:illudere} from this, that more heed is paid to the [following]{g:sequela} of such a patron, who is feigned, than to the following of the Lord Jesus Christ; more belief is given to these false and wicked signs than to the [unbreakable]{g:infringibilis} law of the Lord Jesus Christ; and more applause is given to such a [perceptible]{g:sensibilis} [fiction]{g:ficcio} than to [imperceptible]{g:insensibilis} charity, which would profit kingdoms and the whole church militant. Nor is there doubt that such fallacies of Antichrist bring in perfidy and [blasphemy]{g:blasphemia} against the Lord Jesus Christ; and such seduction of the secular lords brings in [robbery]{g:rapina} and the undue burdening of the poor [commoners]{g:plebei}.[^13]
 
 ## ¶12 · 251.23–251.25
 
 > [p. 251] Quid, rogo, infidelius, quam dominum secularem⁶¹ dicere, quod non audet complere⁶² legem⁶³ Cristi et eius ordinacionem, nisi habuerit licenciam⁶⁴ anticristi!
 
-[ENGLISH]
+What, I ask, is more unbelieving than for a secular lord to say that he does not dare to fulfil the law of Christ and his ordinance, unless he has the licence of Antichrist!
 
 ## Notes
+
+[^1]: **S/C.** *Fratres*: the friars, here those who followed the Rule ascribed to Augustine. Buddensieg compares c. 8 below and *De triplici vinculo amoris* c. 4, p. 173 (LEDGER QF03-1). *Prelati canonici et monachi seculares*: we take "canons and secular monks" as explaining "prelates"; "prelates who are canons, and secular monks" is possible. *Regularis* is meant by its root, living by a rule, which is Christ's.
+
+[^2]: **C/T.** The syntax is loose. We take it that those who were vicious, or would do better elsewhere, were either made to leave, since departure was free, or were won back by reason. *Citra sectam*: stopping short of a sect. *Arceantur*, "be constrained", is the reading of AE; Cγ have *arceaturi*. γ leaves out *virtuosi … viciosi*.
+
+[^3]: **S/C.** Matt. 23:24, of the scribes and Pharisees. *Sensus*: the meaning of the words "monk" and "canon"; *canones apostolicos*, "the canons of the apostles", carries on the play on *canonicus*. *Dum preponderaverint*: "provided that they give"; A has *racioni*. *Fucum … sophisticum*: the specious show of the rites.
+
+[^4]: **C/S.** *Moverent conscienciam*: the subject is unexpressed. We take it as the rulers of the orders, if they went back to Christ's rule: the lords could then take back their own without scruple. A has *moneret*. "As has just been said": Buddensieg refers to 247.2 ff.
+
+[^5]: **C/S.** *Parum … officere*: "to harm a little", said with irony; or "to count it a small thing to harm her". The mother is the church, as in c. 1. "Feared where there was no fear": Ps. 13:5 (and 52:6).
+
+[^6]: **T/C/S.** "Grant" is our emendation, *concessio*, for the print's *confessio*, as at 246.16; and "to the chief lord" our *domino* for its *domini*. *Lex communis*: the common law, under which land given to the church without licence could be forfeited to the lord (LEDGER QF03-2). *Forisfacit* is transitive here, "makes forfeit". On the folly of the endowment Buddensieg cites Arnold, *Trialogus* p. 195 and other places (LEDGER QF03-3).
+
+[^7]: **T/S/C.** "Licence" is our emendation, *licenciam*. The print has *scienciam*, "knowledge", with no variant recorded; but licence is what the argument asks for, before and after. "Augustine" on the king as God's vicar is the *Quaestiones Veteris et Novi Testamenti*, now given to Ambrosiaster (LEDGER QF03-4); "minister" is Rom. 13:4. For *ostendant*, "show", AE have *offendant*.
+
+[^8]: **C.** *Color*: a plausible ground, as in "colour of title". The answer to antiquity is that older evils exist, so that age proves nothing; the same reply is made in *De triplici vinculo amoris* c. 4 (174.16 ff.).
+
+[^9]: **S/C.** *Excusacio in peccatis*: after Ps. 140:4, "to make excuses in sins". *Que equivalet*: this is the claim of the sects, not Wyclif's own. Buddensieg takes "one pope destroys" as a sign of the Schism and the wars of its two popes (Introduction, p. 236; LEDGER QF03-5).
+
+[^10]: **S/C.** Despenser's crusade in Flanders, May to October 1383 (Buddensieg; LEDGER QF03-6); for the pope's promulgation he cites Walsingham II, 88 ff. (LEDGER QF03-7). *Fratres* (CONTEXTUAL): their brethren, members of these sects. *Quod sunt*: that they are martyrs, by the pope's word. The closing wish is ironical.
+
+[^11]: **T/C.** *Nec fide*, "and not by faith", is the reading of Eγ and C's correction; A and C at first have *ut fide*, "that belief be given as by faith". The subject of *fabricarunt* is not expressed; as printed it could be the patrons, but they have just been cleared, and "[men]" is our supply. *Omnes … non*: none of them. *Illusione*: a deception of the senses.
+
+[^12]: **S.** 1 Cor. 13:2. The story of Alexander is that of the tribes shut in beyond the Caspian mountains, told in Peter Comestor's *Historia scholastica* (LEDGER QF03-8); Buddensieg cites the ancient historians of Alexander and modern works. The argument is that a wonder may be worked by one who is no saint.
+
+[^13]: **T/C.** *Scelestibus*, "wicked", is the reading of E; Cγ have *celestibus*, "heavenly", which could only be ironical. *Catheclismus*: a flood, and so the overwhelming of all trust. *Sequela* (CONTEXTUAL): following, of a leader. *Concludunt*: the signs do not yield the inference. *Canonizantur*: the print passes from the singular "person" to the plural.
 
 ## Transcription notes
 
 - **Plate readings** (CONVENTIONS §3.4; page · reading · note):
   - 248: *conscienciam* (print = bt (coordinator, plate 2026-12-29)) [SUB]
   - 250: *a* (print = bt (coordinator, plate 2026-12-29)) [BT-ONLY]
-- **Omitted per §3.5 / kept in the English** (margin matter): reference 0 I Cor. 13, (250.26).
+- **Variants** (complete against the page-foot apparatus, read on the plate; the reading printed stands first, and the manuscripts not named agree with it): 247, chapter heading: C *Caᵐ tercium*; AEγ give no number; 247.21 *originantur*: γ *oriuntur*; 248.3 *fuerunt*: AE *fuerint*; 248.3 *virtuosi gratis conviverent et dum fuerunt viciosi*: γ om. (n. 2); 248.4 *liberum*: A *liberuntur*; 248.4 *arceantur*: so AE; Cγ *arceaturi* (n. 2); 248.7 *racionem*: A *racioni* (n. 3); 248.8 *esset*: A *est*; 248.9 *sensui*: E *sensu*; A¹E² in the margin *Quod est vere monachus et canonicus regularis*; 248.11 *vocari potest*: E *potest vocari*; C¹ in the margin *Monachus Canonicus regularis*; 248.13 *apostolicos*: A *apostolicas*; 248.15 *in*: AE om.; 248.16 *scripture sacre*: γ *sacris*; 248.20 *moverent*: A *moneret* (n. 4); 248.22 *est suum*: γ *suum est*, E *est suum propositum*; 248.23 *sic*: E om.; 248.25 *ergo*: so ACγ and, in the margin, E¹; E om.; 248.27 *timent*: γ *timeant*; 248.27 *regule*: so C; AEγ om.; 249.2 *atque stulta … culpabilis*: E om., added later below the column by E¹; 249.6 *supremo*: E *summo*; 249.7 *tale*: Eγ *hominum tale*; 249.10 *postmodum*: A *post hoc*; 249.15 *Cristi*: E *Iesu Cristi*; 249.16 *ostendant*: AE *offendant* (n. 7); 249.23 *longe*: E *lege*; 249.24 *ex*: E *et*; 249.25: in C the words *errorem ex confirmacione papali* stand below col. 36b as a catchword; 249.25 *equivalet*: E *est valet*; 249.26 *per hoc*: A om.; 249.26 *destruitur*: A *destruit*; 249.27 *alius confirmavit*: E *confirmat alter*; 250.4 *capere*: so ACγ and, in the margin, E¹; E om.; 250.5 *martires*: E *matres*; 250.6 *Ideo*: E *tales ideo*; 250.7 *spiritale*: γ *spirituale*; 250.9 *sic*: A om.; 250.10 *apocrifa*: E *ypocrifa*; 250.13 *nec*: so Eγ and, above the word, C; A, and C underdotted, *ut* (n. 11); 250.14 *omnes patroni*: E *omnis patronus*; 250.16 *nec homines … dilexerant*: A om.; 250.20 *conformiter*: γ *et formiter*; 250.20 *dei*: E *Cristi*; 250.23 *habuero*: E *habeam*; 250.24 *mortuum*: so ACγ and, in the margin, E¹; E om.; 251.1: A¹E² below the column *Miraculum Alexandri magni*; 251.2 *Israel*: so ACγ and, in the margin, E¹; E *israelem*, underdotted; 251.3 *sit*: γ om., corrected into the text by γ¹; 251.5 *beatorum*: Aγ *sanctorum*; 251.6 *sepe*: E *sic sepe*; 251.7 *iudicaverint*: E, and γ (the foot doubts it), *iudicaverunt*; 251.9 *testibus*: E om.; 251.13 *racionis et scripture*: γ *scripture et racionis*; 251.13 *sunt*: γ *fuit*; 251.16 *scelestibus*: so E; Cγ *celestibus*, A om. (n. 13); 251.17 *plus creditur hiis … Cristi*: A om.; 251.19 *fallacie*: E *false*; 251.19 *inducunt*: C *indicunt*; 251.21 *onustacionem*: E *contristacionem*; 251.22 *indebitam*: γ *indebitum*; 251.23 *dominum secularem*: E *dominis seculare*; 251.24 *complere*: C in the margin *complanare*, γ in the margin *alias complanare*, "to make plain"; 251.24 *legem*: E *templa et legem*; 251.25 *habuerit licenciam*: γ *licenciam habuerit*.
+- **Emendations (ours):** 249.5 *concessio* translated for *confessio*; 249.7 *capitali domino* for *capitali domini*; 249.11 *licenciam* for *scienciam* (nn. 6, 7). The plate confirms the print in all three. "Is" is supplied at 249.9.
+- **Print:** at 247.24 there is a comma on each side of the editor's note letter after *fundaverit*; one is kept.
+- **Editor's source notes:** 247.24 c. 8 below, and *De triplici vinculo amoris* c. 4, p. 173; 248.18 Matt. 23:24; 248.22 p. 247.2 ff.; 249.1 Arnold, *S. E. W.* III, 171, 433, 474, and I, 308, 313, *Trialogus* p. 195, *Supplementum Trialogi* p. 407 ff., and pp. 94, 137, 175 of the volume; 250.5 the crusade, May to October 1383; 250.6 Walsingham II, 88 ff.; 250.21 1 Cor. 13:2; 251.1 Arrian II, 26 ff., Diodorus XVII, 48, Plutarch, *Alexander* 26, with Droysen and Grote.
+- **Stood by rule** (both OCR witnesses garbled; the blind transcription stands; none longer than a line): 247 *III.* (heading); 248 *Iesu*, *Iesum*; 249 *Cristi. — Nec*, *Iesu*, *hereticum,*, *confirmavit.*; 251 *Iesu* (twice), *Iesum*, *licenciam*.
+- The edition prints no side-notes and sets quotations in roman; the quotation bounds in the English are ours.

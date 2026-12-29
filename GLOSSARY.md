@@ -3035,7 +3035,7 @@ otherwise.
 | subtiliare (partes, fideles) | refine | third shade of the CONTEXTUAL row: make fine by dividing; C note. Ruled 2026-12-29 (coordinator, delegated; *Ordinatione fratrum* wave 1, proposed by the translator). |
 | principium individuans | the principle of individuation | under the individuacio row. Ruled 2026-12-29 (coordinator, delegated; *Ordinatione fratrum* wave 1, proposed by the translator). |
 | vinculatus | bound | of the married man, 1 Cor. 7:27 alligatus; C note. Ruled 2026-12-29 (coordinator, delegated; *Ordinatione fratrum* wave 1, proposed by the translator). |
-| vespilio | night-robber | not the classical bearer of the dead; C note. Ruled 2026-12-29 (coordinator, delegated; *Ordinatione fratrum* wave 1, proposed by the translator). |
+| vespilio | plunderer | not the classical bearer of the dead; a robber by force (*vi spolians*, John of Garland), beside *predo* robber; C note. Ruled 2026-12-29 (coordinator, delegated; *Ordinatione fratrum* wave 1, proposed by the translator). |
 | menso | holding | a manse of land; T/C note. Ruled 2026-12-29 (coordinator, delegated; *Ordinatione fratrum* wave 1, proposed by the translator). |
 | hospites et advene | strangers and foreigners | Eph. 2:19, Douay. Ruled 2026-12-29 (coordinator, delegated; *Ordinatione fratrum* wave 1, proposed by the translator). |
 | sepes (privati ordines) | hedges | Luke 14:23, Douay; play with sepe. Ruled 2026-12-29 (coordinator, delegated; *Ordinatione fratrum* wave 1, proposed by the translator). |

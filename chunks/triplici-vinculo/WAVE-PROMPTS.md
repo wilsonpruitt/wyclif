@@ -40,7 +40,7 @@ find the claim's source and check it: work, locus, wording against Wyclif's Lati
 or any chunk. Write ONE file `chunks/triplici-vinculo/_verify/RESULTS-W.md`.
 Sources: PL TEI ~/patrologia/sources/pl/tei/*.xml (`grep -l` a distinctive phrase; Gratian = 21354.xml); Wyclif's other
 works `sources/ia-ocr/latinworksNNwycl.txt` (map: `sources/wyclif_society_archive_org.csv`; *De apostasia* = latinworks01wycl.txt,
-with its English live in `chunks/apostasia/`); Buddensieg's Introduction and page feet in `text/triplici-vinculo/apparatus.json` (by leaf = page + 119); Friedberg OCR archive.org BD1141951 / BD1141952 (`curl -sL
+with its English live in `chunks/apostasia/`); Buddensieg's Introduction and page feet in `text/triplici-vinculo/apparatus_read.json` and `text/triplici-vinculo/foot/` (by leaf = page + 119); Friedberg OCR archive.org BD1141951 / BD1141952 (`curl -sL
 https://archive.org/download/<ID>/<ID>_djvu.txt` into your scratchpad once); scripture `.venv/bin/python
 scripts/w3/bible.py "Luc 17:23"`; web: corpusthomisticum.org, Aristotle (Bekker via archive.org if perseus refuses),
 Grosseteste (Luard; Goering–Westermann *Dicta*), thelatinlibrary.com. Never grep the whole PL with -r on a broad pattern
