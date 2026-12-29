@@ -15,26 +15,22 @@ four error classes (below). Your English must survive a hostile reader with the 
 
 ## The tract
 
-*De fundacione sectarum* (Buddensieg's modern-spelt title *De religione privata I*), ed. Rudolf Buddensieg, *John Wiclif's
-Polemical Works in Latin* I (Wyclif Society, 1883), tract I, pp. 13–80, from archive.org `latinworks28wycl` (**leaf =
-page + 119**; images `text/religione-privata-1/raw/leaves/nLLLL.jpg`, p. 14 = n0133). First printed there. Sixteen chapters
-(`CAP. I.` … `CAP. XVI.`). No English translation is known.
+*De religione privata* I, "On Private Religion, I" (*religio*: a religious order's way of life; its GLOSSARY row), ed. Rudolf Buddensieg, *John Wiclif's Polemical Works in Latin* II (Wyclif Society, 1883; paging runs on from volume I), tract XIX, pp. 491–518, from archive.org `latinworks29wycl` (**leaf = page − 371**);
+p. 491 = n0120. First printed there. Eight chapters. No English translation is known. Volume I's eleven tracts (`chunks/fundatione-sectarum/` … `detectione-perfidiarum/`) go before it: same opponents, same words, same renderings.
 
-- **The argument** (Buddensieg's division, pp. 3–6): ch. I why one must speak sharply; chs. II–V what the sects are and do;
-  chs. V–XV scripture read as speaking of them, phrase by phrase: 2 Pet. 2 (V), 1 Tim. 4 (VI), 2 Tim. 3 (VII–VIII), James
-  (IX–X), 1 Peter (XI), John (XII–XIII), Jude (XIV–XV); ch. XVI answers the objection that this exposition is new, and ends
-  by asking that the sects be done away with. ⭐ **It is a running gloss:** a verse is quoted, then taken up word by word.
-  The English must let the reader hear the word return: quote the lemma in Douay's words, and where Wyclif's comment turns on
-  the Latin word against Douay's choice, follow the comment and say so in a **G** note.
-- **The date** (Buddensieg, pp. 6–7): between the end of July and Michaelmas 1383, from the Flanders crusade of Bishop
-  Despenser as news still arriving (ch. II, p. 19 *ut probabiliter creditur*; ch. VI, p. 35 *in isto bello*).
-- **Tone:** polemic against the friars, by name and with heat. Render its edge; never soften or heighten it, and never
-  endorse it in a note.
+- ⭐⭐ **WE DO NOT KNOW THAT THIS IS WYCLIF'S.** The editor calls it "the least authenticated" of the polemical writings (p. 486) and hesitates to accept it: not in the
+  Vienna catalogues, Bale or Leland; only the old index of C points to him, by an *Idem*, and the index of A lists it among pieces not his; Shirley
+  (no. 81) gave no reason. Against it: dry scholastic form, little Bible, the four sects never named. For it: some turns of style. **The
+  headnote says this plainly in its first paragraph**, and headnote and notes say "the author", never "Wyclif", for this text's voice.
+  Tract XX (*De religione privata* II) is genuine by the editor's judgment and has no real connexion with this one.
+- **The argument** (pp. 485–486): against "not every private religion has an essential defect", ten arguments (I–II); then a certain *reverendus monachus*'s eight objections
+  and the answers (III–VIII): Benedict's rule; divine inspiration; works of mercy; security of life; the prelates' state; confession to a priest of
+  another order, and penance (VI–VII); the religious state against the secular. End: Peter, Paul and all the saints reject private religions.
+- **Form:** a school disputation: number the arguments as the Latin does; GLOSSARY part C exactly (*assumptum, consequencia, minor, probacio, instancia*).
+- **The date:** without any clue (p. 486). Give none.
+- **Tone:** polemic. Never soften or heighten it, never endorse it in a note.
 
-**Seven manuscripts** (pp. 8 ff.), Vienna: **C** = 4527 (the base: its folios stand in the margin), **D** = 3930, **E** = 1337,
-**F** = 3927, **G** = 4536; Prague University Library: **α** = X. E. 9, **γ** = XI. E. 3. A raised figure is a hand (D¹ D² D³
-glossers, E¹ E² correctors, α² glosser). Class **E–F** is the careless one (E leaves out words some 50 times, F 23), and
-"neither gives in any case the true reading against the consensus of the rest" (p. 9): an EF reading alone rarely matters.
+**Three manuscripts:** **A** = Vienna 3929, **C** = 4527, **α** = Prague X. E. 9.
 
 **The page foot** (in your brief as "apparatus", READ FROM THE PLATE) has two tiers. Letters: Buddensieg's sources and notes,
 in English, with the word and line each is keyed to (`a [acute, l. 8]: see Matthew, E. W. h. u. 313`): use them for the
@@ -46,7 +42,7 @@ Works of Wyclif hitherto unprinted* (1880); *S. E. W.* = Arnold's *Select Englis
 **Variants: list, don't note.** A variant that does not change the English goes in the Transcription notes' list only
 (selected: this apparatus records every slip); a **T** note only where a reading changes or sharpens the sense. **The printed
 text governs**: `(italics in brackets)` are Buddensieg's own conjectures (say so in a T note where one matters).
-**No side-notes:** this edition prints none; its English summary (pp. 3–6) is the editor's, not reproduced; it may be cited as his
+**No side-notes:** this edition prints none; its English summary (in his Introduction to the tract) is the editor's, not reproduced; it may be cited as his
 construal ("Buddensieg's summary").
 ⚠ **Canon-law citations name the chapter by its incipit**: italicise it as a title.
 

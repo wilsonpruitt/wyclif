@@ -15,26 +15,25 @@ four error classes (below). Your English must survive a hostile reader with the 
 
 ## The tract
 
-*De fundacione sectarum* (Buddensieg's modern-spelt title *De Christo et suo adversario Antichristo*), ed. Rudolf Buddensieg, *John Wiclif's
-Polemical Works in Latin* I (Wyclif Society, 1883), tract I, pp. 13–80, from archive.org `latinworks28wycl` (**leaf =
-page + 119**; images `text/christo-et-adversario/raw/leaves/nLLLL.jpg`, p. 14 = n0133). First printed there. Sixteen chapters
-(`CAP. I.` … `CAP. XVI.`). No English translation is known.
+*De Christo et suo adversario Antichristo*, "On Christ and His Adversary Antichrist", ed. Rudolf Buddensieg, *John Wiclif's Polemical Works in Latin* II (Wyclif Society, 1883; paging runs on from volume I), tract XXIV, pp. 653–692, from archive.org `latinworks29wycl` (**leaf = page − 371**); p. 653 = n0282. First printed by
+Buddensieg himself (Gotha, 1880), then here. Fifteen chapters. No complete English translation is known. Volume I's eleven tracts (`chunks/fundatione-sectarum/` … `detectione-perfidiarum/`) go before it: same opponents, same words, same renderings.
 
-- **The argument** (Buddensieg's division, pp. 3–6): ch. I why one must speak sharply; chs. II–V what the sects are and do;
-  chs. V–XV scripture read as speaking of them, phrase by phrase: 2 Pet. 2 (V), 1 Tim. 4 (VI), 2 Tim. 3 (VII–VIII), James
-  (IX–X), 1 Peter (XI), John (XII–XIII), Jude (XIV–XV); ch. XVI answers the objection that this exposition is new, and ends
-  by asking that the sects be done away with. ⭐ **It is a running gloss:** a verse is quoted, then taken up word by word.
-  The English must let the reader hear the word return: quote the lemma in Douay's words, and where Wyclif's comment turns on
-  the Latin word against Douay's choice, follow the comment and say so in a **G** note.
-- **The date** (Buddensieg, pp. 6–7): between the end of July and Michaelmas 1383, from the Flanders crusade of Bishop
-  Despenser as news still arriving (ch. II, p. 19 *ut probabiliter creditur*; ch. VI, p. 35 *in isto bello*).
-- **Tone:** polemic against the friars, by name and with heat. Render its edge; never soften or heighten it, and never
-  endorse it in a note.
+- **The argument** (pp. 635–637): I, the Church is the community of the predestinate in three parts, triumphant, militant, *dormiens*; its unity. II–IV, the four sects
+  break that unity; the scholastic objections (is a multitude something besides its members? *omne continuum componitur ex non quantis*). V–X, four questions: is Peter
+  head of the Church? is he Christ's vicar above the others? has the pope his power from Peter? can he err? XI–XV, ⭐ **twelve contrasts of Christ and
+  the pope**, each from the gospels, and the conclusion.
+- ⭐ **Ch. II–IV are logic**: use GLOSSARY part C exactly, and the renderings of the *Logica* / *Trialogus* rows for *continuum, non quantum, aggregatum, multitudo, totum, pars*.
+  Do not smooth a hard argument: a C note says in one or two sentences what is at stake. The editor's note (p. 639 n. 2) derives the atomism from Grosseteste:
+  `editor`, `to-verify`.
+- **671, end of ch. VII: Wyclif's protestation** (that he will withdraw what is shown false), marked in the manuscripts' margins *Protestacio doctoris
+  ewangelici*: an R note. *doctor ewangelicus*, "the Evangelical Doctor", is his followers' title.
+- **The date** (pp. 637–638): end of 1383 or start of 1384: *cruciata nuper erecta* (681), those "killed in body and soul" in it (682), the pope who flees by stealth
+  (683; ⚠ flight dates nothing: GLOSSARY row *refuga*). `editor`.
+- Read-across (editor): 656 with *De detectione perfidiarum Antichristi* 380; 657 with *De fundatione sectarum* 21; 669 with *De citationibus frivolis* 549; 671 with *De
+  solutione Satanae* 392; 672 with *Trialogus* 427 (ed. Lechler).
+- **Tone:** polemic. Never soften or heighten it, never endorse it in a note.
 
-**Seven manuscripts** (pp. 8 ff.), Vienna: **C** = 4527 (the base: its folios stand in the margin), **D** = 3930, **E** = 1337,
-**F** = 3927, **G** = 4536; Prague University Library: **α** = X. E. 9, **γ** = XI. E. 3. A raised figure is a hand (D¹ D² D³
-glossers, E¹ E² correctors, α² glosser). Class **E–F** is the careless one (E leaves out words some 50 times, F 23), and
-"neither gives in any case the true reading against the consensus of the rest" (p. 9): an EF reading alone rarely matters.
+**Six manuscripts** (pp. 640–641): at Vienna **A** = 3929, **B** = 3933, **C** = 4527, **D** = 3930, **E** = 1337; at Prague **S** = III. G. 16 (chapters XI–XV only). A–E and C–D are pairs.
 
 **The page foot** (in your brief as "apparatus", READ FROM THE PLATE) has two tiers. Letters: Buddensieg's sources and notes,
 in English, with the word and line each is keyed to (`a [acute, l. 8]: see Matthew, E. W. h. u. 313`): use them for the
@@ -46,7 +45,7 @@ Works of Wyclif hitherto unprinted* (1880); *S. E. W.* = Arnold's *Select Englis
 **Variants: list, don't note.** A variant that does not change the English goes in the Transcription notes' list only
 (selected: this apparatus records every slip); a **T** note only where a reading changes or sharpens the sense. **The printed
 text governs**: `(italics in brackets)` are Buddensieg's own conjectures (say so in a T note where one matters).
-**No side-notes:** this edition prints none; its English summary (pp. 3–6) is the editor's, not reproduced; it may be cited as his
+**No side-notes:** this edition prints none; its English summary (in his Introduction to the tract) is the editor's, not reproduced; it may be cited as his
 construal ("Buddensieg's summary").
 ⚠ **Canon-law citations name the chapter by its incipit**: italicise it as a title.
 
