@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=unde		1	accept
+1	THIN	latinworks28wycl=qiiidam		1	plate
+8	R5	latinworks28wycl=sigillacionem | johnwiclifspole01wyclgoog=aigillacioneni | tesseract=sigillacionem		3	plate
+17	R3	latinworks28wycl=sit | johnwiclifspole01wyclgoog=it | tesseract=sit		3	plate
+44	R3	latinworks28wycl=signis | johnwiclifspole01wyclgoog=signi | tesseract=signis		3	plate
+45	R4	latinworks28wycl=10 | johnwiclifspole01wyclgoog=40n | tesseract=∅		3	plate
+63	R3	latinworks28wycl=onerosi | johnwiclifspole01wyclgoog=onero | tesseract=onerosi		3	plate
+71	THIN	latinworks28wycl=introducunt | tesseract=introducunt		2	plate
+72	THIN	latinworks28wycl=et | tesseract=et		2	plate
+73	THIN	latinworks28wycl=uel | tesseract=uel		2	plate
+76	DEL	latinworks28wycl=34 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+100	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate
+111	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristui | tesseract=cristus		3	plate
+112	R5	latinworks28wycl=facilitauit | johnwiclifspole01wyclgoog=facilitauit | tesseract=facilitauit		3	plate
+147	R3	latinworks28wycl=ut | johnwiclifspole01wyclgoog=ui | tesseract=ut		3	plate
+153	R5	latinworks28wycl=sarum40r | johnwiclifspole01wyclgoog=sarum | tesseract=sarum		3	plate
+161	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+216	EDGE	latinworks28wycl=horas | tesseract=horas		2	accept

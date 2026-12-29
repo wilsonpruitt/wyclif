@@ -1,0 +1,9 @@
+pos	rule	forms	support	voters	resolution
+11	R3	latinworks28wycl=nec | johnwiclifspole01wyclgoog=nec | tesseract=nee		3	plate
+41	DEL	latinworks28wycl=31 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+63	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+97	R3	latinworks28wycl=dominiis | johnwiclifspole01wyclgoog=dominiis | tesseract=dominis		3	plate
+155	HEAD	CAP. III.1			plate
+165	R3	latinworks28wycl=crimine | johnwiclifspole01wyclgoog=crimine | tesseract=erimine		3	plate
+195	DEL	latinworks28wycl=a | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+214	R3	latinworks28wycl=alii | johnwiclifspole01wyclgoog=alii | tesseract=ali		3	plate

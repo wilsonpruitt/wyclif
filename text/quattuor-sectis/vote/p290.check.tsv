@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=de | tesseract=de		2	accept
+1	EDGE	latinworks28wycl=quatuor | tesseract=quatuor		2	accept
+2	EDGE	latinworks28wycl=sectis | tesseract=sectis		2	accept
+10	R5	latinworks28wycl=pilexct | johnwiclifspole01wyclgoog=pilexct | tesseract=pilexet		3	plate
+11	R5	latinworks28wycl=sutrcatat | johnwiclifspole01wyclgoog=sutrcatat | tesseract=sutreatat		3	plate
+13	R5	latinworks28wycl=orquaut | johnwiclifspole01wyclgoog=orquaut | tesseract=orquaut		3	plate
+14	R5	latinworks28wycl=seicts | johnwiclifspole01wyclgoog=seicts | tesseract=seiets		3	plate
+15	R5	latinworks28wycl=liuenols | johnwiclifspole01wyclgoog=liuenols | tesseract=liuenols		3	plate
+17	R5	latinworks28wycl=oeurm | johnwiclifspole01wyclgoog=oeurm | tesseract=oeurm		3	plate
+18	R5	latinworks28wycl=buerirros | johnwiclifspole01wyclgoog=buerirros | tesseract=buerirros		3	plate
+19	R5	latinworks28wycl=eclsiece | johnwiclifspole01wyclgoog=eclsiece | tesseract=eclsiece		3	plate
+20	R5	latinworks28wycl=feinticuis | johnwiclifspole01wyclgoog=feinticuis | tesseract=feinticuis		3	plate
+21	R5	latinworks28wycl=diesut | johnwiclifspole01wyclgoog=diesut | tesseract=diesut		3	plate
+22	R5	latinworks28wycl=mgiastaro | johnwiclifspole01wyclgoog=mgiastaro | tesseract=mgiastaro		3	plate
+23	R5	latinworks28wycl=haionem | johnwiclifspole01wyclgoog=haionem | tesseract=haionem		3	plate
+24	THIN	latinworks28wycl=wcliffem		1	plate

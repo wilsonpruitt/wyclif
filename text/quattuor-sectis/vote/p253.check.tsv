@@ -1,0 +1,14 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=conuersacione | tesseract=conuersacione		2	accept
+1	EDGE	latinworks28wycl=subdola | tesseract=subdola		2	accept
+63	R3	latinworks28wycl=dyaboli | johnwiclifspole01wyclgoog=diaboli | tesseract=dyaboli		3	plate
+81	R2	latinworks28wycl=colligendum | johnwiclifspole01wyclgoog=collicum | tesseract=oolligendum		3	accept
+82	R2	latinworks28wycl=cum | johnwiclifspole01wyclgoog=∅ | tesseract=cum		3	accept
+101	R3	latinworks28wycl=nec | johnwiclifspole01wyclgoog=nec | tesseract=nee		3	plate
+116	R5	latinworks28wycl=ypocriticis | johnwiclifspole01wyclgoog=ypocriticis | tesseract=ypocriticis		3	plate
+159	R5	latinworks28wycl=nephanda | johnwiclifspole01wyclgoog=nephanda | tesseract=nephanda		3	plate
+169	R3	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=tunc | tesseract=tune		3	plate
+175	R5	latinworks28wycl=wlgares | johnwiclifspole01wyclgoog=wlgares | tesseract=wlgares		3	plate
+192	R5	latinworks28wycl=thezaurus | johnwiclifspole01wyclgoog=thezaurus | tesseract=thezaurus		3	plate
+199	R5	latinworks28wycl=subuersiuus | johnwiclifspole01wyclgoog=subuersiuus | tesseract=subuersiuus		3	plate
+213	R5	latinworks28wycl=thezaurus | johnwiclifspole01wyclgoog=thezaurus | tesseract=thezaurus		3	plate

@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+0	HEAD	CAP. X.1			plate
+7	R4	latinworks28wycl=raateriam | johnwiclifspole01wyclgoog=raateriam | tesseract=materiam		3	plate
+10	R3	latinworks28wycl=solum | johnwiclifspole01wyclgoog=bolum | tesseract=solum		3	plate
+44	R5	latinworks28wycl=exhonerant | johnwiclifspole01wyclgoog=exhonerant | tesseract=exhonerant		3	plate
+89	R4a	latinworks28wycl=luc | johnwiclifspole01wyclgoog=luc | tesseract=lue		3	accept
+127	R3	latinworks28wycl=hinc | johnwiclifspole01wyclgoog=hinc | tesseract=hine		3	plate
+128	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+138	R5	latinworks28wycl=cesari | johnwiclifspole01wyclgoog=cesari | tesseract=cesari		3	plate
+139	R2	latinworks28wycl=non | johnwiclifspole01wyclgoog=non | tesseract=mon		3	accept
+176	THIN	latinworks28wycl=blasphemum | tesseract=blasphemum		2	plate
+177	THIN	latinworks28wycl=dominium | tesseract=dominium		2	plate
+178	THIN	latinworks28wycl=14 | tesseract=7		2	plate
+182	R2	latinworks28wycl=deum | johnwiclifspole01wyclgoog=deura | tesseract=deum		3	accept
+197	EDGE	latinworks28wycl=militantis | tesseract=militantis		2	accept

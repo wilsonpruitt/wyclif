@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=iudeorum		1	accept
+1	EDGE	latinworks28wycl=et		1	accept
+2	THIN	latinworks28wycl=inridelium		1	plate
+10	R4a	latinworks28wycl=docta | johnwiclifspole01wyclgoog=doeta | tesseract=doeta		3	accept
+14	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo		3	plate
+17	R5	latinworks28wycl=mititatem | johnwiclifspole01wyclgoog=mititatem | tesseract=mititatem		3	plate
+33	R2	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=timc | tesseract=tunc		3	accept
+59	R4a	latinworks28wycl=continuandum | johnwiclifspole01wyclgoog=eontinuandum | tesseract=eontinuandum		3	accept
+63	R3	latinworks28wycl=xee | johnwiclifspole01wyclgoog=nec | tesseract=nee		3	plate
+80	THIN	latinworks28wycl=inuiscferiatas | tesseract=inuisceriatas		2	plate
+81	THIN	latinworks28wycl=auaricia | tesseract=auaricia		2	plate
+82	THIN	latinworks28wycl=est | tesseract=est		2	plate
+128	R5	latinworks28wycl=dampnificantur | johnwiclifspole01wyclgoog=dampnificantur | tesseract=dampnificantur		3	plate
+164	R5	latinworks28wycl=gildis | johnwiclifspole01wyclgoog=gildis | tesseract=gildis		3	plate

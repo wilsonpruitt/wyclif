@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+15	R5	latinworks28wycl=anticristis | johnwiclifspole01wyclgoog=anticrigtis | tesseract=anticristis		3	plate
+23	R2	latinworks28wycl=stabiliri | johnwiclifspole01wyclgoog=bubiliri | tesseract=stabilinii		3	accept
+49	R5	latinworks28wycl=thezaurum | johnwiclifspole01wyclgoog=thezaurum | tesseract=thezaurum		3	plate
+59	R3	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=tune | tesseract=tune		3	plate
+63	R5	latinworks28wycl=thezauri | johnwiclifspole01wyclgoog=thezauri | tesseract=thezauri		3	plate
+71	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+85	R5	latinworks28wycl=anticristiuis | johnwiclifspole01wyclgoog=anticristiuis | tesseract=antieristiuis		3	plate
+88	DEL	latinworks28wycl=42 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+93	DEL	latinworks28wycl=k | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+96	R3	latinworks28wycl=pauperes | johnwiclifspole01wyclgoog=paupere | tesseract=pauperes		3	plate
+108	HEAD	CAR IV|			plate
+118	R2	latinworks28wycl=particuiis | johnwiclifspole01wyclgoog=partipug | tesseract=particulis		3	accept
+129	R2	latinworks28wycl=anglia | johnwiclifspole01wyclgoog=aniia | tesseract=anglia		3	accept
+147	R3	latinworks28wycl=seculares | johnwiclifspole01wyclgoog=seculare | tesseract=seculares		3	plate
+167	DEL	latinworks28wycl=a | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+169	R3	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=tunc | tesseract=tune		3	plate
+192	EDGE	latinworks28wycl=conscienciam		1	accept

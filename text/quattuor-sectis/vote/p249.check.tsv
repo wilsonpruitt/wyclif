@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+9	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cuin | tesseract=eum		3	plate
+41	R3	latinworks28wycl=iecerit | johnwiclifspole01wyclgoog=fecerit | tesseract=fecerit		3	plate
+59	R5	latinworks28wycl=forisfacit | johnwiclifspole01wyclgoog=forisfacit | tesseract=forisfacit		3	plate
+83	R2	latinworks28wycl=deus | johnwiclifspole01wyclgoog=uieus | tesseract=deus		3	accept
+90	DEL	latinworks28wycl=2y | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+107	R5	latinworks28wycl=forisfacere | johnwiclifspole01wyclgoog=forisfacere | tesseract=forisfacere		3	plate
+111	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+130	R2	latinworks28wycl=stulte | johnwiclifspole01wyclgoog=8tidte | tesseract=stulte		3	accept
+138	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+156	R3	latinworks28wycl=xec | johnwiclifspole01wyclgoog=nec | tesseract=cristi		3	plate
+167	R2	latinworks28wycl=dicimt | johnwiclifspole01wyclgoog=dicunt | tesseract=dieunt		3	accept
+185	R2	latinworks28wycl=aliarum | johnwiclifspole01wyclgoog=alianun | tesseract=aliarum		3	accept
+195	R2	latinworks28wycl=errorem | johnwiclifspole01wyclgoog=∅ | tesseract=errorem		3	accept
+201	R2	latinworks28wycl=eonfirrnaeioni5 | johnwiclifspole01wyclgoog=confirmacioni | tesseract=confirmacioni		3	accept
+203	R4a	latinworks28wycl=iesu | johnwiclifspole01wyclgoog=lesu | tesseract=iesu		3	accept
+220	THIN	latinworks28wycl=heretieum		1	plate
+221	EDGE	latinworks28wycl=quod		1	accept
+222	EDGE	latinworks28wycl=alius		1	accept
+223	THIN	latinworks28wycl=eonfirmauit52		1	plate

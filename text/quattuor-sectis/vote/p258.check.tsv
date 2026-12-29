@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=enim		1	accept
+1	THIN	latinworks28wycl=ieruntii		1	plate
+2	THIN	latinworks28wycl=eeteri		1	plate
+8	R5	latinworks28wycl=petrum | johnwiclifspole01wyclgoog=petrum | tesseract=petrum		3	plate
+20	R2	latinworks28wycl=l | johnwiclifspole01wyclgoog=1 | tesseract=1		3	accept
+22	R4	latinworks28wycl=2f | johnwiclifspole01wyclgoog=∅ | tesseract=27		3	plate
+37	R4	latinworks28wycl=34 | johnwiclifspole01wyclgoog=nirais | tesseract=∅		3	plate
+38	R2	latinworks28wycl=nimis | johnwiclifspole01wyclgoog=∅ | tesseract=nimis		3	accept
+102	R2	latinworks28wycl=oidera | johnwiclifspole01wyclgoog=opera | tesseract=opera		3	accept
+121	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+124	R3	latinworks28wycl=107 | johnwiclifspole01wyclgoog=10 | tesseract=10		3	plate
+144	DEL	latinworks28wycl=4 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+189	R2	latinworks28wycl=contingit | johnwiclifspole01wyclgoog=continiritcommunius | tesseract=contingit		3	accept
+190	R2	latinworks28wycl=communius | johnwiclifspole01wyclgoog=∅ | tesseract=communius		3	accept
+239	R3	latinworks28wycl=aliis | johnwiclifspole01wyclgoog=aliis | tesseract=alus		3	plate
+241	R2	latinworks28wycl=iudicandum | johnwiclifspole01wyclgoog=iudi3 | tesseract=iudicandum		3	accept
+263	EDGE	latinworks28wycl=officium		1	accept
+264	EDGE	latinworks28wycl=sibi		1	accept
+265	EDGE	latinworks28wycl=datum		1	accept

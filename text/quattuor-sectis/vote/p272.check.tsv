@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+1	R5	latinworks28wycl=symoniis | johnwiclifspole01wyclgoog=symoniis | tesseract=symoniis		3	plate
+20	R2	latinworks28wycl=tamen | johnwiclifspole01wyclgoog=taraen | tesseract=tamen		3	accept
+71	R2	latinworks28wycl=est | johnwiclifspole01wyclgoog=cr | tesseract=est		3	accept
+86	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=w | tesseract=et		3	accept
+109	THIN	latinworks28wycl=nec | tesseract=nee		2	plate
+110	THIN	latinworks28wycl=populi | tesseract=populi		2	plate
+120	R5	latinworks28wycl=hincinde | johnwiclifspole01wyclgoog=hincinde | tesseract=hincinde		3	plate
+133	R3	latinworks28wycl=deus | johnwiclifspole01wyclgoog=deua | tesseract=deus		3	plate
+144	DEL	latinworks28wycl=49 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+145	DEL	latinworks28wycl=m | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+153	R3	latinworks28wycl=mortuum | johnwiclifspole01wyclgoog=mortuura | tesseract=mortuum		3	plate
+158	R2	latinworks28wycl=in5i | johnwiclifspole01wyclgoog=in | tesseract=in		3	accept
+163	R2	latinworks28wycl=summum | johnwiclifspole01wyclgoog=sumraura | tesseract=summum		3	accept
+172	R3	latinworks28wycl=conglobatis | johnwiclifspole01wyclgoog=conglobati | tesseract=conglobatis		3	plate
+189	EDGE	latinworks28wycl=ac | johnwiclifspole01wyclgoog=ac		2	accept
+190	EDGE	latinworks28wycl=si | johnwiclifspole01wyclgoog=si		2	accept
+191	EDGE	latinworks28wycl=crederent		1	accept

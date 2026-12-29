@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=conformius | johnwiclifspole01wyclgoog=conformius		2	accept
+15	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+17	DEL	latinworks28wycl=14 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+34	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+35	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+60	R3	latinworks28wycl=iudeis | johnwiclifspole01wyclgoog=ludeis | tesseract=iudeis		3	plate
+61	R3	latinworks28wycl=si | johnwiclifspole01wyclgoog=si | tesseract=i		3	plate
+78	R2	latinworks28wycl=possunt | johnwiclifspole01wyclgoog=possimt | tesseract=possunt		3	accept
+113	R2	latinworks28wycl=impa | johnwiclifspole01wyclgoog=papa | tesseract=papa		3	accept
+122	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+156	DEL	latinworks28wycl=23 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+184	R3	latinworks28wycl=dyabolus | johnwiclifspole01wyclgoog=diabolus | tesseract=dyabolus		3	plate
+193	DEL	latinworks28wycl=e | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+218	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+221	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate

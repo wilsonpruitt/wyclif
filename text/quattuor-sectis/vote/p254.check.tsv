@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=et		1	accept
+1	EDGE	latinworks28wycl=per		1	accept
+2	EDGE	latinworks28wycl=hoc		1	accept
+3	EDGE	latinworks28wycl=patet | johnwiclifspole01wyclgoog=patet		2	accept
+4	EDGE	latinworks28wycl=ad | johnwiclifspole01wyclgoog=ad		2	accept
+5	EDGE	latinworks28wycl=excusacionem | johnwiclifspole01wyclgoog=excusacionem		2	accept
+20	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+44	R5	latinworks28wycl=condempnarunt | johnwiclifspole01wyclgoog=condempnanmt | tesseract=condempnarunt		3	plate
+121	R5	latinworks28wycl=parochiali | johnwiclifspole01wyclgoog=parochiali | tesseract=parochiali		3	plate
+132	THIN	latinworks28wycl=parochianis3 | tesseract=parochianis		2	plate
+133	THIN	latinworks28wycl=corruenda | tesseract=corruenda		2	plate
+168	R5	latinworks28wycl=cium | johnwiclifspole01wyclgoog=cium | tesseract=cium		3	plate
+179	R3	latinworks28wycl=regulas | johnwiclifspole01wyclgoog=regulai | tesseract=regulas		3	plate
+181	R2	latinworks28wycl=querimt | johnwiclifspole01wyclgoog=querunt | tesseract=querunt		3	accept
+195	R3	latinworks28wycl=cristi | johnwiclifspole01wyclgoog=cristi | tesseract=crist		3	plate

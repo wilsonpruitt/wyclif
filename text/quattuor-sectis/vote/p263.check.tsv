@@ -1,0 +1,22 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=secundum		1	accept
+1	EDGE	latinworks28wycl=usum		1	accept
+2	EDGE	latinworks28wycl=ecclesie		1	accept
+3	EDGE	latinworks28wycl=iu		1	accept
+16	R5	latinworks28wycl=placencius | johnwiclifspole01wyclgoog=placencius | tesseract=placencius		3	plate
+31	R3	latinworks28wycl=graue | johnwiclifspole01wyclgoog=iraue | tesseract=graue		3	plate
+44	R2	latinworks28wycl=fuerunt | johnwiclifspole01wyclgoog=fuenint | tesseract=fuerunt		3	accept
+101	DEL	latinworks28wycl=53 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+108	R3	latinworks28wycl=loci | johnwiclifspole01wyclgoog=ci | tesseract=loei		3	plate
+117	R2	latinworks28wycl=see5i | johnwiclifspole01wyclgoog=nec | tesseract=nec		3	accept
+121	DEL	latinworks28wycl=55 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+128	R2	latinworks28wycl=suis | johnwiclifspole01wyclgoog=osiiifl | tesseract=suis		3	accept
+158	R4a	latinworks28wycl=iesum | johnwiclifspole01wyclgoog=lesum | tesseract=iesum		3	accept
+159	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+165	R2	latinworks28wycl=eerii0 | johnwiclifspole01wyclgoog=cleri | tesseract=cleri		3	accept
+171	R5	latinworks28wycl=hillatores | johnwiclifspole01wyclgoog=hillatores | tesseract=hillatores		3	plate
+174	R2	latinworks28wycl=mtrodueimt | johnwiclifspole01wyclgoog=introducunt | tesseract=introducunt		3	accept
+179	R2	latinworks28wycl=fingimt | johnwiclifspole01wyclgoog=fingunt | tesseract=fingunt		3	accept
+198	R5	latinworks28wycl=persecuntur | johnwiclifspole01wyclgoog=persecuntur | tesseract=persecuntur		3	plate
+210	R5	latinworks28wycl=petrus | johnwiclifspole01wyclgoog=petrus | tesseract=petrus		3	plate
+217	R5	latinworks28wycl=reconuersaretur | johnwiclifspole01wyclgoog=reconuersaretur | tesseract=reconuersaretur		3	plate

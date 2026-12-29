@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=huic | johnwiclifspole01wyclgoog=huic		2	accept
+7	R3	latinworks28wycl=iu | johnwiclifspole01wyclgoog=in | tesseract=in		3	plate
+9	R3	latinworks28wycl=confirmacioue | johnwiclifspole01wyclgoog=confirmacione | tesseract=confirmacione		3	plate
+21	R5	latinworks28wycl=detolleretur13 | johnwiclifspole01wyclgoog=detolleretur | tesseract=detolleretur		3	plate
+31	R3	latinworks28wycl=iro | johnwiclifspole01wyclgoog=pro | tesseract=pro		3	plate
+58	R5	latinworks28wycl=repertet | johnwiclifspole01wyclgoog=repertet | tesseract=repertet		3	plate
+126	R3	latinworks28wycl=statu | johnwiclifspole01wyclgoog=itatu | tesseract=statu		3	plate
+133	R2	latinworks28wycl=terminanda | johnwiclifspole01wyclgoog=ter5 | tesseract=terminanda		3	accept
+155	R5	latinworks28wycl=hospitalarii | johnwiclifspole01wyclgoog=hospitalarii | tesseract=hospitalarii		3	plate
+158	R4	latinworks28wycl=templarii | johnwiclifspole01wyclgoog=templarii | tesseract=templari		3	plate
+165	R2	latinworks28wycl=gerunt | johnwiclifspole01wyclgoog=genmt | tesseract=gerunt		3	accept
+168	R5	latinworks28wycl=hospitalarie | johnwiclifspole01wyclgoog=hospitalarie | tesseract=hospitalarie		3	plate
+172	R2	latinworks28wycl=hom | johnwiclifspole01wyclgoog=boni | tesseract=boni		3	accept
+176	R3	latinworks28wycl=ac | johnwiclifspole01wyclgoog=ac | tesseract=ae		3	plate

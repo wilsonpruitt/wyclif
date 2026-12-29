@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks28wycl=uude		1	plate
+5	R5	latinworks28wycl=maccabeis | johnwiclifspole01wyclgoog=maccabeis | tesseract=maccabeis		3	plate
+15	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+32	R2	latinworks28wycl=xon | johnwiclifspole01wyclgoog=non | tesseract=non		3	accept
+50	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+68	R2	latinworks28wycl=secularium | johnwiclifspole01wyclgoog=iicuarium | tesseract=secularium		3	accept
+70	R2	latinworks28wycl=anxea20 | johnwiclifspole01wyclgoog=antea | tesseract=antea		3	accept
+99	R2	latinworks28wycl=ii | johnwiclifspole01wyclgoog=ii | tesseract=∅		3	accept
+118	R5	latinworks28wycl=canonizauit | johnwiclifspole01wyclgoog=canonizauit | tesseract=canonizauit		3	plate
+129	R5	latinworks28wycl=wlgaris | johnwiclifspole01wyclgoog=wlgaris | tesseract=wlgaris		3	plate
+160	R2	latinworks28wycl=est | johnwiclifspole01wyclgoog=eift | tesseract=est		3	accept
+177	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo		3	plate
+183	R3	latinworks28wycl=sua | johnwiclifspole01wyclgoog=eua | tesseract=sua		3	plate
+224	R5	latinworks28wycl=wlgares | johnwiclifspole01wyclgoog=wlgares | tesseract=wlgares		3	plate

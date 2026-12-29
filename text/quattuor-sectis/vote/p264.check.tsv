@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=prouincias		1	accept
+1	EDGE	latinworks28wycl=cristianismi		1	accept
+2	THIN	latinworks28wycl=noii		1	plate
+7	R3	latinworks28wycl=cnm | johnwiclifspole01wyclgoog=cum | tesseract=5		3	plate
+16	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+21	R4a	latinworks28wycl=iudam | johnwiclifspole01wyclgoog=ludam | tesseract=iudam		3	accept
+23	R3	latinworks28wycl=ier | johnwiclifspole01wyclgoog=per | tesseract=per		3	plate
+38	R2	latinworks28wycl=2er | johnwiclifspole01wyclgoog=per | tesseract=per		3	accept
+40	R5	latinworks28wycl=ypocriticum | johnwiclifspole01wyclgoog=ypocriticum | tesseract=ypocritieum		3	plate
+61	R5	latinworks28wycl=immediacius | johnwiclifspole01wyclgoog=immediacius | tesseract=immediacius		3	plate
+65	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+79	HEAD	rAP. VII.1			plate
+100	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo		3	plate
+101	R3	latinworks28wycl=nec | johnwiclifspole01wyclgoog=nec | tesseract=nee		3	plate
+133	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo		3	plate
+146	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo		3	plate
+169	R3	latinworks28wycl=407 | johnwiclifspole01wyclgoog=40 | tesseract=407		3	plate

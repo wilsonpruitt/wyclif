@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+8	R5	latinworks28wycl=tractantandum | johnwiclifspole01wyclgoog=tractantandum | tesseract=tractantandum		3	plate
+20	HEAD	rjp. VIII.1			plate
+42	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo		3	plate
+69	R2	latinworks28wycl=umo | johnwiclifspole01wyclgoog=ymo | tesseract=ymo		3	accept
+74	R2	latinworks28wycl=studtiu | johnwiclifspole01wyclgoog=studiis | tesseract=studiis		3	accept
+83	DEL	latinworks28wycl=7 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+86	R5	latinworks28wycl=cantarie57 | johnwiclifspole01wyclgoog=cantarie | tesseract=cantarie		3	plate
+108	R5	latinworks28wycl=burgenses | johnwiclifspole01wyclgoog=burgenses | tesseract=burgenses		3	plate
+111	EDGE	latinworks28wycl=cantarias | johnwiclifspole01wyclgoog=cantarias		2	accept
+112	EDGE	latinworks28wycl=huiusmodi | johnwiclifspole01wyclgoog=huiusmodi		2	accept
+113	THIN	latinworks28wycl=fundauerunt1		1	plate

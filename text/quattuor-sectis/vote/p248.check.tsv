@@ -1,0 +1,155 @@
+pos	rule	forms	support	voters	resolution
+4	R2	latinworks28wycl=uel | johnwiclifspole01wyclgoog=yel | tesseract=uel		3	accept
+25	R5	latinworks28wycl=aliomodo | johnwiclifspole01wyclgoog=aliomodo | tesseract=aliomodo		3	plate
+26	R2	latinworks28wycl=magis | johnwiclifspole01wyclgoog=magb | tesseract=magis		3	accept
+45	R5	latinworks28wycl=hee | johnwiclifspole01wyclgoog=hee | tesseract=hee		3	plate
+54	DEL	latinworks28wycl=7 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+102	R3	latinworks28wycl=apostolicos2i | johnwiclifspole01wyclgoog=apostolicos | tesseract=apostolico		3	plate
+112	R3	latinworks28wycl=alii | johnwiclifspole01wyclgoog=alii | tesseract=ali		3	plate
+125	R3	latinworks28wycl=ini | johnwiclifspole01wyclgoog=in | tesseract=in		3	plate
+140	R5	latinworks28wycl=regulatores | johnwiclifspole01wyclgoog=regulatores | tesseract=regulatores		3	plate
+167	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+171	R4	latinworks28wycl=con20 | johnwiclifspole01wyclgoog=con | tesseract=consclenciam		3	plate
+172	R2	latinworks28wycl=scienciam | johnwiclifspole01wyclgoog=scienciam | tesseract=∅		3	accept
+222	R4	latinworks28wycl=timue25 | johnwiclifspole01wyclgoog=timue5 | tesseract=timuerunt		3	plate
+223	R6	latinworks28wycl=runt | johnwiclifspole01wyclgoog=runt | tesseract=∅		3	plate
+237	R3	latinworks28wycl=timenti | johnwiclifspole01wyclgoog=timent | tesseract=timent5		3	plate
+242	THIN	latinworks28wycl=iesu | tesseract=iesu		2	plate
+243	EDGE	latinworks28wycl=cristi | tesseract=cristi		2	accept
+244	THIN	latinworks28wycl=b | tesseract=b		2	plate
+245	THIN	latinworks28wycl=cp		1	plate
+246	EDGE	latinworks28wycl=matth		1	accept
+247	EDGE	latinworks28wycl=23		1	accept
+248	EDGE	latinworks28wycl=24		1	accept
+249	THIN	latinworks28wycl=c		1	plate
+250	EDGE	latinworks28wycl=ep | tesseract=ep		2	accept
+251	THIN	latinworks28wycl=aboue | tesseract=aboue		2	plate
+252	THIN	latinworks28wycl=p | tesseract=p		2	plate
+253	EDGE	latinworks28wycl=247 | tesseract=247		2	accept
+254	THIN	latinworks28wycl=12 | tesseract=9		2	plate
+255	THIN	latinworks28wycl=ff | tesseract=ff		2	plate
+256	THIN	latinworks28wycl=3 | tesseract=∅		2	plate
+257	EDGE	latinworks28wycl=fuerunt | tesseract=fuerunt		2	accept
+258	THIN	latinworks28wycl=c | tesseract=c		2	plate
+259	EDGE	latinworks28wycl=fuerint | tesseract=fuerint		2	accept
+260	THIN	latinworks28wycl=aie | tesseract=ae		2	plate
+261	THIN	latinworks28wycl=om | tesseract=om		2	plate
+262	THIN	latinworks28wycl=y | tesseract=y		2	plate
+263	THIN	latinworks28wycl=i | tesseract=7		2	plate
+264	EDGE	latinworks28wycl=uirtuosi | tesseract=uirtuosi		2	accept
+265	THIN	latinworks28wycl=gr | tesseract=gr		2	plate
+266	THIN	latinworks28wycl=c | tesseract=c		2	plate
+267	EDGE	latinworks28wycl=et | tesseract=et		2	accept
+268	THIN	latinworks28wycl=d | tesseract=d		2	plate
+269	THIN	latinworks28wycl=f | tesseract=f		2	plate
+270	THIN	latinworks28wycl=uic | tesseract=uie		2	plate
+271	EDGE	latinworks28wycl=ace | tesseract=ace		2	accept
+272	THIN	latinworks28wycl=om | tesseract=om		2	plate
+273	THIN	latinworks28wycl=y | tesseract=y		2	plate
+274	EDGE	latinworks28wycl=liberum | tesseract=liberum		2	accept
+275	THIN	latinworks28wycl=cey | tesseract=cey		2	plate
+276	THIN	latinworks28wycl=liberuntur		1	plate
+277	EDGE	latinworks28wycl=a		1	accept
+278	EDGE	latinworks28wycl=6		1	accept
+279	EDGE	latinworks28wycl=arceantur | tesseract=arceantur		2	accept
+280	THIN	latinworks28wycl=ae | tesseract=4e		2	plate
+281	THIN	latinworks28wycl=arceaturi | tesseract=arceaturi		2	plate
+282	EDGE	latinworks28wycl=cy | tesseract=cy		2	accept
+283	THIN	latinworks28wycl=7 | tesseract=∅		2	plate
+284	EDGE	latinworks28wycl=racionem | tesseract=racionem		2	accept
+285	THIN	latinworks28wycl=cmy		1	plate
+286	EDGE	latinworks28wycl=racioni		1	accept
+287	EDGE	latinworks28wycl=a		1	accept
+288	EDGE	latinworks28wycl=8		1	accept
+289	EDGE	latinworks28wycl=esset | tesseract=esset		2	accept
+290	THIN	latinworks28wycl=ciey		1	plate
+291	EDGE	latinworks28wycl=est		1	accept
+292	EDGE	latinworks28wycl=a		1	accept
+293	EDGE	latinworks28wycl=9		1	accept
+294	EDGE	latinworks28wycl=sensui		1	accept
+295	EDGE	latinworks28wycl=acy		1	accept
+296	EDGE	latinworks28wycl=sensu | tesseract=sensu		2	accept
+297	THIN	latinworks28wycl=ie | tesseract=e		2	plate
+298	EDGE	latinworks28wycl=in | tesseract=in		2	accept
+299	THIN	latinworks28wycl=aie | tesseract=ae		2	plate
+300	EDGE	latinworks28wycl=is | tesseract=is		2	accept
+301	THIN	latinworks28wycl=adcl | tesseract=add		2	plate
+302	EDGE	latinworks28wycl=in | tesseract=in		2	accept
+303	EDGE	latinworks28wycl=mar | tesseract=mar		2	accept
+304	EDGE	latinworks28wycl=quod | tesseract=quod		2	accept
+305	EDGE	latinworks28wycl=est | tesseract=est		2	accept
+306	EDGE	latinworks28wycl=uere | tesseract=uere		2	accept
+307	EDGE	latinworks28wycl=monachus | tesseract=monachus		2	accept
+308	EDGE	latinworks28wycl=et | tesseract=et		2	accept
+309	EDGE	latinworks28wycl=canonicus | tesseract=canonicus		2	accept
+310	EDGE	latinworks28wycl=regularis | tesseract=regularis		2	accept
+311	THIN	latinworks28wycl=aie2		1	plate
+312	EDGE	latinworks28wycl=10		1	accept
+313	THIN	latinworks28wycl=u | tesseract=u		2	plate
+314	THIN	latinworks28wycl=p | tesseract=p		2	plate
+315	THIN	latinworks28wycl=acy | tesseract=ue		2	plate
+316	THIN	latinworks28wycl=p | tesseract=∅		2	plate
+317	THIN	latinworks28wycl=u | tesseract=∅		2	plate
+318	THIN	latinworks28wycl=ie | tesseract=∅		2	plate
+319	EDGE	latinworks28wycl=in | tesseract=in		2	accept
+320	THIN	latinworks28wycl=c | tesseract=c		2	plate
+321	EDGE	latinworks28wycl=is | tesseract=is		2	accept
+322	THIN	latinworks28wycl=adcl		1	plate
+323	THIN	latinworks28wycl=inmar		1	plate
+324	EDGE	latinworks28wycl=monachus | tesseract=monachus		2	accept
+325	EDGE	latinworks28wycl=canonicus | tesseract=canonicus		2	accept
+326	EDGE	latinworks28wycl=regularis | tesseract=regularis		2	accept
+327	THIN	latinworks28wycl=c1 | tesseract=c		2	plate
+328	THIN	latinworks28wycl=11 | tesseract=∅		2	plate
+329	EDGE	latinworks28wycl=apostolicos | tesseract=apostolicos		2	accept
+330	THIN	latinworks28wycl=cey | tesseract=cey		2	plate
+331	EDGE	latinworks28wycl=apostolicas		1	accept
+332	EDGE	latinworks28wycl=a		1	accept
+333	EDGE	latinworks28wycl=12		1	accept
+334	EDGE	latinworks28wycl=in | tesseract=in		2	accept
+335	EDGE	latinworks28wycl=cy | tesseract=cy		2	accept
+336	THIN	latinworks28wycl=om | tesseract=om		2	plate
+337	THIN	latinworks28wycl=aie		1	plate
+338	EDGE	latinworks28wycl=13		1	accept
+339	EDGE	latinworks28wycl=scripture		1	accept
+340	THIN	latinworks28wycl=screacie		1	plate
+341	EDGE	latinworks28wycl=sacris | tesseract=sacris		2	accept
+342	THIN	latinworks28wycl=y | tesseract=y		2	plate
+343	THIN	latinworks28wycl=14 | tesseract=∅		2	plate
+344	EDGE	latinworks28wycl=mouerent | tesseract=mouerent		2	accept
+345	THIN	latinworks28wycl=ciey		1	plate
+346	EDGE	latinworks28wycl=moneret		1	accept
+347	EDGE	latinworks28wycl=a		1	accept
+348	EDGE	latinworks28wycl=15		1	accept
+349	EDGE	latinworks28wycl=est | tesseract=est		2	accept
+350	EDGE	latinworks28wycl=su | tesseract=su		2	accept
+351	THIN	latinworks28wycl=ac | tesseract=4c		2	plate
+352	EDGE	latinworks28wycl=su | tesseract=su		2	accept
+353	EDGE	latinworks28wycl=est | tesseract=est		2	accept
+354	THIN	latinworks28wycl=y | tesseract=y		2	plate
+355	EDGE	latinworks28wycl=est | tesseract=est		2	accept
+356	EDGE	latinworks28wycl=su | tesseract=su		2	accept
+357	EDGE	latinworks28wycl=propositum | tesseract=propositum		2	accept
+358	THIN	latinworks28wycl=u | tesseract=e		2	plate
+359	THIN	latinworks28wycl=16 | tesseract=7		2	plate
+360	THIN	latinworks28wycl=sic | tesseract=sie		2	plate
+361	EDGE	latinworks28wycl=acy | tesseract=acy		2	accept
+362	THIN	latinworks28wycl=om | tesseract=ome		2	plate
+363	THIN	latinworks28wycl=ie | tesseract=∅		2	plate
+364	THIN	latinworks28wycl=17 | tesseract=∅		2	plate
+365	EDGE	latinworks28wycl=ergo | tesseract=ergo		2	accept
+366	THIN	latinworks28wycl=acye1 | tesseract=acye		2	plate
+367	EDGE	latinworks28wycl=in | tesseract=in		2	accept
+368	EDGE	latinworks28wycl=mar | tesseract=mar		2	accept
+369	THIN	latinworks28wycl=om | tesseract=om		2	plate
+370	THIN	latinworks28wycl=ie | tesseract=e		2	plate
+371	EDGE	latinworks28wycl=18 | tesseract=18		2	accept
+372	EDGE	latinworks28wycl=timent | tesseract=timent		2	accept
+373	THIN	latinworks28wycl=acie | tesseract=ace		2	plate
+374	EDGE	latinworks28wycl=timeant | tesseract=timeant		2	accept
+375	THIN	latinworks28wycl=y | tesseract=y		2	plate
+376	THIN	latinworks28wycl=19 | tesseract=∅		2	plate
+377	EDGE	latinworks28wycl=regule | tesseract=regule		2	accept
+378	THIN	latinworks28wycl=c | tesseract=c		2	plate
+379	THIN	latinworks28wycl=om | tesseract=om		2	plate
+380	THIN	latinworks28wycl=aiey		1	plate

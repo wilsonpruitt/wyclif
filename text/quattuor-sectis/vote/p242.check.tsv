@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+17	R2	latinworks28wycl=consequens | johnwiclifspole01wyclgoog=eon8equen | tesseract=consequens		3	accept
+40	R2	latinworks28wycl=centrum | johnwiclifspole01wyclgoog=centnim | tesseract=centrum		3	accept
+63	R2	latinworks28wycl=cimctei | johnwiclifspole01wyclgoog=cuncte | tesseract=cuncte		3	accept
+101	R2	latinworks28wycl=temporalibus | johnwiclifspole01wyclgoog=tempiu | tesseract=temporalibus		3	accept
+121	R5	latinworks28wycl=wlgaresc | johnwiclifspole01wyclgoog=wlgares | tesseract=wlgares		3	plate
+129	R2	latinworks28wycl=cum | johnwiclifspole01wyclgoog=ciun | tesseract=cum		3	accept
+156	R2	latinworks28wycl=corruere | johnwiclifspole01wyclgoog=comiere | tesseract=corruere		3	accept
+158	R2	latinworks28wycl=secundum | johnwiclifspole01wyclgoog=eecunduni | tesseract=secundum		3	accept
+167	R2	latinworks28wycl=desoquatuor | johnwiclifspole01wyclgoog=desolabitur | tesseract=desolabitur		3	accept
+183	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo		3	plate
+191	R5	latinworks28wycl=stabilicionem | johnwiclifspole01wyclgoog=stabilicionem | tesseract=stabilieionem		3	plate
+195	R4	latinworks28wycl=exmrsunt | johnwiclifspole01wyclgoog=expu | tesseract=exxpurgande		3	plate
+197	R5	latinworks28wycl=hee | johnwiclifspole01wyclgoog=hee | tesseract=hee		3	plate
+203	EDGE	latinworks28wycl=canonicus | johnwiclifspole01wyclgoog=canonicus		2	accept
+204	EDGE	latinworks28wycl=atque | johnwiclifspole01wyclgoog=atque		2	accept
+205	THIN	latinworks28wycl=frater3		1	plate

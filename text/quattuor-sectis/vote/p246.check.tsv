@@ -1,0 +1,27 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum		2	accept
+1	THIN	latinworks28wycl=pingwibus | johnwiclifspole01wyclgoog=pingwibus		2	plate
+2	EDGE	latinworks28wycl=buccis | johnwiclifspole01wyclgoog=buccis		2	accept
+8	R2	latinworks28wycl=pingwem | johnwiclifspole01wyclgoog=piogrem | tesseract=pingwem		3	accept
+15	R5	latinworks28wycl=macidum | johnwiclifspole01wyclgoog=macidum | tesseract=macidum		3	plate
+35	R2	latinworks28wycl=finalis | johnwiclifspole01wyclgoog=fmali | tesseract=finalis		3	accept
+40	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo		3	plate
+49	R5	latinworks28wycl=pingwati | johnwiclifspole01wyclgoog=pingwati | tesseract=pingwati		3	plate
+61	R2	latinworks28wycl=quod | johnwiclifspole01wyclgoog=quml | tesseract=quod		3	accept
+63	THIN	latinworks28wycl=i | tesseract=∅		2	plate
+64	THIN	latinworks28wycl=sunt | tesseract=sunt		2	plate
+65	THIN	latinworks28wycl=iurati | tesseract=iurati		2	plate
+80	R2	latinworks28wycl=castitatem | johnwiclifspole01wyclgoog=∅ | tesseract=castitatem		3	accept
+89	R3	latinworks28wycl=homines | johnwiclifspole01wyclgoog=homine | tesseract=homines		3	plate
+103	R5	latinworks28wycl=pingwedine | johnwiclifspole01wyclgoog=pingwedine | tesseract=pingwedine		3	plate
+129	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+131	DEL	latinworks28wycl=18 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+139	R2	latinworks28wycl=elemosinam | johnwiclifspole01wyclgoog=eleluiusinam | tesseract=elemosinam		3	accept
+198	R2	latinworks28wycl=plus | johnwiclifspole01wyclgoog=phis | tesseract=plus		3	accept
+210	R5	latinworks28wycl=pingwescentes | johnwiclifspole01wyclgoog=pingwescentes | tesseract=pingwescentes		3	plate
+213	R2	latinworks28wycl=hoc | johnwiclifspole01wyclgoog=hoq | tesseract=hoe		3	accept
+221	R2	latinworks28wycl=pro | johnwiclifspole01wyclgoog=pp5 | tesseract=prot		3	accept
+228	R3	latinworks28wycl=ueritas | johnwiclifspole01wyclgoog=uerita | tesseract=ueritas		3	plate
+235	EDGE	latinworks28wycl=28		1	accept
+236	EDGE	latinworks28wycl=temporalium		1	accept
+237	EDGE	latinworks28wycl=uel		1	accept

@@ -1,0 +1,25 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=et		1	accept
+1	EDGE	latinworks28wycl=sic		1	accept
+2	THIN	latinworks28wycl=dicatui		1	plate
+3	EDGE	latinworks28wycl=de		1	accept
+4	EDGE	latinworks28wycl=consecracioue		1	accept
+7	R5	latinworks28wycl=superaltaris | johnwiclifspole01wyclgoog=superaltaris | tesseract=superaltaris		3	plate
+11	R3	latinworks28wycl=nec | johnwiclifspole01wyclgoog=nec | tesseract=nee		3	plate
+15	R5	latinworks28wycl=reconsiliacione | johnwiclifspole01wyclgoog=reconsiliacione | tesseract=reconsiliacione7		3	plate
+22	R4	latinworks28wycl=macc15 | johnwiclifspole01wyclgoog=macc | tesseract=macc7		3	plate
+23	R2	latinworks28wycl=hd | johnwiclifspole01wyclgoog=5 | tesseract=5		3	accept
+28	R4a	latinworks28wycl=sanctifieat | johnwiclifspole01wyclgoog=sanctificat | tesseract=sanctifieat		3	accept
+47	R5	latinworks28wycl=influenciam | johnwiclifspole01wyclgoog=influenciam | tesseract=influeneiam		3	plate
+88	DEL	latinworks28wycl=3 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+92	R3	latinworks28wycl=2i | johnwiclifspole01wyclgoog=a | tesseract=a		3	plate
+107	R2	latinworks28wycl=suo | johnwiclifspole01wyclgoog=guo | tesseract=suo		3	accept
+116	R2	latinworks28wycl=xam | johnwiclifspole01wyclgoog=nam | tesseract=nam		3	accept
+127	R4	latinworks28wycl=lobin | johnwiclifspole01wyclgoog=b | tesseract=iob		3	plate
+128	INS	in	2	3	accept
+130	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+142	R5	latinworks28wycl=loth | johnwiclifspole01wyclgoog=loth | tesseract=loth		3	plate
+175	R5	latinworks28wycl=uideturergo | johnwiclifspole01wyclgoog=uideturergo | tesseract=uideturergo		3	plate
+191	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=eum | tesseract=eum		3	plate
+195	R2	latinworks28wycl=sunt | johnwiclifspole01wyclgoog=simt | tesseract=sunt		3	accept
+226	THIN	latinworks28wycl=carisma52		1	plate

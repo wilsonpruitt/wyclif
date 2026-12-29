@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=de		1	accept
+1	THIN	latinworks28wycl=quatt		1	plate
+2	THIN	latinworks28wycl=u		1	plate
+3	THIN	latinworks28wycl=oe		1	plate
+4	THIN	latinworks28wycl=8ectis		1	plate
+5	EDGE	latinworks28wycl=no		1	accept
+6	EDGE	latinworks28wycl=uel		1	accept
+7	THIN	latinworks28wycl=l		1	plate
+8	THIN	latinworks28wycl=ls		1	plate
+9	HEAD	CAP. L1			plate
+11	THIN	latinworks28wycl=2secundum		1	plate
+19	R2	latinworks28wycl=se | johnwiclifspole01wyclgoog=∅ | tesseract=se		3	accept
+30	R2	latinworks28wycl=xam | johnwiclifspole01wyclgoog=nam | tesseract=nam		3	accept
+42	R5	latinworks28wycl=militiancium | johnwiclifspole01wyclgoog=militiancium | tesseract=militiancium		3	plate
+76	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+98	R5	latinworks28wycl=necessitamur | johnwiclifspole01wyclgoog=necessitamur | tesseract=necessitamur		3	plate
+117	R2	latinworks28wycl=dnea5 | johnwiclifspole01wyclgoog=uinea | tesseract=uinea		3	accept
+131	R3	latinworks28wycl=hene | johnwiclifspole01wyclgoog=bene | tesseract=bene		3	plate

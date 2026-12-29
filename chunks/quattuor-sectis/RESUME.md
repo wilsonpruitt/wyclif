@@ -1,0 +1,11 @@
+# RESUME — Polemical Works I, tract 6 (`quattuor-sectis`; ed. Buddensieg 1883; B+)
+
+*Wilson 2026-12-29: "Go" for tracts 2–11 (≈10M tokens; Opus, Sonnet for transcription + connectives; book order; cost reported after each).
+Deploy HELD until the whole volume is done; pushes need his own OK.*
+
+- `latinworks28wycl`, leaf = page + 119. Tooling from `scripts/w3/port_tract.py`; ledger prefix **QF**.
+- Owed a transcription note (chunk with p. 247): 247.24 the print has a comma on each side of the note letter, *fundaverit,,*; one is kept.
+  P. 244: the margin's 15 and 20 stand one line low (heading above them); line numbers follow the margin.
+- 2B DONE 2026-12-29: 6 Sonnet = 0.70M; bplus queue 15, all read on the plate, all print = bt. Kept as printed (checked on the plate; each owed a
+  transcription note): 265.13 *procucarunt*, 269.1–2 *tractan-tandum*, 271 *eum peccatis* (for *cum*), 276.20 *clercis*, 276.21 *piostmodum*,
+  285 *cxcuciendo*, *secundu racionemm*. Put right: 277.9 the hyphen of *perfunc-toriam*, 247.24 the doubled comma.

@@ -1,0 +1,27 @@
+pos	rule	forms	support	voters	resolution
+6	R3	latinworks28wycl=si | johnwiclifspole01wyclgoog=ai | tesseract=si		3	plate
+44	R2	latinworks28wycl=aliis | johnwiclifspole01wyclgoog=alii8capti6mouerentpanim | tesseract=aliis		3	accept
+45	R2	latinworks28wycl=captis | johnwiclifspole01wyclgoog=∅ | tesseract=captis		3	accept
+46	DEL	latinworks28wycl=50 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+47	R2	latinworks28wycl=mouerent | johnwiclifspole01wyclgoog=∅ | tesseract=mouerent		3	accept
+48	R4	latinworks28wycl=parura | johnwiclifspole01wyclgoog=∅ | tesseract=parum		3	plate
+66	R3	latinworks28wycl=pseudoapostolis | johnwiclifspole01wyclgoog=pseudoapostoli | tesseract=pseudoapostolis		3	plate
+96	R3	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=tum | tesseract=tunc		3	plate
+98	R3	latinworks28wycl=cristi | johnwiclifspole01wyclgoog=cristi | tesseract=crist		3	plate
+105	R2	latinworks28wycl=sed | johnwiclifspole01wyclgoog=sel | tesseract=sed		3	accept
+117	R2	latinworks28wycl=secundum | johnwiclifspole01wyclgoog=e5 | tesseract=secundum		3	accept
+152	R5	latinworks28wycl=clercis | johnwiclifspole01wyclgoog=clercis | tesseract=clercis		3	plate
+158	R3	latinworks28wycl=stante | johnwiclifspole01wyclgoog=stant | tesseract=stante		3	plate
+160	R4	latinworks28wycl=ga20 | johnwiclifspole01wyclgoog=gu | tesseract=gubernaeulo		3	plate
+161	R4	latinworks28wycl=bernaculo | johnwiclifspole01wyclgoog=bemaculo | tesseract=∅		3	plate
+162	R5	latinworks28wycl=piostmodum | johnwiclifspole01wyclgoog=piostmodum | tesseract=piostmodum		3	plate
+172	R2	latinworks28wycl=ad | johnwiclifspole01wyclgoog=al | tesseract=ad		3	accept
+183	R2	latinworks28wycl=celum | johnwiclifspole01wyclgoog=celuit | tesseract=celum		3	accept
+203	R2	latinworks28wycl=est | johnwiclifspole01wyclgoog=eit | tesseract=est		3	accept
+206	R3	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=tunc | tesseract=tune		3	plate
+209	R2	latinworks28wycl=istorum | johnwiclifspole01wyclgoog=istonun | tesseract=istorum		3	accept
+213	THIN	latinworks28wycl=in | tesseract=in		2	plate
+214	THIN	latinworks28wycl=prosperitate | tesseract=prosperitate		2	plate
+225	R5	latinworks28wycl=pseudoloquentibus | johnwiclifspole01wyclgoog=pseudoloquentibus | tesseract=pseudoloquentibus		3	plate
+226	EDGE	latinworks28wycl=hoc | johnwiclifspole01wyclgoog=hoc		2	accept
+227	EDGE	latinworks28wycl=secundum | johnwiclifspole01wyclgoog=secundum		2	accept

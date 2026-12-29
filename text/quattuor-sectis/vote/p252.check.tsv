@@ -1,0 +1,7 @@
+pos	rule	forms	support	voters	resolution
+0	HEAD	CAP. IV.1			plate
+14	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=eum | tesseract=cum		3	plate
+34	R5	latinworks28wycl=habundat | johnwiclifspole01wyclgoog=habundat | tesseract=habundat		3	plate
+36	R5	latinworks28wycl=meandris | johnwiclifspole01wyclgoog=meandris | tesseract=meandris		3	plate
+47	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+50	DEL	latinworks28wycl=e | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept

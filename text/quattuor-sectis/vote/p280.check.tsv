@@ -1,0 +1,27 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=in		1	accept
+1	EDGE	latinworks28wycl=insolenciam		1	accept
+2	EDGE	latinworks28wycl=26		1	accept
+3	EDGE	latinworks28wycl=uel | tesseract=uel		2	accept
+4	EDGE	latinworks28wycl=peccata | tesseract=peccata		2	accept
+17	R3	latinworks28wycl=dyaboli | johnwiclifspole01wyclgoog=diaboli | tesseract=dyaboli		3	plate
+34	R5	latinworks28wycl=marchie | johnwiclifspole01wyclgoog=marchie | tesseract=marchie		3	plate
+45	R5	latinworks28wycl=fortaliciis | johnwiclifspole01wyclgoog=fortaliciis | tesseract=fortalielis		3	plate
+57	R3	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=tunc | tesseract=tune		3	plate
+67	R5	latinworks28wycl=yconomicis | johnwiclifspole01wyclgoog=yconomicis | tesseract=yconomicis		3	plate
+86	R3	latinworks28wycl=extrinsecis | johnwiclifspole01wyclgoog=ex | tesseract=ex		3	plate
+87	R4	latinworks28wycl=33 | johnwiclifspole01wyclgoog=trinsecis | tesseract=trinsecis		3	plate
+127	R5	latinworks28wycl=pseudoloquentibus | johnwiclifspole01wyclgoog=pseudoloquentibus | tesseract=pseudoloquentibus		3	plate
+178	R3	latinworks28wycl=luna | johnwiclifspole01wyclgoog=lima | tesseract=luna		3	plate
+181	R5	latinworks28wycl=planeta | johnwiclifspole01wyclgoog=planeta | tesseract=planeta		3	plate
+217	EDGE	latinworks28wycl=0		1	accept
+218	THIN	latinworks28wycl=on		1	plate
+219	THIN	latinworks28wycl=atig		1	plate
+220	THIN	latinworks28wycl=17th		1	plate
+221	EDGE	latinworks28wycl=1383		1	accept
+222	EDGE	latinworks28wycl=ci		1	accept
+223	THIN	latinworks28wycl=ckronic		1	plate
+224	THIN	latinworks28wycl=angl		1	plate
+225	EDGE	latinworks28wycl=edit		1	accept
+226	THIN	latinworks28wycl=tkompson		1	plate
+227	THIN	latinworks28wycl=london		1	plate

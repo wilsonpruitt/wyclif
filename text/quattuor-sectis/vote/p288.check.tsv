@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=est | tesseract=est		2	accept
+1	EDGE	latinworks28wycl=coniunctus | tesseract=coniunctus		2	accept
+9	R5	latinworks28wycl=equs | johnwiclifspole01wyclgoog=equs | tesseract=equs		3	plate
+15	R5	latinworks28wycl=equs | johnwiclifspole01wyclgoog=equs | tesseract=equs		3	plate
+21	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+24	R2	latinworks28wycl=dociuu | johnwiclifspole01wyclgoog=docuit | tesseract=docuit		3	accept
+25	R5	latinworks28wycl=petrum | johnwiclifspole01wyclgoog=petrum | tesseract=petrum		3	plate
+33	R5	latinworks28wycl=hii | johnwiclifspole01wyclgoog=hii | tesseract=hii		3	plate
+57	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+67	R5	latinworks28wycl=petrus | johnwiclifspole01wyclgoog=petrus | tesseract=petrus		3	plate
+72	R3	latinworks28wycl=hac | johnwiclifspole01wyclgoog=hac | tesseract=hae		3	plate
+102	R5	latinworks28wycl=petrus | johnwiclifspole01wyclgoog=petru | tesseract=petrus		3	plate
+114	R5	latinworks28wycl=petrus | johnwiclifspole01wyclgoog=petrus | tesseract=petrus		3	plate
+145	R2	latinworks28wycl=cum | johnwiclifspole01wyclgoog=ciun | tesseract=cum		3	accept
+202	R3	latinworks28wycl=fictis | johnwiclifspole01wyclgoog=fictis | tesseract=fietis		3	plate
+217	R2	latinworks28wycl=e62 | johnwiclifspole01wyclgoog=ea | tesseract=ea		3	accept
+219	R3	latinworks28wycl=ut | johnwiclifspole01wyclgoog=uti | tesseract=ut		3	plate
+237	EDGE	latinworks28wycl=est | tesseract=est		2	accept

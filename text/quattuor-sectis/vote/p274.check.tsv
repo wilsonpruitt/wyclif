@@ -1,0 +1,14 @@
+pos	rule	forms	support	voters	resolution
+24	R5	latinworks28wycl=hee | johnwiclifspole01wyclgoog=hee | tesseract=hee		3	plate
+34	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+43	R2	latinworks28wycl=xam | johnwiclifspole01wyclgoog=nam | tesseract=nam		3	accept
+90	R2	latinworks28wycl=fundata | johnwiclifspole01wyclgoog=fundfltii | tesseract=fundata		3	accept
+120	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+121	R2	latinworks28wycl=sic | johnwiclifspole01wyclgoog=m | tesseract=sie		3	accept
+129	R5	latinworks28wycl=franciscum | johnwiclifspole01wyclgoog=franciscum | tesseract=franciscum		3	plate
+161	R5	latinworks28wycl=patryiiissam | johnwiclifspole01wyclgoog=patronissam | tesseract=patronissam		3	plate
+163	R5	latinworks28wycl=inicialiter | johnwiclifspole01wyclgoog=inicialiter | tesseract=inicialiter		3	plate
+168	R5	latinworks28wycl=carmeli | johnwiclifspole01wyclgoog=carmeli | tesseract=carmeli		3	plate
+172	R5	latinworks28wycl=elia | johnwiclifspole01wyclgoog=elia | tesseract=elia		3	plate
+209	R5	latinworks28wycl=obseruiencium | johnwiclifspole01wyclgoog=obseruiencium | tesseract=obseruiencium		3	plate
+219	EDGE	latinworks28wycl=dupliciter | tesseract=dupliciter		2	accept

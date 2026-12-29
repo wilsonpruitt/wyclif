@@ -1,0 +1,26 @@
+pos	rule	forms	support	voters	resolution
+21	R3	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=tunc | tesseract=tune		3	plate
+22	R2	latinworks28wycl=eirim | johnwiclifspole01wyclgoog=enim | tesseract=enim		3	accept
+48	R3	latinworks28wycl=dyabolica | johnwiclifspole01wyclgoog=diabolica | tesseract=dyabolica		3	plate
+49	R2	latinworks28wycl=non | johnwiclifspole01wyclgoog=ncm | tesseract=non		3	accept
+56	DEL	latinworks28wycl=51 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+59	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+63	R5	latinworks28wycl=caritatiuis | johnwiclifspole01wyclgoog=caritatiuis | tesseract=caritatiuis		3	plate
+67	R5	latinworks28wycl=gatheclismus | johnwiclifspole01wyclgoog=catheclismus | tesseract=catheclismus		3	plate
+72	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate
+89	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+103	R5	latinworks28wycl=canonizacionis | johnwiclifspole01wyclgoog=canonizacionis | tesseract=canonizacionis		3	plate
+133	R4a	latinworks28wycl=iesu | johnwiclifspole01wyclgoog=lesu | tesseract=iesu		3	accept
+135	R3	latinworks28wycl=plus | johnwiclifspole01wyclgoog=lus | tesseract=plus		3	plate
+137	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate
+141	R5	latinworks28wycl=scelestibus55 | johnwiclifspole01wyclgoog=scelestibus | tesseract=scelestibus		3	plate
+144	R3	latinworks28wycl=legi | johnwiclifspole01wyclgoog=le | tesseract=legi		3	plate
+146	R4a	latinworks28wycl=iesu | johnwiclifspole01wyclgoog=lesu | tesseract=iesu		3	accept
+177	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+178	DEL	latinworks28wycl=i | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+180	R2	latinworks28wycl=talis | johnwiclifspole01wyclgoog=tsiuscoi | tesseract=talis		3	accept
+181	R3	latinworks28wycl=seduccio | johnwiclifspole01wyclgoog=duccio | tesseract=seduecio		3	plate
+187	R5	latinworks28wycl=onustacionem | johnwiclifspole01wyclgoog=onustacionem | tesseract=onustacionem		3	plate
+190	R5	latinworks28wycl=plebeorum | johnwiclifspole01wyclgoog=plebeorum | tesseract=plebeorum		3	plate
+209	THIN	latinworks28wycl=licenciam64		1	plate
+210	EDGE	latinworks28wycl=anticristi		1	accept
