@@ -1,0 +1,29 @@
+pos	rule	forms	support	voters	resolution
+1	R5	latinworks28wycl=puod | johnwiclifspole01wyclgoog=puod | tesseract=puod		3	plate
+11	R4	latinworks28wycl=mundos17 | johnwiclifspole01wyclgoog=∅ | tesseract=mundos7		3	plate
+20	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate
+25	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+38	R2	latinworks28wycl=ioh | johnwiclifspole01wyclgoog=h | tesseract=ioh		3	accept
+40	DEL	latinworks28wycl=c | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+43	R3	latinworks28wycl=1619d | johnwiclifspole01wyclgoog=16 | tesseract=1677		3	plate
+51	R2	latinworks28wycl=sic | johnwiclifspole01wyclgoog=c | tesseract=sie		3	accept
+60	R4a	latinworks28wycl=iesu | johnwiclifspole01wyclgoog=lesu | tesseract=iesu		3	accept
+72	R5	latinworks28wycl=odiunt25 | johnwiclifspole01wyclgoog=odiunt | tesseract=odiunt		3	plate
+80	R4a	latinworks28wycl=ldeo | johnwiclifspole01wyclgoog=ldeo | tesseract=ideo		3	accept
+83	R5	latinworks28wycl=odiunt | johnwiclifspole01wyclgoog=odiunt | tesseract=odiunt		3	plate
+90	R3	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=tunc | tesseract=tune		3	plate
+106	R3	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=tunc | tesseract=tune		3	plate
+141	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+150	R5	latinworks28wycl=odiremus | johnwiclifspole01wyclgoog=odiremus | tesseract=odiremus		3	plate
+151	R2	latinworks28wycl=similiter | johnwiclifspole01wyclgoog=suniuter | tesseract=similiter		3	accept
+152	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+155	R2	latinworks28wycl=3 | johnwiclifspole01wyclgoog=∅ | tesseract=3		3	accept
+169	R5	latinworks28wycl=odiunt | johnwiclifspole01wyclgoog=odiunt | tesseract=odiunt		3	plate
+171	R2	latinworks28wycl=suos | johnwiclifspole01wyclgoog=iiuos | tesseract=suos		3	accept
+179	R5	latinworks28wycl=odiunt | johnwiclifspole01wyclgoog=odiunt | tesseract=odiunt		3	plate
+204	R3	latinworks28wycl=alii | johnwiclifspole01wyclgoog=alii | tesseract=ali		3	plate
+208	EDGE	latinworks28wycl=afficiuntur | tesseract=afficiuntur		2	accept
+209	EDGE	latinworks28wycl=suis | tesseract=suis		2	accept
+210	EDGE	latinworks28wycl=sectis | tesseract=sectis		2	accept
+211	EDGE	latinworks28wycl=ipsos		1	accept
+212	THIN	latinworks28wycl=odiunt		1	plate

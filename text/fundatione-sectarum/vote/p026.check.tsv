@@ -1,0 +1,21 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=omni		1	accept
+1	EDGE	latinworks28wycl=genere		1	accept
+2	THIN	latinworks28wycl=nsque		1	plate
+28	R3	latinworks28wycl=deus | johnwiclifspole01wyclgoog=dea | tesseract=deus		3	plate
+39	R3	latinworks28wycl=sine | johnwiclifspole01wyclgoog=ane | tesseract=sine		3	plate
+47	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+73	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+91	R2	latinworks28wycl=xec | johnwiclifspole01wyclgoog=nec | tesseract=nec		3	accept
+95	R4	latinworks28wycl=ha10 | johnwiclifspole01wyclgoog=ha | tesseract=hai		3	plate
+96	R5	latinworks28wycl=bituum | johnwiclifspole01wyclgoog=bituum | tesseract=bituum		3	plate
+106	R5	latinworks28wycl=prenosticandum | johnwiclifspole01wyclgoog=prenosticandum | tesseract=prenosticandum		3	plate
+125	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate
+137	R3	latinworks28wycl=superfluitis | johnwiclifspole01wyclgoog=superfluitis | tesseract=superfluit		3	plate
+142	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate
+151	R5	latinworks28wycl=cristusc | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+182	EDGE	latinworks28wycl=istis | tesseract=istis		2	accept
+183	EDGE	latinworks28wycl=difficile | tesseract=difficile		2	accept
+184	EDGE	latinworks28wycl=fingere | tesseract=fingere		2	accept
+185	EDGE	latinworks28wycl=racionem | tesseract=racionem		2	accept
+186	EDGE	latinworks28wycl=probabilem | tesseract=probabilem		2	accept

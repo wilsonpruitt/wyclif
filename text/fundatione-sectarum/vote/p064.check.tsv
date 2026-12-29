@@ -1,0 +1,24 @@
+pos	rule	forms	support	voters	resolution
+5	R2	latinworks28wycl=47t | johnwiclifspole01wyclgoog=4 | tesseract=4		3	accept
+10	R5	latinworks28wycl=iesum | johnwiclifspole01wyclgoog=lebum | tesseract=iesum		3	plate
+25	R3	latinworks28wycl=nunc | johnwiclifspole01wyclgoog=nunc | tesseract=nune		3	plate
+26	R2	latinworks28wycl=iam | johnwiclifspole01wyclgoog=iaro | tesseract=iam		3	accept
+28	R2	latinworks28wycl=mundo | johnwiclifspole01wyclgoog=roundo | tesseract=mundo		3	accept
+43	R2	latinworks28wycl=frater | johnwiclifspole01wyclgoog=fititer | tesseract=frater		3	accept
+68	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+78	R3	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=tunc | tesseract=tune		3	plate
+82	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+104	R3	latinworks28wycl=est | johnwiclifspole01wyclgoog=eti | tesseract=est		3	plate
+109	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+147	R3	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=tunc | tesseract=tune		3	plate
+150	R3	latinworks28wycl=nii | johnwiclifspole01wyclgoog=iii5 | tesseract=nimium		3	plate
+151	R2	latinworks28wycl=mium | johnwiclifspole01wyclgoog=mium | tesseract=∅		3	accept
+162	R5	latinworks28wycl=constistueret | johnwiclifspole01wyclgoog=constistueret | tesseract=constistueret		3	plate
+177	R3	latinworks28wycl=prepositus | johnwiclifspole01wyclgoog=prepositu | tesseract=prepositus		3	plate
+188	THIN	latinworks28wycl=domino | tesseract=domino		2	plate
+189	THIN	latinworks28wycl=iesu | tesseract=lesu		2	plate
+190	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo		3	plate
+197	R3	latinworks28wycl=corpus9 | johnwiclifspole01wyclgoog=cor | tesseract=corpus		3	plate
+204	R2	latinworks28wycl=fundare | johnwiclifspole01wyclgoog=amdare | tesseract=fundare		3	accept
+225	R4a	latinworks28wycl=iesum | johnwiclifspole01wyclgoog=lesum | tesseract=iesum		3	accept
+230	EDGE	latinworks28wycl=anticristus | johnwiclifspole01wyclgoog=anticristus		2	accept

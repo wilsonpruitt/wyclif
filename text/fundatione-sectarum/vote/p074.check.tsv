@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=genuit		1	accept
+1	EDGE	latinworks28wycl=prenosticat		1	accept
+2	THIN	latinworks28wycl=mortes0		1	plate
+3	THIN	latinworks28wycl=prineipum51		1	plate
+9	R4	latinworks28wycl=8icsa | johnwiclifspole01wyclgoog=8ic | tesseract=sic		3	plate
+25	R3	latinworks28wycl=ac | johnwiclifspole01wyclgoog=ac | tesseract=ae		3	plate
+67	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate
+68	R2	latinworks28wycl=sectis | johnwiclifspole01wyclgoog=secds | tesseract=sectis		3	accept
+86	R2	latinworks28wycl=paulo | johnwiclifspole01wyclgoog=paido | tesseract=paulo		3	accept
+89	R2	latinworks28wycl=conuersacio | johnwiclifspole01wyclgoog=eont | tesseract=conuersacio		3	accept
+102	R3	latinworks28wycl=istis | johnwiclifspole01wyclgoog=itis | tesseract=istis		3	plate
+106	HEAD	GAP. XVI.			plate
+111	R5	latinworks28wycl=remurmuratores | johnwiclifspole01wyclgoog=remurmuratores | tesseract=remurmuratores		3	plate
+113	R5	latinworks28wycl=regarrulant | johnwiclifspole01wyclgoog=regarrulant | tesseract=regarrulant		3	plate
+125	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate
+127	R5	latinworks28wycl=sompniatus | johnwiclifspole01wyclgoog=sompniatus | tesseract=sompniatus		3	plate
+128	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+154	EDGE	latinworks28wycl=hereticus | johnwiclifspole01wyclgoog=hereticus		2	accept

@@ -1,0 +1,10 @@
+pos	rule	forms	support	voters	resolution
+1	R5	latinworks28wycl=luc | johnwiclifspole01wyclgoog=luc | tesseract=luc		3	plate
+5	R3	latinworks28wycl=1055 | johnwiclifspole01wyclgoog=loy | tesseract=70		3	plate
+139	R4a	latinworks28wycl=iesu | johnwiclifspole01wyclgoog=lesu | tesseract=iesu		3	accept
+150	R2	latinworks28wycl=ii | johnwiclifspole01wyclgoog=u | tesseract=ii		3	accept
+152	R3	latinworks28wycl=1167 | johnwiclifspole01wyclgoog=11 | tesseract=11577		3	plate
+153	DEL	latinworks28wycl=q | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+174	R2	latinworks28wycl=alibi | johnwiclifspole01wyclgoog=akbi | tesseract=alibi		3	accept
+189	R2	latinworks28wycl=nisi | johnwiclifspole01wyclgoog=niffl | tesseract=nisi		3	accept
+194	THIN	latinworks28wycl=discolis72		1	plate

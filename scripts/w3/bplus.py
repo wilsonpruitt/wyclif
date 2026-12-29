@@ -122,8 +122,8 @@ def tokens_of(lines, page):
         if not t['foot'] and not re.search(r'\w', t['t']) and not re.fullmatch(r'\[…\][.,;:?]*', t['t']):   # '[…]' = the editors' printed blank (De off. reg.)
             if re.fullmatch(r'[‘“(\[]+', t['t']):
                 hold += t['t']
-            elif merged:
-                merged[-1]['t'] += t['t']
+            elif merged:                             # a dash keeps its space (Buddensieg: 'desponsantur. — Sunt')
+                merged[-1]['t'] += (' ' if t['t'] in '—–' else '') + t['t']
             else:
                 hold += t['t']
             continue

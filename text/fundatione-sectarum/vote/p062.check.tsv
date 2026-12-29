@@ -1,0 +1,21 @@
+pos	rule	forms	support	voters	resolution
+0	HEAD	CAP. XIII.			plate
+2	THIN	latinworks28wycl=restata		1	plate
+3	EDGE	latinworks28wycl=ulterius		1	accept
+4	EDGE	latinworks28wycl=alludendo		1	accept
+5	EDGE	latinworks28wycl=2		1	accept
+6	EDGE	latinworks28wycl=uerbis | tesseract=uerbis		2	accept
+7	EDGE	latinworks28wycl=iohannis | tesseract=iohannis		2	accept
+68	R2	latinworks28wycl=uel | johnwiclifspole01wyclgoog=yel | tesseract=uel		3	accept
+100	THIN	latinworks28wycl=lh | johnwiclifspole01wyclgoog=1		2	plate
+101	THIN	latinworks28wycl=scribitur | johnwiclifspole01wyclgoog=scribitur		2	plate
+102	THIN	latinworks28wycl=10 | johnwiclifspole01wyclgoog=∅		2	plate
+108	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+136	R4a	latinworks28wycl=iesu | johnwiclifspole01wyclgoog=lesu | tesseract=iesu		3	accept
+138	R2	latinworks28wycl=eius | johnwiclifspole01wyclgoog=eiugi | tesseract=eius		3	accept
+155	R2	latinworks28wycl=sunt | johnwiclifspole01wyclgoog=simt | tesseract=sunt		3	accept
+157	R4	latinworks28wycl=caritate | johnwiclifspole01wyclgoog=caritatede | tesseract=caritatede		3	plate
+158	DEL	latinworks28wycl=i | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+159	DEL	latinworks28wycl=de | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+167	R4a	latinworks28wycl=iesu | johnwiclifspole01wyclgoog=lesu | tesseract=iesu		3	accept
+184	R2	latinworks28wycl=in | johnwiclifspole01wyclgoog=itlo | tesseract=in		3	accept

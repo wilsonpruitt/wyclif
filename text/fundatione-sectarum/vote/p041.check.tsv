@@ -1,0 +1,46 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=sed		1	accept
+1	THIN	latinworks28wycl=sicut2		1	plate
+2	THIN	latinworks28wycl=exdeo | johnwiclifspole01wyclgoog=exdeo		2	plate
+6	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo		3	plate
+8	R4	latinworks28wycl=ilcor | johnwiclifspole01wyclgoog=ilcor | tesseract=ii		3	plate
+33	R2	latinworks28wycl=apocrifis | johnwiclifspole01wyclgoog=aikerifib | tesseract=apoerifis		3	accept
+50	R4a	latinworks28wycl=mendacii | johnwiclifspole01wyclgoog=mendaeii | tesseract=mendaeii		3	accept
+67	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo		3	plate
+87	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+115	R3	latinworks28wycl=ii | johnwiclifspole01wyclgoog=11 | tesseract=ii		3	plate
+117	R2	latinworks28wycl=2h | johnwiclifspole01wyclgoog=2 | tesseract=2		3	accept
+119	R3	latinworks28wycl=istam | johnwiclifspole01wyclgoog=inam | tesseract=istam		3	plate
+127	R3	latinworks28wycl=sibi5i | johnwiclifspole01wyclgoog=abi | tesseract=sibi		3	plate
+131	R2	latinworks28wycl=ab5y | johnwiclifspole01wyclgoog=ab | tesseract=ab		3	accept
+165	HEAD	CAP. VIII.			plate
+175	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate
+185	EDGE	latinworks28wycl=cum | tesseract=cum		2	accept
+186	EDGE	latinworks28wycl=i		1	accept
+187	THIN	latinworks28wycl=u		1	plate
+188	EDGE	latinworks28wycl=17		1	accept
+189	THIN	latinworks28wycl=h		1	plate
+190	THIN	latinworks28wycl=u		1	plate
+191	EDGE	latinworks28wycl=1		1	accept
+192	EDGE	latinworks28wycl=3		1	accept
+193	THIN	latinworks28wycl=cp		1	plate
+194	THIN	latinworks28wycl=the | tesseract=the		2	plate
+195	THIN	latinworks28wycl=ebinarws | tesseract=binariug		2	plate
+196	EDGE	latinworks28wycl=cap | tesseract=cap		2	accept
+197	THIN	latinworks28wycl=uii | tesseract=uii		2	plate
+198	THIN	latinworks28wycl=p | tesseract=p38		2	plate
+199	EDGE	latinworks28wycl=also | tesseract=also		2	accept
+200	EDGE	latinworks28wycl=cap | tesseract=cap		2	accept
+201	THIN	latinworks28wycl=uii | tesseract=uii		2	plate
+202	THIN	latinworks28wycl=not | tesseract=not		2	plate
+203	THIN	latinworks28wycl=b | tesseract=b		2	plate
+204	EDGE	latinworks28wycl=cap | tesseract=cap		2	accept
+205	THIN	latinworks28wycl=uiii | tesseract=uiii		2	plate
+206	THIN	latinworks28wycl=cp | tesseract=cp		2	plate
+207	THIN	latinworks28wycl=aboue | tesseract=aboue		2	plate
+208	EDGE	latinworks28wycl=cap | tesseract=cap		2	accept
+209	THIN	latinworks28wycl=uii | tesseract=uii		2	plate
+210	THIN	latinworks28wycl=p		1	plate
+211	EDGE	latinworks28wycl=38		1	accept
+212	THIN	latinworks28wycl=l		1	plate
+213	EDGE	latinworks28wycl=18		1	accept

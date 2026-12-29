@@ -1,0 +1,25 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=tamen | tesseract=tamen		2	accept
+1	EDGE	latinworks28wycl=regulariter | tesseract=regulariter		2	accept
+2	EDGE	latinworks28wycl=seruant | tesseract=seruant		2	accept
+12	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+29	R3	latinworks28wycl=signum | johnwiclifspole01wyclgoog=sium | tesseract=signum		3	plate
+30	R5	latinworks28wycl=claustrale | johnwiclifspole01wyclgoog=claustrale | tesseract=claustrale		3	plate
+50	R5	latinworks28wycl=edificia | johnwiclifspole01wyclgoog=edificia | tesseract=edificia		3	plate
+68	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+71	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+95	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+116	DEL	latinworks28wycl=d | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+118	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+134	R3	latinworks28wycl=si | johnwiclifspole01wyclgoog=si | tesseract=i		3	plate
+141	R3	latinworks28wycl=si | johnwiclifspole01wyclgoog=si | tesseract=i		3	plate
+147	R5	latinworks28wycl=unumuel | johnwiclifspole01wyclgoog=unumuel | tesseract=unumuel		3	plate
+164	R3	latinworks28wycl=dic | johnwiclifspole01wyclgoog=dic | tesseract=die		3	plate
+179	R2	latinworks28wycl=secte | johnwiclifspole01wyclgoog=sht | tesseract=secte		3	accept
+196	R2	latinworks28wycl=ipsos | johnwiclifspole01wyclgoog=ipsos | tesseract=l1psos		3	accept
+202	THIN	latinworks28wycl=debent27		1	plate
+203	EDGE	latinworks28wycl=ipsos		1	accept
+204	THIN	latinworks28wycl=corriiere		1	plate
+205	EDGE	latinworks28wycl=inter		1	accept
+206	EDGE	latinworks28wycl=se		1	accept
+207	THIN	latinworks28wycl=solos25		1	plate

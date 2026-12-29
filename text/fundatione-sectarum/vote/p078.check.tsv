@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+8	R3	latinworks28wycl=eui | johnwiclifspole01wyclgoog=cui | tesseract=cui		3	plate
+14	R5	latinworks28wycl=ckisto | johnwiclifspole01wyclgoog=cristo | tesseract=cristo		3	plate
+15	DEL	latinworks28wycl=y | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+22	R2	latinworks28wycl=qt7i | johnwiclifspole01wyclgoog=ut | tesseract=ut		3	accept
+28	DEL	latinworks28wycl=75 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+34	R5	latinworks28wycl=facesiam | johnwiclifspole01wyclgoog=faeesiam | tesseract=facesiam		3	plate
+44	R3	latinworks28wycl=accusac | johnwiclifspole01wyclgoog=accusae | tesseract=accusacio		3	plate
+60	R3	latinworks28wycl=modo | johnwiclifspole01wyclgoog=raodo | tesseract=modo		3	plate
+64	R2	latinworks28wycl=primo | johnwiclifspole01wyclgoog=prirao | tesseract=primo		3	accept
+114	R2	latinworks28wycl=quod | johnwiclifspole01wyclgoog=qufk | tesseract=quod		3	accept
+132	R3	latinworks28wycl=distincte | johnwiclifspole01wyclgoog=distincte | tesseract=distinete		3	plate
+148	R3	latinworks28wycl=confusum | johnwiclifspole01wyclgoog=confusura | tesseract=confusum		3	plate
+168	R2	latinworks28wycl=ille | johnwiclifspole01wyclgoog=dle | tesseract=llle		3	accept
+173	R2	latinworks28wycl=quam5i | johnwiclifspole01wyclgoog=quaniiy | tesseract=quam		3	accept
+174	R3	latinworks28wycl=deiis | johnwiclifspole01wyclgoog=deus | tesseract=deus		3	plate
+183	R3	latinworks28wycl=erimine | johnwiclifspole01wyclgoog=criraine | tesseract=crimine		3	plate

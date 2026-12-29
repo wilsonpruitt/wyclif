@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=nouorum		1	accept
+1	EDGE	latinworks28wycl=ordinum		1	accept
+2	THIN	latinworks28wycl=possessionatorum75		1	plate
+16	R5	latinworks28wycl=peeunia | johnwiclifspole01wyclgoog=peeuiiia | tesseract=peeunia		3	plate
+33	R4a	latinworks28wycl=iesu | johnwiclifspole01wyclgoog=lesu | tesseract=iesu		3	accept
+34	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo		3	plate
+62	R2	latinworks28wycl=isec | johnwiclifspole01wyclgoog=nec | tesseract=nec		3	accept
+65	R3	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=tunc | tesseract=tune		3	plate
+73	R3	latinworks28wycl=per | johnwiclifspole01wyclgoog=er | tesseract=per		3	plate
+76	R2	latinworks28wycl=subdola57 | johnwiclifspole01wyclgoog=subdola | tesseract=∅		3	accept
+82	R2	latinworks28wycl=zosignanter | johnwiclifspole01wyclgoog=ifi4nanter | tesseract=signanter		3	accept
+84	R5	latinworks28wycl=petrus7 | johnwiclifspole01wyclgoog=petrus | tesseract=petrus		3	plate
+101	R3	latinworks28wycl=dius | johnwiclifspole01wyclgoog=diu | tesseract=diu		3	plate
+114	R3	latinworks28wycl=dic | johnwiclifspole01wyclgoog=dic | tesseract=die		3	plate
+115	R2	latinworks28wycl=tu92 | johnwiclifspole01wyclgoog=tu | tesseract=tu		3	accept
+127	HEAD	CAP. VI.			plate
+140	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate
+146	R2	latinworks28wycl=4a | johnwiclifspole01wyclgoog=4 | tesseract=4		3	accept

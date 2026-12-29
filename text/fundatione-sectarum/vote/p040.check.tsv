@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks28wycl=smt		1	plate
+1	EDGE	latinworks28wycl=ingrati		1	accept
+2	EDGE	latinworks28wycl=et		1	accept
+3	THIN	latinworks28wycl=sr		1	plate
+11	R4	latinworks28wycl=caimitica55d | johnwiclifspole01wyclgoog=caimitica | tesseract=caimitiea		3	plate
+17	R5	latinworks28wycl=secudendos | johnwiclifspole01wyclgoog=secudendos | tesseract=secudendos		3	plate
+19	R3	latinworks28wycl=dubitat | johnwiclifspole01wyclgoog=dubitaty | tesseract=dubitat		3	plate
+21	R3	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=tunc | tesseract=tune		3	plate
+31	R5	latinworks28wycl=demoniaca | johnwiclifspole01wyclgoog=demoniaca | tesseract=demoniaca		3	plate
+34	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate
+40	R5	latinworks28wycl=thesaurizatam | johnwiclifspole01wyclgoog=thesaurizatam | tesseract=thesaurizatam		3	plate
+95	R5	latinworks28wycl=hee | johnwiclifspole01wyclgoog=hee | tesseract=hee		3	plate
+100	R3	latinworks28wycl=si | johnwiclifspole01wyclgoog=a | tesseract=si		3	plate
+110	DEL	latinworks28wycl=r | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+138	R5	latinworks28wycl=hee | johnwiclifspole01wyclgoog=hee | tesseract=hee		3	plate
+157	THIN	latinworks28wycl=domini41 | tesseract=domini		2	plate
+158	EDGE	latinworks28wycl=sed | tesseract=sed		2	accept
+159	EDGE	latinworks28wycl=ex | tesseract=ex		2	accept
+160	EDGE	latinworks28wycl=sinceritate | tesseract=sinceritate		2	accept

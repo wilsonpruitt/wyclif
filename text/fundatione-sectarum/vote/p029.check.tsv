@@ -1,0 +1,30 @@
+pos	rule	forms	support	voters	resolution
+2	R5	latinworks28wycl=hee | johnwiclifspole01wyclgoog=hee | tesseract=hee		3	plate
+19	R2	latinworks28wycl=ftrit | johnwiclifspole01wyclgoog=fuit | tesseract=fuit		3	accept
+21	R4	latinworks28wycl=tuncad | johnwiclifspole01wyclgoog=tuncad | tesseract=tune		3	plate
+25	R3	latinworks28wycl=si | johnwiclifspole01wyclgoog=si | tesseract=i		3	plate
+28	R2	latinworks28wycl=sit | johnwiclifspole01wyclgoog=ax | tesseract=sit		3	accept
+31	R3	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=tunc | tesseract=tune		3	plate
+34	R3	latinworks28wycl=superflue | johnwiclifspole01wyclgoog=superfiue | tesseract=superflue		3	plate
+39	DEL	latinworks28wycl=tes | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+44	R2	latinworks28wycl=fingunt | johnwiclifspole01wyclgoog=fingxmt | tesseract=fingunt		3	accept
+49	R2	latinworks28wycl=racionem6 | johnwiclifspole01wyclgoog=∅ | tesseract=racionem		3	accept
+50	R3	latinworks28wycl=nec | johnwiclifspole01wyclgoog=nec | tesseract=nee		3	plate
+55	R3	latinworks28wycl=hac | johnwiclifspole01wyclgoog=hac | tesseract=hae		3	plate
+61	R5	latinworks28wycl=edificiis | johnwiclifspole01wyclgoog=edificiis | tesseract=edificiis		3	plate
+93	R2	latinworks28wycl=si66 | johnwiclifspole01wyclgoog=si | tesseract=si		3	accept
+105	R2	latinworks28wycl=baaf5 | johnwiclifspole01wyclgoog=baal | tesseract=baal		3	accept
+115	HEAD	CAP. V.1			plate
+138	R3	latinworks28wycl=ii | johnwiclifspole01wyclgoog=11 | tesseract=ii		3	plate
+139	R4	latinworks28wycl=4 | johnwiclifspole01wyclgoog=∅ | tesseract=pet2		3	plate
+140	R2	latinworks28wycl=pet | johnwiclifspole01wyclgoog=pet | tesseract=∅		3	accept
+141	R3	latinworks28wycl=2a | johnwiclifspole01wyclgoog=2 | tesseract=∅		3	plate
+152	R2	latinworks28wycl=erunt | johnwiclifspole01wyclgoog=enmt | tesseract=erunt		3	accept
+167	DEL	latinworks28wycl=7 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+173	R5	latinworks28wycl=sequenn | johnwiclifspole01wyclgoog=sequen | tesseract=sequen		3	plate
+174	R4a	latinworks28wycl=cp | johnwiclifspole01wyclgoog=cp | tesseract=ep		3	accept
+175	R5	latinworks28wycl=trial | johnwiclifspole01wyclgoog=trial | tesseract=trial		3	plate
+176	R3	latinworks28wycl=373 | johnwiclifspole01wyclgoog=373 | tesseract=343		3	plate
+177	R5	latinworks28wycl=ff | johnwiclifspole01wyclgoog=ff | tesseract=ff		3	plate
+178	R5	latinworks28wycl=suppl | johnwiclifspole01wyclgoog=suppl | tesseract=suppl		3	plate
+179	R5	latinworks28wycl=trial | johnwiclifspole01wyclgoog=trial | tesseract=trial		3	plate

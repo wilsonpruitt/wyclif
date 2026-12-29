@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+17	THIN	latinworks28wycl=ef5 | tesseract=et		2	plate
+18	THIN	latinworks28wycl=hec | tesseract=hec		2	plate
+19	THIN	latinworks28wycl=heresis7 | tesseract=heresis		2	plate
+26	R4a	latinworks28wycl=iacobum | johnwiclifspole01wyclgoog=lacobum | tesseract=lacobum		3	accept
+37	R4	latinworks28wycl=lingwani | johnwiclifspole01wyclgoog=lingwam | tesseract=linpgwam		3	plate
+49	R5	latinworks28wycl=hee | johnwiclifspole01wyclgoog=hee | tesseract=hee		3	plate
+51	R5	latinworks28wycl=irreguariter | johnwiclifspole01wyclgoog=irreguiariter | tesseract=irreguariter		3	plate
+67	R5	latinworks28wycl=lingwam | johnwiclifspole01wyclgoog=lingwam | tesseract=lingwam		3	plate
+78	R2	latinworks28wycl=uel | johnwiclifspole01wyclgoog=ueu0 | tesseract=uel		3	accept
+82	R5	latinworks28wycl=allocuntur | johnwiclifspole01wyclgoog=allocuntur | tesseract=allocuntur		3	plate
+132	R2	latinworks28wycl=immunes | johnwiclifspole01wyclgoog=immimes | tesseract=immunes		3	accept
+145	R5	latinworks28wycl=doctoratum | johnwiclifspole01wyclgoog=doctoratum | tesseract=doctoratum		3	plate
+165	R4a	latinworks28wycl=iacobus | johnwiclifspole01wyclgoog=lacobus | tesseract=lacobus		3	accept
+169	R2	latinworks28wycl=plures | johnwiclifspole01wyclgoog=plurc | tesseract=plures		3	accept
+176	THIN	latinworks28wycl=maius5i		1	plate
+177	EDGE	latinworks28wycl=sumitis		1	accept
+178	EDGE	latinworks28wycl=iudicium		1	accept

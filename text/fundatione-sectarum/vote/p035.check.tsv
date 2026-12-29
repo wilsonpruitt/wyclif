@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=sed		1	accept
+1	EDGE	latinworks28wycl=nou		1	accept
+2	EDGE	latinworks28wycl=est | tesseract=est		2	accept
+3	EDGE	latinworks28wycl=racio | tesseract=racio		2	accept
+9	R5	latinworks28wycl=canonizacionem | johnwiclifspole01wyclgoog=canonizacionem | tesseract=canonizacionem		3	plate
+23	R5	latinworks28wycl=canonizacionibus | johnwiclifspole01wyclgoog=canonizacionibus | tesseract=canonizacionibus		3	plate
+28	R2	latinworks28wycl=xon | johnwiclifspole01wyclgoog=non | tesseract=non		3	accept
+30	R3	latinworks28wycl=est | johnwiclifspole01wyclgoog=et | tesseract=est		3	plate
+34	R5	latinworks28wycl=hii | johnwiclifspole01wyclgoog=hii | tesseract=hii		3	plate
+51	R5	latinworks28wycl=hii | johnwiclifspole01wyclgoog=hii | tesseract=hii		3	plate
+76	DEL	latinworks28wycl=29 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+85	R3	latinworks28wycl=nec | johnwiclifspole01wyclgoog=nec | tesseract=nee		3	plate
+91	R3	latinworks28wycl=nunc | johnwiclifspole01wyclgoog=nunc | tesseract=nune		3	plate
+94	R2	latinworks28wycl=quas | johnwiclifspole01wyclgoog=iiuas | tesseract=quas		3	accept
+95	R5	latinworks28wycl=hee | johnwiclifspole01wyclgoog=hee | tesseract=hee		3	plate
+130	R5	latinworks28wycl=luc | johnwiclifspole01wyclgoog=luc | tesseract=luc		3	plate
+182	THIN	latinworks28wycl=cauteriatain5s		1	plate

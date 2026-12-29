@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+0	R5	latinworks28wycl=tur | johnwiclifspole01wyclgoog=tur | tesseract=tur		3	plate
+9	R3	latinworks28wycl=iu | johnwiclifspole01wyclgoog=in | tesseract=in		3	plate
+45	R3	latinworks28wycl=buas | johnwiclifspole01wyclgoog=suas | tesseract=suas		3	plate
+51	R3	latinworks28wycl=ii | johnwiclifspole01wyclgoog=11 | tesseract=ii		3	plate
+53	R4	latinworks28wycl=i11 | johnwiclifspole01wyclgoog=l | tesseract=17		3	plate
+102	R3	latinworks28wycl=pius | johnwiclifspole01wyclgoog=plus | tesseract=plus		3	plate
+124	R2	latinworks28wycl=magis | johnwiclifspole01wyclgoog=matns | tesseract=magis		3	accept
+133	R4	latinworks28wycl=ambu25 | johnwiclifspole01wyclgoog=ambuid | tesseract=ambu		3	plate
+134	R5	latinworks28wycl=lant | johnwiclifspole01wyclgoog=lant | tesseract=lant		3	plate
+140	R3	latinworks28wycl=sectas | johnwiclifspole01wyclgoog=secta | tesseract=sectas		3	plate
+155	R5	latinworks28wycl=petrus | johnwiclifspole01wyclgoog=petrus | tesseract=petrus		3	plate
+158	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate
+159	DEL	latinworks28wycl=26 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+164	R3	latinworks28wycl=nec | johnwiclifspole01wyclgoog=nec | tesseract=nee		3	plate
+174	R3	latinworks28wycl=secta | johnwiclifspole01wyclgoog=secto | tesseract=secta		3	plate
+179	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate

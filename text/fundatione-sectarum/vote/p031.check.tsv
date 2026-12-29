@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+17	R2	latinworks28wycl=bd | johnwiclifspole01wyclgoog=5 | tesseract=5		3	accept
+19	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate
+32	R5	latinworks28wycl=petrus | johnwiclifspole01wyclgoog=petrus | tesseract=petrus		3	plate
+51	R3	latinworks28wycl=crimine | johnwiclifspole01wyclgoog=crimine | tesseract=erimine		3	plate
+73	R2	latinworks28wycl=in | johnwiclifspole01wyclgoog=pln | tesseract=in		3	accept
+80	R3	latinworks28wycl=hac | johnwiclifspole01wyclgoog=hac | tesseract=hae		3	plate
+106	R5	latinworks28wycl=illucusque | johnwiclifspole01wyclgoog=illucusque | tesseract=illueusque		3	plate
+112	R3	latinworks28wycl=hac | johnwiclifspole01wyclgoog=hac | tesseract=hae		3	plate
+119	R5	latinworks28wycl=hee | johnwiclifspole01wyclgoog=hee | tesseract=hee		3	plate
+130	R5	latinworks28wycl=redimerit | johnwiclifspole01wyclgoog=redimerit | tesseract=redimerit		3	plate
+143	R5	latinworks28wycl=ypocriticam | johnwiclifspole01wyclgoog=ypocriticam | tesseract=ypocriticam		3	plate
+159	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate
+183	R3	latinworks28wycl=iudeos | johnwiclifspole01wyclgoog=ludeos | tesseract=iudeos		3	plate
+193	THIN	latinworks28wycl=cristianafuerunt		1	plate
+194	EDGE	latinworks28wycl=ipsi		1	accept

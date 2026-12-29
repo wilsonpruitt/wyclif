@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks28wycl=item6		1	plate
+6	R2	latinworks28wycl=eodera | johnwiclifspole01wyclgoog=eodein | tesseract=eodem		3	accept
+25	R3	latinworks28wycl=hac | johnwiclifspole01wyclgoog=hac | tesseract=hae		3	plate
+32	R3	latinworks28wycl=si | johnwiclifspole01wyclgoog=si | tesseract=i		3	plate
+155	R2	latinworks28wycl=istorum | johnwiclifspole01wyclgoog=istonun | tesseract=istorum		3	accept
+178	R4a	latinworks28wycl=iesu | johnwiclifspole01wyclgoog=lesu | tesseract=iesu		3	accept
+182	R3	latinworks28wycl=dyabolus | johnwiclifspole01wyclgoog=diabolus | tesseract=dyabolus		3	plate
+185	R3	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=tunc | tesseract=tune		3	plate
+216	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate
+232	R4a	latinworks28wycl=iesu | johnwiclifspole01wyclgoog=lesu | tesseract=iesu		3	accept
+238	THIN	latinworks28wycl=quod65		1	plate
+239	EDGE	latinworks28wycl=non		1	accept
+240	EDGE	latinworks28wycl=differt		1	accept
+241	THIN	latinworks28wycl=u		1	plate
+242	EDGE	latinworks28wycl=7		1	accept
+243	THIN	latinworks28wycl=7i		1	plate
+244	THIN	latinworks28wycl=u		1	plate
+245	EDGE	latinworks28wycl=59		1	accept

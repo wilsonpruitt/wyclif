@@ -1,0 +1,24 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=peruenientes | tesseract=peruenientes		2	accept
+1	EDGE	latinworks28wycl=sed | tesseract=sed		2	accept
+2	EDGE	latinworks28wycl=continue | tesseract=continue		2	accept
+7	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+17	DEL	latinworks28wycl=3 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+21	R3	latinworks28wycl=se | johnwiclifspole01wyclgoog=ee | tesseract=se		3	plate
+66	R5	latinworks28wycl=iannes | johnwiclifspole01wyclgoog=lannes | tesseract=iannes		3	plate
+68	R5	latinworks28wycl=iambres | johnwiclifspole01wyclgoog=lambres | tesseract=iambres		3	plate
+69	R5	latinworks28wycl=mosi | johnwiclifspole01wyclgoog=mosi | tesseract=mosi		3	plate
+73	R5	latinworks28wycl=exod | johnwiclifspole01wyclgoog=exod | tesseract=exod		3	plate
+74	R4	latinworks28wycl=1i | johnwiclifspole01wyclgoog=l | tesseract=7		3	plate
+76	R3	latinworks28wycl=89 | johnwiclifspole01wyclgoog=8 | tesseract=87		3	plate
+85	R2	latinworks28wycl=fingunt | johnwiclifspole01wyclgoog=fingimt | tesseract=fingunt		3	accept
+90	R2	latinworks28wycl=falsitatem | johnwiclifspole01wyclgoog=dalntatem | tesseract=falsitatem		3	accept
+106	R2	latinworks28wycl=meminisse | johnwiclifspole01wyclgoog=memiuiiise | tesseract=meminisse		3	accept
+109	R2	latinworks28wycl=iesu7 | johnwiclifspole01wyclgoog=lesu | tesseract=lesu		3	accept
+116	R4a	latinworks28wycl=aecipere | johnwiclifspole01wyclgoog=aecipere | tesseract=accipere		3	accept
+126	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo		3	plate
+139	R4a	latinworks28wycl=iacob | johnwiclifspole01wyclgoog=lacob | tesseract=lacob		3	accept
+141	R5	latinworks28wycl=ruben | johnwiclifspole01wyclgoog=ruben | tesseract=ruben		3	plate
+149	DEL	latinworks28wycl=0 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+153	R5	latinworks28wycl=gen | johnwiclifspole01wyclgoog=gen | tesseract=gen		3	plate
+173	R2	latinworks28wycl=istarum | johnwiclifspole01wyclgoog=istanim | tesseract=istarum		3	accept

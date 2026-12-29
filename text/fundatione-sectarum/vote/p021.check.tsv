@@ -1,0 +1,27 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=laudabilem		1	accept
+1	THIN	latinworks28wycl=aeeeptarent		1	plate
+8	R3	latinworks28wycl=hac | johnwiclifspole01wyclgoog=hac | tesseract=hae		3	plate
+19	R3	latinworks28wycl=xec | johnwiclifspole01wyclgoog=nec | tesseract=nee		3	plate
+28	R3	latinworks28wycl=signa | johnwiclifspole01wyclgoog=gna | tesseract=signa		3	plate
+47	R4	latinworks28wycl=4 | johnwiclifspole01wyclgoog=uc | tesseract=∅		3	plate
+48	R3	latinworks28wycl=uestes | johnwiclifspole01wyclgoog=stes | tesseract=uestes		3	plate
+51	R3	latinworks28wycl=ini | johnwiclifspole01wyclgoog=in | tesseract=in		3	plate
+52	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate
+70	R5	latinworks28wycl=wlpina | johnwiclifspole01wyclgoog=wlpina | tesseract=wlpina		3	plate
+105	R3	latinworks28wycl=parca | johnwiclifspole01wyclgoog=parca | tesseract=parea		3	plate
+114	R2	latinworks28wycl=contentari | johnwiclifspole01wyclgoog=∅ | tesseract=contentari		3	accept
+121	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo		3	plate
+136	R4	latinworks28wycl=introducte5 | johnwiclifspole01wyclgoog=introducte | tesseract=introducte5		3	plate
+137	HEAD	CAP. III			plate
+149	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate
+150	R3	latinworks28wycl=secti | johnwiclifspole01wyclgoog=sectis | tesseract=sectis		3	plate
+157	DEL	latinworks28wycl=2 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+169	EDGE	latinworks28wycl=patronum | tesseract=patronum		2	accept
+170	EDGE	latinworks28wycl=sequencium | tesseract=sequencium		2	accept
+171	EDGE	latinworks28wycl=unam | tesseract=unam		2	accept
+172	EDGE	latinworks28wycl=regulam | tesseract=regulam		2	accept
+173	THIN	latinworks28wycl=admittenciuma | tesseract=admittencium		2	plate
+174	EDGE	latinworks28wycl=sic | tesseract=sic		2	accept
+175	EDGE	latinworks28wycl=secta | tesseract=secta		2	accept
+176	EDGE	latinworks28wycl=cristianorum | tesseract=cristianorum		2	accept

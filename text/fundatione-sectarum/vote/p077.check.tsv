@@ -1,0 +1,27 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=sua		1	accept
+1	THIN	latinworks28wycl=supposita7		1	plate
+2	EDGE	latinworks28wycl=et | tesseract=et		2	accept
+3	EDGE	latinworks28wycl=per | tesseract=per		2	accept
+4	EDGE	latinworks28wycl=idem | tesseract=idem		2	accept
+5	EDGE	latinworks28wycl=ordinat | tesseract=ordinat		2	accept
+6	EDGE	latinworks28wycl=intelligi | tesseract=intelligi		2	accept
+7	THIN	latinworks28wycl=per4s | tesseract=per		2	plate
+8	EDGE	latinworks28wycl=illud | tesseract=illud		2	accept
+9	EDGE	latinworks28wycl=uerbum | tesseract=uerbum		2	accept
+10	EDGE	latinworks28wycl=falsi | tesseract=falsi		2	accept
+19	R2	latinworks28wycl=falsos | johnwiclifspole01wyclgoog=fals4f8 | tesseract=falsos		3	accept
+81	R3	latinworks28wycl=sentosui | johnwiclifspole01wyclgoog=senui | tesseract=sensui		3	plate
+90	R2	latinworks28wycl=concedimus | johnwiclifspole01wyclgoog=cfmeedimus | tesseract=concedimus		3	accept
+98	R5	latinworks28wycl=hiia | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate
+104	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+119	R3	latinworks28wycl=peccatores | johnwiclifspole01wyclgoog=peccares | tesseract=peccatores		3	plate
+128	R3	latinworks28wycl=snos | johnwiclifspole01wyclgoog=anos | tesseract=nos		3	plate
+133	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+147	R3	latinworks28wycl=ut | johnwiclifspole01wyclgoog=iut | tesseract=ut		3	plate
+149	THIN	latinworks28wycl=2ih | johnwiclifspole01wyclgoog=2i		2	plate
+150	THIN	latinworks28wycl=scribitur | johnwiclifspole01wyclgoog=scribitur		2	plate
+151	THIN	latinworks28wycl=66 | johnwiclifspole01wyclgoog=∅		2	plate
+180	R2	latinworks28wycl=toin | johnwiclifspole01wyclgoog=in | tesseract=in		3	accept
+192	R5	latinworks28wycl=certificati | johnwiclifspole01wyclgoog=certificati | tesseract=certificati		3	plate
+199	EDGE	latinworks28wycl=primum | tesseract=primum		2	accept

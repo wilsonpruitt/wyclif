@@ -1,0 +1,13 @@
+pos	rule	forms	support	voters	resolution
+25	R3	latinworks28wycl=excucientes | johnwiclifspole01wyclgoog=excucient | tesseract=excucientes		3	plate
+26	R2	latinworks28wycl=a | johnwiclifspole01wyclgoog=∅ | tesseract=a		3	accept
+42	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+68	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate
+84	R2	latinworks28wycl=manducandum | johnwiclifspole01wyclgoog=manduy | tesseract=manducandum		3	accept
+92	R3	latinworks28wycl=nobiles | johnwiclifspole01wyclgoog=nobile | tesseract=nobiles		3	plate
+94	R3	latinworks28wycl=istec | johnwiclifspole01wyclgoog=nec | tesseract=nee		3	plate
+101	R2	latinworks28wycl=autem | johnwiclifspole01wyclgoog=auteiii | tesseract=autem		3	accept
+129	THIN	latinworks28wycl=multii | johnwiclifspole01wyclgoog=multi5		2	plate
+130	THIN	latinworks28wycl=plicibus | johnwiclifspole01wyclgoog=plicibus		2	plate
+131	THIN	latinworks28wycl=onerate52 | johnwiclifspole01wyclgoog=onerate		2	plate
+138	R3	latinworks28wycl=in | johnwiclifspole01wyclgoog=id | tesseract=in		3	plate

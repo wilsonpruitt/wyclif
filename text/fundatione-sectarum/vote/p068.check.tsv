@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=in | tesseract=in		2	accept
+1	EDGE	latinworks28wycl=ipsis | tesseract=ipsis		2	accept
+2	EDGE	latinworks28wycl=regulariter | tesseract=regulariter		2	accept
+10	R4a	latinworks28wycl=iesus | johnwiclifspole01wyclgoog=lesus | tesseract=iesus		3	accept
+11	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+21	R3	latinworks28wycl=fidem | johnwiclifspole01wyclgoog=iidem | tesseract=fidem		3	plate
+28	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate
+43	R2	latinworks28wycl=sic | johnwiclifspole01wyclgoog=aic | tesseract=sie		3	accept
+44	R4a	latinworks28wycl=scribe | johnwiclifspole01wyclgoog=seribe | tesseract=seribe		3	accept
+47	R6	latinworks28wycl=iesu | johnwiclifspole01wyclgoog=∅ | tesseract=iesu		3	plate
+48	R2	latinworks28wycl=christi | johnwiclifspole01wyclgoog=∅ | tesseract=christi		3	accept
+85	R4a	latinworks28wycl=iude | johnwiclifspole01wyclgoog=lude | tesseract=iude		3	accept
+123	R2	latinworks28wycl=sunt7 | johnwiclifspole01wyclgoog=∅ | tesseract=sunt		3	accept
+124	R6	latinworks28wycl=suborte | johnwiclifspole01wyclgoog=∅ | tesseract=suborte		3	plate
+128	R4a	latinworks28wycl=iudas | johnwiclifspole01wyclgoog=ludas | tesseract=iudas		3	accept
+171	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristusem | tesseract=cristus		3	plate
+189	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate
+191	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+207	R5	latinworks28wycl=andream | johnwiclifspole01wyclgoog=andream | tesseract=andream		3	plate

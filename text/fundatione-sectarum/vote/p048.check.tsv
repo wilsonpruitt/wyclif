@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum		2	accept
+1	EDGE	latinworks28wycl=repugnat | johnwiclifspole01wyclgoog=repugnat		2	accept
+2	EDGE	latinworks28wycl=huic | johnwiclifspole01wyclgoog=huic		2	accept
+18	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+49	R3	latinworks28wycl=crimine | johnwiclifspole01wyclgoog=crimine | tesseract=erimine		3	plate
+79	R5	latinworks28wycl=religiosarche | johnwiclifspole01wyclgoog=religiosarche | tesseract=religiosarche		3	plate
+82	R2	latinworks28wycl=considerauerant5 | johnwiclifspole01wyclgoog=con | tesseract=considerauerant		3	accept
+112	R3	latinworks28wycl=13 | johnwiclifspole01wyclgoog=a | tesseract=af		3	plate
+129	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+151	R5	latinworks28wycl=lingwam | johnwiclifspole01wyclgoog=lingwam | tesseract=lingwam		3	plate
+177	R5	latinworks28wycl=lingwam | johnwiclifspole01wyclgoog=lingwam | tesseract=lingwam		3	plate
+216	THIN	latinworks28wycl=sinem | tesseract=sine		2	plate
+217	EDGE	latinworks28wycl=causa | tesseract=causa		2	accept
+218	EDGE	latinworks28wycl=cum | tesseract=cum		2	accept
+219	EDGE	latinworks28wycl=seruando | tesseract=seruando		2	accept
+220	EDGE	latinworks28wycl=regulariter | tesseract=regulariter		2	accept

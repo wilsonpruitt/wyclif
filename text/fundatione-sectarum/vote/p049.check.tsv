@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=et		1	accept
+1	EDGE	latinworks28wycl=inculpabiliter		1	accept
+2	EDGE	latinworks28wycl=hanc | johnwiclifspole01wyclgoog=hanc		2	accept
+19	R3	latinworks28wycl=siue | johnwiclifspole01wyclgoog=sine | tesseract=sine		3	plate
+34	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+46	R2	latinworks28wycl=quare | johnwiclifspole01wyclgoog=∅ | tesseract=quare		3	accept
+48	R2	latinworks28wycl=uos | johnwiclifspole01wyclgoog=u08 | tesseract=uos		3	accept
+60	R2	latinworks28wycl=tuum | johnwiclifspole01wyclgoog=tuuih | tesseract=tuum		3	accept
+127	R3	latinworks28wycl=illis | johnwiclifspole01wyclgoog=illis | tesseract=ilis		3	plate
+129	THIN	latinworks28wycl=suffragari | tesseract=suffragari		2	plate
+130	THIN	latinworks28wycl=dicunt | tesseract=dicunt		2	plate
+131	THIN	latinworks28wycl=enim | tesseract=enim		2	plate
+164	R4	latinworks28wycl=quidquani | johnwiclifspole01wyclgoog=yquidquam | tesseract=quidquam5		3	plate
+193	R2	latinworks28wycl=h | johnwiclifspole01wyclgoog=ypocrite | tesseract=ypocrite		3	accept
+194	DEL	latinworks28wycl=ypocrite614 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+199	R5	latinworks28wycl=iesaias | johnwiclifspole01wyclgoog=lesaias | tesseract=lesaias		3	plate
+205	R2	latinworks28wycl=labiis | johnwiclifspole01wyclgoog=lauiid | tesseract=labiis		3	accept

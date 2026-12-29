@@ -1,0 +1,21 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=in | tesseract=in		2	accept
+1	EDGE	latinworks28wycl=uobis | tesseract=uobis		2	accept
+2	EDGE	latinworks28wycl=nonne | tesseract=nonne		2	accept
+3	EDGE	latinworks28wycl=ex | tesseract=ex		2	accept
+4	EDGE	latinworks28wycl=concupiscenciis | tesseract=concupiscenciis		2	accept
+5	EDGE	latinworks28wycl=uestris | tesseract=uestris		2	accept
+6	EDGE	latinworks28wycl=et | tesseract=et		2	accept
+7	EDGE	latinworks28wycl=sequitur | tesseract=sequitur		2	accept
+24	R2	latinworks28wycl=sunt | johnwiclifspole01wyclgoog=iiunt | tesseract=sunt		3	accept
+28	R5	latinworks28wycl=religiosarche | johnwiclifspole01wyclgoog=religiosarche | tesseract=religiosarche		3	plate
+32	R2	latinworks28wycl=hos | johnwiclifspole01wyclgoog=hm | tesseract=hos		3	accept
+43	R3	latinworks28wycl=nobis | johnwiclifspole01wyclgoog=i | tesseract=nobis		3	plate
+51	R2	latinworks28wycl=istis | johnwiclifspole01wyclgoog=iatib | tesseract=istis		3	accept
+81	HEAD	CAP. XI.			plate
+94	R5	latinworks28wycl=petrus | johnwiclifspole01wyclgoog=petrus | tesseract=petrus		3	plate
+97	R3	latinworks28wycl=4a | johnwiclifspole01wyclgoog=4 | tesseract=47		3	plate
+101	R5	latinworks28wycl=hospitabiles | johnwiclifspole01wyclgoog=hospitabiles | tesseract=hospitabiles		3	plate
+135	R5	latinworks28wycl=dominabus | johnwiclifspole01wyclgoog=dominabus | tesseract=dominabus		3	plate
+160	THIN	latinworks28wycl=excu20		1	plate
+161	EDGE	latinworks28wycl=satur		1	accept

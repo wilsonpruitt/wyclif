@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+3	R2	latinworks28wycl=iudasm | johnwiclifspole01wyclgoog=ludas | tesseract=iudas		3	accept
+39	HEAD	CAR XV.			plate
+43	R3	latinworks28wycl=antea | johnwiclifspole01wyclgoog=ante | tesseract=ante		3	plate
+44	R4a	latinworks28wycl=iudas | johnwiclifspole01wyclgoog=ludas | tesseract=iudas		3	accept
+51	R5	latinworks28wycl=liiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate
+53	R5	latinworks28wycl=hii | johnwiclifspole01wyclgoog=hii | tesseract=hii		3	plate
+59	R3	latinworks28wycl=sine | johnwiclifspole01wyclgoog=pine | tesseract=sine		3	plate
+93	R2	latinworks28wycl=octi10 | johnwiclifspole01wyclgoog=octo | tesseract=octo		3	accept
+112	R5	latinworks28wycl=uniuersalitem | johnwiclifspole01wyclgoog=uniuersalitem | tesseract=uniuersalitem		3	plate
+114	R5	latinworks28wycl=incorrigibilitatem | johnwiclifspole01wyclgoog=incorrigibilitatem | tesseract=incorrigibilitatem		3	plate
+118	R2	latinworks28wycl=abstracto | johnwiclifspole01wyclgoog=ab5 | tesseract=abstraeto		3	accept
+136	R3	latinworks28wycl=noni | johnwiclifspole01wyclgoog=non | tesseract=non		3	plate
+144	THIN	latinworks28wycl=conuiuiuni		1	plate
+145	EDGE	latinworks28wycl=celebratum		1	accept

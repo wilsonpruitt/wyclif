@@ -1,0 +1,26 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks28wycl=artglia		1	plate
+1	EDGE	latinworks28wycl=quam		1	accept
+2	THIN	latinworks28wycl=eeiam04		1	plate
+3	EDGE	latinworks28wycl=extra		1	accept
+4	THIN	latinworks28wycl=illam55		1	plate
+5	EDGE	latinworks28wycl=et		1	accept
+6	THIN	latinworks28wycl=sie		1	plate
+7	EDGE	latinworks28wycl=totum		1	accept
+8	THIN	latinworks28wycl=clietum		1	plate
+16	R5	latinworks28wycl=hiis56 | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate
+18	R2	latinworks28wycl=xon | johnwiclifspole01wyclgoog=non | tesseract=non		3	accept
+24	R5	latinworks28wycl=cismarinis | johnwiclifspole01wyclgoog=cismarinis | tesseract=cismarinis		3	plate
+36	R2	latinworks28wycl=eulpam | johnwiclifspole01wyclgoog=∅ | tesseract=culpam		3	accept
+44	R3	latinworks28wycl=ese | johnwiclifspole01wyclgoog=esse | tesseract=esse		3	plate
+63	R4	latinworks28wycl=rictieia | johnwiclifspole01wyclgoog=ficdcia | tesseract=fieticiia		3	plate
+75	R3	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=tunc | tesseract=tune		3	plate
+76	R2	latinworks28wycl=simt | johnwiclifspole01wyclgoog=sunt | tesseract=sunt		3	accept
+90	R2	latinworks28wycl=harum | johnwiclifspole01wyclgoog=hanira | tesseract=harum		3	accept
+116	R4a	latinworks28wycl=iesus | johnwiclifspole01wyclgoog=lesus | tesseract=iesus		3	accept
+117	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+131	R2	latinworks28wycl=ex69 | johnwiclifspole01wyclgoog=ex | tesseract=ex		3	accept
+140	THIN	latinworks28wycl=fundantes7i		1	plate
+141	THIN	latinworks28wycl=condieionem		1	plate
+142	THIN	latinworks28wycl=ergodandi		1	plate
+143	TAIL	fundantes.''^ Condicionem ergo'* dandi	2	3	plate

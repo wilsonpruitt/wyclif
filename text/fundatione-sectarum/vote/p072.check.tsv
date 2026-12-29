@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+40	R5	latinworks28wycl=pestilencialis | johnwiclifspole01wyclgoog=pestilencialis | tesseract=pestilencialis		3	plate
+59	R3	latinworks28wycl=uiueret | johnwiclifspole01wyclgoog=nueret | tesseract=uiueret		3	plate
+78	R5	latinworks28wycl=suffulsio | johnwiclifspole01wyclgoog=suftulsio | tesseract=suffulsio		3	plate
+82	THIN	latinworks28wycl=cum | tesseract=cum		2	plate
+83	THIN	latinworks28wycl=sua | tesseract=sua		2	plate
+84	THIN	latinworks28wycl=cupiio | tesseract=eupii		2	plate
+85	THIN	latinworks28wycl=dine | tesseract=dine		2	plate
+92	R4a	latinworks28wycl=iudas | johnwiclifspole01wyclgoog=ludas | tesseract=iudas		3	accept
+106	R2	latinworks28wycl=suos | johnwiclifspole01wyclgoog=siio | tesseract=suos		3	accept
+134	R3	latinworks28wycl=arbores | johnwiclifspole01wyclgoog=a | tesseract=arbores		3	plate
+221	EDGE	latinworks28wycl=istas | tesseract=istas		2	accept

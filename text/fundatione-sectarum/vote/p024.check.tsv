@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=ipsum		1	accept
+1	THIN	latinworks28wycl=siucerius		1	plate
+2	EDGE	latinworks28wycl=et | tesseract=et		2	accept
+3	EDGE	latinworks28wycl=ministraret | tesseract=ministraret		2	accept
+21	R3	latinworks28wycl=istas | johnwiclifspole01wyclgoog=ista | tesseract=istas		3	plate
+57	R3	latinworks28wycl=priuatim | johnwiclifspole01wyclgoog=priuati | tesseract=priuati		3	plate
+98	R3	latinworks28wycl=dei | johnwiclifspole01wyclgoog=de | tesseract=de		3	plate
+100	R3	latinworks28wycl=in | johnwiclifspole01wyclgoog=ia | tesseract=in		3	plate
+110	R3	latinworks28wycl=circff | johnwiclifspole01wyclgoog=circa | tesseract=cire		3	plate
+121	R3	latinworks28wycl=uuus | johnwiclifspole01wyclgoog=imus | tesseract=unus		3	plate
+129	R2	latinworks28wycl=et5i | johnwiclifspole01wyclgoog=et | tesseract=et		3	accept
+132	R2	latinworks28wycl=ipsum | johnwiclifspole01wyclgoog=ip6uni | tesseract=ipsum		3	accept
+141	R2	latinworks28wycl=inducunt | johnwiclifspole01wyclgoog=indupropterea | tesseract=inducunt		3	accept
+142	R2	latinworks28wycl=propterea | johnwiclifspole01wyclgoog=∅ | tesseract=propterea		3	accept
+177	R3	latinworks28wycl=nec | johnwiclifspole01wyclgoog=nec | tesseract=nee		3	plate
+181	R5	latinworks28wycl=sectaliter | johnwiclifspole01wyclgoog=sectaliter | tesseract=sectaliter		3	plate
+200	R5	latinworks28wycl=augustinensibus | johnwiclifspole01wyclgoog=augustinensibus | tesseract=augustinensibus		3	plate
+202	R5	latinworks28wycl=carmelitis | johnwiclifspole01wyclgoog=carmelitis | tesseract=carmelitis		3	plate

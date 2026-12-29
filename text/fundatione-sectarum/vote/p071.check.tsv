@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=sed		1	accept
+1	THIN	latinworks28wycl=donuim		1	plate
+2	EDGE	latinworks28wycl=diuitis | johnwiclifspole01wyclgoog=diuitis		2	accept
+17	R3	latinworks28wycl=tunc | johnwiclifspole01wyclgoog=tunc | tesseract=tune		3	plate
+19	R3	latinworks28wycl=spolii | johnwiclifspole01wyclgoog=spoliis | tesseract=spoliis		3	plate
+88	R3	latinworks28wycl=epulantes | johnwiclifspole01wyclgoog=eiulantes | tesseract=epulantes		3	plate
+100	R3	latinworks28wycl=fideles | johnwiclifspole01wyclgoog=fidele | tesseract=fideles		3	plate
+101	R3	latinworks28wycl=sine2s | johnwiclifspole01wyclgoog=ne | tesseract=sine		3	plate
+115	THIN	latinworks28wycl=hoc | johnwiclifspole01wyclgoog=hoc		2	plate
+116	THIN	latinworks28wycl=obsequium35 | johnwiclifspole01wyclgoog=obsequium		2	plate
+117	THIN	latinworks28wycl=1 | johnwiclifspole01wyclgoog=∅		2	plate
+118	THIN	latinworks28wycl=nec | johnwiclifspole01wyclgoog=nec		2	plate
+132	R4a	latinworks28wycl=iudas | johnwiclifspole01wyclgoog=ludas | tesseract=iudas		3	accept
+154	R2	latinworks28wycl=sanctitate | johnwiclifspole01wyclgoog=iuctitate | tesseract=sanctitate		3	accept
+159	R5	latinworks28wycl=eclipsari | johnwiclifspole01wyclgoog=eclipsari | tesseract=eclipsari		3	plate
+177	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate
+187	R2	latinworks28wycl=celando | johnwiclifspole01wyclgoog=cehiudo | tesseract=celando		3	accept

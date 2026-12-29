@@ -1,0 +1,24 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=nichil		1	accept
+1	EDGE	latinworks28wycl=sibi		1	accept
+2	EDGE	latinworks28wycl=etsi		1	accept
+3	THIN	latinworks28wycl=liiis		1	plate
+4	EDGE	latinworks28wycl=uerbis | tesseract=uerbis		2	accept
+5	EDGE	latinworks28wycl=domini | tesseract=domini		2	accept
+13	R3	latinworks28wycl=tunc57 | johnwiclifspole01wyclgoog=tune | tesseract=tunc		3	plate
+26	R3	latinworks28wycl=nec | johnwiclifspole01wyclgoog=nee | tesseract=nee		3	plate
+80	R4	latinworks28wycl=gracie204 | johnwiclifspole01wyclgoog=iracie | tesseract=gracie7		3	plate
+85	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate
+89	R5	latinworks28wycl=reprobatiua | johnwiclifspole01wyclgoog=reprobatiua | tesseract=reprobatiua		3	plate
+98	R2	latinworks28wycl=respondisse | johnwiclifspole01wyclgoog=re5skndi88e | tesseract=respondisse		3	accept
+108	DEL	latinworks28wycl=ii | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+120	R2	latinworks28wycl=etii | johnwiclifspole01wyclgoog=et | tesseract=et		3	accept
+124	R2	latinworks28wycl=fratribus | johnwiclifspole01wyclgoog=irratnbus | tesseract=fratribus		3	accept
+139	R5	latinworks28wycl=ympnario | johnwiclifspole01wyclgoog=ympnario | tesseract=ympnario		3	plate
+151	R5	latinworks28wycl=cristo | johnwiclifspole01wyclgoog=cristo | tesseract=cristo		3	plate
+160	R5	latinworks28wycl=hiisii | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate
+165	R3	latinworks28wycl=sit | johnwiclifspole01wyclgoog=it | tesseract=sit		3	plate
+177	R3	latinworks28wycl=quod | johnwiclifspole01wyclgoog=quid | tesseract=quod		3	plate
+183	GLUE2	capiti.iis		3	keep iis
+190	R2	latinworks28wycl=iocoso2 | johnwiclifspole01wyclgoog=iocoso | tesseract=10coso7		3	accept
+202	EDGE	latinworks28wycl=hic | johnwiclifspole01wyclgoog=hic		2	accept

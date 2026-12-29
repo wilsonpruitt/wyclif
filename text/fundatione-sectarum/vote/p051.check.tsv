@@ -1,0 +1,33 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=et		1	accept
+1	EDGE	latinworks28wycl=habitis		1	accept
+2	THIN	latinworks28wycl=liiis		1	plate
+9	R3	latinworks28wycl=istorum | johnwiclifspole01wyclgoog=uitorum | tesseract=istorum7		3	plate
+13	R4a	latinworks28wycl=dyaboliea | johnwiclifspole01wyclgoog=dyabolica | tesseract=dyaboliea		3	accept
+18	R2	latinworks28wycl=superbie | johnwiclifspole01wyclgoog=eiaperbie | tesseract=superbie		3	accept
+25	R2	latinworks28wycl=suos | johnwiclifspole01wyclgoog=su08 | tesseract=suos		3	accept
+45	R4	latinworks28wycl=seeta | johnwiclifspole01wyclgoog=eecta | tesseract=secta5		3	plate
+54	THIN	latinworks28wycl=iacobus | tesseract=iacobus		2	plate
+55	THIN	latinworks28wycl=c | tesseract=∅		2	plate
+56	THIN	latinworks28wycl=ornant | tesseract=ornant		2	plate
+67	R2	latinworks28wycl=prauuin22 | johnwiclifspole01wyclgoog=prauum | tesseract=prauum		3	accept
+95	R2	latinworks28wycl=paemea | johnwiclifspole01wyclgoog=pacifica | tesseract=pacifica		3	accept
+97	R5	latinworks28wycl=swadibilis | johnwiclifspole01wyclgoog=swadibilis | tesseract=swadibilis		3	plate
+110	R2	latinworks28wycl=octo | johnwiclifspole01wyclgoog=octo | tesseract=0eto		3	accept
+128	R3	latinworks28wycl=nec | johnwiclifspole01wyclgoog=nec | tesseract=nee		3	plate
+129	R2	latinworks28wycl=simt | johnwiclifspole01wyclgoog=sunt | tesseract=sunt		3	accept
+145	R2	latinworks28wycl=simt | johnwiclifspole01wyclgoog=sunt | tesseract=sunt		3	accept
+149	R2	latinworks28wycl=xec | johnwiclifspole01wyclgoog=nec | tesseract=nec		3	accept
+151	R5	latinworks28wycl=swadibiles | johnwiclifspole01wyclgoog=swadibiles | tesseract=swadibiles		3	plate
+164	R4	latinworks28wycl=xec | johnwiclifspole01wyclgoog=inec | tesseract=nee		3	plate
+168	R3	latinworks28wycl=cristi | johnwiclifspole01wyclgoog=cristi | tesseract=crisi		3	plate
+172	R2	latinworks28wycl=simt | johnwiclifspole01wyclgoog=sunt | tesseract=sunt		3	accept
+176	R2	latinworks28wycl=multis | johnwiclifspole01wyclgoog=mulds | tesseract=multis		3	accept
+177	R2	latinworks28wycl=xec | johnwiclifspole01wyclgoog=nec | tesseract=nec		3	accept
+178	R2	latinworks28wycl=simt | johnwiclifspole01wyclgoog=sunt | tesseract=sunt		3	accept
+224	THIN	latinworks28wycl=tmen		1	plate
+225	EDGE	latinworks28wycl=pater		1	accept
+226	THIN	latinworks28wycl=suus5i		1	plate
+227	EDGE	latinworks28wycl=excecans		1	accept
+228	EDGE	latinworks28wycl=eorum		1	accept
+229	THIN	latinworks28wycl=animumf		1	plate

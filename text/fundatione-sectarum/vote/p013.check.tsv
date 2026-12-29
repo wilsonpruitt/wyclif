@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks28wycl=d		1	plate
+1	EDGE	latinworks28wycl=e		1	accept
+2	EDGE	latinworks28wycl=funda		1	accept
+3	EDGE	latinworks28wycl=cione		1	accept
+4	EDGE	latinworks28wycl=se		1	accept
+5	THIN	latinworks28wycl=c		1	plate
+6	THIN	latinworks28wycl=taru		1	plate
+7	THIN	latinworks28wycl=m | tesseract=m		2	plate
+8	R5	latinworks28wycl=plexitic | johnwiclifspole01wyclgoog=plexitic | tesseract=plexitic		3	plate
+10	R5	latinworks28wycl=sanetha | johnwiclifspole01wyclgoog=sanetha | tesseract=sanetha		3	plate
+11	R5	latinworks28wycl=enciosolu | johnwiclifspole01wyclgoog=eneioholu | tesseract=enciosolu		3	plate
+12	HEAD	CAP. I.			plate
+14	THIN	latinworks28wycl=2motus | johnwiclifspole01wyclgoog=motus		2	plate
+23	R2	latinworks28wycl=fratrum | johnwiclifspole01wyclgoog=fratnim | tesseract=fratrum		3	accept
+51	R3	latinworks28wycl=sed | johnwiclifspole01wyclgoog=id | tesseract=sed		3	plate
+77	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate

@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+2.1	28	148	SUB	bt=edificiis | fordham= | vote=edificis
+2.2	29	24	SUB	bt=tunc ad | fordham= | vote=tune
+2.3	29	156	SUB	bt=2: | fordham= | vote=2a
+2.4	29	191	SUB	bt=sequentur | fordham= | vote=sequen ep tria l 373 ff suppl trial
+2.5	36	90	SUB	bt=obsequium | fordham= | vote=obsei quium
+2.6	41	12	BT-ONLY	bt=Cor. 2. | fordham= | vote=
+2.7	44	106	SUB	bt=Nec | fordham= | vote=istec
+2.8	54	175	SUB	bt=excusatur? | fordham= | vote=excu20 satur

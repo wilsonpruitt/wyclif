@@ -84,6 +84,13 @@ META = {  # per volume: what the scaffold cannot derive
                        # (Septem inprecaciones …) as a sub-heading inside its chapter; p. 288 the scribe's colophon.
                        # The margin is a running English abstract (11,676 OCR lines): NOT reproduced (as De apost.)
                        sidenotes=False),
+    'fundatione-sectarum': dict(work_la='De fundacione sectarum', work_en='On the Foundation of the Sects',
+                                short='De fund. sect.', editor='Rudolf Buddensieg', year=1883,
+                                label='De fundatione sectarum', pilot='pilots/wyc-ecclesia-01a.md',
+                                # Polemical Works I, tract 1 (pp. 13-80): each tract of the two volumes is its own work here.
+                                # p. 13 prints the title and a scrambled colophon line above CAP. I. (told in the headnote);
+                                # Buddensieg prints no side-notes
+                                sidenotes=False),
     'civ-dom-3a': dict(work_la='Tractatus de civili dominio, liber tercius', work_en='On Civil Lordship, Book III',
                        short='De civ. dom. III', editor='Johann Loserth', year=1903, label='De civili dominio III',
                        pilot='pilots/wyc-ecclesia-01a.md',

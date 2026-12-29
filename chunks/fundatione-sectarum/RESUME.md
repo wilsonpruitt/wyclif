@@ -1,0 +1,15 @@
+# RESUME — *De fundatione sectarum* (Polemical Works I, tract 1; ed. Buddensieg 1883; B+)
+
+*Wilson 2026-12-29: "Let's start it" = this first tract only, on Opus (Sonnet transcription + connectives), estimate ≈ 4.5M; then STOP
+and show the measured cost. Push and deploy each need his own OK. Each tract of the two Polemical volumes is its own work/slug.*
+
+- Volume: `latinworks28wycl`, leaf = page + 119; text pp. 13–80; sixteen chapters; ≈12,800 words. Only 2 free scans, no Fordham:
+  `scripts/w3/tesswit.py` adds a local Tesseract witness (R1 0% → 83%). ABBYY not available (no italics file; the edition
+  prints quotations in roman anyway).
+- Stage 2B DONE 2026-12-29: 7 Sonnet transcribers ≈ 0.89M, who also copied both foot tiers (`foot/` → `apparatus_read.json`, which
+  brief.py prefers): no separate foot check needed. bplus: 28 items read by the coordinator, all print = bt, 0 errors.
+  Print's own slips: p. 28 foot "63" for 53; p. 37 foot n. 72 has no figure in the text.
+- p. 13 *Plexitic de Sanetha Enciosolu* = *Explicit de Sathane Solucione*; p. 80 colophon = *Explicit tractatus de fundacione sectarum
+  Cristo in oppositum introductarum*, 1409 (decoded by the coordinator; check against the foot, n. 124).
+- Scaffolds: 17 chunks `01 … 15, 16-a, 16-b`. Ledger prefix **Q**. Later tracts: copy `witnesses/`, new row in plate_offsets.tsv, META entry.
+- Waves: W1 = 01 (review gate) · W2 = 02–05 · W3 = 06–09 · W4 = 10–13 · W5 = 14–16-b.

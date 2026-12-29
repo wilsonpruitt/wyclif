@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks28wycl=dictorum222		1	plate
+8	R2	latinworks28wycl=tamquam | johnwiclifspole01wyclgoog=tamprbabile | tesseract=tamquam		3	accept
+9	R3	latinworks28wycl=pro | johnwiclifspole01wyclgoog=∅ | tesseract=probabile		3	plate
+10	DEL	latinworks28wycl=balile | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+28	THIN	latinworks28wycl=8ed | johnwiclifspole01wyclgoog=sel		2	plate
+29	THIN	latinworks28wycl=quantumcunque75 | johnwiclifspole01wyclgoog=quantumcunque		2	plate
+43	THIN	latinworks28wycl=ablatai | johnwiclifspole01wyclgoog=ablata		2	plate
+44	THIN	latinworks28wycl=pexlicta | johnwiclifspole01wyclgoog=pexlicta		2	plate
+45	THIN	latinworks28wycl=sutactart | johnwiclifspole01wyclgoog=sutactart		2	plate
+46	EDGE	latinworks28wycl=ed | johnwiclifspole01wyclgoog=ed		2	accept
+47	THIN	latinworks28wycl=dafunocine | johnwiclifspole01wyclgoog=dafunonne		2	plate
+48	THIN	latinworks28wycl=rumsetac | johnwiclifspole01wyclgoog=rumsetac		2	plate
+49	THIN	latinworks28wycl=toscri | johnwiclifspole01wyclgoog=toscri		2	plate
+50	THIN	latinworks28wycl=niopsitum | johnwiclifspole01wyclgoog=niopsitum		2	plate
+51	THIN	latinworks28wycl=dutroinrumcta | johnwiclifspole01wyclgoog=dutroinrumcta		2	plate
+52	EDGE	latinworks28wycl=anno		1	accept
+53	THIN	latinworks28wycl=mccccix07		1	plate

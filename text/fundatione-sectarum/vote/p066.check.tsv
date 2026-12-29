@@ -1,0 +1,9 @@
+pos	rule	forms	support	voters	resolution
+45	R2	latinworks28wycl=istarrat | johnwiclifspole01wyclgoog=narrat | tesseract=narrat		3	accept
+48	R4a	latinworks28wycl=iudas | johnwiclifspole01wyclgoog=ludas | tesseract=iudas		3	accept
+56	R5	latinworks28wycl=hii | johnwiclifspole01wyclgoog=hii | tesseract=hii		3	plate
+67	R2	latinworks28wycl=eorum | johnwiclifspole01wyclgoog=eorura | tesseract=eorum		3	accept
+110	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+147	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+153	R3	latinworks28wycl=perfeccionem | johnwiclifspole01wyclgoog=perfeccionem | tesseract=per		3	plate
+196	EDGE	latinworks28wycl=lucrum | tesseract=lucrum		2	accept

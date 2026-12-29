@@ -1,0 +1,37 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks28wycl=alie2i		1	plate
+60	R3	latinworks28wycl=186 | johnwiclifspole01wyclgoog=18 | tesseract=18		3	plate
+114	R3	latinworks28wycl=credi | johnwiclifspole01wyclgoog=credi | tesseract=eredi		3	plate
+130	R5	latinworks28wycl=carthusienses | johnwiclifspole01wyclgoog=carthusienses | tesseract=carthusienses		3	plate
+140	R3	latinworks28wycl=singuli | johnwiclifspole01wyclgoog=anguli | tesseract=singuli		3	plate
+194	R5	latinworks28wycl=ecelesiam | johnwiclifspole01wyclgoog=eccleiam | tesseract=ecelesiam		3	plate
+195	R2	latinworks28wycl=ille | johnwiclifspole01wyclgoog=hle | tesseract=ille		3	accept
+202	THIN	latinworks28wycl=sectas55 | tesseract=sectas		2	plate
+203	EDGE	latinworks28wycl=qui | tesseract=qui		2	accept
+204	EDGE	latinworks28wycl=non | tesseract=non		2	accept
+205	THIN	latinworks28wycl=euiari | tesseract=culari		2	plate
+206	THIN	latinworks28wycl=tertia | tesseract=tertiam		2	plate
+207	EDGE	latinworks28wycl=est | tesseract=est		2	accept
+208	EDGE	latinworks28wycl=fratrum | tesseract=fratrum		2	accept
+209	EDGE	latinworks28wycl=minorum | tesseract=minorum		2	accept
+210	EDGE	latinworks28wycl=quae | tesseract=quae		2	accept
+211	EDGE	latinworks28wycl=excludit | tesseract=excludit		2	accept
+212	THIN	latinworks28wycl=alieniem | tesseract=alienum		2	plate
+213	EDGE	latinworks28wycl=speciale | tesseract=speciale		2	accept
+214	EDGE	latinworks28wycl=et | tesseract=et		2	accept
+215	EDGE	latinworks28wycl=commune | tesseract=commune		2	accept
+216	EDGE	latinworks28wycl=et | tesseract=et		2	accept
+217	THIN	latinworks28wycl=inchidit | tesseract=includit		2	plate
+218	EDGE	latinworks28wycl=solum | tesseract=solum		2	accept
+219	EDGE	latinworks28wycl=simplicem | tesseract=simplicem		2	accept
+220	THIN	latinworks28wycl=usnm | tesseract=usum		2	plate
+221	EDGE	latinworks28wycl=facti | tesseract=facti		2	accept
+222	THIN	latinworks28wycl=xicolaus | tesseract=nicolaus		2	plate
+223	THIN	latinworks28wycl=oranus | tesseract=oranus		2	plate
+224	THIN	latinworks28wycl=oresme | tesseract=oresme		2	plate
+225	EDGE	latinworks28wycl=tractatus | tesseract=tractatus		2	accept
+226	EDGE	latinworks28wycl=in | tesseract=in		2	accept
+227	EDGE	latinworks28wycl=regulam | tesseract=regulam		2	accept
+228	EDGE	latinworks28wycl=sancti | tesseract=sancti		2	accept
+229	EDGE	latinworks28wycl=francisci | tesseract=francisci		2	accept
+230	THIN	latinworks28wycl=luxemburg | tesseract=luxemburg		2	plate

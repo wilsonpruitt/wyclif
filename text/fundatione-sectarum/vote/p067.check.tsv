@@ -1,0 +1,22 @@
+pos	rule	forms	support	voters	resolution
+4	R2	latinworks28wycl=iuded | johnwiclifspole01wyclgoog=lude | tesseract=lude		3	accept
+18	R4a	latinworks28wycl=iesu | johnwiclifspole01wyclgoog=lesu | tesseract=iesu		3	accept
+34	R5	latinworks28wycl=impietatate | johnwiclifspole01wyclgoog=impietatate | tesseract=impietatate		3	plate
+35	R5	latinworks28wycl=hii | johnwiclifspole01wyclgoog=hii | tesseract=hii		3	plate
+44	R2	latinworks28wycl=habentes | johnwiclifspole01wyclgoog=haubi | tesseract=habentes		3	accept
+45	R2	latinworks28wycl=ubi | johnwiclifspole01wyclgoog=∅ | tesseract=ubi		3	accept
+65	R3	latinworks28wycl=sensum | johnwiclifspole01wyclgoog=senum | tesseract=sensum		3	plate
+77	R4a	latinworks28wycl=iesu | johnwiclifspole01wyclgoog=lesu | tesseract=iesu		3	accept
+91	R3	latinworks28wycl=hinc | johnwiclifspole01wyclgoog=hinc | tesseract=hine		3	plate
+97	R5	latinworks28wycl=profunctorie | johnwiclifspole01wyclgoog=profunctorie | tesseract=profunctorie		3	plate
+98	DEL	latinworks28wycl=29 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+126	R5	latinworks28wycl=autemhildegardis | johnwiclifspole01wyclgoog=autemhildegardis | tesseract=autemhildegardis		3	plate
+139	R3	latinworks28wycl=dicta | johnwiclifspole01wyclgoog=dicta | tesseract=dieta		3	plate
+143	R3	latinworks28wycl=siue2 | johnwiclifspole01wyclgoog=aue | tesseract=siue		3	plate
+146	R5	latinworks28wycl=hiis | johnwiclifspole01wyclgoog=hiis | tesseract=hiis		3	plate
+150	R5	latinworks28wycl=habundanti | johnwiclifspole01wyclgoog=habundanti | tesseract=habundanti		3	plate
+161	R2	latinworks28wycl=gracie | johnwiclifspole01wyclgoog=oirracie | tesseract=gracie		3	accept
+168	DEL	latinworks28wycl=3 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+182	R4a	latinworks28wycl=iesu | johnwiclifspole01wyclgoog=lesu | tesseract=iesu		3	accept
+188	THIN	latinworks28wycl=accipimus7		1	plate
+189	EDGE	latinworks28wycl=quod		1	accept

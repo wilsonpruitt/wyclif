@@ -1,0 +1,37 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=habentes		1	accept
+1	THIN	latinworks28wycl=conscieneiam		1	plate
+2	EDGE	latinworks28wycl=loquentes		1	accept
+3	THIN	latinworks28wycl=meudacium		1	plate
+4	EDGE	latinworks28wycl=et		1	accept
+5	EDGE	latinworks28wycl=cibaria		1	accept
+6	EDGE	latinworks28wycl=ac | johnwiclifspole01wyclgoog=ac		2	accept
+7	EDGE	latinworks28wycl=nupcias | johnwiclifspole01wyclgoog=nupcias		2	accept
+8	EDGE	latinworks28wycl=pro | johnwiclifspole01wyclgoog=pro		2	accept
+9	THIN	latinworks28wycl=sauctitatis | johnwiclifspole01wyclgoog=sanctitatis		2	plate
+31	R2	latinworks28wycl=qtii | johnwiclifspole01wyclgoog=qui | tesseract=qui		3	accept
+39	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+49	R3	latinworks28wycl=siue | johnwiclifspole01wyclgoog=sine | tesseract=sine		3	plate
+62	R3	latinworks28wycl=est | johnwiclifspole01wyclgoog=et | tesseract=est		3	plate
+63	R2	latinworks28wycl=qtiod | johnwiclifspole01wyclgoog=quod | tesseract=quod		3	accept
+64	R5	latinworks28wycl=practizauturii | johnwiclifspole01wyclgoog=practizantur | tesseract=practizantur		3	plate
+81	R4	latinworks28wycl=qiiium | johnwiclifspole01wyclgoog=quium | tesseract=quium		3	plate
+88	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+115	R3	latinworks28wycl=75 | johnwiclifspole01wyclgoog=7 | tesseract=7		3	plate
+125	R3	latinworks28wycl=tuuc | johnwiclifspole01wyclgoog=tunc | tesseract=tune		3	plate
+144	R5	latinworks28wycl=hee | johnwiclifspole01wyclgoog=hee | tesseract=hee		3	plate
+159	R3	latinworks28wycl=3 | johnwiclifspole01wyclgoog=sint | tesseract=sint		3	plate
+160	DEL	latinworks28wycl=siut | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+163	R3	latinworks28wycl=si | johnwiclifspole01wyclgoog=si | tesseract=i		3	plate
+165	R2	latinworks28wycl=fuit | johnwiclifspole01wyclgoog=fiiit | tesseract=fuit		3	accept
+170	R3	latinworks28wycl=meritorium | johnwiclifspole01wyclgoog=meritorium | tesseract=meritorum		3	plate
+176	R2	latinworks28wycl=talibus | johnwiclifspole01wyclgoog=taliii | tesseract=talibus		3	accept
+185	THIN	latinworks28wycl=meritoriaiy | johnwiclifspole01wyclgoog=meritoria		2	plate
+186	EDGE	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum		2	accept
+187	EDGE	latinworks28wycl=nunc | johnwiclifspole01wyclgoog=nunc		2	accept
+188	EDGE	latinworks28wycl=tantum | johnwiclifspole01wyclgoog=tantum		2	accept
+189	EDGE	latinworks28wycl=peccatis | johnwiclifspole01wyclgoog=peccatis		2	accept
+190	THIN	latinworks28wycl=carualibus		1	plate
+191	THIN	latinworks28wycl=iuclinantur		1	plate
+192	EDGE	latinworks28wycl=cum		1	accept
+193	THIN	latinworks28wycl=igitnr		1	plate

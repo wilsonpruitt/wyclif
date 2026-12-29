@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+8	R3	latinworks28wycl=nec | johnwiclifspole01wyclgoog=nec | tesseract=nee		3	plate
+16	R3	latinworks28wycl=ymo | johnwiclifspole01wyclgoog=imo | tesseract=ymo		3	plate
+25	R3	latinworks28wycl=cura | johnwiclifspole01wyclgoog=cum | tesseract=cum		3	plate
+43	R3	latinworks28wycl=ergo | johnwiclifspole01wyclgoog=er | tesseract=ergo		3	plate
+76	R3	latinworks28wycl=sui | johnwiclifspole01wyclgoog=ui | tesseract=sui		3	plate
+107	R4	latinworks28wycl=b | johnwiclifspole01wyclgoog=39 | tesseract=∅		3	plate
+136	R2	latinworks28wycl=suam | johnwiclifspole01wyclgoog=suara | tesseract=suam		3	accept
+166	EDGE	latinworks28wycl=similiter | tesseract=similiter		2	accept
+167	EDGE	latinworks28wycl=secundum		1	accept
+168	EDGE	latinworks28wycl=legem		1	accept
+169	THIN	latinworks28wycl=hieronymi52e		1	plate
+170	EDGE	latinworks28wycl=non		1	accept
+171	EDGE	latinworks28wycl=mediocriter		1	accept
+172	THIN	latinworks28wycl=peccat52		1	plate

@@ -1,0 +1,89 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=quod | johnwiclifspole01wyclgoog=quod		2	accept
+1	EDGE	latinworks28wycl=hoc | johnwiclifspole01wyclgoog=hoc		2	accept
+10	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+20	R3	latinworks28wycl=iu | johnwiclifspole01wyclgoog=iu | tesseract=in		3	plate
+37	R3	latinworks28wycl=prophetas | johnwiclifspole01wyclgoog=propheta | tesseract=prophetas		3	plate
+46	R2	latinworks28wycl=24 | johnwiclifspole01wyclgoog=∅ | tesseract=24		3	accept
+47	DEL	latinworks28wycl=e | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+67	R2	latinworks28wycl=improbent | johnwiclifspole01wyclgoog=iniinibent | tesseract=improbent		3	accept
+75	R2	latinworks28wycl=sed | johnwiclifspole01wyclgoog=8ed | tesseract=sed		3	accept
+77	R3	latinworks28wycl=4 | johnwiclifspole01wyclgoog=a | tesseract=4		3	plate
+129	R4	latinworks28wycl=accipi70 | johnwiclifspole01wyclgoog=acciii | tesseract=aecipimus		3	plate
+130	R2	latinworks28wycl=mus6 | johnwiclifspole01wyclgoog=mus | tesseract=∅		3	accept
+166	R3	latinworks28wycl=signati | johnwiclifspole01wyclgoog=signat | tesseract=signat		3	plate
+174	R5	latinworks28wycl=gen | johnwiclifspole01wyclgoog=gen | tesseract=gen		3	plate
+175	R3	latinworks28wycl=29 | johnwiclifspole01wyclgoog=2i | tesseract=29		3	plate
+195	R5	latinworks28wycl=adam | johnwiclifspole01wyclgoog=adam | tesseract=adam		3	plate
+208	R3	latinworks28wycl=24 | johnwiclifspole01wyclgoog=∅ | tesseract=de		3	plate
+210	THIN	latinworks28wycl=cdguy		1	plate
+211	THIN	latinworks28wycl=omff		1	plate
+212	THIN	latinworks28wycl=25		1	plate
+213	THIN	latinworks28wycl=ldfguy		1	plate
+214	THIN	latinworks28wycl=4cf		1	plate
+215	THIN	latinworks28wycl=26		1	plate
+216	THIN	latinworks28wycl=eos | tesseract=eos		2	plate
+217	THIN	latinworks28wycl=cdfguy | tesseract=cdfgoy		2	plate
+218	THIN	latinworks28wycl=om | tesseract=om		2	plate
+219	THIN	latinworks28wycl=f | tesseract=e		2	plate
+221	R5	latinworks28wycl=cdgay | johnwiclifspole01wyclgoog=cdgay | tesseract=cdgay		3	plate
+222	R5	latinworks28wycl=om | johnwiclifspole01wyclgoog=om | tesseract=om		3	plate
+223	THIN	latinworks28wycl=ff | tesseract=ef		2	plate
+224	THIN	latinworks28wycl=28 | tesseract=5		2	plate
+225	EDGE	latinworks28wycl=cum | tesseract=cum		2	accept
+226	THIN	latinworks28wycl=cdguy | tesseract=cdgay		2	plate
+227	EDGE	latinworks28wycl=tamen | tesseract=tamen		2	accept
+228	THIN	latinworks28wycl=ff		1	plate
+229	EDGE	latinworks28wycl=29111		1	accept
+230	THIN	latinworks28wycl=s | tesseract=s		2	plate
+231	EDGE	latinworks28wycl=a | tesseract=a		2	accept
+232	THIN	latinworks28wycl=cdfguy		1	plate
+233	THIN	latinworks28wycl=s		1	plate
+234	THIN	latinworks28wycl=m		1	plate
+235	THIN	latinworks28wycl=f		1	plate
+236	EDGE	latinworks28wycl=30		1	accept
+237	EDGE	latinworks28wycl=inuenient | tesseract=inuenient		2	accept
+238	THIN	latinworks28wycl=cdfgay		1	plate
+239	THIN	latinworks28wycl=inueniimt		1	plate
+240	THIN	latinworks28wycl=f		1	plate
+241	EDGE	latinworks28wycl=31		1	accept
+242	THIN	latinworks28wycl=scri		1	plate
+243	THIN	latinworks28wycl=cdfgay		1	plate
+244	EDGE	latinworks28wycl=sensum | tesseract=sensum		2	accept
+245	THIN	latinworks28wycl=scri | tesseract=scri		2	plate
+246	THIN	latinworks28wycl=f | tesseract=f		2	plate
+247	THIN	latinworks28wycl=32 | tesseract=∅		2	plate
+248	EDGE	latinworks28wycl=quam | tesseract=quam		2	accept
+249	THIN	latinworks28wycl=cdffay | tesseract=cdefoy		2	plate
+250	EDGE	latinworks28wycl=quoniam | tesseract=quoniam		2	accept
+251	THIN	latinworks28wycl=g | tesseract=g		2	plate
+252	THIN	latinworks28wycl=33 | tesseract=∅		2	plate
+253	EDGE	latinworks28wycl=experiencia | tesseract=experiencia		2	accept
+254	THIN	latinworks28wycl=cdfgay | tesseract=cdfgy		2	plate
+255	THIN	latinworks28wycl=expiencia | tesseract=expiencia		2	plate
+256	THIN	latinworks28wycl=f | tesseract=e		2	plate
+257	EDGE	latinworks28wycl=cum | tesseract=cum		2	accept
+258	THIN	latinworks28wycl=cdfgay | tesseract=cdfgay		2	plate
+259	EDGE	latinworks28wycl=ab | tesseract=ab		2	accept
+260	THIN	latinworks28wycl=f		1	plate
+261	EDGE	latinworks28wycl=33		1	accept
+262	EDGE	latinworks28wycl=fuit		1	accept
+263	THIN	latinworks28wycl=dffga		1	plate
+264	EDGE	latinworks28wycl=sit		1	accept
+265	THIN	latinworks28wycl=y		1	plate
+266	EDGE	latinworks28wycl=sit		1	accept
+267	THIN	latinworks28wycl=aboue		1	plate
+268	EDGE	latinworks28wycl=it		1	accept
+269	EDGE	latinworks28wycl=fuit		1	accept
+270	THIN	latinworks28wycl=c		1	plate
+271	EDGE	latinworks28wycl=36		1	accept
+272	EDGE	latinworks28wycl=accipimus		1	accept
+273	THIN	latinworks28wycl=cdfgay		1	plate
+274	EDGE	latinworks28wycl=accepimus		1	accept
+275	THIN	latinworks28wycl=f		1	plate
+276	THIN	latinworks28wycl=pretenderintd6r		1	plate
+277	EDGE	latinworks28wycl=cy		1	accept
+278	EDGE	latinworks28wycl=corr		1	accept
+279	THIN	latinworks28wycl=tuordi		1	plate
+280	EDGE	latinworks28wycl=pretendunt		1	accept
+281	THIN	latinworks28wycl=ff		1	plate
