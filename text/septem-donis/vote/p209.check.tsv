@@ -1,0 +1,11 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=sicut		1	accept
+1	EDGE	latinworks28wycl=enim		1	accept
+2	THIN	latinworks28wycl=cristua		1	plate
+8	R5	latinworks28wycl=septupliei77 | johnwiclifspole01wyclgoog=septuplici | tesseract=septuplici		3	plate
+9	R2	latinworks28wycl=sic | johnwiclifspole01wyclgoog=sic | tesseract=sie7		3	accept
+23	R5	latinworks28wycl=septuplex | johnwiclifspole01wyclgoog=septuplex | tesseract=septuplex		3	plate
+40	R5	latinworks28wycl=proporcionalior | johnwiclifspole01wyclgoog=proporcionalior | tesseract=proporcionalior		3	plate
+110	R2	latinworks28wycl=supernuuni | johnwiclifspole01wyclgoog=superfluum | tesseract=superfluum		3	accept
+135	R5	latinworks28wycl=influenciam | johnwiclifspole01wyclgoog=influenciam | tesseract=influenciam		3	plate
+137	HEAD	CAP. II1.			plate

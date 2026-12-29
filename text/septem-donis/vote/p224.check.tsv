@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=istos		1	accept
+1	EDGE	latinworks28wycl=nouellos		1	accept
+2	EDGE	latinworks28wycl=adi		1	accept
+6	R4a	latinworks28wycl=iesu | johnwiclifspole01wyclgoog=lesu | tesseract=iesu		3	accept
+24	R2	latinworks28wycl=sancti | johnwiclifspole01wyclgoog=sancd | tesseract=sancti		3	accept
+40	R3	latinworks28wycl=nunc | johnwiclifspole01wyclgoog=nunc | tesseract=nune		3	plate
+54	R3	latinworks28wycl=aci | johnwiclifspole01wyclgoog=ac | tesseract=ac		3	plate
+106	R2	latinworks28wycl=si | johnwiclifspole01wyclgoog=gi | tesseract=si		3	accept
+109	R5	latinworks28wycl=uituperium | johnwiclifspole01wyclgoog=uituperium | tesseract=uituperium		3	plate
+129	R3	latinworks28wycl=facto | johnwiclifspole01wyclgoog=facto | tesseract=faeto		3	plate
+145	R3	latinworks28wycl=ordo | johnwiclifspole01wyclgoog=ord | tesseract=ordo		3	plate
+159	R3	latinworks28wycl=illi | johnwiclifspole01wyclgoog=iui | tesseract=illi		3	plate
+181	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+206	R3	latinworks28wycl=fundati | johnwiclifspole01wyclgoog=fundati | tesseract=fundat		3	plate
+208	R2	latinworks28wycl=domino | johnwiclifspole01wyclgoog=di5 | tesseract=domino		3	accept
+215	R3	latinworks28wycl=unius | johnwiclifspole01wyclgoog=uniui | tesseract=unius		3	plate

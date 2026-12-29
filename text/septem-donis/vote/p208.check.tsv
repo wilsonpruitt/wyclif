@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=de | tesseract=de		2	accept
+1	EDGE	latinworks28wycl=septem | tesseract=septem		2	accept
+2	EDGE	latinworks28wycl=donis | tesseract=donis		2	accept
+3	THIN	latinworks28wycl=spibitus | tesseract=spiritus		2	plate
+4	EDGE	latinworks28wycl=sancti | tesseract=sancti		2	accept
+5	HEAD	CAP. I.1			plate
+7	THIN	latinworks28wycl=ii | johnwiclifspole01wyclgoog=ii		2	plate
+16	R3	latinworks28wycl=trinitatis | johnwiclifspole01wyclgoog=trinitati | tesseract=trinitatis		3	plate
+26	R5	latinworks28wycl=menites | johnwiclifspole01wyclgoog=men | tesseract=men		3	plate
+60	R5	latinworks28wycl=septuplex | johnwiclifspole01wyclgoog=septuplex | tesseract=septuplex		3	plate
+74	R3	latinworks28wycl=genus | johnwiclifspole01wyclgoog=genu | tesseract=genus		3	plate
+84	R4a	latinworks28wycl=ies | johnwiclifspole01wyclgoog=les | tesseract=ies		3	accept
+85	R3	latinworks28wycl=ii10 | johnwiclifspole01wyclgoog=11 | tesseract=117		3	plate
+100	R3	latinworks28wycl=fortitudinis | johnwiclifspole01wyclgoog=fortitudini | tesseract=fortitudinis		3	plate

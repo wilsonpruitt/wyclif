@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=insultantibus		1	accept
+1	EDGE	latinworks28wycl=aduersariis		1	accept
+2	EDGE	latinworks28wycl=diceue		1	accept
+8	R2	latinworks28wycl=sic | johnwiclifspole01wyclgoog=skfratres | tesseract=sic		3	accept
+9	R2	latinworks28wycl=fratres | johnwiclifspole01wyclgoog=∅ | tesseract=fratres		3	accept
+24	DEL	latinworks28wycl=221 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+69	R2	latinworks28wycl=religio | johnwiclifspole01wyclgoog=relitri | tesseract=religio		3	accept
+107	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+117	R3	latinworks28wycl=232i | johnwiclifspole01wyclgoog=2 | tesseract=27		3	plate
+131	R2	latinworks28wycl=reiideuit | johnwiclifspole01wyclgoog=repleuit | tesseract=repleuit		3	accept
+133	R2	latinworks28wycl=domuni | johnwiclifspole01wyclgoog=doraunii | tesseract=domum		3	accept
+142	R3	latinworks28wycl=spiritus | johnwiclifspole01wyclgoog=spiritu | tesseract=spiritus		3	plate
+146	THIN	latinworks28wycl=fortitudinenr5 | tesseract=fortitudinem		2	plate
+147	EDGE	latinworks28wycl=spiritalem | tesseract=spiritalem		2	accept
+148	EDGE	latinworks28wycl=omnem | tesseract=omnem		2	accept
+149	EDGE	latinworks28wycl=uecordiam | tesseract=uecordiam		2	accept

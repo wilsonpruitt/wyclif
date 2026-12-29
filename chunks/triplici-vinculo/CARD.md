@@ -55,6 +55,10 @@ text governs**: `(italics in brackets)` are Buddensieg's own conjectures (say so
 construal ("Buddensieg's summary").
 ⚠ **Canon-law citations name the chapter by its incipit**: italicise it as a title.
 
+## Settled in this tract, wave by wave
+
+   Wave lines (added by coord.py):
+
 ## The job
 
 The Latin in your scaffold is **established and frozen** (blind transcription of the plates, checked word

@@ -52,6 +52,11 @@ text governs**: `(italics in brackets)` are Buddensieg's own conjectures (say so
 construal ("Buddensieg's summary").
 ⚠ **Canon-law citations name the chapter by its incipit**: italicise it as a title.
 
+## Settled in this tract, wave by wave
+
+   Wave lines (added by coord.py):
+   **Wave 1 (01–04-b, the whole tract):** *inveccio* invective / *invehere* inveigh; *commissura* piece (Luke 5:36); *sepes* hedges (Luke 14:23) against *sepe* often; *tuncio* pounding; *homo legius* liege man; *vespilio* night-robber.
+
 ## The job
 
 The Latin in your scaffold is **established and frozen** (blind transcription of the plates, checked word

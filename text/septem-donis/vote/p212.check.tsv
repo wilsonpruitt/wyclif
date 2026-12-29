@@ -1,0 +1,11 @@
+pos	rule	forms	support	voters	resolution
+22	R2	latinworks28wycl=contiientem | johnwiclifspole01wyclgoog=congruentem | tesseract=congruentem		3	accept
+26	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+43	R2	latinworks28wycl=seniiiiterna | johnwiclifspole01wyclgoog=sempitema | tesseract=sempiterna		3	accept
+105	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+114	R5	latinworks28wycl=indefectibiliter | johnwiclifspole01wyclgoog=indefectibiliter | tesseract=indefectibiliter		3	plate
+123	R2	latinworks28wycl=spiritus | johnwiclifspole01wyclgoog=ppii | tesseract=spiritus		3	accept
+150	DEL	latinworks28wycl=19 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+184	R3	latinworks28wycl=ac | johnwiclifspole01wyclgoog=ac | tesseract=ae		3	plate
+193	R3	latinworks28wycl=hac | johnwiclifspole01wyclgoog=hac | tesseract=hae		3	plate
+202	EDGE	latinworks28wycl=expresse | tesseract=expresse		2	accept

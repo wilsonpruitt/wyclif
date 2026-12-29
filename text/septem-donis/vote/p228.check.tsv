@@ -1,0 +1,51 @@
+pos	rule	forms	support	voters	resolution
+21	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+28	R3	latinworks28wycl=dyaboli | johnwiclifspole01wyclgoog=diaboli | tesseract=dyaboli		3	plate
+30	R3	latinworks28wycl=ideo | johnwiclifspole01wyclgoog=ideo | tesseract=deo		3	plate
+39	R2	latinworks28wycl=ut | johnwiclifspole01wyclgoog=ul | tesseract=ut		3	accept
+81	R3	latinworks28wycl=dyaboli | johnwiclifspole01wyclgoog=diaboli | tesseract=dyaboli		3	plate
+83	R3	latinworks28wycl=est | johnwiclifspole01wyclgoog=et | tesseract=est		3	plate
+92	R3	latinworks28wycl=creaturas | johnwiclifspole01wyclgoog=creatura | tesseract=creaturas		3	plate
+103	R2	latinworks28wycl=eorum7 | johnwiclifspole01wyclgoog=eonun | tesseract=eorum		3	accept
+135	R5	latinworks28wycl=odiamus | johnwiclifspole01wyclgoog=odiamus | tesseract=odiamus		3	plate
+142	R3	latinworks28wycl=nec | johnwiclifspole01wyclgoog=nec | tesseract=nee		3	plate
+178	R2	latinworks28wycl=et4i | johnwiclifspole01wyclgoog=et | tesseract=et		3	accept
+182	R2	latinworks28wycl=illis | johnwiclifspole01wyclgoog=iii | tesseract=illis		3	accept
+190	R3	latinworks28wycl=istis | johnwiclifspole01wyclgoog=iti | tesseract=istis		3	plate
+201	DEL	latinworks28wycl=e | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+203	R5	latinworks28wycl=reproach | johnwiclifspole01wyclgoog=reproach | tesseract=reproach		3	plate
+204	R5	latinworks28wycl=adranced | johnwiclifspole01wyclgoog=aduanced | tesseract=aduanced		3	plate
+205	R5	latinworks28wycl=frequently | johnwiclifspole01wyclgoog=frequenuy | tesseract=frequently		3	plate
+206	R2	latinworks28wycl=against | johnwiclifspole01wyclgoog=affainat | tesseract=against		3	accept
+207	R5	latinworks28wycl=the | johnwiclifspole01wyclgoog=the | tesseract=the		3	plate
+208	THIN	latinworks28wycl=sects | tesseract=sects		2	plate
+209	THIN	latinworks28wycl=by | tesseract=by		2	plate
+210	THIN	latinworks28wycl=w | tesseract=w		2	plate
+211	THIN	latinworks28wycl=f | tesseract=ep		2	plate
+212	R6	latinworks28wycl=cp | johnwiclifspole01wyclgoog=cp | tesseract=∅		3	plate
+213	R5	latinworks28wycl=trial | johnwiclifspole01wyclgoog=trial | tesseract=trial		3	plate
+214	R3	latinworks28wycl=128 | johnwiclifspole01wyclgoog=128 | tesseract=198		3	plate
+216	THIN	latinworks28wycl=fortitmdo | tesseract=fortitudo		2	plate
+217	EDGE	latinworks28wycl=prudencia | tesseract=prudencia		2	accept
+218	EDGE	latinworks28wycl=temperancia | tesseract=temperancia		2	accept
+219	THIN	latinworks28wycl=generally | tesseract=generally		2	plate
+220	THIN	latinworks28wycl=they | tesseract=they		2	plate
+221	THIN	latinworks28wycl=are | tesseract=are		2	plate
+222	THIN	latinworks28wycl=called | tesseract=called		2	plate
+223	EDGE	latinworks28wycl=cardinales | tesseract=cardinales		2	accept
+224	THIN	latinworks28wycl=sometimes | tesseract=sometimes		2	plate
+225	EDGE	latinworks28wycl=morales | tesseract=morales		2	accept
+226	THIN	latinworks28wycl=to | tesseract=to		2	plate
+227	THIN	latinworks28wycl=distinguish | tesseract=distinguish		2	plate
+228	THIN	latinworks28wycl=them | tesseract=them		2	plate
+229	THIN	latinworks28wycl=from | tesseract=from		2	plate
+230	THIN	latinworks28wycl=the | tesseract=the		2	plate
+231	THIN	latinworks28wycl=uirt | tesseract=uirt		2	plate
+232	THIN	latinworks28wycl=mtellectuales | tesseract=intellectuales		2	plate
+233	EDGE	latinworks28wycl=sapientia | tesseract=sapientia		2	accept
+234	THIN	latinworks28wycl=intellectas | tesseract=intellectus		2	plate
+235	EDGE	latinworks28wycl=sciencia | tesseract=sciencia		2	accept
+236	EDGE	latinworks28wycl=ars | tesseract=ars		2	accept
+237	EDGE	latinworks28wycl=prudencia | tesseract=prudencia		2	accept
+238	THIN	latinworks28wycl=cp | tesseract=cp		2	plate
+239	THIN	latinworks28wycl=trial		1	plate

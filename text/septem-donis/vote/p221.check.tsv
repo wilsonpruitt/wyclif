@@ -1,0 +1,385 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=cuius		1	accept
+1	EDGE	latinworks28wycl=causa		1	accept
+2	THIN	latinworks28wycl=uidetur | tesseract=uidetur		2	plate
+3	THIN	latinworks28wycl=quia | tesseract=quia		2	plate
+4	THIN	latinworks28wycl=ipsa | tesseract=ipsa		2	plate
+5	THIN	latinworks28wycl=est2i | tesseract=est		2	plate
+6	THIN	latinworks28wycl=sciencia | tesseract=sciencia		2	plate
+7	THIN	latinworks28wycl=lucratiua | tesseract=lucratiua		2	plate
+8	THIN	latinworks28wycl=et | tesseract=et		2	plate
+9	THIN	latinworks28wycl=cupido | tesseract=eupido		2	plate
+10	THIN	latinworks28wycl=temporalium | tesseract=temporalium		2	plate
+11	THIN	latinworks28wycl=ex | tesseract=ex		2	plate
+12	THIN	latinworks28wycl=malicia | tesseract=malicia		2	plate
+13	THIN	latinworks28wycl=consequente | tesseract=consequente7		2	plate
+14	THIN	latinworks28wycl=hoc | tesseract=hoc		2	plate
+15	THIN	latinworks28wycl=exigit | tesseract=exigit		2	plate
+16	THIN	latinworks28wycl=quodi | tesseract=quod		2	plate
+17	THIN	latinworks28wycl=de | tesseract=de		2	plate
+18	THIN	latinworks28wycl=quanto | tesseract=quanto		2	plate
+19	THIN	latinworks28wycl=magis | tesseract=magis		2	plate
+20	THIN	latinworks28wycl=imbibitur | tesseract=imbibitur		2	plate
+21	THIN	latinworks28wycl=de | tesseract=de		2	plate
+22	THIN	latinworks28wycl=tanto | tesseract=tanto		2	plate
+23	THIN	latinworks28wycl=dyabolus | tesseract=dyabolus		2	plate
+24	THIN	latinworks28wycl=magis | tesseract=magis		2	plate
+25	THIN	latinworks28wycl=prouocat | tesseract=prouocat		2	plate
+26	THIN	latinworks28wycl=ut | tesseract=ut		2	plate
+27	THIN	latinworks28wycl=ardencius | tesseract=ardencius		2	plate
+28	THIN	latinworks28wycl=multitudo | tesseract=multitudo		2	plate
+29	THIN	latinworks28wycl=temporalium | tesseract=temporalium		2	plate
+30	THIN	latinworks28wycl=appetatur | tesseract=appetatur		2	plate
+31	THIN	latinworks28wycl=quia | tesseract=quia		2	plate
+32	THIN	latinworks28wycl=uiator | tesseract=uiator		2	plate
+33	THIN	latinworks28wycl=exhorbitans | tesseract=exhorbitans		2	plate
+34	THIN	latinworks28wycl=ex | tesseract=ex		2	plate
+35	THIN	latinworks28wycl=continuacione | tesseract=continuacione		2	plate
+36	THIN	latinworks28wycl=deuii | tesseract=deuii		2	plate
+37	THIN	latinworks28wycl=necessario | tesseract=necessario		2	plate
+38	THIN	latinworks28wycl=continue | tesseract=continue		2	plate
+39	THIN	latinworks28wycl=a | tesseract=a		2	plate
+40	THIN	latinworks28wycl=rectitudine | tesseract=rectitudine		2	plate
+41	THIN	latinworks28wycl=itineris | tesseract=itineris		2	plate
+42	THIN	latinworks28wycl=plus | tesseract=plus		2	plate
+43	THIN	latinworks28wycl=declinat | tesseract=declinat		2	plate
+44	THIN	latinworks28wycl=consideret | tesseract=consideret		2	plate
+45	THIN	latinworks28wycl=ergo | tesseract=ergo		2	plate
+46	THIN	latinworks28wycl=uiator | tesseract=uiator		2	plate
+47	THIN	latinworks28wycl=prudenter | tesseract=prudenter		2	plate
+48	THIN	latinworks28wycl=quomodo | tesseract=quomodo		2	plate
+49	THIN	latinworks28wycl=dotacio | tesseract=dotacio		2	plate
+50	THIN	latinworks28wycl=et | tesseract=et		2	plate
+51	THIN	latinworks28wycl=ista | tesseract=ista		2	plate
+52	THIN	latinworks28wycl=temporalium | tesseract=temporalium		2	plate
+53	THIN	latinworks28wycl=possessio | tesseract=possessio		2	plate
+54	THIN	latinworks28wycl=a | tesseract=a		2	plate
+55	THIN	latinworks28wycl=statu | tesseract=statu		2	plate
+56	THIN	latinworks28wycl=innocencie | tesseract=innocencie		2	plate
+57	THIN	latinworks28wycl=deuiantis | tesseract=deuiant		2	plate
+58	THIN	latinworks28wycl=et | tesseract=et		2	plate
+59	THIN	latinworks28wycl=a | tesseract=a		2	plate
+60	THIN	latinworks28wycl=statu | tesseract=statu		2	plate
+61	THIN	latinworks28wycl=quem | tesseract=quem		2	plate
+62	THIN	latinworks28wycl=cristus | tesseract=cristus		2	plate
+63	THIN	latinworks28wycl=elegerat | tesseract=elegerat		2	plate
+64	THIN	latinworks28wycl=cum | tesseract=cum		2	plate
+65	THIN	latinworks28wycl=suis | tesseract=suis		2	plate
+66	THIN	latinworks28wycl=apostolis | tesseract=apostolis		2	plate
+67	THIN	latinworks28wycl=ideo | tesseract=ideo		2	plate
+68	THIN	latinworks28wycl=necesse | tesseract=necesse		2	plate
+69	THIN	latinworks28wycl=est | tesseract=st		2	plate
+70	THIN	latinworks28wycl=quod | tesseract=quod		2	plate
+71	THIN	latinworks28wycl=status | tesseract=status		2	plate
+72	THIN	latinworks28wycl=istarum | tesseract=istarum		2	plate
+73	THIN	latinworks28wycl=religionum | tesseract=religionum		2	plate
+74	THIN	latinworks28wycl=qae | tesseract=que		2	plate
+75	THIN	latinworks28wycl=sic | tesseract=sie		2	plate
+76	THIN	latinworks28wycl=in | tesseract=in		2	plate
+77	THIN	latinworks28wycl=temporalibus | tesseract=temporalibus		2	plate
+78	THIN	latinworks28wycl=immerguntur | tesseract=immerguntur		2	plate
+79	THIN	latinworks28wycl=de | tesseract=de		2	plate
+80	THIN	latinworks28wycl=quanto | tesseract=quanto		2	plate
+81	THIN	latinworks28wycl=plus | tesseract=plus		2	plate
+82	THIN	latinworks28wycl=biberint | tesseract=biberint		2	plate
+83	THIN	latinworks28wycl=de | tesseract=de		2	plate
+84	THIN	latinworks28wycl=tanto | tesseract=tanto		2	plate
+85	THIN	latinworks28wycl=plus | tesseract=plus		2	plate
+86	THIN	latinworks28wycl=siciant | tesseract=siciant		2	plate
+87	THIN	latinworks28wycl=habere | tesseract=habere		2	plate
+88	THIN	latinworks28wycl=temporalia2i | tesseract=temporalia		2	plate
+89	THIN	latinworks28wycl=cuius | tesseract=cuius		2	plate
+90	THIN	latinworks28wycl=racio | tesseract=racio		2	plate
+91	THIN	latinworks28wycl=est | tesseract=est		2	plate
+92	THIN	latinworks28wycl=secundum | tesseract=secundum		2	plate
+93	THIN	latinworks28wycl=philosophos | tesseract=philosophos		2	plate
+94	THIN	latinworks28wycl=quod | tesseract=quod		2	plate
+95	THIN	latinworks28wycl=anima | tesseract=anima		2	plate
+96	THIN	latinworks28wycl=humana | tesseract=humana		2	plate
+97	THIN	latinworks28wycl=naturaliter | tesseract=naturaliter		2	plate
+98	THIN	latinworks28wycl=appetens | tesseract=appetens		2	plate
+99	THIN	latinworks28wycl=beatitudinem | tesseract=beatitudinem		2	plate
+100	THIN	latinworks28wycl=et | tesseract=et		2	plate
+101	THIN	latinworks28wycl=sic | tesseract=sic		2	plate
+102	THIN	latinworks28wycl=deum | tesseract=deum		2	plate
+103	THIN	latinworks28wycl=non | tesseract=non		2	plate
+104	THIN	latinworks28wycl=habet | tesseract=habet		2	plate
+105	THIN	latinworks28wycl=istud | tesseract=istud		2	plate
+106	THIN	latinworks28wycl=analogum | tesseract=analogum		2	plate
+107	THIN	latinworks28wycl=boni | tesseract=boni		2	plate
+108	THIN	latinworks28wycl=simpliciter | tesseract=simpliciter		2	plate
+109	THIN	latinworks28wycl=executum | tesseract=executum		2	plate
+110	THIN	latinworks28wycl=ideo | tesseract=ideo		2	plate
+111	THIN	latinworks28wycl=cum | tesseract=eum		2	plate
+112	THIN	latinworks28wycl=caret | tesseract=caret		2	plate
+113	THIN	latinworks28wycl=hoc | tesseract=hoc		2	plate
+114	THIN	latinworks28wycl=bono | tesseract=bono		2	plate
+115	THIN	latinworks28wycl=animi22 | tesseract=animi		2	plate
+116	THIN	latinworks28wycl=naturaliter | tesseract=naturaliter		2	plate
+117	THIN	latinworks28wycl=appetit | tesseract=appetit		2	plate
+118	THIN	latinworks28wycl=magis | tesseract=magis		2	plate
+119	THIN	latinworks28wycl=bonum | tesseract=bonum		2	plate
+120	THIN	latinworks28wycl=et | tesseract=et		2	plate
+121	THIN	latinworks28wycl=cum | tesseract=eum		2	plate
+122	THIN	latinworks28wycl=per | tesseract=per		2	plate
+123	THIN	latinworks28wycl=apietitum | tesseract=appetitum		2	plate
+124	THIN	latinworks28wycl=temporalium | tesseract=temporalium		2	plate
+125	THIN	latinworks28wycl=sic | tesseract=sie		2	plate
+126	THIN	latinworks28wycl=indisponitur | tesseract=indisponitur		2	plate
+127	THIN	latinworks28wycl=appetit | tesseract=appetit		2	plate
+128	THIN	latinworks28wycl=impossibiliter | tesseract=impossibiliter		2	plate
+129	THIN	latinworks28wycl=in | tesseract=in		2	plate
+130	THIN	latinworks28wycl=istis | tesseract=istis		2	plate
+131	THIN	latinworks28wycl=temporalibus | tesseract=temporalibus		2	plate
+132	THIN	latinworks28wycl=saciari | tesseract=saciari		2	plate
+133	THIN	latinworks28wycl=ideo | tesseract=ideo		2	plate
+134	THIN	latinworks28wycl=si | tesseract=si		2	plate
+135	THIN	latinworks28wycl=per | tesseract=per		2	plate
+136	THIN	latinworks28wycl=impossibile | tesseract=impossibile		2	plate
+137	THIN	latinworks28wycl=infinitos | tesseract=infinitos		2	plate
+138	THIN	latinworks28wycl=mundos | tesseract=mundos		2	plate
+139	THIN	latinworks28wycl=posset | tesseract=posset		2	plate
+140	THIN	latinworks28wycl=acquirere21 | tesseract=acquirere		2	plate
+141	THIN	latinworks28wycl=adhuc | tesseract=adhuc		2	plate
+142	THIN	latinworks28wycl=bona | tesseract=bona		2	plate
+143	THIN	latinworks28wycl=appeteret | tesseract=appeteret		2	plate
+144	THIN	latinworks28wycl=ampliora | tesseract=ampliora		2	plate
+145	THIN	latinworks28wycl=quia | tesseract=quia		2	plate
+146	THIN	latinworks28wycl=deficit | tesseract=deficit		2	plate
+147	THIN	latinworks28wycl=anime | tesseract=anime		2	plate
+148	THIN	latinworks28wycl=summum | tesseract=summum		2	plate
+149	THIN	latinworks28wycl=bonum | tesseract=bonum		2	plate
+150	THIN	latinworks28wycl=in | tesseract=in		2	plate
+151	THIN	latinworks28wycl=quo | tesseract=quo		2	plate
+152	THIN	latinworks28wycl=solo | tesseract=solo		2	plate
+153	THIN	latinworks28wycl=anima | tesseract=anima		2	plate
+154	THIN	latinworks28wycl=disposita | tesseract=disposita		2	plate
+155	THIN	latinworks28wycl=naturaliter | tesseract=naturaliter		2	plate
+156	THIN	latinworks28wycl=quietatur | tesseract=quietatur		2	plate
+157	THIN	latinworks28wycl=et | tesseract=et		2	plate
+158	THIN	latinworks28wycl=hoc | tesseract=hoc		2	plate
+159	THIN	latinworks28wycl=uidetur | tesseract=uidetur		2	plate
+160	THIN	latinworks28wycl=isalmista | tesseract=psalmista		2	plate
+161	THIN	latinworks28wycl=sentire | tesseract=sentire		2	plate
+162	THIN	latinworks28wycl=psal | tesseract=psal		2	plate
+163	THIN	latinworks28wycl=lq28b | tesseract=165		2	plate
+164	THIN	latinworks28wycl=ego | tesseract=ego		2	plate
+165	THIN	latinworks28wycl=autem | tesseract=autem		2	plate
+166	THIN	latinworks28wycl=in | tesseract=in		2	plate
+167	THIN	latinworks28wycl=iusticia | tesseract=iusticia		2	plate
+168	THIN	latinworks28wycl=apparebo25 | tesseract=apparebo		2	plate
+169	THIN	latinworks28wycl=saciabor | tesseract=saciabor		2	plate
+170	THIN	latinworks28wycl=cum | tesseract=cum		2	plate
+171	THIN	latinworks28wycl=aparuerit | tesseract=apparuerit		2	plate
+172	THIN	latinworks28wycl=gloria | tesseract=gloria		2	plate
+173	THIN	latinworks28wycl=11 | tesseract=5		2	plate
+174	THIN	latinworks28wycl=est | tesseract=est		2	plate
+175	THIN	latinworks28wycl=is | tesseract=is		2	plate
+176	THIN	latinworks28wycl=in | tesseract=in		2	plate
+177	THIN	latinworks28wycl=h | tesseract=h		2	plate
+178	THIN	latinworks28wycl=crossed | tesseract=crossed		2	plate
+179	THIN	latinworks28wycl=out | tesseract=out		2	plate
+180	THIN	latinworks28wycl=by | tesseract=by		2	plate
+181	THIN	latinworks28wycl=strolces		1	plate
+182	THIN	latinworks28wycl=ii1		1	plate
+183	THIN	latinworks28wycl=12		1	plate
+184	THIN	latinworks28wycl=cons | tesseract=cons		2	plate
+185	THIN	latinworks28wycl=abcdhi3e2		1	plate
+186	THIN	latinworks28wycl=inmar		1	plate
+187	THIN	latinworks28wycl=ome | tesseract=ome		2	plate
+188	THIN	latinworks28wycl=13		1	plate
+189	THIN	latinworks28wycl=quocl		1	plate
+190	THIN	latinworks28wycl=cdhas		1	plate
+191	THIN	latinworks28wycl=et		1	plate
+192	THIN	latinworks28wycl=ab		1	plate
+193	THIN	latinworks28wycl=m		1	plate
+194	THIN	latinworks28wycl=c | tesseract=c		2	plate
+195	THIN	latinworks28wycl=m | tesseract=in		2	plate
+196	THIN	latinworks28wycl=mar | tesseract=mar		2	plate
+197	THIN	latinworks28wycl=eoma | tesseract=roma		2	plate
+198	THIN	latinworks28wycl=14 | tesseract=∅		2	plate
+199	THIN	latinworks28wycl=magis | tesseract=magis		2	plate
+200	THIN	latinworks28wycl=abcdafi		1	plate
+201	THIN	latinworks28wycl=pluss		1	plate
+202	THIN	latinworks28wycl=15		1	plate
+203	THIN	latinworks28wycl=ut | tesseract=ut		2	plate
+204	THIN	latinworks28wycl=abcdh3		1	plate
+205	THIN	latinworks28wycl=uel		1	plate
+206	THIN	latinworks28wycl=corr		1	plate
+207	THIN	latinworks28wycl=by | tesseract=by		2	plate
+208	THIN	latinworks28wycl=u		1	plate
+209	THIN	latinworks28wycl=a		1	plate
+210	THIN	latinworks28wycl=16		1	plate
+211	THIN	latinworks28wycl=ardencius		1	plate
+212	THIN	latinworks28wycl=abch3		1	plate
+213	THIN	latinworks28wycl=candencius | tesseract=candencius		2	plate
+214	THIN	latinworks28wycl=dcfa | tesseract=dc		2	plate
+215	THIN	latinworks28wycl=bnt | tesseract=but		2	plate
+216	THIN	latinworks28wycl=aboue | tesseract=aboue		2	plate
+217	THIN	latinworks28wycl=the | tesseract=the		2	plate
+218	THIN	latinworks28wycl=a		1	plate
+219	THIN	latinworks28wycl=an		1	plate
+220	THIN	latinworks28wycl=r		1	plate
+221	THIN	latinworks28wycl=by | tesseract=by		2	plate
+222	THIN	latinworks28wycl=a | tesseract=o		2	plate
+223	THIN	latinworks28wycl=17 | tesseract=∅		2	plate
+224	THIN	latinworks28wycl=deuii | tesseract=deuii		2	plate
+225	THIN	latinworks28wycl=bch3a | tesseract=bchbo		2	plate
+226	THIN	latinworks28wycl=in | tesseract=ia		2	plate
+227	THIN	latinworks28wycl=mar | tesseract=mar		2	plate
+228	THIN	latinworks28wycl=deuii | tesseract=deuii		2	plate
+229	THIN	latinworks28wycl=deum | tesseract=deum		2	plate
+230	THIN	latinworks28wycl=a | tesseract=4		2	plate
+231	THIN	latinworks28wycl=e | tesseract=e		2	plate
+232	THIN	latinworks28wycl=deuii | tesseract=deuii		2	plate
+233	THIN	latinworks28wycl=deum | tesseract=deum		2	plate
+234	THIN	latinworks28wycl=deum | tesseract=deum		2	plate
+235	THIN	latinworks28wycl=ud		1	plate
+236	THIN	latinworks28wycl=deum		1	plate
+237	THIN	latinworks28wycl=a		1	plate
+238	THIN	latinworks28wycl=deuii		1	plate
+239	THIN	latinworks28wycl=d		1	plate
+240	THIN	latinworks28wycl=18		1	plate
+241	THIN	latinworks28wycl=deuiant		1	plate
+242	THIN	latinworks28wycl=ca		1	plate
+243	THIN	latinworks28wycl=deuiat | tesseract=deuiat		2	plate
+244	THIN	latinworks28wycl=abdh3		1	plate
+245	THIN	latinworks28wycl=19		1	plate
+246	THIN	latinworks28wycl=elegerat		1	plate
+247	THIN	latinworks28wycl=abcdh3		1	plate
+248	THIN	latinworks28wycl=elegererat | tesseract=elegererat		2	plate
+249	THIN	latinworks28wycl=a | tesseract=∅		2	plate
+250	THIN	latinworks28wycl=20 | tesseract=∅		2	plate
+251	THIN	latinworks28wycl=que | tesseract=que		2	plate
+252	THIN	latinworks28wycl=abcdha		1	plate
+253	THIN	latinworks28wycl=qui		1	plate
+254	THIN	latinworks28wycl=21		1	plate
+255	THIN	latinworks28wycl=in | tesseract=in		2	plate
+256	THIN	latinworks28wycl=c | tesseract=c		2	plate
+257	THIN	latinworks28wycl=is | tesseract=is		2	plate
+258	THIN	latinworks28wycl=add | tesseract=add		2	plate
+259	THIN	latinworks28wycl=in | tesseract=in		2	plate
+260	THIN	latinworks28wycl=mar | tesseract=mar		2	plate
+261	THIN	latinworks28wycl=roma | tesseract=roma		2	plate
+262	THIN	latinworks28wycl=22 | tesseract=∅		2	plate
+263	THIN	latinworks28wycl=animi | tesseract=animi		2	plate
+264	THIN	latinworks28wycl=abca | tesseract=4bcof		2	plate
+265	THIN	latinworks28wycl=tamen | tesseract=tamen		2	plate
+266	THIN	latinworks28wycl=d | tesseract=d		2	plate
+267	THIN	latinworks28wycl=cum | tesseract=cum		2	plate
+268	THIN	latinworks28wycl=h | tesseract=h		2	plate
+269	THIN	latinworks28wycl=23 | tesseract=∅		2	plate
+270	THIN	latinworks28wycl=per | tesseract=per		2	plate
+271	THIN	latinworks28wycl=in | tesseract=in		2	plate
+272	THIN	latinworks28wycl=c | tesseract=c		2	plate
+273	THIN	latinworks28wycl=corr | tesseract=corr		2	plate
+274	THIN	latinworks28wycl=into | tesseract=into		2	plate
+275	THIN	latinworks28wycl=the | tesseract=the		2	plate
+276	THIN	latinworks28wycl=text | tesseract=text		2	plate
+277	THIN	latinworks28wycl=24 | tesseract=4		2	plate
+278	THIN	latinworks28wycl=posset | tesseract=posset		2	plate
+279	THIN	latinworks28wycl=acquirere | tesseract=acquirere		2	plate
+280	THIN	latinworks28wycl=bcda | tesseract=bcdo		2	plate
+281	THIN	latinworks28wycl=infinitos | tesseract=infinitos		2	plate
+282	THIN	latinworks28wycl=mundos | tesseract=mundos		2	plate
+283	THIN	latinworks28wycl=cr | tesseract=er		2	plate
+284	THIN	latinworks28wycl=out | tesseract=out		2	plate
+285	THIN	latinworks28wycl=possit | tesseract=possit		2	plate
+286	THIN	latinworks28wycl=acquirere | tesseract=acquirere		2	plate
+287	THIN	latinworks28wycl=h | tesseract=7		2	plate
+288	THIN	latinworks28wycl=acquireret | tesseract=acquireret		2	plate
+289	THIN	latinworks28wycl=ae		1	plate
+290	THIN	latinworks28wycl=here		1	plate
+291	THIN	latinworks28wycl=ret | tesseract=ret		2	plate
+292	THIN	latinworks28wycl=is | tesseract=is		2	plate
+293	THIN	latinworks28wycl=erased | tesseract=erased		2	plate
+294	THIN	latinworks28wycl=and | tesseract=aud		2	plate
+295	THIN	latinworks28wycl=in | tesseract=in		2	plate
+296	THIN	latinworks28wycl=mar | tesseract=mar		2	plate
+297	THIN	latinworks28wycl=posset | tesseract=posset		2	plate
+298	THIN	latinworks28wycl=is | tesseract=is		2	plate
+299	THIN	latinworks28wycl=supplied | tesseract=supplied		2	plate
+300	THIN	latinworks28wycl=by | tesseract=by		2	plate
+301	THIN	latinworks28wycl=e2 | tesseract=e		2	plate
+302	THIN	latinworks28wycl=25 | tesseract=m		2	plate
+303	THIN	latinworks28wycl=appeteret | tesseract=appeteret		2	plate
+304	THIN	latinworks28wycl=bcdha | tesseract=bcdha9		2	plate
+305	THIN	latinworks28wycl=3 | tesseract=appetet		2	plate
+306	THIN	latinworks28wycl=appetete | tesseract=ae		2	plate
+307	THIN	latinworks28wycl=26 | tesseract=7		2	plate
+308	THIN	latinworks28wycl=solo | tesseract=solo		2	plate
+309	THIN	latinworks28wycl=b | tesseract=b		2	plate
+310	THIN	latinworks28wycl=sola | tesseract=sola		2	plate
+311	THIN	latinworks28wycl=acdhatf | tesseract=4cd		2	plate
+312	THIN	latinworks28wycl=27 | tesseract=ha		2	plate
+313	THIN	latinworks28wycl=hoc | tesseract=hoc4bcd		2	plate
+314	THIN	latinworks28wycl=abcdh3 | tesseract=hb		2	plate
+315	THIN	latinworks28wycl=hoc | tesseract=hoe		2	plate
+316	THIN	latinworks28wycl=modo | tesseract=modo		2	plate
+317	THIN	latinworks28wycl=a | tesseract=5i		2	plate
+318	THIN	latinworks28wycl=28 | tesseract=∅		2	plate
+319	THIN	latinworks28wycl=in | tesseract=∅		2	plate
+320	THIN	latinworks28wycl=h | tesseract=h		2	plate
+321	THIN	latinworks28wycl=is | tesseract=is		2	plate
+322	THIN	latinworks28wycl=added | tesseract=added		2	plate
+323	THIN	latinworks28wycl=16 | tesseract=16		2	plate
+324	THIN	latinworks28wycl=quere | tesseract=quere		2	plate
+325	THIN	latinworks28wycl=uerte | tesseract=uerte		2	plate
+326	THIN	latinworks28wycl=duo | tesseract=duo		2	plate
+327	THIN	latinworks28wycl=folia | tesseract=folia		2	plate
+328	THIN	latinworks28wycl=post | tesseract=post		2	plate
+329	THIN	latinworks28wycl=here | tesseract=here		2	plate
+330	THIN	latinworks28wycl=ends | tesseract=ends		2	plate
+331	THIN	latinworks28wycl=fol | tesseract=fol		2	plate
+332	THIN	latinworks28wycl=207b | tesseract=207		2	plate
+333	THIN	latinworks28wycl=on | tesseract=on		2	plate
+334	THIN	latinworks28wycl=208a | tesseract=908		2	plate
+335	THIN	latinworks28wycl=a | tesseract=a		2	plate
+336	THIN	latinworks28wycl=new | tesseract=new		2	plate
+337	THIN	latinworks28wycl=hand | tesseract=hand		2	plate
+338	THIN	latinworks28wycl=begins | tesseract=begins		2	plate
+339	THIN	latinworks28wycl=a | tesseract=a		2	plate
+340	THIN	latinworks28wycl=new | tesseract=new		2	plate
+341	THIN	latinworks28wycl=tract | tesseract=tract		2	plate
+342	THIN	latinworks28wycl=incip | tesseract=incip		2	plate
+343	THIN	latinworks28wycl=utrum | tesseract=utrum		2	plate
+344	THIN	latinworks28wycl=potestas | tesseract=potestas		2	plate
+345	THIN	latinworks28wycl=clauium | tesseract=clauium		2	plate
+346	THIN	latinworks28wycl=ecclesie | tesseract=ecclesie		2	plate
+347	THIN	latinworks28wycl=extendit | tesseract=extendit		2	plate
+348	THIN	latinworks28wycl=etc | tesseract=efc		2	plate
+349	THIN	latinworks28wycl=explicit | tesseract=explicit		2	plate
+350	THIN	latinworks28wycl=at | tesseract=at		2	plate
+351	THIN	latinworks28wycl=the | tesseract=the		2	plate
+352	THIN	latinworks28wycl=end | tesseract=end		2	plate
+353	THIN	latinworks28wycl=of | tesseract=of		2	plate
+354	THIN	latinworks28wycl=fol | tesseract=fol		2	plate
+355	THIN	latinworks28wycl=20 | tesseract=909		2	plate
+356	THIN	latinworks28wycl=accusacio | tesseract=accusacio		2	plate
+357	THIN	latinworks28wycl=sui | tesseract=sui		2	plate
+358	THIN	latinworks28wycl=ipsius | tesseract=ipsius		2	plate
+359	THIN	latinworks28wycl=aput | tesseract=aput		2	plate
+360	THIN	latinworks28wycl=post | tesseract=post		2	plate
+361	THIN	latinworks28wycl=duo | tesseract=duo		2	plate
+362	THIN	latinworks28wycl=folia | tesseract=folia		2	plate
+363	THIN	latinworks28wycl=uerte | tesseract=uerte		2	plate
+364	THIN	latinworks28wycl=then | tesseract=en		2	plate
+365	THIN	latinworks28wycl=follows | tesseract=follows		2	plate
+366	THIN	latinworks28wycl=on | tesseract=on		2	plate
+367	THIN	latinworks28wycl=fol | tesseract=fol		2	plate
+368	THIN	latinworks28wycl=2loa | tesseract=910		2	plate
+369	THIN	latinworks28wycl=the | tesseract=the		2	plate
+370	THIN	latinworks28wycl=remainder | tesseract=remainder		2	plate
+371	THIN	latinworks28wycl=of | tesseract=of		2	plate
+372	THIN	latinworks28wycl=the | tesseract=the		2	plate
+373	THIN	latinworks28wycl=present | tesseract=present		2	plate
+374	THIN	latinworks28wycl=tract | tesseract=tract		2	plate
+375	THIN	latinworks28wycl=ego | tesseract=ego		2	plate
+376	THIN	latinworks28wycl=autem | tesseract=autem		2	plate
+377	THIN	latinworks28wycl=etc | tesseract=etc		2	plate
+378	THIN	latinworks28wycl=29 | tesseract=∅		2	plate
+379	THIN	latinworks28wycl=app | tesseract=app		2	plate
+380	THIN	latinworks28wycl=abcda | tesseract=4bcdo9		2	plate
+381	THIN	latinworks28wycl=tua | tesseract=tua		2	plate
+382	THIN	latinworks28wycl=app | tesseract=app		2	plate
+383	THIN	latinworks28wycl=h | tesseract=h		2	plate

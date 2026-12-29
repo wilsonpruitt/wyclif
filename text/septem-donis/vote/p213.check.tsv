@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+9	R5	latinworks28wycl=minera | johnwiclifspole01wyclgoog=minera | tesseract=minera		3	plate
+19	R5	latinworks28wycl=hipponenses | johnwiclifspole01wyclgoog=hipponenses | tesseract=hipponenses7		3	plate
+22	R2	latinworks28wycl=quo | johnwiclifspole01wyclgoog=u0 | tesseract=quo		3	accept
+31	R3	latinworks28wycl=qui | johnwiclifspole01wyclgoog=qiii | tesseract=qui		3	plate
+66	R4	latinworks28wycl=icficciones | johnwiclifspole01wyclgoog=ihccione | tesseract=fieciones		3	plate
+71	R3	latinworks28wycl=le | johnwiclifspole01wyclgoog=l | tesseract=1		3	plate
+104	R4	latinworks28wycl=xam | johnwiclifspole01wyclgoog=xam | tesseract=nam		3	plate
+134	R3	latinworks28wycl=aquam | johnwiclifspole01wyclgoog=auam | tesseract=aquam		3	plate
+139	HEAD	CAR IV.1			plate
+147	R3	latinworks28wycl=consilii | johnwiclifspole01wyclgoog=consilii | tesseract=consili		3	plate
+169	EDGE	latinworks28wycl=speculatiuis | tesseract=speculatiuis		2	accept

@@ -57,6 +57,11 @@ text governs**: `(italics in brackets)` are Buddensieg's own conjectures (say so
 construal ("Buddensieg's summary").
 ⚠ **Canon-law citations name the chapter by its incipit**: italicise it as a title.
 
+## Settled in this tract, wave by wave
+
+   Wave lines (added by coord.py):
+   **Wave 1 (01–04):** *servancia* keeping against *observancia* observance; *decalogus* decalogue; *mitigare* (love) slacken; *gratis* wantonly; *superstes* a living man (C note); *morula* little while; *satrapa* satrap; *obligaciones* bonds in Ps. 124:5, obligations in the comment; the pope tried commandment by commandment in ch. 4.
+
 ## The job
 
 The Latin in your scaffold is **established and frozen** (blind transcription of the plates, checked word

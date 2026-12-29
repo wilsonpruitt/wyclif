@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=cuti		1	accept
+1	EDGE	latinworks28wycl=sunt | tesseract=sunt		2	accept
+18	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+37	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+43	R3	latinworks28wycl=119 | johnwiclifspole01wyclgoog=∅ | tesseract=11		3	plate
+44	DEL	latinworks28wycl=b | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+49	R3	latinworks28wycl=noni | johnwiclifspole01wyclgoog=non | tesseract=non		3	plate
+55	R2	latinworks28wycl=homo | johnwiclifspole01wyclgoog=horao | tesseract=homo		3	accept
+68	R3	latinworks28wycl=istam | johnwiclifspole01wyclgoog=nam | tesseract=nam		3	plate
+93	R3	latinworks28wycl=filiis | johnwiclifspole01wyclgoog=filiis | tesseract=filis		3	plate
+109	R3	latinworks28wycl=corporei | johnwiclifspole01wyclgoog=corpore | tesseract=corpore		3	plate
+113	R3	latinworks28wycl=se | johnwiclifspole01wyclgoog=e | tesseract=se		3	plate
+140	R5	latinworks28wycl=romana | johnwiclifspole01wyclgoog=romana | tesseract=romana7		3	plate
+141	R2	latinworks28wycl=curia | johnwiclifspole01wyclgoog=curia | tesseract=euria7		3	accept

@@ -35,7 +35,7 @@ hits = [k for k, l in enumerate(g) if '*Septem donis spiritus sancti* wave' in l
 i = max(hits)
 g[i+1:i+1] = new; open('GLOSSARY.md', 'w').write('\n'.join(g))
 c = open(f'{D}CARD.md').read()
-k = c.index('\n', c.rindex('   Wave '))      # end of the last Wave line
+k = c.index('\n\n', c.index('   Wave lines'))      # end of the wave list
 c = c[:k] + '\n   ' + cardline + c[k:]
 open(f'{D}CARD.md', 'w').write(c)
 print(len(rows), 'ledger rows;', len(new), 'glossary rows; card line added')

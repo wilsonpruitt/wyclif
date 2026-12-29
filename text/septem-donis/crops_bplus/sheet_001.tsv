@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+1.1	208	0	BT-ONLY	bt=JOHANNIS WICLIF | fordham= | vote=
+1.2	208	8	SUB	bt=I. | fordham= | vote=i1 ii
+1.3	208	94	SUB	bt=Ies. 11 | fordham= | vote=les ii10
+1.4	213	75	SUB	bt=1 | fordham= | vote=le
+1.5	214	37	SUB	bt=hii | fordham= | vote=hi
+1.6	217	0	SUB	bt=locuti | fordham= | vote=cuti
+1.7	218	2	SUB	bt=dicere | fordham= | vote=diceue
+1.8	222	177	BT-ONLY	bt=a | fordham= | vote=

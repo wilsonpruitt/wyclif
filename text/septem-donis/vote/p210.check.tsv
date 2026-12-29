@@ -1,0 +1,9 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=philosophi		1	accept
+1	EDGE	latinworks28wycl=dicunt | johnwiclifspole01wyclgoog=dicunt		2	accept
+46	R2	latinworks28wycl=aliarum | johnwiclifspole01wyclgoog=alianim | tesseract=aliarum		3	accept
+119	R2	latinworks28wycl=foderunt | johnwiclifspole01wyclgoog=f | tesseract=foderunt		3	accept
+136	R3	latinworks28wycl=superis | johnwiclifspole01wyclgoog=super | tesseract=super		3	plate
+162	THIN	latinworks28wycl=sic | johnwiclifspole01wyclgoog=sic		2	plate
+163	THIN	latinworks28wycl=degene20 | johnwiclifspole01wyclgoog=degenerantes		2	plate
+164	THIN	latinworks28wycl=rantes | johnwiclifspole01wyclgoog=∅		2	plate

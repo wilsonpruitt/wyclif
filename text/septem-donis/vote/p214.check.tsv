@@ -1,0 +1,21 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=prioribus | tesseract=prioribus		2	accept
+1	EDGE	latinworks28wycl=ad | tesseract=ad		2	accept
+2	EDGE	latinworks28wycl=denotandum | tesseract=denotandum		2	accept
+9	R3	latinworks28wycl=in | johnwiclifspole01wyclgoog=iu | tesseract=in		3	plate
+25	R5	latinworks28wycl=neosilium | johnwiclifspole01wyclgoog=ncosilium | tesseract=ncosilium		3	plate
+29	R5	latinworks28wycl=rom | johnwiclifspole01wyclgoog=rom | tesseract=rom		3	plate
+35	R4	latinworks28wycl=hii | johnwiclifspole01wyclgoog=hii | tesseract=hi		3	plate
+43	R5	latinworks28wycl=thezaurum | johnwiclifspole01wyclgoog=thezaurum | tesseract=thezaurum		3	plate
+81	R2	latinworks28wycl=opere | johnwiclifspole01wyclgoog=0ere | tesseract=opere		3	accept
+86	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+106	R2	latinworks28wycl=ipso | johnwiclifspole01wyclgoog=ipii | tesseract=ipso		3	accept
+114	R4a	latinworks28wycl=iac | johnwiclifspole01wyclgoog=lac | tesseract=iac		3	accept
+118	R2	latinworks28wycl=corpus | johnwiclifspole01wyclgoog=coqus | tesseract=corpus		3	accept
+128	INS	mortua est	2	3	accept
+141	R5	latinworks28wycl=consecuntur | johnwiclifspole01wyclgoog=cousecuntur | tesseract=consecuntur		3	plate
+157	R2	latinworks28wycl=mundi | johnwiclifspole01wyclgoog=raundi | tesseract=mundi		3	accept
+165	R3	latinworks28wycl=carnis | johnwiclifspole01wyclgoog=camis | tesseract=carnis		3	plate
+197	R2	latinworks28wycl=donum | johnwiclifspole01wyclgoog=donura | tesseract=donum		3	accept
+213	R2	latinworks28wycl=tamen | johnwiclifspole01wyclgoog=taraen | tesseract=tamen		3	accept
+244	R2	latinworks28wycl=illi | johnwiclifspole01wyclgoog=hli | tesseract=illi		3	accept
