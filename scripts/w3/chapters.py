@@ -141,6 +141,81 @@ META = {  # per volume: what the scaffold cannot derive
                          label='De detectione perfidiarum Antichristi', pilot='pilots/wyc-ecclesia-01a.md',
                          # Polemical Works I, tract 11 (pp. 380-384), one chapter
                          sidenotes=False),
+    'solutione-satanae': dict(work_la='De solutione Satanae', work_en='On the Loosing of Satan',
+                         short='Sol. Sath.', editor='Rudolf Buddensieg', year=1883,
+                         label='De solutione Satanae', pilot='pilots/wyc-ecclesia-01a.md',
+                         # Polemical Works II, tract XII (pp. 391-400)
+                         sidenotes=False),
+    'mendaciis-fratrum': dict(work_la='De mendaciis fratrum', work_en='On the Lies of the Friars',
+                         short='Mend. frat.', editor='Rudolf Buddensieg', year=1883,
+                         label='De mendaciis fratrum', pilot='pilots/wyc-ecclesia-01a.md',
+                         # Polemical Works II, tract XIII (pp. 405-406)
+                         sidenotes=False),
+    'descriptio-fratris': dict(work_la='Descriptio fratris', work_en='A Description of a Friar',
+                         short='Descr. frat.', editor='Rudolf Buddensieg', year=1883,
+                         label='Descriptio fratris', pilot='pilots/wyc-ecclesia-01a.md',
+                         # Polemical Works II, tract XIV (pp. 409-409)
+                         sidenotes=False),
+    'daemonio-meridiano': dict(work_la='De daemonio meridiano', work_en='On the Noonday Demon',
+                         short='Daem. merid.', editor='Rudolf Buddensieg', year=1883,
+                         label='De daemonio meridiano', pilot='pilots/wyc-ecclesia-01a.md',
+                         # Polemical Works II, tract XV (pp. 417-425)
+                         sidenotes=False),
+    'duobus-haereticis': dict(work_la='De duobus generibus haereticorum', work_en='On the Two Kinds of Heretics',
+                         short='Duob. haer.', editor='Rudolf Buddensieg', year=1883,
+                         label='De duobus generibus haereticorum', pilot='pilots/wyc-ecclesia-01a.md',
+                         # Polemical Works II, tract XVI (pp. 431-432)
+                         sidenotes=False),
+    'religionibus-vanis': dict(work_la='De religionibus vanis monachorum', work_en='On the Vain Religions of the Monks',
+                         short='Rel. van.', editor='Rudolf Buddensieg', year=1883,
+                         label='De religionibus vanis monachorum', pilot='pilots/wyc-ecclesia-01a.md',
+                         # Polemical Works II, tract XVII (pp. 437-440)
+                         sidenotes=False),
+    'perfectione-statuum': dict(work_la='De perfectione statuum', work_en='On the Perfection of the States of Life',
+                         short='Perf. stat.', editor='Rudolf Buddensieg', year=1883,
+                         label='De perfectione statuum', pilot='pilots/wyc-ecclesia-01a.md',
+                         # Polemical Works II, tract XVIII (pp. 449-482)
+                         sidenotes=False),
+    'religione-privata-1': dict(work_la='De religione privata I', work_en='On Private Religion, I',
+                         short='Rel. priv. I', editor='Rudolf Buddensieg', year=1883,
+                         label='De religione privata I', pilot='pilots/wyc-ecclesia-01a.md',
+                         # Polemical Works II, tract XIX (pp. 491-518)
+                         sidenotes=False),
+    'religione-privata-2': dict(work_la='De religione privata II', work_en='On Private Religion, II',
+                         short='Rel. priv. II', editor='Rudolf Buddensieg', year=1883,
+                         label='De religione privata II', pilot='pilots/wyc-ecclesia-01a.md',
+                         # Polemical Works II, tract XX (pp. 524-536)
+                         sidenotes=False),
+    'citationibus-frivolis': dict(work_la='De citationibus frivolis', work_en='On Frivolous Citations',
+                         short='Cit. friv.', editor='Rudolf Buddensieg', year=1883,
+                         label='De citationibus frivolis', pilot='pilots/wyc-ecclesia-01a.md',
+                         # Polemical Works II, tract XXI (pp. 546-564)
+                         sidenotes=False),
+    'dissensione-paparum': dict(work_la='De dissensione paparum', work_en='On the Schism of the Popes',
+                         short='Diss. pap.', editor='Rudolf Buddensieg', year=1883,
+                         label='De dissensione paparum', pilot='pilots/wyc-ecclesia-01a.md',
+                         # Polemical Works II, tract XXII (pp. 570-576)
+                         sidenotes=False),
+    'cruciata': dict(work_la='Cruciata', work_en='The Crusade',
+                         short='Cruc.', editor='Rudolf Buddensieg', year=1883,
+                         label='Cruciata', pilot='pilots/wyc-ecclesia-01a.md',
+                         # Polemical Works II, tract XXIII (pp. 588-632)
+                         sidenotes=False),
+    'christo-et-adversario': dict(work_la='De Christo et suo adversario Antichristo', work_en='On Christ and His Adversary Antichrist',
+                         short='Christ. adv.', editor='Rudolf Buddensieg', year=1883,
+                         label='De Christo et suo adversario Antichristo', pilot='pilots/wyc-ecclesia-01a.md',
+                         # Polemical Works II, tract XXIV (pp. 653-692)
+                         sidenotes=False),
+    'contrarietate-dominorum': dict(work_la='De contrarietate duorum dominorum', work_en='On the Contrariety of Two Lords',
+                         short='Contr. dom.', editor='Rudolf Buddensieg', year=1883,
+                         label='De contrarietate duorum dominorum', pilot='pilots/wyc-ecclesia-01a.md',
+                         # Polemical Works II, tract XXV (pp. 698-713)
+                         sidenotes=False),
+    'quattuor-imprecationes': dict(work_la='Quattuor imprecationes', work_en='Four Imprecations',
+                         short='Quatt. impr.', editor='Rudolf Buddensieg', year=1883,
+                         label='Quattuor imprecationes', pilot='pilots/wyc-ecclesia-01a.md',
+                         # Polemical Works II, tract XXVI (pp. 713-714)
+                         sidenotes=False),
     'civ-dom-3a': dict(work_la='Tractatus de civili dominio, liber tercius', work_en='On Civil Lordship, Book III',
                        short='De civ. dom. III', editor='Johann Loserth', year=1903, label='De civili dominio III',
                        pilot='pilots/wyc-ecclesia-01a.md',
