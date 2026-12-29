@@ -69,7 +69,7 @@ Therefore some of the faithful ask to be freed, through God, from such an obliga
 
 > [p. 187] Ideo dicunt quidam, quod tales religiones⁶³ private habent⁶⁴ proprium,⁶⁵ religionem Cristi tollere⁶⁶ sive minuere, et religionem anticristi cum suis proprietatibus dilatare,⁶⁷ sed Iac. 1 dicitur: huius vana est religio. Et sicut⁶⁸ dicit apostolus, tales prepositi sunt pleni communiter⁶⁹ omni dolo nec excusantur, qui⁷⁰ adorant falsos deos, cum sic deserendo legem Cristi implicant se tradicionibus⁷¹ anticristi.
 
-Therefore some say that such [private religions]{g:religio-privata} have it for their own property to take away or to diminish the [religion]{g:religio} of Christ, and to spread abroad the religion of [Antichrist]{g:anticristus} with its properties; but in James 1 it is said: "this man's religion is vain." And, as the apostle says, such superiors are commonly full of all guile; nor are they excused who adore false gods, since, by thus deserting the [law of Christ]{g:lex-christi}, they entangle themselves in the traditions of Antichrist.[^8]
+Therefore some say that such [private religions]{g:religio-privata} have it for their own property to take away or to diminish the [religion]{g:religio} of Christ, and to spread abroad the religion of [Antichrist]{g:anticristus} with its properties; now in James 1 it is said: "this man's religion is vain." And, as the apostle says, such superiors are commonly full of all guile; nor are they excused who adore false gods, since, by thus deserting the [law of Christ]{g:lex-christi}, they entangle themselves in the traditions of Antichrist.[^8]
 
 ## Notes
 

@@ -51,7 +51,7 @@ But it has been said at length elsewhere that these [quibbles]{g:argucie} do not
 
 > [p. 175] Si ergo aliqua persona⁵⁶ istarum sectarum⁵⁷ vel eciam⁵⁸ quivis dyabolus⁵⁹ posset dicere,⁶⁰ quod intravit aliqua istarum sectarum per auctoritatem Cristi, qui est ostium domus dei, foret evidencia,⁶¹ quod genus talis secte non foret ad mentem⁶² domini [p. 176] fur et latro. Sed cum non potest, evidens debet esse fideli, quod ista secta⁶³ remanet fur et latro.⁶⁴
 
-If, then, any person of these sects, or even any devil you please, could say that some one of these sects entered by the [authority]{g:auctoritas} of Christ, who is the door of the house of God, it would be evidence that the kind of such a sect would not be, to the Lord's mind, [176] a thief and a robber. But since he cannot, it ought to be evident to a faithful man that this sect remains a thief and a robber.[^6]
+If, then, any person of these sects, or even any devil you please, could say that some one of these sects entered by the [authority]{g:auctoritas} of Christ, who is the door of the house of God, it would be evidence that the kind of such a sect would not be, to the Lord's mind, [176] a thief and a robber. Now since he cannot, it ought to be evident to a faithful man that this sect remains a thief and a robber.[^6]
 
 ## ¶7 · 176.3–176.14
 
@@ -63,7 +63,7 @@ And the [holiness]{g:sanctitas} of these patrons, namely of pope Sylvester, Bene
 
 > [p. 176] Iste ergo evidencie topice debent resolvi⁷³ ad primum principium sive fidem, sed cum non possunt, patet, quod ex illis deficiunt sciolo⁷⁴ evidencie concludere, quod iste secte sunt⁷⁵ licite, non culpabiliter introducte.
 
-These pieces of [topical evidence]{g:evidencia-topica}, therefore, ought to be resolved to a first principle or to faith; but since they cannot be, it is clear that from them a knowing man lacks the evidence for [inferring]{g:concludere} that these sects are lawful, not culpably brought in.[^8]
+These pieces of [topical evidence]{g:evidencia-topica}, therefore, ought to be resolved to a first principle or to faith; now since they cannot be, it is clear that from them a knowing man lacks the evidence for [inferring]{g:concludere} that these sects are lawful, not culpably brought in.[^8]
 
 ## Notes
 
