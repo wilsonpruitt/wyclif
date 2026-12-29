@@ -97,7 +97,7 @@ Secondly it is clear that, by taking private religion for the [common religion]{
 
 ## Notes
 
-[^1]: **S/C.** The third objection. Gregory, *Dialogues* II (Buddensieg: Benedictine edition II, 229 A, *Ut perpendo, vir iste spiritu iustorum omnium plenus fuit*, "As I weigh it, this man was full of the spirit of all the just"; in modern editions c. 8, LEDGER QS04-1). *Sciencia* is the science that chapter 2 denied to the founders (495.6–14); the monk answers that Benedict had it.
+[^1]: **S/C.** The third objection. Gregory, *Dialogues* II (Buddensieg: Benedictine edition II, 229 A, *Ut perpendo, vir iste spiritu iustorum omnium plenus fuit*, "As I weigh it, this man was full of the spirit of all the just"; in modern editions c. 8, where the speaker is Gregory's deacon Peter, LEDGER QS04-1). *Sciencia* is the science that chapter 2 denied to the founders (495.6–14); the monk answers that Benedict had it.
 
 [^2]: **T/C.** The print sets *racio est in assimili* in single quotation marks, as if it were a phrase of the monk's: "and 'the reason is in the like case' does not follow". The marks are the editor's; we construe *et racio est: in assimili non sequitur*, as at 497.19 and 500.13. *Cum sit plene assimili*: the two inferences are of one form. For the second *omnium* (499.11) ACβ have *omni*, "every spirit".
 

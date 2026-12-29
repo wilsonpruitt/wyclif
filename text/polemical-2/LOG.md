@@ -26,6 +26,7 @@
 | Ledger check, tracts XII, XIII, XV, XVI, XVII, XX | 123 | 8,796 |
 | Rel. priv. I 05–08, translation | 284 | 9,080 |
 | Ledger check, tracts XXI, XXII, XXV, XXVI | 121 | 9,201 |
+| Ledger check, Rel. priv. I | 158 | 9,359 |
 
 - Order: XIX (*De religione privata* I, authorship doubted) last; its headnote says so.
 - Witnesses: six scans; the column width must be measured on leaves 30–330 only (`witness.py polemical-2 --measure 30-330`), or the two-column index halves it.

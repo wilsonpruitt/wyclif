@@ -162,7 +162,7 @@ daemonio meridiano 417–425 · XVI De duobus generibus haereticorum 431–432 �
 XVIII De perfectione statuum 449–482 · XIX De religione privata I 491–518 · XX De religione privata II 524–536 · XXI De citationibus
 frivolis 546–564 · XXII De dissensione paparum 570–576 · XXIII Cruciata 588–632 · XXIV De Christo et suo adversario Antichristo
 653–692 · XXV De contrarietate duorum dominorum 698–713 · XXVI Quattuor imprecationes 713–714. ⚠ XIX: Buddensieg doubts it is
-Wyclif's (pp. 486–488). Estimate ≈ 10–11.5M (230 per Latin word; more tracts, so more set-up). Agent tokens by step: `text/polemical-2/LOG.md`. Lesson: search the *Sermones* and *Opera minora* for a second text of each tract BEFORE translating; XX stands whole in *Sermones* III, no. 29, and its better readings corrected our English after the fact.
+Wyclif's (pp. 486–488). Estimate ≈ 10–11.5M (230 per Latin word; more tracts, so more set-up). **Measured: 9.36M agent tokens, coordinator not counted, ≈ 41k per page** (by step: `text/polemical-2/LOG.md`). Lesson: search the *Sermones* and *Opera minora* for a second text of each tract BEFORE translating; XX stands whole in *Sermones* III, no. 29, and its better readings corrected our English after the fact.
 
 At that rate: **Tier 1 (~4,400 pp.) ≈ 215M; whole corpus (~12,000 pp.) ≈ 590M.** That is ~10× the
 estimate below. Why it is higher:

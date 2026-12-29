@@ -95,7 +95,7 @@ Secondly it is clear from the same that [simple priests]{g:simplex}, as well sec
 
 [^5]: **C/R.** The denial is of the state in the second sense, rank and good life together; it leaves untouched the rank as held in the first sense. A¹ wrote below the column, perhaps on this passage: "Note here on mortal sin, that it does not take away office. I think that he speaks cautiously here; elsewhere he says the opposite."
 
-[^6]: **S/C.** Jerome, *Ep.* 125.17, to Rusticus; in Gratian, C. 16 q. 1 c. 26 (LEDGER QS05-4). The print has *rusticum monachum* in lower case, as if "a rustic monk". Jerome says only "cleric"; the narrowing to *curatus*, a priest with the cure of souls, is ascribed to "the gloss", which we have not found (LEDGER QS05-5).
+[^6]: **S/C.** Jerome, *Ep.* 125.17, to Rusticus; in Gratian, C. 16 q. 1 c. 26 (LEDGER QS05-4). The print has *rusticum monachum* in lower case, as if "a rustic monk". Jerome says only "cleric"; the narrowing to *curatus*, a priest with the cure of souls, is ascribed to "the gloss", which we have not found; the ordinary gloss on that chapter, in the edition of 1584, does not have it (LEDGER QS05-5).
 
 [^7]: **S/C.** Augustine, *Ep.* 48.2, to Eudoxius; in Gratian, C. 16 q. 1 c. 30 (LEDGER QS05-6). The words between dashes are the author's glosses, each opened by *scilicet*; the print runs them into the quotation. *Qua opera vestra*: we take *qua* as "any", neuter plural; Augustine has *quam operam vestram*, "any service of yours". The author leaves out the clause on bearing meekly with him who rules them.
 
