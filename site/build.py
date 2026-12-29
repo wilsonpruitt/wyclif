@@ -123,14 +123,28 @@ Dziewicki’s edition (1893), from three manuscripts, with a new English transla
     'fundatione-sectarum': dict(n=17, editor='Buddensieg', name='De fundatione sectarum', year='1383', offset=119,
                        plate='https://archive.org/details/latinworks28wycl/page/n{leaf}/mode/1up',
                        title_re=r'^\*De fundatione sectarum\*,\s*chapter \d+(?:,\s*part \d+)?\s*[:.]\s*',
-                       sub='On the Foundation of the Sects',
+                       sub='On the Foundation of the Sects', tract=1,
+                       card='What the New Testament says of the friars: a short tract against the “new sects”, from the summer of the Flanders crusade. Written in 1383;',
                        lede='''John Wyclif’s tract against the friars, written in the summer of 1383, while Bishop Despenser’s crusade was
 failing in Flanders. Friends had asked him to show what scripture says of the friars, and to stop calling them names. He
 answers that sharp speech can be owed in charity, and then reads the New Testament through, Paul, Peter, James, John and
 Jude, for what it says of new “sects” set up beside the one sect of Christ. The Latin of Rudolf Buddensieg’s edition
 (<i>Polemical Works</i> I, 1883), from seven manuscripts, with a new English translation and notes: {chapters} chapters,
 about {words:,} words of English.'''),
+    'ordinatione-fratrum': dict(n=5, editor='Buddensieg', name='De ordinatione fratrum', year='c. 1382–83', offset=119,
+                       plate='https://archive.org/details/latinworks28wycl/page/n{leaf}/mode/1up',
+                       title_re=r'^\*De ordinatione fratrum\*,\s*chapter \d+(?:,\s*part \d+)?\s*[:.]\s*',
+                       sub='On the Ordaining of the Friars', tract=2,
+                       card='Did Christ ordain the friars? They say that they are old and useful, and that their critic is the novelty; Wyclif turns each point, and ends by asking whether a friar can be the king’s liege man. Written about 1382–83;',
+                       lede='''John Wyclif’s short tract on whether Christ ordained the orders of friars. He lets the other side speak first:
+the orders are old, holy and useful, and only their critic is new. He then turns each point against them, calls the friars back
+to the one sect of Christ, and ends by asking whether men who hold of the pope alone can be the king’s liege men. The Latin of
+Rudolf Buddensieg’s edition (<i>Polemical Works</i> I, 1883), from four manuscripts, with a new English translation and notes:
+{chapters} chapters in {parts} parts, about {words:,} words of English.'''),
 }
+# the tracts of Polemical Works I that can be read here, in the book's order: one card each, one entry in the works menu
+TRACTS = sorted((w for w in WORKS if 'tract' in WORKS[w]), key=lambda w: WORKS[w]['tract'])
+NUMBER = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven']
 WORK = WOUT = CHUNKS = PLATE = EDITOR = TITLE_RE = None
 LEAF_OFFSET = 0
 
@@ -432,7 +446,8 @@ NAV_LABEL = {'incarnacione': 'De incarnacione'}          # the menu's short form
 
 def nav_works(up):
     """The works menu: every volume in READ_NOW (the live works), in that order, as italic titles."""
-    return ''.join(f'<a href="{up}{path}"><i>{NAV_LABEL.get(w, WORKS[w]["name"])}</i></a>' for w, path in READ_NOW.items())
+    return ''.join(f'<a href="{up}{path}"><i>{NAV_LABEL.get(w, WORKS[w]["name"])}</i></a>' for w, path in READ_NOW.items() if w not in TRACTS) \
+        + f'<a href="{up}#polemical-1"><i>Polemical Works</i> I</a>'
 
 
 def page(title, body, depth, desc='', canonical=''):
@@ -700,9 +715,11 @@ SHELF_TITLES = {
     'potestate-pape': 'De potestate pape', 'ente-excerpta': 'De ente librorum duorum', 'opera-minora': 'Opera minora', 'mandatis': 'De mandatis divinis',
 }
 PARTIAL = set()                                      # works with only part translated (shelf/catalogue wording)
-READ_NOW = {'dialogus': 'dialogus/', 'ecclesia': 'ecclesia/', 'potestate-pape': 'potestate-pape/', 'incarnacione': 'incarnacione/', 'eucharistia': 'eucharistia/', 'civ-dom-1': 'civ-dom-1/', 'officio-regis': 'officio-regis/', 'apostasia': 'apostasia/', 'civ-dom-3a': 'civ-dom-3a/', 'civ-dom-3b': 'civ-dom-3b/', 'blasphemia': 'blasphemia/', 'fundatione-sectarum': 'fundatione-sectarum/'}
+READ_NOW = {'dialogus': 'dialogus/', 'ecclesia': 'ecclesia/', 'potestate-pape': 'potestate-pape/', 'incarnacione': 'incarnacione/', 'eucharistia': 'eucharistia/', 'civ-dom-1': 'civ-dom-1/', 'officio-regis': 'officio-regis/', 'apostasia': 'apostasia/', 'civ-dom-3a': 'civ-dom-3a/', 'civ-dom-3b': 'civ-dom-3b/', 'blasphemia': 'blasphemia/'}
+READ_NOW |= {w: f'{w}/' for w in TRACTS}
 # a volume of several works, some of them here: shelf slug -> (address, what can be read)
-SHELF_PART = {'polemical-1': ('fundatione-sectarum/', 'The first tract in Latin and English')}
+SHELF_PART = {'polemical-1': ('#polemical-1', 'All eleven tracts in Latin and English' if len(TRACTS) == 11 else
+                             f'The first {NUMBER[len(TRACTS)]} tracts in Latin and English' if len(TRACTS) > 1 else 'The first tract in Latin and English')}
 
 
 def render_home(built):
@@ -739,17 +756,23 @@ def render_home(built):
     t_words = sum(sum(c['words'].values()) for c in built['civ-dom-3a'][0])
     t2_words = sum(sum(c['words'].values()) for c in built['civ-dom-3b'][0])
     bl_words = sum(sum(c['words'].values()) for c in built['blasphemia'][0])
-    fs_words = sum(sum(c['words'].values()) for c in built['fundatione-sectarum'][0])
+    def tract_card(w):
+        words = sum(sum(c['words'].values()) for c in built[w][0])
+        chs = len({cparts(c['fm']['chunk_id'])[0] for c in built[w][0]})
+        return (f'<a class="work-card" href="{w}/"><span class="wc-t"><i>{WORKS[w]["name"]}</i></span><span class="wc-s">{WORKS[w]["sub"]}</span>\n'
+                f'<span class="wc-d">{WORKS[w]["card"]}\n{chs} chapters, about {round(words, -2):,} words of English.</span></a>')
+    tract_cards = '\n'.join(tract_card(w) for w in TRACTS)
+    tract_links = ', '.join(f'<a href="{w}/"><i>{WORKS[w]["name"]}</i></a>' for w in TRACTS)
     body = f"""<section class="hero">
 <h1 class="title"><span class="t-la">Wyclif</span><span class="t-sub">The Latin works, in English</span></h1>
 <p class="lede">John Wyclif (c. 1330–1384) wrote in Latin. The Wyclif Society printed his Latin works in {len(vols)} volumes
 between 1883 and 1922, and most of them have never been translated into English in full. This site sets the Society’s
-Latin beside a new English translation, one work at a time. Eleven are ready to read now, below, <i>De civili dominio</i> III in both of its volumes (chapters I–XVIII and XIX–XXVII).</p>
+Latin beside a new English translation, one work at a time. Ten are ready to read now, below, <i>De civili dominio</i> III in both of its volumes (chapters I–XVIII and XIX–XXVII), and {NUMBER[len(TRACTS)]} of the short tracts of the <i>Polemical Works</i>.</p>
 <figure class="shelf" aria-label="The Wyclif Society edition as a shelf of {len(vols)} volumes">
 <div class="spines">{''.join(spines)}</div>
 <figcaption>The Society’s edition on one shelf, in order of publication, each volume as thick as it is long
 (about {round(total, -3):,} scanned pages in all). The dark spines can be read here now: <a href="ecclesia/"><i>De ecclesia</i></a>
-(Loserth, 1886), the <a href="dialogus/"><i>Dialogus</i></a> (Pollard, 1886), <a href="incarnacione/"><i>De benedicta incarnacione</i></a> (Harris, 1886), <a href="eucharistia/"><i>De eucharistia</i></a> (Loserth, 1892), <a href="potestate-pape/"><i>De potestate pape</i></a> (Loserth, 1907), <a href="civ-dom-1/"><i>De civili dominio</i> I</a> (Poole, 1885), <a href="officio-regis/"><i>De officio regis</i></a> (Pollard and Sayle, 1887), <a href="apostasia/"><i>De apostasia</i></a> (Dziewicki, 1889), <a href="blasphemia/"><i>De blasphemia</i></a> (Dziewicki, 1893), <a href="fundatione-sectarum/"><i>De fundatione sectarum</i></a>, the first tract of the <i>Polemical Works</i> (Buddensieg, 1883), and both volumes of <i>De civili dominio</i> III, <a href="civ-dom-3a/">chapters I–XVIII</a> (Loserth, 1903) and <a href="civ-dom-3b/">chapters XIX–XXVII</a> (Loserth, 1904).</figcaption>
+(Loserth, 1886), the <a href="dialogus/"><i>Dialogus</i></a> (Pollard, 1886), <a href="incarnacione/"><i>De benedicta incarnacione</i></a> (Harris, 1886), <a href="eucharistia/"><i>De eucharistia</i></a> (Loserth, 1892), <a href="potestate-pape/"><i>De potestate pape</i></a> (Loserth, 1907), <a href="civ-dom-1/"><i>De civili dominio</i> I</a> (Poole, 1885), <a href="officio-regis/"><i>De officio regis</i></a> (Pollard and Sayle, 1887), <a href="apostasia/"><i>De apostasia</i></a> (Dziewicki, 1889), <a href="blasphemia/"><i>De blasphemia</i></a> (Dziewicki, 1893), the first {NUMBER[len(TRACTS)]} tracts of the <i>Polemical Works</i> (Buddensieg, 1883), {tract_links}, and both volumes of <i>De civili dominio</i> III, <a href="civ-dom-3a/">chapters I–XVIII</a> (Loserth, 1903) and <a href="civ-dom-3b/">chapters XIX–XXVII</a> (Loserth, 1904).</figcaption>
 </figure></section>
 <section class="now"><h2>Read now</h2>
 <div class="now-cards">
@@ -786,9 +809,10 @@ Loserth’s second volume and the manuscript’s table of chapters, about {t2_wo
 <a class="work-card" href="blasphemia/"><span class="wc-t"><i>De blasphemia</i></span><span class="wc-s">On Blasphemy</span>
 <span class="wc-d">Blasphemy rooted in the Roman curia and followed down the church as twelve torturers, from the cardinals to the friars and pardoners, with confession, the eucharist and the rising of 1381. c. 1381;
 18 chapters, about {bl_words // 1000 * 1000:,} words of English.</span></a>
-<a class="work-card" href="fundatione-sectarum/"><span class="wc-t"><i>De fundatione sectarum</i></span><span class="wc-s">On the Foundation of the Sects</span>
-<span class="wc-d">What the New Testament says of the friars: a short tract against the “new sects”, from the summer of the Flanders crusade. Written in 1383;
-16 chapters, about {fs_words // 1000 * 1000:,} words of English.</span></a>
+</div></section>
+<section class="now" id="polemical-1"><h2>The tracts of <i>Polemical Works</i> I</h2>
+<div class="now-cards">
+{tract_cards}
 </div></section>
 <section class="catalogue"><h2>The Wyclif Society edition</h2>
 <table class="vols"><thead><tr><th>Year</th><th>Volume</th><th>Editor</th><th>On this site</th></tr></thead><tbody>{''.join(rows)}</tbody></table>
