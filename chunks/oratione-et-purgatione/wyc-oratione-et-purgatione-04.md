@@ -12,60 +12,90 @@ witnesses: [johnwiclifspole01wyclgoog, latinworks28wycl, tesseract]
 check: "851 words; 844 confirmed by Fordham or the vote; 7 runs stood by rule (both witnesses garbled); 0 read on the plate (see Transcription notes)"
 italics: none
 plates: "archive.org latinworks28wycl, leaves n467–n471 (printed p. = leaf − 119)"
-status: draft
+status: translated
 ---
 
-# *De oratione et ecclesiae purgatione*, chapter 4: [TITLE]
+# *De oratione et ecclesiae purgatione*, chapter 4: every sin is a lie, and each of the four sects is founded upon one
 
 ## ¶1 · 348.21–348.25
 
 > [p. 348] Cum secundum sanctos multos omne peccatum est mendacium et e contra eo, quod quelibet res dicit se ipsam, deo et per consequens peccans in quantum huiusmodi dicit defectum a correspondencia veritatis et sic mendacium, de mendacio aliquid est dicendum.
 
-[ENGLISH]
+Since, according to many [saints]{g:sancti}, every sin is a lie, and conversely, because every thing says itself to God, and consequently the sinner, [insofar as]{g:in-quantum} he is such, says a [defect]{g:defectus} from correspondence with truth, and so a lie, something must be said of lying.[^1]
 
 ## ¶2 · 348.26–349.21
 
 > [p. 348] Supposito autem, quod assumptum premissum sit verum, videtur [p. 349] ulterius inferendum, quod omne mendacium, quantumcunque leve fuerit, est cavendum.¹ Et hinc Augustinus declarat, quod inter octo genera mendaciorum mendacium levissimum ut officiosum vel iocosum, cum sit peccatum, non est propter bonum aliquod committendum. Et ex istis infertur, cum cristianus quilibet debeat sequi Cristum, quod nemo, in quantum mendax ipsum sequitur, cum ipse sit prima vel omnis veritas, ymo quod omnis mendax, in quantumcun(que)² mentitur, a Cristo declinat.³ Et sic discerni potest, qui homines auffugiunt salvatorem, et patet, quomodo istud auffugium fuit per multas novitates supra fidem scripture multipliciter introductum non solum nunc novissime, quod scriptura sacra et specialiter ewangelium sit falsissima. Sed omnes iste secte quatuor super mendacio sunt fundate, ut papa dicit, quod est summus Cristi vicarius, et ex isto mendacio multiplicat indulgencias, excommunicaciones⁴ et mendacia alia infinita. Et cum sit grave sic mentiri in domin(um)⁵ inducendo totam ecclesiam militantem, patet, in quantum periculum inducit homines p(rima) secta.⁶ Nam mentiri super terrenum magnatem in concernentibus famam suam est magnum periculum et peccatum; quanto magis mentiri super (domini) dominum veritatis in illis, que concernunt salutem ecclesie militantis!⁷
 
-[ENGLISH]
+And supposing that the [assumption]{g:assumptum} set out above is true, it seems [349] that it must further be inferred that every lie, however light it may be, is to be avoided. And hence Augustine declares that among the eight kinds of lies the lightest lie, such as the [officious or the jocose]{g:mendacium-iocosum}, since it is a sin, is not to be committed for the sake of any good.[^2] And from these things it is inferred, since every Christian ought to follow Christ, that no one, insofar as he is a liar, follows him, since he is the first, or all, truth; indeed, that every liar, to whatever extent he lies, turns aside from Christ. And so it can be discerned what men shun the Saviour, and it is clear how this [shunning]{g:aufugium} has been brought in, in many ways, by many [novelties]{g:novitas} over and above the faith of scripture, [and] not only now most lately by this, that sacred scripture, and especially the gospel, is most false.[^3] But all these four [sects]{g:secta} are [founded]{g:fundare} upon a lie, as the [pope]{g:papa} says that he is the highest [vicar of Christ]{g:vicarius}, and out of this lie multiplies [indulgences]{g:indulgencie}, [excommunications]{g:excommunicacio} and other lies without end. And since it is grave so to lie against the Lord, by leading in the whole [church militant]{g:ecclesia-militans}, it is clear into how great a danger the first sect leads men. For to lie about an earthly [magnate]{g:magnates} in things that concern his [reputation]{g:fama} is a great danger and sin; how much more to lie about the Lord of truth in those things that concern the salvation of the church militant![^4]
 
 ## ¶3 · 349.22–351.2
 
 > [p. 349] Ideo dicitur a quibusdam, quod, sicut papa perversus est anticristus atque dyabolus, sic est mendacium in abstracto et pater mendacii contrarius veritati; nec excusantur homines militantes, qui mendacio isti consenciunt, quibuscunque⁸ sex modis consenciunt. Et sic videtur, quod peregrinantes isti consenciunt uno [p. 350] modo vel alio. Quis enim est, qui non omittit vel iuvare vel reprehendere istum patrem mendacii, ymo presumendo temere illud, quod ignorat, mentitur domino et homini manifeste. Et sic quando dat indulgenciam, maledicciones vel alia talia propter pecuniam,⁹ mentitur, eciam licet cum isto mendacio verum dicat. Sic enim docet Augustinus, quod dicendo verum presumpcione temer(ari)a¹⁰ homo peccat et per consequens mentitur.¹¹ Sic iste refuga, quando dicit verbis vel scripto, quod facit conformiter legi dei, et talis diccio est temeraria, cum talia bona fieri debent abscondite, manifestum videtur, quod ex presumpcione temeraria est mentitus. Et sic patet, quod tota vita prelati cesarei est mendacium manifestum¹² veritati, et ad gravandum mendacium ipsum in scriptis asserit sive bullis. Sicut enim iudex mundanus sedendo et scribendo fert iudicium dicendo tacite, sed deo manifeste, quod ipsum in veritate est solidum, sic in scribendo tales bullas dicit manifeste deo et hominibus, quod sua sentencia est consona legi dei. Et cum sentencia sua sit veritati prime et ecclesie sue contraria, manifestum est, quod ista bullaris sentencia gravat mendacium et per consequens peccatum.¹³ Cogitet, rogo, fidelis, quot bulle heretice sunt in ecclesia, quod tales, qui de facto sunt inhabiles per istum refugam, in tali beneficio sunt prelati et per consequens, quod conferunt tamquam dei vicarii eis beneficia tamquam dignis. Et totum istum est plenum mendaciis scripture sacre contrariis quoad deum, cum nec deus prefert tales indignos, nec ipsi possunt, sed presumpcio bullata est scripture sacre contraria.¹⁴ Manifeste videtur, quod bulle tales heretice sunt per istum refugam in ecclesiis seminate, et cum cristianus non debet verbis dei addere sive minuere,¹⁵ ut patet Deut. 4 et 12, patet, quam graviter iste refuga deo et sue [p. 351] ecclesie publice est mentitus. Nec sufficiunt lingwe nostre, mendacia istius curie publicare.
 
-[ENGLISH]
+Therefore it is said by certain men that, just as a perverse pope is [Antichrist]{g:anticristus} and [devil]{g:dyabolus}, so he is a lie in the abstract, and the father of lying, contrary to truth; nor are the men of the church militant excused who [consent]{g:consensus} to this lie, in whichever of the six ways they consent.[^5] And so it seems that those [on pilgrimage]{g:peregrinari} consent in one [350] way or another. For who is there who does not omit either to help or to reprove this father of lying? Indeed, by rashly presuming that of which he is ignorant, he manifestly lies to the Lord and to man. And so, when he gives an indulgence, [curses]{g:malediccio} or other such things for money, he lies, even though with this lie he says what is true. For so Augustine teaches that, by saying what is true with rash presumption, a man sins and consequently lies.[^6] So with this [deserter]{g:refuga}: when he says in words or in writing that he acts in conformity with [God's law]{g:lex-dei}, and such a saying is rash, since such good things ought to be done in secret, it seems manifest that he has lied out of rash presumption.[^7] And so it is clear that the whole life of a [caesarean prelate]{g:prelatus} is a lie manifest to the truth; and to aggravate the lie itself he asserts it in writings or [bulls]{g:bulla}. For just as a worldly judge, sitting and writing, gives judgement by saying tacitly, but manifestly to God, that it is in truth solid, so in writing such bulls he says manifestly to God and to men that his [sentence]{g:sentencia} is in harmony with God's law. And since his sentence is contrary to the first truth and to his church, it is manifest that this sentence of a bull aggravates the lie and consequently the sin.[^8] Let the faithful man, I ask, consider how many [heretical]{g:heresis} bulls there are in the church, [to the effect] that such men as are in fact [unqualified]{g:inhabilis} are, through this deserter, set over others in such a [benefice]{g:beneficium-ecclesiasticum}, and consequently that, as God's vicars, they confer benefices on them as on worthy men. And all this is full of lies contrary to sacred scripture, [with respect to]{g:quoad} God, since neither does God set such unworthy men over others, nor can they themselves, but the bulled presumption is contrary to sacred scripture. It seems manifest that such heretical bulls have been sown in the churches by this deserter; and since a Christian ought not to add to the words of God or to diminish them, as is clear in Deuteronomy 4 and 12, it is clear how gravely this deserter has publicly lied to God and to his [351] church.[^9] Nor do our tongues suffice to publish the lies of this [curia]{g:curia-romana}.
 
 ## ¶4 · 351.3–351.11
 
 > [p. 351] Et idem videtur de secunda secta, quod in verbis quam opere est mentita. Dicit enim in appropriando sibi redditus seculares sive ecclesias, quod eget omnibus illis ad suam egenciam secundum dei bene placitum relevandum. Et cum totum istud sit manifestum mendacium quoad deum, patet, quam publice mentitur deo in inicio vite sue. Et cum continuat in tali diccione mendacii usque ad finem multarum vitarum, patet, quomodo in ista secta¹⁶ mendacium est sepultum. Quid igitur valet talis oracio secte mendacis porrecta deo veritatis?
 
-[ENGLISH]
+And the same seems true of the second sect, that it has lied [as much] in words as in work. For it says, in [appropriating]{g:appropriare} to itself secular revenues or churches, that it is in need of all those things for the relief of its [need]{g:egencia} according to God's [good pleasure]{g:beneplacitum}. And since all this is a manifest lie with respect to God, it is clear how publicly it lies to God at the beginning of its life. And since it continues in such a saying of the lie to the end of many lives, it is clear how in this sect the lie is buried. What worth, then, has such prayer of a lying sect, offered to the God of truth?[^10]
 
 ## ¶5 · 351.12–351.19
 
 > [p. 351] Et idem patet de tercia secta, que noviter ex impetracione a patre mendacii impetravit habitum atque claustra. Fingit enim licet mendaciter, quod Augustinus, patronus suus, talem sectam docuit atque vitam et sic de sanctis in celo, quod fingit mendaciter esse patronos suos, seminat multa mendacia. Numquid bene? Nam mentiri super proximo suo superstite est grave peccatum, et longe gravius peccare super sancto in celo¹⁷ et per consequens super deo et tota ecclesia triumphante.
 
-[ENGLISH]
+And the same is clear of the third sect, which newly, by a petition to the father of lying, has obtained a [habit]{g:habitus} and cloisters. For it [feigns]{g:fictus}, though lyingly, that Augustine, its [patron]{g:patronus}, taught such a sect and life; and so of the saints in heaven, in that it lyingly feigns them to be its patrons, it sows many lies. Is that well done? For to lie about one's neighbour while he lives is a grave sin, and it is far graver to sin about a saint in heaven, and consequently about God and the whole [church triumphant]{g:ecclesia-triumphans}.[^11]
 
 ## ¶6 · 351.20–351.23
 
 > [p. 351] Quantum ad quartam sectam, videtur, quod ipsa in habitu et cunctis, que religioni sue pertinent, a planta pedis usque ad verticem, mendaciis est operta, et breviter, quidquid de ordine suo mundo dixerit et quidquid a fidelibus mendicaverit, est mentita.
 
-[ENGLISH]
+As to the fourth sect, it seems that, in its habit and in all things that belong to its [religion]{g:religio}, "from the sole of the foot unto the top of the head", it is covered with lies; and in brief, whatever it has said to the world about its [order]{g:ordo}, and whatever it has [begged]{g:mendicare} from the faithful, it has lied.[^12]
 
 ## ¶7 · 351.24–351.30
 
 > [p. 351] Et necesse est, quod tales secte sic seminantes mendacia de regibus, de ducibus et populis simplicibus menciantur, quia tales minere¹⁸ mendacii in suo inicio non quiescunt, sed germinant ad nocumentum ecclesie mendacia ampliora. Sicut enim ex vi communionis sanctorum sancti in merito se iuvant reciproce,¹⁹ sic ex vi communionis²⁰ peccati tales mendaces participant malo suo, sicut in inferno omnes dampnati participant gravedine pene sue.
 
-[ENGLISH]
+And it is necessary that such sects, so sowing lies, should lie about kings, about dukes and about simple people, because such [mines]{g:minera} of lying do not rest at their beginning, but bring forth ampler lies to the harm of the church. For just as by force of the communion of saints the saints help one another reciprocally in [merit]{g:meritum}, so by force of the communion of sin such liars share in their own evil, as in hell all the damned share in the heaviness of their penalty.
 
 ## ¶8 · 352.1–352.5
 
 > [p. 352] Iste igitur quaternarius mendax est radix mendacii ecclesie militantis, nec dubium, quin prodeat usque ad sempiternum mendacium dampnatorum. Oportet enim mendacium terminari in reprobis in inferno, sicut oportet vitam veracem terminari ad partes veritatis, que in celestibus sunt beate.
 
-[ENGLISH]
+This lying [four]{g:quaternarius}, then, is the root of lying in the church militant, nor is there doubt that it goes on even to the everlasting lie of the damned. For lying must end in the reprobate in hell, just as a truthful life must end in the parts of truth that are blessed in the heavenly places.
 
 ## Notes
 
+[^1]: **S/C.** *Sancti*: here the fathers. Buddensieg gives no father at this place, only scripture (1 John 2:21–22 and 3:8, John 8:44, Wisd. 1:11 and others) and *Trialogus*, pp. 435–436 (LEDGER QI04-1). *Dicit se ipsam deo*: we join *deo* to the verb, against the comma of the print. A thing by being what it is declares itself to God, and the sinner declares himself to be other than he should be.
+
+[^2]: **S/C.** Augustine, *De mendacio* 14.25 and 21.42 (PL 40): there are eight kinds of lie, the sin grows less from the first to the eighth, and none of them may be told (LEDGER QI04-2). *Officiosum*, a lie told to serve someone, and *iocosum*, told in jest, are names of the later division. Augustine himself there sets jests apart as not being lies (2.2).
+
+[^3]: **S/C.** *Prima veritas*: compare John 14:6. *Auffugiunt … auffugium*: to flee from, hence "shun". *Quod scriptura sacra … sit falsissima*: the latest of the novelties, a thesis of the schools which Wyclif combats elsewhere. *Quod* may also mean "because", or be loosely joined to *non solum*; the sentence halts.
+
+[^4]: **T/R.** *Domin(um)* and *p(rima)* are Buddensieg's; E has *domini* and the letter *p*. The first sect is the caesarean clergy, with the pope at its head. *Inducendo* wants a second term, such as "into error". Before *dominum veritatis* the print has *(domini)*, in upright letters and without a note. We leave it untranslated, as a doubling of the word that follows. *In* and *super dominum*: against him, and about him.
+
+[^5]: **S/R.** John 8:44, "he is a liar, and the father thereof". *In abstracto*: not one who lies only, but the thing itself. *Homines militantes*: we take them as members of the church militant. The six ways are those of the verses which Buddensieg gives at p. 19: to work with the sinner, defend him, counsel him, authorize him, fail to help, fail to reprove (LEDGER QI04-3).
+
+[^6]: **C/S.** *Quis enim est*: the last two of the six ways. From *presumendo* on the subject seems to be the pope; the Latin does not say that it has changed. Buddensieg refers to *De mendacio* (LEDGER QI04-4). Augustine there blames the rash man who asserts what he does not know, but says that he is not rightly called a liar (3.3); "and consequently lies" is the further step. *Temer(ari)a* is Buddensieg's; E has *temera*.
+
+[^7]: **R/S.** *Refuga*: one who runs away. Buddensieg takes him to be Urban VI, and rests his date upon it (LEDGER QI04-5). It is also the word for Antichrist in the old Latin of 2 Thess. 2:3 used by Augustine, *De civitate Dei* XX.19 (LEDGER QI04-9). For good deeds done in secret, compare Matt. 6:1–6.
+
+[^8]: **C.** *Sentencia* (CONTEXTUAL): here a judge's sentence, though "teaching" is heard in it, since it is tried by God's law. *Veritati prime*: Christ, as at 349.6–7. *Prelati cesarei*: a prelate endowed by Caesar.
+
+[^9]: **C/T/S.** *Per istum refugam* may go with *inhabiles*: men made unqualified by the deserter; Buddensieg's summary speaks of bulls that deprive his rival's adherents of office. We join it to *sunt prelati*, "are set over", the participle of *prefert* below. *Totum istum*, so printed, should be *istud*. Who "they" are that confer the benefices is not said. Deut. 4:2 and 12:32.
+
+[^10]: **T/R.** The second sect is the monks (Buddensieg; LEDGER QI04-6). *In verbis quam opere* wants a *tam*, "as much" (our supply). *In inicio vite sue*: at the taking of the vow, it seems. *Est sepultum*: the lie lies buried there, generation after generation.
+
+[^11]: **R/T.** The third sect is the canons, who follow the rule called Augustine's; Buddensieg refers to *De Christo et suo adversario Antichristo*, ch. 2 (LEDGER QI04-7). *Quod fingit*: *quos*, "whom", would be easier. *Longe gravius peccare*: one expects *mentiri*, "to lie". *Superstite*, "while he lives", is set against the saint in heaven.
+
+[^12]: **S/R.** Isa. 1:6. The fourth sect is the friars (Buddensieg; LEDGER QI04-8). *Mendicaverit … mentita*: the likeness of begging and lying in the Latin is meant to be heard. Below, *sancti* are the saints in the wider sense, all who share in merit.
+
 ## Transcription notes
 
+- **Variants** (complete against the page-foot apparatus, read on the plate; E is the only manuscript, and E¹ is the hand that glosses it): 349.8 *in quantumcun(que)*: E *in quantum cum*; 349.15 *excommunicaciones*: E *excommuniacaciones*; 349.16 *domin(um)*: E *domini* (n. 4); 349.17 *p(rima) secta*: E *p secta* (n. 4); 350.7 *temer(ari)a*: E *temera* (n. 6); 351.9 *secta*: E *fecta*; 351.26 *minere*: E *iminere*; 351.29 *communionis*: E *comuniconis*. Glosses of E¹: 349.2 *Mendacium quantumcunque leve precavendum*; 349.8 *Mendaces qualitercunque non secuntur Cristum*; 349.21 *Mentiri in dominum grave, sed in deum gravissimum*; 349.25 *Consenciens non excusatur*; 350.5 *Indulgencie ficte*; 350.8 *Verum dicendo quandoque peccat homo*; 350.12 *Vita tota quandoque mendacium*; 350.19 *Bullaris sentencia gravat mendacium quando*; 350.26 *Presumpcio bullata*; 350.28 *Addere non licet legi*; 351.17 *Mendacia dicuntur super sanctos a quibus prima*; 351.28 *Sancti se mutuo iuvant et dampnati nocent*.
+- **Spaced type:** the print spaces the letters of *papa perversus est anticristus atque dyabolus, sic est mendacium in abstracto et pater mendacii contrarius veritati* (349.22–24); the emphasis is the editor's and is not reproduced.
+- **Seen on the plate:** 349.20 *(domini)*, in upright letters and without a figure (n. 4).
+- **Editor's source notes:** 348.21 and 348.22 (n. 1); 348.26 *verum*, "viz. omne peccatum est mendacium"; 349.2 and 349.5 Augustine, *Enarratio in Psalmum* V and *De mendacio* (n. 2); 349.13 *fundate*, *Trialogus* pp. 436 and 437; 349.25 *modis* (n. 5); 350.6 *De mendacio* (n. 6); 350.17 *prime*, Christ, see 349.6; 350.28 Deut. 4:2, and 12:32 with Prov. 4:2; 351.3 (n. 10); 351.12 (n. 11); 351.20 (n. 12); 351.30 *De novis ordinibus*, p. 326.
+- **Stood by rule** (both OCR witnesses garbled; the blind transcription stands; none longer than a line): 348 *CAP.* (heading); 349 *quantumcun(que)*, *auffugium*, *domin(um)*; 350 *iudicium*, *cum*; 352 *quaternarius*.
+- The edition prints no side-notes and sets quotations in roman; the quotation bounds in the English are ours.

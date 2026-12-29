@@ -2917,6 +2917,26 @@ otherwise.
 | reatus (of the persons rebuked) | guilt | as at 24.13; the reatus rows have liability, so untagged. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
 | perfidus (gens perfida) | perfidious | adjective of perfidia perfidy. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
 | prepositum (for propositum) | purpose | a spelling, not the superior of the prepositi row. Ruled 2026-12-29 (coordinator, delegated; *Fund. sect.* wave 5, proposed by the translator). |
+| oracio mentalis, vocalis, vitalis | prayer of the mind, of the voice, of life | the tract's division; the card has prayer of life; no row. Ruled 2026-12-29 (coordinator, delegated; *Orat.* wave 1, proposed by the translator). |
+| oracio realis | real prayer | the third kind under its other name; the card's rendering; no row. Ruled 2026-12-29 (coordinator, delegated; *Orat.* wave 1, proposed by the translator). |
+| dimittere, dimissio (oracionem, Usum) | lay aside, the laying aside | kept apart from omittere omit (350.1); the rows cover only the nature and the forgiving of sins. Ruled 2026-12-29 (coordinator, delegated; *Orat.* wave 1, proposed by the translator). |
+| stolidus | dolt | kept apart from stultus fool (346.12, 348.14); no row. Ruled 2026-12-29 (coordinator, delegated; *Orat.* wave 1, proposed by the translator). |
+| cantus, cantacio | chant, chanting | of the choir office; no row. Ruled 2026-12-29 (coordinator, delegated; *Orat.* wave 1, proposed by the translator). |
+| operacio ewangelica | evangelical operation | the operacio row, set against the prayer of a Use. Ruled 2026-12-29 (coordinator, delegated; *Orat.* wave 1, proposed by the translator). |
+| securare | assure | verb beside securus secure; no row. Ruled 2026-12-29 (coordinator, delegated; *Orat.* wave 1, proposed by the translator). |
+| prurigo | itch | as in 2 Tim. 4:3; no row. Ruled 2026-12-29 (coordinator, delegated; *Orat.* wave 1, proposed by the translator). |
+| larvacio | masking | the canons' varied dress; no row. Ruled 2026-12-29 (coordinator, delegated; *Orat.* wave 1, proposed by the translator). |
+| propiciacio specialis | special propitiation | of the monks' prayer; no row. Ruled 2026-12-29 (coordinator, delegated; *Orat.* wave 1, proposed by the translator). |
+| mendacium in abstracto | a lie in the abstract | the logicians' abstract, said of the pope; no row. Ruled 2026-12-29 (coordinator, delegated; *Orat.* wave 1, proposed by the translator). |
+| auffugere | shun | verb of the aufugium row (shunning). Ruled 2026-12-29 (coordinator, delegated; *Orat.* wave 1, proposed by the translator). |
+| prelatus, preferre (participle and verb, to a benefice) | set over | the participle beside the noun prelate; no row. Ruled 2026-12-29 (coordinator, delegated; *Orat.* wave 1, proposed by the translator). |
+| quaternarius mendax | this lying four | the four sects as one; the quaternarius row extended from number exegesis. Ruled 2026-12-29 (coordinator, delegated; *Orat.* wave 1, proposed by the translator). |
+| gravedo (pene) | heaviness | of penalty, not of sin; the row allows both. Ruled 2026-12-29 (coordinator, delegated; *Orat.* wave 1, proposed by the translator). |
+| evacuare | evacuate | the physician's term, of the body and of the sects; C note; no row. Ruled 2026-12-29 (coordinator, delegated; *Orat.* wave 1, proposed by the translator). |
+| educere (apostema) | draw out | the surgeon's word; the card's rendering; no row. Ruled 2026-12-29 (coordinator, delegated; *Orat.* wave 1, proposed by the translator). |
+| sidus (nidus) animalium | nest | our emendation; T note. Ruled 2026-12-29 (coordinator, delegated; *Orat.* wave 1, proposed by the translator). |
+| sanacio rudis | rough healing | expulsion, against conversion; no row. Ruled 2026-12-29 (coordinator, delegated; *Orat.* wave 1, proposed by the translator). |
+| maturiacio (apostematum) | ripening | of an abscess coming to a head; no row. Ruled 2026-12-29 (coordinator, delegated; *Orat.* wave 1, proposed by the translator). |
 | ecclesia malignancium | the church of the malignant | already the rendering in nine places of the corpus, against Douay's assembly at Ps. 25:5; no row found. Ruled 2026-12-29 (coordinator, delegated; *Novis ordinibus* wave 1, proposed by the translator). |
 | exercitus | army | kept in the comment beside Douay's Lord of hosts (dominus exercituum); G note. Ruled 2026-12-29 (coordinator, delegated; *Novis ordinibus* wave 1, proposed by the translator). |
 | fides militans | the faith militant | after the church militant; C note. Ruled 2026-12-29 (coordinator, delegated; *Novis ordinibus* wave 1, proposed by the translator). |

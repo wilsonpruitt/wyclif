@@ -8,3 +8,4 @@ pushes need his own OK.*
   have no figure in the text (the print's omission): record under Transcription notes.
 - The two lines above the title block on p. 342 (*Explicit de dissensione paparum / Incipit tractatus …*) belong in the headnote, not the text.
 - One wave: all chunks.
+- Wave 1 DONE and read 2026-12-29 (300k): whole tract, 8 emendations accepted (347.23 *fidelibus* the least certain). Prepared, NOT yet out: connectives and ledger check (W = all), to go with tracts 10 and 11. For the checker: a noun *mendacio* in the Society volumes (QI03-2).

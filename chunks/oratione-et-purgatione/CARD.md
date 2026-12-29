@@ -49,6 +49,7 @@ construal ("Buddensieg's summary").
 ## Settled in this tract, wave by wave
 
    Wave lines (added by coord.py):
+   **Wave 1 (01–05, whole tract):** prayer of the mind, of the voice, of life = real prayer; *Usus* Use; *stolidus* dolt / *stultus* fool; *dimittere (oracionem)* lay aside; *evacuare* evacuate, *educere* draw out, *apostema* abscess, *sanacio rudis* rough healing; *refuga* deserter; *mendacium in abstracto*; eight emendations, each with its T note.
 
 ## The job
 
