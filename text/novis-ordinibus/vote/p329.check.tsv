@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks28wycl=conueniunt2i		1	plate
+1	EDGE	latinworks28wycl=sic		1	accept
+2	EDGE	latinworks28wycl=participant | johnwiclifspole01wyclgoog=participant		2	accept
+3	EDGE	latinworks28wycl=in | johnwiclifspole01wyclgoog=in		2	accept
+4	EDGE	latinworks28wycl=communicacione | johnwiclifspole01wyclgoog=communicacione		2	accept
+5	EDGE	latinworks28wycl=uniuersitatis | johnwiclifspole01wyclgoog=uniuersitatis		2	accept
+6	THIN	latinworks28wycl=25 | johnwiclifspole01wyclgoog=∅		2	plate
+40	DEL	latinworks28wycl=29 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+45	R4	latinworks28wycl=6c | johnwiclifspole01wyclgoog=g | tesseract=6		3	plate
+62	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+82	R2	latinworks28wycl=suum | johnwiclifspole01wyclgoog=suimi | tesseract=suum		3	accept
+84	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate
+102	R5	latinworks28wycl=impenituerunt | johnwiclifspole01wyclgoog=impenituerunt | tesseract=impenituerunt		3	plate
+166	THIN	latinworks28wycl=peccatis5		1	plate
+167	EDGE	latinworks28wycl=participarunt		1	accept
+168	THIN	latinworks28wycl=sic4i		1	plate
+169	EDGE	latinworks28wycl=et		1	accept
+170	EDGE	latinworks28wycl=penis		1	accept

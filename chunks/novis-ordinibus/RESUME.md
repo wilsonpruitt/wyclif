@@ -3,3 +3,9 @@
 *Wilson 2026-12-29: "Go" for tracts 2–11. Deploy HELD until the whole volume is done; pushes need his own OK.*
 
 - `latinworks28wycl`, leaf = page + 119. Ledger prefix **QH**.
+- 2B DONE 2026-12-29: 2 Sonnet, 226k; bplus queue 5, all read on the plate, all print = bt.
+- Printer's faults put right: 327.10–13 the type of two lines had fallen together (*oacum … pistSedrticipio*); restored *Sed cum … isto participio*, the
+  letters agree exactly; p. 333 foot numbered 16–41 for the text's 15–40, brought into line; the same foot, n. 23, *F* for *E*.
+- Owed in the Transcription notes: those three (the first also a T note); 328.13 *multipex* kept as printed (*multiplex*).
+- One wave: 01–03.
+- P. 323 above ch. 1 the print has the close of the tract before it and the opening of this one (*Explicit tractatus de triplici vinculo amoris / Et incipit de novis ordinibus*, with n. 1): headnote, not text.

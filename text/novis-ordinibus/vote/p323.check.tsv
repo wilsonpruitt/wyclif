@@ -1,0 +1,10 @@
+pos	rule	forms	support	voters	resolution
+0	HEAD	DE NOVIS ORDINIBUS.			plate
+9	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+14	HEAD	CAP. I.||			plate
+16	THIN	latinworks28wycl=2 | johnwiclifspole01wyclgoog=ii		2	plate
+17	THIN	latinworks28wycl=secimdum | johnwiclifspole01wyclgoog=secundum		2	plate
+18	THIN	latinworks28wycl=apostolimi | johnwiclifspole01wyclgoog=apostolum		2	plate
+22	R3	latinworks28wycl=11011 | johnwiclifspole01wyclgoog=non | tesseract=non		3	plate
+80	DEL	latinworks28wycl=5 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+96	R3	latinworks28wycl=cum | johnwiclifspole01wyclgoog=cum | tesseract=eum		3	plate

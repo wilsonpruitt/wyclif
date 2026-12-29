@@ -58,6 +58,7 @@ construal ("Buddensieg's summary").
 
    Wave lines (added by coord.py):
    **Wave 1 (01–05):** the gifts as fixed above; *fortis* strong beside *fortitudo* fortitude; *clemencia* clemency; *noticia* knowledge (*sciencie* in the plural sciences); *gravedo* gravity of sin, heaviness of hearts; *carneus* (pleasures) fleshly; *universitates* totalities; emendations, each with its T note: 209.4 *dirivatum*, 216.8 *consuleret*, 219.6 *avis*.
+   **Wave 2 (06–09):** *sciencia* the gift, knowledge; *sciencie* the orders' arts, sciences; *devium* byway; *sonare in* tend to; *mardosus* dungy; *habitudines glomerate* conditions heaped together; *patrie* (229.2) countries; *decrevit* (230.4) dwindled; emendations, each with its T note: 223.14 *quidem*, 226.8 *sine pena*; 229.14 with A *et ordinacione*.
 
 ## The job
 

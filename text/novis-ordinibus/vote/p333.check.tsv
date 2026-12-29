@@ -1,0 +1,53 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=licet		1	accept
+1	EDGE	latinworks28wycl=quelibet		1	accept
+2	THIN	latinworks28wycl=abhominaeio		1	plate
+10	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+23	R3	latinworks28wycl=etis | johnwiclifspole01wyclgoog=et | tesseract=et5		3	plate
+31	DEL	latinworks28wycl=19 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+36	R2	latinworks28wycl=xam | johnwiclifspole01wyclgoog=nam | tesseract=nam		3	accept
+84	R3	latinworks28wycl=sine | johnwiclifspole01wyclgoog=lesine | tesseract=sine		3	plate
+120	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+143	R3	latinworks28wycl=aliis | johnwiclifspole01wyclgoog=aliis | tesseract=alis		3	plate
+158	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+164	R5	latinworks28wycl=ridiculosas | johnwiclifspole01wyclgoog=ridiculosas | tesseract=ridieulosas		3	plate
+168	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+189	R5	latinworks28wycl=hii | johnwiclifspole01wyclgoog=hii | tesseract=hii		3	plate
+190	THIN	latinworks28wycl=ipsi0 | tesseract=ipsi		2	plate
+191	EDGE	latinworks28wycl=figurati | tesseract=figurati		2	accept
+192	THIN	latinworks28wycl=t | tesseract=∅		2	plate
+193	THIN	latinworks28wycl=uiz | tesseract=uiz		2	plate
+194	THIN	latinworks28wycl=the | tesseract=the		2	plate
+195	THIN	latinworks28wycl=four | tesseract=four		2	plate
+196	THIN	latinworks28wycl=tcnown | tesseract=known		2	plate
+197	THIN	latinworks28wycl=sects | tesseract=sects		2	plate
+198	EDGE	latinworks28wycl=clerus | tesseract=clerus		2	accept
+199	EDGE	latinworks28wycl=cesareus | tesseract=cesareus		2	accept
+200	EDGE	latinworks28wycl=monachi | tesseract=monachi		2	accept
+201	EDGE	latinworks28wycl=canonici | tesseract=canonici		2	accept
+202	EDGE	latinworks28wycl=fratres | tesseract=fratres		2	accept
+203	THIN	latinworks28wycl=cp | tesseract=ep		2	plate
+204	EDGE	latinworks28wycl=august | tesseract=august		2	accept
+205	EDGE	latinworks28wycl=opp | tesseract=opp		2	accept
+206	EDGE	latinworks28wycl=edit | tesseract=edit		2	accept
+207	THIN	latinworks28wycl=ofthe | tesseract=ofthe		2	plate
+208	THIN	latinworks28wycl=benedict | tesseract=benedict		2	plate
+209	EDGE	latinworks28wycl=tom | tesseract=tom		2	accept
+210	THIN	latinworks28wycl=uiii | tesseract=uiii		2	plate
+211	EDGE	latinworks28wycl=contra | tesseract=contra		2	accept
+212	THIN	latinworks28wycl=secundinum | tesseract=secundinum		2	plate
+213	THIN	latinworks28wycl=manich | tesseract=manich		2	plate
+214	THIN	latinworks28wycl=p | tesseract=p		2	plate
+215	EDGE	latinworks28wycl=536 | tesseract=536		2	accept
+216	EDGE	latinworks28wycl=e | tesseract=e		2	accept
+217	THIN	latinworks28wycl=cp | tesseract=cp		2	plate
+218	EDGE	latinworks28wycl=also | tesseract=also		2	accept
+219	THIN	latinworks28wycl=p | tesseract=p		2	plate
+220	EDGE	latinworks28wycl=i | tesseract=i		2	accept
+221	EDGE	latinworks28wycl=tom | tesseract=tom		2	accept
+222	THIN	latinworks28wycl=iii | tesseract=iii		2	plate
+223	EDGE	latinworks28wycl=de | tesseract=de		2	accept
+224	EDGE	latinworks28wycl=genesi | tesseract=genesi		2	accept
+225	EDGE	latinworks28wycl=ad | tesseract=ad		2	accept
+226	EDGE	latinworks28wycl=literam | tesseract=literam		2	accept
+227	EDGE	latinworks28wycl=i		1	accept

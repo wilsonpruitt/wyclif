@@ -1,0 +1,23 @@
+pos	rule	forms	support	voters	resolution
+20	R3	latinworks28wycl=pars | johnwiclifspole01wyclgoog=par | tesseract=pars		3	plate
+42	DEL	latinworks28wycl=55 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+70	R4a	latinworks28wycl=luc | johnwiclifspole01wyclgoog=luc | tesseract=lue		3	accept
+71	R2	latinworks28wycl=67t | johnwiclifspole01wyclgoog=6 | tesseract=6		3	accept
+77	R2	latinworks28wycl=et5s | johnwiclifspole01wyclgoog=et | tesseract=et5		3	accept
+94	R5	latinworks28wycl=patrisando | johnwiclifspole01wyclgoog=patrisando | tesseract=patrisando		3	plate
+97	R3	latinworks28wycl=est2 | johnwiclifspole01wyclgoog=egt | tesseract=est		3	plate
+100	R5	latinworks28wycl=cristus | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+137	R5	latinworks28wycl=gen | johnwiclifspole01wyclgoog=gen | tesseract=gen		3	plate
+141	R5	latinworks28wycl=abrahe | johnwiclifspole01wyclgoog=abrahe | tesseract=abrahe		3	plate
+146	R2	latinworks28wycl=totuni67 | johnwiclifspole01wyclgoog=totum | tesseract=totum		3	accept
+172	R3	latinworks28wycl=aliis | johnwiclifspole01wyclgoog=aliis | tesseract=als		3	plate
+175	R2	latinworks28wycl=inmiis | johnwiclifspole01wyclgoog=premiis | tesseract=premiis		3	accept
+193	R3	latinworks28wycl=parti20 | johnwiclifspole01wyclgoog=parti | tesseract=participant		3	plate
+194	R4	latinworks28wycl=ciiant | johnwiclifspole01wyclgoog=cipant | tesseract=∅		3	plate
+214	THIN	latinworks28wycl=achan75 | tesseract=achan		2	plate
+215	THIN	latinworks28wycl=ios | tesseract=ios		2	plate
+216	THIN	latinworks28wycl=776k | tesseract=775		2	plate
+217	EDGE	latinworks28wycl=similiter | tesseract=similiter		2	accept
+218	THIN	latinworks28wycl=cristus | tesseract=cristus		2	plate
+219	EDGE	latinworks28wycl=docuit | tesseract=docuit		2	accept
+220	EDGE	latinworks28wycl=istam | tesseract=istam		2	accept

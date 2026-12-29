@@ -1,0 +1,65 @@
+pos	rule	forms	support	voters	resolution
+30	DEL	latinworks28wycl=93 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+55	DEL	latinworks28wycl=91 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+57	R5	latinworks28wycl=y | johnwiclifspole01wyclgoog=y | tesseract=y		3	plate
+59	R3	latinworks28wycl=efi | johnwiclifspole01wyclgoog=e | tesseract=eu		3	plate
+60	DEL	latinworks28wycl=92 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+64	THIN	latinworks28wycl=93 | tesseract=∅		2	plate
+65	THIN	latinworks28wycl=congaudebunt | tesseract=congaudebunt		2	plate
+66	THIN	latinworks28wycl=y | tesseract=gy		2	plate
+67	THIN	latinworks28wycl=gaudebunti | tesseract=gaudebunt		2	plate
+68	THIN	latinworks28wycl=94 | tesseract=pena		2	plate
+69	THIN	latinworks28wycl=penayyem | tesseract=gye		2	plate
+70	THIN	latinworks28wycl=in | tesseract=in		2	plate
+71	THIN	latinworks28wycl=mar | tesseract=mar		2	plate
+72	THIN	latinworks28wycl=om | tesseract=om		2	plate
+73	THIN	latinworks28wycl=ie | tesseract=e		2	plate
+74	THIN	latinworks28wycl=95 | tesseract=∅		2	plate
+75	THIN	latinworks28wycl=in | tesseract=in		2	plate
+85	THIN	latinworks28wycl=fi | johnwiclifspole01wyclgoog=∅		2	plate
+86	THIN	latinworks28wycl=96 | johnwiclifspole01wyclgoog=∅		2	plate
+87	THIN	latinworks28wycl=dei | johnwiclifspole01wyclgoog=dei		2	plate
+88	THIN	latinworks28wycl=9 | johnwiclifspole01wyclgoog=∅		2	plate
+89	THIN	latinworks28wycl=om | johnwiclifspole01wyclgoog=om		2	plate
+90	THIN	latinworks28wycl=ie | johnwiclifspole01wyclgoog=e		2	plate
+91	R5	latinworks28wycl=and | johnwiclifspole01wyclgoog=and | tesseract=and		3	plate
+92	R4	latinworks28wycl=y | johnwiclifspole01wyclgoog=u | tesseract=y		3	plate
+93	R5	latinworks28wycl=but | johnwiclifspole01wyclgoog=but | tesseract=but		3	plate
+95	R4	latinworks28wycl=the | johnwiclifspole01wyclgoog=ihe | tesseract=the		3	plate
+98	R4	latinworks28wycl=y | johnwiclifspole01wyclgoog=ir | tesseract=y		3	plate
+103	R5	latinworks28wycl=aboue | johnwiclifspole01wyclgoog=aboue | tesseract=aboue		3	plate
+105	R5	latinworks28wycl=before | johnwiclifspole01wyclgoog=hefore | tesseract=before		3	plate
+106	R5	latinworks28wycl=util | johnwiclifspole01wyclgoog=util | tesseract=util		3	plate
+107	DEL	latinworks28wycl=97 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+109	R3	latinworks28wycl=iey | johnwiclifspole01wyclgoog=sy | tesseract=ey		3	plate
+112	R3	latinworks28wycl=98 | johnwiclifspole01wyclgoog=∅ | tesseract=8		3	plate
+114	R4	latinworks28wycl=y | johnwiclifspole01wyclgoog=lii | tesseract=y		3	plate
+116	THIN	latinworks28wycl=ie		1	plate
+117	THIN	latinworks28wycl=99		1	plate
+118	THIN	latinworks28wycl=scriptura		1	plate
+119	THIN	latinworks28wycl=ie		1	plate
+123	R5	latinworks28wycl=on | johnwiclifspole01wyclgoog=on | tesseract=on		3	plate
+125	THIN	latinworks28wycl=erasure | tesseract=erasure		2	plate
+126	THIN	latinworks28wycl=by | tesseract=by		2	plate
+127	THIN	latinworks28wycl=y | tesseract=wy		2	plate
+128	THIN	latinworks28wycl=et | tesseract=et		2	plate
+129	THIN	latinworks28wycl=sic | tesseract=sie		2	plate
+131	R5	latinworks28wycl=fins | johnwiclifspole01wyclgoog=fins | tesseract=fins		3	plate
+134	THIN	latinworks28wycl=y | tesseract=y		2	plate
+135	THIN	latinworks28wycl=then | tesseract=fen		2	plate
+136	THIN	latinworks28wycl=below | tesseract=below		2	plate
+137	THIN	latinworks28wycl=the | tesseract=the		2	plate
+138	THIN	latinworks28wycl=text | tesseract=temt		2	plate
+139	R4	latinworks28wycl=ihe | johnwiclifspole01wyclgoog=ihe | tesseract=the		3	plate
+140	R4	latinworks28wycl=texthand | johnwiclifspole01wyclgoog=iext | tesseract=texthand		3	plate
+141	R4	latinworks28wycl=not | johnwiclifspole01wyclgoog=not | tesseract=mot		3	plate
+142	R4	latinworks28wycl=y | johnwiclifspole01wyclgoog=r | tesseract=y		3	plate
+143	R3	latinworks28wycl=has | johnwiclifspole01wyclgoog=ha | tesseract=as		3	plate
+144	R5	latinworks28wycl=added | johnwiclifspole01wyclgoog=added | tesseract=added		3	plate
+145	R3	latinworks28wycl=nota | johnwiclifspole01wyclgoog=nuta | tesseract=nota		3	plate
+168	EDGE	latinworks28wycl=cetera | tesseract=cetera		2	accept
+169	EDGE	latinworks28wycl=i		1	accept
+170	EDGE	latinworks28wycl=in		1	accept
+171	EDGE	latinworks28wycl=uery		1	accept
+172	THIN	latinworks28wycl=bi		1	plate
+173	THIN	latinworks28wycl=xuriting		1	plate

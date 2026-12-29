@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks28wycl=per | johnwiclifspole01wyclgoog=per		2	accept
+1	EDGE	latinworks28wycl=hoc | johnwiclifspole01wyclgoog=hoc		2	accept
+2	EDGE	latinworks28wycl=patet | johnwiclifspole01wyclgoog=patet		2	accept
+3	THIN	latinworks28wycl=iu | johnwiclifspole01wyclgoog=in		2	plate
+12	R2	latinworks28wycl=fratrum | johnwiclifspole01wyclgoog=trum | tesseract=fratrum		3	accept
+22	R4	latinworks28wycl=63 | johnwiclifspole01wyclgoog=il | tesseract=∅		3	plate
+43	R5	latinworks28wycl=penalitatibus | johnwiclifspole01wyclgoog=penalitatibus | tesseract=penalitatibus		3	plate
+53	R5	latinworks28wycl=participanciam | johnwiclifspole01wyclgoog=participanciam | tesseract=participaneiam		3	plate
+64	R5	latinworks28wycl=cristusffe | johnwiclifspole01wyclgoog=cristus | tesseract=cristus		3	plate
+65	R5	latinworks28wycl=elongancius | johnwiclifspole01wyclgoog=elongancius | tesseract=elongancius		3	plate
+109	R5	latinworks28wycl=remurmuracionem65 | johnwiclifspole01wyclgoog=remurmuracionem | tesseract=remurmuracionem		3	plate
+113	R2	latinworks28wycl=et | johnwiclifspole01wyclgoog=t | tesseract=et		3	accept
+123	R5	latinworks28wycl=reniurmuracionem | johnwiclifspole01wyclgoog=remurmuracionem | tesseract=remurmuracionem		3	plate
+163	R2	latinworks28wycl=notandai | johnwiclifspole01wyclgoog=∅ | tesseract=notanda		3	accept
+164	HEAD	CAP. III.			plate
+168	R3	latinworks28wycl=dictis | johnwiclifspole01wyclgoog=dictis | tesseract=dietis		3	plate
+192	EDGE	latinworks28wycl=hoc | johnwiclifspole01wyclgoog=hoc		2	accept
+193	EDGE	latinworks28wycl=quod | johnwiclifspole01wyclgoog=quod		2	accept
+194	EDGE	latinworks28wycl=integrat | johnwiclifspole01wyclgoog=integrat		2	accept

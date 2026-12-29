@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+32	THIN	latinworks28wycl=militanti | johnwiclifspole01wyclgoog=militanti		2	plate
+33	THIN	latinworks28wycl=xam | johnwiclifspole01wyclgoog=nam		2	plate
+34	THIN	latinworks28wycl=adephes | johnwiclifspole01wyclgoog=adephes		2	plate
+35	THIN	latinworks28wycl=primoe | johnwiclifspole01wyclgoog=primo		2	plate
+36	THIN	latinworks28wycl=sic | johnwiclifspole01wyclgoog=sic		2	plate
+37	THIN	latinworks28wycl=scribitur | johnwiclifspole01wyclgoog=scribitur		2	plate
+39	R5	latinworks28wycl=cristum | johnwiclifspole01wyclgoog=cristum | tesseract=cristum		3	plate
+52	R5	latinworks28wycl=coloss | johnwiclifspole01wyclgoog=coloss | tesseract=coloss		3	plate
+59	R4	latinworks28wycl=desuiit | johnwiclifspole01wyclgoog=desimt | tesseract=desunu		3	plate
+62	R2	latinworks28wycl=in | johnwiclifspole01wyclgoog=msfol33i | tesseract=in		3	accept
+63	R3	latinworks28wycl=carne | johnwiclifspole01wyclgoog=came | tesseract=earne		3	plate
+74	R5	latinworks28wycl=porphyrius | johnwiclifspole01wyclgoog=porphyrius | tesseract=porphyrius		3	plate
+115	R2	latinworks28wycl=xam | johnwiclifspole01wyclgoog=nam | tesseract=nam		3	accept
+189	THIN	latinworks28wycl=habebunt5i		1	plate

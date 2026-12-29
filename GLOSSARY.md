@@ -2962,6 +2962,25 @@ otherwise.
 | figuralis (dogma) | figural | adjective beside the figuraliter row. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 1, proposed by the translator). |
 | scurrilitas (corporalis) | buffoonery | of bodily contests, so not Douay's scurrility of speech (Eph. 5:4). Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 1, proposed by the translator). |
 | robustitas | robustness | kept apart from fortitudo, which it counterfeits. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 1, proposed by the translator). |
+| sciencie (plural, the orders' arts) | sciences | the gift stays knowledge; G note 06 n. 6. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 2, proposed by the translator). |
+| analogum boni | the analogue of the good | tagged at the analogum row (analogous term), after analogum entis the analogue of being. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 2, proposed by the translator). |
+| executum (bonum) | fulfilled | of a good attained; unusual, C note. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 2, proposed by the translator). |
+| devium | byway | kept apart from exhorbitare stray from. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 2, proposed by the translator). |
+| philomancia | philomancy | art not identified; beside nigromancia necromancy. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 2, proposed by the translator). |
+| nigromancia | necromancy | as at 98.19; no row. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 2, proposed by the translator). |
+| eusebia | eusebia (Latin kept) | the pair of the ruled theosebia. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 2, proposed by the translator). |
+| sonare in | tend to | of a deed or gift; no row. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 2, proposed by the translator). |
+| conviventi (convivens) | one who shares the common life | C note 07 n. 3. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 2, proposed by the translator). |
+| seta | bristle | Augustine's figure of fear. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 2, proposed by the translator). |
+| mardosus / merdosus | dungy | as at De apostasia 87.29; no row. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 2, proposed by the translator). |
+| habitudines glomeratas; glomeracio | conditions heaped together; heaping | what an order is apart from its persons; under the habitudo row; C note. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 2, proposed by the translator). |
+| virtutes morales | the moral virtues | the cardinal virtues. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 2, proposed by the translator). |
+| artes confederate; gilde | confederate crafts; gilds | lay associations; no row. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 2, proposed by the translator). |
+| patrie (plural, communities) | countries | of peoples beside gilds and towns, not the heavenly *patria*; districts possible; C note. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 2, proposed by the translator). |
+| compendiosissimus | most economical | tagged at the compendiose row. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 2, proposed by the translator). |
+| omnivolus | all-willing | variant form of the ruled omnivolens. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 2, proposed by the translator). |
+| habitus responsalis | the habit of a respondent | pun on the friars' habit; C note. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 2, proposed by the translator). |
+| decrescere (decrevit) | dwindle | of the church's unity; C note. Ruled 2026-12-29 (coordinator, delegated; *Septem donis spiritus sancti* wave 2, proposed by the translator). |
 | consangwineitas | blood-kinship | the first bond; kept apart from cognacio kinship and kindred. Ruled 2026-12-29 (coordinator, delegated; *Triplici vinculo amoris* wave 1, proposed by the translator). |
 | affinitas (nupciarum) | affinity | relationship by marriage; the row has only affinitas spiritualis. Ruled 2026-12-29 (coordinator, delegated; *Triplici vinculo amoris* wave 1, proposed by the translator). |
 | funiculus | cord | the bonds under Eccles. 4:12. Ruled 2026-12-29 (coordinator, delegated; *Triplici vinculo amoris* wave 1, proposed by the translator). |

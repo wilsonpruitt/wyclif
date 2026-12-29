@@ -23,7 +23,7 @@ status: translated
 
 **The text.** Rudolf Buddensieg's edition (*Polemical Works* I, 1883, pp. 208–230), the first printing, from eight manuscripts: at Vienna 3929 (**A**), 3933 (**B**), 4527 (**C**), 3930 (**D**), 1337 (**E**, which he judged to be copied from A) and 4515 (**H**); at Prague, University Library, X. E. 9 (**α**) and III. G. 11 (**β**) (LEDGER QE01-3). Our copy-text is his print, read from the plates.
 
-**The move.** Wyclif first makes Isaiah's list a complete one: whatever is learned outside the seven gifts is not only superfluous but harmful. Each gift is then defined, often from "the philosophers", and at once turned into a measure for the sects. The speculative gifts, wisdom and understanding, are taken before the practical. Only at the end does he meet the objection that on these grounds guilds, communities and states should go too.
+**The move.** Wyclif first makes Isaiah's list a complete one: whatever is learned outside the seven gifts is not only superfluous but harmful. Each gift is then defined, often from "the philosophers", and at once turned into a measure for the sects. The speculative gifts, wisdom and understanding, are taken before the practical. Only at the end does he meet the objection that on these grounds gilds, communities and states should go too.
 
 **Where it is answered.** Buddensieg's external evidence (p. 204) is of catalogues and codices, and names no answer (LEDGER QE01-4). No English translation is known.
 

@@ -1,0 +1,14 @@
+pos	rule	forms	support	voters	resolution
+8	R3	latinworks28wycl=inquit | johnwiclifspole01wyclgoog=inquii | tesseract=inquit		3	plate
+14	R3	latinworks28wycl=iu | johnwiclifspole01wyclgoog=in | tesseract=in		3	plate
+31	R3	latinworks28wycl=loricai | johnwiclifspole01wyclgoog=lorica | tesseract=lorica		3	plate
+33	DEL	latinworks28wycl=17 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+93	R3	latinworks28wycl=possessionatos | johnwiclifspole01wyclgoog=possessionatos | tesseract=possessio		3	plate
+109	R3	latinworks28wycl=multos | johnwiclifspole01wyclgoog=multo | tesseract=multos		3	plate
+116	DEL	latinworks28wycl=23 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+125	DEL	latinworks28wycl=27 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+131	R3	latinworks28wycl=prini | johnwiclifspole01wyclgoog=prinii | tesseract=prin		3	plate
+132	R5	latinworks28wycl=cipium | johnwiclifspole01wyclgoog=cipium | tesseract=cipium		3	plate
+135	R2	latinworks28wycl=idars | johnwiclifspole01wyclgoog=pars | tesseract=pars		3	accept
+146	DEL	latinworks28wycl=29 | johnwiclifspole01wyclgoog=∅ | tesseract=∅		3	accept
+169	R5	latinworks28wycl=tribuendumet | johnwiclifspole01wyclgoog=tribuendumet | tesseract=tribuendumet		3	plate

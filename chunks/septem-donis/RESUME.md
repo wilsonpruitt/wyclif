@@ -7,3 +7,4 @@ Deploy HELD until the whole volume is done; pushes need his own OK.*
 - 2B DONE 2026-12-29: 3 Sonnet = 0.34M; bplus queue 11, all read on the plate, all print = bt. Printer's faults put right in bt/foot and
   owed a transcription note: 211.2 raised 2 for 21 (chunk 02); foot p. 216, second "3" = 4 (chunk 05). Kept as printed: 214 *ncosilium*.
 - Wave 1 (01–05) DONE and read 2026-12-29 (296k). Wave 2 = 06–09 out.
+- Wave 2 (06–09) DONE and read 2026-12-29 (231k); all nine chapters translated. Out: connectives (Sonnet), ledger check (Opus), W = all.

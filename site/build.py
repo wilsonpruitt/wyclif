@@ -141,7 +141,7 @@ the orders are old, holy and useful, and only their critic is new. He then turns
 to the one sect of Christ, and ends by asking whether men who hold of the pope alone can be the king’s liege men. The Latin of
 Rudolf Buddensieg’s edition (<i>Polemical Works</i> I, 1883), from four manuscripts, with a new English translation and notes:
 {chapters} chapters in {parts} parts, about {words:,} words of English.'''),
-    'nova-praevaricantia': dict(n=6, editor='Buddensieg', name='De nova praevaricantia mandatorum', year='c. 1381', offset=119,
+    'nova-praevaricantia': dict(n=8, editor='Buddensieg', name='De nova praevaricantia mandatorum', year='c. 1381', offset=119,
                        plate='https://archive.org/details/latinworks28wycl/page/n{leaf}/mode/1up',
                        title_re=r'^\*De nova praevaricantia mandatorum\*,\s*chapter \d+(?:,\s*part \d+)?\s*[:.]\s*',
                        sub='On the New Transgression of the Commandments', tract=3,

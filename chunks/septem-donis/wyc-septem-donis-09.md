@@ -15,13 +15,13 @@ plates: "archive.org latinworks28wycl, leaves n348–n349 (printed p. = leaf −
 status: translated
 ---
 
-# *De septem donis Spiritus sancti*, chapter 9: why the sects should go, though guilds and towns may stay
+# *De septem donis Spiritus sancti*, chapter 9: why the sects should go, though gilds and towns may stay
 
 ## ¶1 · 229.1–229.6
 
 > [p. 229] Sed contra illud obicit anticristus, quod iuxta hanc evidenciam artes confederate, gilde,² ville, patrie non sese amarent³ reciproce, cum⁴ ex istis oriri possent pugne⁵ et bella, multi⁶ populi destructiva. Non ergo sequitur, ex istis poterunt⁷ oriri multa mala,⁸ ergo sunt a populo destruenda, cum ex qualibet creatura, ymo, ut quibusdam placet, ex deo oriri poterunt⁹ multa mala.
 
-But against this [Antichrist]{g:anticristus} objects that, "on this [evidence]{g:evidencia}, the [confederate]{g:confederare} crafts, the guilds, the towns, the [homelands]{g:patria} would not love one another mutually, since from these there could arise [fights]{g:pugna} and [wars]{g:bellum} destructive of many a people. It does not therefore follow: 'From these many evils will be able to arise, therefore they are to be destroyed by the people', since from any [creature]{g:creatura}, indeed, as some are pleased to say, from God, many evils will be able to arise."[^1]
+But against this [Antichrist]{g:anticristus} objects that, "on this [evidence]{g:evidencia}, the [confederate]{g:confederare} crafts, the gilds, the towns, the countries would not love one another mutually, since from these there could arise [fights]{g:pugna} and [wars]{g:bellum} destructive of many a people. It does not therefore follow: 'From these many evils will be able to arise, therefore they are to be destroyed by the people', since from any [creature]{g:creatura}, indeed, as some are pleased to say, from God, many evils will be able to arise."[^1]
 
 ## ¶2 · 229.7–230.4
 
