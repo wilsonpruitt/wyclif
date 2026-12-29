@@ -151,6 +151,17 @@ know them, in English if need be; and to break one is to break them all. He then
 monks, the canons and the friars, and in a last chapter, which also went about alone as a tract on purgatory, against simple
 believers. The Latin of Rudolf Buddensieg’s edition (<i>Polemical Works</i> I, 1883), from the manuscripts at Vienna, with a new
 English translation and notes: {chapters} chapters, about {words:,} words of English.'''),
+    'septem-donis': dict(n=9, editor='Buddensieg', name='De septem donis Spiritus sancti', year='c. 1383–84', offset=119,
+                       plate='https://archive.org/details/latinworks28wycl/page/n{leaf}/mode/1up',
+                       title_re=r'^\*De septem donis Spiritus sancti\*,\s*chapter \d+(?:,\s*part \d+)?\s*[:.]\s*',
+                       sub='On the Seven Gifts of the Holy Spirit', tract=5,
+                       card='Isaiah’s seven gifts, wisdom to fear, taken one by one as a measure for the monks, the canons and the friars. Written about 1383–84;',
+                       lede='''John Wyclif’s tract on the seven gifts of the Holy Spirit in Isaiah. The gifts are all that a wayfarer needs
+to know, he says, and whatever is learned outside them is harmful. He defines each in turn, wisdom, understanding, counsel, might,
+knowledge, piety and fear, and holds the four “sects” of the endowed clergy, monks, canons and friars up against it; at the end he
+answers those who say that on such grounds gilds, towns and kingdoms would have to go as well. The Latin of Rudolf Buddensieg’s
+edition (<i>Polemical Works</i> I, 1883), from eight manuscripts, with a new English translation and notes: {chapters} chapters,
+about {words:,} words of English.'''),
 }
 # the tracts of Polemical Works I that can be read here, in the book's order: one card each, one entry in the works menu
 TRACTS = sorted((w for w in WORKS if 'tract' in WORKS[w]), key=lambda w: WORKS[w]['tract'])

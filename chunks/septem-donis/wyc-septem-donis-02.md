@@ -55,13 +55,13 @@ And there are many testimonies of scripture, and faithful reasons, which move me
 
 ## Notes
 
-[^1]: **S/G.** *Sapidam scienciam*: the name *sapiencia* is explained from *sapor*, "savour", and *sciencia*, "knowledge", a common derivation (LEDGER QE02-1). *Noticia* and *sciencia* are both "knowledge" in English; *sciencia* as the fifth gift is defined in chapter 6. Buddensieg compares another definition of wisdom in the *Trialogus*, p. 129 (LEDGER QE02-2).
+[^1]: **S/G.** *Sapidam scienciam*: the name *sapiencia* is explained from *sapor*, "savour", and *sciencia*, "knowledge", a common derivation; Isidore has *sapiens* from *sapor* (*Etymologies* X, 240), and *sapida scientia* itself is in twelfth-century writers, as *De quadripertito exercitio cellae* (PL 153, 830; LEDGER QE02-1). *Noticia* and *sciencia* are both "knowledge" in English; *sciencia* as the fifth gift is defined in chapter 6. Buddensieg compares another definition of wisdom in the *Trialogus*, p. 129, where wisdom is of the highest cause (LEDGER QE02-2).
 
 [^2]: **C/T.** *Dicti autonomastice religiosi*: those to whom the common name is given as if it were theirs alone. Buddensieg understands the monks and, more widely, the four sects (LEDGER QE02-3). *Autonoma(s)tice* is so printed, with his bracket; CH have the *s*. *Disposuit* is CDβ (β doubtfully); ABHα have the present, "disposes".
 
 [^3]: **S/C.** Jer. 2:13. Wyclif's *que … non valent* stands for the Vulgate's *quia continere non valent aquas*, and he has *cisternas* once. *De ipsa*, "of it": of the Trinity, or of wisdom; the Latin allows both.
 
-[^4]: **C/T/S.** *Potencia* (CONTEXTUAL): a power of the soul. *De quo magis* has no verb; the corrector of β supplies *impendit*, "spends itself", and we supply "set". Buddensieg refers here to chapter 3 (LEDGER QE02-4), and may have read "to the subject, of which more [below]". What follows what one loves is the maxim of ¶4 turned about: *nichil amatur nisi cognitum* is Augustine's teaching (LEDGER QE02-5). There, for *consequentes*, B has *convertentes*, "convertible".
+[^4]: **C/T/S.** *Potencia* (CONTEXTUAL): a power of the soul. *De quo magis* has no verb; the corrector of β supplies *impendit*, "spends itself", and we supply "set". Buddensieg refers here to chapter 3 (LEDGER QE02-4), and may have read "to the subject, of which more [below]". What follows what one loves is the maxim of ¶4 turned about: *nichil amatur nisi cognitum* is Augustine's teaching, *amari nisi nota non posse* (*De Trinitate* X, 1, 2; LEDGER QE02-5). There, for *consequentes*, B has *convertentes*, "convertible".
 
 ## Transcription notes
 

@@ -19,7 +19,7 @@ status: translated
 
 ## Headnote
 
-**Occasion.** A tract against the "four sects": the endowed clergy, the monks, the canons and the friars. Buddensieg dates it to the end of 1383 or the beginning of 1384, because its last chapter cites *De fundatione sectarum*, which he places between the end of July and the beginning of October 1383 (Introduction, p. 204; LEDGER QE01-1). His own note on 220.1 infers instead that the Crusade of 1383 had not begun, nor was thought of; he does not reconcile the two (LEDGER QE01-2).
+**Occasion.** A tract against the "four sects": the endowed clergy, the monks, the canons and the friars. Buddensieg dates it to the end of 1383 or the beginning of 1384, because its last chapter cites *De fundatione sectarum*, which he places between the end of July and, at the latest, Michaelmas 1383 (Introduction, p. 7; at p. 204 he says the beginning of October; LEDGER QE01-1). His own note on 220.1 infers instead that the Crusade of 1383 had not begun, nor was thought of; he does not reconcile the two (LEDGER QE01-2).
 
 **The text.** Rudolf Buddensieg's edition (*Polemical Works* I, 1883, pp. 208–230), the first printing, from eight manuscripts: at Vienna 3929 (**A**), 3933 (**B**), 4527 (**C**), 3930 (**D**), 1337 (**E**, which he judged to be copied from A) and 4515 (**H**); at Prague, University Library, X. E. 9 (**α**) and III. G. 11 (**β**) (LEDGER QE01-3). Our copy-text is his print, read from the plates.
 
@@ -65,7 +65,7 @@ And so the error of mankind is clear, in learning with [solicitude]{g:sollicitud
 
 ## Notes
 
-[^1]: **S/C.** *Opera trinitatis indivisa ad extra*: the schools' axiom that what the Trinity does toward creatures all three persons do; it is usually traced to Augustine (LEDGER QE01-5). So the gifts named from the Spirit are given by the whole Trinity. *Sicut ergo … et quia*: the comparison has no second member, and we leave it so. *Noticia mundanorum* may also be "the knowledge of worldly things".
+[^1]: **S/C.** *Opera trinitatis indivisa ad extra*: the schools' axiom that what the Trinity does toward creatures all three persons do; the thought is Augustine's, *De Trinitate* I, 4, 7 and *Enchiridion* 12, 38, *neque enim separabilia sunt opera Trinitatis* (LEDGER QE01-5). So the gifts named from the Spirit are given by the whole Trinity. *Sicut ergo … et quia*: the comparison has no second member, and we leave it so. *Noticia mundanorum* may also be "the knowledge of worldly things".
 
 [^2]: **S/G.** Isa. 11:2–3. Wyclif leaves out *Domini*, "of the Lord", after *timoris*; the eighth chapter has the full name of the gift. *Pietas* is "godliness" in the Douay verse, and "piety" where Wyclif treats of the gift. *Intellectus* is "understanding" throughout.
 

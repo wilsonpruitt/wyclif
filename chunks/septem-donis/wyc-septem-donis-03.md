@@ -73,7 +73,7 @@ Therefore they sin in no small measure against the divine goodness who let go th
 
 ## Notes
 
-[^1]: **C/S.** *Intellectus*, elsewhere "intellect", is "understanding" as the name of the gift. Two accounts stand side by side: the philosophers' principle and, "according to the truth", a conclusion; no adversative marks them off. Buddensieg compares a similar definition in the *Trialogus*, p. 129 (LEDGER QE03-1). *Potencia* (CONTEXTUAL): a power of the soul.
+[^1]: **C/S.** *Intellectus*, elsewhere "intellect", is "understanding" as the name of the gift. Two accounts stand side by side: the philosophers' principle and, "according to the truth", a conclusion; no adversative marks them off. The *Trialogus*, p. 129, which Buddensieg compares, has the first only: understanding is the knowledge of truths that are principles of the sciences (LEDGER QE03-1). *Potencia* (CONTEXTUAL): a power of the soul.
 
 [^2]: **S/T.** Heb. 11:6. The Vulgate has *et inquirentibus se remunerator sit*, "and is a rewarder to them that seek him". *Bonorum* may also be "of good deeds". *Fit*, "becomes", is C, and H, where a corrector marks it for deletion; BDβ have *sit*, "is", and Aα *sic*.
 
@@ -81,9 +81,9 @@ Therefore they sin in no small measure against the divine goodness who let go th
 
 [^4]: **T/C.** The print's *ad ipsas … redeundum* (ACDαβ) would make the conclusions themselves return, or be returned to; we translate *ipsos*, "they", with BH. The orders add rules of their own as a road to heaven. *Vocati ordines*: Buddensieg refers back to the so-called religious of 210.8.
 
-[^5]: **S/T.** Buddensieg gives Augustine's Letter 78 (LEDGER QE03-3). Aβ have *claustra*, "the cloisters", for *claustraliter*; glosses in A, E and H mark the saying.
+[^5]: **S/T.** Augustine, Letter 78, 9 (PL 33, 272), as Buddensieg gives it (LEDGER QE03-3). Wyclif has half of the sentence. Augustine says that, as he has hardly found better men than those who have made progress in monasteries, so he has not found worse than those who have fallen in them, *quam qui in monasteriis ceciderunt*. The praise is left out, and what he says of the fallen is said here of all who served in the cloister. Aβ have *claustra*, "the cloisters", for *claustraliter*; glosses in A, E and H mark the saying.
 
-[^6]: **S/G/T.** Wis. 1:5. *Fictum* is Douay's "the deceitful"; it answers *ficciones*, "fictions", just before. *Lucrativas* may go with *tradiciones*, "lucrative traditions". After *vaticinium* ACDEα leave a gap, as if for the prophet's name; BHβ close it. Buddensieg supplies Jer. 2:13 (LEDGER QE03-4), which has the living water but not the troubled; Ezek. 34:18 has both, "the clearest water" and the rest troubled with the feet.
+[^6]: **S/G/T.** Wis. 1:5. *Fictum* is Douay's "the deceitful"; it answers *ficciones*, "fictions", just before. *Lucrativas* may go with *tradiciones*, "lucrative traditions". After *vaticinium* ACDEα leave a gap, as if for the prophet's name; BHβ close it. Buddensieg supplies Jer. 2:13 (LEDGER QE03-4), which has the living water but not the troubled; that is in the same chapter, at 2:18, *ut bibas aquam turbidam*, to drink the troubled water of Egypt, and the two together are the likeliest source. In *De vaticinacione* (*Opera minora*, p. 166) Wyclif calls strange dogmas troubled waters and cites Isa. 8, which his editor Loserth corrects to Jer. 2:18; compare also p. 207 there. Ezek. 34:18 is less close, though it has both, "the clearest water" and the rest troubled with the feet.
 
 ## Transcription notes
 

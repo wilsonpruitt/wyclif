@@ -79,17 +79,17 @@ And that gift of knowledge, because of sins and other human [curiosities]{g:curi
 
 ## Notes
 
-[^1]: **S/G.** Buddensieg compares a similar definition of *sciencia* in the *Trialogus*, p. 129 (LEDGER QE06-1). That knowledge is of conclusions drawn from principles is Aristotle's doctrine (LEDGER QE06-2). *Sciencia est noticia*: both words are "knowledge" here, as in chapters 1–3. The first is the gift, and the gifts of wisdom and understanding supply its principles.
+[^1]: **S/G.** Buddensieg compares a similar definition of *sciencia* in the *Trialogus*, p. 129 (LEDGER QE06-1). That knowledge is of conclusions drawn from principles is Aristotle's doctrine, *Posterior Analytics* I, 2 and *Nicomachean Ethics* VI, 6 (LEDGER QE06-2). *Sciencia est noticia*: both words are "knowledge" here, as in chapters 1–3. The first is the gift, and the gifts of wisdom and understanding supply its principles.
 
 [^2]: **S/C.** *Breve tempus nostrum redimere*: Eph. 5:16, "Redeeming the time, because the days are evil." *Caritate dei et proximi*: charity toward God and neighbour.
 
-[^3]: **R/C.** *Monachi*: the study of civil law was forbidden to monks by the canons, which is why *private*, "privately", has its edge (LEDGER QE06-3). *Ipsa … sciencia lucrativa*: the two laws, as the science that pays. *Malicia consequente* may also be "consequent malice". *Imbibitur*: the figure of drinking runs on into ¶6.
+[^3]: **R/C.** *Monachi*: the canons forbade professed religious to leave the cloister to study civil law or medicine (X 3.50.3 and 10), though not canon law, which is why *private*, "privately", has its edge (LEDGER QE06-3). *Ipsa … sciencia lucrativa*: the two laws, as the science that pays. *Malicia consequente* may also be "consequent malice". *Imbibitur*: the figure of drinking runs on into ¶6.
 
 [^4]: **C.** *Analogum boni*: God, the good in the first and full sense of a word said of creatures by analogy. *Executum*, "fulfilled" or "attained", is unusual, and no variant is noted. *Appetit impossibiliter*: the craving is for what cannot be had. *Quietatur* prepares *inquietum* and *requiescat* in Augustine.
 
-[^5]: **S.** Ps. 16:15, without *conspectui tuo*, "before thy sight". Augustine, *Confessions* I, 1, as Buddensieg identifies it (LEDGER QE06-4); *domine* appears to be an addition (LEDGER QE06-5).
+[^5]: **S.** Ps. 16:15, without *conspectui tuo*, "before thy sight". Augustine, *Confessions* I, 1, as Buddensieg identifies it (LEDGER QE06-4); *domine* is not in his text there (PL 32, 661; LEDGER QE06-5).
 
-[^6]: **C/R/G.** *Dicuntur*, "are said", twice: Wyclif reports the charge. *Temporalium* depends on *numerum*, or on *sitire* understood. On the sale of letters and suffrages Buddensieg refers to *De triplici vinculo amoris*, p. 193, to pp. 35 and 143, and to the *Trialogus*, pp. 349 ff. (LEDGER QE06-6). *Sciencie* in the plural are "sciences"; the gift is "knowledge".
+[^6]: **C/R/G.** *Dicuntur*, "are said", twice: Wyclif reports the charge. *Temporalium* depends on *numerum*, or on *sitire* understood. On the sale of letters and suffrages Buddensieg refers to *De triplici vinculo amoris*, p. 193, to *De fundatione sectarum*, p. 35, to *De nova praevaricantia mandatorum*, p. 143, and to the *Trialogus*, pp. 349 ff. (LEDGER QE06-6). *Sciencie* in the plural are "sciences"; the gift is "knowledge".
 
 [^7]: **S/T.** For ¶8, Wis. 11:21: "thou hast ordered all things in measure, and number, and weight". *Beatitudinem* is BCH; ADαβ have *habitudinem*, "the way to the condition", which the next clause rules out.
 

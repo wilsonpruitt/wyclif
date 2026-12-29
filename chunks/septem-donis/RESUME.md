@@ -9,3 +9,5 @@ Deploy HELD until the whole volume is done; pushes need his own OK.*
 - Wave 1 (01–05) DONE and read 2026-12-29 (296k). Wave 2 = 06–09 out.
 - Wave 2 (06–09) DONE and read 2026-12-29 (231k); all nine chapters translated. Out: connectives (Sonnet), ledger check (Opus), W = all.
 - Connectives W = all DONE (Sonnet 93k): 52 occurrences, 1 change (07 p. 224), 4 doubtful left.
+- Ledger check W = all DONE (Opus 334k): 27 verified, 15 editor, 0 untraced; 25 note changes applied. Sweep: nothing to change. Site entry (n=9), built locally, leak check run.
+- **TRACT 5 DONE 2026-12-29.** Cost ≈1.29M (338+296+231+93+334k). Not deployed.

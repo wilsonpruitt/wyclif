@@ -73,7 +73,7 @@ And as to the reason to the contrary, [the answer is]{g:dicitur} that all these 
 
 ## Notes
 
-[^1]: **G/S.** *Pietas* is the gift that Douay calls "godliness" in Isa. 11:2; the comment has "piety". *Theosebia* and *eusebia* are the Greek words, kept as Wyclif writes them. Augustine treats both words, giving them to the worship of God and noting the wider use for works of mercy (LEDGER QE07-1). Buddensieg compares another definition of *pietas* in the *Trialogus*, p. 186 (LEDGER QE07-2). *Obsequium* (CONTEXTUAL): the duty owed to a neighbour.
+[^1]: **G/S.** *Pietas* is the gift that Douay calls "godliness" in Isa. 11:2; the comment has "piety". *Theosebia* and *eusebia* are the Greek words, kept as Wyclif writes them. Augustine refers both words to the worship of God, *theosebia* the more exactly, and only notes that common speech uses *eusebia* for works of mercy (*City of God* X, 1; *Enchiridion* 1, 2; LEDGER QE07-1); the sharp division here, God and neighbour, is not his. Buddensieg compares the *Trialogus*, pp. 185–186, where *theosebia* is the virtue of duly serving God, contrary to sloth (LEDGER QE07-2). *Obsequium* (CONTEXTUAL): the duty owed to a neighbour.
 
 [^2]: **T/S.** The print has *Nullam quidam scienciam*, "no knowledge, some men", which does not construe, and no variant is noted; we translate *quidem*, "for" (our emendation). *Prius*: Buddensieg refers to the ends of chapter 6 and chapter 1. *Homini* is BCD; AHαβ have *hominum*, "the piety of men".
 
@@ -83,7 +83,7 @@ And as to the reason to the contrary, [the answer is]{g:dicitur} that all these 
 
 [^5]: **S/C.** Rom. 12:17; 1 Thess. 5:15. *Participare adiutorio ecclesie*: the correction of the order is the good rendered for its evil. *Communicatur*: shared, as a common guilt; compare the consent of ¶5.
 
-[^6]: **G/C/R.** *Prescitis*: Wyclif's term for those whose damnation God foreknows, not "the reprobate". *Nisi foret pietas in istis*: piety shown toward them; "unless there were piety in them" is possible. *Sonat in*, here and in ¶¶2 and 4, is "tends to". Buddensieg compares this milder attitude to the orders with the *Trialogus*, p. 349, and *De apostasia* (LEDGER QE07-3).
+[^6]: **G/C/R.** *Prescitis*: Wyclif's term for those whose damnation God foreknows, not "the reprobate". *Nisi foret pietas in istis*: piety shown toward them; "unless there were piety in them" is possible. *Sonat in*, here and in ¶¶2 and 4, is "tends to". Buddensieg compares this milder attitude to the orders with the *Trialogus*, p. 349, where he hopes that some friars will return to Christ's first religion, and *De apostasia* c. 2, p. 39 (LEDGER QE07-3).
 
 ## Transcription notes
 

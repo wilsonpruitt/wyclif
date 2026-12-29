@@ -49,7 +49,7 @@ Here ends the tract on the seven gifts of the Holy Spirit.[^5]
 
 ## Notes
 
-[^1]: **C/S.** Antichrist argues by reduction: the case against the orders would dissolve every association. *Artes confederate*: crafts bound together as companies. *Patrie*: countries, or the districts of one country. *Quibusdam*: Buddensieg names Bradwardine, *De causa Dei* I, 32, and compares Aquinas, *Summa* I, q. 49, a. 2, on God as cause of evil *per accidens* (LEDGER QE09-1).
+[^1]: **C/S.** Antichrist argues by reduction: the case against the orders would dissolve every association. *Artes confederate*: crafts bound together as companies. *Patrie*: countries, or the districts of one country. *Quibusdam*: Buddensieg names Bradwardine, *De causa Dei* I, 32, that all things come from God's providence as disposing and not only permitting (chapter 34 asks whether God wills sin), and compares Aquinas, *Summa* I, q. 49, a. 2, on God as cause of evil *per accidens* (LEDGER QE09-1).
 
 [^2]: **T/C.** *Ordinante* (Cβ), "in the measure ordering of his Jesus Christ", does not construe; we translate A's *et ordinacione*, "and ordinance". BHα have *ordinacione* without *et*. *Omnivolus* is taken as the *omnivolens* of the other tracts; β has *omnibenivolus*, "all-benevolent". *A deo*: blameworthy on God's part, that is, in his judgement.
 
