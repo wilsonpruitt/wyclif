@@ -13,3 +13,4 @@
 - Wave 1 (01–06) DONE and read 2026-12-29 (292k), no change wanted. For the ledger checker: 01 headnote says of Netter's *Doctrinale* chs. 23–24 "We have not read them"; read them or reword.
 - Wave 2 (07–12) out.
 - Wave 2 (07–12) DONE and read 2026-12-29 (222k), no change; the tract is translated. Out: connectives (Sonnet) and ledger check (Opus), W = all, paired with tract 8.
+- Connectives W = all DONE (Sonnet, shared with tract 8): 58 occurrences, 0 changes (1 proposed at p. 299, declined by the coordinator), 4 doubtful left.

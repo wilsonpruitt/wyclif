@@ -11,3 +11,4 @@
 - P. 323 above ch. 1 the print has the close of the tract before it and the opening of this one (*Explicit tractatus de triplici vinculo amoris / Et incipit de novis ordinibus*, with n. 1): headnote, not text.
 - Wave 1 DONE and read 2026-12-29 (264k): whole tract. New printer's fault: 331.11 *iusto dei iusticio* for *iudicio* (02 n. 10). Prepared, NOT yet out: connectives and ledger check (W = all), to go with those of tract 9 to save set-up.
 - Checks OUT 2026-12-29, paired with tract 7.
+- Connectives W = all DONE (Sonnet, shared with tract 7): 30 occurrences, 0 changes, 1 doubtful left.
