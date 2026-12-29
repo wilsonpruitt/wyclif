@@ -111,6 +111,11 @@ META = {  # per volume: what the scaffold cannot derive
                          label='De septem donis Spiritus sancti', pilot='pilots/wyc-ecclesia-01a.md',
                          # Polemical Works I, tract 5 (pp. 208-230), nine chapters; scrambled colophon in the column, p. 230
                          sidenotes=False),
+    'quattuor-sectis': dict(work_la='De quattuor sectis novellis', work_en='On the Four New Sects',
+                         short='De quatt. sect.', editor='Rudolf Buddensieg', year=1883,
+                         label='De quattuor sectis novellis', pilot='pilots/wyc-ecclesia-01a.md',
+                         # Polemical Works I, tract 6 (pp. 241-290), twelve chapters
+                         sidenotes=False),
     'civ-dom-3a': dict(work_la='Tractatus de civili dominio, liber tercius', work_en='On Civil Lordship, Book III',
                        short='De civ. dom. III', editor='Johann Loserth', year=1903, label='De civili dominio III',
                        pilot='pilots/wyc-ecclesia-01a.md',

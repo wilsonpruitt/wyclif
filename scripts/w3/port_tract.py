@@ -21,4 +21,10 @@ for f in ('wave.py', 'coord.py', 'WAVE-PROMPTS.md', 'CARD.md', '_connectives/ext
     if f == 'CARD.md':
         t = t.replace('⚠ `Q`, since', f'⚠ `{pre}`: `Q` alone is *De fundatione sectarum*, and').replace('p. 14 = `n0133.jpg`', f'p. {a} = `n{int(a)+119:04d}.jpg`')
         t = t.replace('   Wave 0 (rulings made for this tract; each wave adds its line here):\n', '   Rulings of tract 1 (they stand here), then this tract\'s own waves:\n')
+    if f == 'coord.py':                                       # wave lines go under their own heading in the ported card
+        t = t.replace("k = c.index('\\n', c.rindex('   Wave '))      # end of the last Wave line", "k = c.index('\\n\\n', c.index('   Wave lines'))      # end of the wave list")
+        assert 'Wave lines' in t
+    if f == 'CARD.md':
+        k = t.index('\n## ', t.index('**The page foot**')) + 1
+        t = t[:k] + '## Settled in this tract, wave by wave\n\n   Wave lines (added by coord.py):\n\n' + t[k:]
     open(D + f, 'w').write(t); print('wrote', f)
