@@ -91,7 +91,7 @@ Again, let it be posited that God counsels Peter, who is living the common life 
 
 [^15]: **S/C.** Song 2:15, "the little foxes that destroy the vines". *Eroycos*: men of heroic virtue, above the common measure. *Mediocres*: neither the best nor the worst, no reproach. *Cum … ideo* is loosely joined in the Latin.
 
-[^16]: **S/C.** Isa. 9:6; 2 Cor. 6:1; Acts 7:51 (the print has IX). *Ipsam*, feminine, stands four times for the counsel. *In capitulo*: in the company of the slothful, as monks in chapter, or under that heading. The counsel binds him to whom it is given; Wyclif has still to show that it is given to all.
+[^16]: **S/C.** Isa. 9:6; 2 Cor. 6:1; Acts 7:51 (the print has IX). *Ipsam*, feminine, stands three times for the counsel. *In capitulo*: in the company of the slothful, as monks in chapter, or under that heading. The counsel binds him to whom it is given; Wyclif has still to show that it is given to all.
 
 [^17]: **S.** *Usque ad unum*: Ps. 13:1, 3. In Jas. 3:2 *quantum* is Wyclif's for *enim*.
 

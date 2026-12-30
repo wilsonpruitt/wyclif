@@ -234,8 +234,8 @@ wyclif.ecclesia:268.1–268.19	D.8 c.4 *Veritate manifestata* = Libosus of Vaga,
 wyclif.ecclesia:268.1–268.19	D.8 c.4 *Veritate manifestata* = Libosus of Vaga, quoted in Aug. *De bapt.* III	Aug. De bapt. III	augustine.de-bapt:III	source	verified	2	ledger E12e-2; author augustine	wyc-ecclesia-12-e
 wyclif.ecclesia:269.12–270.15	C.14 q.6 c.1 (Aug. to Macedonius)	C.14 q.6 c.1	gratian.decretum:C.14 q.6 c.1	source	verified	10	ledger E12e-4; author gratian	wyc-ecclesia-12-e
 wyclif.ecclesia:269.12–270.15	C.14 q.6 c.1 (Aug. to Macedonius)	Aug.		source	verified	10	ledger E12e-4; author augustine; author only	wyc-ecclesia-12-e
-wyclif.ecclesia:273.4–274.4	C.23 q.1 c.1 *Nisi bella* (Gratian "Gregorius"; = Origen, *Hom. in Ios.* 16.1)	C.23 q.1 c.1	gratian.decretum:C.23 q.1 c.1	source	verified	7	ledger E12f-1; author gratian	wyc-ecclesia-12-f
-wyclif.ecclesia:273.4–274.4	C.23 q.1 c.1 *Nisi bella* (Gratian "Gregorius"; = Origen, *Hom. in Ios.* 16.1)	Origen Hom. in Ios. 16.1	origen.hom-in-ios:16.1	source	verified	7	ledger E12f-1; author origen	wyc-ecclesia-12-f
+wyclif.ecclesia:273.4–274.4	C.23 q.1 c.1 *Nisi bella* (Gratian "Gregorius"; = Origen, *Hom. in Ios.* 15.1; corrected from 16.1, see M17d-3)	C.23 q.1 c.1	gratian.decretum:C.23 q.1 c.1	source	verified	7	ledger E12f-1; author gratian	wyc-ecclesia-12-f
+wyclif.ecclesia:273.4–274.4	C.23 q.1 c.1 *Nisi bella* (Gratian "Gregorius"; = Origen, *Hom. in Ios.* 15.1; corrected from 16.1, see M17d-3)	Origen Hom. in Ios. 15.1	origen.hom-in-ios:15.1	source	verified	7	ledger E12f-1; author origen	wyc-ecclesia-12-f
 wyclif.ecclesia:278.33–279.27	Gratian D.83 c.3 (Loserth; cf. p. 235)	D.83 c.3	gratian.decretum:D.83 c.3	source	verified	3	ledger E13b-1; author gratian	wyc-ecclesia-13-b
 wyclif.ecclesia:281.1–281.28	Augustine, *Enarr. in Ps.* 148 (*In tuo arbitrio Deus te esse voluit*)	Augustine Enarr. in Ps. 148	augustine.enarr-in-ps:148	source	verified	11	ledger E13b-3; author augustine	wyc-ecclesia-13-b
 wyclif.ecclesia:283.1–283.10	Henry of Ghent (p. 317) and Thomas on tithes	Henry of Ghent		adversary	verified	1	ledger E13c-6; author henry; author only	wyc-ecclesia-13-c

@@ -12,7 +12,7 @@ COLS = ["from", "cue", "to_as_printed", "to", "kind", "status", "note", "comment
 PREFIX = [("Kpen", "eucharistia"), ("Kquest", "eucharistia"), ("Lreg", "civ-dom-1"),
           ("DEA", "dialogus"), ("DEB", "dialogus"), ("V", None), ("D", "dialogus"),
           ("E", "ecclesia"), ("P", "potestate-pape"), ("I", "incarnacione"), ("K", "eucharistia"),
-          ("L", "civ-dom-1"), ("O", "officio-regis"), ("A", "apostasia"), ("B", "civ-dom-3a")]
+          ("L", "civ-dom-1"), ("O", "officio-regis"), ("A", "apostasia"), ("B", "civ-dom-3a"), ("M", "civ-dom-2")]
 
 # slug: (kind, regex of the names the ledger uses)
 AUTHORS = {
@@ -214,7 +214,7 @@ def chunk_refs(ref, work):
         m = re.match(r"(?:wyc-)?([\w-]+?)(?:\s*/\s*|\s+)(nn?\.?\s?(\d+)|(¶\s?\d+)|headnote)", part)
         stem, note = (m.group(1), m.group(3) or (m.group(4) or "").replace(" ", "") or "headnote") if m else (part.split()[0] if part else "", None)
         w = work
-        mm = re.match(r"(apostasia|civ-dom-1|civ-dom-3a|dialogus|ecclesia|eucharistia|incarnacione|officio-regis|potestate-pape)-(.*)", stem)
+        mm = re.match(r"(apostasia|civ-dom-1|civ-dom-2|civ-dom-3a|dialogus|ecclesia|eucharistia|incarnacione|officio-regis|potestate-pape)-(.*)", stem)
         if mm:
             w, stem = mm.group(1), mm.group(2)
         if not w:

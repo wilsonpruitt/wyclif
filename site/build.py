@@ -85,6 +85,17 @@ charges the private religions of the orders, above all the friars, with it, and 
 the eucharist, against those who hold the sacrament an accident without a subject. The Latin of Michael Henry Dziewicki’s
 edition (1889), from six manuscripts, with a new English translation and notes: {chapters} chapters in {parts} parts, about
 {words:,} words of English.'''),
+    'civ-dom-2': dict(n=76, editor='Loserth', name='De civili dominio II', year='c. 1377', offset=7,
+                      plate='https://archive.org/details/latinworks05wycl/page/n{leaf}/mode/1up',
+                      title_re=r'^\*De civili dominio II\*,\s*(?:chapter \d+,\s*part \d+|Capitula,\s*part \d+)\s*[:.]\s*',
+                      sub='On Civil Lordship, Book II',
+                      lede='''The second book of John Wyclif’s <i>De civili dominio</i>, the fourth in the order of his <i>Summa theologie</i>:
+a defence of one conclusion of the first, that temporal lords may lawfully take the wealth of clergy who habitually misuse it.
+Wyclif answers an opponent who had attacked it, argues from English law and practice, holds that kings may correct bishops and
+that a pope astray from the faith may be deposed, and then turns to what Christ’s counsels ask of everyone: whether the clergy
+may go to law, judge, or fight, and with what face prelates counsel the king to invade France. The Latin of Johann Loserth’s
+edition (1900), from the single Vienna manuscript, with a new English translation and notes: {chapters} chapters in {parts}
+parts, and the manuscript’s table of chapters, about {words:,} words of English.'''),
     'civ-dom-3a': dict(n=99, editor='Loserth', name='De civili dominio III', year='c. 1377–78', offset=11,
                        plate='https://archive.org/details/latinworks06wycl/page/n{leaf}/mode/1up',
                        title_re=r'^\*De civili dominio III\*,\s*chapter \d+,\s*part \d+\s*[:.]\s*',
@@ -552,7 +563,7 @@ def slug(cid):
         if ch in ('pen', 'quest'):
             return f'penitencia/{int(part)}' if ch == 'pen' else 'questio'
         if ch == 'reg':
-            return f'capitula/{part}' if WORK == 'civ-dom-3b' else f'registrum/{part}'
+            return f'capitula/{part}' if WORK in ('civ-dom-2', 'civ-dom-3b') else f'registrum/{part}'
         return f'compendium/{part}' if ch == 'comp' else f'cap/{int(ch)}/{part}' if part else f'cap/{int(ch)}'
     return f'epilogus/{n[-1]}' if n.startswith('epil') else f'cap/{int(n)}'
 
@@ -642,7 +653,7 @@ def label(c):
         if ch in ('pen', 'quest'):
             return f'De penitencia, chapter {int(part)}' if ch == 'pen' else 'Questio ad fratres'
         if ch == 'reg':
-            return f'{"Capitula" if WORK == "civ-dom-3b" else "Registrum"}, part {ord(part) - 96}'
+            return f'{"Capitula" if WORK in ("civ-dom-2", "civ-dom-3b") else "Registrum"}, part {ord(part) - 96}'
         return f'Compendium, part {ord(part) - 96}' if ch == 'comp' else f'Chapter {int(ch)}, part {ord(part) - 96}' if part else f'Chapter {int(ch)}'
     if 'epil' in c['fm']['chunk_id']:
         return 'Epilogue, part ' + ('one' if n == 'a' else 'two')
@@ -798,7 +809,7 @@ def render_work_ecclesia(chunks):
     chapters = {}
     for c in chunks:
         ch = cparts(c['fm']['chunk_id'])[0]
-        chapters.setdefault('Prologue' if ch == 'prol' else 'Compendium' if ch == 'comp' else ('Capitula' if WORK == 'civ-dom-3b' else 'Registrum') if ch == 'reg' else 'De eucharistia et penitencia' if ch == 'pen'
+        chapters.setdefault('Prologue' if ch == 'prol' else 'Compendium' if ch == 'comp' else ('Capitula' if WORK in ('civ-dom-2', 'civ-dom-3b') else 'Registrum') if ch == 'reg' else 'De eucharistia et penitencia' if ch == 'pen'
                             else 'Questio ad fratres' if ch == 'quest' else int(ch), []).append(c)
     toc, words = [], 0
     for ch, cs in chapters.items():
@@ -837,7 +848,7 @@ SHELF_TITLES = {
     'potestate-pape': 'De potestate pape', 'ente-excerpta': 'De ente librorum duorum', 'opera-minora': 'Opera minora', 'mandatis': 'De mandatis divinis',
 }
 PARTIAL = set()                                      # works with only part translated (shelf/catalogue wording)
-READ_NOW = {'dialogus': 'dialogus/', 'ecclesia': 'ecclesia/', 'potestate-pape': 'potestate-pape/', 'incarnacione': 'incarnacione/', 'eucharistia': 'eucharistia/', 'civ-dom-1': 'civ-dom-1/', 'officio-regis': 'officio-regis/', 'apostasia': 'apostasia/', 'civ-dom-3a': 'civ-dom-3a/', 'civ-dom-3b': 'civ-dom-3b/', 'blasphemia': 'blasphemia/'}
+READ_NOW = {'dialogus': 'dialogus/', 'ecclesia': 'ecclesia/', 'potestate-pape': 'potestate-pape/', 'incarnacione': 'incarnacione/', 'eucharistia': 'eucharistia/', 'civ-dom-1': 'civ-dom-1/', 'civ-dom-2': 'civ-dom-2/', 'officio-regis': 'officio-regis/', 'apostasia': 'apostasia/', 'civ-dom-3a': 'civ-dom-3a/', 'civ-dom-3b': 'civ-dom-3b/', 'blasphemia': 'blasphemia/'}
 READ_NOW |= {w: f'{w}/' for w in TRACTS}
 # a volume of several works, some of them here: shelf slug -> (address, what can be read)
 SHELF_PART = {'polemical-1': ('#polemical-1', 'All eleven tracts in Latin and English'),
@@ -875,6 +886,7 @@ def render_home(built):
     c_words = sum(sum(c['words'].values()) for c in built['civ-dom-1'][0])
     r_words = sum(sum(c['words'].values()) for c in built['officio-regis'][0])
     a_words = sum(sum(c['words'].values()) for c in built['apostasia'][0])
+    c2_words = sum(sum(c['words'].values()) for c in built['civ-dom-2'][0])
     t_words = sum(sum(c['words'].values()) for c in built['civ-dom-3a'][0])
     t2_words = sum(sum(c['words'].values()) for c in built['civ-dom-3b'][0])
     bl_words = sum(sum(c['words'].values()) for c in built['blasphemia'][0])
@@ -888,12 +900,12 @@ def render_home(built):
 <h1 class="title"><span class="t-la">Wyclif</span><span class="t-sub">The Latin works, in English</span></h1>
 <p class="lede">John Wyclif (c. 1330–1384) wrote in Latin. The Wyclif Society printed his Latin works in {len(vols)} volumes
 between 1883 and 1922, and most of them have never been translated into English in full. This site sets the Society’s
-Latin beside a new English translation, one work at a time. Ten are ready to read now, below, <i>De civili dominio</i> III in both of its volumes (chapters I–XVIII and XIX–XXVII), and all twenty-six tracts of the <i>Polemical Works</i>, in two volumes.</p>
+Latin beside a new English translation, one work at a time. Eleven are ready to read now, below, <i>De civili dominio</i> complete in its three books, and all twenty-six tracts of the <i>Polemical Works</i>, in two volumes.</p>
 <figure class="shelf" aria-label="The Wyclif Society edition as a shelf of {len(vols)} volumes">
 <div class="spines">{''.join(spines)}</div>
 <figcaption>The Society’s edition on one shelf, in order of publication, each volume as thick as it is long
 (about {round(total, -3):,} scanned pages in all). The dark spines can be read here now: <a href="ecclesia/"><i>De ecclesia</i></a>
-(Loserth, 1886), the <a href="dialogus/"><i>Dialogus</i></a> (Pollard, 1886), <a href="incarnacione/"><i>De benedicta incarnacione</i></a> (Harris, 1886), <a href="eucharistia/"><i>De eucharistia</i></a> (Loserth, 1892), <a href="potestate-pape/"><i>De potestate pape</i></a> (Loserth, 1907), <a href="civ-dom-1/"><i>De civili dominio</i> I</a> (Poole, 1885), <a href="officio-regis/"><i>De officio regis</i></a> (Pollard and Sayle, 1887), <a href="apostasia/"><i>De apostasia</i></a> (Dziewicki, 1889), <a href="blasphemia/"><i>De blasphemia</i></a> (Dziewicki, 1893), the tracts of the <i>Polemical Works</i>, <a href="#polemical-1">volume I</a> and <a href="#polemical-2">volume II</a> (Buddensieg, 1883), and both volumes of <i>De civili dominio</i> III, <a href="civ-dom-3a/">chapters I–XVIII</a> (Loserth, 1903) and <a href="civ-dom-3b/">chapters XIX–XXVII</a> (Loserth, 1904).</figcaption>
+(Loserth, 1886), the <a href="dialogus/"><i>Dialogus</i></a> (Pollard, 1886), <a href="incarnacione/"><i>De benedicta incarnacione</i></a> (Harris, 1886), <a href="eucharistia/"><i>De eucharistia</i></a> (Loserth, 1892), <a href="potestate-pape/"><i>De potestate pape</i></a> (Loserth, 1907), <a href="civ-dom-1/"><i>De civili dominio</i> I</a> (Poole, 1885) and <a href="civ-dom-2/">II</a> (Loserth, 1900), <a href="officio-regis/"><i>De officio regis</i></a> (Pollard and Sayle, 1887), <a href="apostasia/"><i>De apostasia</i></a> (Dziewicki, 1889), <a href="blasphemia/"><i>De blasphemia</i></a> (Dziewicki, 1893), the tracts of the <i>Polemical Works</i>, <a href="#polemical-1">volume I</a> and <a href="#polemical-2">volume II</a> (Buddensieg, 1883), and both volumes of <i>De civili dominio</i> III, <a href="civ-dom-3a/">chapters I–XVIII</a> (Loserth, 1903) and <a href="civ-dom-3b/">chapters XIX–XXVII</a> (Loserth, 1904).</figcaption>
 </figure></section>
 <section class="now"><h2>Read now</h2>
 <div class="now-cards">
@@ -915,6 +927,9 @@ Nine chapters, with <i>De penitencia</i> and the <i>Questio</i>, about {u_words 
 <a class="work-card" href="civ-dom-1/"><span class="wc-t"><i>De civili dominio</i> I</span><span class="wc-s">On Civil Lordship, Book I</span>
 <span class="wc-d">All just lordship rests on grace: the unjust man is lord of nothing, the just man lord of all. Gregory XI condemned articles drawn from it in 1377. c. 1375–76;
 a prologue and 44 chapters, about {c_words // 1000 * 1000:,} words of English.</span></a>
+<a class="work-card" href="civ-dom-2/"><span class="wc-t"><i>De civili dominio</i> II</span><span class="wc-s">On Civil Lordship, Book II</span>
+<span class="wc-d">Lords may take back the wealth of clergy who misuse it: the case defended from English law, the correction of bishops and popes, and then against going to law and to war. c. 1377;
+18 chapters and the manuscript’s table of chapters, about {c2_words // 1000 * 1000:,} words of English.</span></a>
 <a class="work-card" href="officio-regis/"><span class="wc-t"><i>De officio regis</i></span><span class="wc-s">On the Office of the King</span>
 <span class="wc-d">The king’s power is from God; he is owed obedience by clergy and laity, and has charge of the clergy’s temporal goods. Written in 1379;
 12 chapters, about {r_words // 1000 * 1000:,} words of English.</span></a>

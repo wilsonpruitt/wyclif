@@ -2,3 +2,307 @@
 
 Fix the ledger or the script and re-run.
 
+- **F01a-3** (01-a n. 5): chunk not found. Augustine, Enarr. in Ps. 146.2 (PL 37, 1899): Qui psallit ... vita blasfemat
+- **F01a-7** (01-a n. 12): chunk not found. feet = the affections of the soul; Augustine, Enarr. in Ps. 9.15: pes animae recte intelligitur amor
+- **F01a-8** (01-a n. 14): chunk not found. Augustine, In Ioh. tract. 121 (PL 35): touching = belief in Christ equal to the Father; Mary figures the church of the Gentiles; a hidden sacrament in the words
+- **F01a-9** (01-a n. 15): chunk not found. Chrysostom, Hom. in Ioh. 86 on John 20:17: Mary thought he would converse with the disciples as before
+- **F01b-1** (01-b n. 4): chunk not found. Linconiensis (Grosseteste) deduces that Luke 14:8-10 speaks of a spiritual calling and placing, since otherwise every guest would seek the lowest seat at fleshly weddings
+- **F01b-3** (01-b n. 13): chunk not found. Aristotle, Physics VIII.4 (255b): the motion of an element is from the generator and, incidentally, from the remover of the hindrance
+- **F01c-1** (01-c n. 11): chunk not found. Anselm, De similitudinibus = Eadmer's compilation; chapter Similitudo inter monachum et angelos et Deum (PL 159, 650)
+- **F01c-2** (01-c n. 10): chunk not found. modica declinacio in principio facit culpam: cf. Aristotle, De caelo I.5 (271b), a small error at the start becomes great at the end
+- **F01d-1** (01-d n. 1): chunk not found. Thomas, ST II-II q. 186 aa. 9-10 (Wyclif: q. 186): bound under grave penalty to things whose omission is otherwise not even venial
+- **F01d-2** (01-d n. 4): chunk not found. Augustine, De coniugiis adulterinis I.14 (PL 40, 459): Ea sunt in nostris officiis graciora ...; addressed to Pollentius (Wyclif: Possidonium)
+- **F01d-3** (01-d n. 7): chunk not found. Thomas ubi supra: only chastity, obedience and poverty are of the essence of a religious order = ST II-II q. 186 a. 7
+- **F01d-4** (01-d n. 10): chunk not found. Bernard ut supra exposui = De apostasia p. 3, Bernard, Apologia ad Guillelmum c. 10 (PL 182, 912): the monks' order the first, begun at Jerusalem with all in common
+- **F01d-5** (01-d n. 11): chunk not found. Anselm, a letter beginning Cristianorum: monachatus a general profession like the first; the professed cleansed from every actual crime
+- **F02a-1** (02-a n. 7): chunk not found. Aquinas, ST III q. 76 a. 7: Christ's body cannot be seen in the sacrament by any bodily eye
+- **F02a-3** (02-a n. 15): chunk not found. secundum Jeronimum, tractant fabrilia fabri = Jerome, Ep. 53.6 (Horace, Ep. II.1.115-16)
+- **F02b-5** (02-b n. 3): chunk not found. primo decretalium capitulo Firmiter = X 1.1.1 (Lateran IV, c. 1)
+- **F02b-7** (02-b n. 4): chunk not found. capitulo Cum Marthe, de celebracione missarum = X 3.41.6
+- **F02b-8** (02-b n. 4): chunk not found. sex genera quantitatis famosa: number, place, time, line, surface, body; Aristotle, Categories 6 lists speech besides
+- **F02b-10** (02-b n. 12): chunk not found. Doctor solempnis = Henry of Ghent; aliquitas of bread remaining; De apost. p. 75 l. 32; De eccl. p. 317
+- **F02b-11** (02-b n. 12): chunk not found. grossus decretista, glosator ordinarius: the bread remains, though men do not know where it goes = the ordinary gloss on the Decretum (De cons. D. 2)
+- **F02c-1** (02-c n. 3): chunk not found. posicio que est differencia quantitatis: quantity with and without position of parts, Aristotle, Categories 6
+- **F02c-3** (02-c n. 10): chunk not found. decretum Ego Berengarius = De cons. D. 2 c. 42
+- **F02c-4** (02-c n. 10): chunk not found. decretum beati Ambrosii, Omnia quecunque = De cons. D. 2 c. 74
+- **F02c-5** (02-c n. 12): chunk not found. Cristus habet multa corpora in figura (ut loquitur beatus Jeronimus): Jerome's twofold flesh of Christ
+- **F02d-2** (02-d n. 6; 02-e n. 1): chunk not found. Chrysostom, Opus imperfectum, homilia 31: mercantes iniuste non sunt Christiani; the trader who buys to sell whole and unchanged = Op. imp. hom. 38 on Matt. 21:12 = Gratian D. 88 c. 11 Eiciens
+- **F02d-3** (02-d n. 8): chunk not found. Augustine, De verbis Domini sermo 5: the rich need the poor for merit more than the reverse
+- **F02d-4** (02-d n. 9): chunk not found. sub Greg. 10 tithes lately acquired by the clergy, ut narravi superius = De simonia (B's margin: scilicet in tractatu de simonia)
+- **F02d-5** (02-d n. 11): chunk not found. Augustine, the letter beginning Propicio Cristo on tithes (Decime, fratres, tributa sunt egencium animarum …)
+- **F02e-1** (02-e n. 5): chunk not found. Jerome, Comm. in Matth. III on 16:19: priests take on the haughtiness of the Pharisees
+- **F02e-2** (02-e n. 9): chunk not found. Origen on Matt. 16:18-19: the bishop bound by his sins has not the power of loosing; the fourteen further marks of 1 Tim. 3
+- **F03a-4** (03-a n. 12): chunk not found. in omni genere est unum principium quod est metrum et mensura omnium aliorum = Aristotle
+- **F03a-5** (03-a n. 12): chunk not found. Augustine, De doctrina christiana II, end: all truth is in scripture
+- **F03c-1** (03-c nn. 3, 5): chunk not found. Jerome, Ep. 146 ad Evangelum: presbyter and bishop once the same; Quid profers mihi unius urbis consuetudinem; Ubicunque fuerit episcopus; one set over the rest in schismatis remedium
+- **F03c-2** (03-c n. 5): chunk not found. Jerome's text reads non facit (riches and poverty do not make a bishop higher or lower); Wyclif's print lacks non
+- **F03c-3** (03-c n. 6): chunk not found. Ac dicis, super Petrum fundatur ecclesia … ut capite constituto scismatis tollatur occasio = Jerome, Adversus Iovinianum I.26
+- **F03c-4** (03-c n. 6): chunk not found. Wyclif's epistola ad Demetriadem, incipit Omnibus divine scripture paginis ewangelium antecellit: which work, and not Jerome Ep. 130 (incipit Inter omnes materias)
+- **F03c-5** (03-c n. 8): chunk not found. modicus error in principio sit causa pergrandis in fine = Aristotle, Politics V.3
+- **F03c-7** (03-c n. 10): chunk not found. Chrysostom, Opus imperfectum, homily 5: Non potest mens humana direct… quod sapiencia divina dictabat; Prov. 30 cited; Quis enim est ausus … sapienciorem quam deum
+- **F04a-1** (04-a n. 1): chunk not found. amor pondus anime = Augustine, Confessions XIII.9.10 (pondus meum amor meus)
+- **F04a-5** (04-a n. 11): chunk not found. dist. 96, Constantinus imperator = Gratian D. 96 c. 13
+- **F04a-6** (04-a n. 12): chunk not found. decretum Cipriani: Si solus Christus audiendus est = Gratian D. 8 c. 9
+- **F04a-7** (04-a n. 13): chunk not found. Augustine, sermo de vita clericorum (Quicunque vult … Aurelius … iure fori non iure poli) = C. 17 q. 4 c. 43
+- **F04a-8** (04-a n. 15): chunk not found. Possidius relates Augustine's refusal of inheritances
+- **F04b-1** (04-b nn. 2–4): chunk not found. Isidore, posito 23 q. 5 ca. Principes: intra ecclesiam potestates … Cognoscant principes seculi = Gratian C. 23 q. 5 c. 20 (Isidore, Sententiae III.51); Wyclif's imperet, perficit, terreantur against the usual text
+- **F04c-3** (04-c n. 14): chunk not found. the heart primo et ultimo vivit (first to live and last to die) = Aristotle
+- **F05a-2** (05-a n. 10): chunk not found. Jerome, epist. 18 ad Evandrum = Ep. 146 ad Evangelum: presbyter and bishop the same, from the apostle
+- **F05a-4** (05-a n. 10): chunk not found. Gratian D. 60 c. 4: the primitive church had only the diaconate and presbyterate as sacred orders
+- **F05b-1** (05-b n. 1): chunk not found. Isidore: Satan is called adversator
+- **F05b-3** (05-b n. 8): chunk not found. VI 5.9.5 Felicis recordationis (Boniface VIII): penalties on one who attacks a cardinal (infamy, diffidatio, intestability, no free action in court; confiscation, razing of houses)
+- **F05b-4** (05-b n. 15): chunk not found. bishops who tolerate heretics to be deposed: Lateran IV c. 3 = X 5.7.13 Excommunicamus
+- **F05c-2** (05-c n. 5): chunk not found. one who declares himself ready to be corrected is no heretic: obstinacy makes the heretic (cf. Gratian C. 24 q. 3 c. 29, Augustine, Dixit apostolus)
+- **F05c-3** (05-c n. 7): chunk not found. Augustine: the peril from false brethren (2 Cor. 11:26) is the greatest
+- **F05d-2** (05-d n. 2): chunk not found. lex iniqua non est lex: the maxim after Augustine, De libero arbitrio I.5.11
+- **F05d-3** (05-d n. 5): chunk not found. Augustine, De vera religione c. 16 (PL 34, 135): nullum peccatum committi potest nisi dum appetuntur ea que ille contempsit aut fugiuntur que ille sustinuit
+- **F06a-1** (06-a n. 2): chunk not found. Augustine, De vera religione c. 21 (PL 34, 139): all irreligion rests on phantasms of temporal things
+- **F06a-3** (06-a n. 6): chunk not found. 23 q. 4 c. Nimium = Gratian C. 23 q. 4 c. 37
+- **F06a-4** (06-a n. 7): chunk not found. the frantic man bound for his cure = Augustine Ep. 185.2.7; the friend's wounds, severity and gentleness, the bread, cogite intrare = Ep. 93.2.4–5
+- **F06b-2** (06-b n. 6): chunk not found. 12 q. 2 cap. Gloria episcopi (Jerome) = Gratian C. 12 q. 2 c. 71
+- **F06c-1** (06-c n. 3): chunk not found. 12 q. 2 c. Aurum habet ecclesia = Gratian C. 12 q. 2 c. 70, from Ambrose, De officiis II.28
+- **F06c-3** (06-c n. 5): chunk not found. modo substancie = Aquinas per modum substantiae, ST III q. 76 a. 1 ad 3
+- **F06c-4** (06-c n. 5): chunk not found. Jerome: the body of Christ is not in the sacrament secundum se
+- **F06c-6** (06-c n. 9): chunk not found. Augustine, In Ioh. tract. 26: the sacrament is bodily food; Christ called the bread his body
+- **F06c-7** (06-c n. 13): chunk not found. Jerome's interpretation: Pharisee = divisus, dividens, violentus, dissipans
+- **F07a-1** (07-a n. 3): chunk not found. Cum apostolus (3 Decretals, de censibus) = X 3.39.6, Lateran III c. 4, archdeacons five or seven horses
+- **F07a-2** (07-a n. 3): chunk not found. Innovamus = Gratian D. 60 c. 3
+- **F07b-2** (07-b n. 9): chunk not found. the cardinals' hostility to Grosseteste (Robertus lyncolniensis)
+- **F07c-1** (07-c n. 1): chunk not found. Inter querelas = Gratian C. 23 q. 4 c. 27 (Gregory: no bishop may excommunicate for his own wrong)
+- **F07c-2** (07-c n. 5): chunk not found. truth follows from its own destruction: the commonplace, cf. Augustine, Soliloquia II.2.2
+- **F07d-5** (07-d n. 10): chunk not found. Augustine, In Ioh. tract. 11.14: kings to make the church peaceful; Wyclif's faciant suam ecclesiam against Augustine's wording
+- **F08a-1** (08-a n. 7): chunk not found. Omnis utriusque sexus = X 5.38.12 = Lateran IV c. 21
+- **F08a-2** (08-a n. 9): chunk not found. Lombard, Sent. IV d. 14 c. 1 recites Ambrose's and Gregory's definitions of penance
+- **F08a-3** (08-a n. 9): chunk not found. sources of the two definitions: Gregory, Hom. in Ev. 34.15 (anteacta peccata deflere); Ambrose (as ascribed by the Lombard and Gratian, De pen. D. 3)
+- **F08b-1** (08-b n. 6): chunk not found. Quis aliquando vidit clericum cito penitenciam agentem = Gratian, De pen. D. 1 c. 87
+- **F08b-2** (08-b n. 6): chunk not found. The canon's source in Chrysostom (Gratian's inscription)
+- **F08b-3** (08-b n. 8): chunk not found. X 5.38.12 requires the priest to be discreet and careful, like a skilled physician inquiring into the circumstances
+- **F08b-4** (08-b n. 10): chunk not found. ut patet de penitencia (118.14): a canon of Gratian's De pen. on penance once enjoined for a lesser sin
+- **F08c-1** (08-c n. 1): chunk not found. De penitencia per distincciones = Gratian's treatise De pen., C. 33 q. 3, in seven distinctions
+- **F08c-3** (08-c n. 10): chunk not found. 122.5 (BC 5°) X 5.38.12: the priest who reveals a confession deposed and thrust into a monastery for perpetual penance
+- **F08c-4** (08-c n. 11): chunk not found. Urban II, Placuit ut deinceps nulli sacerdotum = Gratian, De pen. D. 6 c. 3 (print dist. 2, B 6ta)
+- **F08d-2** (08-d n. 5): chunk not found. Qui vult confiteri peccata … querat sacerdotem scientem solvere et ligare = Gratian, De pen. D. 6 c. 1, under Augustine
+- **F08d-3** (08-d n. 5): chunk not found. The canon's source is pseudo-Augustine, De vera et falsa poenitentia (c. 10)
+- **F08d-4** (08-d n. 5): chunk not found. Augustine (ibidem): confession to a layman where no priest is at hand
+- **F08d-5** (08-d n. 7): chunk not found. Leo, Si qui episcopi talem consecraverint sacerdotem = Gratian, C. 25 q. 2 c. 24 (Wyclif's q. Ult.)
+- **F09a-1** (09-a n. 1): chunk not found. The ordinary gloss on De pen. D. 5 sets out five opinions on the institution of confession; the fifth, a tradition of the universal church rather than scripture
+- **F09a-2** (09-a n. 4): chunk not found. De pen. D. 3 cc. 1-8: Ambrose, Augustine and Gregory on what it is to repent
+- **F09a-4** (09-a n. 7; 09-c n. 4): chunk not found. De pen. D. 1 c. 5 Magna pietas carries Acts 2:38, taken of inner penance
+- **F09a-5** (09-a n. 8): chunk not found. Ambrose on Luke 22:62: lacrime lavant delictum quod voce pudor est confiteri ... lacrimas Petri lego, satisfactionem non lego
+- **F09a-6** (09-a n. 8): chunk not found. The same ascribed to Chrysostom, De pen. D. 1 Lavat
+- **F09a-7** (09-a n. 9): chunk not found. Omnis utriusque sexus published by Innocent III at the Fourth Lateran Council, 1215 (X 5.38.12)
+- **F09b-1** (09-b n. 2): chunk not found. Hugh of St Victor, De sacramentis II.14.1: why Christ gave no command to confess (Audi quare voluit Cristus ut a semetipso surgat confessio)
+- **F09b-4** (09-b n. 9): chunk not found. Augustini epistola (blank in all MSS): Augustine on compelling the Donatists, Ep. 93 or Ep. 185
+- **F09b-5** (09-b n. 9): chunk not found. C. 23 q. 6 c. 1 Scismatici
+- **F09b-6** (09-b n. 10): chunk not found. Augustine, In Ioh. tract. 26.2: no one can believe except willing (super Joh. omilie 26)
+- **F09b-7** (09-b n. 11): chunk not found. C. 23 q. 5 c. 20 Principes, under Isidore: temporal lords compel
+- **F09c-1** (09-c n. 1): chunk not found. Pseudo-Augustine, De visitatione infirmorum II: Non deducat te illa sompniancium supersticio ... coram sacerdote confiteri habes
+- **F09c-3** (09-c n. 1): chunk not found. Augustine: non potest quis iustificari a peccato nisi confessus fuerit ante
+- **F09c-4** (09-c n. 1): chunk not found. Bede on Jas. 5:16: sine confessione peccata dimitti nequeunt
+- **F09c-5** (09-c n. 2): chunk not found. Grosseteste's treatise on confession: confession to God and man since the incarnation
+- **F09c-6** (09-c n. 6): chunk not found. Ambrose, De paenitentia I: unless the priest has the Holy Spirit he does not absolve
+- **F09c-7** (09-c n. 7): chunk not found. Ambrose, De paenitentia II: si semel pro omnibus immolatus est ... corporis eius sacramentum sumitur
+- **F09c-10** (09-c n. 9): chunk not found. Chrysostom on Hebrews in De pen. D. 1: Non tibi dico ut te prodas in publicum ... Revela domino viam tuam
+- **F09c-11** (09-c n. 10): chunk not found. Graciosus = Gratian
+- **F09c-12** (09-c n. 13): chunk not found. Ambrose, De paenitentia II: Arbitror quod Iudas potuisset ... non excludi a venia
+- **F10b-1** (10-b n. 1): chunk not found. lyncolniensis 108° (C dicto 108°) = Grosseteste, Dictum 108, the source of the quotation 146.4–148.18 (five things follow penance; hatred of sin; satisfaction)
+- **F10b-2** (10-b n. 6): chunk not found. the definition of satisfaction as payment of what would not be owed without sin, and man already owes God all, follow Anselm, Cur Deus homo I.20–21
+- **F10b-3** (10-b n. 8): chunk not found. satisfaction must be greater than all creation, and only Christ pays it: Anselm, Cur Deus homo I.21, II.6
+- **F10c-1** (10-c n. 1): chunk not found. Augustinus 2° de visitacione infirmorum = ps.-Augustine, De visitatione infirmorum II, cited for confession with the aggravating circumstance
+- **F10c-2** (10-c n. 1): chunk not found. Consideret … execucione = Gratian, De pen. D. 5 c. 1, from ps.-Augustine, De vera et falsa paenitentia 14; the canon's words end at execucione
+- **F10c-5** (10-c n. 7): chunk not found. Augustine, De natura boni c. 9: qualis et quanta poena cuique culpae debeatur divini iudicii est, non humani
+- **F10c-6** (10-c n. 10): chunk not found. secundum doctorem (152.6) = Grosseteste in the quotation of 146.10–22, the penitent willing every sin destroyed in everyone
+- **F10d-1** (10-d n. 5): chunk not found. Ambrose, De bono mortis c. 5, quoted very freely; Ambrose has astringit for auffugit (155.8)
+- **F11a-1** (11-a n. 2): chunk not found. Marcellinus' public confession after offering incense = Gratian D. 21 c. 7 (Nunc autem)
+- **F11a-3** (11-a n. 10): chunk not found. In cena Domini a quibusdam perceptio eucharistiae negligitur (Pope Soter) = De cons. D. 2 c. 17
+- **F11a-4** (11-a n. 10): chunk not found. Et si non frequentius (Pope Fabian) = De cons. D. 2 c. 16
+- **F11a-5** (11-a n. 10): chunk not found. Omnes utriusque sexus = Omnis utriusque sexus, X 5.38.12 (Lateran IV c. 21)
+- **F11a-6** (11-a n. 11): chunk not found. Cottidie eukaristie comunionem accipere nec laudo nec vitupero = De cons. D. 2 c. 13 under Augustine's name; the words are Gennadius, De ecclesiasticis dogmatibus
+- **F11a-7** (11-a n. 11): chunk not found. Dixit quispiam non cottidie accipiendam … faciendum, and the example of Zacchaeus and the centurion = Augustine, Ep. 54.3.4
+- **F11a-8** (11-a n. 12): chunk not found. Si quocienscunque effunditur sanguis … = De cons. D. 2 c. 14 under Ambrose's name, from De sacramentis 4.6.28
+- **F11a-9** (11-a n. 13): chunk not found. X 5.38.12 requires Easter communion unless one abstains for a time by the counsel of one's own priest
+- **F11b-5** (11-b n. 17): chunk not found. Lex dicitur a ligando = Aquinas, ST I-II q. 90 a. 1
+- **F11c-2** (11-c n. 8): chunk not found. debet semel in anno confiteri omnia peccata sua … proprio sacerdoti echoes Omnis utriusque sexus, X 5.38.12
+- **F12a-1** (12-a n. 10): chunk not found. Deus non bis punit in id ipsum: the maxim drawn from Nahum 1:9 (non consurget duplex tribulatio), through Jerome and the canonists
+- **F12a-3** (12-a nn. 13, 15): chunk not found. Inter querelas = C. 23 q. 4 c. 27, Gregory I to Januarius; a bishop who excommunicates for his own wrong is himself deprived of communion
+- **F12b-1** (12-b n. 9): chunk not found. the ninety-nine sheep left in the desert = the orders of angels: Gregory, Hom. in Evang. 34.3
+- **F12b-2** (12-b n. 14): chunk not found. Inter querelas, 23, 9 [= q.] 4 = C. 23 q. 4 c. 27
+- **F12b-4** (12-b n. 20): chunk not found. justice as the whole of virtue (cum sit omnis virtus) = Aristotle, Eth. Nic. 5.1, 1129b25-30
+- **F12d-1** (12-d n. 2): chunk not found. leges plurime (not communicating with an unworthy rector) = canons such as D. 32 c. 5 Nullus missam and c. 6, forbidding the faithful to hear the mass of a priest known to keep a concubine
+- **F12d-2** (12-d n. 7): chunk not found. ne diabolus ipsos inveniat ociosos echoes Jerome, Ep. 125.11 (facito aliquid operis, ut te semper diabolus inveniat occupatum)
+- **F13b-2** (13-b n. 6): chunk not found. causa privativa, the sailor absent from the ship = Aristotle, Phys. 2.3, 195a11-14 (the pilot whose absence is the cause of the wreck)
+- **F13c-1** (13-c n. 13): chunk not found. Aurelius returned goods iure poli = Augustine, Sermo 355.5 (PL 39, 1572), received as C. 17 q. 4 c. 43 Quicumque; the editor's foot gives c. I
+- **F14a-4** (14-a n. 9): chunk not found. virtues as goods quibus nemo abuti potest = Augustine, De libero arbitrio II (18.50 ff., virtues no one uses ill)
+- **F15a-1** (15-a n. 4): chunk not found. Jerome, Comm. in Matth. on 19:27 (Primum fecit … philosophus; perfectum … et secuti estis me)
+- **F15a-2** (15-a n. 4): chunk not found. the philosopher Jerome names is Crates, not Socrates
+- **F15b-2** (15-b n. 7): chunk not found. de consecracione d. 11a (= iia) Ego Berengarius = De cons. D. 2 c. 42
+- **F15b-3** (15-b n. 8): chunk not found. Augustine: a sacrament must bear a likeness to its thing
+- **F15b-4** (15-b n. 10): chunk not found. Cyprianus 8 dis. ca = Gratian D. 8 c. 9 Si solus Christus audiendus est (Cyprian, Ep. 63)
+- **F15c-1** (15-c n. 12): chunk not found. una irundo non facit ver: the proverb as in Aristotle, Nicomachean Ethics I.7, 1098a18
+- **F15d-2** (15-d n. 4): chunk not found. Exivi de paradiso = Clem. 5.11.1; its precepts on cheap cloth, wills, buildings, vessels (237.1-12)
+- **F15d-3** (15-d n. 4): chunk not found. Omnis utriusque sexus = X 5.38.12, yearly confession
+- **F15d-4** (15-d n. 4): chunk not found. Si duobus = X 2.28.7; Wyclif cites it as 6° de rescriptis
+- **F15d-6** (15-d n. 6): chunk not found. FitzRalph's sermon beginning Nemo vos seducat inanibus verbis (Eph. 5:6) is the source of the eight points; extent of the quotation
+- **F15d-9** (15-d n. 7): chunk not found. Jerome, fidelis non manducat secundum se vere corpus Christi: cf. Gratian De cons. D. 2 c. 49 Dupliciter, from Jerome on Ephesians 1:7
+- **F15d-10** (15-d n. 7): chunk not found. Hilary (De Trin. 8.13-14) and Hugh of St Victor (De sacramentis 2.8) on the body substantially, bodily and carnally present
+- **F15d-11** (15-d n. 10): chunk not found. A subdiacono = Gratian D. 93 c. 5 (print q. 3 dist.; B 93)
+- **F15d-12** (15-d n. 11): chunk not found. Generaliter = C. 16 q. 1 c. 40
+- **F15d-13** (15-d n. 11): chunk not found. Alia causa = C. 16 q. 1 c. 6, from Jerome Ep. 14.8 to Heliodorus
+- **F15d-14** (15-d n. 11): chunk not found. Legi (from Augustine) and Ecclesiam habet, on the inferiority of monks to clerics
+- **F15d-15** (15-d n. 12): chunk not found. Nemo potest ecclesiasticis obsequiis deservire = C. 16 q. 1 c. 2; canon reads districtionem, Wyclif destruccio
+- **F15e-2** (15-e n. 2): chunk not found. Augustine on the serpent, woman and man as suggestion, sensuality, reason: cf. De Trinitate 12.12
+- **F15e-9** (15-e n. 11): chunk not found. Dudum, de sepulturis = Clem. 3.7.2
+- **F16a-1** (16-a n. 2): chunk not found. glosa ordinaria decretorum 25 q. 1 Sunt quidam: the pope dispenses against the apostle and against God = the ordinary gloss on C. 25 q. 1 c. 6
+- **F16a-2** (16-a n. 7): chunk not found. Jerome: non mediocriter peccat qui postposito magis bono eligit minus bonum
+- **F16c-3** (16-c n. 5): chunk not found. Augustine on Ps. 68: omnis creatura est substancia = Enarr. in Ps. 68, sermo 1, on non est substantia
+- **F16c-4** (16-c n. 6): chunk not found. Aristotle, Categories 6: line, surface, body as one genus of quantity (4b23)
+- **F16c-5** (16-c n. 9): chunk not found. Augustine: the sacrament is bodily food and is converted into the man who eats it
+- **F16c-6** (16-c n. 9): chunk not found. Jerome, Dupliciter and De homine = De cons. D. 2 c. 49 and D. 5 c. 9
+- **F16c-8** (16-c n. 13): chunk not found. Augustine's rule for figurative locution = De doctrina christiana III.15.23–16.24
+- **F16c-9** (16-c n. 15): chunk not found. Augustine, letter 14 to Boniface: secundum quendam modum corpus Christi = Ep. 98.9
+- **F16d-1** (16-d n. 3): chunk not found. nichil est nisi substancia vel qualitas = the reduction of the categories to substance and quality associated with Ockham
+- **F16d-3** (16-d n. 7): chunk not found. Augustine: presens dicitur quasi presto sensui (praesens = prae sensibus)
+- **F16d-4** (16-d n. 9): chunk not found. 3 decretalium de celebracione missarum, Cum Marthe = X 3.41.6, Innocent III on the form of words
+- **F17a-1** (17-a n. 2): chunk not found. q. 3, dis. 7, A subdiacono (doorkeeper above abbot or monk as such) = D. 93 c. 5
+- **F17a-2** (17-a n. 3): chunk not found. clericus of the Lord's lot (sors): Jerome, Ep. 52.5
+- **F17b-1** (17-b n. 4): chunk not found. de consecr. dist. 1a, Si quis de alio crismate = De cons. D. 4 c. 122
+- **F17b-4** (17-b n. 10): chunk not found. 21 qu. 3 ca. Modo (Apostolorum statuta … actores sine officio clericorum; Clerici non nisi altari …) = C. 21 q. 3 cc. 2 and 4
+- **F17b-5** (17-b n. 11): chunk not found. 3 decretalium in fine, Eugenius, Sacerdotibus et clericis tuis = X 3.50.2
+- **F17b-7** (17-b n. 12): chunk not found. the mother as the passive principle of life, cf. Aristotle, De gen. an. I.20
+- **F18a-1** (18-a n. 2): chunk not found. the form of the pardoners' letters, and the charge that they be modest and discreet and keep out of taverns, stand in X 5.38.14 Cum ex eo (Lateran IV c. 62)
+- **F18a-2** (18-a n. 2): chunk not found. Abusionibus = Clem. 5.9.2 (Council of Vienne, against pardoners)
+- **F18a-3** (18-a n. 5): chunk not found. qui emendare potest et neglegit … delicti participem se constituit: cf. Gratian D. 86 c. 3 (Facientis proculdubio culpam habet) and D. 83 c. 3
+- **F18a-4** (18-a n. 17): chunk not found. Lincolniensis = Grosseteste; the notula that follows is on the eating of meat
+- **F18b-1** (18-b n. 1): chunk not found. the notula of Grosseteste quoted at 276.23–277.37 (B's margin: Lincolniensis de esu carnium) stands among his Dicta
+- **F18b-4** (18-b n. 8): chunk not found. Omnis utriusque sexus = X 5.38.12 (Lateran IV c. 21)
+- **F18b-5** (18-b n. 8): chunk not found. Felicis memorie, de penis, in 6° = VI 5.9.5 Felicis recordationis
+- **F18c-1** (18-c n. 1): chunk not found. Augustine: Sacrilegum foret negare simpliciter omnes ritus
+- **F18c-4** (18-c n. 15): chunk not found. Bede's teaching on Luke 16 against Wyclif's sense of the parable
+- **F18c-5** (18-c n. 16): chunk not found. Gregory in omelia comuni: dum augentur dona, raciones eciam crescunt donorum = Hom. in Ev. 9.1
+- **F18d-1** (18-d n. 4): chunk not found. the Beghards' teaching on contemplation = the errors condemned in Ad nostrum (Clem. 5.3.3)
+- **F18d-3** (18-d n. 15): chunk not found. lex Innocencii 3ii = Omnis utriusque sexus, X 5.38.12
+- **Q01-2** (01 n. 7): chunk not found. Grosseteste: such a one is a dead corpse, gone out of the sepulchre, wrapped in funeral cloths, driven about among men by the devil; place unfound by Buddensieg
+- **Q03-4** (03 n. 10): chunk not found. The sects feigning a patron: the Augustinian friars claim Augustine, the Carmelites Elijah
+- **Q11-4** (11 n. 5): chunk not found. Compare Jerome to Nepotian (Ep. 52, 5): nec David sanctior nec Salomone sapientior
+- **Q12-4** (12 n. 8): chunk not found. Lex Hieronymi: Gratian, De cons. D. 5 c. 24, non mediocriter errat qui magno bono prefert mediocre bonum
+- **Q16-1** (16-a n. 2): chunk not found. The saying that he who understands scripture otherwise than the sense of the Holy Spirit requires can be called a heretic: Jerome in Gratian, C. 24 q. 3 c. 27
+- **QB02-2** (02 n. 2): chunk not found. Richardus Armacanus is Richard FitzRalph, archbishop of Armagh, who preached against the friars
+- **QB02-3** (02 n. 2): chunk not found. Ockham, a Franciscan, was expelled by his order
+- **QB02-5** (02 n. 2): chunk not found. Robert of Lincoln is Grosseteste, who attacked the friars late in life
+- **QB02-6** (02 n. 3): chunk not found. Buddensieg takes 92.9-10 as Wyclif's own claim to have inherited FitzRalph's fight, against Lechler I, 586, who called that a legend
+- **QB02-7** (02 n. 6): chunk not found. For Bonaventure on poverty Buddensieg names the Vita S. Francisci
+- **QB04a-2** (04-a n. 2): chunk not found. Jerome on Titus 1:5, Olim idem est presbyter qui et episcopus, is Decretum D. 95 c. 5
+- **QC03-1** (03 n. 3): chunk not found. That men make good the number of the fallen angels: Anselm, Cur Deus homo I.16-18
+- **QC03-2** (03 n. 5): chunk not found. Gregory, Homiliae in evangelia I, hom. 9 (Paris 1705, I, 1463 E): Cum enim augentur dona …; the second sentence, Tanto ergo esse humilior …, is also his
+- **QC05-3** (05 n. 6): chunk not found. Grosseteste: ecclesiarum appropriacio est iniurie militantis ecclesie perpetuacio; source not traced
+- **QC05-4** (05 n. 9): chunk not found. Si tu occidisti, si iniuste edulium subtraxisti echoes Pasce fame morientem … si non pavisti, occidisti, D. 86 c. 21
+- **QC06-3** (06 n. 8): chunk not found. Augustine willed to leave to the citizens of Hippo the goods of the church and to live of offerings: Maurist Opera XI, Vita Augustini, book IV, pp. 155-156, 158
+- **QD01-4** (01 n. 5): chunk not found. Pseudo-Dionysius, De divinis nominibus 1.4 ff. and 2.1 ff.: paternity and goodness named from the first person
+- **QD01-6** (01 n. 8): chunk not found. Gigas gemine substancie is from the hymn Intende qui regis Israel, ascribed to Ambrose, after Ps. 18:6
+- **QD01-7** (01 n. 10): chunk not found. Memory, reason, will as image of the Trinity: Augustine's triad, whose second member is usually intelligencia (De Trinitate 10.11.17-18)
+- **QD02-1** (02 n. 2): chunk not found. Marriage was once forbidden to the seventh degree; Innocent III reduced the degrees in 1215, X 4.14.8
+- **QD02-2** (02 n. 3): chunk not found. The widening of charity among men is the ground given for forbidding marriage of kindred: Augustine, City of God 15.16
+- **QD04-2** (04 n. 2): chunk not found. The Rule is Benedict's own, as Gregory relates, Dialogues 2.36
+- **QD06-2** (06 n. 5): chunk not found. Honour is the reward of virtue: Aristotle, Nicomachean Ethics 4.3, 1123b35
+- **QD08-1** (08 n. 1): chunk not found. God's beggar: Augustine, Sermo 83 (Omnes enim, quando oramus, mendici Dei sumus), with Sermones 53, 54, 61 and 123; the one that draws it from the petition for daily bread is his Sermo 54
+- **QD08-4** (08 n. 6): chunk not found. Man as omnis creatura because he has something of each: Gregory, Homiliae in Evangelia 29 (on Mark 16:15)
+- **QD10-2** (10 n. 2): chunk not found. Dominium tantum a cesare (195.9): the endowment of the pope by Constantine (the Donation; Gratian D. 96 cc. 13-14)
+- **QE01-5** (01 n. 1): chunk not found. Opera trinitatis ad extra indivisa: the axiom is usually traced to Augustine
+- **QE02-5** (02 n. 4): chunk not found. Nichil amatur nisi cognitum is Augustine's teaching
+- **QE03-3** (03 n. 5): chunk not found. Augustine, Letter 78, to the people of Hippo: no worse men than those of the cloister
+- **QE06-2** (06 n. 1): chunk not found. Knowledge is of conclusions drawn from principles: Aristotle's doctrine
+- **QE06-4** (06 n. 5): chunk not found. Fecisti nos, domine, ad te is Augustine, Confessions I, 1
+- **QE06-5** (06 n. 5): chunk not found. Domine is an addition to Augustine's wording
+- **QE07-1** (07 n. 1): chunk not found. Augustine treats theosebia and eusebia, giving both to the worship of God and noting the wider use of eusebia (pietas) for works of mercy
+- **QE08-1** (08 n. 1): chunk not found. Augustine, sermon 46 De pastoribus, offered as a possible source; saying not found
+- **QE08-2** (08 n. 1): chunk not found. The bristle and the thread: Augustine, In epistolam Ioannis ad Parthos, tract 9
+- **QE09-1** (09 n. 1): chunk not found. Quibusdam: Bradwardine, De causa Dei I, 32; compare Aquinas, Summa I q. 49 a. 2, Deus est causa mali per accidens
+- **QF03-1** (03 n. 1): chunk not found. On Augustine as alleged founder compare c. 8 of this tract and De triplici vinculo amoris c. 4, p. 173
+- **QF03-4** (03 n. 7): chunk not found. Augustine on the king as God's minister or vicar (249.11-13) = Ps.-Augustine (Ambrosiaster), Quaestiones Veteris et Novi Testamenti
+- **QF04-4** (04 n. 8): chunk not found. Augustine on the Psalms: feigned equity is not equity but a double iniquity
+- **QF05-2** (05 n. 5): chunk not found. The popes leading throngs to hell echo Gratian D. 40 c. 6, Si papa (catervatim)
+- **QF06-1** (06 n. 1): chunk not found. On the reserved powers compare FitzRalph, De quaestionibus Armenorum XI c. 5
+- **QF06-3** (06 n. 3): chunk not found. Aristotle's Categories puts place under quantity; quantity is not a principle of action
+- **QF07-5** (07 n. 4): chunk not found. That sin has no idea in God: compare Trialogus pp. 67 ff., 74, against Bradwardine and Thomas Aquinas
+- **QF08-6** (08 n. 9): chunk not found. FitzRalph complained before the pope at Avignon in 1357 that Oxford's students had fallen from 30,000 to 6,000
+- **QF09-3** (09 n. 4): chunk not found. The Dominicans took Augustine's rule and added statutes of their own
+- **QF11-2** (11 n. 4): chunk not found. The decretals on the mass at 283.3 are chiefly Cum Marthae, X 3.41.6
+- **QF12-1** (12-a n. 10): chunk not found. Bernard, De consideratione IV, reads the two swords of Luke 22:38 as the spiritual and the material
+- **QF12-2** (12-a n. 11): chunk not found. Augustine: a figurative reading proves nothing unless plain words elsewhere support it
+- **QF12-4** (12-a n. 14): chunk not found. Augustine: all things belong to the just
+- **QG06-3** (06 n. 6): chunk not found. Young vipers burst their mother in being born: Isidore, Etymologiae XII.4.10
+- **QG11-1** (11 n. 1): chunk not found. Jerome on Titus 1:5, that bishop and presbyter were once the same; Gratian D. 95 c. 5, Olim idem (Friedberg col. 332); compare p. 100 above, note e
+- **QG12-1** (12 n. 2): chunk not found. Gratian D. 95 c. 5, Olim idem, from Jerome, cited for bishop and priest being the same
+- **QH03-3** (03 n. 6): chunk not found. For sin as nothing Buddensieg cites Augustine, Contra Secundinum (VIII, 536 E) and De Genesi ad litteram I, 15 (III, 217)
+- **QH03-4** (03 n. 6): chunk not found. The words are nearer to Augustine, In Iohannis evangelium tractatus 1, 13: peccatum nihil est, et nihil fiunt homines cum peccant
+- **QI04-2** (04 n. 2): chunk not found. Augustine, De mendacio 14.25 and 21.42: eight kinds of lie, the sin less toward the eighth, none to be told; 2.2 sets jests apart from lies
+- **QI04-4** (04 n. 6): chunk not found. Augustine on saying what is true with rash presumption: the editor refers to De mendacio, p. 422 B, C, D of the old edition; 3.3 calls the rash asserter temerarius but not rightly mentiens
+- **QI04-9** (04 n. 7): chunk not found. Augustine's text of 2 Thess. 2:3 has refuga, of Antichrist: De civitate Dei XX.19
+- **QJ01-8** (01 n. 4): chunk not found. Chrysostom, Quod nemo laeditur nisi a seipso; also quoted at Civ. dom. I, 58.14
+- **QJ04-2** (04 n. 8): chunk not found. Preaching for gain: Thomas Wright, Political Poems I (1859), 253 ff.
+- **QJ05-2** (05 n. 1): chunk not found. That no one may lie, even to save the whole world: the saint is probably Augustine
+- **QL01-4** (01 n. 0): chunk not found. No reply named; Woodford turns the argument from the second millennium against Wyclif
+- **QL01-5** (01 n. 1): chunk not found. Gregory, Moralia in Job XVIII, on Apoc. 20: the thousand means not a quantity of time but the whole in which the church reigns
+- **QL01-6** (01 n. 2): chunk not found. Augustine, De baptismo contra Donatistas II, 3: he does not ask to be believed beyond scripture
+- **QL01-9** (01 n. 13): chunk not found. Gog tectum, Magog de tecto: Jerome's interpretation, also Augustine, De civitate Dei XX, 11
+- **QM01-2** (01 n. 3): chunk not found. 406.4–6: Gratian D. 21 c. 1 Cleros (Isidore); D. 43 c. 1 Sit rector (Gregory, Reg. past. II.4); D. 95 c. 6 Ecce ego (Jerome); Gregory, Hom. in Evang. 6, end (PL 76)
+- **QP01-4** (01 n. 3): chunk not found. 432.6–7 non caret scripulo societatis occulte, qui manifesto facinori desinit obviare = Gratian D. 83 c. 3; also C. 2 q. 7 c. 55
+- **QQ01-2** (01 n. 5): chunk not found. 439.7–12 Non enim a petro petra … ego vero cephe = Augustine, Sermo 76 c. 1 (PL 38), nearest of the places cited; the form of the reference is ours
+- **QQ01-3** (01 n. 6): chunk not found. 439.15–19 non sit nobis religio … propter religionem = Augustine, De vera religione 55.108 (PL 34), verbatim
+- **QR01-1** (01 n. 2): chunk not found. The decree of Jerome (449.10) is Gratian, De cons. D. 5 c. 24 (Mediocre bonum), with non mediocriter errant qui bono magno praeferunt mediocre bonum from a rule compiled out of Jerome (Polycarpus)
+- **QR02-4** (02 n. 4): chunk not found. Benedict (D: Bernard) says the monks' order is the same in number with that of the saints in Jerusalem: no place given
+- **QR02-7** (02 n. 8): chunk not found. Augustine, De doctrina christiana III, on Tyconius's second rule: hypocrites are not to be said to be with him; presciti is Wyclif's word
+- **QR02-8** (02 n. 8): chunk not found. Augustine and Chrysostom on men who are Christians falsely and in name only: no place given
+- **QR05a-4** (05-a n. 11): chunk not found. That the sophist trades on apparent and not real wisdom is Aristotle, Sophistical Refutations 1 (165a21-23)
+- **QR05a-5** (05-a n. 12, n. 13): chunk not found. The Chrysostom sayings (471.11, 471.20) were not found by the editor; aut esto quod appares aut appare quod es is perhaps in the Opus imperfectum in Matthaeum, on Matt. 23:27 (hom. 45)
+- **QR06a-2** (06-a n. 4): chunk not found. Dominus Armenius (474.19) is Richard FitzRalph, archbishop of Armagh; the argument is on future contingents, and the form of the name may come from his Summa de quaestionibus Armenorum
+- **QS03-1** (03 n. 5): chunk not found. Gregory praises Benedict's rule for its discretion, Dialogues II c. 36 (discretione praecipuam)
+- **QS03-2** (03 n. 5): chunk not found. The approval by the universal church is not in Gregory but the monk's addition
+- **QS04-1** (04 n. 1): chunk not found. Benedict full of the spirit of all the just, Gregory, Dialogues II c. 8
+- **QS05-2** (05 n. 2): chunk not found. Augustine, Ep. 21.1, to Valerius; Gratian D. 40 c. 7; difficilius, laboriosius, periculosius episcopi, aut presbyteri, aut diaconi officio, then nihil beatius, si eo modo militetur quo noster imperator iubet
+- **QS05-3** (05 n. 4): chunk not found. Augustine, De civ. Dei IV.4 Remota itaque iustitia, quid sunt regna nisi magna latrocinia; II.21 iniustus rex called tyrannus; Buddensieg believes II.21 is meant
+- **QS05-4** (05 n. 6): chunk not found. Jerome, Ep. 125.17, to Rusticus, Ita ergo age, et vive in monasterio, ut clericus esse merearis; Gratian C. 16 q. 1 c. 26 Sic vive
+- **QS05-5** (05 n. 6): chunk not found. The gloss explaining clericus as curatus at C. 16 q. 1 c. 26
+- **QS05-6** (05 n. 7): chunk not found. Augustine, Ep. 48.2, to Eudoxius, ac si quam operam vestram mater Ecclesia desideraverit; Gratian C. 16 q. 1 c. 30
+- **QS06-1** (06 n. 2; 07 n. 8): chunk not found. X 5.38.12 Omnis utriusque sexus: licentiam prius postulet et obtineat a proprio sacerdote, quum aliter ipse illum non possit absolvere vel ligare
+- **QS06-3** (06 n. 6): chunk not found. Pseudo-Augustine, De visitatione infirmorum II.4, Non seducat te somniantium illa superstitio, quae in visitando confirmat, quia salvat sacerdote inconsulto ad Deum peccatorum confessio
+- **QS06-4** (06 n. 7): chunk not found. Augustine, Enarr. in Ps. 66.6, Si non confessus lates, confessus damnaberis
+- **QS07-1** (07 nn. 8, 10): chunk not found. Dudum is Clem. 3.7.2 Dudum a Bonifacio (friars may preach in ecclesiis et locis eorum, and hear confessions when presented to the bishops), not the editor's C. 18 q. 2 c. 25
+- **QS07-2** (07 n. 10): chunk not found. FitzRalph's example of Carthusians and nuns who need their superiors' leave to go to the friars' sermons; the treatise presumably Defensorium curatorum
+- **QS08-2** (08 n. 4): chunk not found. C. 12 q. 1 c. 18 Certe ego sum (Augustine, Serm. 355) lacks claudos; it stands in c. 10 (Serm. 356), Malui enim habere caecos vel claudos quam plangere mortuos; the gloss on c. 10 cites c. Certe for it, volens potius habere claudos quam mortuos
+- **QS08-3** (08 n. 5): chunk not found. Thomas, ST II-II q. 189 a. 3 ad 3: entry into religion excedit omne genus satisfactionis
+- **QS08-4** (08 n. 6): chunk not found. Bernard, De praecepto et dispensatione 17.54, meruerit hanc praerogativam, ut secundum baptisma nuncupetur
+- **QS08-5** (08 n. 7): chunk not found. Augustine, Ep. 78.9, non sum expertus peiores quam qui in monasteriis ceciderunt; cited in nearly the tract's words in Responsiones ad XLIV conclusiones, Opera minora p. 220
+- **QS08-6** (08 n. 11): chunk not found. Augustine, De doctrina christiana II.42.63, si noxium est, ibi damnatur, si utile, ibi invenietur
+- **QT02-4** (02 n. 12): chunk not found. Codex elencorum: Aristotle, Sophistical Refutations
+- **QT03-2** (03 n. 2): chunk not found. The assumption is begged from Duns Scotus (legislato doctoris Scoti): place not found
+- **QU04-1** (04 n. 1): chunk not found. Si episcopus metropolitanus is Gratian D. 18 c. 13 (council of Agde c. 35); the PL text has gravi infirmitate corporis aut praeceptione regia, with gravi necessitate in the rubric only
+- **QU07-1** (07 n. 3): chunk not found. Deus est remunerator adverbiorum is known also as a gloss on the Decretals (X 5.22.1)
+- **QU07-2** (07 n. 5): chunk not found. Jerome's saying (non mediocriter peccat qui ... elegit minus bonum) is in Gratian, De cons. D. 5 c. 24
+- **QV01a-3** (01-a n. 1): chunk not found. 571.2–3 more nature, que a communiori ad particularius procedit: cf. Aristotle, Physics I.1 (184a–b)
+- **QW02a-2** (02-a n. 7): chunk not found. 594.1 Augustine, Ep. 153 (to Macedonius): non remittetur peccatum, nisi restituatur ablatum
+- **QW06-1** (06 n. 1): chunk not found. Bernard rebuked Eugenius III: Epist. 268, on an unworthy appointment; English parallel in Arnold, S. E. W. III, 250
+- **QW09-2** (09 n. 3): chunk not found. Omnis utriusque sexus = X 5.38.12, Lateran IV c. 21; solus in the canon behind solidarie; Trialogus p. 327; Suppl. Trial. p. 409 on the friars' entry
+- **QW10a-1** (10-a n. 4): chunk not found. 627.10–12: Augustine, Ep. 185 to Boniface: the sin against the Spirit is hardness of heart to the end of this life
+- **QW10b-1** (10-b n. 2): chunk not found. Jerome: De cons. D. 5 c. 24, Non mediocriter; the same form in De citationibus frivolis c. 7 (p. 561)
+- **QW10b-2** (10-b n. 5): chunk not found. The two swords as knives for the paschal lamb: Chrysostom on Matthew (Hom. 84?)
+- **QW10b-3** (10-b n. 6): chunk not found. The two swords as the two powers: Bernard, De consideratione IV.3
+- **QX02-2** (02 n. 2): chunk not found. Gregory compiled Benedict's rule from his teaching
+- **QX03-1** (03 n. 3): chunk not found. The thesis that a continuum is composed ex non quantis is taken from Grosseteste (Shirley, Fasc. Ziz. p. LV)
+- **QX03-2** (03 n. 3): chunk not found. Aristotle against composition from indivisibles: Physics VI.1, 231a21 ff.
+- **QX04-1** (04 n. 5 (also 05 n. 4)): chunk not found. Augustine on homo dominicus: Retractationes I.19.8
+- **QX05-1** (05 n. 3): chunk not found. Jerome, Liber interpretationis Hebraicorum nominum, on Petrus, Simon, Cephas
+- **QX06-2** (06 n. 2): chunk not found. A's margin cites *Loquitur* and *Olim* = C. 24 q. 1 c. 18 and D. 95 c. 5
+- **QX07-3** (07 n. 6): chunk not found. compare Woodford's tract in *Fasciculus rerum expetendarum* (London 1690) 257
+- **QX09-2** (09 n. 3): chunk not found. *non mediocriter peccat* = De cons. D. 5 c. 24, from the monks' rule compiled out of Jerome
+- **QX11-1** (11 n. 2): chunk not found. Antichrist by name = contrary to Christ: Isidore, *Etymologiae* VIII.11
+- **QX11-3** (11 n. 8): chunk not found. Augustine on the sufficiency of scripture = *De doctrina christiana* II.42.63
+- **QX11-4** (11 n. 9): chunk not found. the penalties of those who resist cardinals = *Felicis*, VI 5.9.5
+- **QX15-2** (15 n. 3): chunk not found. no one may reprove the pope = *Si papa*, D. 40 c. 6
+- **QX15-3** (15 n. 3): chunk not found. all laws in the shrine of his breast = VI 1.2.1 *Licet Romanus pontifex*
+- **QY01-5** (01 n. 5): chunk not found. Antichrist from anti, against: Isidore, Etym. VIII.11.20
+- **QY02-1** (02 n. 2): chunk not found. nigromancia from nigros, dead, and mancia: grammarians' derivation, Greek nekros (Isidore, Etym. VIII.9.11?; Balbus, Catholicon?)
+- **QY02-2** (02 n. 2): chunk not found. Augustine on the pythoness: Ad Simplicianum II.3 leaves it open; C. 26 q. 5 c. 14 (Nec mirum) says flatly that it was the devil
+- **QY06-4** (06 n. 7): chunk not found. The Ethiopian white in his teeth: Aristotle, Soph. El. 5, 167a
+- **QY06-5** (06 n. 8): chunk not found. Omnis utriusque sexus = X 5.38.12 (Lateran IV c. 21)
+- **QY06-6** (06 n. 9): chunk not found. totum est sue partes: Averroes, Comment. in Metaph. VII, cap. 3

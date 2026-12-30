@@ -63,7 +63,7 @@ Since, therefore, the whole community of [possessioned]{g:possessionatus} cleric
 
 [^1]: **S/C.** *De civ. Dei* I.9; the editor gives only the page of his edition. The chapter says that the good are scourged along with the bad because they love this temporal life and so neglect to reprove. That they are "predestinate" and the others "foreknown" is Wyclif's wording. *Debitis*: "debts" incurred by sin.
 
-[^2]: **T/C.** "[For the sake of]" is our supply: the print's accusatives *amorem fraternum et … utilitatem* (111.3) want a preposition such as *propter* or *secundum*, which must also balance *contra sensualitatem*. The subject changes: the religious would wish to lose their goods, and the laymen's compulsion would be only a form of love. The phrase before it plays on the prayer that we may so pass through temporal goods as not to lose the eternal.
+[^2]: **T/C.** "[For the sake of]" is our supply: the print's accusatives *amorem fraternum et … utilitatem* (111.3) want a preposition such as *propter* or *secundum*, which must also balance *contra sensualitatem*. The subject changes: the religious would wish to lose their goods, and the laymen's compulsion would be only a form of love. The next sentence plays on the prayer that we may so pass through temporal goods as not to lose the eternal.
 
 [^3]: **C.** This answers the second half of the objection, that good men might succeed the bad. Good successors would themselves not want civil lordship, so nothing would be taken from them that they would keep. *Quantumcunque boni* goes with *religiosi*.
 
