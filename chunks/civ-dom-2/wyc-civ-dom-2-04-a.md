@@ -75,13 +75,13 @@ Third, I note how this hypocrisy can be brought back to the [rites]{g:ritus} of 
 
 [^1]: **S/C.** The tenth of the twelve arguments. *Falcem suam mittant in messem alienam*: cf. Deut. 23:25 (the editor's foot), where the neighbour's corn may be plucked by hand but not reaped with a sickle; the phrase is proverbial for meddling in another's right. *Utriusque ecclesie*: the church militant and the church triumphant, as in chapter 3.
 
-[^2]: **S/C.** *Numerum denarium*: this is argument ten. *Tharsites* is Thersites, the brawler of *Iliad* 2, whom Wyclif names elsewhere too for one who only swells a number (LEDGER M04a-1, cf. I05e-4, A15a-13).
+[^2]: **S/C.** *Numerum denarium*: this is argument ten. *Tharsites* is Thersites, the brawler of *Iliad* 2, whom Wyclif names elsewhere too for one who only swells a number, a use not found in Homer or the *Ilias Latina* (LEDGER M04a-1, verified; cf. I05e-4, A15a-13).
 
 [^3]: **C.** *Quomodocunque eis abusus fuerit*: "in whatever way", or "however much". The ruling denies that a founder's words can take away the duty of fraternal correction.
 
-[^4]: **S/C.** *Nulli hominum liceat infringere hanc formam donacionis* echoes the closing clause of papal letters, *Nulli ergo omnino hominum liceat hanc paginam … infringere* (LEDGER M04a-2). *In dignitate forme huius*: worthy of the gift in the way its form requires.
+[^4]: **S/C.** *Nulli hominum liceat infringere hanc formam donacionis* echoes the closing clause of papal letters, *Nulli ergo omnino hominum liceat hanc paginam … infringere* (LEDGER M04a-2, verified). *In dignitate forme huius*: worthy of the gift in the way its form requires.
 
-[^5]: **R/C.** The editor remarks that *sive domini temporales … spoliare* is substantially the seventeenth of the conclusions condemned by Gregory XI in May 1377 (*Fasciculi zizaniorum*, p. 255; cf. *De civ. dom.* I p. 251 n.; LEDGER M04a-3). *In propria humanitate*: Christ would have to despoil even the humanity he assumed, if it could sin. *Quod peccaret* is taken of the humanity; "that he sinned" is possible.
+[^5]: **R/C.** The editor remarks that *sive domini temporales … spoliare* is substantially the seventeenth of the conclusions condemned by Gregory XI in May 1377 (*Fasciculi zizaniorum*, p. 255; cf. *De civ. dom.* I p. 251 n.; LEDGER M04a-3, verified). The condemned wording is in Walsingham, *Historia Anglicana*, ed. Riley, i. 355; the *Fasciculi* give Wyclif's milder restatement. *In propria humanitate*: Christ would have to despoil even the humanity he assumed, if it could sin. *Quod peccaret* is taken of the humanity; "that he sinned" is possible.
 
 [^6]: **C.** *Communionis*: the partnership of the just in one another's merits, from which the king's interest in his clergy is drawn. *Elemosinarii*: those who live by the lords' alms, here the endowed clergy. David is named "king and prophet" because he taught in both ways, *opere et sermone*.
 
@@ -95,7 +95,7 @@ Third, I note how this hypocrisy can be brought back to the [rites]{g:ritus} of 
 
 [^11]: **S/T.** *Tercio*: "so the manuscript", says the foot; the two proofs before it are the kings' examples and the reason. Matt. 12:4 has "the house of God". *Phariseis* is taken with *respondit*. Deut. 23:25 lets a man pluck the ears in his neighbour's field.
 
-[^12]: **S/C.** Ambrose, *De officiis* II.28, and Gratian, C. 12 q. 2 c. 70, *Aurum* (the editor's foot; the modern forms are ours; LEDGER M04a-4). Which chronicles is not said (LEDGER M04a-5). *Redimendum maliciam temporis*: Eph. 5:16, "redeeming the time, because the days are evil". The argument runs from the greater to the less: if consecrated things may be laid out, unconsecrated may be taken away.
+[^12]: **S/C.** Ambrose, *De officiis* II.28, and Gratian, C. 12 q. 2 c. 70, *Aurum* (the editor's foot; the modern forms are ours; LEDGER M04a-4, verified). Which chronicles is not said here; in chapter 10 (p. 98) Wyclif cites Higden, *Polychronicon* VII, on the chalices melted for King Richard's ransom (Rolls Series, viii. 128; LEDGER M04a-5, verified). *Redimendum maliciam temporis*: Eph. 5:16, "redeeming the time, because the days are evil". The argument runs from the greater to the less: if consecrated things may be laid out, unconsecrated may be taken away.
 
 [^13]: **S/C.** Matt. 15:1–2, Mark 7:3–4 (the editor's foot adds Matt. 23:25 and Mark 7:8). *In capitulo Phariseorum*: the chapter of the gospel that tells of them, with a glance at the chapter of a religious house. Lev. 6:27–28 commands the washing of garments and vessels touched by the sin offering. *Dimittendo*: they keep the washing and drop what it signified.
 
