@@ -91,7 +91,7 @@ Likewise, the judge Peter, in pronouncing sentence, asserts what is false, judgi
 
 [^6]: **C.** *Tres sequentes conclusiones*: that human laws would be dissolved, that the commonwealth would be disturbed, and that a judge could not know for whom to decide (217.21–26). *Communicat*: has dealings with him. *Secundum faciem*: John 7:24, "according to the appearance".
 
-[^7]: **S.** Augustine, *De civitate Dei* XIX.21, on the commonwealth that cannot be without true justice, as at 213.15. *Ut dixi alias*: perhaps *De civ. dom.* I, ch. 44, where every man ought to be a theologian (LEDGER M16c-2). *Epistola XXXVII*: Augustine, *Epistola* 153 §26 in the modern numbering (LEDGER L01b-1). FitzRalph, *De pauperie* IV.6, p. 443: the law, adjudging the goods, gives "neither lordship of those things nor any right" (LEDGER M16c-1).
+[^7]: **S.** Augustine, *De civitate Dei* XIX.21, on the commonwealth that cannot be without true justice, as at 213.15. *Ut dixi alias*: *De civ. dom.* I, ch. 20, p. 139, where the theologian "ought principally to regulate all human law and its execution" (LEDGER M16c-2, verified). *Epistola XXXVII*: Augustine, *Epistola* 153 §26 in the modern numbering (LEDGER L01b-1). FitzRalph, *De pauperie* IV.6, p. 443: the law, adjudging the goods, gives "neither lordship of those things nor any right" (LEDGER M16c-1).
 
 [^8]: **T/C.** *Quot*, "how many", is printed (plate read); read *quod*. No subject is given: we supply the claim and the law from the sentence before. Topical proofs are probable only.
 

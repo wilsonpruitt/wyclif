@@ -91,7 +91,7 @@ Thirdly, judgement is rash, not only when the matter of the judgement or its man
 
 [^6]: **T.** *Unquam afficeret*, "would ever affect" (plate read). Read *officeret*, "do harm", the opposite of *proficeret* (our emendation).
 
-[^7]: **T/R.** The print has *de calumpnia quam*, which leaves *iustam causam* without a verb; the manuscript's margin has *quod*, which we follow. The oath of calumny, taken by both parties at the start of a suit, is that of Roman and canon law (LEDGER M16d-1). *Iuris*: of the right; "of the law" is possible.
+[^7]: **T/R.** The print has *de calumpnia quam*, which leaves *iustam causam* without a verb; the manuscript's margin has *quod*, which we follow. The oath of calumny, taken by both parties at the start of a suit, is that of Roman and canon law (*Decretals* X 2.7; LEDGER M16d-1, verified); Wyclif describes it also in *De mandatis divinis*, ch. 17, p. 197. *Iuris*: of the right; "of the law" is possible.
 
 [^8]: **C.** *Iusticie complementa*: the lawyers' phrase for justice fully done. The text of *secundum … iudicis* is the editor's: cod. *sui dicti sentenciam conscienciam*.
 

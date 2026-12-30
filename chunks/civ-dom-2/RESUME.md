@@ -69,3 +69,4 @@
 - **W16** T 232K; C goes with W17.
 - **W14, W15 ✅** C joint 190K.
 - **W17** T 284K; C joint W16–17 and B W15–17 (body-151617) running.
+- **W16, W17 ✅** C joint. Opus imperfectum (PG 56) Latin is online: could settle rows left editor.

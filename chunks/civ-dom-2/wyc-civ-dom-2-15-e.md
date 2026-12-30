@@ -93,7 +93,7 @@ And the reply is clear to the first argument made at the beginning of this [chap
 
 [^4]: **C.** *Consolaciones quantum suffecerant*: the verb *infirmare* carried on from the clause before. This is the fourth head of 199.4, the good of consolation.
 
-[^5]: **S.** *Triplici fletu*: probably John 11:35 (Lazarus), Luke 19:41 (Jerusalem) and Heb. 5:7; he does not name them here (LEDGER M15e-1).
+[^5]: **S.** *Triplici fletu*: probably John 11:35 (Lazarus), Luke 19:41 (Jerusalem) and Heb. 5:7; he does not name them here (LEDGER M15e-1, verified).
 
 [^6]: **C.** *Ut sunt mala*: insofar as they are evil. Joy over the suffering, as a penalty that is not sin; grief over its cause, the sin of those who inflicted it.
 
@@ -101,7 +101,7 @@ And the reply is clear to the first argument made at the beginning of this [chap
 
 [^8]: **S/C.** For the theft by Judas compare John 12:6; John 13:29 only mentions the purse. *Extorsione*: ablative where *extorsionem* is expected. In Matt. 17:23–26 the stater pays the didrachma; Wyclif takes it as paid to Caesar.
 
-[^9]: **T/S.** The manuscript has *ad sextam passionem*, which is translated; the editor prints *ad sensuum passionem*, "as to the suffering of the senses", with the contents note in the manuscript's margin. The sixth head of 199.6 is the affliction of one's own flesh, and *septimo* follows. *Libro proximo*: *De civ. dom.* III, ch. 7, where the forty days' fast is recalled (our 07-b).
+[^9]: **T/S.** The manuscript has *ad sextam passionem*, which is translated; the editor prints *ad sensuum passionem*, "as to the suffering of the senses", with the contents note in the manuscript's margin. The sixth head of 199.6 is the affliction of one's own flesh, and *septimo* follows. *Libro proximo*: *De civ. dom.* III, ch. 7, where the forty days' fast, the weariness at the well and the hunger at the fig tree are recalled (our 07-b; LEDGER M15e-3, verified).
 
 [^10]: **S/C.** Luke 4:1–2; Mark 1:13; Exod. 34:28 and 1 Kgs 19:8 for Moses and Elijah. The three clauses all hang on *quia*, "because".
 
@@ -121,7 +121,7 @@ And the reply is clear to the first argument made at the beginning of this [chap
 
 [^18]: **C.** *Peiorans ecclesiam*: "making the church worse" by its sufferings; *meliorans*, "making better", may have been meant. *Quintuplex*: the first five heads of 199.2–6; the sixth is the voluntary affliction of the flesh. Luke 21:34 has "the cares of this life". "Possess our soul": Luke 21:19.
 
-[^19]: **C/T.** *Primum argumentum*: the objection that the highest men of the church would live in tribulation and great misery (188.7–8). *Tribulare* is active; the passive is meant. *Oportet nos ipsos*: a link has perhaps been lost before it, or *nos* stands for *enim* ("for they must themselves be").
+[^19]: **C/T.** *Primum argumentum*: the objection that the highest men of the church would live in tribulation and great misery (188.7–8; LEDGER M15e-4, verified). *Tribulare* is active; the passive is meant. *Oportet nos ipsos*: a link has perhaps been lost before it, or *nos* stands for *enim* ("for they must themselves be").
 
 [^20]: **S.** Matt. 10:24, "The disciple is not above the master"; John 16:20. The Vulgate of Acts 5:41 has *quoniam*, "that they were accounted worthy".
 

@@ -93,7 +93,7 @@ And that he judged civilly is clear, because he did not [judge] according to God
 
 [^16]: **T/C.** *Quo statu*: read *status*. *Concludens finem nequicie*: the judge's false word brings the wickedness of the witnesses to its end.
 
-[^17]: **S/C.** The verse of Matthew is given in the form of the proverb. Jas. 5:4: the hire kept back from the labourers cries out. Of the sins that cry to God the schools commonly count four (LEDGER M16e-2).
+[^17]: **S/C.** The verse of Matthew is given in the form of the proverb. Jas. 5:4: the hire kept back from the labourers cries out. Wyclif names his three in *De civ. dom.* I, ch. 20, p. 145: the murder of Abel, the sin of Sodom, and the unjust withholding of the goods of the poor, this last from James. The schools commonly count four (LEDGER M16e-2, verified; QO02-4).
 
 [^18]: **S.** Augustine defines a lie as a false signification with the will to deceive: *Contra mendacium* 12.26; compare *De mendacio* 4.5 (LEDGER M16e-3). That no one may lie to save the world: LEDGER K03g-4.
 

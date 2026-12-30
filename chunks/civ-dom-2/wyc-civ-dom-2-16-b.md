@@ -63,9 +63,9 @@ In this matter there is a threefold reply. The first is that no [mortal sin]{g:p
 
 [^1]: **C.** *Ex conneccione obtinente*: probably a claim by kinship or marriage, beside descent in line. *De anteriori data*: of rival papal provisions to a benefice, the one with the earlier date.
 
-[^2]: **S/C.** Augustine, *De civitate Dei* XIX.21, where true justice is denied to those who do not serve God (LEDGER M16b-1). The third book is *De civ. dom.* I, ch. 4 (the editor: p. 25). *Deest a gracia*: "is wanting from grace".
+[^2]: **S/C.** Augustine, *De civitate Dei* XIX.21, where true justice is denied to those who do not serve God (PL 41, 648–649; LEDGER M16b-1, verified). The third book is *De civ. dom.* I, ch. 4 (the editor: p. 25). *Deest a gracia*: "is wanting from grace".
 
-[^3]: **S.** *Secundo huius*: not located. Elsewhere in this book "chapter 2" has stood for ch. 11 (an X lost); neither has these words in the chapters searched (LEDGER M16b-2).
+[^3]: **S.** *Secundo huius*: not located in this book. The matter is in *De civ. dom.* I: ch. 30, p. 213, where God sets the later-born Seth, Isaac, Jacob and David over the first-born, and ch. 18, p. 130, where a kingdom is transferred from people to people (Ecclus. 10:8). Elsewhere in this book "chapter 2" has stood for ch. 11 (an X lost); neither has these words in the chapters searched (LEDGER M16b-2, untraced).
 
 [^4]: **C.** *Proximo capitulo*: ch. 15. *Eternarum* agrees with an understood *diviciarum*. *Omnis eorum civilitas*: every civil title to them. *Quamcunque perdicionem*: rather than lose any virtue at all, let the title go.
 
@@ -77,21 +77,21 @@ In this matter there is a threefold reply. The first is that no [mortal sin]{g:p
 
 [^8]: **T.** *Racione tempore* (plate read) cannot be construed. Read *racione temporalium*, "by reason of temporal goods" (our emendation), the matter of the whole passage.
 
-[^9]: **S.** Aristotle, *Nicomachean Ethics* II.9, 1109b4–7: we must drag ourselves to the contrary extreme, as men straighten bent sticks (LEDGER M16b-3). *Aliter … et aliter*: "in one way … in another".
+[^9]: **S.** Aristotle, *Nicomachean Ethics* II.9, 1109b4–7: we must drag ourselves to the contrary extreme, as men straighten bent sticks (LEDGER M16b-3, verified). *Aliter … et aliter*: "in one way … in another".
 
 [^10]: **S/C.** Luke 12:16–21; 16:19–31. *Impertiri*: the passive infinitive hangs loosely on *sufficerent*. *Oppositorum eadem disciplina*: an Aristotelian maxim (LEDGER P08f-4). The threefold doctrine: that they should give, how (215.5), and to whom (216.13).
 
 [^11]: **C.** *Thesaurarii*: the rich man as treasurer of goods not his own; the number shifts between plural and singular. *Tabernacula*: the shelter given to the poor is repaid with a dwelling.
 
-[^12]: **S/C.** *Periti linguarum*: not named. Jerome explains the word as Syriac for riches; its use as a demon's name is a later tradition (LEDGER M16b-4). *Partite*: divided among men.
+[^12]: **S/C.** *Periti linguarum*: not named. Jerome explains the word as Syriac for riches (on Matt. 6:24, PL 26, 44). Closer is Peter the Chanter, *Verbum abbreviatum* (PL 205), on this same verse of Luke: *mammon* "is the name of a demon" and means riches, among other reasons because they "are very badly distributed" (LEDGER M16b-4, verified). *Partite*: divided among men.
 
-[^13]: **T/S.** The number of the chapter is wanting (plate read). *De civ. dom.* I, ch. 20, cites Luke 16:9 for giving to the needy and may be meant. *Michi*, "to me", in the Latin of the verse is a slip and is left out.
+[^13]: **T/S.** The number of the chapter is wanting (plate read). *De civ. dom.* I, ch. 20, cites Luke 16:9 for the duty of giving to the needy, and calls the rich "treasurers" as at 214 here; it is probably meant (LEDGER M16b-6). *Michi*, "to me", in the Latin of the verse is a slip and is left out.
 
 [^14]: **S/T.** 1 Cor. 13:1 (sounding brass) and 15:52 (the last trumpet). *Concinimus* and *hominem ypocrite*: cod. *concinibus* and *homini hypocrite*. *Seculum*: the world, here, not the age.
 
 [^15]: **C.** No *secundo* has gone before; *tercio* may count from the two parts of the verse. *Ministralli*: they are at once the giver and the trumpeter hired to announce him. The reward was the music itself, and nothing better follows it.
 
-[^16]: **S.** The *Opus imperfectum in Matthaeum*, not by Chrysostom, though it went under his name; the editor gives *Opera* VI, 816 (LEDGER M16b-5). *Appropriacioni*: that the alms be the giver's own, for his reward.
+[^16]: **S.** The *Opus imperfectum in Matthaeum*, not by Chrysostom, though it went under his name; the editor gives *Opera* VI, 816 ; it is homily 13 (PG 56, 705), in other words: the alms that displeases God is not the one "seen by men" but the one "done in order to be seen by men" (LEDGER M16b-5, verified). *Appropriacioni*: that the alms be the giver's own, for his reward.
 
 [^17]: **S/C.** Matt. 6:22–23, the evil eye that darkens the whole body. *Intencione*: ablative; *sinistra intencio*, "a left-handed intention", may have been meant. "Will repay thee": Matt. 6:4 joined with Col. 3:3; *Dei absconditi*, Isa. 45:15.
 

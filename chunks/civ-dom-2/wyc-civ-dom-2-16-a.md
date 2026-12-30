@@ -97,7 +97,7 @@ Let the faithful man, then, who writes postils on sacred scripture, consider how
 
 [^12]: **T/S.** Ambrose, *Expositio evangelii secundum Lucam* VII.122 (PL 15), read there. *Licium* is *litium*, "of suits". Ambrose's second sentence differs: *Unde non immerito refutatur hic frater, qui dispensatorem coelestium gestiebat corruptibilibus occupare*, "Hence this brother is not undeservedly refused, who longed to occupy the dispenser of heavenly things with corruptible things." The print is translated.
 
-[^13]: **S.** Bernard, *De consideratione* I (LEDGER M16a-3). Book 5, chapter 8: *De civ. dom.* III, ch. 8, where the same verse of Luke is cited (our 08-d). *Lyncolniensis* is Robert Grosseteste; the work is not named.
+[^13]: **S.** Bernard, *De consideratione* I.6.7 (PL 182, 735–736), where the same verse of Luke is quoted and the power of the Apostles is said to lie "in crimes, not in possessions" (LEDGER M16a-3, verified). Book 5, chapter 8: *De civ. dom.* III, ch. 8, where the same verse of Luke is cited, and after it Grosseteste, with Bernard, on 1 Cor. 6:4 (our 08-d; LEDGER M16a-5, verified). *Lyncolniensis* is Robert Grosseteste. The work is not named here; in Book 5 it is a letter, no. 72\* in Luard's edition, which uses this verse of Luke at p. 209 (LEDGER B08d-5). His letter 23 uses it too (p. 93).
 
 [^14]: **C.** *Sentencias*, CONTEXTUAL: the positions taught; in *sentenciam negativam* it is the sense of the question. *Quis interrogat*: *quis* is taken as the word of the gospel, "who?". It could also be read "he who asks".
 
