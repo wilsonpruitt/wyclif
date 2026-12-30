@@ -85,7 +85,7 @@ And from what was said in the last chapter, a cleric, [as such]{g:ut-sic}, is lo
 
 [^9]: **C.** "Such lordship": what has been brought about by avarice is a remediable sin, and so its fruit can be undone. The apostolic rule: Acts 4:32. The endowment of Constantine is the Donation, D. 96 c. 14.
 
-[^10]: **S/T.** Causa 23 has eight questions, and no eleventh. Loserth's foot has only "Cap. I", without correcting the number; if *XI* stands for *VII* the canon is *Quicunque* (n. 4), on goods held by the kings' laws. *Persone causa*: the manuscript's text has *per se causa*, the margin *persone causa dissoluta*. We take it as the reason, in the person endowed, for which the gift was made (LEDGER M10c-1).
+[^10]: **S/T.** Causa 23 has eight questions, and no eleventh. Loserth's foot has only "Cap. I", without correcting the number; if *XI* stands for *VII* the canon is *Quicunque* (n. 4), on goods held by the kings' laws. *Persone causa*: the manuscript's text has *per se causa*, the margin *persone causa dissoluta*. We take it as the reason, in the person endowed, for which the gift was made. The maxim has not been found in these words; the canonists’ rule that when the cause ceases the effect ceases is near it (LEDGER M10c-1, untraced).
 
 [^11]: **T/C.** *Consequencia*: the text abbreviates *con*ᵃ and the margin *co*ᵛᵃ, which Loserth queries as *consecutiva*. We keep the print, but not our fixed "inference", since no inference has been stated: what is supposed is the case of ¶¶5–6. *Dati domini*: the lords of that case.
 
