@@ -2765,6 +2765,23 @@ otherwise.
 | vacare, vacandi studia | the pursuit of leisure | Gregory; being free for God. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 13, proposed by the translator). |
 | condescendere, condescensio | condescend, condescension | Gregory; without the modern scorn. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 13, proposed by the translator). |
 | forum litigiosum | litigious court | beside forum contenciosum, the contentious court. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 13, proposed by the translator). |
+| iudex evangelicus | evangelical judge | one who judges by Christ's counsel; beside pauper evangelicus. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 14, proposed by the translator). |
+| status divinus | the divine state | the apostolic state of the church, against dotacio. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 14, proposed by the translator). |
+| renunciacio bonorum (triplex) | threefold renunciation | frame of the paragraph; under the renuncciacio row. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 14, proposed by the translator). |
+| primus / secundus / summus gradus renunciandi | first, second, highest degree of renouncing | not the gradus of office. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 14, proposed by the translator). |
+| alternare (in ministerio) | alternate | Paul's turning from work to work. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 14, proposed by the translator). |
+| extrema conclusio | final conclusion | Augustine's word for Luke 14:33. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 14, proposed by the translator). |
+| iudicium consilii / secundum iudicium | the judgement of counsel / the second judgement | counsel and commandment as two sentences of one judge. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 14, proposed by the translator). |
+| deoneracio (bonorum fortune) | being unburdened | opposite of onus. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 14, proposed by the translator). |
+| connotare (print convocare) | connote | of names of office; our emendation. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 14, proposed by the translator). |
+| cassacio (laboris) | cessation | the cassacio row has quashing, which does not fit labour. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 14, proposed by the translator). |
+| lex intrinseca | a law of their own within | with intrinseci insiders. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 14, proposed by the translator). |
+| lex particularis | particular law | against leges communes, common laws. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 14, proposed by the translator). |
+| accomodotarius | borrower | spelling of accomodatarius, tagged there. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 14, proposed by the translator). |
+| ministracio communicativa | sharing ministering | with dominium communicativum. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 14, proposed by the translator). |
+| personalis coaccio | personal compulsion | mark of civil lordship. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 14, proposed by the translator). |
+| glutinare | cement | building figure. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 14, proposed by the translator). |
+| tortores (huius regis) | torturers | the punishing servants of Christ; tagged at the tortor row, which is of the clergy. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 14, proposed by the translator). |
 | insipiens detraccio honoris domini | foolish detraction of the Lord's honour | the treatise's definition of blasphemy; recurs as the book's thesis, worth fixing as a phrase. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | homo peccati | the man of sin | Douay of 2 Thess. 2:3, Wyclif's standing name for antichrist. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | anticristus | Antichrist (capitalised as a name) | no row; capitalisation should be fixed for the volume. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
