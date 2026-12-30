@@ -5,7 +5,7 @@ W=sys.argv[1]; skip=sys.argv[3:] if '--skip' in sys.argv else []
 D='chunks/civ-dom-2/'; t=open(D+f'_verify/RESULTS-{W}.md').read(); ids=set(re.findall(r'\b(\d\d-[a-z]|reg-[a-z])\b',t))
 if '## Text changes' in t:
     for l in t.split('## Text changes')[1].split('\n## ')[0].split('\n'):
-        m=re.match(r'\|[^|]*\| (\S+): "(.*?)" → "(.*?)" \|',l)
+        m=re.match(r'\|[^|]*\| (\S+): "(.*?)" → "(.*?)" \|',l.replace('\\"','"'))
         if not m:
             if l.startswith('| ') and '→' in l: print('BY HAND',l[:200])
             continue
