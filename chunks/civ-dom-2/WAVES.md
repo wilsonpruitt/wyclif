@@ -19,5 +19,5 @@
 - [x] W17: 16-c 16-d 16-e  (3554 words)
 - [x] W18: 16-f 17-a 17-b 17-c  (4222 words)
 - [x] W19: 17-d 17-e 17-f 17-g  (3979 words)
-- [ ] W20: 18-a 18-b 18-c 18-d  (3816 words)
+- [x] W20: 18-a 18-b 18-c 18-d  (3816 words)
 - [ ] W21: 18-e reg-a reg-b  (3100 words)

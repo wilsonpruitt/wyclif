@@ -2752,7 +2752,6 @@ otherwise.
 | persequens, persecutus (at law) | the one who pursues, the one pursued | with the persecucio (lawsuit) row. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 13, proposed by the translator). |
 | pars activa / pars adversa | the acting party / the adverse party | the two sides of a suit. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 13, proposed by the translator). |
 | affeccio proprietarii | the affection of a proprietor | beside affeccio proprietaria. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 13, proposed by the translator). |
-| fucus sophisticus | sophistical dye | a false colouring. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 13, proposed by the translator). |
 | lex quirina, Quirinus | Quirine law, Quirinus | Roman law and its lawgiver, as in Book I. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 13, proposed by the translator). |
 | iudicium speculativum / practicum | speculative / practical judgement | the chapter's division. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 13, proposed by the translator). |
 | iudicium seculare / spirituale / mixtim | secular / spiritual / mixed judgement | division of practical judgement. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 13, proposed by the translator). |
@@ -2868,6 +2867,26 @@ otherwise.
 | in consequenciam duci | be drawn into an inference | be made a precedent. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 19, proposed by the translator). |
 | feretrum (of a dead pope) | bier | the row shrine does not fit. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 19, proposed by the translator). |
 | portentum | portent | of the whirlwind. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 19, proposed by the translator). |
+| insultus / insultans | attack, assault / assailant | of enemies. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 20, proposed by the translator). |
+| in continenti | on the spot | the decretists' limit on repelling force. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 20, proposed by the translator). |
+| moderamen inculpate tutele | the moderation of a blameless defence | canonists' formula; beside the row cum moderamine. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 20, proposed by the translator). |
+| condicionales impossibiles | impossible conditionals | of the future. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 20, proposed by the translator). |
+| corpus activum | active body | the body of one's works, after Matt. 6:22. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 20, proposed by the translator). |
+| radius visualis / irrefracte | visual ray / without refraction | optics; beside angulus incidencie. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 20, proposed by the translator). |
+| scriptura: racio scripture | the reason from scripture | against laws alleged. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 20, proposed by the translator). |
+| nude scribere | merely write | bare writing of the letter of blood. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 20, proposed by the translator). |
+| causa originaliter movens | the cause that originally moves | of the accuser. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 20, proposed by the translator). |
+| clericandus | one who is to be made a cleric | manuscript reading. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 20, proposed by the translator). |
+| causa extrinseca | a cause outside [the church] | set against causa ecclesie. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 20, proposed by the translator). |
+| mandator / mandatorius | the one who commands / the one commanded | Sext 5.4.3. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 20, proposed by the translator). |
+| prosequi (ad penam sanguinis) | pursue | with the persecucio (lawsuit) row. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 20, proposed by the translator). |
+| penes quos residet | with whom resides | of the lords' chief lordship. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 20, proposed by the translator). |
+| innaturalis (of persons) | unnatural | wanting natural affection. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 20, proposed by the translator). |
+| carnificium | butchery | by the row carnifex butcher. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 20, proposed by the translator). |
+| abhominacio | abhorrence | as a penalty, shunning. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 20, proposed by the translator). |
+| auctoritates et exequentes | the authorities and those who carry out | perhaps auctorisantes. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 20, proposed by the translator). |
+| inponere (heresim) homini | impose on a man | charge falsely. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 20, proposed by the translator). |
+| causa Dei / causa hominis | the cause of God / a cause of man | the test of irregularity. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 20, proposed by the translator). |
 | insipiens detraccio honoris domini | foolish detraction of the Lord's honour | the treatise's definition of blasphemy; recurs as the book's thesis, worth fixing as a phrase. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | homo peccati | the man of sin | Douay of 2 Thess. 2:3, Wyclif's standing name for antichrist. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | anticristus | Antichrist (capitalised as a name) | no row; capitalisation should be fixed for the volume. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
