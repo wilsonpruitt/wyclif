@@ -2782,6 +2782,24 @@ otherwise.
 | personalis coaccio | personal compulsion | mark of civil lordship. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 14, proposed by the translator). |
 | glutinare | cement | building figure. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 14, proposed by the translator). |
 | tortores (huius regis) | torturers | the punishing servants of Christ; tagged at the tortor row, which is of the clergy. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 14, proposed by the translator). |
+| iterum nunciare / renuere | announce again / refuse | the two etymological senses of renunciare. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 15, proposed by the translator). |
+| affectus privatus | private affection | Augustine's phrase, beside affeccio privata; one English. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 15, proposed by the translator). |
+| matrem carnalem | mother according to the flesh | against mater ecclesia. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 15, proposed by the translator). |
+| renuncciacio infima / suprema | lowest / highest renunciation | the degrees; beside the gradus renunciandi row. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 15, proposed by the translator). |
+| quaternarius legatorum | the four of envoys | contrition, work, intention, prayer. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 15, proposed by the translator). |
+| statue articuli | the joints of the statue | under the articuli (pedum) row. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 15, proposed by the translator). |
+| dominancia civilis | a civil lording | beside dominium and dominacio; tag not given. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 15, proposed by the translator). |
+| opacitas | opacity | the clay against metal. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 15, proposed by the translator). |
+| racio communitatis / proprietatis | the account of community / of ownership | the ground on which the soul is called one's own. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 15, proposed by the translator). |
+| calix salutaris | chalice of salvation | Douay; salutare salvation, Latin shown. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 15, proposed by the translator). |
+| bonum generis | the good of birth | lineage; not bonum de genere. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 15, proposed by the translator). |
+| martirium quantum ad extrinseca / intrinseca | as to outward / inward things | the frame of the passage. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 15, proposed by the translator). |
+| extensivum / intensissimum | extensive / most intense | of suffering. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 15, proposed by the translator). |
+| persona gravior | a weightier person | of dignity; with gravedo gravity and heaviness. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 15, proposed by the translator). |
+| gratitudo (Dei redimentis) | kindness | God's towards his enemy; the gratitudo row. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 15, proposed by the translator). |
+| numerus circularis | circular number | five, whose powers end in five. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 15, proposed by the translator). |
+| sanguis intercutaneus | the blood beneath the skin | first of the three bloods. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 15, proposed by the translator). |
+| inferior / superior pars racionis | the lower / higher part of reason | scholastic pair. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 15, proposed by the translator). |
 | insipiens detraccio honoris domini | foolish detraction of the Lord's honour | the treatise's definition of blasphemy; recurs as the book's thesis, worth fixing as a phrase. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | homo peccati | the man of sin | Douay of 2 Thess. 2:3, Wyclif's standing name for antichrist. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | anticristus | Antichrist (capitalised as a name) | no row; capitalisation should be fixed for the volume. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
