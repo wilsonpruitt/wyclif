@@ -62,3 +62,4 @@
 - **W10** T 285K; C goes with W11.
 - **W11** T 280K; C (joint W10–11) and B (W9–11 = body-91011) running.
 - **W10, W11 ✅** C 220K, B 146K. **W12** T 274K; its C goes with W13.
+- **W13** T 273K; C joint W12–13 running.

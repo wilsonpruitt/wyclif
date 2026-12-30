@@ -2746,6 +2746,25 @@ otherwise.
 | quinarius metricus | the metrical five | the five verbs of the hexameter. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 12, proposed by the translator). |
 | abbas capitalis | chief abbot | of Christ. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 12, proposed by the translator). |
 | composiciones ordinum | compositions of orders | the putting together of orders. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 12, proposed by the translator). |
+| lex cesarea (neutral) | caesarean law | the approved law of Caesar; the row calls the term pejorative, C note. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 13, proposed by the translator). |
+| clericus cesareus | caesarean cleric | as the prelatus / sacerdos cesarius row; glossed as a half-cleric. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 13, proposed by the translator). |
+| iusticie complecio | the fulfilment of justice | kept apart from iusticie complementum, the full measure of justice. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 13, proposed by the translator). |
+| persequens, persecutus (at law) | the one who pursues, the one pursued | with the persecucio (lawsuit) row. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 13, proposed by the translator). |
+| pars activa / pars adversa | the acting party / the adverse party | the two sides of a suit. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 13, proposed by the translator). |
+| affeccio proprietarii | the affection of a proprietor | beside affeccio proprietaria. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 13, proposed by the translator). |
+| fucus sophisticus | sophistical dye | a false colouring. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 13, proposed by the translator). |
+| lex quirina, Quirinus | Quirine law, Quirinus | Roman law and its lawgiver, as in Book I. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 13, proposed by the translator). |
+| iudicium speculativum / practicum | speculative / practical judgement | the chapter's division. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 13, proposed by the translator). |
+| iudicium seculare / spirituale / mixtim | secular / spiritual / mixed judgement | division of practical judgement. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 13, proposed by the translator). |
+| iudicium privatum / publicum | private / public judgement | the keys, and fraternal correction. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 13, proposed by the translator). |
+| virtualis (theriac) | powerful | our emendation of ritualis; the virtualiter row does not fit a remedy. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 13, proposed by the translator). |
+| retribucio accidentalis | accidental requital | beside premium accidentale, accidental reward. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 13, proposed by the translator). |
+| iterata generacio | generation raised again | the unbelievers raised again; play on in regeneracione. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 13, proposed by the translator). |
+| contemptibilis (1 Cor. 6:4) | contemptible; most despised inside the verse | the comment turns on the bare word. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 13, proposed by the translator). |
+| intrinseci / extrinseci | insiders / outsiders | members of the church and those without. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 13, proposed by the translator). |
+| vacare, vacandi studia | the pursuit of leisure | Gregory; being free for God. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 13, proposed by the translator). |
+| condescendere, condescensio | condescend, condescension | Gregory; without the modern scorn. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 13, proposed by the translator). |
+| forum litigiosum | litigious court | beside forum contenciosum, the contentious court. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 13, proposed by the translator). |
 | insipiens detraccio honoris domini | foolish detraction of the Lord's honour | the treatise's definition of blasphemy; recurs as the book's thesis, worth fixing as a phrase. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | homo peccati | the man of sin | Douay of 2 Thess. 2:3, Wyclif's standing name for antichrist. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | anticristus | Antichrist (capitalised as a name) | no row; capitalisation should be fixed for the volume. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
