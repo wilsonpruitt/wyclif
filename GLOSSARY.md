@@ -2692,6 +2692,21 @@ otherwise.
 | defecare (fontem) | cleanse | the row's refine does not fit a fountain. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 9, proposed by the translator). |
 | casus (a gratificante gracia) | fall | apart from casus, case. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 9, proposed by the translator). |
 | modificare (negacionem) | modify | of a negation in a law. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 9, proposed by the translator). |
+| capit ingenium (oracio) | catches the wit | of a sentence that takes a man in. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 10, proposed by the translator). |
+| ius commissivum | a right that is committed | by God's commission. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 10, proposed by the translator). |
+| opus erogacionis | a work of bounty | such as almsgiving. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 10, proposed by the translator). |
+| commoditas (posse) | convenience | beside honestas, decency. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 10, proposed by the translator). |
+| posse | to be able, can | Latin kept where the word itself is discussed. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 10, proposed by the translator). |
+| conventualis (ecclesia) | conventual church | of a religious house. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 10, proposed by the translator). |
+| iudex deses | idle | as desides of bishops. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 10, proposed by the translator). |
+| modificare (negativas canonis) | modify | give the measure of a negative law. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 10, proposed by the translator). |
+| forum rei | the court of the defendant | the maxim actor sequitur forum rei. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 10, proposed by the translator). |
+| scrinium pectoris | the shrine of his breast | the pope's store of laws. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 10, proposed by the translator). |
+| species specialissime | the most special species | logicians' term, of faults. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 10, proposed by the translator). |
+| verenda | the parts to be revered | Noah's nakedness, Grosseteste's figure. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 10, proposed by the translator). |
+| verbum abbreviatum | short phrase | the proviso with nisi. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 10, proposed by the translator). |
+| citra excommunicacionis sentenciam | short of the sentence | by the citra rows. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 10, proposed by the translator). |
+| obvius (legi Christi) | who goes against | of pontiffs. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 10, proposed by the translator). |
 | insipiens detraccio honoris domini | foolish detraction of the Lord's honour | the treatise's definition of blasphemy; recurs as the book's thesis, worth fixing as a phrase. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | homo peccati | the man of sin | Douay of 2 Thess. 2:3, Wyclif's standing name for antichrist. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | anticristus | Antichrist (capitalised as a name) | no row; capitalisation should be fixed for the volume. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |

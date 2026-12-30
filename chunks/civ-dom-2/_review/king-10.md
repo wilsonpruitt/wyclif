@@ -1,0 +1,19 @@
+- 126.27-31 — Christ's overturning of the chairs signifies that temporal lords should depose such prelates, especially when no one else corrects.
+- 126.31-127.9 — lords have coactive power from God to protect the church, rule subjects and direct failing clerics by proportionate penalties; not to use it is sin.
+- 127.11-24 — the conclusion restated: lords can lawfully and meritoriously take riches from any habitually abusing cleric, from the lowest to the Roman pontiff.
+- 128.14-29 — the same of the whole possessioned church, since the riches were given conditionally and are the lords' own to reclaim.
+- 129.19-22 — by the law of charity, the most common right, temporal lords can correct the defects named.
+- 131.6-10 — lords may not punish a cleric before the threefold reproof; after it, anyone with power ought to.
+- 131.10-28 — the canon Filiis (founder's kin, then the king's ears) agrees with English law, by which his conclusion ought to be practised.
+- 132.1-8 — it belongs to the king to correct a cleric whom the church's judge cannot compel, or when that judge is idle.
+- 132.9-17 — the easiest practice: not to give to unworthy superiors, which is itself a taking-away.
+- 133.14-37 — to deny lay judgement of clerics in every case would do away with the laws of France and England (lay fee, patronage).
+- 134.11-16 — the English customs of suing and punishing clerics are confirmed by the apostolic see, and stand against universal laws.
+- 134.18-27 — appeal in temporal matters to the king only by ancient custom or feudal right; the practice of France.
+- 135.6-15 — a cleric sued before a secular judge shows a defect in the cleric, the bishop or both.
+- 136.3-6 — unless arrest could go before degradation, the English church would be too much disturbed; yet always by a bishop's authority.
+- 136.25-28 — the pope to the queen of England: clerics misusing their privilege to be chastised by lay jurisdiction.
+- 136.29-137.14 — to teach pertinaciously that no lord may take a cleric's goods is a heresy as perilous as the Beghards'.
+- 137.15-138.7 — kings of the new law can chastise pontiffs; lords ought to help possessioned priests by taking their goods.
+- 138.8-31 — the king of England commonly takes temporalities from a delinquent churchman; it can be done well, and both may rejoice in it in heaven.
+- 138.32-139.8 — the lords' taking is just because the law, and the eternal law, dictates it.
