@@ -50,3 +50,4 @@
 - **W1 ✅ 2026-12-29** (01-a…02-b): T 307K, fresh review 152K (5 errors, fixed; card ⛔ line added), B 99K, C 235K. Ours in the English: *membranam* 9.11, *aporiatis* 10.10, *curias* 12.19. Opponent: Binham of St Albans offered as our suggestion (01-a n. 2). reg-a: the MS table has *bufone* for *bubone* (276.2).
 - **W2 ✅** (03-a…04-a): T 293K, B 95K, C 261K. Grosseteste's dead monk = *Dictum* 135 (M03a-6): notes also corrected in apostasia 02-b, fundatione-sectarum 01 (site needs a rebuild + deploy, with the volume).
 - **W3 ✅** (04-b…05-b): T 303K, B 94K, C 319K. Opponent = probably Henry Crumpe (Poole 1888; + 33.8). **W4** T 290K, B 93K.
+- **W4 ✅** C 307K: 19 places mended from Bernard, *Apologia* and Higden. **W5** T 292K.

@@ -2594,6 +2594,27 @@ otherwise.
 | inbrigacio (reipublice) | embroiling | the realm entangled in monks' affairs; no row. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 4, proposed by the translator). |
 | carta caritatis | charter of charity | play on carta and caritas, and on the Cistercian document. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 4, proposed by the translator). |
 | inprovide | without forethought | of his own conclusion; C note. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 4, proposed by the translator). |
+| racio formalis (heretici) | formal account | what makes a heretic a heretic; racio as account, beside racio individui. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 5, proposed by the translator). |
+| divisivus (medicina) | dividing | keeps the play with divisio and heresis. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 5, proposed by the translator). |
+| inductivus (in heresim) | leading into | beside seductivus, leading astray into. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 5, proposed by the translator). |
+| antecedenter comitari | accompany as something going before | error and sin precede heresy; antecedenter is elsewhere of the voluntary. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 5, proposed by the translator). |
+| falsitas ex parte rei | falsity on the side of the thing | against the disposition in the man. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 5, proposed by the translator). |
+| subsannator (Christi) | mocker | no row. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 5, proposed by the translator). |
+| dissimulare (servire) | make a pretence of | beside dissimulacio (peccati) overlooking; C note n. 12. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 5, proposed by the translator). |
+| signa (equivoca) | terms | neither signum sign nor signa stages. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 5, proposed by the translator). |
+| tenuacio, perforacio, spissare (fidei) | thinning, piercing-through, thicken | the shield figure. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 5, proposed by the translator). |
+| conpaccio (seminea) | compactness | faith without gaps. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 5, proposed by the translator). |
+| correpcio resistiva | resisting reproof | beside obediencia resistiva. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 5, proposed by the translator). |
+| ius omagii | the right of homage | the vassal's obligation, from baptism. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 5, proposed by the translator). |
+| lucrum comercii (caritatis) | the gain of the trade | third ground for reproof, after love of God and of neighbour. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 5, proposed by the translator). |
+| peccatum primarium | primary sin | of omission; C note n. 11. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 5, proposed by the translator). |
+| commendacio (retinenda) | a thing entrusted | not praise; C note n. 18, Latin doubt. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 5, proposed by the translator). |
+| vindicare (agros) | claim | not the vindicare row (avenge). Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 5, proposed by the translator). |
+| reductivus (ecclesie ad statum) | which leads back | adjective of the lords' and preachers' work of reform. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 5, proposed by the translator). |
+| prima veritas | the first truth | of Christ. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 5, proposed by the translator). |
+| potestas sophistica (clericorum) | sophistical power | the claimed immunity. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 5, proposed by the translator). |
+| turbativus | disturbing | paired with infectivus. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 5, proposed by the translator). |
+| institucio Cesaris | the institution of Caesar | the endowment, against Christ's institution. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 5, proposed by the translator). |
 | insipiens detraccio honoris domini | foolish detraction of the Lord's honour | the treatise's definition of blasphemy; recurs as the book's thesis, worth fixing as a phrase. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | homo peccati | the man of sin | Douay of 2 Thess. 2:3, Wyclif's standing name for antichrist. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | anticristus | Antichrist (capitalised as a name) | no row; capitalisation should be fixed for the volume. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
