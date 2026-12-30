@@ -145,6 +145,14 @@ no foot-completion pass was needed. ⭐ Lesson: `coord.py`'s duplicate guard com
 (*cristicole* beside *cristicola*) slipped through with a different rendering; and `chapters.py` drops a mid-chapter
 `## ` rubric from the Latin (270.23).
 
+**Measured on *De civili dominio* II (2026-12-30, in session):** 283 pp., ~80k Latin words, 76 chunks (18 chapters and the MS table
+of chapters). Agent tokens, per-agent reports, coordinator not counted: Latin, translation (21 waves, Opus) and per-wave checks ≈ 14.1M;
+close-out ≈ 1.7M (one plain reading of every chunk but 01-a, reviewed after wave 1: 3 batches Sonnet 0.41M, the rest
+Opus ≈ 1.4M, incl. one batch read by both; ≈ 23k per chunk). **Total
+≈ 16.0M ≈ 56k per page.** ⭐ Lesson: the plain "errors and unreadable sentences only" reading (`chunks/civ-dom-2/REVIEW-PROMPT.md`) covers a
+WHOLE volume for less than the four-class reading of its 16–18 longest chunks; use it. Sonnet and Opus each found one slip in the same six chunks,
+a different one each. ⭐ Compare the MS table of chapters with the text: it showed a passage of ch. 18 lost at 259.22.
+
 **Measured on *De fundatione sectarum* (*Polemical Works* I, tract 1; 2026-12-29, in session):** 68 pp., 12,773 Latin words,
 17 chunks. Agent tokens (per-agent reports), coordinator not counted: B+ transcription (7 Sonnet) ≈ 0.89M; translation (5 waves,
 Opus) ≈ 1.44M; connectives (Sonnet, 2 runs) ≈ 0.23M; ledger check (Opus, once, 64 rows) ≈ 0.33M. **Total ≈ 2.9M ≈ 43k per page
