@@ -63,7 +63,7 @@ Nor does the second sophism avail, that what is intended is not vengeance on the
 
 [^4]: **T/S.** Matt. 12:18–20. The print has *invitabit*, "he shall invite judgement to the Gentiles", for the Vulgate’s *nunciabit*, and *non contendet, clamabit*, where the Vulgate has *neque clamabit*; both are mended from the verse. At 263.3 the editor would read *educet*, as in Isaiah.
 
-[^5]: **S.** "Lincoln" is Grosseteste, bishop of Lincoln; which saying is meant is not told (LEDGER M18b-3).
+[^5]: **S.** "Lincoln" is Grosseteste, bishop of Lincoln; probably his Letter 23, which Wyclif joins with Bernard’s words in Book III, ch. 19 (p. 397): the princes of the church use the spiritual sword themselves, but the material "by the hand and ministry of secular princes" (Luard, pp. 90–91; LEDGER M18b-3).
 
 [^6]: **S.** *De consideratione* IV.3.7 (LEDGER M18b-4). In Bernard it is Eugenius who objects that he is told to feed dragons and scorpions, not sheep. Between the two sentences quoted Bernard allows that the material sword too is the pope’s, to be drawn "perhaps at your nod, though not by your hand", for the church and not by it. "Namely the word" is Wyclif’s.
 

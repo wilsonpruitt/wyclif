@@ -76,3 +76,4 @@
 - **W20** T 287K; C goes with W21.
 - **W21** T 250K. All 72 chunks translated. Running: C joint W20–21, B W18–21 (body-18192021). Then close-out.
 - **Close-out reading** (REVIEW-PROMPT.md § R2). Sonnet R1, R6, R10 (18 chunks, 407K): 5 rows, all right. Opus control on R6 (135K): 1 row, a different one. Rest by Opus: R2 05a-06c · R3 07a-08c · R4 09a-10b · R5 10c 10d 11a 12d 12e 13a · R7 13b-14a · R8 14b-15a · R9 15b 16d 16e 16f 17a 17b · R11 17c-18a · R12 18b-reg-b.
+- **W20, W21 ✅** C joint. All source checks closed.

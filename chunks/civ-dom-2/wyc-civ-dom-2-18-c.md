@@ -49,7 +49,7 @@ Secondly it is to be noted that whoever loves a temporal [lordship]{g:dominium} 
 
 ## Notes
 
-[^1]: **T/C.** The print has *clericis*, "for clerics". The manuscript has *clericandis*, "for those to be made clerics", which the maxim needs, and we follow it: an impediment may bar a marriage not yet contracted and yet not undo one already made. The maxim commonly has *dirimunt*, "break off"; the print has *diminuunt*, "lessen" (LEDGER M18c-1).
+[^1]: **T/C.** The print has *clericis*, "for clerics". The manuscript has *clericandis*, "for those to be made clerics", which the maxim needs, and we follow it: an impediment may bar a marriage not yet contracted and yet not undo one already made. The maxim commonly has *dirimunt*, "break off"; the print has *diminuunt*, "lessen" (so X 2.24.25 and the gloss at the opening of C. 27 q. 1; LEDGER M18c-1).
 
 [^2]: **C.** *Non videtur … quin licet*: if the one is lawful, no reason appears why the other is not.
 
@@ -73,7 +73,7 @@ Secondly it is to be noted that whoever loves a temporal [lordship]{g:dominium} 
 
 [^12]: **C/T.** *Innaturales*: wanting in natural affection. No verb is printed in the last clause; "is" is our supply. He puts the saying in the mouth of another, "if anyone dared".
 
-[^13]: **S.** By Wyclif’s count the fifth book is Book III of this work. Its chapter 25 was not found to treat of this; the manuscript’s margin has *8mi*, "of the eighth" (LEDGER M18c-6).
+[^13]: **S.** By Wyclif’s count the fifth book is Book III of this work. Its chapter 25, on original sin, does not treat of this; chapter 21 does (pp. 447–453), where prelates who hang thieves must act through laymen who serve the temporal lord. *XXV* is therefore probably a slip for *XXI*; the number is left as printed. The *8mi* of the manuscript’s margin stands three lines lower, beside *Bonifacii octavi*, and seems to belong there: "of the eighth" (LEDGER M18c-6).
 
 [^14]: **S.** *Sext* 3.24.3 (LEDGER M18c-4), under the title "That clerics or monks are not to entangle themselves in secular dealings".
 

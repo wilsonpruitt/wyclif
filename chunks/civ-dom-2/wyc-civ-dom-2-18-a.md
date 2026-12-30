@@ -59,7 +59,7 @@ And under this [disguise]{g:fucus} the [clergy]{g:ecclesiastici} [cloak]{g:palli
 
 [^8]: **T.** The manuscript has *arguente*, corrected by the editor. *Ista depressio* answers *deprimemur* at the end of the last paragraph.
 
-[^9]: **T/S.** The print has *in patriam*: the wrong "has slipped into the homeland". That is a reader’s correction in the manuscript’s margin; the text has *in preteritum*, "into the past", which gives the reason the sentence needs, and we follow it. "With the moderation of a blameless defence" is the canonists’ formula, as in X 5.12.18 (LEDGER M18a-1).
+[^9]: **T/S.** The print has *in patriam*: the wrong "has slipped into the homeland". That is a reader’s correction in the manuscript’s margin; the text has *in preteritum*, "into the past", which gives the reason the sentence needs, and we follow it. "With the moderation of a blameless defence" is the canonists’ formula, as in X 5.12.18, *Significasti*, of Innocent III: "not to take vengeance, but to drive off the wrong" (LEDGER M18a-1).
 
 [^10]: **C.** *Fucus* (CONTEXTUAL): the colour put on a bad case, here with *palliant*, "cloak". *Ecclesiastici* (CONTEXTUAL) are the clergy.
 
