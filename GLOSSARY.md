@@ -2728,6 +2728,24 @@ otherwise.
 | politica (legis Christi) | polity | the constitution of the commonwealth. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 11, proposed by the translator). |
 | institucio primaria / cesarea | first / caesarean institution | by the institucio Cesaris row. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 11, proposed by the translator). |
 | fucus gentilis | a pagan pretence | by the fucus and gentilitas rows. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 11, proposed by the translator). |
+| pro semper / semper (obligare) | for always / always | the row pro semper obligans gives binding always, which loses the distinction made here; C note. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 12, proposed by the translator). |
+| interpellacio, interpellatus (for interpol-) | interruption, interrupted | spelling of the interpolatus row, of breaks in an act. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 12, proposed by the translator). |
+| remissio (gracie) | remission (slackening) | the remitti / intendi family, not forgiveness; C note. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 12, proposed by the translator). |
+| obligacior | more bound | comparative of obligatus. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 12, proposed by the translator). |
+| deobligare | release from the obligation | as its row, once shortened to release. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 12, proposed by the translator). |
+| inpeccacio | not-sinning | beside inpeccabilitas impeccability. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 12, proposed by the translator). |
+| deessencia | want | of the doctorate, martyrdom, virginity; beside deesse lacking-being. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 12, proposed by the translator). |
+| sabbatismus | sabbath-rest | Douay a day of rest, given in the note. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 12, proposed by the translator). |
+| mediocres | men of the middling sort | against eroyci; beside mediocritas the mean. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 12, proposed by the translator). |
+| excidere | fall away | of virtue; at 156.38 emended to excedere, exceed. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 12, proposed by the translator). |
+| effectualis retribucio | effectual requital | good returned to enemies in deed. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 12, proposed by the translator). |
+| conpescencia | restraint | of words and oaths. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 12, proposed by the translator). |
+| exemplans conformitas | exemplary conformity | of deed to word. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 12, proposed by the translator). |
+| duplicitas (vestium) | doubleness | the two coats and the double life; the duplicitas doctrine row extended. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 12, proposed by the translator). |
+| sculptura (in corpore) | cut | of a body's build, by the sculptura row. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 12, proposed by the translator). |
+| quinarius metricus | the metrical five | the five verbs of the hexameter. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 12, proposed by the translator). |
+| abbas capitalis | chief abbot | of Christ. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 12, proposed by the translator). |
+| composiciones ordinum | compositions of orders | the putting together of orders. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 12, proposed by the translator). |
 | insipiens detraccio honoris domini | foolish detraction of the Lord's honour | the treatise's definition of blasphemy; recurs as the book's thesis, worth fixing as a phrase. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | homo peccati | the man of sin | Douay of 2 Thess. 2:3, Wyclif's standing name for antichrist. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | anticristus | Antichrist (capitalised as a name) | no row; capitalisation should be fixed for the volume. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |

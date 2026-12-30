@@ -45,7 +45,7 @@ And the likeness is clear from chapters 40 and 41, where it is shown that by the
 
 [^7]: **S/G.** *De civili dominio* I, ch. 9 (the editor: pp. 60 ff.; our civ-dom-1 09-a), on the just man's lordship of the whole world. *Addicit* is taken as *adicit*, "adds": the same spelling stands for *adicere* at 145.35, "add to his stature one cubit". In its own sense *addicit* would be "assigns". Human confirmation adds no true lordship; charity adds the whole.
 
-[^8]: **S/T.** The words are those of Book I, ch. 37, pp. 265–266: lords can take riches from an abusing church "however much they may have been confirmed to it by human traditions". So VII here is most likely XXXVII, as elsewhere in this book, and *tercia* may be *tercii*, "of the third [book]", Book I being third in the *Summa* (LEDGER M12e-1). The editor refers to p. 67 above, which only recalls that chapter.
+[^8]: **S/T.** The words are those of Book I, ch. 37, pp. 265–266: lords can take riches from an abusing church "however much they may have been confirmed to it by human traditions". So VII here is most likely XXXVII, as elsewhere in this book, and *tercia* may be *tercii*, "of the third [book]", Book I being third in the *Summa* (LEDGER M12e-1, verified for the chapter). The opening of this book (1.2) names chapter 37 in full and gives the same clause with "human laws", as here. The editor refers to p. 67 above, which only recalls that chapter.
 
 ## Transcription notes
 

@@ -79,7 +79,7 @@ But other conditions, when they are added, are unstable, useless, dishonourable;
 
 [^9]: **S/C.** *De civili dominio* I, ch. 1, pp. 4–5: the unjust man, "whatever he does, whether sleeping or eating or doing any work good in its kind", sins continually. *Remissius*: in a lower degree, the opposite of *intense*. To leave the good work undone would be one sin more grave; to do it ill is a greater number of lesser ones.
 
-[^10]: **S/C.** 2 Cor. 5:21, "Him, who knew no sin, he hath made sin for us"; the gloss "a sacrifice for sin" is an old one (LEDGER M12d-3). Wyclif refuses to call the outward work itself a sin: if it were, the same work would be at once sin and merit. *Loquentes de peccato formaliter*: those who take "sin" for what makes a sin to be sin.
+[^10]: **S/C.** 2 Cor. 5:21, "Him, who knew no sin, he hath made sin for us"; the gloss "a sacrifice for sin" is Augustine’s (PL 38, 745, *id est, sacrificium pro peccato*; *On John* 41.5) and in the ordinary gloss (PL 114, 559C; LEDGER M12d-3, verified). Wyclif refuses to call the outward work itself a sin: if it were, the same work would be at once sin and merit. *Loquentes de peccato formaliter*: those who take "sin" for what makes a sin to be sin.
 
 [^11]: **C/T.** The privation is active in him who deprives and passive in him who is deprived; the liability is the being bound to punishment. All three are just, as God's judgement on the sinner; so sin itself must be the falling-short that goes before them. *Passionatis* is dative, "for those subject to passion"; perhaps *passionaliter*, "as an attribute [of sin]". The first defective substance is Lucifer.
 
@@ -91,7 +91,7 @@ But other conditions, when they are added, are unstable, useless, dishonourable;
 
 [^15]: **C.** *Potestas* and *potencia* are both "power" here, moral and natural. *Maior composicio*: a natural power is the more composite and yet is one for both effects, so all the more the moral. *Sentencia*, CONTEXTUAL: the position taught. The laws are the canons of the earlier part of this chapter and of chapter 11.
 
-[^16]: **S/T/C.** In Roman law a sale may be rescinded where the seller has had less than half the just price (Cod. 4.44.2; LEDGER L34a-2); for "the fourth part" we know no place (LEDGER M12d-2). "And his borrower" reads *et suum* for the print's *ut suum*, since *inter* needs two terms (our emendation). The goods are lent under a condition; the abuser has broken it, and they return to the church.
+[^16]: **S/T/C.** In Roman law a sale may be rescinded where the seller has had less than half the just price (Cod. 4.44.2; LEDGER L34a-2); for "the fourth part" we know no place, and the Decretals too have the half (X 3.17.3 and 6; LEDGER M12d-2, untraced). "And his borrower" reads *et suum* for the print's *ut suum*, since *inter* needs two terms (our emendation). The goods are lent under a condition; the abuser has broken it, and they return to the church.
 
 [^17]: **C.** *Annuatim* is Loserth's; the manuscript has *imminati*. The first example is dishonourable since it makes a gift a sale at a rent. The second is only incomplete: "that I may be saved" is no condition God has promised to keep unless the giver also lives well.
 

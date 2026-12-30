@@ -77,7 +77,7 @@ And the second part is clear of priests who [consecrate]{g:conficere} and minist
 
 [^2]: **S/C.** X 5.39.35, Innocent III to the bishop of London (Friedberg ii; LEDGER M12c-1). *Citra*: without falling under the sentence that the canon *Si quis suadente* lays on those who strike clerics. *Hoc facere* (135.31) is the arrest and punishment; the decretal's mandate from the prelate is what Wyclif means by "the authority of a bishop".
 
-[^3]: **S/T.** X 5.39.25 *In audientia* (Friedberg ii; LEDGER M12c-1). "For this reply" is the decretal's *huic responso*; the print has *hoc responso*, "by this reply". Friedberg has "briefly" for *taliter*. The matron in a harlot's dress is from Roman law, Digest 47.10.15.15 (LEDGER M12c-2). *Committit in ipsam*: the maxim used of the law in 08-c n. 2.
+[^3]: **S/T.** X 5.39.25 *In audientia* (Friedberg ii; LEDGER M12c-1). "For this reply" is the decretal's *huic responso*; the print has *hoc responso*, "by this reply". Friedberg has "briefly" for *taliter*. The matron in a harlot's dress is from Roman law, Digest 47.10.15.15, where Ulpian says that he who accosts her offends "much less" (LEDGER M12c-2, verified). *Committit in ipsam*: the maxim used of the law in 08-c n. 2.
 
 [^4]: **S/T.** X 5.33.27 (Friedberg ii; LEDGER M12c-1), to a former queen of England: lettered men caught in misdeeds put on the tonsure to escape her jurisdiction, and the pope "has with even mind thought it to be tolerated" that she use it against them; hence "by the tolerance". The title's *privilegiorum* is a slip for *privilegiatorum*. "To the queen" is Loserth's; the manuscript has *regno Anglie*, "to the kingdom of England".
 

@@ -69,7 +69,7 @@ The [assumption]{g:assumptum} is clear, Matt. 5:39: "If one strike thee on the r
 
 [^4]: **T/S.** The verse is Matt. 6:31, not 34. The print has *circa* with nothing after it (plate, 146.8); the foot, on this line, gives *media necessaria*, and we supply "[the necessary means]" from it. The argument *a maiori*: if one may not be anxious even for food, still less for lawsuits over more than one needs.
 
-[^5]: **G/S.** *Sollicitudo* and *sollicitus* are "solicitude" and "solicitous" throughout, scripture included; the Douay has "careful" (Eph. 4:3; Luke 10:41), "care" (1 Pet. 5:7) and "carefulness" (Rom. 12:8). In Eph. 4:3 the Vulgate has "the unity of the Spirit". 1 Cor. 7:32–33 is shortened. The doctors of the threefold division are not named (LEDGER M13a-1).
+[^5]: **G/S.** *Sollicitudo* and *sollicitus* are "solicitude" and "solicitous" throughout, scripture included; the Douay has "careful" (Eph. 4:3; Luke 10:41), "care" (1 Pet. 5:7) and "carefulness" (Rom. 12:8). In Eph. 4:3 the Vulgate has "the unity of the Spirit". 1 Cor. 7:32–33 is shortened. The doctors of the threefold division are not named, and the division was not found in Migne’s Latin fathers or in the *Catena aurea* (LEDGER M13a-1, untraced).
 
 [^6]: **C/S.** *Causa uxoracionis illicite*: the reason why a cleric's marriage is unlawful; less well, "the cause of an unlawful marriage". 1 Cor. 7:29 and 32: in Paul the second sentence opens a new matter (*Volo autem*); Wyclif makes it the cause of the first. *Utrumque … bene fieri*: neither marriage nor care of the world is evil of its kind, so the comparison turns on which is more forbidden.
 
@@ -85,7 +85,7 @@ The [assumption]{g:assumptum} is clear, Matt. 5:39: "If one strike thee on the r
 
 [^12]: **C/T.** "Avoid" is *vita*, our emendation; the print has *vide*, "look at", which destroys nothing. *Previa sollicitudo*: care that runs ahead of the need. The two ways are care for too much, and care for enough but too soon.
 
-[^13]: **S.** Matt. 6:34. The gloss is not found in these words (LEDGER M13a-2); a commentary on Matthew printed among the works of Anselm of Laon has the same thought: the days of Adam are full of miseries after sin, and "the time to come will of itself bring solicitude and labour enough" (PL 162). *Malicia*, "evil", is the hardship of the day.
+[^13]: **S.** Matt. 6:34. The gloss is not found in these words, neither in the ordinary gloss as Migne prints it nor in the *Catena aurea* (LEDGER M13a-2, untraced); it may be the interlinear gloss; a commentary on Matthew printed among the works of Anselm of Laon has the same thought: the days of Adam are full of miseries after sin, and "the time to come will of itself bring solicitude and labour enough" (PL 162, 1313C). *Malicia*, "evil", is the hardship of the day.
 
 [^14]: **C.** *Declinacio … declinare* is a play: in that court one turns aside from right intention, so one should turn aside from the court. The syllogism has *Cum … obligantur* as major and *sed … prohibetur* as minor; "the assumption" of the next paragraph is this minor.
 

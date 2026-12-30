@@ -61,7 +61,7 @@ Nor does it seem to me to be permitted to temporal lords, before such a threefol
 
 ## Notes
 
-[^1]: **T/S.** *Capitulo III. a. q.* is so in the manuscript, as the editor's foot says, and in the print (read on the plate). The conclusion is that of Book I, chapter 37 (*capitulo tricesimo septimo*, 1.2, our 01-a), and the figures are probably a ruin of that number (LEDGER M12a-1). There it is said of "any community or person of the church" habitually abusing riches; here of "any cleric whatever". The chapter's stress falls on "can" and "habitually", explained in turn below.
+[^1]: **T/S.** *Capitulo III. a. q.* is so in the manuscript, as the editor's foot says, and in the print (read on the plate). The conclusion is that of Book I, chapter 37 (*capitulo tricesimo septimo*, 1.2, our 01-a), and the figures are probably a ruin of that number (LEDGER M12a-1, verified for the chapter). There it is said of "any community or person of the church" habitually abusing riches; here of "any cleric whatever". The chapter's stress falls on "can" and "habitually", explained in turn below.
 
 [^2]: **C.** *Tyriaca*: the compound antidote, of many ingredients, against the bite of beasts; hence it is God who "compounds" it, and the ingredients are eternal truths. *Vulpinorum sophismatum*: cf. "the little foxes that destroy the vines", Cant. 2:15. *Potentatui*: taken as the ruling power that wields it.
 
@@ -71,7 +71,7 @@ Nor does it seem to me to be permitted to temporal lords, before such a threefol
 
 [^5]: **C.** The subject shifts from the single lord (*iniuriatur*) to the lords (*prosunt*). *Complementum iusticie* is the lawyers' phrase for justice done in full. The cleric is not wronged, because he has by his sin lost the title to what is taken.
 
-[^6]: **T/S.** C. 22 q. 2 c. 15 (PL 187, 1135D–1136A), from Augustine's *Against Lying*, not *On Lying* (LEDGER M12a-2). "Of men" is the manuscript's margin (*hominum*) and the canon; the print's *anime* would give "the temporal salvation of the soul". The canon goes on that a man should reckon he has nothing he can do, when he cannot help except by sinning. The gloss's references: X 1.3.13; C. 8 q. 1; *De penit.* D. 2; Digest 28.7.15 and 50.16.125 (the editor's foot for the two last; LEDGER M12a-3).
+[^6]: **T/S.** C. 22 q. 2 c. 15 (PL 187, 1135D–1136A), from Augustine's *Against Lying*, not *On Lying* (LEDGER M12a-2). "Of men" is the manuscript's margin (*hominum*) and the canon; the print's *anime* would give "the temporal salvation of the soul". The canon goes on that a man should reckon he has nothing he can do, when he cannot help except by sinning. The gloss's references: X 1.3.13; C. 8 q. 1; *De penit.* D. 2; Digest 28.7.15 and 50.16.125 (LEDGER M12a-3, verified). The gloss stands at the canon’s words *quod potest*, and Wyclif copies it closely.
 
 [^7]: **C/T.** *Oracio enim capit ingenium*: the editor marks *ingenium* as the manuscript's word, without mending it. We take it as "catches the wit", of a sentence that plays the sophist and takes a man in: what is done by special right is done by right. If *non* had been lost, it would be "the wit does not take in the sentence that …", which comes to the same.
 
@@ -87,7 +87,7 @@ Nor does it seem to me to be permitted to temporal lords, before such a threefol
 
 [^13]: **S/C.** 1 Cor. 9:18, "that I abuse not my power in the gospel". *Abutitur*: any use in mortal sin is misuse, so that the bare word would cover every sinner; hence the restriction to *habitual* abuse in the next paragraph. *Ab eis … creatori*: creatures lose the perfection that good use would give them, and the Creator the discipline owed him.
 
-[^14]: **T/S.** Aristotle, *Nicomachean Ethics* I.7, 1098a18; the number XX is a slip for I (LEDGER M12a-4). The print has *nec opera mala unum opus malum vel bonum*; we leave out *opera mala*, "bad works", as a false start. The sentence on the rooted sinner has no main verb; "[it is brought in]" is ours. *Dispositum*: in a disposition only, which is not yet a habit (cf. 122.35, our 11-c n. 1).
+[^14]: **T/S.** Aristotle, *Nicomachean Ethics* I.7, 1098a18; the number XX is a slip for I (LEDGER M12a-4, verified). The print has *nec opera mala unum opus malum vel bonum*; we leave out *opera mala*, "bad works", as a false start. The sentence on the rooted sinner has no main verb; "[it is brought in]" is ours. *Dispositum*: in a disposition only, which is not yet a habit (cf. 122.35, our 11-c n. 1).
 
 [^15]: **S/T.** C. 16 q. 7 c. 31, from the ninth council of Toledo (PL 187, 1054A–B; LEDGER M12a-5). "Attempts" is the canon's *tentet* and the manuscript's *temptet*, against Loserth's *contemptet*, "scorns": the case is of a bishop who himself robs the church. "As if" is the canon's *quasi*; the print has *quin si*. The canon speaks of a *commonicio*, a warning, held in an honourable meeting; *convencione* may mean that.
 
