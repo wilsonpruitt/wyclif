@@ -1,0 +1,29 @@
+pos	rule	forms	support	voters	resolution
+35	R2	latinworks05wycl=kt | decivilidominio0002ioha=et | fordham=et		3	accept
+76	R3	latinworks05wycl=1 | decivilidominio0002ioha=1 | fordham=i		3	plate
+130	R5	latinworks05wycl=homi | decivilidominio0002ioha=homi | fordham=homi		3	plate
+131	R5	latinworks05wycl=cidio | decivilidominio0002ioha=cidio | fordham=cidio		3	plate
+192	R3	latinworks05wycl=mimicum | decivilidominio0002ioha=inimicum | fordham=inimicum		3	plate
+279	R5	latinworks05wycl=innaturales | decivilidominio0002ioha=innaturales | fordham=innaturales		3	plate
+283	EDGE	latinworks05wycl=2		1	accept
+284	EDGE	latinworks05wycl=cod		1	accept
+285	EDGE	latinworks05wycl=ecclesia		1	accept
+286	EDGE	latinworks05wycl=3		1	accept
+287	THIN	latinworks05wycl=plnralior		1	plate
+288	EDGE	latinworks05wycl=4		1	accept
+289	EDGE	latinworks05wycl=in		1	accept
+290	EDGE	latinworks05wycl=mar		1	accept
+291	EDGE	latinworks05wycl=ecclesia		1	accept
+292	EDGE	latinworks05wycl=perturbacio		1	accept
+293	EDGE	latinworks05wycl=in		1	accept
+294	EDGE	latinworks05wycl=clero		1	accept
+295	EDGE	latinworks05wycl=unde		1	accept
+296	EDGE	latinworks05wycl=originatur		1	accept
+297	EDGE	latinworks05wycl=7		1	accept
+298	EDGE	latinworks05wycl=cod		1	accept
+299	EDGE	latinworks05wycl=uaticinum		1	accept
+300	EDGE	latinworks05wycl=8		1	accept
+301	EDGE	latinworks05wycl=quarto		1	accept
+302	EDGE	latinworks05wycl=91		1	accept
+303	EDGE	latinworks05wycl=cod		1	accept
+304	EDGE	latinworks05wycl=mandato		1	accept

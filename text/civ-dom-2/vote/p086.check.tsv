@@ -1,0 +1,13 @@
+pos	rule	forms	support	voters	resolution
+28	R5	latinworks05wycl=sentencient | decivilidominio0002ioha=sentencient | fordham=sentencient		3	plate
+36	R2	latinworks05wycl=deposuissent | decivilidominio0002ioha=dec | fordham=deposuissent		3	accept
+45	R4	latinworks05wycl=cumu | decivilidominio0002ioha=cumulandi | fordham=cumu		3	plate
+46	DEL	latinworks05wycl=i | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+47	R6	latinworks05wycl=landi | decivilidominio0002ioha=∅ | fordham=landi		3	plate
+56	R3	latinworks05wycl=qua | decivilidominio0002ioha=sed | fordham=sed		3	plate
+57	INS	quia	2	3	accept
+136	R3	latinworks05wycl=consideracione | decivilidominio0002ioha=consideracioue | fordham=consideracione		3	plate
+211	R5	latinworks05wycl=hiis | decivilidominio0002ioha=hiis | fordham=hiis		3	plate
+236	R2	latinworks05wycl=15 | decivilidominio0002ioha=15 | fordham=i5		3	accept
+239	R3	latinworks05wycl=indicat | decivilidominio0002ioha=iudicat | fordham=iudicat		3	plate
+257	R4	latinworks05wycl=iii | decivilidominio0002ioha=iii | fordham=iiio		3	plate

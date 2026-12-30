@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks05wycl=inquit		1	accept
+1	THIN	latinworks05wycl=meiun		1	plate
+15	R5	latinworks05wycl=martiriorum | decivilidominio0002ioha=martiriorum | fordham=martiriorum		3	plate
+67	R5	latinworks05wycl=persequutus | decivilidominio0002ioha=persequutus | fordham=persequutus		3	plate
+77	R5	latinworks05wycl=assint | decivilidominio0002ioha=assint | fordham=assint		3	plate
+106	DEL	latinworks05wycl=r | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+128	R5	latinworks05wycl=multiplicitur | decivilidominio0002ioha=multiplicitur | fordham=multiplicitur		3	plate
+129	R5	latinworks05wycl=persequutus | decivilidominio0002ioha=persequutus | fordham=persequutus		3	plate
+179	R5	latinworks05wycl=iesus | decivilidominio0002ioha=iesus | fordham=iesus		3	plate
+197	R3	latinworks05wycl=ghristus | decivilidominio0002ioha=christus | fordham=christus		3	plate
+267	R5	latinworks05wycl=continuissimum | decivilidominio0002ioha=continuissimum | fordham=continuissimum		3	plate
+299	R5	latinworks05wycl=tren | decivilidominio0002ioha=tren | fordham=tren		3	plate
+301	R2	latinworks05wycl=12 | decivilidominio0002ioha=12 | fordham=i2		3	accept
+310	R5	latinworks05wycl=pe | decivilidominio0002ioha=pe | fordham=pe		3	plate

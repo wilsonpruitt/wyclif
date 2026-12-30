@@ -1,0 +1,10 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks05wycl=auguctinus		1	plate
+32	R3	latinworks05wycl=sei | decivilidominio0002ioha=wr | fordham=sed		3	plate
+40	DEL	latinworks05wycl=i | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+56	R5	latinworks05wycl=illuduerbum | decivilidominio0002ioha=illuduerbum | fordham=illuduerbum		3	plate
+180	R5	latinworks05wycl=deterguntur | decivilidominio0002ioha=deterguntur | fordham=deterguntur		3	plate
+250	R5	latinworks05wycl=neccessitates | decivilidominio0002ioha=neccessitates | fordham=neccessitates		3	plate
+263	R5	latinworks05wycl=postposicio | decivilidominio0002ioha=postposicio | fordham=postposicio		3	plate
+269	R5	latinworks05wycl=renuncciacio | decivilidominio0002ioha=renuncciacio | fordham=renuncciacio		3	plate
+304	R2	latinworks05wycl=i2 | decivilidominio0002ioha=32 | fordham=32		3	accept

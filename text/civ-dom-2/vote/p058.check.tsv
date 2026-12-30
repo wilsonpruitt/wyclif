@@ -1,0 +1,25 @@
+pos	rule	forms	support	voters	resolution
+20	INS	ius	2	3	accept
+23	R5	latinworks05wycl=hiis | decivilidominio0002ioha=hiis | fordham=hiis		3	plate
+34	R5	latinworks05wycl=hiis | decivilidominio0002ioha=hiis | fordham=hiis		3	plate
+43	HEAD	CAPITULUM SEPTIMUM.			plate
+45	R2	latinworks05wycl=gum | decivilidominio0002ioha=cum | fordham=cum		3	accept
+69	R5	latinworks05wycl=enucleacione | decivilidominio0002ioha=enucleacione | fordham=enucleacione		3	plate
+112	R5	latinworks05wycl=sermocinalis | decivilidominio0002ioha=sermocinalis | fordham=sermocinalis		3	plate
+114	R5	latinworks05wycl=operalis | decivilidominio0002ioha=operalis | fordham=operalis		3	plate
+120	R4a	latinworks05wycl=hns | decivilidominio0002ioha=hiis | fordham=hiis		3	accept
+138	R3	latinworks05wycl=rides | decivilidominio0002ioha=fides | fordham=fides		3	plate
+150	R5	latinworks05wycl=x | decivilidominio0002ioha=x | fordham=x		3	plate
+231	R5	latinworks05wycl=diciter | decivilidominio0002ioha=diciter | fordham=diciter		3	plate
+254	INS	a	2	3	accept
+261	R5	latinworks05wycl=lyn | decivilidominio0002ioha=lyn9 | fordham=lyn		3	plate
+262	THIN	latinworks05wycl=ln | decivilidominio0002ioha=in		2	plate
+263	EDGE	latinworks05wycl=marg | decivilidominio0002ioha=marg		2	accept
+264	EDGE	latinworks05wycl=heresis | decivilidominio0002ioha=heresis		2	accept
+265	EDGE	latinworks05wycl=quid | decivilidominio0002ioha=quid		2	accept
+266	EDGE	latinworks05wycl=et | decivilidominio0002ioha=et		2	accept
+267	EDGE	latinworks05wycl=satis | decivilidominio0002ioha=satis		2	accept
+268	EDGE	latinworks05wycl=late | decivilidominio0002ioha=late		2	accept
+269	EDGE	latinworks05wycl=12 | decivilidominio0002ioha=12		2	accept
+270	EDGE	latinworks05wycl=cod | decivilidominio0002ioha=cod		2	accept
+271	THIN	latinworks05wycl=lymcon | decivilidominio0002ioha=lymcon		2	plate

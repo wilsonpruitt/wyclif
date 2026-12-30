@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+13	R5	latinworks05wycl=condicionatum | decivilidominio0002ioha=condicionatum | fordham=condicionatum		3	plate
+25	DEL	latinworks05wycl=is | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+32	R5	latinworks05wycl=indispensabili | decivilidominio0002ioha=indispensabili | fordham=indispensabili		3	plate
+42	R3	latinworks05wycl=sei | decivilidominio0002ioha=sed | fordham=sed		3	plate
+44	R3	latinworks05wycl=dedet | decivilidominio0002ioha=debet | fordham=debet		3	plate
+159	THIN	latinworks05wycl=t		1	plate
+160	THIN	latinworks05wycl=x		1	plate
+161	THIN	latinworks05wycl=sts		1	plate
+162	THIN	latinworks05wycl=terc		1	plate
+163	THIN	latinworks05wycl=poteiit		1	plate
+176	R3	latinworks05wycl=a | decivilidominio0002ioha=ad | fordham=ad		3	plate
+186	R3	latinworks05wycl=seci | decivilidominio0002ioha=sed | fordham=sed		3	plate
+198	THIN	latinworks05wycl=r		1	plate
+199	THIN	latinworks05wycl=ratermtati		1	plate
+200	THIN	latinworks05wycl=mquit		1	plate

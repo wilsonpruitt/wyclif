@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks05wycl=to		1	plate
+1	INS	domini secura et utili eligat ciuilitatem contagiosam et inutilem quam dominus dissuadet quomodo ergo non conuincitur ex stulticia peccati quam aluit in consilio impiorum et cum amor respicit consiliantes sicut sua consilia uidetur quod preponit alliciens ad temporalia deo suo	2	3	accept
+9	R5	latinworks05wycl=p | decivilidominio0002ioha=p | fordham=p		3	plate
+34	R5	latinworks05wycl=math | decivilidominio0002ioha=math | fordham=math		3	plate
+36	R2	latinworks05wycl=qiti | decivilidominio0002ioha=qui | fordham=qui		3	accept
+37	R5	latinworks05wycl=scandalisauerit | decivilidominio0002ioha=scandalisauerit | fordham=scandalisauerit		3	plate
+61	R5	latinworks05wycl=scandalisari | decivilidominio0002ioha=scandalisari | fordham=scandalisari		3	plate
+89	R5	latinworks05wycl=prosequuti | decivilidominio0002ioha=prosequuti | fordham=prosequuti		3	plate
+123	R5	latinworks05wycl=certan | decivilidominio0002ioha=certan | fordham=certan		3	plate
+195	R5	latinworks05wycl=luc | decivilidominio0002ioha=luc | fordham=luc		3	plate
+196	R5	latinworks05wycl=iii | decivilidominio0002ioha=ill | fordham=iii		3	plate
+197	R2	latinworks05wycl=14 | decivilidominio0002ioha=14 | fordham=i4		3	accept
+202	R3	latinworks05wycl=iu | decivilidominio0002ioha=iu | fordham=iui		3	plate
+227	R5	latinworks05wycl=math | decivilidominio0002ioha=math | fordham=math		3	plate
+233	R5	latinworks05wycl=cesari | decivilidominio0002ioha=cesari | fordham=cesari		3	plate
+237	R5	latinworks05wycl=math | decivilidominio0002ioha=math | fordham=math		3	plate
+254	R2	latinworks05wycl=si | decivilidominio0002ioha=∅ | fordham=si		3	accept
+281	R5	latinworks05wycl=romano | decivilidominio0002ioha=romano | fordham=romano		3	plate

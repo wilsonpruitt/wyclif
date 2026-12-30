@@ -1,0 +1,20 @@
+pos	rule	forms	support	voters	resolution
+6	R5	latinworks05wycl=deobligat | decivilidominio0002ioha=deobligat | fordham=deobligat		3	plate
+34	R5	latinworks05wycl=deobligacior | decivilidominio0002ioha=deobligacior | fordham=deobligacior		3	plate
+61	R5	latinworks05wycl=rom | decivilidominio0002ioha=rom | fordham=rom		3	plate
+89	R5	latinworks05wycl=u | decivilidominio0002ioha=u | fordham=u		3	plate
+193	R5	latinworks05wycl=supererrogandum | decivilidominio0002ioha=supererrogandum | fordham=supererrogandum		3	plate
+282	EDGE	latinworks05wycl=malum | fordham=malum		2	accept
+283	EDGE	latinworks05wycl=de | fordham=de		2	accept
+284	EDGE	latinworks05wycl=genere | fordham=genere		2	accept
+285	EDGE	latinworks05wycl=peccat | fordham=peccat		2	accept
+286	EDGE	latinworks05wycl=grauius | fordham=grauius		2	accept
+287	EDGE	latinworks05wycl=quia | fordham=quia		2	accept
+288	EDGE	latinworks05wycl=maiorem | fordham=maiorem		2	accept
+289	EDGE	latinworks05wycl=ingratitudinem | fordham=ingratitudinem		2	accept
+290	EDGE	latinworks05wycl=incurrit | fordham=incurrit		2	accept
+291	EDGE	latinworks05wycl=et | fordham=et		2	accept
+292	EDGE	latinworks05wycl=a | fordham=a		2	accept
+293	EDGE	latinworks05wycl=gracia | fordham=gracia		2	accept
+294	EDGE	latinworks05wycl=maiori | fordham=maiori		2	accept
+295	EDGE	latinworks05wycl=decidit | fordham=decidit		2	accept

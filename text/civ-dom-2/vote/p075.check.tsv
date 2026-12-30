@@ -1,0 +1,11 @@
+pos	rule	forms	support	voters	resolution
+3	R2	latinworks05wycl=racerc | decivilidominio0002ioha=clericos | fordham=clericos		3	accept
+28	R5	latinworks05wycl=monstruosissimos | decivilidominio0002ioha=monstruosissimos | fordham=monstruosissimos		3	plate
+45	R5	latinworks05wycl=castigamine | decivilidominio0002ioha=castigamine | fordham=castigamine		3	plate
+55	R5	latinworks05wycl=amerciamenta | decivilidominio0002ioha=amerciamenta | fordham=amerciamenta		3	plate
+74	DEL	latinworks05wycl=f | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+84	R5	latinworks05wycl=omagiarii | decivilidominio0002ioha=omagiarii | fordham=omagiarii		3	plate
+126	INS	a	2	3	accept
+211	INS	a	2	3	accept
+252	R5	latinworks05wycl=michaeli | decivilidominio0002ioha=michaeli | fordham=michaeli		3	plate
+257	R5	latinworks05wycl=romana | decivilidominio0002ioha=romana | fordham=romano		3	plate

@@ -1,0 +1,22 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks05wycl=qui		1	accept
+1	EDGE	latinworks05wycl=est		1	accept
+2	EDGE	latinworks05wycl=i		1	accept
+3	R5	latinworks05wycl=amicatissimus | decivilidominio0002ioha=amicatissimus | fordham=amicatissimus		3	plate
+28	R5	latinworks05wycl=gen | decivilidominio0002ioha=gen | fordham=gen		3	plate
+29	R5	latinworks05wycl=iii | decivilidominio0002ioha=iii | fordham=iii		3	plate
+33	R3	latinworks05wycl=21 | decivilidominio0002ioha=21 | fordham=2i		3	plate
+45	R5	latinworks05wycl=luc | decivilidominio0002ioha=luc | fordham=luc		3	plate
+68	R3	latinworks05wycl=i | decivilidominio0002ioha=1 | fordham=i		3	plate
+72	R5	latinworks05wycl=iesum | decivilidominio0002ioha=iesum | fordham=iesum		3	plate
+74	R3	latinworks05wycl=flagellarit | decivilidominio0002ioha=flagellauit | fordham=flagellauit		3	plate
+86	R3	latinworks05wycl=5 | decivilidominio0002ioha=3 | fordham=5		3	plate
+87	R3	latinworks05wycl=exirit | decivilidominio0002ioha=exiuit | fordham=exiuit		3	plate
+88	R5	latinworks05wycl=iesus | decivilidominio0002ioha=iesus | fordham=iesus		3	plate
+95	R5	latinworks05wycl=infixione | decivilidominio0002ioha=infixione | fordham=infixione		3	plate
+98	R5	latinworks05wycl=luc | decivilidominio0002ioha=luc | fordham=luc		3	plate
+118	R2	latinworks05wycl=10 | decivilidominio0002ioha=10 | fordham=i0		3	accept
+130	R5	latinworks05wycl=confossione | decivilidominio0002ioha=confossione | fordham=confossione		3	plate
+209	R5	latinworks05wycl=intercutaneus | decivilidominio0002ioha=intercutaneus | fordham=intercutaneus		3	plate
+257	R5	latinworks05wycl=hypocritice | decivilidominio0002ioha=hypocritice | fordham=hypocritice		3	plate
+272	R5	latinworks05wycl=instagnatus | decivilidominio0002ioha=instagnatus | fordham=instagnatus		3	plate

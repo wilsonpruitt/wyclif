@@ -1,0 +1,60 @@
+pos	rule	forms	support	voters	resolution
+28	R5	latinworks05wycl=defamaretur | decivilidominio0002ioha=defamaretur | fordham=defamaretur		3	plate
+33	R5	latinworks05wycl=autenticans | decivilidominio0002ioha=autenticans | fordham=autenticans		3	plate
+58	DEL	latinworks05wycl=k | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+67	R5	latinworks05wycl=habituatus | decivilidominio0002ioha=habituatus | fordham=habituatus		3	plate
+129	R5	latinworks05wycl=petrum | decivilidominio0002ioha=petrum | fordham=petrum		3	plate
+199	R2	latinworks05wycl=nomimun | decivilidominio0002ioha=nominum | fordham=nominum		3	accept
+269	R5	latinworks05wycl=uii | decivilidominio0002ioha=uii | fordham=uii		3	plate
+293	R5	latinworks05wycl=petrus | decivilidominio0002ioha=petrus | fordham=petrus		3	plate
+302	THIN	latinworks05wycl=x		1	plate
+303	EDGE	latinworks05wycl=cod		1	accept
+304	EDGE	latinworks05wycl=ex		1	accept
+305	EDGE	latinworks05wycl=perdere		1	accept
+306	EDGE	latinworks05wycl=i		1	accept
+307	EDGE	latinworks05wycl=in		1	accept
+308	EDGE	latinworks05wycl=marg		1	accept
+309	EDGE	latinworks05wycl=bonum		1	accept
+310	EDGE	latinworks05wycl=de		1	accept
+311	EDGE	latinworks05wycl=genere		1	accept
+312	EDGE	latinworks05wycl=potest		1	accept
+313	THIN	latinworks05wycl=malc		1	plate
+314	THIN	latinworks05wycl=tieri		1	plate
+315	EDGE	latinworks05wycl=malum		1	accept
+316	EDGE	latinworks05wycl=de		1	accept
+317	EDGE	latinworks05wycl=genere		1	accept
+318	EDGE	latinworks05wycl=potest		1	accept
+319	EDGE	latinworks05wycl=bene		1	accept
+320	EDGE	latinworks05wycl=fieri		1	accept
+321	EDGE	latinworks05wycl=declaratur		1	accept
+322	EDGE	latinworks05wycl=35		1	accept
+323	EDGE	latinworks05wycl=cod		1	accept
+324	EDGE	latinworks05wycl=in		1	accept
+325	THIN	latinworks05wycl=scn25		1	plate
+326	GAP	sed ad hoc deficit distribuens	2	3	plate
+326	EDGE	latinworks05wycl=in		1	accept
+327	EDGE	latinworks05wycl=decretali		1	accept
+328	EDGE	latinworks05wycl=supra		1	accept
+329	EDGE	latinworks05wycl=laudata		1	accept
+330	EDGE	latinworks05wycl=hic		1	accept
+331	EDGE	latinworks05wycl=locus		1	accept
+332	EDGE	latinworks05wycl=non		1	accept
+333	EDGE	latinworks05wycl=extat		1	accept
+334	EDGE	latinworks05wycl=de		1	accept
+335	EDGE	latinworks05wycl=bernhardo		1	accept
+336	THIN	latinworks05wycl=glossatore		1	plate
+337	EDGE	latinworks05wycl=cf		1	accept
+338	THIN	latinworks05wycl=schulte		1	plate
+339	EDGE	latinworks05wycl=1		1	accept
+340	THIN	latinworks05wycl=c		1	plate
+341	EDGE	latinworks05wycl=pag		1	accept
+342	EDGE	latinworks05wycl=175		1	accept
+343	EDGE	latinworks05wycl=182		1	accept
+344	EDGE	latinworks05wycl=26		1	accept
+345	EDGE	latinworks05wycl=cf		1	accept
+346	THIN	latinworks05wycl=op		1	plate
+347	EDGE	latinworks05wycl=eu		1	accept
+348	EDGE	latinworks05wycl=ii		1	accept
+349	EDGE	latinworks05wycl=cap		1	accept
+350	EDGE	latinworks05wycl=xxuiii		1	accept
+351	THIN	latinworks05wycl=p		1	plate

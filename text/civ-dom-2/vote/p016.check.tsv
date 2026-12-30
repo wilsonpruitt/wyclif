@@ -1,0 +1,21 @@
+pos	rule	forms	support	voters	resolution
+3	R5	latinworks05wycl=belebub | decivilidominio0002ioha=belzebub | fordham=belzebub		3	plate
+8	THIN	latinworks05wycl=the		1	plate
+9	THIN	latinworks05wycl=rx		1	plate
+10	THIN	latinworks05wycl=sis		1	plate
+29	R3	latinworks05wycl=se | decivilidominio0002ioha=sed | fordham=sed		3	plate
+77	R3	latinworks05wycl=ghristi | decivilidominio0002ioha=christi | fordham=christi		3	plate
+89	R3	latinworks05wycl=ghristi | decivilidominio0002ioha=christi | fordham=christi		3	plate
+112	R2	latinworks05wycl=irx | decivilidominio0002ioha=ex | fordham=ex		3	accept
+129	R5	latinworks05wycl=luc | decivilidominio0002ioha=luc | fordham=luc		3	plate
+226	HEAD	CAPITULUM TERTIUM.			plate
+234	R3	latinworks05wycl=chnstus | decivilidominio0002ioha=christus | fordham=a		3	plate
+240	THIN	latinworks05wycl=m | fordham=in		2	plate
+241	EDGE	latinworks05wycl=terram | fordham=terram		2	accept
+242	EDGE	latinworks05wycl=ut | fordham=ut		2	accept
+243	THIN	latinworks05wycl=su | fordham=suo		2	plate
+244	THIN	latinworks05wycl=sancuine | fordham=sanguine		2	plate
+245	EDGE	latinworks05wycl=ecclesiam | fordham=ecclesiam		2	accept
+246	EDGE	latinworks05wycl=militantem | fordham=militantem		2	accept
+247	EDGE	latinworks05wycl=acquireret | fordham=acquireret		2	accept
+248	EDGE	latinworks05wycl=et | fordham=et		2	accept

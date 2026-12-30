@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks05wycl=laicbrum		1	plate
+1	THIN	latinworks05wycl=rcsisterent		1	plate
+2	EDGE	latinworks05wycl=legem		1	accept
+3	EDGE	latinworks05wycl=christi		1	accept
+4	THIN	latinworks05wycl=ct		1	plate
+5	EDGE	latinworks05wycl=non		1	accept
+6	THIN	latinworks05wycl=ccsaris		1	plate
+32	HEAD	CAPITULUM OCTAVUM.			plate
+81	R2	latinworks05wycl=tn | decivilidominio0002ioha=in | fordham=in		3	accept
+117	R2	latinworks05wycl=14 | decivilidominio0002ioha=14 | fordham=i4		3	accept
+139	R2	latinworks05wycl=12 | decivilidominio0002ioha=12 | fordham=i2		3	accept
+153	R2	latinworks05wycl=fieri | decivilidominio0002ioha=∅ | fordham=fieri		3	accept
+216	R5	latinworks05wycl=licenciet | decivilidominio0002ioha=licenciet | fordham=licenciet		3	plate
+225	R2	latinworks05wycl=domini | decivilidominio0002ioha=∅ | fordham=domini		3	accept
+226	R2	latinworks05wycl=facite | decivilidominio0002ioha=∅ | fordham=facite		3	accept
+235	R5	latinworks05wycl=quicquit | decivilidominio0002ioha=quicquit | fordham=quicquit		3	plate
+265	R2	latinworks05wycl=et | decivilidominio0002ioha=∅ | fordham=et		3	accept

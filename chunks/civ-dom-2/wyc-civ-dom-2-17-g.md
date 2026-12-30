@@ -1,0 +1,43 @@
+---
+chunk_id: wyc-civ-dom-2-17-g
+work_la: Tractatus de civili dominio, liber secundus
+work_en: On Civil Lordship, Book II
+volume_slug: civ-dom-2
+editor: Johann Loserth
+year: 1900
+pages: "255.1–258.30"
+divisions: "cap. 17 (heading 'CAPITULUM DECIMUM SEPTIMUM.' at 233.0); part 7 of 7, split at the editor's ¶ (CONVENTIONS §1)"
+latin_source: B+ (blind transcription, checked against Fordham and the vote)
+witnesses: [decivilidominio0002ioha, fordham, latinworks05wycl]
+check: "1073 words; 1071 confirmed by Fordham or the vote; 1 runs stood by rule (both witnesses garbled); 1 read on the plate (see Transcription notes)"
+italics: none
+plates: "archive.org latinworks05wycl, leaves n262–n265 (printed p. = leaf − 7)"
+status: draft
+---
+
+# *De civili dominio II*, chapter 17, part 7: [TITLE]
+
+## ¶1 · 255.1–257.37
+
+> [p. 255] Et patet necessitas et sufficiencia officii militaris; patet eciam quod oportet eos cognoscere legem Christi, pro qua tenentur principaliter militari. Et patet tercio quod oportet eos per legem Christi (ut est expositum capitulo) cogitative verbo et opere regulari. Licet ergo militantibus pugnare contra ferales qui nolunt exhortacionibus vel Christi legibus conparere, eciam contra infideles sectas, supposito quod sacerdotibus ecclesie revelatum sit quod eorum exhortacione neglecta sint per corporalem gladium castigandi. Non enim videtur quod iuribus humanis rebelles sint in casu tamquam membra ecclesie infectiva traccione, suspensione, decapitacione vel alia morte corporali plectendi quin per idem infideles forinseci, posito quod devastent ecclesiam vel occasione peccati revelatum sit ecclesie ipsos esse mortis supplicio puniendos. Sed causa huius est ociositas ac avaricia sacerdotum. Quoad illud tactum de bellis corporalibus sacerdotum Christi, Deum contestor, non video quomodo facta sunt licite, tum quia illud officium militibus specialiter est limitatum, quorum auxilium in necessitatis tempore est petendum, tum eciam, quia a Christo verbo et exemplo est illud prohibitum et documentum illud sacris canonibus confirmatum. Christus enim cum ab Herode quereretur ad interficiendum, non patrocinium sibi quesivit armorum, cum tamen occulto instinctu posset facillime in eum convertisse manus Judeorum, sed fugiens in Egiptum latuit ibi per septennium, ut patet Math. II, sic eciam cum a Judeis lapidari peteretur, abscondit se et exivit de templo Joh. VIII. Si tamen apostoli pecierunt ignem de celo descendere ad rebellem populum devorandum, immitis respondit: Nescitis cuius spiritus estis; filius hominis non venit animas perdere sed salvare Luc. IX, 55. Quid, queso, sonat illud nisi quod lex evangelica sit lex paciencie et amoris, lex vero vetus sit lex carnalis exemplacionis et rigoris. Ignis enim de celo descendit et devoravit duos quinquagenarios ad instanciam Helisei IV Reg. I capitulo 13. Hic summus propheta renuit hoc facere Samaritanis plus delinquentibus a Judeis alienis et semper capitalibus [p. 256] inimicis. Ideo docet suos discipulos non arma armis sed fugam persequentibus prudenter opponere: Si vos, inquit, persecuti fuerint in una civitate, fugite in aliam Math. V, 12, quia, ut Lucas testatur, in paciencia vestra possidebitis animas vestras. Sic eciam cum duceretur ad crucem, noluit commovere contra seniores turbam Judeorum, que nuper obviam ei processerat, et cum psalmis ac laudibus eum susceperunt Joh. XII, sed Petrum percucientem in capcione sua servum pontificis mandavit mittere gladium in vaginam suam Joh. XVIII, 11. Ab istis doctrinis instructi apostoli in primitiva ecclesia ibant gaudentes, quoniam digni habiti sunt pro nomine Jesu contumeliam pati Act. V, 41. Sic Andreas et ceteri apostoli potentes ex populi adiutorio mortem aufugere renuerunt. Si ergo Christus cum suis discipulis pro bono nature non pugnavit, nec auxilium secularis brachii postulavit, quanto magis pro bonis fortune que preter auctoritatem Christi sacerdotes Christi sibi civiliter suscipiunt non pugnarent? Si enim David qui vir sanguinum fuit, non fuit dignus edificare templum materiale Domino in veteri testamento, ut patet I. Paralip. XXII, 8, quanto magis vir sanguinum est ineptus tempore legis gracie ut sit spirituale templum eidem domino offerendo sacramentaliter quotidianas hostias pro peccatis. Si enim irregularitas ex solo consensu in homicidium incurritur, vide primo decretalium De Officio Delegati, quanto magis et consensu et opere perpetrato redditur sacerdos inhabilis post suscepcionem dignitatis et obligacionem ampliorem ad Christi regulam. Ideo dicit Apostolus I. Thim. III, 3: Oportet episcopum esse non percussorem. Quot autem sunt leges humane que idem sentenciant, patet iura ista studentibus. Nam in decretis distinccione L sic scribitur: Innocencius Rothomagensi episcopo: Si quis post remissionem peccatorum cingulum secularis milicie habuerit, ad clericatum admitti omnino non debet nec pugnare corporaliter. Sic scribitur ex auctoritate [p. 257] concilii Meldensis: Quicumque ex clero videntur esse, arma militaria non sumant, nec armati incedant, sed professionis sue vocabulum religiosis moribus et religioso habitu prebeant. Quodsi contempserint, tamquam sacrorum canonum contemptores et ecclesie auctoritatis prophanatores proprii gradus amissione multentur, quia non possunt Deo simul et seculo militare. Cui superaddit Gracianus: Sacerdotes, inquit, propria manu arma arripere non debent, sed alios ad arripiendum ad oppressorum defensionem atque inimicorum Dei inpugnacionem eis licet hortari. Et infra ex concilio Toletano sic scribitur: Hiis a quibus Domini sacramenta tractanda sunt, iudicium sanguinis agitare non licet. Et ideo eciam magnopere talibus excessibus prohibendum est, ne indiscrete presumpcionis motibus agitati aut quod morte plectendum est sentencia propria iudicare presumant aut truncaciones quibuslibet personis aut per se inferant aut inferendas precipiant. Unde recenciores decretales testantur quod assessor affabilis, testis, notarius sentenciam scribens vel proferens, ymmo scribens attestaciones vel leges in examinacione cause sanguinis fit irregularis, non quia illud est malum sed quia illud sicut coniugium est statui sacerdotis incongruum et specialiter quoad superiorem prelatum. Sunt enim alii officiarii non ad officium sacerdotis sed ad hoc specialiter deputati. Quantum ad cronicam allegatam supposita eius veritate est triplex responsio: primo quod iste papa non pugnavit in persona propria sed auctorisavit, habens ad hoc revelacionem ut tam rebelles ecclesie assistendo per potenciam corporalem deprimeret; nec debent talia taliter in consequenciam nisi assit completa paritas duci. Et tunc ille ecclesiasticus cui facta est revelacio potest ad pugnam secure procedere et specialiter contra infideles excommunicatos et induratos non aliunde corrigibiles. Et videtur istam responsionem roborari ex hoc quod videtur papam habuisse spiritum propheticum de illacione sui feretri intra ecclesiam.
+
+[ENGLISH]
+
+## ¶2 · 258.1–258.11
+
+> [p. 258] Secunda responsio dicit quod iste papa habuit in principio magnum et iustum zelum ad profectum ecclesie et vindicandum Dei iniuriam et post presumpcionem temerariam aggressus est bellum in persona propria; de quo post penitendo valde doluit. Et signum tale remissionis peccati pro merito. Sic enim David primo peccator post valde penituit, ut patet Psalm. L. Sic Petrus, sic Magdalena commendantur ex penitencia et conversacione sancta et intencione meritoria et non ex peccato quod commiserant. Nec repugnat isti responsioni textus hystorie.
+
+[ENGLISH]
+
+## ¶3 · 258.12–258.30
+
+> [p. 258] Tercia responsio dicit quod portentum fuit opus dyaboli, et sive papa prescitus fuerit sive predestinatus, translacio corporis sui intra ecclesiam facta est per malum angelum, cum populus meruit sic illudi. In cuius signum non dicitur quod delatum est intra ecclesiam per hostium ianuis clausis, sicut Christus introivit ad suos discipulos Joh. ultimo sed dicitur quod turbo portas dirupit. Et revera III Reg. XIX, 11, 12, dicitur quod nec in spiritu forti nec in commocione nec in igne Dominus, sed in sibilo aure tenuis, et ibidem Dominus. Generacio itaque prava adeo adultera merito decipitur per sensibilia in quibus peccat, ut credat illusiones tamquam miracula. Et talis sensibilium illusio usque ad Antichristi tempora invalescit, quando erit summus gradus illusionis signorum; ad cuius adventum est disposicio per ambicionem temporalium et specialiter in Romano pontifice qui debet maxime sequi Christum. Et sic non infirmatur sentencia evangelica per cronicam recitatam.
+
+[ENGLISH]
+
+## Notes
+
+## Transcription notes
+
+- **Plate readings** (CONVENTIONS §3.4; page · reading · note):
+  - 256: *11.* (print = bt) [AGREE]

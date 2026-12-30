@@ -1,0 +1,8 @@
+pos	rule	forms	support	voters	resolution
+3	R5	latinworks05wycl=semiclericus | decivilidominio0002ioha=semiclericus | fordham=semiclericus		3	plate
+37	R3	latinworks05wycl=litigioso | decivilidominio0002ioha=liti | fordham=litigioso		3	plate
+59	R5	latinworks05wycl=ual | decivilidominio0002ioha=ual | fordham=ual		3	plate
+102	DEL	latinworks05wycl=tor | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+150	R5	latinworks05wycl=neccessaria | decivilidominio0002ioha=neccessaria | fordham=neccessaria		3	plate
+219	R5	latinworks05wycl=anxiaret | decivilidominio0002ioha=anxiaret | fordham=anxiaret		3	plate
+265	DEL	latinworks05wycl=suit | decivilidominio0002ioha=∅ | fordham=∅		3	accept

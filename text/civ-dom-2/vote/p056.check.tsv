@@ -1,0 +1,21 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks05wycl=membrnm		1	plate
+1	THIN	latinworks05wycl=ralidum		1	plate
+19	R5	latinworks05wycl=inficte | decivilidominio0002ioha=inficte | fordham=inficte		3	plate
+47	R5	latinworks05wycl=firmarii | decivilidominio0002ioha=firmarii | fordham=firmarii		3	plate
+53	R5	latinworks05wycl=macharius | decivilidominio0002ioha=macharius | fordham=macharius		3	plate
+55	R5	latinworks05wycl=basilius | decivilidominio0002ioha=basilius | fordham=basilius		3	plate
+57	R5	latinworks05wycl=anthonius | decivilidominio0002ioha=anthonius | fordham=anthonius		3	plate
+66	R5	latinworks05wycl=hii | decivilidominio0002ioha=hii | fordham=hii		3	plate
+76	R5	latinworks05wycl=his | decivilidominio0002ioha=his | fordham=his		3	plate
+159	R5	latinworks05wycl=siueob | decivilidominio0002ioha=siueob | fordham=siueob		3	plate
+169	R5	latinworks05wycl=hii | decivilidominio0002ioha=hii | fordham=hii		3	plate
+222	R3	latinworks05wycl=qiiod | decivilidominio0002ioha=quod | fordham=quod		3	plate
+239	R5	latinworks05wycl=gabadunum | decivilidominio0002ioha=gabadunum | fordham=gabadunum		3	plate
+270	R5	latinworks05wycl=el | decivilidominio0002ioha=el | fordham=el		3	plate
+272	R5	latinworks05wycl=c | decivilidominio0002ioha=c | fordham=c		3	plate
+296	R3	latinworks05wycl=propr | decivilidominio0002ioha=proprio | fordham=proprio		3	plate
+304	R2	latinworks05wycl=colligitur | decivilidominio0002ioha=collidictis | fordham=colligitur		3	accept
+306	R2	latinworks05wycl=dictis | decivilidominio0002ioha=∅ | fordham=dictis		3	accept
+310	R5	latinworks05wycl=elimosina | decivilidominio0002ioha=elimosina | fordham=elimosina		3	plate
+311	THIN	latinworks05wycl=esset40		1	plate

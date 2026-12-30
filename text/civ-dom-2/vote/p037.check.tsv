@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks05wycl=et		1	accept
+1	THIN	latinworks05wycl=monastena		1	plate
+2	INS	monachos licet non sint clerici immunitatem ipso iure habere et sequitur condicio eos tantum clericos et monachos habere huiusmodi beneficium sanximus qui ad sacrosanctas ecclesias et monasteria	2	3	accept
+2	EDGE	latinworks05wycl=permanent		1	accept
+3	EDGE	latinworks05wycl=non		1	accept
+4	THIN	latinworks05wycl=deuasantes		1	plate
+5	EDGE	latinworks05wycl=neque		1	accept
+6	EDGE	latinworks05wycl=circa		1	accept
+7	THIN	latinworks05wycl=dnnna		1	plate
+8	THIN	latinworks05wycl=mimsteria		1	plate
+47	R5	latinworks05wycl=u | decivilidominio0002ioha=u | fordham=u		3	plate
+189	R5	latinworks05wycl=q | decivilidominio0002ioha=q | fordham=q		3	plate
+190	R3	latinworks05wycl=ii | decivilidominio0002ioha=it | fordham=ii		3	plate
+209	R5	latinworks05wycl=q | decivilidominio0002ioha=q | fordham=q		3	plate
+210	R5	latinworks05wycl=iii | decivilidominio0002ioha=iii | fordham=iii		3	plate
+222	R5	latinworks05wycl=c | decivilidominio0002ioha=c | fordham=c		3	plate
+229	R5	latinworks05wycl=q | decivilidominio0002ioha=q | fordham=q		3	plate

@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+28	R5	latinworks05wycl=dionisium | decivilidominio0002ioha=dionisium | fordham=dionisium		3	plate
+58	DEL	latinworks05wycl=i | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+106	INS	superioris	2	3	accept
+107	R2	latinworks05wycl=areumentum | decivilidominio0002ioha=∅ | fordham=argumentum		3	accept
+109	R3	latinworks05wycl=excoeitatum | decivilidominio0002ioha=6 | fordham=excogitatum		3	plate
+171	R5	latinworks05wycl=effectualissimus | decivilidominio0002ioha=effectualissimus | fordham=effectualissimus		3	plate
+176	R5	latinworks05wycl=abdicator | decivilidominio0002ioha=abdicator | fordham=abdicator		3	plate
+201	R5	latinworks05wycl=lyncoliensis | decivilidominio0002ioha=lyncoliensis | fordham=lyncoliensis		3	plate
+204	R5	latinworks05wycl=exod | decivilidominio0002ioha=exod | fordham=exod		3	plate
+239	R5	latinworks05wycl=castigamine | decivilidominio0002ioha=castigamine | fordham=castigamine		3	plate
+242	THIN	latinworks05wycl=i | decivilidominio0002ioha=∅		2	plate
+243	EDGE	latinworks05wycl=peccatorum | decivilidominio0002ioha=peccatorum		2	accept
+244	EDGE	latinworks05wycl=nam | decivilidominio0002ioha=nam		2	accept
+245	EDGE	latinworks05wycl=secundum | decivilidominio0002ioha=secundum		2	accept

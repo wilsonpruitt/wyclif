@@ -1,0 +1,27 @@
+pos	rule	forms	support	voters	resolution
+11	R3	latinworks05wycl=ghristus | decivilidominio0002ioha=christus | fordham=christus		3	plate
+34	R3	latinworks05wycl=ghristus | decivilidominio0002ioha=christus | fordham=christus		3	plate
+44	DEL	latinworks05wycl=g | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+49	R5	latinworks05wycl=luc | decivilidominio0002ioha=luc | fordham=luc		3	plate
+56	R5	latinworks05wycl=hiis | decivilidominio0002ioha=hiis | fordham=hiis		3	plate
+65	R5	latinworks05wycl=calumpniantibus | decivilidominio0002ioha=calumpniantibus | fordham=calumpniantibus		3	plate
+130	R3	latinworks05wycl=xliii | decivilidominio0002ioha=xlii | fordham=xliii		3	plate
+137	R5	latinworks05wycl=iesus | decivilidominio0002ioha=iesus | fordham=iesus		3	plate
+138	R3	latinworks05wycl=ghristus | decivilidominio0002ioha=christus | fordham=christus		3	plate
+205	R5	latinworks05wycl=petrus | decivilidominio0002ioha=petrus | fordham=petrus		3	plate
+258	R5	latinworks05wycl=hiis | decivilidominio0002ioha=hiis | fordham=hiis		3	plate
+267	R5	latinworks05wycl=math | decivilidominio0002ioha=math | fordham=math		3	plate
+273	R5	latinworks05wycl=iii | decivilidominio0002ioha=iii | fordham=iii		3	plate
+280	R5	latinworks05wycl=sermocinalis | decivilidominio0002ioha=sermocinalis | fordham=sermocinalis		3	plate
+307	R2	latinworks05wycl=et | decivilidominio0002ioha=40et | fordham=et		3	accept
+315	EDGE	latinworks05wycl=11 | decivilidominio0002ioha=11		2	accept
+316	EDGE	latinworks05wycl=in | decivilidominio0002ioha=in		2	accept
+317	EDGE	latinworks05wycl=marg | decivilidominio0002ioha=marg		2	accept
+318	THIN	latinworks05wycl=dotati | decivilidominio0002ioha=dotat		2	plate
+319	EDGE	latinworks05wycl=quid | decivilidominio0002ioha=quid		2	accept
+320	EDGE	latinworks05wycl=legere | decivilidominio0002ioha=legere		2	accept
+321	EDGE	latinworks05wycl=debeant | decivilidominio0002ioha=debeant		2	accept
+322	EDGE	latinworks05wycl=33 | decivilidominio0002ioha=33		2	accept
+323	EDGE	latinworks05wycl=cod | decivilidominio0002ioha=cod		2	accept
+324	EDGE	latinworks05wycl=ipsam		1	accept
+325	EDGE	latinworks05wycl=ecclesie		1	accept

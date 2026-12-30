@@ -1,0 +1,11 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks05wycl=it		1	accept
+1	INS	quousque iudicium sit redditum ipsam in perpetuum amittat ecce quod secundum iura anglie in casibus satis communibus et forte de multis bonis ecclesie appropriatis continentibus licet regibus et dominis temporalibus de regno anglie tam mobilia quam in mobilia legaliter auferre	2	3	accept
+5	R5	latinworks05wycl=hereticare | decivilidominio0002ioha=hereticare | fordham=hereticare		3	plate
+73	R5	latinworks05wycl=christianitatem | decivilidominio0002ioha=christianitatem | fordham=christianitatem		3	plate
+118	R5	latinworks05wycl=hereticare | decivilidominio0002ioha=hereticare | fordham=hereticare		3	plate
+122	R2	latinworks05wycl=tarrr | decivilidominio0002ioha=tam | fordham=tam		3	accept
+146	R5	latinworks05wycl=coactiuo | decivilidominio0002ioha=coactiuo | fordham=coactiuo		3	plate
+214	DEL	latinworks05wycl=of | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+279	R2	latinworks05wycl=de40 | decivilidominio0002ioha=desides | fordham=desides		3	accept
+280	DEL	latinworks05wycl=sides | decivilidominio0002ioha=∅ | fordham=∅		3	accept

@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks05wycl=non		1	accept
+1	THIN	latinworks05wycl=conftentur		1	plate
+2	INS	et hic est antichristus de quo audistis quoniam uenit et ii ioh 7 multi seductores exierunt qui non confitentur	2	3	accept
+2	R5	latinworks05wycl=iesum | decivilidominio0002ioha=iesum | fordham=iesum		3	plate
+17	R3	latinworks05wycl=ghristus | decivilidominio0002ioha=christus | fordham=christus		3	plate
+66	R2	latinworks05wycl=14 | decivilidominio0002ioha=14 | fordham=i4		3	accept
+100	R5	latinworks05wycl=u | decivilidominio0002ioha=u | fordham=u		3	plate
+101	R2	latinworks05wycl=12 | decivilidominio0002ioha=12 | fordham=i2		3	accept
+105	R5	latinworks05wycl=hiis | decivilidominio0002ioha=hiis | fordham=hiis		3	plate
+185	R5	latinworks05wycl=practizabilem | decivilidominio0002ioha=practizabilem | fordham=practizabilem		3	plate
+202	R2	latinworks05wycl=15 | decivilidominio0002ioha=15 | fordham=i5		3	accept
+230	R5	latinworks05wycl=u | decivilidominio0002ioha=u | fordham=u		3	plate
+245	R5	latinworks05wycl=iesu | decivilidominio0002ioha=iesu | fordham=iesu		3	plate
+267	R5	latinworks05wycl=u | decivilidominio0002ioha=u | fordham=u		3	plate

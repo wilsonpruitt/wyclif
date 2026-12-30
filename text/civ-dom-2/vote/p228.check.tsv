@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+11	R5	latinworks05wycl=rom | decivilidominio0002ioha=rom | fordham=rom		3	plate
+51	R5	latinworks05wycl=iosaphat | decivilidominio0002ioha=iosaphat | fordham=iosaphat		3	plate
+68	R5	latinworks05wycl=hanani | decivilidominio0002ioha=hanani | fordham=hanani		3	plate
+75	R5	latinworks05wycl=hiis | decivilidominio0002ioha=hiis | fordham=hiis		3	plate
+93	R3	latinworks05wycl=sic | decivilidominio0002ioha=sico | fordham=sic		3	plate
+98	R5	latinworks05wycl=exod | decivilidominio0002ioha=exod | fordham=exod		3	plate
+100	R2	latinworks05wycl=16 | decivilidominio0002ioha=16 | fordham=i6		3	accept
+103	R5	latinworks05wycl=u | decivilidominio0002ioha=u | fordham=u		3	plate
+116	DEL	latinworks05wycl=i | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+117	R5	latinworks05wycl=contrauencio | decivilidominio0002ioha=contrauencio | fordham=contrauencio		3	plate
+132	R5	latinworks05wycl=sentenciando | decivilidominio0002ioha=sentenciando | fordham=sentenciando		3	plate
+204	R5	latinworks05wycl=math | decivilidominio0002ioha=math | fordham=math		3	plate
+205	R5	latinworks05wycl=uii | decivilidominio0002ioha=uii | fordham=uii		3	plate
+206	R2	latinworks05wycl=12 | decivilidominio0002ioha=12 | fordham=i2		3	accept
+223	R5	latinworks05wycl=iac | decivilidominio0002ioha=iac | fordham=iac		3	plate
+224	R5	latinworks05wycl=u | decivilidominio0002ioha=u | fordham=u		3	plate

@@ -1,0 +1,9 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks05wycl=ue		1	accept
+41	R5	latinworks05wycl=edificiis | decivilidominio0002ioha=edificiis | fordham=edificiis		3	plate
+86	R3	latinworks05wycl=sta | decivilidominio0002ioha=ista | fordham=ista		3	plate
+123	R5	latinworks05wycl=supressa | decivilidominio0002ioha=supressa | fordham=supressa		3	plate
+139	R5	latinworks05wycl=scampnum | decivilidominio0002ioha=scampnum | fordham=scampnum		3	plate
+156	R5	latinworks05wycl=inequis | decivilidominio0002ioha=inequis | fordham=inequis		3	plate
+184	DEL	latinworks05wycl=are | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+276	R5	latinworks05wycl=nouiquam | decivilidominio0002ioha=nouiquam | fordham=nouiquam		3	plate

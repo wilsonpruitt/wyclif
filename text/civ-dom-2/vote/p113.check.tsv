@@ -1,0 +1,22 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks05wycl=ut		1	accept
+1	THIN	latinworks05wycl=patct		1	plate
+10	R5	latinworks05wycl=estlicitum | decivilidominio0002ioha=estlicitum | fordham=estlicitum		3	plate
+14	R5	latinworks05wycl=practisatum | decivilidominio0002ioha=practisatum | fordham=practisatum		3	plate
+16	R5	latinworks05wycl=detemplariis | decivilidominio0002ioha=detemplariis | fordham=detemplariis		3	plate
+31	R5	latinworks05wycl=templarii | decivilidominio0002ioha=templarii | fordham=templarii		3	plate
+49	R5	latinworks05wycl=incarcerantur | decivilidominio0002ioha=incarcerantur | fordham=incarcerantur		3	plate
+88	R5	latinworks05wycl=uii | decivilidominio0002ioha=uii | fordham=uii		3	plate
+119	R5	latinworks05wycl=petrus | decivilidominio0002ioha=petrus | fordham=petrus		3	plate
+140	R5	latinworks05wycl=discrediderant | decivilidominio0002ioha=discrediderant | fordham=discrediderant		3	plate
+145	R5	latinworks05wycl=hiis | decivilidominio0002ioha=hiis | fordham=hiis		3	plate
+209	R5	latinworks05wycl=heresimsunt | decivilidominio0002ioha=heresimsunt | fordham=heresimsunt		3	plate
+226	R5	latinworks05wycl=inplicabiliter | decivilidominio0002ioha=inplicabiliter | fordham=inplicabiliter		3	plate
+249	DEL	latinworks05wycl=i | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+252	R5	latinworks05wycl=gall | decivilidominio0002ioha=gall | fordham=gall		3	plate
+254	R2	latinworks05wycl=14 | decivilidominio0002ioha=14 | fordham=i4		3	accept
+264	R5	latinworks05wycl=iesu | decivilidominio0002ioha=iesu | fordham=iesu		3	plate
+269	R3	latinworks05wycl=nisi | decivilidominio0002ioha=misi | fordham=nisi		3	plate
+271	R3	latinworks05wycl=5i | decivilidominio0002ioha=si | fordham=si		3	plate
+291	R5	latinworks05wycl=iesu | decivilidominio0002ioha=iesu | fordham=iesu		3	plate
+296	R3	latinworks05wycl=nisi | decivilidominio0002ioha=mis | fordham=nisi		3	plate

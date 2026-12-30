@@ -1,0 +1,30 @@
+page	pos	rule	forms	reading	note
+1	0	BT-ONLY	bt=CAPITULUM PRIMUM. | fordham= | vote=	CAPITULUM PRIMUM.	print = bt
+5	94	AGREE	bt=1 | fordham=i | vote=i	1	print = bt
+5	97	SUB	bt=19, | fordham=i 9 | vote=1920	19,	print = bt
+27	185	SUB	bt=11; | fordham=i i | vote=1 1	11;	print = bt
+33	231	AGREE	bt=dominus | fordham=do ninus | vote=do ninus	dominus	print = bt (broken m)
+36	12	SUB	bt=ostensa | fordham=osten sa | vote=mgredi dirnciliora osten sa mrrmgibih	ostensa	print = bt
+36	206	SUB	bt=episcopis | fordham=ep scopis | vote=eirscopis leee	episcopis	print = bt (broken i)
+41	118	AGREE	bt=III° | fordham=iiio | vote=iiio	III°	print = bt
+52	46	BT-ONLY	bt=a | fordham= | vote=	a	print = bt
+58	263	SUB	bt=Lyncolniensis | fordham=lyn | vote=lyn ln marg heresis quid et satis late 12 cod lymcon	Lyncolniensis	print = bt
+61	170	SUB	bt=VII, 1, | fordham=ull i | vote=	VII, 1,	print = bt
+75	3	SUB	bt=facere | fordham=racere | vote=clericos	facere	print = bt (broken f)
+86	256	AGREE	bt=III° | fordham=iiio | vote=iiio	III°	print = bt
+125	91	SUB	bt=religiosi | fordham=re ligiosi | vote=re tigiosi	religiosi	print = bt
+126	112	AGREE	bt=1 | fordham=i | vote=i	1	print = bt
+167	244	AGREE	bt=1, | fordham=i | vote=i	1,	print = bt
+184	200	AGREE	bt=1: | fordham=i | vote=i	1:	print = bt
+190	246	SUB	bt=III°, 11: | fordham=iiio i i | vote=gorinth 111 1 1	III°, 11:	print = bt
+201	22	SUB	bt=taliter | fordham=talier | vote=tali er	taliter	print = bt (broken t)
+201	87	AGREE	bt=hnmanum | fordham=humanum | vote=humanum	hnmanum	print = bt: misprint for humanum
+202	67	AGREE	bt=1: | fordham=i | vote=i	1:	print = bt
+208	218	AGREE	bt=10 | fordham=io | vote=io	10	print = bt
+230	36	AGREE	bt=1. | fordham=i | vote=i	1.	print = bt
+230	70	AGREE	bt=1: | fordham=i | vote=i	1:	print = bt
+231	272	SUB	bt=secundum | fordham=secun | vote=secun6 cod uel simulare crede in marg i sic 8 in marg iudex euangelium ib in marg quomodo se iudex habere debeat cum testium nouerit falsitatem	secundum	print = bt
+242	5	AGREE	bt=1: | fordham=i | vote=i	1:	print = bt
+242	266	AGREE	bt=III° | fordham=iiio | vote=iiio	III°	print = bt
+256	79	AGREE	bt=11. | fordham=ii | vote=ii	11.	print = bt
+273	130	AGREE	bt=1: | fordham=i | vote=i	1:	print = bt

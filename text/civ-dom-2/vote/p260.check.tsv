@@ -1,0 +1,10 @@
+pos	rule	forms	support	voters	resolution
+98	R3	latinworks05wycl=depress | decivilidominio0002ioha=depress | fordham=depressio		3	plate
+100	R5	latinworks05wycl=dampnifera | decivilidominio0002ioha=dampnifera | fordham=dampnifera		3	plate
+102	R5	latinworks05wycl=comodifera | decivilidominio0002ioha=comodifera | fordham=comodifera		3	plate
+110	DEL	latinworks05wycl=i | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+159	R3	latinworks05wycl=11 | decivilidominio0002ioha=11 | fordham=i		3	plate
+216	R5	latinworks05wycl=inuasiuum | decivilidominio0002ioha=inuasiuum | fordham=inuasiuum		3	plate
+235	R3	latinworks05wycl=ummo | decivilidominio0002ioha=ymmo | fordham=ymmo		3	plate
+239	R3	latinworks05wycl=quoi | decivilidominio0002ioha=quod | fordham=quod		3	plate
+255	DEL	latinworks05wycl=may | decivilidominio0002ioha=∅ | fordham=∅		3	accept

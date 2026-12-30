@@ -1,0 +1,10 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks05wycl=tide		1	plate
+1	INS	iudicat esse licitum errat in fide licet credat aliquem articulum informiter sicut demon sic igitur carens caritate licet iudicetur esse iustus apud homines politicos est iniustus cum minimum uicium priuat omnem iusticiam uel uirtutem sicut minimus defectus quo a fide	2	3	accept
+23	R2	latinworks05wycl=ofs | decivilidominio0002ioha=et | fordham=et		3	accept
+65	R2	latinworks05wycl=16 | decivilidominio0002ioha=16 | fordham=i6		3	accept
+186	DEL	latinworks05wycl=i | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+204	DEL	latinworks05wycl=the | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+225	R5	latinworks05wycl=petrum | decivilidominio0002ioha=petrum | fordham=petrum		3	plate
+241	DEL	latinworks05wycl=the | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+270	R5	latinworks05wycl=luc | decivilidominio0002ioha=luc | fordham=luc		3	plate

@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks05wycl=iudicis		1	accept
+1	THIN	latinworks05wycl=deticit		1	plate
+14	R5	latinworks05wycl=sentencians | decivilidominio0002ioha=sentencians | fordham=sentencians		3	plate
+23	R5	latinworks05wycl=falsificacionem | decivilidominio0002ioha=falsificacionem | fordham=falsificacionem		3	plate
+63	R2	latinworks05wycl=13 | decivilidominio0002ioha=13 | fordham=i3		3	accept
+72	R5	latinworks05wycl=iesum | decivilidominio0002ioha=iesum | fordham=iesum		3	plate
+81	R5	latinworks05wycl=cxui | decivilidominio0002ioha=cxui | fordham=cxui		3	plate
+129	R5	latinworks05wycl=iesum | decivilidominio0002ioha=iesum | fordham=iesum		3	plate
+140	R3	latinworks05wycl=cuius | decivilidominio0002ioha=culus | fordham=cuius		3	plate
+194	R5	latinworks05wycl=aput | decivilidominio0002ioha=aput | fordham=aput		3	plate
+202	R5	latinworks05wycl=luc | decivilidominio0002ioha=luc | fordham=luc		3	plate
+204	R2	latinworks05wycl=16 | decivilidominio0002ioha=16 | fordham=i6		3	accept
+217	R5	latinworks05wycl=math | decivilidominio0002ioha=math | fordham=math		3	plate
+235	DEL	latinworks05wycl=p | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+245	DEL	latinworks05wycl=i | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+256	R5	latinworks05wycl=romano | decivilidominio0002ioha=romano | fordham=romano		3	plate
+274	R5	latinworks05wycl=romanas | decivilidominio0002ioha=romanas | fordham=romanas		3	plate

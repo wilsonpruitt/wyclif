@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks05wycl=quam		1	accept
+1	THIN	latinworks05wycl=ofiiciis		1	plate
+2	THIN	latinworks05wycl=dirinis		1	plate
+34	R5	latinworks05wycl=amoniti | decivilidominio0002ioha=amoniti | fordham=amoniti		3	plate
+56	R5	latinworks05wycl=hiis | decivilidominio0002ioha=hiis | fordham=hiis		3	plate
+85	R5	latinworks05wycl=rom | decivilidominio0002ioha=rom | fordham=rom		3	plate
+117	R5	latinworks05wycl=u | decivilidominio0002ioha=u | fordham=u		3	plate
+141	R5	latinworks05wycl=incorrigibilem | decivilidominio0002ioha=incorrigibilem | fordham=incorrigibilem		3	plate
+149	R3	latinworks05wycl=ly | decivilidominio0002ioha=i | fordham=i		3	plate
+151	R5	latinworks05wycl=hiis | decivilidominio0002ioha=hiis | fordham=hiis		3	plate
+161	R5	latinworks05wycl=conturbatiua | decivilidominio0002ioha=conturbatiua | fordham=conturbatiua		3	plate
+174	R5	latinworks05wycl=u | decivilidominio0002ioha=u | fordham=u		3	plate
+228	R5	latinworks05wycl=acquilegiensem | decivilidominio0002ioha=acquilegiensem | fordham=acquilegiensem		3	plate
+233	R5	latinworks05wycl=mediolanensem | decivilidominio0002ioha=mediolanensem | fordham=mediolanensem		3	plate
+252	R2	latinworks05wycl=si | decivilidominio0002ioha=∅ | fordham=si		3	accept

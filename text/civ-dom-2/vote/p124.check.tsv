@@ -1,0 +1,8 @@
+pos	rule	forms	support	voters	resolution
+58	R5	latinworks05wycl=distincione | decivilidominio0002ioha=distincione | fordham=distincione		3	plate
+103	R5	latinworks05wycl=exortacionem | decivilidominio0002ioha=exortacionem | fordham=exortacionem		3	plate
+116	R5	latinworks05wycl=iii | decivilidominio0002ioha=iii | fordham=iii		3	plate
+117	R2	latinworks05wycl=qiiid | decivilidominio0002ioha=quid | fordham=quid		3	accept
+181	R2	latinworks05wycl=irt | decivilidominio0002ioha=et | fordham=et		3	accept
+195	DEL	latinworks05wycl=i | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+219	R5	latinworks05wycl=romana | decivilidominio0002ioha=romana | fordham=romana		3	plate

@@ -1,0 +1,9 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks05wycl=sufiferenda		1	plate
+1	INS	regni a dei ministerio peragendo et quando casus talis euenit tunc instar sancti thome est auxilium romani pontificis uel cuiuscunque alterius petentis et zelantis pro iusticia siue fuerit secularis siue clericus expetendum et confiscacio temporalium tamquam bonorum representacionis minime sufferenda	2	3	accept
+32	R5	latinworks05wycl=tollerancia | decivilidominio0002ioha=tollerancia | fordham=tollerancia		3	plate
+44	R5	latinworks05wycl=u | decivilidominio0002ioha=u | fordham=u		3	plate
+67	R5	latinworks05wycl=incidenter | decivilidominio0002ioha=incidenter | fordham=incidenter		3	plate
+140	R5	latinworks05wycl=augustino | decivilidominio0002ioha=augustino | fordham=augustino		3	plate
+163	DEL	latinworks05wycl=e | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+205	R2	latinworks05wycl=fuit | decivilidominio0002ioha=∅ | fordham=fuit		3	accept

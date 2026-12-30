@@ -1,0 +1,22 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks05wycl=non		1	accept
+1	THIN	latinworks05wycl=sccundum		1	plate
+2	THIN	latinworks05wycl=lcges		1	plate
+3	EDGE	latinworks05wycl=humanas		1	accept
+4	THIN	latinworks05wycl=haberct		1	plate
+83	R5	latinworks05wycl=quirinus | decivilidominio0002ioha=quirinus | fordham=quirinus		3	plate
+87	R5	latinworks05wycl=polliticus | decivilidominio0002ioha=polliticus | fordham=polliticus		3	plate
+98	R2	latinworks05wycl=uel | decivilidominio0002ioha=uel | fordham=uet		3	accept
+110	R3	latinworks05wycl=regulat | decivilidominio0002ioha=regulate | fordham=regulat		3	plate
+141	R2	latinworks05wycl=et | decivilidominio0002ioha=20t | fordham=et		3	accept
+148	R5	latinworks05wycl=dominabili | decivilidominio0002ioha=dominabili | fordham=dominabili		3	plate
+192	R5	latinworks05wycl=iii | decivilidominio0002ioha=iii | fordham=iii		3	plate
+194	R2	latinworks05wycl=18 | decivilidominio0002ioha=18 | fordham=i8		3	accept
+196	R5	latinworks05wycl=his | decivilidominio0002ioha=his | fordham=his		3	plate
+203	DEL	latinworks05wycl=g | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+250	R5	latinworks05wycl=semiclerici | decivilidominio0002ioha=semiclerici | fordham=semiclerici		3	plate
+280	EDGE	latinworks05wycl=i		1	accept
+281	EDGE	latinworks05wycl=cod		1	accept
+282	EDGE	latinworks05wycl=auctorum		1	accept
+283	THIN	latinworks05wycl=3iadde		1	plate
+284	EDGE	latinworks05wycl=augustini		1	accept

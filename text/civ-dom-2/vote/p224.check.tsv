@@ -1,0 +1,8 @@
+pos	rule	forms	support	voters	resolution
+9	R3	latinworks05wycl=ana | decivilidominio0002ioha=alia | fordham=alia		3	plate
+30	R5	latinworks05wycl=propallare | decivilidominio0002ioha=propallare | fordham=propallare		3	plate
+59	DEL	latinworks05wycl=i | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+72	R5	latinworks05wycl=math | decivilidominio0002ioha=math | fordham=math		3	plate
+73	R5	latinworks05wycl=uii | decivilidominio0002ioha=uii | fordham=uii		3	plate
+74	R3	latinworks05wycl=1 | decivilidominio0002ioha=1 | fordham=i		3	plate
+85	R5	latinworks05wycl=u | decivilidominio0002ioha=u | fordham=u		3	plate

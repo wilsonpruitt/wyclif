@@ -1,0 +1,14 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks05wycl=assumplum		1	plate
+1	INS	asserentis septimo capitulo quod ignorancia non uincibilis sed inuincibilis excusat iudicem contra istam responsionem sic arguo impossibile est duo iudicia contradictoria esse iusta sed hoc contingeret de possibili si ignorancia inuincibilis excusaret iudicem secularem ergo dicta responsio minus uera assumptum	2	3	accept
+17	R5	latinworks05wycl=petrus | decivilidominio0002ioha=petrus | fordham=petrus		3	plate
+47	R5	latinworks05wycl=petrus | decivilidominio0002ioha=petrus | fordham=petrus		3	plate
+75	R5	latinworks05wycl=petrus | decivilidominio0002ioha=petrus | fordham=petrus		3	plate
+77	R5	latinworks05wycl=sentenciet | decivilidominio0002ioha=sentenciet | fordham=sentenciet		3	plate
+94	R5	latinworks05wycl=petrus | decivilidominio0002ioha=petrus | fordham=petrus		3	plate
+115	R5	latinworks05wycl=usibili | decivilidominio0002ioha=usibili | fordham=usibili		3	plate
+178	DEL	latinworks05wycl=h | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+225	R3	latinworks05wycl=heri | decivilidominio0002ioha=fieri | fordham=fieri		3	plate
+237	R3	latinworks05wycl=eius | decivilidominio0002ioha=elus | fordham=eius		3	plate
+274	R5	latinworks05wycl=usibile | decivilidominio0002ioha=usibile | fordham=usibile		3	plate
+312	DEL	latinworks05wycl=i | decivilidominio0002ioha=∅ | fordham=∅		3	accept

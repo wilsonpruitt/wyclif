@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+23	R5	latinworks05wycl=auctitoritate | decivilidominio0002ioha=auctitoritate | fordham=auctitoritate		3	plate
+30	R5	latinworks05wycl=confrater | decivilidominio0002ioha=confrater | fordham=confrater		3	plate
+43	R2	latinworks05wycl=ot | decivilidominio0002ioha=quo | fordham=quo		3	accept
+44	DEL	latinworks05wycl=qu | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+56	R3	latinworks05wycl=uentas | decivilidominio0002ioha=ueritas | fordham=ueritas		3	plate
+99	R5	latinworks05wycl=iii | decivilidominio0002ioha=iii | fordham=iii		3	plate
+105	R5	latinworks05wycl=babilonica | decivilidominio0002ioha=babilonica | fordham=babilonica		3	plate
+109	R5	latinworks05wycl=tytus | decivilidominio0002ioha=tytus | fordham=tytus		3	plate
+120	R5	latinworks05wycl=iosephum | decivilidominio0002ioha=iosephum | fordham=iosephum		3	plate
+152	DEL	latinworks05wycl=i | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+157	R3	latinworks05wycl=testimon | decivilidominio0002ioha=testimonio | fordham=testimonio		3	plate
+164	R5	latinworks05wycl=gracianus | decivilidominio0002ioha=gracianus | fordham=gracianus		3	plate
+174	R5	latinworks05wycl=mediolanensis | decivilidominio0002ioha=mediolanensis | fordham=mediolanensis		3	plate
+206	R5	latinworks05wycl=templarios | decivilidominio0002ioha=templarios | fordham=templarios		3	plate
+239	R5	latinworks05wycl=beghardorum | decivilidominio0002ioha=beghardorum | fordham=beghardorum		3	plate
+249	R5	latinworks05wycl=templarios | decivilidominio0002ioha=templarios | fordham=templarios		3	plate

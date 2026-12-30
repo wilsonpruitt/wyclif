@@ -1,0 +1,13 @@
+pos	rule	forms	support	voters	resolution
+24	R5	latinworks05wycl=christicola | decivilidominio0002ioha=christicola | fordham=christicola		3	plate
+29	R5	latinworks05wycl=hiis | decivilidominio0002ioha=hiis | fordham=hiis		3	plate
+46	R3	latinworks05wycl=ue | decivilidominio0002ioha=uel | fordham=uel		3	plate
+47	R3	latinworks05wycl=anos | decivilidominio0002ioha=alios | fordham=alios		3	plate
+52	R3	latinworks05wycl=falcem | decivilidominio0002ioha=falce | fordham=falcem		3	plate
+69	THIN	latinworks05wycl=ad | fordham=ad		2	plate
+70	THIN	latinworks05wycl=mortem | fordham=mortem		2	plate
+85	R3	latinworks05wycl=somm | decivilidominio0002ioha=solita | fordham=solum		3	plate
+110	R5	latinworks05wycl=tharsites | decivilidominio0002ioha=tharsites | fordham=tharsites		3	plate
+145	DEL	latinworks05wycl=i | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+158	R3	latinworks05wycl=ue | decivilidominio0002ioha=uel | fordham=uel		3	plate
+201	R5	latinworks05wycl=petrus | decivilidominio0002ioha=petrus | fordham=petrus		3	plate

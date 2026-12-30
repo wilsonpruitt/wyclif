@@ -1,0 +1,11 @@
+pos	rule	forms	support	voters	resolution
+40	R5	latinworks05wycl=infingibilibus | decivilidominio0002ioha=infingibilibus | fordham=infingibilibus		3	plate
+41	R5	latinworks05wycl=delitentis | decivilidominio0002ioha=delitentis | fordham=delitentis		3	plate
+42	R5	latinworks05wycl=autumpnali | decivilidominio0002ioha=autumpnali | fordham=autumpnali		3	plate
+94	R3	latinworks05wycl=i | decivilidominio0002ioha=1 | fordham=i		3	plate
+95	R5	latinworks05wycl=thy | decivilidominio0002ioha=thy | fordham=thy		3	plate
+96	R5	latinworks05wycl=u | decivilidominio0002ioha=u | fordham=u		3	plate
+97	R3	latinworks05wycl=1920 | decivilidominio0002ioha=1920 | fordham=i		3	plate
+215	R2	latinworks05wycl=ymrao | decivilidominio0002ioha=ymmo | fordham=ymmo		3	accept
+273	DEL	latinworks05wycl=e | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+279	R5	latinworks05wycl=gen | decivilidominio0002ioha=gen | fordham=gen		3	plate

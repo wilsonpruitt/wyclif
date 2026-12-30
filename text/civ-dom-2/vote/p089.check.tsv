@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+92	R5	latinworks05wycl=nutritiua | decivilidominio0002ioha=nutritiua | fordham=nutritiua		3	plate
+148	R5	latinworks05wycl=iesum | decivilidominio0002ioha=iesum | fordham=iesum		3	plate
+181	R4	latinworks05wycl=crapulaius | decivilidominio0002ioha=crapulaius | fordham=crapulatus		3	plate
+185	R5	latinworks05wycl=finees | decivilidominio0002ioha=finees | fordham=finees		3	plate
+192	R3	latinworks05wycl=elus | decivilidominio0002ioha=zelus | fordham=zelus		3	plate
+204	R3	latinworks05wycl=elus | decivilidominio0002ioha=zelus | fordham=zelus		3	plate
+214	R3	latinworks05wycl=elus | decivilidominio0002ioha=zelus | fordham=zelus		3	plate
+218	R3	latinworks05wycl=botro | decivilidominio0002ioha=botre | fordham=botro		3	plate
+259	DEL	latinworks05wycl=i | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+274	DEL	latinworks05wycl=f | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+291	EDGE	latinworks05wycl=commodis | decivilidominio0002ioha=commodis		2	accept

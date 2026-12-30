@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks05wycl=uite | fordham=uite		2	accept
+1	EDGE	latinworks05wycl=et | fordham=et		2	accept
+2	EDGE	latinworks05wycl=pro | fordham=pro		2	accept
+7	THIN	latinworks05wycl=ioi | fordham=ioh		2	plate
+8	THIN	latinworks05wycl=u | fordham=u		2	plate
+9	THIN	latinworks05wycl=19 | fordham=i9		2	plate
+10	THIN	latinworks05wycl=iu | fordham=in		2	plate
+39	R5	latinworks05wycl=u | decivilidominio0002ioha=u | fordham=u		3	plate
+43	R4	latinworks05wycl=hus | decivilidominio0002ioha=hiis | fordham=hiis		3	plate
+69	R5	latinworks05wycl=luc | decivilidominio0002ioha=luc | fordham=luc		3	plate
+81	R3	latinworks05wycl=ionam | decivilidominio0002ioha=nam | fordham=nam		3	plate
+111	R3	latinworks05wycl=aliis | decivilidominio0002ioha=alis | fordham=aliis		3	plate
+115	R5	latinworks05wycl=recompensis | decivilidominio0002ioha=recompensis | fordham=recompensis		3	plate
+123	DEL	latinworks05wycl=d | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+185	R5	latinworks05wycl=apperuitque | decivilidominio0002ioha=apperuitque | fordham=apperuitque		3	plate
+249	DEL	latinworks05wycl=p | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+310	R5	latinworks05wycl=septuplex | decivilidominio0002ioha=septuplex | fordham=septuplex		3	plate

@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks05wycl=noua		1	accept
+1	EDGE	latinworks05wycl=uel		1	accept
+2	THIN	latinworks05wycl=ucteri		1	plate
+3	EDGE	latinworks05wycl=fundari		1	accept
+4	THIN	latinworks05wycl=potcrit		1	plate
+5	EDGE	latinworks05wycl=quod		1	accept
+6	THIN	latinworks05wycl=doniini		1	plate
+7	EDGE	latinworks05wycl=temporales		1	accept
+8	EDGE	latinworks05wycl=possunt		1	accept
+9	THIN	latinworks05wycl=ecclcsiasticorum		1	plate
+18	R5	latinworks05wycl=postillantes | decivilidominio0002ioha=postillantes | fordham=postillantes		3	plate
+75	R5	latinworks05wycl=annunciacionis | decivilidominio0002ioha=annunciacionis | fordham=annunciacionis		3	plate
+94	R5	latinworks05wycl=solempnisaret | decivilidominio0002ioha=solempnisaret | fordham=solempnisaret		3	plate
+255	THIN	latinworks05wycl=requoad		1	plate

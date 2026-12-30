@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks05wycl=refertur		1	accept
+1	EDGE	latinworks05wycl=ad		1	accept
+2	THIN	latinworks05wycl=konestatem		1	plate
+3	EDGE	latinworks05wycl=de		1	accept
+4	THIN	latinworks05wycl=penitdistinccione		1	plate
+5	EDGE	latinworks05wycl=ii		1	accept
+6	EDGE	latinworks05wycl=caritas | decivilidominio0002ioha=caritas		2	accept
+7	EDGE	latinworks05wycl=ff | decivilidominio0002ioha=ff		2	accept
+8	EDGE	latinworks05wycl=de | decivilidominio0002ioha=de		2	accept
+9	EDGE	latinworks05wycl=condicionibus | decivilidominio0002ioha=condicionibus		2	accept
+10	THIN	latinworks05wycl=fnstitucionum | decivilidominio0002ioha=institucionum		2	plate
+149	R5	latinworks05wycl=commissiuo | decivilidominio0002ioha=commissiuo | fordham=commissiuo		3	plate
+159	R3	latinworks05wycl=ius | decivilidominio0002ioha=lus | fordham=ius		3	plate
+193	R5	latinworks05wycl=methaphysicos | decivilidominio0002ioha=methaphysicos | fordham=methaphysicos		3	plate
+226	R5	latinworks05wycl=rectiloquus | decivilidominio0002ioha=rectiloquus | fordham=rectiloquus		3	plate
+294	R5	latinworks05wycl=autenticant | decivilidominio0002ioha=autenticant | fordham=autenticant		3	plate
+298	R5	latinworks05wycl=signaliter | decivilidominio0002ioha=signaliter | fordham=signaliter		3	plate
+304	DEL	latinworks05wycl=g | decivilidominio0002ioha=∅ | fordham=∅		3	accept

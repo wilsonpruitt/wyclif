@@ -1,0 +1,7 @@
+pos	rule	forms	support	voters	resolution
+77	INS	stinguit	2	3	accept
+125	R5	latinworks05wycl=anglicano | decivilidominio0002ioha=anglicano | fordham=anglicano		3	plate
+138	R5	latinworks05wycl=correlarie | decivilidominio0002ioha=correlarie | fordham=correlarie		3	plate
+153	DEL	latinworks05wycl=ix | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+196	R5	latinworks05wycl=incommixtos | decivilidominio0002ioha=incommixtos | fordham=incommixtos		3	plate
+285	R5	latinworks05wycl=discoliam | decivilidominio0002ioha=discoliam | fordham=discoliam		3	plate

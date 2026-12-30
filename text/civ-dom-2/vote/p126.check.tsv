@@ -1,0 +1,11 @@
+pos	rule	forms	support	voters	resolution
+99	R3	latinworks05wycl=10 | decivilidominio0002ioha=10 | fordham=io		3	plate
+100	R2	latinworks05wycl=qiie | decivilidominio0002ioha=que | fordham=que		3	accept
+112	R5	latinworks05wycl=uii | decivilidominio0002ioha=uii | fordham=uii		3	plate
+113	R3	latinworks05wycl=i | decivilidominio0002ioha=1 | fordham=i		3	plate
+156	R5	latinworks05wycl=iesum | decivilidominio0002ioha=iesum | fordham=iesum		3	plate
+173	R5	latinworks05wycl=luc | decivilidominio0002ioha=luc | fordham=luc		3	plate
+232	R5	latinworks05wycl=math | decivilidominio0002ioha=math | fordham=math		3	plate
+279	R2	latinworks05wycl=coac35 | decivilidominio0002ioha=coactiuam | fordham=coactiuam		3	accept
+280	DEL	latinworks05wycl=tiuam | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+319	THIN	latinworks05wycl=tempo4		1	plate

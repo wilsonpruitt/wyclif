@@ -1,0 +1,9 @@
+pos	rule	forms	support	voters	resolution
+69	R5	latinworks05wycl=renuncciando | decivilidominio0002ioha=renuncciando | fordham=renuncciando		3	plate
+97	R5	latinworks05wycl=legittimam | decivilidominio0002ioha=legittimam | fordham=legittimam		3	plate
+111	R3	latinworks05wycl=ghristi | decivilidominio0002ioha=christi | fordham=christi		3	plate
+147	DEL	latinworks05wycl=m | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+173	R2	latinworks05wycl=omnis | decivilidominio0002ioha=250mmnis | fordham=omnis		3	accept
+181	R5	latinworks05wycl=honerosum | decivilidominio0002ioha=honerosum | fordham=honerosum		3	plate
+207	R2	latinworks05wycl=sumraa | decivilidominio0002ioha=summa | fordham=summa		3	accept
+213	R5	latinworks05wycl=ypoteca | decivilidominio0002ioha=ypoteca | fordham=ypoteca		3	plate

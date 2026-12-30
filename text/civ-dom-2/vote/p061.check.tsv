@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+37	R5	latinworks05wycl=luc | decivilidominio0002ioha=luc | fordham=luc		3	plate
+76	R3	latinworks05wycl=ille | decivilidominio0002ioha=ile | fordham=ille		3	plate
+154	R5	latinworks05wycl=scismaticis | decivilidominio0002ioha=scismaticis | fordham=scismaticis		3	plate
+280	INS	iusticiam	2	3	accept
+287	EDGE	latinworks05wycl=1		1	accept
+288	EDGE	latinworks05wycl=cod		1	accept
+289	EDGE	latinworks05wycl=qui		1	accept
+290	THIN	latinworks05wycl=dccst		1	plate
+291	EDGE	latinworks05wycl=4		1	accept
+292	EDGE	latinworks05wycl=in		1	accept
+293	EDGE	latinworks05wycl=marg		1	accept
+294	EDGE	latinworks05wycl=christianus		1	accept
+295	EDGE	latinworks05wycl=christi		1	accept
+296	EDGE	latinworks05wycl=discipulis		1	accept

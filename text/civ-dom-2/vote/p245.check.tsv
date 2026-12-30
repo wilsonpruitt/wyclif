@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+39	R5	latinworks05wycl=londonienses | decivilidominio0002ioha=londonienses | fordham=londonienses		3	plate
+86	R5	latinworks05wycl=exod | decivilidominio0002ioha=exod | fordham=exod		3	plate
+90	R5	latinworks05wycl=iosue | decivilidominio0002ioha=iosue | fordham=iosue		3	plate
+93	R5	latinworks05wycl=furacione | decivilidominio0002ioha=furacione | fordham=furacione		3	plate
+108	R5	latinworks05wycl=charmi | decivilidominio0002ioha=charmi | fordham=charmi		3	plate
+113	R5	latinworks05wycl=iosue | decivilidominio0002ioha=iosue | fordham=iosue		3	plate
+114	R5	latinworks05wycl=uii | decivilidominio0002ioha=uii | fordham=uii		3	plate
+133	R5	latinworks05wycl=uii | decivilidominio0002ioha=uii | fordham=uii		3	plate
+165	R5	latinworks05wycl=agonisancium | decivilidominio0002ioha=agonisancium | fordham=agonisancium		3	plate
+192	R5	latinworks05wycl=inydonei | decivilidominio0002ioha=inydonei | fordham=inydonei		3	plate
+239	R5	latinworks05wycl=iii | decivilidominio0002ioha=iii | fordham=iii		3	plate
+248	DEL	latinworks05wycl=k | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+260	R5	latinworks05wycl=uii | decivilidominio0002ioha=uii | fordham=uii		3	plate
+264	R5	latinworks05wycl=francorum | decivilidominio0002ioha=francorum | fordham=francorum		3	plate
+272	EDGE	latinworks05wycl=gentem		1	accept

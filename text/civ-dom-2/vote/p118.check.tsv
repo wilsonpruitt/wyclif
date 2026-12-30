@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+5	R5	latinworks05wycl=floriacensis | decivilidominio0002ioha=floriacensis | fordham=floriacensis		3	plate
+32	R5	latinworks05wycl=rauennatensis | decivilidominio0002ioha=rauennatensis | fordham=rauennatensis		3	plate
+56	R3	latinworks05wycl=uin | decivilidominio0002ioha=ui | fordham=uiti		3	plate
+66	DEL	latinworks05wycl=i | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+106	R2	latinworks05wycl=hus | decivilidominio0002ioha=illis | fordham=illis		3	accept
+108	R5	latinworks05wycl=bambersensem | decivilidominio0002ioha=bambergensem | fordham=bambergensem		3	plate
+160	R3	latinworks05wycl=uin | decivilidominio0002ioha=ui | fordham=uiti		3	plate
+166	R5	latinworks05wycl=graciano | decivilidominio0002ioha=graciano | fordham=graciano		3	plate
+185	R2	latinworks05wycl=a | decivilidominio0002ioha=∅ | fordham=a		3	accept
+196	R5	latinworks05wycl=errogauit | decivilidominio0002ioha=errogauit | fordham=errogauit		3	plate
+198	R5	latinworks05wycl=gracianus | decivilidominio0002ioha=gracianus | fordham=gracianus		3	plate
+203	R3	latinworks05wycl=auram | decivilidominio0002ioha=auream | fordham=auream		3	plate
+219	R5	latinworks05wycl=bonifacio | decivilidominio0002ioha=bonifacio | fordham=bonifacio		3	plate
+222	R2	latinworks05wycl=eesimum | decivilidominio0002ioha=celestinum | fordham=celestinum		3	accept
+227	R5	latinworks05wycl=papatui | decivilidominio0002ioha=papatui | fordham=papatui		3	plate
+243	R5	latinworks05wycl=papatui | decivilidominio0002ioha=papatui | fordham=papatui		3	plate
+264	EDGE	latinworks05wycl=ita | fordham=ita		2	accept
+265	EDGE	latinworks05wycl=sune		1	accept

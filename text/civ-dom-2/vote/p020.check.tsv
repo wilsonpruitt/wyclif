@@ -1,0 +1,10 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks05wycl=quasi		1	accept
+1	EDGE	latinworks05wycl=inundo		1	accept
+31	R5	latinworks05wycl=distractabilius | decivilidominio0002ioha=distractabilius | fordham=distractabilius		3	plate
+48	R5	latinworks05wycl=approprietarie | decivilidominio0002ioha=approprietarie | fordham=approprietarie		3	plate
+49	R5	latinworks05wycl=discola | decivilidominio0002ioha=discola | fordham=discola		3	plate
+53	DEL	latinworks05wycl=is | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+172	R5	latinworks05wycl=iii | decivilidominio0002ioha=iii | fordham=iii		3	plate
+173	R2	latinworks05wycl=14 | decivilidominio0002ioha=14 | fordham=i4		3	accept
+238	R2	latinworks05wycl=tra | decivilidominio0002ioha=ira | fordham=ira		3	accept

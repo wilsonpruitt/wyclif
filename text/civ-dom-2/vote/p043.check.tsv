@@ -1,0 +1,17 @@
+pos	rule	forms	support	voters	resolution
+4	R5	latinworks05wycl=iocale | decivilidominio0002ioha=iocale | fordham=iocale		3	plate
+8	R3	latinworks05wycl=lit | decivilidominio0002ioha=fit | fordham=fit		3	plate
+15	R5	latinworks05wycl=consti | decivilidominio0002ioha=consti | fordham=consti		3	plate
+40	R5	latinworks05wycl=depauperacionem | decivilidominio0002ioha=depauperacionem | fordham=depauperacionem		3	plate
+213	R3	latinworks05wycl=geciam | decivilidominio0002ioha=geciam | fordham=eciam		3	plate
+228	R3	latinworks05wycl=suis | decivilidominio0002ioha=su | fordham=suis		3	plate
+240	R3	latinworks05wycl=minister | decivilidominio0002ioha=ministerio | fordham=ministerio		3	plate
+247	THIN	latinworks05wycl=sula		1	plate
+248	THIN	latinworks05wycl=luxuna		1	plate
+249	EDGE	latinworks05wycl=uel		1	accept
+250	EDGE	latinworks05wycl=derectu		1	accept
+251	EDGE	latinworks05wycl=numen		1	accept
+252	EDGE	latinworks05wycl=qui		1	accept
+253	THIN	latinworks05wycl=racionahter		1	plate
+254	EDGE	latinworks05wycl=posset		1	accept
+255	EDGE	latinworks05wycl=ex		1	accept

@@ -1,0 +1,26 @@
+pos	rule	forms	support	voters	resolution
+35	R5	latinworks05wycl=scandalisato | decivilidominio0002ioha=scandalisato | fordham=scandalisato		3	plate
+53	R5	latinworks05wycl=tristauerunt | decivilidominio0002ioha=tristauerunt | fordham=tristauerunt		3	plate
+56	DEL	latinworks05wycl=i | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+63	R5	latinworks05wycl=accessorie | decivilidominio0002ioha=accessorie | fordham=accessorie		3	plate
+69	R2	latinworks05wycl=us | decivilidominio0002ioha=ys | fordham=ys		3	accept
+89	R5	latinworks05wycl=iudam | decivilidominio0002ioha=iudam | fordham=iudam		3	plate
+100	R5	latinworks05wycl=math | decivilidominio0002ioha=math | fordham=math		3	plate
+104	R5	latinworks05wycl=cesari | decivilidominio0002ioha=cesari | fordham=cesari		3	plate
+119	R3	latinworks05wycl=crucifixssent | decivilidominio0002ioha=crucifixissent | fordham=crucifixissent		3	plate
+153	R5	latinworks05wycl=oculte | decivilidominio0002ioha=oculte | fordham=oculte		3	plate
+212	R5	latinworks05wycl=uii | decivilidominio0002ioha=uii | fordham=uii		3	plate
+221	R5	latinworks05wycl=luc | decivilidominio0002ioha=luc | fordham=luc		3	plate
+242	R3	latinworks05wycl=illis | decivilidominio0002ioha=ilis | fordham=illis		3	plate
+257	R5	latinworks05wycl=helie | decivilidominio0002ioha=helie | fordham=helie		3	plate
+271	R5	latinworks05wycl=marc | decivilidominio0002ioha=marc | fordham=marc		3	plate
+277	R5	latinworks05wycl=desolacior | decivilidominio0002ioha=desolacior | fordham=desolacior		3	plate
+284	DEL	latinworks05wycl=the | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+293	THIN	latinworks05wycl=m		1	plate
+294	EDGE	latinworks05wycl=qua		1	accept
+295	THIN	latinworks05wycl=tnbulacione		1	plate
+296	THIN	latinworks05wycl=hberatus		1	plate
+297	EDGE	latinworks05wycl=est		1	accept
+298	EDGE	latinworks05wycl=de		1	accept
+299	THIN	latinworks05wycl=miserns		1	plate
+300	THIN	latinworks05wycl=huiuso		1	plate

@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+4	R2	latinworks05wycl=magistro | decivilidominio0002ioha=∅ | fordham=magistro		3	accept
+6	R5	latinworks05wycl=iesu | decivilidominio0002ioha=iesu | fordham=iesu		3	plate
+17	R5	latinworks05wycl=redargutor | decivilidominio0002ioha=redargutor | fordham=redargutor		3	plate
+55	R3	latinworks05wycl=loquitur | decivilidominio0002ioha=quitur | fordham=loquitur		3	plate
+66	R4	latinworks05wycl=dealbats | decivilidominio0002ioha=dealbats | fordham=dealbatis		3	plate
+107	R5	latinworks05wycl=luc | decivilidominio0002ioha=luc | fordham=luc		3	plate
+108	R5	latinworks05wycl=iii | decivilidominio0002ioha=iii | fordham=iii		3	plate
+113	R5	latinworks05wycl=uipperarum | decivilidominio0002ioha=uipperarum | fordham=uipperarum		3	plate
+125	R3	latinworks05wycl=ghristi | decivilidominio0002ioha=christi | fordham=christi		3	plate
+159	HEAD	CAPITULUM SECUNDUM.			plate
+167	R2	latinworks05wycl=si | decivilidominio0002ioha=∅ | fordham=si		3	accept
+225	R5	latinworks05wycl=marc | decivilidominio0002ioha=marc | fordham=marc		3	plate
+227	R3	latinworks05wycl=14 | decivilidominio0002ioha=14 | fordham=i		3	plate
+234	R2	latinworks05wycl=euangelium | decivilidominio0002ioha=∅ | fordham=euangelium		3	accept
+240	THIN	latinworks05wycl=nonorem | fordham=honorem		2	plate
+241	THIN	latinworks05wycl=socn | fordham=socii		2	plate
+260	R3	latinworks05wycl=nec | decivilidominio0002ioha=neo | fordham=nec		3	plate

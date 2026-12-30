@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+7	R5	latinworks05wycl=policronico | decivilidominio0002ioha=policronico | fordham=policronico		3	plate
+14	R5	latinworks05wycl=u | decivilidominio0002ioha=u | fordham=u		3	plate
+23	R5	latinworks05wycl=hyspanie | decivilidominio0002ioha=hyspanie | fordham=hyspanie		3	plate
+24	R2	latinworks05wycl=n | decivilidominio0002ioha=iin | fordham=in		3	accept
+26	R5	latinworks05wycl=bastardum | decivilidominio0002ioha=bastardum | fordham=bastardum		3	plate
+31	R5	latinworks05wycl=legittimo | decivilidominio0002ioha=legittimo | fordham=legittimo		3	plate
+38	R5	latinworks05wycl=bastardus | decivilidominio0002ioha=bastardus | fordham=bastardus		3	plate
+39	R2	latinworks05wycl=postmocium | decivilidominio0002ioha=wr | fordham=postmodum		3	accept
+86	R4	latinworks05wycl=esl | decivilidominio0002ioha=t | fordham=est		3	plate
+129	R2	latinworks05wycl=ipsunii | decivilidominio0002ioha=ipsum | fordham=ipsum		3	accept
+206	R2	latinworks05wycl=18 | decivilidominio0002ioha=18 | fordham=i8		3	accept
+208	R3	latinworks05wycl=accipieth | decivilidominio0002ioha=accipiet | fordham=accipiet		3	plate
+219	R2	latinworks05wycl=sed | decivilidominio0002ioha=∅ | fordham=sed		3	accept
+220	R2	latinworks05wycl=de | decivilidominio0002ioha=∅ | fordham=de		3	accept
+222	R2	latinworks05wycl=sua | decivilidominio0002ioha=∅ | fordham=sua		3	accept
+223	R2	latinworks05wycl=hereditatem | decivilidominio0002ioha=∅ | fordham=hereditatem		3	accept
+240	R3	latinworks05wycl=preca | decivilidominio0002ioha=predia | fordham=predia		3	plate
+255	INS	de	2	3	accept

@@ -1,0 +1,18 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks05wycl=celoram		1	plate
+7	R5	latinworks05wycl=math | decivilidominio0002ioha=math | fordham=math		3	plate
+8	R5	latinworks05wycl=u | decivilidominio0002ioha=u | fordham=u		3	plate
+27	R5	latinworks05wycl=luc | decivilidominio0002ioha=luc | fordham=luc		3	plate
+56	R5	latinworks05wycl=math | decivilidominio0002ioha=math | fordham=math		3	plate
+57	R5	latinworks05wycl=u | decivilidominio0002ioha=u | fordham=u		3	plate
+67	R2	latinworks05wycl=si | decivilidominio0002ioha=∅ | fordham=si		3	accept
+75	R5	latinworks05wycl=scandalisat | decivilidominio0002ioha=scandalisat | fordham=scandalisat		3	plate
+96	R5	latinworks05wycl=math | decivilidominio0002ioha=math | fordham=math		3	plate
+98	R3	latinworks05wycl=1 | decivilidominio0002ioha=1 | fordham=i		3	plate
+114	R5	latinworks05wycl=math | decivilidominio0002ioha=math | fordham=math		3	plate
+150	R5	latinworks05wycl=math | decivilidominio0002ioha=math | fordham=math		3	plate
+166	R2	latinworks05wycl=habebunt | decivilidominio0002ioha=ha20 | fordham=habebunt		3	accept
+213	R5	latinworks05wycl=preseruatiua | decivilidominio0002ioha=preseruatiua | fordham=preseruatiua		3	plate
+223	R5	latinworks05wycl=conseruatiua | decivilidominio0002ioha=conseruatiua | fordham=conseruatiua		3	plate
+239	R2	latinworks05wycl=uemahs | decivilidominio0002ioha=uenialis | fordham=uenialis		3	accept
+240	R3	latinworks05wycl=ac | decivilidominio0002ioha=ad | fordham=ad		3	plate

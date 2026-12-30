@@ -1,0 +1,14 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks05wycl=subtrahcret		1	plate
+1	INS	et est talis fidelitas uel omagium necessarium regni regimini supposita dotacione ecclesie ut est modo quia aliter posset clerus infatuatus credere quod ex se sine reuocacione possibili habeat ciuiliter ista bona et sic ingrate peccando presumens contra dominos fundatores subtraheret	2	3	accept
+53	R2	latinworks05wycl=ul | decivilidominio0002ioha=ut | fordham=ut		3	accept
+58	R5	latinworks05wycl=redonacione | decivilidominio0002ioha=redonacione | fordham=redonacione		3	plate
+62	R5	latinworks05wycl=condicionatum | decivilidominio0002ioha=condicionatum | fordham=condicionatum		3	plate
+90	R5	latinworks05wycl=tiriacam | decivilidominio0002ioha=tiriacam | fordham=tiriacam		3	plate
+118	R3	latinworks05wycl=i | decivilidominio0002ioha=regni | fordham=regni		3	plate
+119	DEL	latinworks05wycl=reeni | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+144	R5	latinworks05wycl=epulosa | decivilidominio0002ioha=epulosa | fordham=epulosa		3	plate
+175	R5	latinworks05wycl=reuocatiuam | decivilidominio0002ioha=reuocatiuam | fordham=reuocatiuam		3	plate
+217	R3	latinworks05wycl=inam | decivilidominio0002ioha=nam | fordham=nam		3	plate
+218	INS	in	2	3	accept
+258	R2	latinworks05wycl=donuni | decivilidominio0002ioha=domini | fordham=domini		3	accept

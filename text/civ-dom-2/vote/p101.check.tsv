@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks05wycl=contra		1	accept
+1	THIN	latinworks05wycl=legeni		1	plate
+146	R2	latinworks05wycl=opponat | decivilidominio0002ioha=200pponai | fordham=opponat		3	accept
+149	R3	latinworks05wycl=iu | decivilidominio0002ioha=in | fordham=in		3	plate
+153	R5	latinworks05wycl=turribula | decivilidominio0002ioha=turribula | fordham=turribula		3	plate
+155	R5	latinworks05wycl=cifos | decivilidominio0002ioha=cifos | fordham=cifos		3	plate
+255	R2	latinworks05wycl=nhs | decivilidominio0002ioha=illis | fordham=illis		3	accept
+270	R5	latinworks05wycl=neccessariis | decivilidominio0002ioha=neccessariis | fordham=neccessariis		3	plate
+290	EDGE	latinworks05wycl=111		1	accept
+291	THIN	latinworks05wycl=edihcns		1	plate
+292	EDGE	latinworks05wycl=sumptuosis		1	accept
+293	EDGE	latinworks05wycl=nec		1	accept
+294	THIN	latinworks05wycl=ln		1	plate
+295	THIN	latinworks05wycl=ecclesns		1	plate

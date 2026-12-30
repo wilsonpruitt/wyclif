@@ -1,0 +1,85 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks05wycl=constituerant | decivilidominio0002ioha=constituerant		2	accept
+1	EDGE	latinworks05wycl=sed | decivilidominio0002ioha=sed		2	accept
+2	EDGE	latinworks05wycl=cum | decivilidominio0002ioha=cum		2	accept
+3	EDGE	latinworks05wycl=ipsi | decivilidominio0002ioha=ipsi		2	accept
+4	EDGE	latinworks05wycl=ad | decivilidominio0002ioha=ad		2	accept
+5	THIN	latinworks05wycl=tnonita | decivilidominio0002ioha=monita		2	plate
+6	EDGE	latinworks05wycl=regis | decivilidominio0002ioha=regis		2	accept
+7	THIN	latinworks05wycl=edgari | decivilidominio0002ioha=edgari		2	plate
+8	EDGE	latinworks05wycl=episcopi | decivilidominio0002ioha=episcopi		2	accept
+9	THIN	latinworks05wycl=ethehuoldi | decivilidominio0002ioha=ethelwoldi		2	plate
+10	EDGE	latinworks05wycl=ac | decivilidominio0002ioha=ac		2	accept
+11	EDGE	latinworks05wycl=archiepiscopi | decivilidominio0002ioha=archiepiscopi		2	accept
+12	THIN	latinworks05wycl=dunstani | decivilidominio0002ioha=dunstani		2	plate
+13	EDGE	latinworks05wycl=minime | decivilidominio0002ioha=minime		2	accept
+14	EDGE	latinworks05wycl=corrigerentur | decivilidominio0002ioha=corrigerentur		2	accept
+15	EDGE	latinworks05wycl=rex | decivilidominio0002ioha=rex		2	accept
+16	EDGE	latinworks05wycl=ipse | decivilidominio0002ioha=ipse		2	accept
+17	EDGE	latinworks05wycl=prebendas | decivilidominio0002ioha=prebendas		2	accept
+18	EDGE	latinworks05wycl=clericorum | decivilidominio0002ioha=clericorum		2	accept
+19	EDGE	latinworks05wycl=uicariis | decivilidominio0002ioha=uicariis		2	accept
+20	EDGE	latinworks05wycl=prefatis | decivilidominio0002ioha=prefatis		2	accept
+21	EDGE	latinworks05wycl=contulit | decivilidominio0002ioha=contulit		2	accept
+22	EDGE	latinworks05wycl=sed | decivilidominio0002ioha=sed		2	accept
+23	EDGE	latinworks05wycl=in | decivilidominio0002ioha=in		2	accept
+24	EDGE	latinworks05wycl=primatum | decivilidominio0002ioha=primatum		2	accept
+25	EDGE	latinworks05wycl=promoti | decivilidominio0002ioha=promoti		2	accept
+26	EDGE	latinworks05wycl=facti | decivilidominio0002ioha=facti		2	accept
+27	EDGE	latinworks05wycl=sunt | decivilidominio0002ioha=sunt		2	accept
+28	EDGE	latinworks05wycl=peiores | decivilidominio0002ioha=peiores		2	accept
+29	EDGE	latinworks05wycl=prioribus | decivilidominio0002ioha=prioribus		2	accept
+30	THIN	latinworks05wycl=nce | decivilidominio0002ioha=unde		2	plate
+31	EDGE	latinworks05wycl=rex | decivilidominio0002ioha=rex		2	accept
+32	EDGE	latinworks05wycl=turbatus | decivilidominio0002ioha=turbatus		2	accept
+33	EDGE	latinworks05wycl=annuente | decivilidominio0002ioha=annuente		2	accept
+34	EDGE	latinworks05wycl=papa | decivilidominio0002ioha=papa		2	accept
+35	EDGE	latinworks05wycl=iohanne | decivilidominio0002ioha=iohanne		2	accept
+36	EDGE	latinworks05wycl=xiii | decivilidominio0002ioha=xiii		2	accept
+37	EDGE	latinworks05wycl=monachos | decivilidominio0002ioha=monachos		2	accept
+38	EDGE	latinworks05wycl=ibi | decivilidominio0002ioha=ibi		2	accept
+39	EDGE	latinworks05wycl=constituit | decivilidominio0002ioha=constituit		2	accept
+40	EDGE	latinworks05wycl=et | decivilidominio0002ioha=et		2	accept
+41	EDGE	latinworks05wycl=sic | decivilidominio0002ioha=sic		2	accept
+42	EDGE	latinworks05wycl=translata | decivilidominio0002ioha=translata		2	accept
+43	EDGE	latinworks05wycl=est | decivilidominio0002ioha=est		2	accept
+44	THIN	latinworks05wycl=wigorniensis | decivilidominio0002ioha=wigorniensis		2	plate
+45	EDGE	latinworks05wycl=ecclesia | decivilidominio0002ioha=ecclesia		2	accept
+46	EDGE	latinworks05wycl=clericis | decivilidominio0002ioha=clericis		2	accept
+47	EDGE	latinworks05wycl=secularibus | decivilidominio0002ioha=secularibus		2	accept
+48	EDGE	latinworks05wycl=propter | decivilidominio0002ioha=propter		2	accept
+49	EDGE	latinworks05wycl=eorum | decivilidominio0002ioha=eorum		2	accept
+50	EDGE	latinworks05wycl=insolenciam | decivilidominio0002ioha=insolenciam		2	accept
+51	EDGE	latinworks05wycl=in | decivilidominio0002ioha=in		2	accept
+52	EDGE	latinworks05wycl=monachos | decivilidominio0002ioha=monachos		2	accept
+53	EDGE	latinworks05wycl=et | decivilidominio0002ioha=et		2	accept
+54	EDGE	latinworks05wycl=sic | decivilidominio0002ioha=sic		2	accept
+55	EDGE	latinworks05wycl=de | decivilidominio0002ioha=de		2	accept
+56	EDGE	latinworks05wycl=multis | decivilidominio0002ioha=multis		2	accept
+57	EDGE	latinworks05wycl=collegiis | decivilidominio0002ioha=collegiis		2	accept
+58	EDGE	latinworks05wycl=regularium | decivilidominio0002ioha=regularium		2	accept
+59	EDGE	latinworks05wycl=in | decivilidominio0002ioha=in		2	accept
+60	EDGE	latinworks05wycl=anglia | decivilidominio0002ioha=anglia		2	accept
+61	EDGE	latinworks05wycl=ut | decivilidominio0002ioha=ut		2	accept
+62	EDGE	latinworks05wycl=recitat | decivilidominio0002ioha=recitat		2	accept
+63	EDGE	latinworks05wycl=idem | decivilidominio0002ioha=idem		2	accept
+64	EDGE	latinworks05wycl=cestrensis | decivilidominio0002ioha=cestrensis		2	accept
+65	EDGE	latinworks05wycl=sicut | decivilidominio0002ioha=sicut		2	accept
+66	EDGE	latinworks05wycl=et | decivilidominio0002ioha=et		2	accept
+67	EDGE	latinworks05wycl=nostris | decivilidominio0002ioha=nostris		2	accept
+68	EDGE	latinworks05wycl=temporibus | decivilidominio0002ioha=temporibus		2	accept
+69	EDGE	latinworks05wycl=erat | decivilidominio0002ioha=erat		2	accept
+70	EDGE	latinworks05wycl=uisum | decivilidominio0002ioha=uisum		2	accept
+71	THIN	latinworks05wycl=of | decivilidominio0002ioha=∅		2	plate
+144	R4	latinworks05wycl=uii1 | decivilidominio0002ioha=uii | fordham=uiii		3	plate
+157	R5	latinworks05wycl=herfordensem | decivilidominio0002ioha=herfordensem | fordham=herfordensem		3	plate
+159	R5	latinworks05wycl=wenleti | decivilidominio0002ioha=wenleti | fordham=wenleti		3	plate
+167	R5	latinworks05wycl=incarcerauerunt | decivilidominio0002ioha=incarcerauerunt | fordham=incarcerauerunt		3	plate
+182	R2	latinworks05wycl=ie | decivilidominio0002ioha=de | fordham=de		3	accept
+183	R2	latinworks05wycl=iyionte | decivilidominio0002ioha=monte | fordham=monte		3	accept
+194	R5	latinworks05wycl=eueschium | decivilidominio0002ioha=eueschium | fordham=eueschium		3	plate
+208	R5	latinworks05wycl=premiacione | decivilidominio0002ioha=premiacione | fordham=premiacione		3	plate
+230	R5	latinworks05wycl=u | decivilidominio0002ioha=u | fordham=u		3	plate
+239	R4	latinworks05wycl=gecie | decivilidominio0002ioha=bede | fordham=bede		3	plate
+241	R2	latinworks05wycl=rie | decivilidominio0002ioha=de | fordham=de		3	accept
+260	R5	latinworks05wycl=reli | decivilidominio0002ioha=reli | fordham=reli		3	plate

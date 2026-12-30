@@ -1,0 +1,9 @@
+pos	rule	forms	support	voters	resolution
+91	R2	latinworks05wycl=nlud | decivilidominio0002ioha=illud | fordham=illud		3	accept
+97	R2	latinworks05wycl=expediens | decivilidominio0002ioha=extemporalities | fordham=expediens		3	accept
+183	R2	latinworks05wycl=14 | decivilidominio0002ioha=14 | fordham=i4		3	accept
+202	R2	latinworks05wycl=tnfernt | decivilidominio0002ioha=inferni | fordham=inferni		3	accept
+203	R2	latinworks05wycl=a | decivilidominio0002ioha=∅ | fordham=a		3	accept
+215	R5	latinworks05wycl=luc | decivilidominio0002ioha=luc | fordham=luc		3	plate
+217	R2	latinworks05wycl=14 | decivilidominio0002ioha=14 | fordham=i4		3	accept
+249	EDGE	latinworks05wycl=conuiciando | decivilidominio0002ioha=conuiciando		2	accept

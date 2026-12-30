@@ -1,0 +1,24 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks05wycl=est		1	accept
+1	EDGE	latinworks05wycl=carnalis		1	accept
+2	THIN	latinworks05wycl=udluptas		1	plate
+59	R2	latinworks05wycl=istis | decivilidominio0002ioha=∅ | fordham=istis		3	accept
+147	R5	latinworks05wycl=commissarii | decivilidominio0002ioha=commissarii | fordham=commissarii		3	plate
+173	R5	latinworks05wycl=u | decivilidominio0002ioha=u | fordham=u		3	plate
+217	R5	latinworks05wycl=hainonem | decivilidominio0002ioha=hainonem | fordham=hainonem		3	plate
+230	EDGE	latinworks05wycl=personis | fordham=personis		2	accept
+231	EDGE	latinworks05wycl=qui | fordham=qui		2	accept
+232	EDGE	latinworks05wycl=relicto | fordham=relicto		2	accept
+233	EDGE	latinworks05wycl=predicandi | fordham=predicandi		2	accept
+234	EDGE	latinworks05wycl=officio | fordham=officio		2	accept
+235	EDGE	latinworks05wycl=et | fordham=et		2	accept
+236	EDGE	latinworks05wycl=spirituali | fordham=spirituali		2	accept
+237	EDGE	latinworks05wycl=conuersacione | fordham=conuersacione		2	accept
+238	EDGE	latinworks05wycl=in | fordham=in		2	accept
+239	EDGE	latinworks05wycl=eo | fordham=eo		2	accept
+240	EDGE	latinworks05wycl=se | fordham=se		2	accept
+241	EDGE	latinworks05wycl=magnos | fordham=magnos		2	accept
+242	EDGE	latinworks05wycl=estimant | fordham=estimant		2	accept
+243	EDGE	latinworks05wycl=si | fordham=si		2	accept
+244	EDGE	latinworks05wycl=terrenis | fordham=terrenis		2	accept
+245	EDGE	latinworks05wycl=negociis | fordham=negociis		2	accept

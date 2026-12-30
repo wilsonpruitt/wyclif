@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+0	R5	latinworks05wycl=hiis | decivilidominio0002ioha=hiis | fordham=hiis		3	plate
+63	DEL	latinworks05wycl=i | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+64	R5	latinworks05wycl=corrosiuum | decivilidominio0002ioha=corrosiuum | fordham=corrosiuum		3	plate
+65	R2	latinworks05wycl=x | decivilidominio0002ioha=ex | fordham=ex		3	accept
+68	R3	latinworks05wycl=cap | decivilidominio0002ioha=capi | fordham=capi		3	plate
+79	R3	latinworks05wycl=questine | decivilidominio0002ioha=questione | fordham=questione		3	plate
+80	INS	ii	2	3	accept
+101	R3	latinworks05wycl=ue | decivilidominio0002ioha=yel | fordham=uel		3	plate
+102	R3	latinworks05wycl=a | decivilidominio0002ioha=ab | fordham=ab		3	plate
+199	DEL	latinworks05wycl=no | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+208	R5	latinworks05wycl=appreciacionemureddituum | decivilidominio0002ioha=appreciacionem | fordham=appreciacionem		3	plate
+209	INS	reddituum	2	3	accept
+227	R2	latinworks05wycl=nec | decivilidominio0002ioha=dec | fordham=nec		3	accept
+258	DEL	latinworks05wycl=thc | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+274	THIN	latinworks05wycl=diflfuse		1	plate

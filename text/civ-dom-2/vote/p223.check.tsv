@@ -1,0 +1,5 @@
+pos	rule	forms	support	voters	resolution
+11	R3	latinworks05wycl=ghristi | decivilidominio0002ioha=christi | fordham=christi		3	plate
+58	R3	latinworks05wycl=ui | decivilidominio0002ioha=ui | fordham=uio		3	plate
+108	R2	latinworks05wycl=in | decivilidominio0002ioha=im | fordham=in		3	accept
+261	DEL	latinworks05wycl=l | decivilidominio0002ioha=∅ | fordham=∅		3	accept

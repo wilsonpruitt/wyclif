@@ -1,0 +1,6 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks05wycl=dum | fordham=dum		2	accept
+5	R3	latinworks05wycl=i | decivilidominio0002ioha=dilacio | fordham=dilacio		3	plate
+6	DEL	latinworks05wycl=dilac | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+128	R5	latinworks05wycl=x | decivilidominio0002ioha=x | fordham=x		3	plate
+256	R5	latinworks05wycl=sillogistice | decivilidominio0002ioha=sillogistice | fordham=sillogistice		3	plate

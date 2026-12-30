@@ -1,0 +1,41 @@
+pos	rule	forms	support	voters	resolution
+12	R2	latinworks05wycl=iwn | decivilidominio0002ioha=non | fordham=non		3	accept
+21	R5	latinworks05wycl=manif | decivilidominio0002ioha=manif | fordham=manif		3	plate
+22	R5	latinworks05wycl=estacio | decivilidominio0002ioha=estacio | fordham=estacio		3	plate
+23	R5	latinworks05wycl=aput | decivilidominio0002ioha=aput | fordham=aput		3	plate
+63	INS	facit	2	3	accept
+68	R3	latinworks05wycl=posto | decivilidominio0002ioha=posito | fordham=posito		3	plate
+69	R2	latinworks05wycl=4ud | decivilidominio0002ioha=quod | fordham=quod		3	accept
+90	R3	latinworks05wycl=fimc | decivilidominio0002ioha=fime | fordham=fimo		3	plate
+183	R5	latinworks05wycl=opusbonum | decivilidominio0002ioha=opusbonum | fordham=opusbonum		3	plate
+206	DEL	latinworks05wycl=i | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+249	R5	latinworks05wycl=habituati | decivilidominio0002ioha=habituati | fordham=habituati		3	plate
+254	THIN	latinworks05wycl=temporaum | fordham=temporalium		2	plate
+255	THIN	latinworks05wycl=iue | fordham=que		2	plate
+256	EDGE	latinworks05wycl=occupant | fordham=occupant		2	accept
+257	EDGE	latinworks05wycl=ergo | fordham=ergo		2	accept
+258	EDGE	latinworks05wycl=cum | fordham=cum		2	accept
+259	EDGE	latinworks05wycl=multis | fordham=multis		2	accept
+260	EDGE	latinworks05wycl=operibus | fordham=operibus		2	accept
+261	EDGE	latinworks05wycl=secularium | fordham=secularium		2	accept
+262	EDGE	latinworks05wycl=dominorum | fordham=dominorum		2	accept
+263	EDGE	latinworks05wycl=ecclesiastici | fordham=ecclesiastici		2	accept
+264	EDGE	latinworks05wycl=huiusmodi | fordham=huiusmodi		2	accept
+265	EDGE	latinworks05wycl=priuantur | fordham=priuantur		2	accept
+266	EDGE	latinworks05wycl=talibus | fordham=talibus		2	accept
+267	EDGE	latinworks05wycl=temporalibus | fordham=temporalibus		2	accept
+268	EDGE	latinworks05wycl=sequitur | fordham=sequitur		2	accept
+269	EDGE	latinworks05wycl=quod | fordham=quod		2	accept
+270	EDGE	latinworks05wycl=domini | fordham=domini		2	accept
+271	EDGE	latinworks05wycl=hec | fordham=hec		2	accept
+272	EDGE	latinworks05wycl=possunt | fordham=possunt		2	accept
+273	EDGE	latinworks05wycl=iuste | fordham=iuste		2	accept
+274	EDGE	latinworks05wycl=perficere | fordham=perficere		2	accept
+275	EDGE	latinworks05wycl=si | fordham=si		2	accept
+276	EDGE	latinworks05wycl=enim | fordham=enim		2	accept
+277	EDGE	latinworks05wycl=lex | fordham=lex		2	accept
+278	EDGE	latinworks05wycl=racionalis | fordham=racionalis		2	accept
+279	EDGE	latinworks05wycl=ut | fordham=ut		2	accept
+280	EDGE	latinworks05wycl=patet | fordham=patet		2	accept
+281	EDGE	latinworks05wycl=de | fordham=de		2	accept
+282	EDGE	latinworks05wycl=multis | fordham=multis		2	accept

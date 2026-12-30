@@ -1,0 +1,57 @@
+pos	rule	forms	support	voters	resolution
+15	R3	latinworks05wycl=inlicit | decivilidominio0002ioha=inficit | fordham=inficit		3	plate
+81	R5	latinworks05wycl=iesus | decivilidominio0002ioha=iesus | fordham=iesus		3	plate
+135	HEAD	CAPITULUM NONUM.			plate
+154	R5	latinworks05wycl=hugo | decivilidominio0002ioha=hugo | fordham=hugo		3	plate
+193	R5	latinworks05wycl=laycamy | decivilidominio0002ioha=laycam | fordham=laycam		3	plate
+247	R5	latinworks05wycl=diligentiusobseruato | decivilidominio0002ioha=diligentiusobseruato | fordham=diligentiusobseruato		3	plate
+256	EDGE	latinworks05wycl=9		1	accept
+257	EDGE	latinworks05wycl=cod		1	accept
+258	EDGE	latinworks05wycl=clerus		1	accept
+259	THIN	latinworks05wycl=corrcxit		1	plate
+260	EDGE	latinworks05wycl=in		1	accept
+261	EDGE	latinworks05wycl=marg		1	accept
+262	EDGE	latinworks05wycl=9		1	accept
+263	EDGE	latinworks05wycl=10		1	accept
+264	EDGE	latinworks05wycl=textus		1	accept
+265	EDGE	latinworks05wycl=dedignatus		1	accept
+266	THIN	latinworks05wycl=morlale		1	plate
+267	EDGE	latinworks05wycl=23		1	accept
+268	EDGE	latinworks05wycl=in		1	accept
+269	EDGE	latinworks05wycl=marg		1	accept
+270	EDGE	latinworks05wycl=que		1	accept
+271	EDGE	latinworks05wycl=33		1	accept
+272	EDGE	latinworks05wycl=in		1	accept
+273	EDGE	latinworks05wycl=marg		1	accept
+274	THIN	latinworks05wycl=hugo		1	plate
+275	EDGE	latinworks05wycl=dicens		1	accept
+276	EDGE	latinworks05wycl=laicum		1	accept
+277	EDGE	latinworks05wycl=non		1	accept
+278	EDGE	latinworks05wycl=posse		1	accept
+279	EDGE	latinworks05wycl=mittere		1	accept
+280	EDGE	latinworks05wycl=manum		1	accept
+281	EDGE	latinworks05wycl=in		1	accept
+282	EDGE	latinworks05wycl=clericum		1	accept
+283	EDGE	latinworks05wycl=quomodo		1	accept
+284	EDGE	latinworks05wycl=intelligitur		1	accept
+285	EDGE	latinworks05wycl=21		1	accept
+286	EDGE	latinworks05wycl=cf		1	accept
+287	EDGE	latinworks05wycl=hugonis		1	accept
+288	EDGE	latinworks05wycl=de		1	accept
+289	THIN	latinworks05wycl=s		1	plate
+290	EDGE	latinworks05wycl=uictore		1	accept
+291	EDGE	latinworks05wycl=opp		1	accept
+292	EDGE	latinworks05wycl=pars		1	accept
+293	EDGE	latinworks05wycl=ii		1	accept
+294	EDGE	latinworks05wycl=de		1	accept
+295	EDGE	latinworks05wycl=sacramentis		1	accept
+296	THIN	latinworks05wycl=lib		1	plate
+297	EDGE	latinworks05wycl=ii		1	accept
+298	EDGE	latinworks05wycl=pars		1	accept
+299	EDGE	latinworks05wycl=ii		1	accept
+300	EDGE	latinworks05wycl=ed		1	accept
+301	THIN	latinworks05wycl=migne		1	plate
+302	EDGE	latinworks05wycl=pag		1	accept
+303	EDGE	latinworks05wycl=420		1	accept
+304	THIN	latinworks05wycl=ct		1	plate
+305	EDGE	latinworks05wycl=seqq		1	accept

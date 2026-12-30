@@ -1,0 +1,64 @@
+pos	rule	forms	support	voters	resolution
+7	R5	latinworks05wycl=sentenciando | decivilidominio0002ioha=sentenciando | fordham=sentenciando		3	plate
+24	DEL	latinworks05wycl=q | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+29	R5	latinworks05wycl=iurisperiti | decivilidominio0002ioha=iurisperiti | fordham=iurisperiti		3	plate
+51	R5	latinworks05wycl=concius | decivilidominio0002ioha=concius | fordham=concius		3	plate
+93	R5	latinworks05wycl=uepte | decivilidominio0002ioha=yepte | fordham=yepte		3	plate
+100	R5	latinworks05wycl=iudic | decivilidominio0002ioha=iudic | fordham=iudic		3	plate
+104	R5	latinworks05wycl=herodem | decivilidominio0002ioha=herodem | fordham=herodem		3	plate
+111	R5	latinworks05wycl=marc | decivilidominio0002ioha=marc | fordham=marc		3	plate
+112	R3	latinworks05wycl=ui | decivilidominio0002ioha=ui | fordham=uio		3	plate
+124	R5	latinworks05wycl=u | decivilidominio0002ioha=u | fordham=u		3	plate
+134	R5	latinworks05wycl=falsificos | decivilidominio0002ioha=falsificos | fordham=falsificos		3	plate
+148	R5	latinworks05wycl=condempnacione | decivilidominio0002ioha=condempnacione | fordham=condempnacione		3	plate
+149	R5	latinworks05wycl=susanne | decivilidominio0002ioha=susanne | fordham=susanne		3	plate
+182	R5	latinworks05wycl=subordinatos | decivilidominio0002ioha=subordinatos | fordham=subordinatos		3	plate
+258	R5	latinworks05wycl=differe | decivilidominio0002ioha=differe | fordham=differe		3	plate
+273	THIN	latinworks05wycl=secun6		1	plate
+274	EDGE	latinworks05wycl=cod		1	accept
+275	EDGE	latinworks05wycl=uel		1	accept
+276	EDGE	latinworks05wycl=simulare		1	accept
+277	EDGE	latinworks05wycl=crede		1	accept
+278	EDGE	latinworks05wycl=in		1	accept
+279	EDGE	latinworks05wycl=marg		1	accept
+280	EDGE	latinworks05wycl=i		1	accept
+281	EDGE	latinworks05wycl=sic		1	accept
+282	EDGE	latinworks05wycl=8		1	accept
+283	EDGE	latinworks05wycl=in		1	accept
+284	EDGE	latinworks05wycl=marg		1	accept
+285	EDGE	latinworks05wycl=iudex		1	accept
+286	EDGE	latinworks05wycl=euangelium		1	accept
+287	THIN	latinworks05wycl=ib		1	plate
+288	EDGE	latinworks05wycl=in		1	accept
+289	EDGE	latinworks05wycl=marg		1	accept
+290	EDGE	latinworks05wycl=quomodo		1	accept
+291	EDGE	latinworks05wycl=se		1	accept
+292	EDGE	latinworks05wycl=iudex		1	accept
+293	EDGE	latinworks05wycl=habere		1	accept
+294	EDGE	latinworks05wycl=debeat		1	accept
+295	EDGE	latinworks05wycl=cum		1	accept
+296	EDGE	latinworks05wycl=testium		1	accept
+297	EDGE	latinworks05wycl=nouerit		1	accept
+298	EDGE	latinworks05wycl=falsitatem		1	accept
+299	EDGE	latinworks05wycl=20		1	accept
+300	EDGE	latinworks05wycl=haec		1	accept
+301	EDGE	latinworks05wycl=exempla		1	accept
+302	EDGE	latinworks05wycl=e		1	accept
+303	THIN	latinworks05wycl=richardi		1	plate
+304	THIN	latinworks05wycl=armachani		1	plate
+305	EDGE	latinworks05wycl=de		1	accept
+306	EDGE	latinworks05wycl=pauperie		1	accept
+307	EDGE	latinworks05wycl=saluatoris		1	accept
+308	EDGE	latinworks05wycl=libro		1	accept
+309	EDGE	latinworks05wycl=iu		1	accept
+310	EDGE	latinworks05wycl=cap		1	accept
+311	THIN	latinworks05wycl=uiii		1	plate
+312	EDGE	latinworks05wycl=pag		1	accept
+313	EDGE	latinworks05wycl=446		1	accept
+314	EDGE	latinworks05wycl=deprompta		1	accept
+315	EDGE	latinworks05wycl=sunt		1	accept
+316	EDGE	latinworks05wycl=21		1	accept
+317	THIN	latinworks05wycl=iii		1	plate
+318	EDGE	latinworks05wycl=reg		1	accept
+319	THIN	latinworks05wycl=iii		1	plate
+320	EDGE	latinworks05wycl=1627		1	accept

@@ -1,0 +1,46 @@
+pos	rule	forms	support	voters	resolution
+39	R3	latinworks05wycl=it | decivilidominio0002ioha=et | fordham=et		3	plate
+55	R3	latinworks05wycl=abnt | decivilidominio0002ioha=abiit | fordham=abiit		3	plate
+57	R2	latinworks05wycl=s1c | decivilidominio0002ioha=sic | fordham=sic		3	accept
+75	R5	latinworks05wycl=luc | decivilidominio0002ioha=luc | fordham=luc		3	plate
+246	R5	latinworks05wycl=alexandri | decivilidominio0002ioha=alexandri | fordham=alexandri		3	plate
+280	THIN	latinworks05wycl=racia | decivilidominio0002ioha=gracia		2	plate
+281	EDGE	latinworks05wycl=18 | decivilidominio0002ioha=18		2	accept
+282	THIN	latinworks05wycl=111 | decivilidominio0002ioha=in		2	plate
+283	EDGE	latinworks05wycl=textu | decivilidominio0002ioha=textu		2	accept
+284	EDGE	latinworks05wycl=ecclesiasticus | decivilidominio0002ioha=ecclesiasticus		2	accept
+285	EDGE	latinworks05wycl=correxit | decivilidominio0002ioha=correxit		2	accept
+286	EDGE	latinworks05wycl=in | decivilidominio0002ioha=in		2	accept
+287	EDGE	latinworks05wycl=marg | decivilidominio0002ioha=marg		2	accept
+288	EDGE	latinworks05wycl=25 | decivilidominio0002ioha=25		2	accept
+289	EDGE	latinworks05wycl=cod | decivilidominio0002ioha=cod		2	accept
+290	EDGE	latinworks05wycl=ista | decivilidominio0002ioha=ista		2	accept
+291	THIN	latinworks05wycl=twice | decivilidominio0002ioha=twice		2	plate
+292	EDGE	latinworks05wycl=33		1	accept
+293	EDGE	latinworks05wycl=34		1	accept
+294	THIN	latinworks05wycl=dc		1	plate
+295	EDGE	latinworks05wycl=bragmannis		1	accept
+296	EDGE	latinworks05wycl=cf		1	accept
+297	EDGE	latinworks05wycl=de		1	accept
+298	EDGE	latinworks05wycl=ecclesia		1	accept
+299	THIN	latinworks05wycl=p		1	plate
+300	EDGE	latinworks05wycl=32		1	accept
+301	EDGE	latinworks05wycl=cf		1	accept
+302	THIN	latinworks05wycl=zarncke		1	plate
+303	EDGE	latinworks05wycl=der		1	accept
+304	THIN	latinworks05wycl=priester		1	plate
+305	EDGE	latinworks05wycl=iohannes		1	accept
+306	THIN	latinworks05wycl=abh		1	plate
+307	EDGE	latinworks05wycl=der		1	accept
+308	THIN	latinworks05wycl=kgl		1	plate
+309	THIN	latinworks05wycl=sachs		1	plate
+310	THIN	latinworks05wycl=ges		1	plate
+311	EDGE	latinworks05wycl=der		1	accept
+312	THIN	latinworks05wycl=wissensch		1	plate
+313	THIN	latinworks05wycl=uiii		1	plate
+314	EDGE	latinworks05wycl=146		1	accept
+315	EDGE	latinworks05wycl=also		1	accept
+316	THIN	latinworks05wycl=higdens		1	plate
+317	THIN	latinworks05wycl=polychronicon		1	plate
+318	THIN	latinworks05wycl=iii		1	plate
+319	THIN	latinworks05wycl=4s4		1	plate

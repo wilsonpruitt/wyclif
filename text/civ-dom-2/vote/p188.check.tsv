@@ -1,0 +1,11 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks05wycl=capitulum		1	accept
+1	THIN	latinworks05wycl=decimumquintum		1	plate
+2	THIN	latinworks05wycl=tliat		1	plate
+3	THIN	latinworks05wycl=sec		1	plate
+32	R5	latinworks05wycl=luc | decivilidominio0002ioha=luc | fordham=luc		3	plate
+104	R5	latinworks05wycl=accomodotarii | decivilidominio0002ioha=accomodotarii | fordham=accomodotarii		3	plate
+120	R5	latinworks05wycl=communicatiua | decivilidominio0002ioha=communicatiua | fordham=communicatiua		3	plate
+285	R5	latinworks05wycl=indignificaret | decivilidominio0002ioha=indignificaret | fordham=indignificaret		3	plate
+291	R2	latinworks05wycl=qiti | decivilidominio0002ioha=qui | fordham=qui		3	accept
+303	R5	latinworks05wycl=math | decivilidominio0002ioha=math | fordham=math		3	plate

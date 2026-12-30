@@ -1,0 +1,6 @@
+pos	rule	forms	support	voters	resolution
+50	R2	latinworks05wycl=p | decivilidominio0002ioha=non | fordham=non		3	accept
+51	DEL	latinworks05wycl=nqn | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+61	R5	latinworks05wycl=corumpentem | decivilidominio0002ioha=corumpentem | fordham=corumpentem		3	plate
+75	R3	latinworks05wycl=11 | decivilidominio0002ioha=11 | fordham=ii		3	plate
+166	INS	a	2	3	accept

@@ -1,0 +1,25 @@
+pos	rule	forms	support	voters	resolution
+44	HEAD	CAPITULUM SEXTUM.			plate
+49	R5	latinworks05wycl=historiace | decivilidominio0002ioha=historiace | fordham=historiace		3	plate
+72	R5	latinworks05wycl=willelmi | decivilidominio0002ioha=willelmi | fordham=willelmi		3	plate
+78	R5	latinworks05wycl=neccessarius | decivilidominio0002ioha=neccessarius | fordham=neccessarius		3	plate
+80	R5	latinworks05wycl=cronicator | decivilidominio0002ioha=cronicator | fordham=cronicator		3	plate
+109	R5	latinworks05wycl=rogerus | decivilidominio0002ioha=rogerus | fordham=rogerus		3	plate
+111	R5	latinworks05wycl=herfordie | decivilidominio0002ioha=herfordie | fordham=herfordie		3	plate
+146	R5	latinworks05wycl=caldeorum | decivilidominio0002ioha=caldeorum | fordham=caldeorum		3	plate
+158	R5	latinworks05wycl=clastonie | decivilidominio0002ioha=clastonie | fordham=clastonie		3	plate
+159	R5	latinworks05wycl=tur | decivilidominio0002ioha=tur | fordham=tur		3	plate
+160	R5	latinworks05wycl=stanus | decivilidominio0002ioha=stanus | fordham=stanus		3	plate
+165	R2	latinworks05wycl=tn | decivilidominio0002ioha=in | fordham=in		3	accept
+193	R5	latinworks05wycl=scampnis | decivilidominio0002ioha=scampnis | fordham=scampnis		3	plate
+248	R5	latinworks05wycl=willelmi | decivilidominio0002ioha=willelmi | fordham=willelmi		3	plate
+249	R5	latinworks05wycl=turstanus | decivilidominio0002ioha=turstanus | fordham=turstanus		3	plate
+253	R5	latinworks05wycl=clastonie | decivilidominio0002ioha=clastonie | fordham=clastonie		3	plate
+255	R5	latinworks05wycl=willelmo | decivilidominio0002ioha=willelmo | fordham=willelmo		3	plate
+256	R5	latinworks05wycl=ruffo | decivilidominio0002ioha=ruffo | fordham=ruffo		3	plate
+259	THIN	latinworks05wycl=14 | decivilidominio0002ioha=i4		2	plate
+260	EDGE	latinworks05wycl=cod | decivilidominio0002ioha=cod		2	accept
+261	EDGE	latinworks05wycl=aspectus | decivilidominio0002ioha=aspectus		2	accept
+262	EDGE	latinworks05wycl=23 | decivilidominio0002ioha=23		2	accept
+263	EDGE	latinworks05wycl=cod | decivilidominio0002ioha=cod		2	accept
+264	THIN	latinworks05wycl=truscanus | decivilidominio0002ioha=truscanus		2	plate

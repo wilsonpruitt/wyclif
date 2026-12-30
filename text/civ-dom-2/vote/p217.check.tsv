@@ -1,0 +1,8 @@
+pos	rule	forms	support	voters	resolution
+20	R5	latinworks05wycl=luc | decivilidominio0002ioha=luc | fordham=luc		3	plate
+22	R2	latinworks05wycl=14 | decivilidominio0002ioha=14 | fordham=i4		3	accept
+49	DEL	latinworks05wycl=g | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+64	R5	latinworks05wycl=haberentad | decivilidominio0002ioha=haberentad | fordham=haberentad		3	plate
+136	R5	latinworks05wycl=donatorius | decivilidominio0002ioha=donatorius | fordham=donatorius		3	plate
+143	R5	latinworks05wycl=legatarius | decivilidominio0002ioha=legatarius | fordham=legatarius		3	plate
+283	R5	latinworks05wycl=illegittime | decivilidominio0002ioha=illegittime | fordham=illegittime		3	plate

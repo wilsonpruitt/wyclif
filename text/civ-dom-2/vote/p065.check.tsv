@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+70	R5	latinworks05wycl=sardensis | decivilidominio0002ioha=sardensis | fordham=sardensis		3	plate
+71	R2	latinworks05wycl=ob | decivilidominio0002ioha=100b | fordham=ob		3	accept
+91	R5	latinworks05wycl=iii | decivilidominio0002ioha=iii | fordham=iii		3	plate
+119	R5	latinworks05wycl=ierem | decivilidominio0002ioha=ierem | fordham=ierem		3	plate
+121	R3	latinworks05wycl=10 | decivilidominio0002ioha=10 | fordham=io		3	plate
+122	DEL	latinworks05wycl=f | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+144	R3	latinworks05wycl=ghristi | decivilidominio0002ioha=christi | fordham=christi		3	plate
+146	DEL	latinworks05wycl=g | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+158	R3	latinworks05wycl=ghristi | decivilidominio0002ioha=christi | fordham=christi		3	plate
+159	R5	latinworks05wycl=iesu | decivilidominio0002ioha=iesu | fordham=iesu		3	plate
+181	R5	latinworks05wycl=penalitatum | decivilidominio0002ioha=penalitatum | fordham=penalitatum		3	plate
+201	R5	latinworks05wycl=hiis | decivilidominio0002ioha=hiis | fordham=hiis		3	plate
+246	R3	latinworks05wycl=et | decivilidominio0002ioha=et | fordham=at		3	plate
+262	R2	latinworks05wycl=eos | decivilidominio0002ioha=∅ | fordham=eos		3	accept

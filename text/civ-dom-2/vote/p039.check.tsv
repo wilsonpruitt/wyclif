@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks05wycl=nec		1	accept
+1	THIN	latinworks05wycl=rcfert		1	plate
+36	R2	latinworks05wycl=renitente | decivilidominio0002ioha=requoad | fordham=renitente		3	accept
+37	R2	latinworks05wycl=quoad | decivilidominio0002ioha=∅ | fordham=quoad		3	accept
+54	R5	latinworks05wycl=forisfacturam | decivilidominio0002ioha=forisfacturam | fordham=forisfacturam		3	plate
+58	R2	latinworks05wycl=ab | decivilidominio0002ioha=∅ | fordham=ab		3	accept
+93	R5	latinworks05wycl=amercietur | decivilidominio0002ioha=amercietur | fordham=amercietur		3	plate
+102	R5	latinworks05wycl=tenementum | decivilidominio0002ioha=tenementum | fordham=tenementum		3	plate
+120	R5	latinworks05wycl=infiscati | decivilidominio0002ioha=infiscati | fordham=infiscati		3	plate
+138	R5	latinworks05wycl=baroniam | decivilidominio0002ioha=baroniam | fordham=baroniam		3	plate
+149	R5	latinworks05wycl=pallefrido | decivilidominio0002ioha=pallefrido | fordham=pallefrido		3	plate
+163	R5	latinworks05wycl=baroniam | decivilidominio0002ioha=baroniam | fordham=baroniam		3	plate
+172	R5	latinworks05wycl=baroniis | decivilidominio0002ioha=baroniis | fordham=baroniis		3	plate
+175	R5	latinworks05wycl=pallefridum | decivilidominio0002ioha=pallefridum | fordham=pallefridum		3	plate
+217	R5	latinworks05wycl=tenementum | decivilidominio0002ioha=tenementum | fordham=tenementum		3	plate

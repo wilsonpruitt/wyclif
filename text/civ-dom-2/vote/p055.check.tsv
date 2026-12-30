@@ -1,0 +1,13 @@
+pos	rule	forms	support	voters	resolution
+0	THIN	latinworks05wycl=reportarii		1	plate
+36	R5	latinworks05wycl=sollempnibus | decivilidominio0002ioha=sollempnibus | fordham=sollempnibus		3	plate
+37	R5	latinworks05wycl=inhauriri | decivilidominio0002ioha=inhauriri | fordham=inhauriri		3	plate
+38	R3	latinworks05wycl=qiiod | decivilidominio0002ioha=quod | fordham=quod		3	plate
+91	R5	latinworks05wycl=untut | decivilidominio0002ioha=untut | fordham=untut		3	plate
+94	R4	latinworks05wycl=manduh | decivilidominio0002ioha=manduridiculum | fordham=manducare		3	plate
+95	R2	latinworks05wycl=ridiculum | decivilidominio0002ioha=∅ | fordham=ridiculum		3	accept
+131	R5	latinworks05wycl=hii | decivilidominio0002ioha=hii | fordham=hii		3	plate
+182	R2	latinworks05wycl=qiiid | decivilidominio0002ioha=quid | fordham=quid		3	accept
+186	R3	latinworks05wycl=0 | decivilidominio0002ioha=o | fordham=o		3	plate
+201	R5	latinworks05wycl=sompnos | decivilidominio0002ioha=sompnos | fordham=sompnos		3	plate
+277	R5	latinworks05wycl=ungento | decivilidominio0002ioha=ungento | fordham=ungento		3	plate

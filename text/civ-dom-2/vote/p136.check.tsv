@@ -1,0 +1,14 @@
+pos	rule	forms	support	voters	resolution
+9	INS	illi	2	3	accept
+41	R5	latinworks05wycl=diocesanum | decivilidominio0002ioha=diocesanum | fordham=diocesanum		3	plate
+160	R5	latinworks05wycl=meretricali | decivilidominio0002ioha=meretricali | fordham=meretricali		3	plate
+208	R5	latinworks05wycl=tollerancia | decivilidominio0002ioha=tollerancia | fordham=tollerancia		3	plate
+212	R5	latinworks05wycl=laycam | decivilidominio0002ioha=laycam | fordham=laycam		3	plate
+219	R5	latinworks05wycl=dogmatisare | decivilidominio0002ioha=dogmatisare | fordham=dogmatisare		3	plate
+226	THIN	latinworks05wycl=mste		1	plate
+227	THIN	latinworks05wycl=aurerre		1	plate
+228	THIN	latinworks05wycl=cercs		1	plate
+229	THIN	latinworks05wycl=ue		1	plate
+230	THIN	latinworks05wycl=nionachis		1	plate
+242	R5	latinworks05wycl=beghardorum | decivilidominio0002ioha=beghardorum | fordham=beghardorum		3	plate
+252	R2	latinworks05wycl=esse | decivilidominio0002ioha=∅ | fordham=esse		3	accept

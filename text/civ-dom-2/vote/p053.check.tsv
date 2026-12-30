@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+29	INS	a	2	3	accept
+35	R5	latinworks05wycl=libroui | decivilidominio0002ioha=libroui | fordham=libroui		3	plate
+43	R5	latinworks05wycl=wolstano | decivilidominio0002ioha=wolstano | fordham=wolstano		3	plate
+55	R5	latinworks05wycl=contruxerat | decivilidominio0002ioha=contruxerat | fordham=contruxerat		3	plate
+62	R5	latinworks05wycl=opualdus | decivilidominio0002ioha=ozwaldus | fordham=ozwaldus		3	plate
+85	R5	latinworks05wycl=edificia | decivilidominio0002ioha=edificia | fordham=edificia		3	plate
+92	R2	latinworks05wycl=qiiid | decivilidominio0002ioha=quid | fordham=quid		3	accept
+115	R5	latinworks05wycl=ymolare | decivilidominio0002ioha=ymolare | fordham=ymolare		3	plate
+136	DEL	latinworks05wycl=f | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+194	R3	latinworks05wycl=qiiod | decivilidominio0002ioha=quod | fordham=quod		3	plate
+212	R5	latinworks05wycl=gregorianum | decivilidominio0002ioha=gregorianum | fordham=gregorianum		3	plate
+251	R5	latinworks05wycl=commessacionibus | decivilidominio0002ioha=commessacionibus | fordham=commessacionibus		3	plate
+262	R5	latinworks05wycl=edificiis | decivilidominio0002ioha=edificiis | fordham=edificiis		3	plate
+270	R5	latinworks05wycl=uoluptuosius | decivilidominio0002ioha=uoluptuosius | fordham=uoluptuosius		3	plate

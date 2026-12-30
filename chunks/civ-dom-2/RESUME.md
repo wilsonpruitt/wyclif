@@ -10,3 +10,40 @@
 - CARD rewritten from Book III's (volume section, MS, prefix; old wave lines dropped, they are in GLOSSARY).
 
 ## Stage 2B (Sonnet transcribers, 10 pp. each)
+- pp. 1–10 done (≈124K): checked, 2,556/2,561 supported. pp. 85–94 done: no marks; kept *taccio*, *incerte* 89, *Demago* 90 (plate at bplus).
+- ⚑ witness.py bug fixed (f1fd161a): Fordham Book II carries the slug `de-civili-dominio-1`; matched by title now. Book I rechecked: no wording changes.
+- pp. 11–20 done: ch. III heading p. 16; kept *Lyncoliensis*, *monarchie/monarche* 18, *peccorum* 14.
+- pp. 21–30 done: ch. IV heading p. 26 l. 5; kept 23 *in minimo in maiori* (word lost?), 24 *etiam*, 27 *XVIII, 75* (foot 15, 16).
+- pp. 146–155 done: margin "175" for 25 on p. 152; kept 147 *complecius*, 149 *locutus cum*, 151 *finem licium*, *contensioso*, *quod clerico.*
+- pp. 216–225 done: kept 217 *dominum*, 218 *quot sit*, 219 *de sagana*.
+- pp. 75–84 done: ch. IX heading p. 83 l. 19; kept 81 *neccessaria*, *si iura renunciasti*; p. 81 foot 31 a braced diagram, flattened.
+- pp. 226–235 done: ch. XVII heading p. 233 l. 23; foot p. 230 entry 23 `[?negaᵗᵃ]`; kept 231 *concius*, *falsificos*, *differe*, 228 l. 15 no stop.
+- pp. 156–165 done: kept 157 *complecio*, *ad nobis simpliciter*; 163 l. 39 *sint* (damaged t).
+- pp. 31–40 done: ch. V heading p. 36 l. 1; foot p. 33 entry 4 `[?quale]`; kept *ordiacionem*, *comvlosis*, *praevaricantem*, *annatim*; damaged type 33 l. 33, 36 l. 29.
+- pp. 95–104 done: ch. X heading p. 97 l. 21; kept 98 *redempcionen*, 101 *neccessariis*; 98 *practisatum* (stray mark).
+- pp. 105–114 done: ch. XI heading p. 114 l. 3; kept 107 *succendencium*, *adhuc potest Et* (no stop).
+- pp. 51–60 done: ch. VII heading p. 58 l. 7; kept 53 *contruxerat*, 55 *que untut*, 56 *inficte*, 58 *diciter* (plates at bplus).
+- pp. 166–175 done: ch. XIV heading p. 166 l. 35; kept 171 *opportet*, 174 *restribucionem*, 175 *differentur*, *sed.*
+- pp. 176–185 done: kept *reunciacione*, 180 *complecius*, *merite*, 183 *privandus* (no stop), 182 *ut sic se esse*.
+- All 283 leaves downloaded; every page assigned.
+- pp. 41–50 done: ch. VI heading p. 47 l. 7; kept 46 *ascendebent*, 48 *XCIXV*; 41 l. 2 *aliis* (damaged).
+- pp. 115–124 done: kept 119 *necaveruut*, 117 *reddiens*, 120 *fratere*, *secundam regulam*, 124 *distincione*; 118.13 *superinductus* one word.
+- pp. 236–245 done: foot p. 243 entry `[?29]`, foot p. 244 l. 28 `[?fornita]`; kept 240 *capitulo III*.
+- pp. 246–255 done: kept *satallites*, *acolorandum*, 252/254 *IVⁱ*.
+- Trial bplus on 221 pages: 62,138 words, 62,071 supported, 39 ruled, queue 25. Foot → `apparatus.json` by `_closeout/foot2app.py`.
+- pp. 61–67 done: kept 64 l. 23 *Est iste est sensus*, 66 *Cristus petra*, 63 *conpaccione*. pp. 68–74 done: ch. VIII heading p. 69 l. 6; kept 71 *supposito Si*, 69 *quicquit*; p. 72 foot 20 a braced diagram, flattened.
+- pp. 186–195 done: ch. XV heading p. 188 l. 1 `CAPITULUM DECIMUMQUINTUM.`; kept 187.1 *presecurius*, 192.22 *pro / mittitur* (no hyphen: join?), 193.31 *refrigescent*.
+- pp. 256–265 done: ch. XVIII heading p. 258 l. 31; p. 257 foot has two source entries numbered 1.
+- pp. 275–283 done: ch. XVIII ends p. 275 l. 19 (Amen.); table of chapters p. 275 l. 20 – p. 283 l. 11; kept 276 *quandum*, 279 *ecelesie*. Marker order on p. 275 fixed.
+- pp. 125–134 done: ch. XII heading p. 127 l. 10; kept 125.1 *ignarus*. pp. 266–274 done: foot p. 270 entry `[?27]` (22 or 27); kept 274 *persequucio*.
+- pp. 135–145 done: ch. XIII heading p. 145 l. 16; no stops 136 l. 6, 136 l. 24, 139 l. 14 (as printed). pp. 196–205 done: kept 201.12 *hnmanum*, 199 *multiplicitur*, *se quere*, 200 *pecati*. pp. 206–215 done: ch. XVI heading p. 209 l. 9; kept 212 *secundem*, *licium*.
+- ✅ All 283 pages transcribed 2026-12-29, text and foot: 30 Sonnet agents ≈ 3.7M.
+
+## ✅ Stages 2B–6 DONE 2026-12-29
+- bplus on 283 pages: 80,036 words, 79,955 supported, 49 ruled by script (all spacing/OCR damage), 29 queued and read on the plate by
+  the coordinator (all = transcription; broken type 33, 36, 75, 201; misprint kept 201.12 *hnmanum*). Queue 0. 192.22 *pro / mittitur*
+  joined (hyphen dropped by the printer). 3 ¶s without a stop are so printed.
+- 76 scaffolds: 01-a … 18-e, reg-a, reg-b. `apparatus.json` from the plates' feet (1,372 entries; 459 marginal contents notes left out).
+- Spent so far ≈ 3.8M (Sonnet). Cap 17.5M.
+
+## Stage 7 (Opus translators; Sonnet connectives; Opus ledger) — plan `WAVES.md`

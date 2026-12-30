@@ -1,0 +1,13 @@
+pos	rule	forms	support	voters	resolution
+73	THIN	latinworks05wycl=est | fordham=est		2	plate
+74	THIN	latinworks05wycl=renunciacio | fordham=renunciacio		2	plate
+75	THIN	latinworks05wycl=bonoruml | fordham=bonorum		2	plate
+155	R2	latinworks05wycl=geq | decivilidominio0002ioha=sed | fordham=sed		3	accept
+156	R2	latinworks05wycl=nua | decivilidominio0002ioha=quia | fordham=quia		3	accept
+179	R2	latinworks05wycl=se23 | decivilidominio0002ioha=secundus | fordham=secundus		3	accept
+180	DEL	latinworks05wycl=cundus | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+204	R5	latinworks05wycl=uii | decivilidominio0002ioha=uii | fordham=uii		3	plate
+220	R5	latinworks05wycl=renuncciarunt | decivilidominio0002ioha=renuncciarunt | fordham=renuncciarunt		3	plate
+221	R5	latinworks05wycl=zacheus | decivilidominio0002ioha=zacheus | fordham=zacheus		3	plate
+236	R5	latinworks05wycl=reunciacione | decivilidominio0002ioha=reunciacione | fordham=reunciacione		3	plate
+256	R5	latinworks05wycl=quefiebant | decivilidominio0002ioha=quefiebant | fordham=quefiebant		3	plate

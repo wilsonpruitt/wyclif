@@ -1,0 +1,16 @@
+pos	rule	forms	support	voters	resolution
+35	R3	latinworks05wycl=clericum | decivilidominio0002ioha=clericam | fordham=clericum		3	plate
+130	R5	latinworks05wycl=hii | decivilidominio0002ioha=hii | fordham=hii		3	plate
+142	R5	latinworks05wycl=questioneu | decivilidominio0002ioha=questioneu | fordham=questioneu		3	plate
+146	R2	latinworks05wycl=otencgsflaglcia | decivilidominio0002ioha=flagicia | fordham=flagicia		3	accept
+147	R3	latinworks05wycl=aue | decivilidominio0002ioha=que | fordham=que		3	plate
+151	R2	latinworks05wycl=ntdices | decivilidominio0002ioha=iudices | fordham=iudices		3	accept
+303	R5	latinworks05wycl=exod | decivilidominio0002ioha=exod | fordham=exod		3	plate
+304	EDGE	latinworks05wycl=20 | decivilidominio0002ioha=20		2	accept
+305	EDGE	latinworks05wycl=in | decivilidominio0002ioha=in		2	accept
+306	EDGE	latinworks05wycl=marg | decivilidominio0002ioha=marg		2	accept
+307	EDGE	latinworks05wycl=flagicia | decivilidominio0002ioha=flagicia		2	accept
+308	EDGE	latinworks05wycl=enormia | decivilidominio0002ioha=enormia		2	accept
+309	EDGE	latinworks05wycl=21 | decivilidominio0002ioha=21		2	accept
+310	EDGE	latinworks05wycl=cod | decivilidominio0002ioha=cod		2	accept
+311	EDGE	latinworks05wycl=indicantur		1	accept

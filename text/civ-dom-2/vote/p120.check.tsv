@@ -1,0 +1,19 @@
+pos	rule	forms	support	voters	resolution
+11	R5	latinworks05wycl=u | decivilidominio0002ioha=u | fordham=u		3	plate
+50	R3	latinworks05wycl=nt | decivilidominio0002ioha=fit | fordham=fit		3	plate
+64	R2	latinworks05wycl=x | decivilidominio0002ioha=ex | fordham=ex		3	accept
+66	R2	latinworks05wycl=e81dus | decivilidominio0002ioha=legibus | fordham=legibus		3	accept
+67	R5	latinworks05wycl=practisatis | decivilidominio0002ioha=practisatis | fordham=practisatis		3	plate
+79	R5	latinworks05wycl=petrus | decivilidominio0002ioha=petrus | fordham=petrus		3	plate
+118	INS	a	2	3	accept
+156	R5	latinworks05wycl=math | decivilidominio0002ioha=math | fordham=math		3	plate
+158	R2	latinworks05wycl=15 | decivilidominio0002ioha=15 | fordham=i5		3	accept
+159	INS	si	2	3	accept
+190	R5	latinworks05wycl=dyoscorus | decivilidominio0002ioha=dyoscorus | fordham=dyoscorus		3	plate
+191	R3	latinworks05wycl=iuit | decivilidominio0002ioha=fuit | fordham=fuit		3	plate
+195	R5	latinworks05wycl=omnesleges | decivilidominio0002ioha=omnesleges | fordham=omnesleges		3	plate
+246	R5	latinworks05wycl=fratere | decivilidominio0002ioha=fratere | fordham=fratere		3	plate
+247	R5	latinworks05wycl=math | decivilidominio0002ioha=math | fordham=math		3	plate
+266	R4	latinworks05wycl=iii | decivilidominio0002ioha=ad | fordham=iii		3	plate
+267	R3	latinworks05wycl=a | decivilidominio0002ioha=∅ | fordham=ad		3	plate
+275	R5	latinworks05wycl=denuncciari | decivilidominio0002ioha=denuncciari | fordham=denuncciari		3	plate

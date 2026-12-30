@@ -1,0 +1,9 @@
+n	page	pos	rule	forms
+2.1	52	46	BT-ONLY	bt=a | fordham= | vote=
+2.2	58	263	SUB	bt=Lyncolniensis | fordham=lyn | vote=lyn ln marg heresis quid et satis late 12 cod lymcon
+2.3	61	170	SUB	bt=VII, 1, | fordham=ull i | vote=
+2.4	75	3	SUB	bt=facere | fordham=racere | vote=clericos
+2.5	86	256	AGREE	bt=III° | fordham=iiio | vote=iiio
+2.6	125	91	SUB	bt=religiosi | fordham=re ligiosi | vote=re tigiosi
+2.7	126	112	AGREE	bt=1 | fordham=i | vote=i
+2.8	167	244	AGREE	bt=1, | fordham=i | vote=i

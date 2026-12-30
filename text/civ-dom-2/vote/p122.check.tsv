@@ -1,0 +1,9 @@
+pos	rule	forms	support	voters	resolution
+8	R5	latinworks05wycl=scismaticus | decivilidominio0002ioha=scismaticus | fordham=scismaticus		3	plate
+38	R3	latinworks05wycl=ut | decivilidominio0002ioha=yt | fordham=ut		3	plate
+57	R5	latinworks05wycl=romane | decivilidominio0002ioha=romane | fordham=romane		3	plate
+68	R2	latinworks05wycl=apostolice | decivilidominio0002ioha=∅ | fordham=apostolice		3	accept
+117	R5	latinworks05wycl=lxxxi | decivilidominio0002ioha=lxxxi | fordham=lxxxi		3	plate
+169	R5	latinworks05wycl=pronuncciandus | decivilidominio0002ioha=pronuncciandus | fordham=pronuncciandus		3	plate
+170	DEL	latinworks05wycl=m | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+240	R5	latinworks05wycl=scismaticus | decivilidominio0002ioha=scismaticus | fordham=scismaticus		3	plate

@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+8	R5	latinworks05wycl=quandum | decivilidominio0002ioha=quandum | fordham=quandum		3	plate
+76	R5	latinworks05wycl=incidenter | decivilidominio0002ioha=incidenter | fordham=incidenter		3	plate
+97	R3	latinworks05wycl=abi | decivilidominio0002ioha=ab1 | fordham=ablatis		3	plate
+98	R2	latinworks05wycl=latis | decivilidominio0002ioha=latis | fordham=∅		3	accept
+127	R2	latinworks05wycl=pugnare | decivilidominio0002ioha=pug20 | fordham=pugnare		3	accept
+137	R5	latinworks05wycl=luc | decivilidominio0002ioha=luc | fordham=luc		3	plate
+138	R4	latinworks05wycl=iii | decivilidominio0002ioha=ii | fordham=iii		3	plate
+139	R2	latinworks05wycl=14 | decivilidominio0002ioha=14 | fordham=i4		3	accept
+201	R2	latinworks05wycl=domini | decivilidominio0002ioha=d | fordham=domini		3	accept
+253	R5	latinworks05wycl=phariseicam | decivilidominio0002ioha=phariseicam | fordham=phariseicam		3	plate
+254	R5	latinworks05wycl=math | decivilidominio0002ioha=math | fordham=math		3	plate

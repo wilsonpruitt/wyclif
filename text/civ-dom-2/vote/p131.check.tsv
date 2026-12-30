@@ -1,0 +1,6 @@
+pos	rule	forms	support	voters	resolution
+17	R5	latinworks05wycl=habituatum | decivilidominio0002ioha=habituatum | fordham=habituatum		3	plate
+70	R5	latinworks05wycl=math | decivilidominio0002ioha=math | fordham=math		3	plate
+128	R3	latinworks05wycl=qiiod | decivilidominio0002ioha=quod | fordham=quod		3	plate
+133	R5	latinworks05wycl=contemptet | decivilidominio0002ioha=contemptet | fordham=contemptet		3	plate
+257	EDGE	latinworks05wycl=consequenter | decivilidominio0002ioha=consequenter		2	accept

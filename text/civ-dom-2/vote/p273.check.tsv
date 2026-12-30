@@ -1,0 +1,10 @@
+pos	rule	forms	support	voters	resolution
+42	R5	latinworks05wycl=homi | decivilidominio0002ioha=homi | fordham=homi		3	plate
+43	R5	latinworks05wycl=cidio | decivilidominio0002ioha=cidio | fordham=cidio		3	plate
+78	R3	latinworks05wycl=lit | decivilidominio0002ioha=ut | fordham=ut		3	plate
+124	R5	latinworks05wycl=math | decivilidominio0002ioha=math | fordham=math		3	plate
+125	R5	latinworks05wycl=x | decivilidominio0002ioha=x | fordham=x		3	plate
+131	R3	latinworks05wycl=i | decivilidominio0002ioha=1 | fordham=i		3	plate
+210	R5	latinworks05wycl=consumatorem | decivilidominio0002ioha=consumatorem | fordham=consumatorem		3	plate
+211	R5	latinworks05wycl=iesum | decivilidominio0002ioha=iesum | fordham=iesum		3	plate
+263	R2	latinworks05wycl=a | decivilidominio0002ioha=∅ | fordham=a		3	accept

@@ -1,0 +1,26 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks05wycl=pontificium		1	accept
+1	EDGE	latinworks05wycl=obtineret		1	accept
+2	THIN	latinworks05wycl=qnod		1	plate
+5	R5	latinworks05wycl=symachum | decivilidominio0002ioha=symachum | fordham=symachum		3	plate
+9	R5	latinworks05wycl=paschasius | decivilidominio0002ioha=paschasius | fordham=paschasius		3	plate
+25	R5	latinworks05wycl=simachum | decivilidominio0002ioha=simachum | fordham=simachum		3	plate
+47	R5	latinworks05wycl=agapiti | decivilidominio0002ioha=agapiti | fordham=agapiti		3	plate
+53	R5	latinworks05wycl=albericus | decivilidominio0002ioha=albericus | fordham=albericus		3	plate
+60	R5	latinworks05wycl=romana | decivilidominio0002ioha=romana | fordham=romana		3	plate
+69	R5	latinworks05wycl=agapito | decivilidominio0002ioha=agapito | fordham=agapito		3	plate
+72	R5	latinworks05wycl=octauianum | decivilidominio0002ioha=octauianum | fordham=octauianum		3	plate
+100	R5	latinworks05wycl=othoni | decivilidominio0002ioha=othoni | fordham=othoni		3	plate
+140	R2	latinworks05wycl=loco | decivilidominio0002ioha=co | fordham=loco		3	accept
+147	R2	latinworks05wycl=est | decivilidominio0002ioha=∅ | fordham=est		3	accept
+166	R5	latinworks05wycl=minaculum | decivilidominio0002ioha=minaculum | fordham=minaculum		3	plate
+183	R5	latinworks05wycl=u | decivilidominio0002ioha=u | fordham=u		3	plate
+185	R5	latinworks05wycl=cu | decivilidominio0002ioha=cu | fordham=cu		3	plate
+193	R5	latinworks05wycl=carolo | decivilidominio0002ioha=carolo | fordham=carolo		3	plate
+197	R5	latinworks05wycl=carolo | decivilidominio0002ioha=carolo | fordham=carolo		3	plate
+204	R3	latinworks05wycl=i | decivilidominio0002ioha=ordinandi | fordham=ordinandi		3	plate
+205	DEL	latinworks05wycl=iordinandi | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+217	R5	latinworks05wycl=crescencius | decivilidominio0002ioha=crescencius | fordham=crescencius		3	plate
+220	R5	latinworks05wycl=rome | decivilidominio0002ioha=rome | fordham=rome		3	plate
+227	R5	latinworks05wycl=placentinum | decivilidominio0002ioha=placentinum | fordham=placentinum		3	plate
+236	R5	latinworks05wycl=reddiens | decivilidominio0002ioha=reddiens | fordham=reddiens		3	plate

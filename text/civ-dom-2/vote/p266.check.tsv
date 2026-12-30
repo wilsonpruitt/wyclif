@@ -1,0 +1,9 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks05wycl=auctorisare		1	accept
+1	THIN	latinworks05wycl=homieidia		1	plate
+88	R5	latinworks05wycl=iurisdiciones | decivilidominio0002ioha=iurisdiciones | fordham=iurisdiciones		3	plate
+119	R5	latinworks05wycl=iii | decivilidominio0002ioha=iii | fordham=iii		3	plate
+131	R5	latinworks05wycl=iesu | decivilidominio0002ioha=iesu | fordham=iesu		3	plate
+188	R2	latinworks05wycl=ad | decivilidominio0002ioha=∅ | fordham=ad		3	accept
+223	R5	latinworks05wycl=preternecessariis | decivilidominio0002ioha=preternecessariis | fordham=preternecessariis		3	plate
+260	R3	latinworks05wycl=ille | decivilidominio0002ioha=le | fordham=ille		3	plate

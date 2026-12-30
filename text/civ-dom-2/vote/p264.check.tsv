@@ -1,0 +1,10 @@
+pos	rule	forms	support	voters	resolution
+61	R5	latinworks05wycl=combustibilium | decivilidominio0002ioha=combustibilium | fordham=combustibilium		3	plate
+131	R3	latinworks05wycl=st | decivilidominio0002ioha=si | fordham=si		3	plate
+133	THIN	latinworks05wycl=ucl | decivilidominio0002ioha=uel		2	plate
+134	THIN	latinworks05wycl=clerici | decivilidominio0002ioha=clerici		2	plate
+135	THIN	latinworks05wycl=propter | decivilidominio0002ioha=propter		2	plate
+170	DEL	latinworks05wycl=i | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+181	R3	latinworks05wycl=ride | decivilidominio0002ioha=fide | fordham=fide		3	plate
+213	R3	latinworks05wycl=possunt | decivilidominio0002ioha=pos | fordham=possunt		3	plate
+239	R5	latinworks05wycl=infringibilia | decivilidominio0002ioha=infringibilia | fordham=infringibilia		3	plate

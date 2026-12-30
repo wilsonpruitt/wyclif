@@ -1,0 +1,13 @@
+pos	rule	forms	support	voters	resolution
+5	R5	latinworks05wycl=ecclesiaticus | decivilidominio0002ioha=ecclesiaticus | fordham=ecclesiaticus		3	plate
+58	R3	latinworks05wycl=ghristi | decivilidominio0002ioha=christi | fordham=christi		3	plate
+68	R5	latinworks05wycl=exod | decivilidominio0002ioha=exod | fordham=exod		3	plate
+70	R2	latinworks05wycl=17 | decivilidominio0002ioha=17 | fordham=i7		3	accept
+113	R5	latinworks05wycl=martiriologium | decivilidominio0002ioha=martiriologium | fordham=martiriologium		3	plate
+159	INS	si	2	3	accept
+169	R3	latinworks05wycl=phansei | decivilidominio0002ioha=pharisei | fordham=pharisei		3	plate
+170	DEL	latinworks05wycl=1 | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+227	INS	a	2	3	accept
+238	R5	latinworks05wycl=comoda | decivilidominio0002ioha=comoda | fordham=comoda		3	plate
+242	R5	latinworks05wycl=iii | decivilidominio0002ioha=iii | fordham=iii		3	plate
+243	R2	latinworks05wycl=17 | decivilidominio0002ioha=17 | fordham=i7		3	accept

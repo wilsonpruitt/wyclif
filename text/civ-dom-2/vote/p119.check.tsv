@@ -1,0 +1,15 @@
+pos	rule	forms	support	voters	resolution
+13	R5	latinworks05wycl=francorum | decivilidominio0002ioha=francorum | fordham=francorum		3	plate
+26	R5	latinworks05wycl=senescallus | decivilidominio0002ioha=senescallus | fordham=senescallus		3	plate
+31	R5	latinworks05wycl=longareto | decivilidominio0002ioha=longareto | fordham=longareto		3	plate
+65	R5	latinworks05wycl=necaueruut | decivilidominio0002ioha=necaueruut | fordham=necaueruut		3	plate
+73	R5	latinworks05wycl=illegalis | decivilidominio0002ioha=illegalis | fordham=illegalis		3	plate
+114	R5	latinworks05wycl=uii | decivilidominio0002ioha=uii | fordham=uii		3	plate
+140	R3	latinworks05wycl=ghristi | decivilidominio0002ioha=christi | fordham=christi		3	plate
+141	R5	latinworks05wycl=luc | decivilidominio0002ioha=luc | fordham=luc		3	plate
+163	R3	latinworks05wycl=e | decivilidominio0002ioha=existis | fordham=∅		3	plate
+164	R2	latinworks05wycl=ex | decivilidominio0002ioha=∅ | fordham=ex		3	accept
+165	R2	latinworks05wycl=istis | decivilidominio0002ioha=∅ | fordham=istis		3	accept
+169	R5	latinworks05wycl=christianissimi | decivilidominio0002ioha=christianissimi | fordham=christianissimi		3	plate
+182	R2	latinworks05wycl=ablacione | decivilidominio0002ioha=∅ | fordham=ablacione		3	accept
+281	R5	latinworks05wycl=u | decivilidominio0002ioha=u | fordham=u		3	plate

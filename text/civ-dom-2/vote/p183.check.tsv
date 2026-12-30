@@ -1,0 +1,37 @@
+pos	rule	forms	support	voters	resolution
+38	R3	latinworks05wycl=1 | decivilidominio0002ioha=1 | fordham=i		3	plate
+79	R5	latinworks05wycl=deoneracionis | decivilidominio0002ioha=deoneracionis | fordham=deoneracionis		3	plate
+128	DEL	latinworks05wycl=n | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+189	R3	latinworks05wycl=qiiis | decivilidominio0002ioha=quis | fordham=quis		3	plate
+213	R5	latinworks05wycl=hiis | decivilidominio0002ioha=hiis | fordham=hiis		3	plate
+239	R5	latinworks05wycl=fecte | decivilidominio0002ioha=fecte | fordham=fecte		3	plate
+286	EDGE	latinworks05wycl=30 | decivilidominio0002ioha=30		2	accept
+287	EDGE	latinworks05wycl=in | decivilidominio0002ioha=in		2	accept
+288	EDGE	latinworks05wycl=marg | decivilidominio0002ioha=marg		2	accept
+289	EDGE	latinworks05wycl=diligendus | decivilidominio0002ioha=diligendus		2	accept
+290	EDGE	latinworks05wycl=est | decivilidominio0002ioha=est		2	accept
+291	EDGE	latinworks05wycl=raptor | decivilidominio0002ioha=raptor		2	accept
+292	EDGE	latinworks05wycl=a | decivilidominio0002ioha=a		2	accept
+293	THIN	latinworks05wycl=spohato | decivilidominio0002ioha=spoltato		2	plate
+294	EDGE	latinworks05wycl=plus | decivilidominio0002ioha=plus		2	accept
+295	THIN	latinworks05wycl=quatn | decivilidominio0002ioha=quam		2	plate
+296	EDGE	latinworks05wycl=res | decivilidominio0002ioha=res		2	accept
+297	EDGE	latinworks05wycl=spoliata | decivilidominio0002ioha=spoliata		2	accept
+298	EDGE	latinworks05wycl=quia | decivilidominio0002ioha=quia		2	accept
+299	EDGE	latinworks05wycl=proximus | decivilidominio0002ioha=proximus		2	accept
+300	EDGE	latinworks05wycl=4 | decivilidominio0002ioha=4		2	accept
+301	EDGE	latinworks05wycl=i | decivilidominio0002ioha=i		2	accept
+302	EDGE	latinworks05wycl=cor | decivilidominio0002ioha=cor		2	accept
+303	EDGE	latinworks05wycl=xiii | decivilidominio0002ioha=xiii		2	accept
+304	EDGE	latinworks05wycl=5 | decivilidominio0002ioha=5		2	accept
+305	EDGE	latinworks05wycl=20 | decivilidominio0002ioha=20		2	accept
+306	THIN	latinworks05wycl=st | decivilidominio0002ioha=gregorii		2	plate
+307	THIN	latinworks05wycl=grcgorii | decivilidominio0002ioha=∅		2	plate
+308	EDGE	latinworks05wycl=moralium | decivilidominio0002ioha=moralium		2	accept
+309	THIN	latinworks05wycl=lib | decivilidominio0002ioha=lib		2	plate
+310	EDGE	latinworks05wycl=xxxi | decivilidominio0002ioha=xxxi		2	accept
+311	EDGE	latinworks05wycl=cap | decivilidominio0002ioha=cap		2	accept
+312	EDGE	latinworks05wycl=xiii | decivilidominio0002ioha=xiii		2	accept
+313	EDGE	latinworks05wycl=pag | decivilidominio0002ioha=pag		2	accept
+314	EDGE	latinworks05wycl=1006 | decivilidominio0002ioha=1006		2	accept
+315	EDGE	latinworks05wycl=1007 | decivilidominio0002ioha=1007		2	accept

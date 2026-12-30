@@ -1,0 +1,22 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks05wycl=scandalo		1	accept
+1	EDGE	latinworks05wycl=dictum		1	accept
+2	EDGE	latinworks05wycl=ghristi		1	accept
+3	R5	latinworks05wycl=math | decivilidominio0002ioha=math | fordham=math		3	plate
+4	R5	latinworks05wycl=u | decivilidominio0002ioha=u | fordham=u		3	plate
+15	R5	latinworks05wycl=uendicacionem | decivilidominio0002ioha=uendicacionem | fordham=uendicacionem		3	plate
+16	R5	latinworks05wycl=legittimam | decivilidominio0002ioha=legittimam | fordham=legittimam		3	plate
+66	R4a	latinworks05wycl=ct | decivilidominio0002ioha=ct | fordham=et		3	accept
+122	R5	latinworks05wycl=remporalibus | decivilidominio0002ioha=remporalibus | fordham=iemporalibus		3	plate
+164	DEL	latinworks05wycl=i | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+188	R5	latinworks05wycl=math | decivilidominio0002ioha=math | fordham=math		3	plate
+193	R5	latinworks05wycl=math | decivilidominio0002ioha=math | fordham=math		3	plate
+201	R5	latinworks05wycl=etcet | decivilidominio0002ioha=etcet | fordham=etcet		3	plate
+232	R5	latinworks05wycl=iii | decivilidominio0002ioha=iii | fordham=iii		3	plate
+246	R2	latinworks05wycl=dif35 | decivilidominio0002ioha=differencias | fordham=differencias		3	accept
+247	DEL	latinworks05wycl=ferencias | decivilidominio0002ioha=∅ | fordham=∅		3	accept
+255	R5	latinworks05wycl=math | decivilidominio0002ioha=math | fordham=math		3	plate
+309	THIN	latinworks05wycl=irregularitatc		1	plate
+310	EDGE	latinworks05wycl=et		1	accept
+311	EDGE	latinworks05wycl=narrando		1	accept
+312	THIN	latinworks05wycl=remissioncm		1	plate

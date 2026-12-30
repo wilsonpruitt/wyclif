@@ -1,0 +1,12 @@
+pos	rule	forms	support	voters	resolution
+32	R5	latinworks05wycl=petrus | decivilidominio0002ioha=petrus | fordham=petrus		3	plate
+37	R5	latinworks05wycl=condempnandos | decivilidominio0002ioha=condempnandos | fordham=condempnandos		3	plate
+45	R5	latinworks05wycl=u | decivilidominio0002ioha=u | fordham=u		3	plate
+71	R2	latinworks05wycl=si | decivilidominio0002ioha=s | fordham=si		3	accept
+109	R5	latinworks05wycl=iesus | decivilidominio0002ioha=iesus | fordham=iesus		3	plate
+126	R5	latinworks05wycl=incorrigibilem | decivilidominio0002ioha=incorrigibilem | fordham=incorrigibilem		3	plate
+138	R5	latinworks05wycl=peccabilitas | decivilidominio0002ioha=peccabilitas | fordham=peccabilitas		3	plate
+147	R5	latinworks05wycl=correptibilitas | decivilidominio0002ioha=correptibilitas | fordham=correptibilitas		3	plate
+165	R5	latinworks05wycl=impeccabilitatis | decivilidominio0002ioha=impeccabilitatis | fordham=impeccabilitatis		3	plate
+231	R5	latinworks05wycl=romane | decivilidominio0002ioha=romane | fordham=romane		3	plate
+233	DEL	latinworks05wycl=g | decivilidominio0002ioha=∅ | fordham=∅		3	accept

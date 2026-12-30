@@ -1,0 +1,13 @@
+pos	rule	forms	support	voters	resolution
+0	EDGE	latinworks05wycl=credencium		1	accept
+1	THIN	latinworks05wycl=diucrse		1	plate
+8	R3	latinworks05wycl=ilis | decivilidominio0002ioha=illis | fordham=illis		3	plate
+21	R3	latinworks05wycl=eis | decivilidominio0002ioha=es | fordham=eis		3	plate
+40	R4	latinworks05wycl=lonb | decivilidominio0002ioha=lon5 | fordham=iongam		3	plate
+41	R6	latinworks05wycl=gam | decivilidominio0002ioha=gam | fordham=∅		3	plate
+58	R5	latinworks05wycl=utibidem | decivilidominio0002ioha=utibidem | fordham=utibidem		3	plate
+82	R5	latinworks05wycl=romane | decivilidominio0002ioha=romane | fordham=romane		3	plate
+157	INS	iii	2	3	accept
+163	R5	latinworks05wycl=minoruera | decivilidominio0002ioha=minoruera | fordham=minoruera		3	plate
+164	R5	latinworks05wycl=hocenim | decivilidominio0002ioha=hocenim | fordham=hocenim		3	plate
+259	R5	latinworks05wycl=inferibile | decivilidominio0002ioha=inferibile | fordham=inferibile		3	plate
