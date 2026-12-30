@@ -63,7 +63,7 @@ Nor let anyone wonder that in this I am so diffuse, so particular in [relating]{
 
 [^1]: **S/C.** Gen. 47:22 (the editor's foot), quoted freely; the English of the verse is conformed to Douay ("they were not forced to sell their possessions"; "out of the public stores"). *Exaccio* here is what the king levies.
 
-[^2]: **S/T.** Aristotle, *Metaphysics* I.1 (981b): the mathematical arts arose in Egypt, where the priests had leisure (the editor's foot cites Bessarion's version, Berlin edition III, p. 481; LEDGER M01b-1). Astronomy and the sparing life are Wyclif's, or his expositors'. *Philosophi* (6.8) is corrected in the manuscript's margin from *phiei*. *Modo evangelicorum*: as those who preach the gospel live by it.
+[^2]: **S/T.** Aristotle, *Metaphysics* I.1 (981b): the mathematical arts arose in Egypt, where the priests had leisure (the editor's foot cites Bessarion's version, Berlin edition III, p. 481; LEDGER M01b-1, verified). Astronomy and the sparing life are Wyclif's, or his expositors'. *Philosophi* (6.8) is corrected in the manuscript's margin from *phiei*. *Modo evangelicorum*: as those who preach the gospel live by it.
 
 [^3]: **C.** The brother's inference put into its English terms, to show that the likeness fails: Pharaoh's priests did their office and held sparingly. *Temporales* stands alone; "[lords]" is ours. *Appropriarunt plus quam terciam partem regni*: Wyclif's figure for the endowed clergy's holdings, given without a source. For the topic from the greater see the conclusion of the paragraph: if gentile priests were fed, much more should Christian ones be.
 
@@ -71,7 +71,7 @@ Nor let anyone wonder that in this I am so diffuse, so particular in [relating]{
 
 [^5]: **G/C.** *Decimas, quindenas*: "tenths" and "fifteenths", the taxes granted to the king, not the tithes that *decime* means elsewhere. *Pendagium* is a payment or levy; the word is rare. *Repugnanciam*: that those most endowed by the kingdom should owe it nothing in its need.
 
-[^6]: **S/C.** *Audivi* governs both infinitives: Wyclif says that he heard the religious asking and the lord replying. Neither the parliament nor the lord is named. The editor refers to *Fasciculi zizaniorum*, p. XXI, and to Walsingham, *Historia Anglicana* I, p. 314 (LEDGER M01b-2). The manuscript's table of chapters calls the bird *bufo*, a toad (276.2), an evident slip.
+[^6]: **S/C.** *Audivi* governs both infinitives: Wyclif says that he heard the religious asking and the lord replying. Neither the parliament nor the lord is named. The editor refers to *Fasciculi zizaniorum*, p. XXI, and to Walsingham, *Historia Anglicana* I, p. 314. The first only quotes this passage, and Shirley there suggests the parliament of 1371; the second reports that the Earl of Pembroke had urged that churchmen be taxed more heavily than laymen in time of war, but has no fable (LEDGER M01b-2, verified). The manuscript's table of chapters calls the bird *bufo*, a toad (276.2), an evident slip.
 
 [^7]: **C.** *Tamquam nobis communia et regno*: the temporal goods are common to the lords and the kingdom, as the feathers were the birds' own. *Cum bonis propriis tamquam magis superfluis*: "with its own goods, as being the more superfluous", *propriis* referred to the kingdom; it could be the lords' own goods, now returned to them.
 

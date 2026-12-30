@@ -47,3 +47,4 @@
 - Spent so far ≈ 3.8M (Sonnet). Cap 17.5M.
 
 ## Stage 7 (Opus translators; Sonnet connectives; Opus ledger) — plan `WAVES.md`
+- **W1 ✅ 2026-12-29** (01-a…02-b): T 307K, fresh review 152K (5 errors, fixed; card ⛔ line added), B 99K, C 235K. Ours in the English: *membranam* 9.11, *aporiatis* 10.10, *curias* 12.19. Opponent: Binham of St Albans offered as our suggestion (01-a n. 2). reg-a: the MS table has *bufone* for *bubone* (276.2).

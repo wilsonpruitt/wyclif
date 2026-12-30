@@ -65,7 +65,7 @@ In like manner, supposing that the subject clergy remain in sin, he ought to tak
 
 [^5]: **S/T.** Matt. 23:3 and 7:5, the second worked into Wyclif's own sentence; only Douay's words are quoted. *Crimen* (10.3): the manuscript has a contraction, *cam̃*. *Appropriatis* (10.10) is the editor's word for the manuscript's *aporiantis*. We translate *aporiatis*, "reduced to want", our emendation, which lies closer to the manuscript and gives a plainer sense: the converts are left destitute, and their goods go to the prelates.
 
-[^6]: **T/S.** The clause has no verb: the editor would add *dicit*, and "[states]" follows him. Augustine, in modern numbering Ep. 185, to Boniface (the editor's foot: "Ep. CLXXXV, Opp. tom. II, p. 652"; LEDGER M02a-1). "Above in chapter 7" is *De civ. dom.* I ch. 7 (the editor: pp. 52–53; on this site 07-b; LEDGER M02a-2), not a chapter of this book.
+[^6]: **T/S.** The clause has no verb: the editor would add *dicit*, and "[states]" follows him. Augustine, in modern numbering Ep. 185, to Boniface (the editor's foot: "Ep. CLXXXV, Opp. tom. II, p. 652"; §24, PL 33, 803–804, on the same words of Luke 14; LEDGER M02a-1, verified). "Above in chapter 7" is referred by the editor to *De civ. dom.* I ch. 7, pp. 52–53 (on this site 07-b), but nothing there is on compelling. The same letter is quoted in Book I, ch. 37, p. 269 (37-b), on the king's coactive power, so that *VII* probably stands for *XXXVII* (LEDGER M02a-2, verified; the correction is ours).
 
 [^7]: **C.** Three things done in the church, each of which the brother's saying would condemn: orders imprison, the pope punishes heretics, priests coerce by the temporal sword. The third is only reported (*pretendentes*, "who claim"), and Wyclif leaves its licence open. *Fratres religiosi*: brethren of any order; the editor's margin has "the friars".
 
@@ -73,7 +73,7 @@ In like manner, supposing that the subject clergy remain in sin, he ought to tak
 
 [^9]: **C.** *Eciam non sub contrario … ut sic*: obscure, and perhaps corrupt. The drift seems to be that "preach" is not the contrary of "constrain", so that the argument refutes a meaning no one put forward. We translate word for word (Latin doubt; the plate, n0018, reads so).
 
-[^10]: **S.** 1 Tim. 6:2: Wyclif reads *Servi* and *confratres* (Vulgate *fratres*, Douay "brethren"), and the brother's first point rests on that word. *Superius capitulo IV*: the editor refers to *De civ. dom.* I pp. 331–335, which is chapter 41 (on this site 41-d and 41-e, on Matt. 18), so that *IV* stands for *XLI* (LEDGER M02a-3). In this volume chapter 4 is still to come.
+[^10]: **S.** 1 Tim. 6:2: Wyclif reads *Servi* and *confratres* (Vulgate *fratres*, Douay "brethren"), and the brother's first point rests on that word. *Superius capitulo IV*: the editor refers to *De civ. dom.* I pp. 331–335, which is chapter 41 (on this site 41-d and 41-e, on Matt. 18), so that *IV* stands for *XLI* (LEDGER M02a-3, verified). In this volume chapter 4 is still to come.
 
 [^11]: **S/C.** Jas. 1:25, "the perfect law of liberty" (the editor: "Cf. Jac. I, 23"). *Contra* is taken as an adverb opening the counter-case, "on the other side". 1 Pet. 2:15: Wyclif omits *benefacientes*, "by doing well"; the relative clause is his. The "souls" commanded to be subject are Paul's (Rom. 13:1, *omnis anima*); Peter speaks of souls elsewhere (1 Pet. 3:20). *Libertas* is turned: the church's liberty is the gospel, not immunity.
 
