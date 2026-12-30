@@ -93,7 +93,7 @@ Likewise, as to food, Christ instructs his own in general to be "eating and drin
 
 [^16]: **C/T.** The Latin is damaged (plate, 165.9–12): *oportet ritus et observancias* has no infinitive. "[Varied]" is ours, taken from *variande*, since the next sentence is about taking rites up and laying them down. Otherwise: "indeed, the rites and observances must [be kept]". *Stat cum*: is compatible with. *Capitaliter*: to Christ as the head and chief lord of the order.
 
-[^17]: **S/T.** Aristotle, *On the Parts of Animals* IV.10 (687a), on the hand as an instrument for many instruments, which takes up any weapon; the phrase is that of *On the Soul* III.8 (LEDGER M13e-2). In the medieval *De animalibus* that book is counted as the fourteenth, not the twelfth. "[Ought]" is the editor's supply (*Adde: debent*).
+[^17]: **S/T.** Aristotle, *On the Parts of Animals* IV.10 (687a), on the hand as an instrument for many instruments, which takes up any weapon; the phrase is that of *On the Soul* III.8 (LEDGER M13e-2). In the medieval *De animalibus* that book is counted as the fourteenth, not the twelfth, and Wyclif cites it so, with this same phrase, in *De statu innocencie*, ch. 5, p. 500; "12" is therefore a slip for 14. "[Ought]" is the editor's supply (*Adde: debent*).
 
 ## Transcription notes
 

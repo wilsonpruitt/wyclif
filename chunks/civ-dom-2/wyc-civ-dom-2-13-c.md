@@ -73,13 +73,13 @@ Again, let it be posited that God counsels Peter, who is living the common life 
 
 [^6]: **S.** Matt. 6:33, turned into indirect speech; "temporal" is Wyclif's gloss on "all these things". *Acquirere* for the Vulgate's *quaerite*, "seek".
 
-[^7]: **S/T.** Matt. 5:40; Matt. 18:22, for which the editor points back to p. 150. Coat and cloak are read as in the exposition of the cheek: the inner and the outer goods. *Diminuto* is taken as *diminute*. *Tercio huius capitulo*: no such teaching has been identified in ch. 3; at 162.19 the same words are used of ch. 2, p. 11; or *tercio huius* may be "the third [book]", Book I, with the chapter's number lost.
+[^7]: **S/T.** Matt. 5:40; Matt. 18:22, for which the editor points back to p. 150. Coat and cloak are read as in the exposition of the cheek: the inner and the outer goods. *Diminuto* is taken as *diminute*. *Tercio huius capitulo*: the nearest thing in ch. 3 is p. 22 (our 03-b), on giving to the poor the goods that religious misuse, which hardly fits (LEDGER M13c-3, untraced); at 162.19 the same words are used of ch. 2, p. 11; or *tercio huius* may be "the third [book]", Book I, with the chapter's number lost.
 
 [^8]: **T/C.** "Said" is *dicta*: the law just described. *In clericis cessaret* is Loserth's; the manuscript has *in clericis quibus*. *Laycorum* is taken with both nouns. *Communicacio*, CONTEXTUAL: sharing of goods.
 
 [^9]: **C.** *Epikeya*: equity, which looks to the case and not to the letter. *Excideret*, *dimitteret*, *pateretur*: each of the two parties. Suffering loss is chosen before any lessening of virtue.
 
-[^10]: **S/T.** 1 Cor. 6:7, loosely quoted, so not in quotation marks (the editor cites 6:4). The chapter's number is wanting in the print; the editor compares Book I, ch. 17 (LEDGER M13c-2). *Occasione*: human law owes its use to an occasion, men's failings, and not to a lack in Christ's law.
+[^10]: **S/T.** 1 Cor. 6:7, loosely quoted, so not in quotation marks (the editor cites 6:4). The chapter's number is wanting in the print; it is most likely 13, since Book I twice cites its own ch. 13 for this (in chs. 39 and 41), and that chapter ranks the least moral virtue above all natural goods, and those above the goods of fortune (pp. 90–92; LEDGER M13c-2, verified). The editor compares ch. 17. *Occasione*: human law owes its use to an occasion, men's failings, and not to a lack in Christ's law.
 
 [^11]: **T.** "For Christ" is *pro Christo*, our emendation; the print has *proximo*, "to a neighbour" (plate, 155.19), here and twice in the next paragraph (155.30, 155.34). There the print cannot stand: "after the pattern of him and his disciples" needs Christ before it. The two are nearly alike in abbreviation. *Per idem*: by the same reasoning.
 

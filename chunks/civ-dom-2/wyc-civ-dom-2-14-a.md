@@ -79,7 +79,7 @@ As to the threefold confirmation taken from Christ, it is clear that it [infers]
 
 [^6]: **C.** *Difficultatem*: the point in dispute, that of chapter 13, whether a cleric may reclaim his goods at law. *Clericus cesareus*: a cleric endowed by Caesar.
 
-[^7]: **T.** The print has points of omission after *partis*, and the place meant cannot be identified (LEDGER M14a-2). The manuscript reads *habundacione* (or *limitacione*) *esse licite*; *habundanciam esse licitam* is the editor's. *Que sunt valde licita*: "[though]" is ours. *Sensus compositus*: cleric and suit taken together, not the man who is a cleric taken apart from his clergy.
+[^7]: **T.** The print has points of omission after *partis*, and the place meant has not been identified; neither Book I, ch. 3, nor Book II, ch. 3, says this (LEDGER M14a-2, untraced). The manuscript reads *habundacione* (or *limitacione*) *esse licite*; *habundanciam esse licitam* is the editor's. *Que sunt valde licita*: "[though]" is ours. *Sensus compositus*: cleric and suit taken together, not the man who is a cleric taken apart from his clergy.
 
 [^8]: **T/S.** The print has *sed licet operi edificare hanc repeticionem*, "but it is lawful for the work to build up this reclaiming", which gives no sense. We read *sed oportet rectificare* (our emendation): a title of conquest needs *rectificacio* and charity in Book I (ch. 20, pp. 143–145, our 20-b; LEDGER M14a-5), and the next ¶ lays down how a suit is made right. *Iuratorio*: cod. *iuratorii*.
 
@@ -95,7 +95,7 @@ As to the threefold confirmation taken from Christ, it is clear that it [infers]
 
 [^14]: **T.** The print has *regulat*, "it regulates, by reason of ownership, that many parties …"; but the *therefore* that follows needs the opposite, that two cannot at once be civil owners. We read *repugnat* (our emendation). The editor's margin follows the print ("many may hold civil lordship over the same thing"). Compare Book I, ch. 18, p. 127: the proprietor claims his own "unshareably on equal terms".
 
-[^15]: **S.** Hostiensis (Henry of Susa), *Lectura* on the Decretals: not yet found there (LEDGER M14a-3). *III huius*: Book I, ch. 18; the editor gives p. 127, where civil lordship is said to be instituted on occasion of sin. Cain as its first founder, after Josephus, is in ch. 21 (our 21-a; LEDGER M14a-4). *Ex adverso*: or, "as adversaries".
+[^15]: **S.** Hostiensis (Henry of Susa), *Lectura* on the Decretals, whose opening we have not been able to read (LEDGER M14a-3, untraced). In the proem of his *Summa aurea* he dates the law of nations from the time when Cain built a city. *III huius*: Book I, ch. 18; the editor gives p. 127, where civil lordship is said to be instituted on occasion of sin. Cain as its first founder, after Josephus, is in ch. 21 (our 21-a; LEDGER M14a-4). *Ex adverso*: or, "as adversaries".
 
 [^16]: **S.** *Epistola XXXVII*: the editor suggests adding "of Augustine". It is his Letter 153, § 26, cited under the same number in Book I, p. 128: civil laws do not make men use their goods well, but make those who use them ill less troublesome (LEDGER L18b-1). *A malo*: Matt. 5:37.
 

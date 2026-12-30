@@ -67,7 +67,7 @@ With respect to secular judgement, it is clear that the church within itself is 
 
 [^6]: **S.** Matt. 18:15–17. *Auferte malum de medio vestri* is nearer Deut. 21:21, whose Douay wording is used in part, than 1 Cor. 5:13, "Put away the evil one from among yourselves".
 
-[^7]: **S.** Peter Comestor, *Historia scholastica*, on Acts: the editor gives chs. 13 and 66 (LEDGER M14b-1). 1 John 2:18–19: the Vulgate has *non erant ex nobis*, "were not of us"; Wyclif has *sunt*. The names below are printed *Ebyon* and *Cheriptus*, for Cerinthus; both were said to have been John's opponents. *Antichristi* keeps Douay's capital inside the verse.
+[^7]: **S.** Peter Comestor, *Historia scholastica*, on Acts. The editor gives chs. 13 and 66, which in Migne have nothing of the kind; nearer are ch. 42, where the false apostles say that Paul had his teaching from Ananias, and ch. 67, on the false prophet Barjesus (PL 198, 1671 and 1690; LEDGER M14b-1, verified). 1 John 2:18–19: the Vulgate has *non erant ex nobis*, "were not of us"; Wyclif has *sunt*. The names below are printed *Ebyon* and *Cheriptus*, for Cerinthus; Jerome says that John wrote his Gospel against Cerinthus and the Ebionites (*De viris illustribus* 9). *Antichristi* keeps Douay's capital inside the verse.
 
 [^8]: **T/C.** The print has two negatives: *qui non confitentur regulam … non esse ad literam observandam*, "who do not confess that the rule is not to be kept to the letter", which would condemn those who keep it. We leave out the second (our emendation). *Confitentur* is the editor's; cod. *continentur*. *Sentencia*, CONTEXTUAL: teaching, here and in ¶ 4; "sentence" in ¶ 6, of the last judgement.
 
@@ -85,7 +85,7 @@ With respect to secular judgement, it is clear that the church within itself is 
 
 [^15]: **S/C.** 1 Cor. 6:19 speaks of the Christian's members as the temple of the Spirit, and 6:15 of our bodies as members of Christ; the thought, that the body has every member it needs, is that of 1 Cor. 12:12–27. *Inferioris bestie*: the church would need the help of the heathen, who are beneath it.
 
-[^16]: **S/T.** *Tercio huius IV et XLIV capitulis*: "4" has lost its tens. It should be XLI, as at the head of ¶ 4: Book I, ch. 41 expounds Matt. 18 (our 41-d and 41-e), and ch. 44 returns to fraternal correction (44-j and 44-k; LEDGER M14b-3).
+[^16]: **S/T.** *Tercio huius IV et XLIV capitulis*: "4" has lost its tens. It should be XLI, as at the head of ¶ 4: Book I, ch. 41 expounds Matt. 18 (our 41-d and 41-e), and ch. 44 returns to fraternal correction (44-j and 44-k; LEDGER M14b-3, verified).
 
 [^17]: **C.** 1 Cor. 6:1. *Vage exaccionis*: going outside for one's right, from court to court. *Deficiente eis*: we understand *munere*, the gift just named: where no bribe comes, even a blameless cause waits. It might also be "when they are wanting in blameless law".
 

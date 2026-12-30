@@ -45,17 +45,17 @@ And conversely, if by living outside a private religion one would more obey the 
 
 [^2]: **C/S.** *Nullum … perversum plus recolui quam Sergium … declarari dydascalum* is loosely built; or: "I have recalled no perverse man more often than Sergius, that he is declared the teacher". Sergius: the renegade monk of the Latin polemic (Higden V.14; LEDGER E15b-2). *Singulari proprietate affectus*: attachment to what is one's own as against the common good, the vice of the sects.
 
-[^3]: **S.** Julian the emperor, who was said to have been a monk in his youth, and Pelagius, called a monk by his opponents (LEDGER M13f-1).
+[^3]: **S.** Julian the emperor, who in Higden (*Polychronicon* IV.28) becomes a monk for fear of being killed, and steals a woman’s gold under the show of religion; and Pelagius, whom Augustine (*De haeresibus* 88), and Isidore after him, call a monk (LEDGER M13f-1, verified).
 
 [^4]: **C.** *Melior* has no noun; "[order]" is ours, from *sui ordinis* just before and *ordinis christiani* after: Christ's own order, of which he is the abbot. *Fallor si non*, with the print's question mark: a modest way of affirming. *Personalis consideracionis*: regard for persons, one ranked against another.
 
 [^5]: **C/T.** The print has no comma after *personalis* or *excellencie*; we take three vices, each with its source, *personalis* with *comparacione*. The manuscript's margin takes it with *avaricia*: "personal avarice, private excellence, idleness from Christ's service dissolve Christ's order". *Invidia*, CONTEXTUAL: envy, since it springs from comparing. *Utrobique* covers all three.
 
-[^6]: **S/C.** Matt. 12:50. The verse is a hexameter of five verbs, *discas, ores, doceas, recrees, labores*; its source is not known to us (LEDGER M13f-2). *Circulantes*: passing from each to the next and beginning again; five is "a circular number" for Wyclif (15-d). *Recreesve*: take rest, or refresh others.
+[^6]: **S/C.** Matt. 12:50. The verse is a hexameter of five verbs, *discas, ores, doceas, recrees, labores*; its author is not known to us (LEDGER M13f-2, untraced). Wyclif quotes it also in *De mandatis divinis*, ch. 20, p. 252, as the saying of "the versifier" (*metricus*), on the five works in which "the whole round of our soldiering" stands. *Circulantes*: passing from each to the next and beginning again; five is "a circular number" for Wyclif (15-d). *Recreesve*: take rest, or refresh others.
 
 [^7]: **C/T.** The end of the sentence is hard: *ad talem obedienciam prepositi obligati expedit religioni … astringi*. We take *obligati* as the man under obligation, though a dative or accusative is wanted; it may go with *prepositi*, "of a superior who is [himself] bound", or stand for *obligatum*. The three comparatives are the test: a vow is good if it leads to more of these.
 
-[^8]: **C/S.** *Vinculum caritatis*: Col. 3:14 has "the bond of perfection". *Hic privata*: here, on the way. *Quia* after *dubium* is "that". *Inferius*: the place is not given; private religion is treated at length in Book III, chs. 1–3 (LEDGER M13f-3).
+[^8]: **C/S.** *Vinculum caritatis*: Col. 3:14 has "the bond of perfection". *Hic privata*: here, on the way. *Quia* after *dubium* is "that". *Inferius*: no place is given, but Book III, ch. 3, pp. 30–32, proves both points made here: that the pure Christian religion is more perfect than any private one, and that obedience to a superior has merit only so far as it leads to obeying Christ (LEDGER M13f-3, verified).
 
 [^9]: **T/S.** The sentence has no finite verb after *videtur quod*; "[a cleric ought]" is our supply, from the question of the chapter, whether a cleric may reclaim his goods at law (145.17). Matt. 18:21–35; 1 Tim. 6:8, "having food and wherewith to be covered".
 
