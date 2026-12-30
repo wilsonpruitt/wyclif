@@ -39,7 +39,7 @@ But the third solicitude [is] that of the rich of the world, who [give] to the t
 
 > [p. 147] Si autem vis destruere sollicitudinem talem superfluam, vide omnem ymaginacionem vel precaucionem querendi et omnem occupacionem circa temporalia ante tempus, que non prodest sollicito cum tempus advenerit, et indubie ista est sollicitudo superflua quam Christus prohibet. Et potest duobus modis contingere: vel superhabundancia temporalium cumulata vel sollicitudine previa ad moderanciam temporalium minus proficua.
 
-But if you wish to destroy such superfluous solicitude, avoid every imagining or [precaution]{g:precavicio} in seeking, and every occupation about temporal goods before the time, which does not profit the solicitous man when the time has come; and without doubt that is the superfluous solicitude which Christ forbids. And it can come about in two ways: either by a heaped-up superabundance of temporal goods, or by a previous solicitude which is less profitable for a moderate measure of temporal goods.[^12]
+And if you wish to destroy such superfluous solicitude, avoid every imagining or [precaution]{g:precavicio} in seeking, and every occupation about temporal goods before the time, which does not profit the solicitous man when the time has come; and without doubt that is the superfluous solicitude which Christ forbids. And it can come about in two ways: either by a heaped-up superabundance of temporal goods, or by a previous solicitude which is less profitable for a moderate measure of temporal goods.[^12]
 
 ## ¶5 · 148.1–148.17
 
