@@ -2615,6 +2615,31 @@ otherwise.
 | potestas sophistica (clericorum) | sophistical power | the claimed immunity. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 5, proposed by the translator). |
 | turbativus | disturbing | paired with infectivus. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 5, proposed by the translator). |
 | institucio Cesaris | the institution of Caesar | the endowment, against Christ's institution. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 5, proposed by the translator). |
+| accomodatorie (auctoritas communicata) | by way of loan | Christ's authority lent to his member; beside accomodacio, lending. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 6, proposed by the translator). |
+| communicative (derivari) | by way of sharing | adverb of the share family. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 6, proposed by the translator). |
+| de sorte Dei (clerici) | of God's portion | clerus from the Greek for lot. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 6, proposed by the translator). |
+| avaricia proditoria | traitorous avarice | with the proditor row. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 6, proposed by the translator). |
+| modus corripiendi (hortative, coactive) | manner of reproving (by way of exhortation, coactively) | the chapter's division. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 6, proposed by the translator). |
+| autentice / principaliter (corripere) | authentically / principally | against ministracione et instrumentaliter. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 6, proposed by the translator). |
+| auctoritative humanitus | authoritatively, humanly | the two adverbs kept, against auctoritative simpliciter. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 6, proposed by the translator). |
+| ianitor, lector, acolitus, ceroferarius | doorkeeper, reader, acolyte, taper-bearer | the minor orders; exorcista has a row. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 6, proposed by the translator). |
+| ordines celebrare | celebrate orders | of ordaining; keeps the word of the mass. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 6, proposed by the translator). |
+| omagiarius | liegeman | one who has done homage; beside omagium. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 6, proposed by the translator). |
+| contemptus (regis) | contempt | English law term; the contemptus row serves. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 6, proposed by the translator). |
+| castigamen | chastisement | with castigacio. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 6, proposed by the translator). |
+| convenire (debitores, clericum) | sue | at law; not the agree row. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 6, proposed by the translator). |
+| inpetere (debitores) | implead | at law. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 6, proposed by the translator). |
+| inspectores (apostoli) | eyewitnesses | Novel 6, the Greek of Luke 1:2. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 6, proposed by the translator). |
+| modus cativus | the cat's manner | proverb of the cat and the fish; C note n. 16, alternative wretched. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 6, proposed by the translator). |
+| conministratorius | that ministers together | of the taking-away; T note n. 18. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 6, proposed by the translator). |
+| clerici duplices | double clerics | beside duplices legiste. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 6, proposed by the translator). |
+| apex (ingressus ad apicem) | the summit | the papacy entered unlawfully. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 6, proposed by the translator). |
+| superstes (pontifex, seculares) | now living | the living-man row, not superior nor surviving. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 6, proposed by the translator). |
+| autenticare (seculares) | authenticate | verb of autenticus. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 6, proposed by the translator). |
+| purgacio (in capitulo, sinodo) | purgation | canonical purgation. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 6, proposed by the translator). |
+| fortificacio (racionis) | strengthening | of an argument. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 6, proposed by the translator). |
+| inficere (conclusionem) | impugn | play with infert; under the inficiari row, not infect. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 6, proposed by the translator). |
+| degradacio sensibilis | perceptible degradation | the bishop's rite, against degradation by sin. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 6, proposed by the translator). |
 | insipiens detraccio honoris domini | foolish detraction of the Lord's honour | the treatise's definition of blasphemy; recurs as the book's thesis, worth fixing as a phrase. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | homo peccati | the man of sin | Douay of 2 Thess. 2:3, Wyclif's standing name for antichrist. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | anticristus | Antichrist (capitalised as a name) | no row; capitalisation should be fixed for the volume. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |

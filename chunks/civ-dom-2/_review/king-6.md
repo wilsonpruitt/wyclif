@@ -1,0 +1,25 @@
+# King and lords, wave 6 (De civ. dom. II, pp. 69-83)
+
+- 69.7-11 — no cleric is to be reproved by the secular arm through the taking of goods except by the church's authority, in default of his superior, and when he has strayed from the faith.
+- 69.21-70.13 — temporal lords may not even demand rents except by the authority of the church, that is, of Christ; Caesar's authority is not to be set against Christ's.
+- 70.19-28 — lords rule their subjects directly in temporal goods and the body, by consequence in the soul; priests the reverse; the jurisdictions are mingled.
+- 71.1-13 — the church is propped by the secular arm as body and the clergy as soul; if superiors reproved as they ought, lay reproof would be superfluous.
+- 71.20-25 — superiors who by money fines foster their clerics in sin sin mortally.
+- 72.21-38 — coactive reproof, by withdrawing goods of nature or fortune, belongs to laymen, but the priests are to be consulted.
+- 73.16-20 — the monarch of the age has his coactive power from Christ, and under him kings, kinglets, dukes, earls, barons and knights.
+- 74.34-75.7 — laws forbidding laymen to reprove clerics hold only conditionally; seculars ought to reprove clerics turned most monstrous seculars.
+- 75.7-9 — in England amercements are justly levied on presbyters who offend by themselves or by what is theirs.
+- 75.12-14 — the king may punish the contempt or forfeiture of his liegeman, even a bishop, by taking temporal goods in proportion.
+- 75.15-20 — a priest turned robber or homicide, even a religious, is to be seized and imprisoned; religious houses robbed by their own brothers call on the seculars of our realm.
+- 75.20-30 — we clerics approve lay punishments and sue our debtors by the laws of the realm; so we must keep Christ's limits or, exercising lordship by the kings' favour, bear the burden.
+- 75.30-76.22 — the law and custom of our realm on coercing clerics is just, being immemorial, not against scripture, and approved by holy popes and canonized kings of England.
+- 76.22-36 — temporal lords can chastise offending clerics in body and goods, for their temporal goods and for disturbing the peace of the realm.
+- 77.23-78.9 — from Justinian's law: emperors and lords are to be solicitous about the clergy's morals, chastise bishops when others fail, and hold them to the condition of the endowment.
+- 78.18-31 — goods bestowed on clerics may be reclaimed in five cases; Caesar's minister may take them as to civil lordship while natural lordship remains.
+- 78.32-79.14 — clerics who trade are subject, in a civil cause, to the statutes and customs of the country.
+- 79.15-80.16 — in a criminal cause laymen may chastise clerics in three ways; four cases from the gloss.
+- 80.17-25 — it belongs to secular lords to reprove a notorious and habitual sinner, even a bishop, though the living pope has failed.
+- 80.34-81.2 — three pontiffs, Christ, Peter and Paul, permit and teach the judging of clerics by seculars.
+- 81.15-28 — a Christian who holds temporal goods is subject to the laws of kings.
+- 82.4-20 — a threefold judge; when the ecclesiastical judges are slack, temporal lords have the church's authority in each case.
+- 82.21-83.19 — no law can exempt sinning clerics from secular judges; the cleric is degraded by himself and by Christ, and no visible degradation need be awaited.
