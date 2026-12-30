@@ -55,3 +55,5 @@ Report back short: chunks, Latin word counts, note counts, lint; Latin doubts (p
 decisions for the coordinator.
 
 Coordinator facts for § C2 (from wave 1, 2026-12-29): Loserth's "Appendix I / II" were never printed (Introduction p. XXI n. 3) · the determinations against the monks (Outred, Binham/Vyrinham) = latinworks25wycl.txt pp. 405–430 · chapter numerals cited in this book lose figures (VII for XXXVII, IV for XLI of Book I): test Book I before accepting the editor's locus · Friedberg i OCR, *Fasc. Ziz.* and Walsingham are already in the scratchpad folder `/private/tmp/claude-501/s/126063856148/scratchpad/ledger-1/` if it still exists: look before downloading · check about 20 rows in ≤ 45 tool calls.
+
+- Opponent (01-a n. 2, 04-b n. 10): 33.8 gives him a cloister in Ireland. Test Henry Crumpe, Cistercian of Baltinglass (*Fasc. Ziz.* pp. 343–359); Binham is out unless evidence turns up.

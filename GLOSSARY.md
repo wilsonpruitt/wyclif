@@ -2547,6 +2547,33 @@ otherwise.
 | messis aliena | another's harvest | proverbial, meddling in another's right. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 2, proposed by the translator). |
 | arbitrium (suum) | decision | not liberum arbitrium free choice. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 2, proposed by the translator). |
 | supple | supply | the commentator's direction to add words. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 2, proposed by the translator). |
+| curialis (Roman law) | curial | member of a town council bound to its burdens; the curiales row (courtiers) does not fit; G note. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 3, proposed by the translator). |
+| curia (Roman law, with fiscus) | curia (the town council) | neither the Roman curia nor a law court; G note. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 3, proposed by the translator). |
+| fortuna (propria) | condition | a man's legal condition; kept apart from bona fortune goods of fortune. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 3, proposed by the translator). |
+| fiscus / infiscatus | treasury / brought under the treasury | the clergy liable through lay tenure. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 3, proposed by the translator). |
+| donatarius | donee | beside the ruled donatorius, same English. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 3, proposed by the translator). |
+| cassare (dotacionem) | quash | verb of the ruled cassacio. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 3, proposed by the translator). |
+| impotencia (dantis) | lack of power | want of title to give, not weakness; answers potencia. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 3, proposed by the translator). |
+| libertus | freedman | Roman law, then of every creature before God. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 3, proposed by the translator). |
+| patronus (of a freedman) | patron | the former master; fourth sense of the row; G note. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 3, proposed by the translator). |
+| potestas revocativa | power of revoking | the lords' reserved power over endowments. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 3, proposed by the translator). |
+| redonacio | giving back | the king's restoring of the temporalities. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 3, proposed by the translator). |
+| marescallus / pallefridus | marshal / palfrey | officer and fee in 2 Westminster c. 42. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 3, proposed by the translator). |
+| tenementum | tenement | land held of a lord; the settled legal word. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 3, proposed by the translator). |
+| breve | writ | the king's order opening a suit; beside the breve regium row. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 3, proposed by the translator). |
+| in dominico | in demesne | held in one's own hands. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 3, proposed by the translator). |
+| recuperare (noun) | recovery | what the buyer may get back at law. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 3, proposed by the translator). |
+| accio (competit accio) | action (an action lies) | legal sense; not accio the category. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 3, proposed by the translator). |
+| estoverium | estover | provision of necessaries; G note. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 3, proposed by the translator). |
+| districcio | distress | goods seizable to compel payment; G note. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 3, proposed by the translator). |
+| arreragium / dampna | arrears / damages | legal pair; dampnum elsewhere loss. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 3, proposed by the translator). |
+| consideracio (curie) | award (of the court) | the legal sense, not consideration. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 3, proposed by the translator). |
+| lesa regia maiestas | lese-majesty | crime against the king. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 3, proposed by the translator). |
+| purgative / invasive | by way of purging / by way of attack | the two defences against a charge of heresy. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 3, proposed by the translator). |
+| fornicaria | fornicatress | a cleric's concubine, in the decretal. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 3, proposed by the translator). |
+| bonum tercium | the third good | the goods of grace, after fortune and nature; doubtful, C note. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 3, proposed by the translator). |
+| commutare / translacio (beneficii, curatus) | exchange / translation | of a cleric's benefice; the translacio rows are sacramental and of lordship. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 3, proposed by the translator). |
+| undenarius | the eleven | by the undena / undenarius row, here the eleven arguments, with a play on transgression. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 3, proposed by the translator). |
 | insipiens detraccio honoris domini | foolish detraction of the Lord's honour | the treatise's definition of blasphemy; recurs as the book's thesis, worth fixing as a phrase. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | homo peccati | the man of sin | Douay of 2 Thess. 2:3, Wyclif's standing name for antichrist. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | anticristus | Antichrist (capitalised as a name) | no row; capitalisation should be fixed for the volume. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |

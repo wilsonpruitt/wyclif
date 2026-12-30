@@ -1,0 +1,23 @@
+# King and lords, wave 3 (De civ. dom. II, pp. 30–44)
+
+- 31.13–16 — a secular can prove that he may meritoriously give the possessioners' goods to the poor without fearing so-called sacrilege.
+- 32.13–16 — lords who take temporal goods from clerics who abuse them hedge the Lord's vineyard, if they minister them to the needy.
+- 33.28–34.9 — popes have moved kingdoms: the empire, England and Ireland given back to John for tribute, Spain to Henry the Bastard; the pope claims this by right of Peter.
+- 34.15–21 — if a pope, emperor, king, bishop or lord openly falls into heresy, the whole church ought to rise against him and take away his goods, even goods of nature.
+- 35.1–4 — by the brother's argument the king of England could take nothing from the clergy though it had acquired half the kingdom.
+- 35.7–10 — a prince may take back his own goods from any subjects who unjustly occupy them.
+- 35.19–24 — the clergy heaps up beyond a third of the kingdom; the king could reclaim his inheritance at any time for a possible reason.
+- 36.5–9 — what lords can do by God's absolute power is now to be argued from the ordained power of men, by laws and by deeds.
+- 38.21–25 — an ecclesiastic ungrateful in the least goods ought to be despoiled by the lord who gave; much more for ingratitude in the greatest.
+- 39.7–12 — by custom the king of England can take the clergy's movable and immovable goods for contempt, treason or forfeiture, by their own obligation.
+- 39.16–18 — English clerics could be free of exactions if civil lordship had not brought them under the treasury.
+- 39.31–40.13 — homage of prelates is necessary to the kingdom; at a superior's death the king takes the temporalities as lord; otherwise the English church would long since have been scattered by outsiders.
+- 40.14–28 — prelates hold castles on the borders; the power of revoking must rest with the temporal lordships; he wishes the defence were left to seculars.
+- 40.29–41.34 — Westminster II and Gloucester: king and lords may legally take back alienated or withdrawn alms, movable and immovable.
+- 42.1–30 — to call the thesis heretical is to call lords, clergy and people heretics; English bishops are sworn makers of these laws.
+- 42.31–43.7 — the temporal lord must coerce idle clerics; they are traitors to the kingdom, worse than one who sends treasure to the enemy.
+- 43.10–19 — unbridled clerics conspire for the king's spiritual death and fall into every crime of lese-majesty.
+- 43.20–29 — kings are to amend such defects by their laws; three years for the threefold reproof would make peace in the kingdom.
+- 43.30–44.4 — the king grants in mortmain only on condition of prayer; if it fails he may exact the ministry and, after the threefold reproof, take the endowment into his hand.
+- 44.5–23 — king and lords who enforce lesser matters are bound the more to enforce the greater; peace cannot be had without good will.
+- 44.24–35 — in default of the prelates, English lords must enforce the decretal on clerics' concubines, under pain of mortal sin.
