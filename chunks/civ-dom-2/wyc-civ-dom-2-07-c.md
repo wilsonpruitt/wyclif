@@ -37,7 +37,7 @@ Let him who [holds this opinion]{g:opinans} consider, moreover, whether clerics 
 
 ## Notes
 
-[^1]: **S/C.** Chapter 37 of Book I: its conclusion is there called *valde predicabilis* (Poole 266.2; our 37-a; LEDGER M07c-1). The print makes *Cum veritas …* a new sentence; it could equally close the one before. The subject of *moverentur* is taken as the clergy. *Ecclesiarum iusticiam*: what is just in and for the churches; the manuscript has *iusticia*. *Predicabilis*: fit to be preached, not the logician's "predicable".
+[^1]: **S/C.** Chapter 37 of Book I: its conclusion is there called *valde predicabilis* (Poole 266.2; our 37-a; LEDGER M07c-1, verified). The print makes *Cum veritas …* a new sentence; it could equally close the one before. The subject of *moverentur* is taken as the clergy. *Ecclesiarum iusticiam*: what is just in and for the churches; the manuscript has *iusticia*. *Predicabilis*: fit to be preached, not the logician's "predicable".
 
 [^2]: **C/S.** *Oculo simplici*: Matt. 6:22, with pure intention. Goods of nature and fortune can be had to excess; truth, a good of itself, cannot. *Uni parti vel utrique*: preacher and hearer, or clergy and lords. *Vicium in excessu* follows Aristotle's account of virtue as a mean.
 

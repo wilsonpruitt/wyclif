@@ -51,3 +51,4 @@
 - **W2 ✅** (03-a…04-a): T 293K, B 95K, C 261K. Grosseteste's dead monk = *Dictum* 135 (M03a-6): notes also corrected in apostasia 02-b, fundatione-sectarum 01 (site needs a rebuild + deploy, with the volume).
 - **W3 ✅** (04-b…05-b): T 303K, B 94K, C 319K. Opponent = probably Henry Crumpe (Poole 1888; + 33.8). **W4** T 290K, B 93K.
 - **W4 ✅** C 307K: 19 places mended from Bernard, *Apologia* and Higden. **W5** T 292K.
+- **W5 ✅** B 80K, C 247K. From W6: B once per three waves; C ≤ 30 calls (projection was 17.8M + close-out; now ≈ 16.5M).
