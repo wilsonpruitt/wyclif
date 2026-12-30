@@ -19,7 +19,7 @@ A reading aid for Wilson, 2026-12-30. Page numbers are Loserth's (1900), as on t
 - Policy: the clergy hold more than a third of the kingdom (6; 35); a council of clergy and laity should fix their number and living (12);
   England as it might be, a resident rector in each parish and a resident lord on each lordship (14–15).
 - What he says he heard himself: at a parliament in London a lord answers the monks with the fable of the owl dressed in other birds' feathers (7);
-  one of "the worthier lords of our kingdom" offers to keep his monks and take over their lands, told by an unnamed churchman that it was lawful (13).
+  one of "the worthier lords of our kingdom" offers to keep his monks at his own cost and free them of worldly business, told by an unnamed churchman that it was lawful (13).
 
 ## 3. The conditions
 - Only for habitual abuse, by the church's authority, when the clergy's own superiors fail (69; 78; 91; 98; 112).
