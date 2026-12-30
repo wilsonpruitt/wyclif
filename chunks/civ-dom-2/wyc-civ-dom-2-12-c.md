@@ -15,7 +15,7 @@ plates: "archive.org latinworks05wycl, leaves n142–n146 (printed p. = leaf −
 status: translated
 ---
 
-# *De civili dominio II*, chapter 12, part 3: "except in the case and form of the law": arrest without degradation; the heresy that no lord may take a sinning cleric's goods; six arguments for the conclusion; good and evil in their kind, and how God rewards adverbs
+# *De civili dominio II*, chapter 12, part 3: "except in the case and form of the law": arrest without degradation; the heresy that no lord may take a sinning cleric's goods; five arguments for the conclusion; good and evil in their kind, and how God rewards adverbs
 
 ## ¶1 · 135.17–136.28
 
