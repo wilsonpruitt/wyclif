@@ -2514,6 +2514,20 @@ otherwise.
 | inesse (dubium de inesse) | as to the fact | the doubt whether it is so, left open on the virgin (26-f). Ruled 2026-12-24 (coordinator, delegated; *Civ. dom.* III wave 53, proposed by the translator). |
 | pangere (cum Deo) | covenant | the Christian's pact with God over the church's goods (ch. 9). Ruled 2026-12-24 (coordinator, delegated; *Civ. dom.* III wave 53, proposed by the translator). |
 | potestative (remittere) | with power | remitting sins by power, God's alone (26-a); beside instrumental remission. Ruled 2026-12-24 (coordinator, delegated; *Civ. dom.* III wave 53, proposed by the translator). |
+| prepostere / preposterus | back to front | Wyclif explains it himself (preached before it was disputed); preposterous would mislead. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 1, proposed by the translator). |
+| zelator | one especially zealous for | zealot is pejorative in English. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 1, proposed by the translator). |
+| artare | constrain | the brother's word (neminem artare ad bonum); kept apart from cogere compel and cohercere coerce. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 1, proposed by the translator). |
+| subtraccio (temporalium) | withdrawal | kept apart from ablacio taking-away and spoliacio despoiling. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 1, proposed by the translator). |
+| diripere (temporalia) | strip away | kept apart from auferre, spoliare and predari. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 1, proposed by the translator). |
+| decime, quindene (granted to the king) | tenths, fifteenths | royal taxes; the decime row has tithes. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 1, proposed by the translator). |
+| pendagium | levy | rare word for a payment. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 1, proposed by the translator). |
+| confrater (of a king and his subjects, 1 Tim. 6:2) | fellow brother (plural fellow brethren) | the confratres row's confrere is for one order or the schools. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 1, proposed by the translator). |
+| corrigere | correct | beside the corripere row (reprove); no key of its own, so left untagged. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 1, proposed by the translator). |
+| spirituales ecclesie | the spiritual men of the church | the clergy as souls. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 1, proposed by the translator). |
+| christianismus (conversion to) | Christianity | the row's Christendom does not fit; as the christianismus (talis) row. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 1, proposed by the translator). |
+| simulacrum imperatorium | imperial image | the simulacrum row's idol does not fit; sense uncertain. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 1, proposed by the translator). |
+| mercenarius | hireling | Douay's word (John 10:12). Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 1, proposed by the translator). |
+| manus mortua | the dead hand | mortmain; the note gives the legal word. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 1, proposed by the translator). |
 | insipiens detraccio honoris domini | foolish detraction of the Lord's honour | the treatise's definition of blasphemy; recurs as the book's thesis, worth fixing as a phrase. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | homo peccati | the man of sin | Douay of 2 Thess. 2:3, Wyclif's standing name for antichrist. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | anticristus | Antichrist (capitalised as a name) | no row; capitalisation should be fixed for the volume. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |

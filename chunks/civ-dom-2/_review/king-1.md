@@ -1,0 +1,32 @@
+# King and lords, wave 1 (De civ. dom. II, pp. 1–16)
+
+- 1.2–7 — restates the conclusion: temporal lords can lawfully and meritoriously take temporal goods from clergy who offend.
+- 2.13–18 — God could not be unless he could make temporal lords meritoriously carry out that despoiling.
+- 4.13–21 — Solomon, Nebuchadnezzar, Titus and Vespasian took the priests' goods, meritoriously as many think.
+- 4.27–29 — the kingdom of England and France lawfully and meritoriously did this to the Templars in one day.
+- 4.34–5.4 — the secular lords' sword reached the Templars' lives, so it can reach an offending cleric's temporal goods.
+- 5.18–23 — his own standing: the case was argued before a learned audience in St Mary's, Oxford.
+- 5.33–36 — clergy may be corrected by their superiors and, in default of those, by secular lords.
+- 6.20–25 — possessioned priests hold more than a third of the kingdom of England; irony on their paying nothing in war.
+- 7.7–13 — religious in England claim exemption from the king's tenths and fifteenths; no catholic should think it lawful.
+- 7.14–31 — he heard possessioned religious ask this in a parliament at London, and a lord answer with the fable of the owl: in war take back the clergy's goods, common to lords and kingdom.
+- 9.14–18 — temporal lords should dispose of the kingdom's temporal goods, above all those their forebears gave to the clergy.
+- 9.23–26 — the fitter way to convert unbelievers is to bring the endowed church coactively back to poverty.
+- 10.25–27 — temporal lords can meritoriously constrain Christians to God's service by withdrawing temporal goods.
+- 11.6–18 — kings are bound by Matt. 18 to fraternal correction, and king and subject are brethren; he fully agrees.
+- 11.19–31 — kings correcting the clergy do not offend the church's liberty; the clergy must be subject to civil lords.
+- 11.36–12.3 — temporal lords ought to command the superiors of the clergy, in Christ's name, to visit them.
+- 12.4–14 — the whole congregation of the kingdom, clergy and laity, in council fixes the number and living of its clergy and withdraws the surplus.
+- 12.16–21 — clergy who still resist and look abroad are to be shut out of communion as enemies of the church.
+- 12.21–13.1 — the exception: against unjust lords, as with St Thomas, help may be sought from Rome or from any just man.
+- 13.7–10 — had correction been used, the clergy of England would never have raised so untamed a neck.
+- 13.15–17 — the law of England sets a term to the clergy's hardening (see ch. 5).
+- 13.20–25 — the clergy of England need not fear for their living from temporal lords.
+- 13.26–35 — he heard one of the worthier lords of the kingdom offer to maintain his monks and free them of worldly cares; an unnamed churchman had told him it was licit.
+- 13.35–14.9 — three reasons: lay hands make the land more fertile; monks squander on hangers-on, canons and lords; mortmain makes England barren.
+- 14.10–15.3 — England as it would be, with a resident rector in each parish and a resident lord on each lordship; the clergy the chief cause of its distemper.
+- 15.9–15 — it is expedient for commonwealth and presbyters, and consonant with the law of the land, that church goods be in lords' hands.
+- 15.28–30 — his own standing: some doctors deride him, others call him a book of hell, none refutes him.
+- 16.3–10 — kings, princes and all temporal lords can be bound by the law of Christ to strip away abused goods.
+- 16.10–17 — no papal dispensation or privilege can bar this, nor may lords assent to statutes that do.
+- 16.29–33 — lords who take the surplus from presbyters and give it to the poor make lasting friends of both.

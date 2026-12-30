@@ -1,6 +1,6 @@
 # Translation waves — *De civili dominio* II (stage 7; ≤4 chunks / ≤4.3K Latin words per Opus agent)
 
-- [ ] W1: 01-a 01-b 02-a 02-b  (4094 words)
+- [x] W1: 01-a 01-b 02-a 02-b  (4094 words)
 - [ ] W2: 03-a 03-b 03-c 04-a  (3835 words)
 - [ ] W3: 04-b 04-c 05-a 05-b  (3741 words)
 - [ ] W4: 05-c 06-a 06-b 06-c  (3623 words)
