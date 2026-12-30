@@ -105,8 +105,12 @@ def fordham_stream(slug):
     want = []
     for f in files:
         stem = f[:-3].lower().replace('_', '-')
-        cand = [pk for pk, t in titles.items() if t['slug'].replace('_', '-') in (stem, stem.replace('-i', '-1'))
-                or stem.startswith(t['slug'])]
+        # by TITLE, exact: the database's slugs mislead (Civ. dom. II has the slug 'de-civili-dominio-1'; until 2026-12-29
+        # the slug match gave Civ. dom. I both books and Civ. dom. II only Book I)
+        tl = {pk: t['text'].lower().replace(' ', '-').replace('.', '') for pk, t in titles.items()}
+        cand = [pk for pk, x in tl.items() if x == stem] or [pk for pk, t in titles.items() if t['slug'] == stem]
+        if len(cand) != 1:
+            raise SystemExit(f'Fordham title for {f}: {cand}')
         want += cand
     page_no = {p['pk']: (p['fields']['number'], p['fields']['title']) for p in data['manuscript.page']}
     chap = {c['pk']: c['fields']['title'] for c in data['manuscript.chapter']}
