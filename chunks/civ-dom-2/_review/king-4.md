@@ -1,0 +1,21 @@
+# King and lords, wave 4 (De civ. dom. II, pp. 45–58)
+
+- 45.7–10 — where prelates fail to execute the canon on incontinent clerics, temporal lords are to execute it through their ministers.
+- 45.11–17 — a king who neglects to correct shares in the sins he could forbid.
+- 45.18–33 — the lords of England swear in Magna Carta to defend the church's liberties; those liberties are the destruction of vices, so lords who procure unfit priests break the oath.
+- 45.33–46.9 — as lords and at last the king may enter on land acquired in mortmain without licence, so much more against clerics of inveterate malice.
+- 46.12–14 — temporal lords must provide for the threefold peace of the kingdom, above all peace with God.
+- 46.22–47.6 — it belongs to the king to have the sacraments ministered and the gospel preached, and to concern himself with temporal goods along with the pontiff, as Joash did.
+- 47.13–48.15 — William the Conqueror had the monasteries searched, took their money, and removed the abbot of Glastonbury.
+- 48.32–49.1 — William Rufus kept Canterbury, Salisbury, Winchester and three abbeys in his hand for the clerics' insolence.
+- 49.1–9 — kings of England have justly taken church goods for contempts and forfeitures; the thesis is no unheard-of novelty.
+- 49.9–27 — the Conqueror and other kings were not tyrants in this: they were God's staff and acted by the laws of England.
+- 49.28–50.1 — the monks who pray for these kings implicitly grant that they are saved.
+- 50.9–19 — temporal lords may avenge a wrong to God on clerics, if they seek God's honour, the people's good and correction, without pride, ill-will or avarice; both lords and prelates fail in this today.
+- 51.17–29 — the Conqueror destroyed some abbeys, and took lands from Ely, St Albans and Peterborough to endow knights and bishops.
+- 51.30–52.10 — Edgar replaced clerics with monks at Winchester; so at Worcester and elsewhere, as has been seen in our own times.
+- 52.11–21 — regulars who offend can be despoiled in turn; by the law of England clerics are imprisoned, so they can be punished in the least goods.
+- 52.21–29 — under Henry III the barons imprisoned foreign prelates as traitors to the king; Simon de Montfort, their leader, is said to shine with miracles.
+- 56.40–57.8 — it would be fitting alms for the lords, when prelates are slack, to bring degenerate religious back to their first order; they have a leading interest in it.
+- 57.13–17 — his own standing: he asks to be understood as meaning only this, and says he is not yet disreputable for the teaching into which he broke out without forethought.
+- 57.17–20 — if Constantine would cover a sinning priest, religious should bear with a priest who reproves them.

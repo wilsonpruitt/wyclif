@@ -2574,6 +2574,26 @@ otherwise.
 | bonum tercium | the third good | the goods of grace, after fortune and nature; doubtful, C note. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 3, proposed by the translator). |
 | commutare / translacio (beneficii, curatus) | exchange / translation | of a cleric's benefice; the translacio rows are sacramental and of lordship. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 3, proposed by the translator). |
 | undenarius | the eleven | by the undena / undenarius row, here the eleven arguments, with a play on transgression. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 3, proposed by the translator). |
+| rectificare (ecclesiam) | set right | verb beside the ruled rectificacio. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 4, proposed by the translator). |
+| pax triplex / pax suprema | threefold peace / the highest peace | of the inhabitant with God, neighbour and self. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 4, proposed by the translator). |
+| invincibilis (iniuria) | invincible | keeps the word of the ruled ignorancia invincibilis. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 4, proposed by the translator). |
+| sacerdotes causa conquestus | priests the cause of a conquest | recurring argument from the Chaldeans. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 4, proposed by the translator). |
+| feretrum | shrine | the reliquary in the church, not a bier. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 4, proposed by the translator). |
+| erarium (regis) | treasury | beside the ruled erarium (commune) and fiscus treasury. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 4, proposed by the translator). |
+| apostolicus (pope's title, pro apostolico) | pope | the apostolicus row allows the apostolic [lord]. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 4, proposed by the translator). |
+| inexistencia (gracie) | presence within | being in the soul, against the outward adiacencia of temporal goods. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 4, proposed by the translator). |
+| innovare (abbacias) | renew | the innovare (fidem) row, newly bring in, does not fit. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 4, proposed by the translator). |
+| regulares | regulars | those under a rule, against seculares. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 4, proposed by the translator). |
+| translacio (bonorum) | transferring, transfer | by the translacio (dominii) row. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 4, proposed by the translator). |
+| vicarii (chori) | vicars | paid deputies of the canons. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 4, proposed by the translator). |
+| primatus (canons' place) | first place | the row's primacy would mislead. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 4, proposed by the translator). |
+| gula (the organ) | gullet | not the capital sin; C note. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 4, proposed by the translator). |
+| remissio (of observance) | laxity | not remission of sins or of a quality; C note. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 4, proposed by the translator). |
+| crapula | surfeit | no row. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 4, proposed by the translator). |
+| firmarium | infirmary | kept apart from firmarius farmer. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 4, proposed by the translator). |
+| inbrigacio (reipublice) | embroiling | the realm entangled in monks' affairs; no row. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 4, proposed by the translator). |
+| carta caritatis | charter of charity | play on carta and caritas, and on the Cistercian document. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 4, proposed by the translator). |
+| inprovide | without forethought | of his own conclusion; C note. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 4, proposed by the translator). |
 | insipiens detraccio honoris domini | foolish detraction of the Lord's honour | the treatise's definition of blasphemy; recurs as the book's thesis, worth fixing as a phrase. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | homo peccati | the man of sin | Douay of 2 Thess. 2:3, Wyclif's standing name for antichrist. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | anticristus | Antichrist (capitalised as a name) | no row; capitalisation should be fixed for the volume. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
