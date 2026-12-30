@@ -56,7 +56,7 @@ It is folly, then, out of fastidiousness to despise these sure secular privilege
 
 [^6]: **T/R.** A in the margin *Consilium* (273.14); B reads *consiluissem* (273.14); side-note 273.17. *Abbati et eius conventui*: the abbot and monks of Westminster. *Per excommunicacionem in privatam regis familiam*: the excommunication of members of the king's household for the violation (pronounced at the abbey's instance by the archbishop and four suffragans and published by the bishop of London; Loserth, Introduction, p. x). *Frontose*: brazenly.
 
-[^7]: **S.** A in the margin *Defensio privilegiorum ecclesie* (273.23). Gratian, *Decretum* II, C.23 q.1 c.1 (Loserth: *Decr. sec. pars, causa XXIII, q. I, cap. I. Nisi bella*; the modern form is ours; LEDGER E12f-1); Gratian inscribes it *Gregorius*, but Friedberg identifies it as Origen, *Hom. in Iosue* 16.1. *In principio*: at the head of the question.
+[^7]: **S.** A in the margin *Defensio privilegiorum ecclesie* (273.23). Gratian, *Decretum* II, C.23 q.1 c.1 (Loserth: *Decr. sec. pars, causa XXIII, q. I, cap. I. Nisi bella*; the modern form is ours; LEDGER E12f-1); Gratian inscribes it *Gregorius*, but it is Origen's, the opening of his *Hom. in Iosue* 15. *In principio*: at the head of the question.
 
 [^8]: **C/T.** *Impetracione*: obtaining by request (GLOSSARY §C). *Retribucione*: what they bring back to their holders. *Superbia et suis singulis filiabus*: pride and the vices that are its daughters. *Privilegiis Christi superius memoratis*: the privileges of Christ set out earlier in cap. 12. B reads *per apcionem* (273.33). *Apercionem oris anime*: the opening of the soul's mouth, to receive them.
 

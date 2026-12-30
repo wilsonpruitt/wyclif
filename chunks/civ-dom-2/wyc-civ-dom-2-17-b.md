@@ -51,9 +51,9 @@ In these things there is no doubt but that reasons of this kind would move any f
 
 [^4]: **S/T.** *De civitate Dei* IV.6. Augustine has *in cetera*, "to the rest", where the print has *in scelera*, "into villainies" (LEDGER M17b-3).
 
-[^5]: **S/C.** The Latin has *istis minimis* beside *pusillis*, a double reading. *Questus*, "gain": *conquestus*, "conquest", as at 239.26, may have been meant.
+[^5]: **S/C.** The Latin has *istis minimis* beside *pusillis*, a double reading; Jerome, whom Wyclif uses just below, quotes the verse with *de minimis istis*. *Questus*, "gain": *conquestus*, "conquest", as at 239.26, may have been meant.
 
-[^6]: **C/S.** The print makes it a question; *scandalisacio quidem* ("scandal, in Greek, is …") may have been meant. The explanation of the word is probably from Jerome on Matthew (LEDGER M17b-4).
+[^6]: **C/S.** The print makes it a question; *scandalisacio quidem* ("scandal, in Greek, is …") may have been meant. The explanation of the word is Jerome’s, on Matt. 15:12: *offendiculum, vel ruinam et impactionem pedis* (PL 26, 107; LEDGER M17b-4, verified).
 
 [^7]: **T.** The print has *sic parvi odium induratum* (cod. *sic parvi sive sic per in*), which has no verb. We translate the editor's suggestion at the foot, *sic perveniunt in odium induratum*.
 

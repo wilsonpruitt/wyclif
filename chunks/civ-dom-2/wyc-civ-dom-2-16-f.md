@@ -57,13 +57,13 @@ And it is clear that even the [civil law]{g:ius-civile}, since Christ approves i
 
 [^1]: **T.** The Latin has no verb for *testes qui … licet false accusantes*; "sufficed" is our supply. "Him" is Jesus. Since the sentence ends there in the English, *quod si*, "but if", opens the next.
 
-[^2]: **T/S.** The print has *si sentencia fuit ista*, "whether that was the sentence". What is asked is whether it was just; we read *iusta* (our emendation). The homily is on John 19, where Chrysostom blames Pilate for not inquiring; its number varies between editions (LEDGER M16f-1).
+[^2]: **T/S.** The print has *si sentencia fuit ista*, "whether that was the sentence". What is asked is whether it was just; we read *iusta* (our emendation). The homily is on John 18:37–19:15, where Chrysostom says that Pilate ought to have inquired exactly whether Jesus aimed at a kingdom, and did not (LEDGER M16f-1, verified).
 
 [^3]: **T.** The manuscript has *Petri* and then a gap; the editor prints *1. Petr.* and points to 1 Pet. 3:14, "be not afraid of their fear". "Because, against" is our supply; the manuscript may have named some comment instead.
 
 [^4]: **T/S.** The print has *libro proximo capitulo*, with no number. The argument, that no falsehood proves a truth and so a false deposition gives no justice, is *De civ. dom.* I, ch. 4 (LEDGER M16f-2). *Approbata*, "approved", is the print's word for *probata*.
 
-[^5]: **C/S.** The twenty-four are, it seems, the jury of attaint, which tried whether a jury of twelve had given a false verdict (LEDGER M16f-3). *Duodena*: "twelve", here the jury.
+[^5]: **C/S.** The twenty-four are, it seems, the jury of attaint, which tried whether a jury of twelve had given a false verdict (Blackstone, *Commentaries* III.25; LEDGER M16f-3, verified). *Duodena*: "twelve", here the jury.
 
 [^6]: **T.** The print has *de potencia falsorum testium nichil probat*, "of the power of false witnesses it proves nothing" (plate read), with no subject. We read *deposicio* (our emendation), from the same sentence at 230.14. The pit: Matt. 15:14.
 

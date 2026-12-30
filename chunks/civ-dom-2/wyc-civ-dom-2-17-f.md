@@ -43,9 +43,9 @@ And the third office of a knight is duly to [war down]{g:debellare} [enemies] in
 
 ## Notes
 
-[^1]: **S.** Gratian, C. 23 q. 1 c. 2, named *Paratus* from its opening word; "nothing is unhappier" (253.33) is from the same canon. Gratian has *militibus*, "to the soldiers who ask". The sermon he names is a letter of Augustine's, *Letter* 138 to Marcellinus (LEDGER M17f-1).
+[^1]: **S.** Gratian, C. 23 q. 1 c. 2, named *Paratus* from its opening word; "nothing is unhappier" (253.33) is from the same canon. Gratian has *militibus*, "to the soldiers who ask". The sermon he names is a letter of Augustine's, *Letter* 138 to Marcellinus (§§14–15; LEDGER M17f-1, verified).
 
-[^2]: **S/T.** Higden, *Polychronicon* VI.22, Rolls VII, 150; the print has chapter 29, which the editor corrects (LEDGER M17f-2). He says too that the right reading is *cum homicida acclamaretur*, "when he was cried out upon as a homicide". *Qua malefactores aut* is his correction; cod. *contra malefactores qui autem*, "against the evil-doers, who …".
+[^2]: **S/T.** Higden, *Polychronicon* VI.22, Rolls VII, 150; the print has chapter 29, which the editor corrects (LEDGER M17f-2, verified); Wyclif has the shorter form of two of its manuscripts, printed at the foot there. He says too, and Higden has it so, that the right reading is *cum homicida acclamaretur*, "when he was cried out upon as a homicide". *Qua malefactores aut* is his correction; cod. *contra malefactores qui autem*, "against the evil-doers, who …".
 
 [^3]: **C/T.** The sentence is not whole. As printed, sayings that "have commended" fights "rebuke" wars. We take it that where the saints praise war it is as duly circumstanced, and where they rebuke it, it is as otherwise waged. A word may be lost.
 
@@ -53,11 +53,11 @@ And the third office of a knight is duly to [war down]{g:debellare} [enemies] in
 
 [^5]: **T/S.** Here the print has *XLII*, forty-two; at 4.16 of this book, on the same event, it has *XXXII*, thirty-two. Both were read on the plate, and the foot gives no variant at either place. Jerusalem fell in A.D. 70, about forty years after the ascension. *De civ. dom.* III, ch. 22, also has forty-two, so that the numeral at 4.16 is probably the faulty one (LEDGER M17f-3). See 01-a, n. 13.
 
-[^6]: **S/C.** Acts 23:12–24. The Vulgate has a vow to "eat nothing"; "bread" is Wyclif's. *Pretor* is the tribune of the Acts, Claudius Lysias. The sentence of Augustine that follows is *Letter* 185.28, *De correctione Donatistarum*, where the print has *XXIII* (LEDGER M17f-4).
+[^6]: **S/C.** Acts 23:12–24. The Vulgate has a vow to "eat nothing"; "bread" is Wyclif's. *Pretor* is the tribune of the Acts, Claudius Lysias. The sentence of Augustine that follows is *Letter* 185.28, *De correctione Donatistarum*, where the print has *XXIII* (LEDGER M17f-4, verified).
 
 [^7]: **T/C.** The number of the chapter is wanting, as at 252.27; *IV* with its ending is "of the fourth [book]", which is this one. The place meant is not found.
 
-[^8]: **S.** Augustine, *Letter* 185.19: a king serves God in one way because he is a man, in another because he is also a king (LEDGER M17f-4).
+[^8]: **S.** Augustine, *Letter* 185.19: a king serves God in one way because he is a man, in another because he is also a king (LEDGER M17f-4, verified).
 
 [^9]: **C.** *Active conversans* is taken of the secular arm, the estate of the active life as against the priests. *Mancipandi*, "to be consigned", as bondmen are: brought under the power of that arm.
 

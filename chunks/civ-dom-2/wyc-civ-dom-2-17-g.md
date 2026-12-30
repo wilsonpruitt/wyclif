@@ -43,7 +43,7 @@ The third reply says that the portent was a work of the devil, and that, whether
 
 [^3]: **C.** The argument is from the equal: if Christians who break human laws may be put to death, so may unbelievers who lay waste the church. *Traccio* is the drawing of a condemned man to the gallows. "The cause of this", in the next sentence: that things come to such a pass, it seems.
 
-[^4]: **S/C.** The seven years are not in Matthew; they come from the tradition (LEDGER M17g-1). *In eum*: against Herod.
+[^4]: **S/C.** The seven years are not in Matthew; they are in Peter Comestor, *Historia scholastica*, on the Gospels, ch. 23 (PL 198, 1549; LEDGER M17g-1, verified). *In eum*: against Herod.
 
 [^5]: **C.** *Immitis respondit*: literally, "ungentle, he answered"; Luke has "he rebuked them".
 
@@ -53,7 +53,7 @@ The third reply says that the portent was a work of the devil, and that, whether
 
 [^8]: **S.** The people would have freed Andrew from the cross, and he would not have it: from the *Passion of Andrew* (LEDGER O12b-5).
 
-[^9]: **S.** The editor corrects the title to *On the Office of a Legate* (X 1.30), "or rather" the *Sext*, book 1, title 14, chapter 2 (LEDGER M17g-2).
+[^9]: **S.** *Decretals* X 1.29.1, *Quia quaesitum*: doers and those who consent are punished with like penalty (LEDGER M17g-2, verified; O04b-25). That the penalty here is irregularity is Wyclif’s inference. The title is right as printed; the editor would change it to *On the Office of a Legate* (X 1.30), "or rather" the *Sext*, book 1, title 14, chapter 2, but that chapter is on the coercion of bishops.
 
 [^10]: **T/S.** *Decretum*, D. 50 c. 61, Innocent I to Victricius, which ends at "admitted to the clerical state" (LEDGER M17g-3). *Nec* is the editor's supply. Without it the manuscript may be read: "On fighting bodily it is written thus, from the authority of the council of Meaux". The quotation is closed where the canon ends.
 
@@ -61,7 +61,7 @@ The third reply says that the portent was a work of the devil, and that, whether
 
 [^12]: **S/C.** C. 23 q. 8 c. 30, the eleventh council of Toledo (LEDGER B21g-5). *Sentencia* (CONTEXTUAL) is here a judge's sentence; at the end of the chapter it is the teaching of the gospel. *Tolet-* and *concilio* are corrections; cod. *Coletano*, *consilio*.
 
-[^13]: **S/C.** For the ban on clerics' writing or pronouncing a sentence of blood compare X 3.50.9, *Sentenciam sanguinis* (LEDGER M17g-4). *Affabilis* is so printed; the sense is doubtful, perhaps an assessor whom the judge consults.
+[^13]: **S/C.** For the ban on clerics' writing or pronouncing a sentence of blood see X 3.50.9, *Sentenciam sanguinis*: no cleric is to dictate or pronounce it, to be present where it is carried out, or to write letters for it (LEDGER M17g-4, verified). The assessor and the witness are not named there. *Affabilis* is so printed; the sense is doubtful, perhaps an assessor whom the judge consults.
 
 [^14]: **C.** *In consequenciam duci*: to be made a precedent, from which one argues to other cases.
 

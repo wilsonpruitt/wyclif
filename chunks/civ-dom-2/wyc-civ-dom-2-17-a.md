@@ -79,7 +79,7 @@ Again, it is not lawful for a catholic to doubt that he ought, under penalty of 
 
 [^9]: **T.** *Innitatur*, "leans", has here the sense of *nitatur*, "strives".
 
-[^10]: **S.** Aristotle, probably *De caelo* I.3 (270a), where whole and part, as a clod and the whole earth, have by nature the same motion (LEDGER M17a-1).
+[^10]: **S.** Aristotle, probably *De caelo* I.3 (270a), where whole and part, as a clod and the whole earth, have by nature the same motion (LEDGER M17a-1, verified). He speaks there of motion; "appetite" is Wyclif’s word.
 
 [^11]: **S/C.** The Vulgate goes on "give place unto wrath", and then (12:20) "thou shalt heap coals of fire upon his head", from Prov. 25:22. Wyclif puts *arbitrium*, the free choice of the angry man, for the head, and love for the fire.
 

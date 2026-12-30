@@ -71,7 +71,7 @@ But would that those who argue thus by [the topic from insufficient likeness]{g:
 
 [^14]: **S.** Wyclif runs two clauses together. The Vulgate has "I so run, not as at an uncertainty: I so fight, not as one beating the air".
 
-[^15]: **S/C.** Gratian, C. 23 q. 1 c. 1, under Gregory's name; the text is thought to be Origen's, from the homilies on Joshua (LEDGER M17d-3). Scripture: John 14:27; Rom. 12:19, where the Douay has "Revenge not yourselves"; 1 Cor. 6:7, reworded.
+[^15]: **S/C.** Gratian, C. 23 q. 1 c. 1, under Gregory's name; the text is Origen’s, the opening of *Homilies on Joshua* 15 (LEDGER M17d-3, verified). Scripture: John 14:27; Rom. 12:19, where the Douay has "Revenge not yourselves"; 1 Cor. 6:7, reworded.
 
 [^16]: **T/S.** Gratian has *desudanda*, contests "to be toiled at", where the print has *confutandos*, adversaries "to be confuted"; we supply the verb. The print cites verse 13, but the words are those of verse 11, with *astucias*, "crafts", for the Vulgate's *insidias*, "deceits".
 

@@ -73,15 +73,15 @@ Second, [as a main head]{g:principaliter}, it is argued from that text of Luke 3
 
 [^6]: **C.** *Sentencia* (CONTEXTUAL): the position taught, that nothing is to be done principally for temporal goods.
 
-[^7]: **S/C.** *Opus imperfectum in Matthaeum*, not by Chrysostom; the editor refers to homily 22 and compares homily 19 (LEDGER M17e-2). The bounds of the quotation are the editor's. "Not all who are of Israel": Rom. 9:6. For "elsewhere" compare ch. 7, p. 61 (07-a).
+[^7]: **S/C.** *Opus imperfectum in Matthaeum*, not by Chrysostom; homily 20 in Migne (PG 56, 745–746; LEDGER M17e-2, verified), where the print has 22. The quotation is nearly word for word. "Only the predestinate" is Wyclif’s own inference; the homily goes on, "The Lord knoweth who are his" (2 Tim. 2:19). "Not all who are of Israel": Rom. 9:6. For "elsewhere" compare ch. 7, p. 61 (07-a).
 
 [^8]: **C.** *Carnifices*: the executioners who carry out sentence of death. Their case is no exception: they do not know the man for a true Christian, and what they do is not an attack.
 
-[^9]: **S/C.** We have not found this in chapter 1. The nearest place is in this chapter, p. 239 (17-b): each ought to love his neighbour's charity more than all civil lordship (LEDGER M17e-3).
+[^9]: **S/C.** Chapter 1 does not have this. Chapter 7 does, p. 64 (07-b): according to Augustine, everyone ought to love his neighbour’s spirit more than his own bodily life. The numeral has probably lost figures, VII becoming I (LEDGER M17e-3, verified).
 
 [^10]: **S.** The words are John 15:12–13; the print cites chapter 13, where verse 34 has "a new commandment". *Animam* is "life" here and just before.
 
-[^11]: **S/T.** The print cites Matt. 19, where verse 17 is "keep the commandments"; the words are those of 22:37. The third book of the *Summa* is *De civ. dom.* I (LEDGER M17e-4).
+[^11]: **S/T.** The print cites Matt. 19, where verse 17 is "keep the commandments"; the words are those of 22:37. The third book of the *Summa* is *De civ. dom.* I. Its ch. 4 does not have this. Ch. 42 does, p. 346: for a creature to love God and to keep his commandments are convertible. The numeral has probably lost figures, XLII becoming IV (LEDGER M17e-4, verified).
 
 [^12]: **T.** *Infallibile* is the manuscript's own correction in the margin; its text has *ineffabile*, "beyond speech".
 
