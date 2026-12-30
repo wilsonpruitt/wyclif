@@ -1,0 +1,15 @@
+- 83.31-84.10 — a secular judge may lay a hand on a cleric in a civil cause, in default of the church's judge, or by the church's authority, keeping manner and order.
+- 84.11-29 — two judges may take cognizance of one deed under different aspects, God's wrong and the breach of man's law; kings bear the sword for this.
+- 84.30-36 — the king has universal power to reprove all in his kingdom, if he hears the cause first, is ruled by priests in judging, and acts without pomp, ill-will or avarice.
+- 85.8-13 — secular lords ought to defend Christ's cause by the authority of the dead saints, though all living priests be silent.
+- 86.14-17 — no civil judgement is just unless a spiritual judgement goes with it or before it.
+- 86.24-34 — secular judges may take cognizance of adultery, heresy and any notorious crime.
+- 88.27-89.4 — devout princes' reverence is no precedent; our church judges themselves fine priests on laymen's evidence.
+- 90.8-12 — today the wine of reproof is to be sharpened, not the oil multiplied.
+- 90.20-24 — the pope in his own cause licensed every man of power to take the Florentines captive.
+- 91.5-18 — lords should leave clerics to the church's judges while these are sufficient; a priest who falls from the life of gods falls to the lay judge.
+- 93.21-29 — king, prince, lord, pope, bishop and priest in mortal sin hold the office in name only, before God.
+- 94.34-95.17 — superiors, even the pope, may be accused and reproved by laymen (article 17 of 1377); Leo IV submitted to the emperor's judgement.
+- 95.18-36 — clerics may lawfully be subject to temporal judges; lords ought in charity to do this office.
+- 96.35-97.3 — the bulls are to be struck with the swords of secular princes.
+- 97.17-20 — if lords may punish offending clerics, they may do it by taking away temporal goods, the mildest penalty.

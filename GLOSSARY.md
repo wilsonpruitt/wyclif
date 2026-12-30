@@ -2640,6 +2640,26 @@ otherwise.
 | fortificacio (racionis) | strengthening | of an argument. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 6, proposed by the translator). |
 | inficere (conclusionem) | impugn | play with infert; under the inficiari row, not infect. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 6, proposed by the translator). |
 | degradacio sensibilis | perceptible degradation | the bishop's rite, against degradation by sin. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 6, proposed by the translator). |
+| flagicium | shameful deed | by its row. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 7, proposed by the translator). |
+| sensibiles (men troubled in logic) | men given to the senses | not perceptible; beside proprietarii sensibiles. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 7, proposed by the translator). |
+| celestis loyca | heavenly logic | past and future present to God. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 7, proposed by the translator). |
+| animalis homo (the secular judge) | sensual man | Douay at 1 Cor. 2:14; no abuse; the animalis row extended. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 7, proposed by the translator). |
+| spiritus (the physicians' bodily spirits) | spirits | not the gifts of the Spirit just above. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 7, proposed by the translator). |
+| regnicole (sui) | inhabitants of his kingdom | the regnicole row, singular kingdom. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 7, proposed by the translator). |
+| politici sensus | politic minds | sensus as mind, not sense or meaning. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 7, proposed by the translator). |
+| iudices seculi | judges of the age | plays on secular judges; the seculum row. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 7, proposed by the translator). |
+| communio sanctorum | the communion of saints | the creed's article. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 7, proposed by the translator). |
+| obnoxius (recto iudicio) | hurtful to | subject to is possible; C note. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 7, proposed by the translator). |
+| arguere (sacerdotes) | rebuke | Douay at Prov. 9:8; the arguere row has argue against. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 7, proposed by the translator). |
+| oleum peccatorum | the oil of sinners | flattery, Ps. 140:5; no row. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 7, proposed by the translator). |
+| emulacio (Bernard) | jealousy | zeal for God's honour, beside zelus. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 7, proposed by the translator). |
+| prodere / prodicio (a prelate's sin) | betray / betrayal | set against accusare; not the prodere fidem row. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 7, proposed by the translator). |
+| devolvi (ad iudices) | devolve upon | of a cause; legal sense. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 7, proposed by the translator). |
+| inclinari (archa, Salvator) | be inclined, incline oneself | one verb for ark and Saviour. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 7, proposed by the translator). |
+| doctor (of a prelate) | teacher | Gratian's use; elsewhere doctor. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 7, proposed by the translator). |
+| peccamen geminatum | repeated sin | C note. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 7, proposed by the translator). |
+| legalis (conclusio) | legal | grounded in the canons. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 7, proposed by the translator). |
+| absit hec, nisi | far be these things, unless | C note. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 7, proposed by the translator). |
 | insipiens detraccio honoris domini | foolish detraction of the Lord's honour | the treatise's definition of blasphemy; recurs as the book's thesis, worth fixing as a phrase. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | homo peccati | the man of sin | Douay of 2 Thess. 2:3, Wyclif's standing name for antichrist. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | anticristus | Antichrist (capitalised as a name) | no row; capitalisation should be fixed for the volume. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |

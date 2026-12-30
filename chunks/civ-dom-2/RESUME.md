@@ -54,3 +54,4 @@
 - **W5 ✅** B 80K, C 247K. From W6: B once per three waves; C ≤ 30 calls (projection was 17.8M + close-out; now ≈ 16.5M).
 - **W6** T 314K (48 calls: too many plate looks).
 - **W6 ✅** C 192K.
+- **W7** T 304K.
