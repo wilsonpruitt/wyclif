@@ -2830,6 +2830,28 @@ otherwise.
 | sentencia vel sciencia (Dei dono) | judgement or knowledge | the power of judging; C note. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 17, proposed by the translator). |
 | prefeccio (prepositi per prelatum) | setting of a superior over others | appointment by a prelate; rows give appointment, headship, setting-over. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 17, proposed by the translator). |
 | conscius sibi | conscious [of wrong] in himself | in 16-d conscius de is aware of. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 17, proposed by the translator). |
+| deposicio testium | deposition | supplied by emendation at 231.1; beside deposicio / depositor. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 18, proposed by the translator). |
+| contestacio (viginti quatuor virorum) | attestation | of the attaint jury; the contestacio row is of bishops. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 18, proposed by the translator). |
+| allegata et approbata | what is alleged and proved | approbata for probata. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 18, proposed by the translator). |
+| subornatus (print subordinatos) | suborned | FitzRalph's reading. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 18, proposed by the translator). |
+| ydololatrum (comedentes) | things sacrificed to idols | our emendation of ydololatris. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 18, proposed by the translator). |
+| notoria | notorious matters | one of three secure matters of judgement. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 18, proposed by the translator). |
+| homicidium interpretativum | interpretative homicide | anger that kills in the heart. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 18, proposed by the translator). |
+| irascibilis | the irascible [power] | pair of concupiscibilis. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 18, proposed by the translator). |
+| ira viciosa / virtuosa | vicious / virtuous anger | the doctors' division. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 18, proposed by the translator). |
+| compati (sibi) | bear with | a wrongdoing neighbour. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 18, proposed by the translator). |
+| arbitrium sevientis | the choice of him who rages | neither decision nor free choice row fits smoothly. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 18, proposed by the translator). |
+| esse caritativum | charitable being | the neighbour as he lives in one's charity. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 18, proposed by the translator). |
+| scandalisacio | scandalization | only where the word is explained; scandalizacio row has scandal. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 18, proposed by the translator). |
+| libido dominandi | the lust of lording it | pejorative dominari. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 18, proposed by the translator). |
+| fronte (qua) | brow | with what brow, of shamelessness. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 18, proposed by the translator). |
+| consentanei | at one with this | as 01-e; the consentaneus row has consenting. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 18, proposed by the translator). |
+| demonstracio doctrinalis | a demonstration of the doctrinal sciences | by the doctrinales sciencie row. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 18, proposed by the translator). |
+| bellum iustum: iusta vendicacio / licita auctorisacio / recta intencio | just claim / lawful authorization / right intention | the frame of the chapter. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 18, proposed by the translator). |
+| emuli (scripture) | rivals | C note. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 18, proposed by the translator). |
+| nota (secunda) | mark | for the second condition. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 18, proposed by the translator). |
+| expugnare (se, suos) | overcome | of oneself and of enemies; expugnant spiritualiter = assail. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 18, proposed by the translator). |
+| invadere (fratrem) | invade | one word for persons and kingdoms. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 18, proposed by the translator). |
 | insipiens detraccio honoris domini | foolish detraction of the Lord's honour | the treatise's definition of blasphemy; recurs as the book's thesis, worth fixing as a phrase. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | homo peccati | the man of sin | Douay of 2 Thess. 2:3, Wyclif's standing name for antichrist. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | anticristus | Antichrist (capitalised as a name) | no row; capitalisation should be fixed for the volume. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
