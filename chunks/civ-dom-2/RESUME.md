@@ -57,3 +57,4 @@
 - **W7** T 304K.
 - **W7 ✅** C.
 - **W8** T 262K; C for W8 (3 open rows) goes with W9; B for W6–8 = body-678.
+- **W9** T 287K. 121.31 MS *non* restored against Loserth.

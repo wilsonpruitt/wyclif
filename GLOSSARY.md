@@ -2678,6 +2678,20 @@ otherwise.
 | Qua consequencia supposita | this consequence supposed | a supposed case, no inference stated; T note. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 8, proposed by the translator). |
 | perturbativum | what disturbs | beside turbativus. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 8, proposed by the translator). |
 | incestus spiritualis | spiritual incest | sin with one bound by spiritual kinship or vow. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 8, proposed by the translator). |
+| reprehendere / reprehensio (beside deprehendere) | blame | the row's rebuke loses the pair blamed / found out. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 9, proposed by the translator). |
+| deprehendere / deprehensio | find, find out, being found out | the condition of the canon Si papa. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 9, proposed by the translator). |
+| protestor publice | I declare solemnly and publicly | the disputant's protestation. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 9, proposed by the translator). |
+| patricius | patrician | the Roman title of Crescentius. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 9, proposed by the translator). |
+| minaculum | malice (maliciam conjectured) | no known word. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 9, proposed by the translator). |
+| patule tenere | hold openly | of the gloss. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 9, proposed by the translator). |
+| peccabilitas / correptibilitas | peccability / openness to reproof | convertible attributes. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 9, proposed by the translator). |
+| authonomatice | by antonomasia | antonomastice. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 9, proposed by the translator). |
+| instans (particularis ecclesia) | in need | obscure. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 9, proposed by the translator). |
+| caninus appetitus | a dog's appetite | the physicians' term. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 9, proposed by the translator). |
+| gradus (heretici) | degrees | stages in heresy. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 9, proposed by the translator). |
+| defecare (fontem) | cleanse | the row's refine does not fit a fountain. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 9, proposed by the translator). |
+| casus (a gratificante gracia) | fall | apart from casus, case. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 9, proposed by the translator). |
+| modificare (negacionem) | modify | of a negation in a law. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 9, proposed by the translator). |
 | insipiens detraccio honoris domini | foolish detraction of the Lord's honour | the treatise's definition of blasphemy; recurs as the book's thesis, worth fixing as a phrase. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | homo peccati | the man of sin | Douay of 2 Thess. 2:3, Wyclif's standing name for antichrist. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | anticristus | Antichrist (capitalised as a name) | no row; capitalisation should be fixed for the volume. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |

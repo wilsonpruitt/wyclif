@@ -1,0 +1,18 @@
+- 111.2-5 — seculars, in taking temporal goods from religious, would constrain them to Christ's poverty only for love and the religious' own good.
+- 112.9-15 — temporal lords can meritoriously direct clerics to the observance of Christ's law; clerics ought to grant it and, if astray, to crave it, as Pope Leo did of the emperor.
+- 112.16-27 — lords can take an ecclesiastic's goods only in the case of habitual abuse, which is heresy.
+- 113.2-8 — this was practised in England on the Templars in the first year of Edward II.
+- 113.9-24 — the whole possessioned clergy can fall into heresy together and be lawfully despoiled.
+- 114.16-26 — the question whether temporal lords can reprove or punish the pope, and the objection of members against the head.
+- 114.27-34 — Wyclif's protestation: he defames no one and only recites the laws, the chronicles and what follows from them.
+- 114.35-115.6 — lords can lawfully take riches from the pope, even to a perpetual lack of civil lordship.
+- 115.37-116.2 — if clerics are idle, it belongs to laymen to look to the faith and the rights of the church.
+- 116.15-21 — by D. 79 laymen may depose a pope openly and pertinaciously astray.
+- 116.22-29 — laymen have jurisdiction over clerics in eight cases; what holds of the head holds more of any lower community or person.
+- 116.30-118.30 — emperors and kings have judged and deposed popes, and have had a voice in their election.
+- 119.23-35 — Christian emperors can reprove popes astray, and most evidently by taking away civil lordship.
+- 121.31-33 — a pope is not to be deposed for just any straying (so the manuscript; the print drops the negative).
+- 123.18-27 — cardinals, then bishops, then secular lords ought to resist and depose an abusing pope.
+- 124.21-25 — laymen, in default of others, ought to expose themselves to destroy such heresy.
+- 125.21-25 — secular lords should defend doctors who preach the gospel and are struck by church censure or secular power.
+- 125.28-35 — seculars are bound, if others fail, to withdraw the dung of temporal goods from the curia.
