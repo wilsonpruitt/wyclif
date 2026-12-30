@@ -216,6 +216,14 @@ META = {  # per volume: what the scaffold cannot derive
                          label='Quattuor imprecationes', pilot='pilots/wyc-ecclesia-01a.md',
                          # Polemical Works II, tract XXVI (pp. 713-714)
                          sidenotes=False),
+    'civ-dom-2': dict(work_la='Tractatus de civili dominio, liber secundus', work_en='On Civil Lordship, Book II',
+                      short='De civ. dom. II', editor='Johann Loserth', year=1900, label='De civili dominio II',
+                      pilot='pilots/wyc-ecclesia-01a.md',
+                      # Book II (Wyclif Society 1900): chapters I-XVIII, pp. 1-274, then the MS's table of chapters
+                      # 'Incipiunt capitula libri 4ti' (pp. 275-283). Side-notes (Poole and Matthew) dropped as on every
+                      # B+ volume (reversible)
+                      table_head='CAPITULA LIBRI',
+                      sidenotes=False),
     'civ-dom-3a': dict(work_la='Tractatus de civili dominio, liber tercius', work_en='On Civil Lordship, Book III',
                        short='De civ. dom. III', editor='Johann Loserth', year=1903, label='De civili dominio III',
                        pilot='pilots/wyc-ecclesia-01a.md',
