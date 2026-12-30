@@ -74,7 +74,8 @@ def glossary_rows(latin):
         if any(st and all(w in starts for w in st) for st in stems):
             if not header_done:
                 out += ['', section_head, '', '| Latin | English | Note |', '|---|---|---|']; header_done = True
-            out.append(l); kept += 1
+            # the ruling's provenance stays in GLOSSARY.md; the translator needs only the rendering and the why (2026-12-29)
+            out.append(re.sub(r'\s*Ruled \d{4}-\d\d-\d\d \((?:[^()]|\([^()]*\))*\)\.?', '', l)); kept += 1
     return '\n'.join(head).strip() + '\n' + '\n'.join(out), kept
 
 
