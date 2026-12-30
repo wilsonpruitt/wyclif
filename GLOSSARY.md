@@ -2852,6 +2852,22 @@ otherwise.
 | nota (secunda) | mark | for the second condition. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 18, proposed by the translator). |
 | expugnare (se, suos) | overcome | of oneself and of enemies; expugnant spiritualiter = assail. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 18, proposed by the translator). |
 | invadere (fratrem) | invade | one word for persons and kingdoms. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 18, proposed by the translator). |
+| acies belli (prima) | line of battle | the army figure of the king's order. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 19, proposed by the translator). |
+| agens naturale / passum | natural agent / patient | the physical pair. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 19, proposed by the translator). |
+| duellum | duel | among the acts of war that would cease. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 19, proposed by the translator). |
+| cerimonialia (veteris testamenti) | ceremonial [precepts] | beside the ruled iudicialia. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 19, proposed by the translator). |
+| carnifex | executioner | who carries out a sentence; the row butcher does not fit here. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 19, proposed by the translator). |
+| bonum moris | moral good | pair of the ruled malum moris. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 19, proposed by the translator). |
+| compendium lucrifacere | win the gain | on both sides. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 19, proposed by the translator). |
+| officium militis (triplex) | the (threefold) office of a knight | miles of the estate; soldier in scripture. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 19, proposed by the translator). |
+| milites pacis / belligeri | knights of peace / war-waging knights | two kinds of the estate's work. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 19, proposed by the translator). |
+| obstinatus / tractabilis (rebellis) | obstinate / tractable | the division of rebels. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 19, proposed by the translator). |
+| mancipare per brachium seculare | consign through the secular arm | with the ruled mancipare. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 19, proposed by the translator). |
+| ferales | savage men | men like wild beasts. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 19, proposed by the translator). |
+| traccio / suspensio / decapitacio (penalties) | drawing / hanging / beheading | the English penalties. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 19, proposed by the translator). |
+| in consequenciam duci | be drawn into an inference | be made a precedent. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 19, proposed by the translator). |
+| feretrum (of a dead pope) | bier | the row shrine does not fit. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 19, proposed by the translator). |
+| portentum | portent | of the whirlwind. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 19, proposed by the translator). |
 | insipiens detraccio honoris domini | foolish detraction of the Lord's honour | the treatise's definition of blasphemy; recurs as the book's thesis, worth fixing as a phrase. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | homo peccati | the man of sin | Douay of 2 Thess. 2:3, Wyclif's standing name for antichrist. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | anticristus | Antichrist (capitalised as a name) | no row; capitalisation should be fixed for the volume. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
