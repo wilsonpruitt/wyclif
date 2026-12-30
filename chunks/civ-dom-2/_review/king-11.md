@@ -1,0 +1,11 @@
+- 142.33-143.3 — God has granted laymen the power of endowing the church for its building up, and likewise of unburdening it of temporal goods in a case.
+- 142.27-33 — he whom it concerns to take away the lordship should permit the misuse, as God does, until the sin is openly hardened; then he is bound by the Lord's law and human law to break it off.
+- 143.3-11 — the people's power of adding temporal goods and of taking them away is one power, lay as well as priestly.
+- 143.12-21 — goods held of God under a condition: when it is broken, restitution is owed to the church, and ecclesiastics cannot claim them again but by grace and a good life.
+- 143.37-144.8 — the use of a treatise on the power of secular lords: an antidote against lords who oppress clerics, theriac against priests' sophisms; the second evil is the more perilous.
+- 144.26-145.3 — confirmation by human law, however sworn, does not bar secular lords from withdrawing goods from notorious sinners; to go on ministering to such clerics is not to love them.
+- 145.4-10 — seculars must minister to clerics by the law of charity, but after the third reproof must treat them as heathens and reclaim the church's goods.
+- 145.13-15 — riches can justly be taken away, however confirmed by human laws (his conclusion restated).
+- 147.27-31 — laymen provide for clerics in temporal goods, and cannot fail them if they do not demerit.
+- 152.21-34 — if clerics had no ownership and all civil standing passed to laymen, the commonwealth would have more virtue and more goods.
+- 153.1-7 — the church is better ruled by Christ's first institution than by the caesarean.

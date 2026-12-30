@@ -60,3 +60,4 @@
 - **W9** T 287K. 121.31 MS *non* restored against Loserth.
 - **W8, W9 ✅** C (joint).
 - **W10** T 285K; C goes with W11.
+- **W11** T 280K; C (joint W10–11) and B (W9–11 = body-91011) running.

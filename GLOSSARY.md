@@ -2707,6 +2707,27 @@ otherwise.
 | verbum abbreviatum | short phrase | the proviso with nisi. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 10, proposed by the translator). |
 | citra excommunicacionis sentenciam | short of the sentence | by the citra rows. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 10, proposed by the translator). |
 | obvius (legi Christi) | who goes against | of pontiffs. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 10, proposed by the translator). |
+| faccio (peccatoris) | doing | one word with modus faciendi; the row's making misreads it; G note. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 11, proposed by the translator). |
+| pertinenter male | ill to the purpose | ill in the sense the argument needs. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 11, proposed by the translator). |
+| remissius (peccare) | less intensely | of the degree of a sin, not the remisse row. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 11, proposed by the translator). |
+| privacio activa / passiva | active / passive privation | God's depriving and the sinner's being deprived. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 11, proposed by the translator). |
+| incompleta condicio | incomplete condition | of gifts made for salvation. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 11, proposed by the translator). |
+| resistere contrario | resist one's contrary | natural power, the ground of the lords' power. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 11, proposed by the translator). |
+| ethica (hectica) | hectic fever | the wasting fever, figure of avarice; G note. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 11, proposed by the translator). |
+| dyabolica passio | devilish affliction | figure of lechery; passio as affliction. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 11, proposed by the translator). |
+| sufficientes (subtrahere) | able to | our emendation of sufficienter. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 11, proposed by the translator). |
+| addicit (for adicit) | adds | spelling, as 145.35; not the addicere row (consign). Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 11, proposed by the translator). |
+| sollicitudo laudabilis / tollerabilis / vituperabilis | praiseworthy / tolerable / censurable solicitude | censurable kept apart from culpabilis blameworthy. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 11, proposed by the translator). |
+| sollicitudo previa | previous solicitude | care that runs ahead of the need. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 11, proposed by the translator). |
+| declinare (forum; a rectitudine) | turn aside from | one word for the play. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 11, proposed by the translator). |
+| cortex verborum | the bark of the words | the letter as rind of the sense. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 11, proposed by the translator). |
+| duplex facies (hominis interioris) | double face | Avicenna's figure. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 11, proposed by the translator). |
+| bona media | middle goods | goods of nature, between the greatest and the least goods. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 11, proposed by the translator). |
+| pars rea | the party accused | the defendant. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 11, proposed by the translator). |
+| quietus a placito | at rest from the plea | when no suit is running. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 11, proposed by the translator). |
+| politica (legis Christi) | polity | the constitution of the commonwealth. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 11, proposed by the translator). |
+| institucio primaria / cesarea | first / caesarean institution | by the institucio Cesaris row. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 11, proposed by the translator). |
+| fucus gentilis | a pagan pretence | by the fucus and gentilitas rows. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 11, proposed by the translator). |
 | insipiens detraccio honoris domini | foolish detraction of the Lord's honour | the treatise's definition of blasphemy; recurs as the book's thesis, worth fixing as a phrase. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | homo peccati | the man of sin | Douay of 2 Thess. 2:3, Wyclif's standing name for antichrist. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | anticristus | Antichrist (capitalised as a name) | no row; capitalisation should be fixed for the volume. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
