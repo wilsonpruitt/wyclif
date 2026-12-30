@@ -2800,6 +2800,19 @@ otherwise.
 | numerus circularis | circular number | five, whose powers end in five. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 15, proposed by the translator). |
 | sanguis intercutaneus | the blood beneath the skin | first of the three bloods. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 15, proposed by the translator). |
 | inferior / superior pars racionis | the lower / higher part of reason | scholastic pair. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 15, proposed by the translator). |
+| revelacio (specialis, spiritualis) | revelation | no row; what alone lets a judge know another's state. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 16, proposed by the translator). |
+| arbiter | arbiter | no row; Ambrose's word beside iudex. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 16, proposed by the translator). |
+| scandalum | scandal | noun beside the scandalizare rows. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 16, proposed by the translator). |
+| prophecia | prophecy | no row. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 16, proposed by the translator). |
+| incertitudo (our conjecture for intercidenda) | uncertainty | paired with perplexitas. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 16, proposed by the translator). |
+| circumstancie meriti / peccati | circumstances of merit / of sin | the seven of the schoolroom verse. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 16, proposed by the translator). |
+| sextum martirium | the sixth martyrdom | the voluntary affliction of the flesh, after the five of the confessors. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 16, proposed by the translator). |
+| persona magna predestinata | the great person of the predestinate | the church as one person. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 16, proposed by the translator). |
+| forenses lites | forensic suits | Rabanus's phrase. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 16, proposed by the translator). |
+| convivare / conviva dapifer | feast / a host who provides the table | conviva here the giver, not the guest. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 16, proposed by the translator). |
+| extraneacio (ministerii ciborum) | strangeness | the row estrangement does not fit. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 16, proposed by the translator). |
+| volitiva potencia (print volita) | volitive power | by the existing row. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 16, proposed by the translator). |
+| superexistencia Dei | the super-existence of God | no row. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 16, proposed by the translator). |
 | insipiens detraccio honoris domini | foolish detraction of the Lord's honour | the treatise's definition of blasphemy; recurs as the book's thesis, worth fixing as a phrase. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | homo peccati | the man of sin | Douay of 2 Thess. 2:3, Wyclif's standing name for antichrist. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | anticristus | Antichrist (capitalised as a name) | no row; capitalisation should be fixed for the volume. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |

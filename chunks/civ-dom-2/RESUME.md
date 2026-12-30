@@ -66,3 +66,4 @@
 - **W12, W13 ✅** C joint.
 - **W14** T 266K; C goes with W15; B W12–14 = body-121314 running.
 - **W15** T 280K; C joint W14–15 running.
+- **W16** T 232K; C goes with W17.
