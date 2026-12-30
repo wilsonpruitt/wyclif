@@ -73,7 +73,7 @@ From these, thirdly, the Saviour [infers]{g:concludere} [by likeness]{g:similitu
 
 [^3]: **T/C.** *Accomodotarii*, "borrowers", stands in the manuscript's margin; its text has *accomodatores*, "lenders", which the editor rightly sets aside (his English margin nevertheless has "creditors"). They hold God's goods on loan. *Iste titulus* lacks its verb; "is" is supplied by English use.
 
-[^4]: **S.** *De civ. dom.* I, ch. 23, on the active and the contemplative life; it says that Christ valued spiritual kinship and spiritual sons above carnal (23-b, p. 168, citing Matt. 12:50; LEDGER M15a-1). The sentence itself we did not find there in so many words.
+[^4]: **S.** *De civ. dom.* I, ch. 23, on the active and the contemplative life; it says that Christ valued spiritual marriage, kinship, parents and sons above carnal ones (23-b, p. 168, citing Matt. 12:50; LEDGER M15a-1, verified). That is the thought here, though not the words.
 
 [^5]: **C/T.** *Per consequens legem*: a further burden of goods brings a further law to be bound by. The plate has *legem*; *litem*, "a lawsuit", would suit the chapter and may have been meant. *Tercio* counts the inferences since *Et sic concedendum*.
 
@@ -81,15 +81,15 @@ From these, thirdly, the Saviour [infers]{g:concludere} [by likeness]{g:similitu
 
 [^7]: **S/C.** Matt. 19:23 and 26 run together: "a rich man shall hardly enter into the kingdom of heaven", "With men this is impossible"; hence no quotation marks. *Dicit*, "names": the term taken in its usual sense includes the sin; ¶ 1 used it without the sin.
 
-[^8]: **S/C.** *Vocavi alias*: Book I, where civil lordship is the proprietary lordship of a wayfarer over the goods of fortune fully according to human laws (LEDGER M15a-2). *Ius*, here right rather than law: the several powers to acquire, defend and exchange. *Coaccionem personalem*: compelling others in person or by one's courts.
+[^8]: **S/C.** *Vocavi alias*: probably Book I, ch. 18, which defines civil lordship as instituted by man on occasion of sin, not to be shared equally by many lords but able to be given up, and adds that the civil lord claims to be proprietor and can give, sell or exchange (18-a, pp. 125–128; LEDGER M15a-2, verified). The wording here is fuller than that definition. *Ius*, here right rather than law: the several powers to acquire, defend and exchange. *Coaccionem personalem*: compelling others in person or by one's courts.
 
 [^9]: **C.** The argument: the just man holds all things by grace; that holding cannot be renounced without sin; so the command must touch the civil holding only. *Quod absit*: the relative takes up the whole preceding clause.
 
-[^10]: **S/C.** *Superius XII et proximo capitulis*: chapters 12 and 13 of this book, on solicitude for temporal things and its cure (LEDGER M15a-3). *Duplici racione*: hating one's own and carrying the cross; yet the second is introduced below as *tercio*, the setting aside of affection being counted between them.
+[^10]: **S/C.** *Superius XII et proximo capitulis*: very probably chapters 12 and 13 of Book I, not of this book. Ch. 12 explains how scripture uses "to love" and "to hate" of temporal things: he who sets a temporal thing behind the keeping of a commandment hates it (12-a and 12-b, pp. 84–85; LEDGER M15a-3, verified). Chapters 12 and 13 of this book do not speak of hating them. *Duplici racione*: hating one's own and carrying the cross; yet the second is introduced below as *tercio*, the setting aside of affection being counted between them.
 
 [^11]: **S.** Gregory, *Hom. in Evang.* II.37.2–3, read in the source (LEDGER M15a-4). It is a summary: Gregory says that kin are to be loved as they are, and hated "in that they stand in our way on the journey to God". *Odit* in Luke 14:26 is "hate", so kept.
 
-[^12]: **T/S.** The print has *Nota quod oporteat*, "Note that every disciple must"; the reason given, that no secular could then be saved, proves the opposite, and we read *Non quod* (our emendation). So taken, the words are Wyclif's comment. Jerome's saying is not quoted; the letter to Heliodorus is *Ep.* 14, the editor doubts his own reference (LEDGER M15a-5).
+[^12]: **T/S.** The print has *Nota quod oporteat*, "Note that every disciple must"; the reason given, that no secular could then be saved, proves the opposite, and we read *Non quod* (our emendation). So taken, the words are Wyclif's comment. Jerome's saying is not quoted. The letter is *Ep.* 14, which calls Heliodorus to the monastic life, and the saying probably that of §2, that he should step over his father lying on the threshold and fly to the standard of the cross, where cruelty is the only true affection (LEDGER M15a-5, verified; that this is the saying is our inference). The editor doubts his own reference.
 
 [^13]: **S/T.** Gregory, *Hom.* 37.5: *cum … per compassionem proximi necessitatem illius nostram putamus*. The print has lost *illius*, "his", and is translated by the source; *effectualiter* is Wyclif's. *Vitarum penalium*: literally "of penal lives", lives of hardship. *Lapsum*: Adam's fall, or any man's.
 
@@ -101,7 +101,7 @@ From these, thirdly, the Saviour [infers]{g:concludere} [by likeness]{g:similitu
 
 [^17]: **S/C.** *Capitulo XI*: *De civ. dom.* I, ch. 11, where 1 Pet. 2:9 proves that all Christians ought to be bishops and kings (11-a, p. 75; LEDGER M15a-7). "King or kinglet" is printed as Gregory's, but is not in the parts of *Hom.* 37 that treat the two kings (§§ 6–7), and we give no quotation marks.
 
-[^18]: **S/C.** *I. huius V capitulo*: Book I, ch. 5 (pp. 33–39), where sin puts the sinner under the creatures that should serve him; the words echo Wisd. 5:18, *armabit creaturam ad ultionem inimicorum* (LEDGER M15a-8). *Cum isto rege … pugnare*: against him, in the persons of the servants he sends as punishers.
+[^18]: **S/C.** *I. huius V capitulo*: Book I, ch. 5 (pp. 33–39), where sin puts the sinner under the creatures that should serve him (05-a, p. 36; LEDGER M15a-8, verified). That God arms them for vengeance is not said there; the words echo Wisd. 5:18, *armabit creaturam ad ultionem inimicorum*. *Cum isto rege … pugnare*: against him, in the persons of the servants he sends as punishers.
 
 [^19]: **S/C.** 1 Cor. 15:52; 2 Tim. 2:5. *Concurrere … regi* renders the *occurrere* of Luke 14:31. The ten thousand are the ten commandments kept in deed; the twenty, Christ's double keeping. Gregory (37.7) has the same figures: we are hardly ready in deed, and he judges deed and thought. Cod. *servando* twice.
 

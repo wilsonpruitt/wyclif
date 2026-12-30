@@ -97,9 +97,9 @@ As to place and time, it is clear that he suffered outside the gate on mount Cal
 
 [^3]: **C.** 1 Cor. 15:24. *Ista quinque*: gold, silver, brass, iron and clay, the clay being the endowed clergy (¶ 7 of the part before). *Pro statu vie*: for this life. *Nisi qui illum sequitur*: literally "unless [one] that follows him".
 
-[^4]: **T/S.** This returns to the objection of 188.10–12, that the highest men of the church would live in tribulation. *Ex dictis*: cod. *ex dicendis*, "from what is to be said", which may be right if the chapter's number is damaged; the matter follows here in this chapter. The place in ch. 4 is not found (LEDGER M15c-1).
+[^4]: **T/S.** This returns to the objection of 188.10–12, that the highest men of the church would live in tribulation. *Ex dictis*: cod. *ex dicendis*, "from what is to be said", which may be right if the chapter's number is damaged; the matter follows here in this chapter, down to the answer on p. 208 (15-e). Nothing on it is found in ch. 4 of this book or of Book I (LEDGER M15c-1, untraced).
 
-[^5]: **S/C.** Luke 14:27; 2 Tim. 2:5. *Alias*: another work or chapter, not identified (LEDGER M15c-2). *Cuius vita non sit brevior*: everyone who labours for justice spends some of his life on it, and in that wide sense dies for it.
+[^5]: **S/C.** Luke 14:27; 2 Tim. 2:5. *Alias*: another work or chapter, not identified (LEDGER M15c-2, untraced); the same doctrine is in the later Book III, ch. 25 (civ-dom-3b 25-e, p. 578). *Cuius vita non sit brevior*: everyone who labours for justice spends some of his life on it, and in that wide sense dies for it.
 
 [^6]: **S/C.** Augustine, *Ep.* 243.4, "loosely quoted" (the editor); compare 15-b n. 6. The words are not his, and we give no quotation marks. *Racio*, "account": the ground on which the soul is called one's own or a part of the church. *Proximo capitulo*: the letter is in fact quoted in this same chapter (190–194).
 
@@ -111,13 +111,13 @@ As to place and time, it is clear that he suffered outside the gate on mount Cal
 
 [^10]: **S.** The number is wanting in the print. *De civ. dom.* I, ch. 39, p. 293: three conditions adorn martyrdom, the justice of the cause, the charitable patience of the one martyred, and the injustice of the persecutor; repeated with the word *rectificant* in ch. 40, p. 300 (LEDGER M15c-4).
 
-[^11]: **S.** The cup of poison, the boiling oil and the exile to Patmos belong to the legend of John (LEDGER M15c-5). *Aliter enim* gives the reason for the second way of martyrdom. The print's *se quere* is *sequere* (John 21:22).
+[^11]: **S.** The cup of poison, the boiling oil and the exile to Patmos belong to the legend of John. Jerome has the oil and the exile on this very verse, Matt. 20:23, and says that John so drank the chalice though no blood was shed (*In Matthaeum*, PL 26, 143); the poison is in Isidore, *De ortu et obitu patrum* (PL 83, 151; LEDGER M15c-5, verified). *Aliter enim* gives the reason for the second way of martyrdom. The print's *se quere* is *sequere* (John 21:22).
 
 [^12]: **T/C.** The print (plate read) has *quantum ad intrinseca*, "as to inward things", here and again at the head of the next paragraph. The six are all outward circumstances: the person, the brethren, the place, the day, the company, the manner of death. We read *extrinseca* (our emendation). *Immunis*: free from sin, as ¶ 9 explains. Phil. 2:8; John 15:13.
 
 [^13]: **T/C.** The print's stop falls after *longissimum*, which would make the body "most continuous and longest"; we take the two words with *quoad tempus*, for which the instants are the proof. The colon after *Tren. I, 12* is a full stop: what follows is a new head. *Intensissima* agrees with an unexpressed *passio*.
 
-[^14]: **S/C.** 1 Pet. 2:22; Heb. 5:7. *Gravitas*, *gravior* and *gravedo* are one family: weight of person, of guilt and of suffering. The philosophers' principle: compare Aristotle, *Nic. Eth.* V.5, on striking one who holds office (from memory; LEDGER M15c-6).
+[^14]: **S/C.** 1 Pet. 2:22; Heb. 5:7. *Gravitas*, *gravior* and *gravedo* are one family: weight of person, of guilt and of suffering. The philosophers' principle: compare Aristotle, *Nic. Eth.* V.5, where one who wounds an official is not only to be wounded in return but punished besides (LEDGER M15c-6, verified).
 
 [^15]: **C/S.** *Quo posset eum salvum facere*: by which God might save him; Heb. 5:7 has "to him that was able to save him from death". *Utrobique*, CONTEXTUAL: of three cases. The *et* before *dolendo* is kept as "also".
 
@@ -125,7 +125,7 @@ As to place and time, it is clear that he suffered outside the gate on mount Cal
 
 [^17]: **T/C.** Heb. 13:12 for "outside the gate". *Creditur* is the manuscript's margin; its text has *scribitur*, "it is written", but the stench is not in Luke. *Introeuntibus*: those entering the city, or coming to the place.
 
-[^18]: **S/C.** That Adam fell on a Friday, at the hour of Christ's death, is a common tradition (LEDGER M15c-7). *Tenuit medium*: middle place, middle time and, in the next paragraph, the middle cross. *Festi Pasche*: the Jewish Passover.
+[^18]: **S/C.** That Adam fell on a Friday, at the hour of Christ's death, is a common tradition: the *Legenda aurea*, on the Passion, has Adam sin in March, on a Friday, at midday (LEDGER M15c-7, verified). *Tenuit medium*: middle place, middle time and, in the next paragraph, the middle cross. *Festi Pasche*: the Jewish Passover.
 
 ## Transcription notes
 

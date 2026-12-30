@@ -93,7 +93,7 @@ Thirdly, with respect to the good of [reputation]{g:fama} or of name, it is clea
 
 [^7]: **C/T.** Lady Day, 25 March, as the date of the angels' fall, of Adam's and of the Annunciation, a common reckoning. *Fecerunt*: cod. *facerent*. *Qui fuit dies*, both times, refers to the equinox.
 
-[^8]: **C.** *Ab intrinseco*: the inward heads of 199.34. *Sedes anime*: compare Lev. 17:11, 14. *Legitur*: the seven sheddings set against the seven capital sins are a common devotional scheme; he names no source (LEDGER M15d-3).
+[^8]: **C.** *Ab intrinseco*: the inward heads of 199.34. *Sedes anime*: compare Lev. 17:11, 14. *Legitur*: he names no source. Seven sheddings, from the circumcision to the opened side, are in the *Vitis mystica*, chs. 36–41, printed among Bernard’s works (PL 184, 711–715; LEDGER M15d-3, verified). Setting them against the seven capital sins is not in those chapters, and we have not found where he had it.
 
 [^9]: **S/C.** The words are those of Luke 1:59, of John the Baptist; Luke 2:21 has "after eight days were accomplished, that the child should be circumcised". *Rebellis*: the rebellion of the flesh, first felt with shame (Gen. 3:7; the editor cites Gen. 2:25). The editor's foot has *Lucae I, 51*.
 
@@ -105,7 +105,7 @@ Thirdly, with respect to the good of [reputation]{g:fama} or of name, it is clea
 
 [^13]: **S/C.** *Querebant animam pueri*: Matt. 2:20 (Douay "sought the life of the child"), here taken of the soul. Skin, limbs with head, and heart answer to the three opinions on the soul's seat. *Tercio sanguis* has no verb; "is shed" is understood.
 
-[^14]: **C/T.** *Interioris hominis gaudio permanente*: the genitive *racionis* and the ablative *parte* are loosely joined; cod. *gaudio* with letters added above. *Sensualitas*: the lower appetite. *Alibi*: probably his treatise on the incarnation; not located (LEDGER M15d-4).
+[^14]: **C/T.** *Interioris hominis gaudio permanente*: the genitive *racionis* and the ablative *parte* are loosely joined; cod. *gaudio* with letters added above. *Sensualitas*: the lower appetite. *Alibi*: not located; a word search of his treatise on the incarnation finds nothing (LEDGER M15d-4, untraced).
 
 [^15]: **S/C.** John 19:19, 21. *Christus mortuus* lacks its verb; in the gospel the title is set up before the death. *Causam mortis infigi*: the writing that states it. *Procuraverunt*: they tried to bring it about; Pilate refused.
 

@@ -57,7 +57,7 @@ Here I say that the [being true]{g:verificacio} of the major would never happen,
 
 > [p. 186] Quantum ad illud Apostoli patet quod militat directe in contrarium, cum sensus sit quod nemo appetit episcopatum tamquam dignitatem vel honorem sed tamquam opus meritorium intendendi subditis edificandis in religione Christi. Ideo, ut dictum est capitulo IV huius, omnia ista sunt principaliter nomina officii ministerii et laboris, et consequenter convocant premium aut honorem si labor laudabilis hoc meretur et si labor talis defuerit tunc inferunt perpetuum et sic penam.
 
-As to that saying of the Apostle, it is clear that it fights directly for the contrary, since the meaning is that no one craves the office of a bishop as a dignity or honour, but as a meritorious work of attending to the [building up]{g:edificacio} of subjects in the religion of Christ.[^18] Therefore, as was said in chapter 4 of this [book], all these are [principally]{g:principaliter} names of office, of [ministry]{g:ministerium} and of labour, and consequently they connote a reward or honour, if praiseworthy labour merits this; and if such labour is wanting, then they bring in perpetual [loss], and so penalty.[^19]
+As to that saying of the Apostle, it is clear that it fights directly for the contrary, since the meaning is that no one craves the office of a bishop as a dignity or honour, but as a meritorious work of attending to the [building up]{g:edificacio} of subjects in the religion of Christ.[^18] Therefore, as was said in chapter 4 of this [work], all these are [principally]{g:principaliter} names of office, of [ministry]{g:ministerium} and of labour, and consequently they connote a reward or honour, if praiseworthy labour merits this; and if such labour is wanting, then they bring in perpetual [loss], and so penalty.[^19]
 
 ## ¶8 · 186.10–186.25
 
@@ -103,7 +103,7 @@ And this [ecclesiastics]{g:ecclesiastici} would consider if they considered that
 
 [^18]: **C.** *Militat directe in contrarium*: the text cited for the objection tells against it. *Quod nemo appetit*: "that no one craves"; the sense may be "that no one should". *Appetere* is "crave"; Paul's *desiderat* is "desire".
 
-[^19]: **T/S.** *Convocant*, "call together", is the print's (plate read); of names the word wanted is *connotant*, "connote" (our emendation). After *perpetuum* the editor would add *dampnum*, "[loss]", which we follow. Chapter 4 of this book: the editor gives pp. 26–35 (LEDGER M14e-4).
+[^19]: **T/S.** *Convocant*, "call together", is the print's (plate read); of names the word wanted is *connotant*, "connote" (our emendation). After *perpetuum* the editor would add *dampnum*, "[loss]", which we follow. *Capitulo IV huius*: the editor gives pp. 26–35 of this book, where nothing of the kind is found. Very probably *IV* has lost its first figure and is *XL*: *De civ. dom.* I, ch. 40, says of the prelate and the curate that "all the aforesaid are names of office" (*nomina officii*, 40-e, p. 316; LEDGER M14e-4, verified).
 
 [^20]: **S/C.** Heb. 5:4: "Neither doth any man take the honour to himself, but he that is called by God". *Ecclesiastici*, CONTEXTUAL: the clergy. *Cassacione*: the ceasing of the labour, not a legal quashing. *Ingererent*: perhaps *incurrerent*, "incur".
 

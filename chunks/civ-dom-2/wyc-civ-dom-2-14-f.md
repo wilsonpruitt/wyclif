@@ -53,7 +53,7 @@ Nor is it necessary to [make]{g:condere} particular laws, because, once it is ta
 
 [^8]: **S.** The print has I Thim. V for the superiors and for this quotation: they are 1 Tim. 3:1–13 and Titus 1:5. The good testimony is asked of the bishop at 1 Tim. 3:7, of the widow at 5:10. *Docto … doctoque*: ablatives absolute.
 
-[^9]: **S/T.** Aristotle, *Nicomachean Ethics* V.10 (1137a31 ff.): equity corrects the law where its generality fails (LEDGER M14f-2; the editor compares *De civ. dom.* I. 28, p. 201). *Sufficiunt* has no subject in the print, *maxime legis Christi*; we read *leges* (our emendation).
+[^9]: **S/T.** Aristotle, *Nicomachean Ethics* V.10 (1137a31 ff.): equity corrects the law where its generality fails (LEDGER M14f-2, verified; the editor compares *De civ. dom.* I. 28, p. 201). *Sufficiunt* has no subject in the print, *maxime legis Christi*; we read *leges* (our emendation).
 
 ## Transcription notes
 

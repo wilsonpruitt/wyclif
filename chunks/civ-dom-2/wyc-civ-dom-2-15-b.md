@@ -67,7 +67,7 @@ Further, it is granted that the [bishops]{g:episcopus} have sufficient laws out 
 
 [^3]: **S/T.** *Ep.* 243.3. *Quo* is Augustine's *Quo enim*. *Jam vides quod te concepit*: Augustine has *sicut transisse jam vides quod te concepit*, "as thou seest that her conceiving thee has passed"; the lost *transisse* is supplied as "[as past]". *Labe temporis*: "stain" or "fall".
 
-[^4]: **S.** The number is wanting in the print. Book I says that public good is more excellent than private (*De civ. dom.* I, ch. 15, p. 106), and its table of chapters has the thesis that common goods are to be weighed most (LEDGER M15b-2).
+[^4]: **S.** The number is wanting in the print. The chapter is *De civ. dom.* I, ch. 14, where Christ loved common truth more than private because "common things are generally better than private" (14-a, p. 98); the table of chapters gives the same thesis under ch. 14 (p. 448; LEDGER M15b-2, verified).
 
 [^5]: **S/T.** *Ep.* 243.4: *ex quo soror est omnium, quibus est pater Deus et mater Ecclesia, jam te non impedit*. The print lacks the *et* and so could be heard as "mother church hinders no one"; mended from the source. What follows, from "because she is common", is Wyclif's paraphrase. *Neccessitates*: ties of kindred, as Augustine's *carnali necessitudine*.
 
@@ -77,7 +77,7 @@ Further, it is granted that the [bishops]{g:episcopus} have sufficient laws out 
 
 [^8]: **S/T.** *Ep.* 243.8, freely used (LEDGER M15b-1). Augustine has "you", not "us", and reproaches Laetus for wishing still to wail toothless. The preserving for heaven and the clothing of the household (compare Prov. 31) are not in the letter, and stand outside our quotation marks. The print's *et cum hec mater* has no main clause; Augustine has no *cum*, and it is left out.
 
-[^9]: **S/C.** *De civ. dom.* I, ch. 7, p. 52, on Mark 10:30 (LEDGER M15b-4). *V huius*: chapter 5, of the same third book or of the present one; the place is not found. The seven degrees seem to be conceiving, travailing, bearing, nursing, feeding, preserving and clothing.
+[^9]: **S/C.** *De civ. dom.* I, ch. 7, p. 52, on Mark 10:30 (LEDGER M15b-4, verified). *V huius*: chapter 5, of the same third book or of the present one. Neither ends with the hundredfold; the nearest is Book I, where the man in grace has the better right to the use of things (05-b, p. 39). The seven degrees seem to be conceiving, travailing, bearing, nursing, feeding, preserving and clothing.
 
 [^10]: **S/C.** Built on *Ep.* 243.8: the church grieves that through "the sloth and torpor of some whom she holds in her bosom" her members grow cold and are less fit to cherish the little ones. *Principalium* and the reference to civil affection are Wyclif's.
 
@@ -89,13 +89,13 @@ Further, it is granted that the [bishops]{g:episcopus} have sufficient laws out 
 
 [^14]: **C/T.** *Ad istam et supremam*: *istam* cannot be the renunciation just called *ista infima*; we take it as "that other". The degrees run from the lowest, loving goods as common while holding them civilly, to the highest, giving up the civil holding. *Quod multi vivunt* is the subject of *reddit*.
 
-[^15]: **T/S.** *Qui nichil credit*: strictly "who believes nothing of this teaching", which would make almost all seculars believers and leave the danger unexplained; we take the negative as repeating that of *vix*. Both chapter numbers are wanting in the print (plate read). For the laws the nearest place found is Book I, ch. 20, p. 144, *iste tres leges diabolice*: three, not four (LEDGER M15b-6).
+[^15]: **T/S.** *Qui nichil credit*: strictly "who believes nothing of this teaching", which would make almost all seculars believers and leave the danger unexplained; we take the negative as repeating that of *vix*. Both chapter numbers are wanting in the print (plate read). The first is Book I, ch. 22, on the burden and danger of civil lordship (22-a, pp. 155–159). The laws are in Book I, ch. 20, *iste tres leges diabolice*, but three, not four: that one may use one’s civil goods as one likes, that conquest is the best title, that one may harm an enemy in any way (20-b, pp. 143–144). The fourth may be the false principle refuted in ch. 22, that since many saints were rich anyone may abound in riches (our conjecture), or "four" may be a slip (LEDGER M15b-6, verified).
 
 [^16]: **S/T.** Gregory, *Hom. in Evang.* II.37.6–7, 10 (LEDGER M15b-7): *adhuc illo longe agente, legationem mittens* (Luke 14:32); his embassy is tears, works of mercy and the sacrifice of the altar. The print is damaged (plate read): *longe* is lost after *adhuc*; *in mortem* and *deferente* we take as *mortem … differente*, *pretermittere*, "omit", as *premittere*, and *caritatem* as *caritate* (our emendations).
 
 [^17]: **C.** This answers the objection of 188.10, that prelates would lose the power to make laws. *Revocat ad sui studium*: draws clerics off to the study of the civil law. *Civilitatem temporalium*: the civil way of holding them. *Eciam eos* stands in loose apposition to *ecclesiam*.
 
-[^18]: **S.** Dan. 2:34–35, 40–41. The reading of the fourth kingdom as Rome is in Jerome, *In Danielem*, on this place (from memory; LEDGER M15b-8). *Crevit in montem*: the Vulgate has *factus est mons magnus*.
+[^18]: **S.** Dan. 2:34–35, 40–41. The reading of the fourth kingdom as Rome is in Jerome, *In Danielem*, on 2:40: "the fourth kingdom, which plainly belongs to the Romans" (PL 25, 504; LEDGER M15b-8, verified). *Crevit in montem*: the Vulgate has *factus est mons magnus*.
 
 [^19]: **T.** The print has *quam ecclesia … tamquam in statutis articulis est dotata*, "which the church … as in established articles is endowed". *Quam* must be *qua*; and we read *statue articulis*, "in the joints of the statue" (our emendations): the feet and toes are the matter of the whole passage.
 
