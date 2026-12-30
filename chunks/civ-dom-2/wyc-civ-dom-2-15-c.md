@@ -39,7 +39,7 @@ As to the last point touched, about the tribulation and [hardship]{g:penalitas} 
 
 > [p. 198] Ex quo patet quod oportet omnem hominem post lapsum pati tribulacionem. Nam aliter non amaret laborando ad eius emendacionem; quod si per impossibile omnes homines viantes observarent continue caritatem, adhuc oportet observantem caritatem tribulare se ipsum dolore peccati preteriti. Oportet ergo servum Dei aliquid Deo reddere pro beneficiis multipliciter post lapsum quod in statu innocencie non sibi tribueret. Sed non superest quid foret nisi calix voluntarie passionis.
 
-From which it is clear that every man after the fall must suffer tribulation. For otherwise he would not love, by labouring for its amendment; and if, by an impossibility, all men on the way kept charity continually, still one who keeps charity must afflict himself with sorrow for past sin. A [servant]{g:servus} of God must, therefore, render to God for his manifold benefits something after the fall that in the state of innocence he would not render him. But there does not remain anything that this could be, except the chalice of voluntary suffering.
+From which it is clear that every man after the fall must suffer tribulation. For otherwise he would not love, by labouring for its amendment; and if, by an impossibility, all men on the way kept charity continually, still one who keeps charity must afflict himself with sorrow for past sin. A [servant]{g:servus} of God must, therefore, render to God for his manifold benefits something after the fall that in the state of innocence he would not render him. Now there does not remain anything that this could be, except the chalice of voluntary suffering.
 
 ## ¶5 · 198.26–199.8
 
