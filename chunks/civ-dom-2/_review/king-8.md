@@ -1,0 +1,13 @@
+- 97.33-98.16 — lords may take temporal goods from clerics only when these misuse them in mortal sin, for the misusers' good and the church's progress, and give them to the church in need.
+- 98.29-36 — for King Richard's ransom the wool of Cistercians and canons, and prelates' plate and shrine gold, were taken; Wyclif cannot infer that it was unjust.
+- 100.3-11 — if ecclesiastics are idle, seculars may against their will take even sacred vessels and apply them to the uses the early church assigns.
+- 100.12-20 — lords may, in default of the spiritual superior, bestow the superfluous goods of monasteries on the uses of the canons.
+- 101.3-14 — where bishops are slack, lords ought to carry out the law of the four portions; for this they endowed the church.
+- 104.20-28 — the excommunication for taking church goods falls equally on clerics who take them unjustly from a king or prince.
+- 107.30-108.4 — neither emperor nor lord could endow clerics except on condition, tacit or expressed, of readier service to God.
+- 108.16-26 — it belongs to those who defend the church's goods to dispose against abuses and unburden clerics of civil care.
+- 108.27-109.9 — a lord in grace who does so takes back his own, and need not fear canons, bulls or excommunications.
+- 109.10-25 — if tenants are oppressed by religious or clerics, the royal power ought by its office to resist them.
+- 109.35-110.4 — lords have a lawful coactive power over rebels against Christ's law, and gain merit in withdrawing goods from possessioned religious.
+- 110.4-10 — far be it from the English church to think the community of the kingdom may punish fornication in a king and not spiritual incest in an archbishop.
+- 110.12-18 — princes swear at their coronation to defend the church, and hold this power from God from then on.

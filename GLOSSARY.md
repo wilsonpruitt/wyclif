@@ -2660,6 +2660,24 @@ otherwise.
 | peccamen geminatum | repeated sin | C note. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 7, proposed by the translator). |
 | legalis (conclusio) | legal | grounded in the canons. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 7, proposed by the translator). |
 | absit hec, nisi | far be these things, unless | C note. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 7, proposed by the translator). |
+| insolubilitas (scripture sacre) | indissolubility | the row's inextricability misses the play with dissolvere (undo) and John 10:35. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 8, proposed by the translator). |
+| insolubilis (conneccio) | insoluble | a bond that cannot be loosed; insolubile argumentum 106.12 the same word. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 8, proposed by the translator). |
+| dandus (sanctus) | any saint one may posit | dare, to posit an instance, beside the est dare row. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 8, proposed by the translator). |
+| sartatecta | the upkeep of roofs | the fabric of a church. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 8, proposed by the translator). |
+| iniciatus (vasa iniciata) | hallowed | Ambrose's word for vessels dedicated to the mysteries. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 8, proposed by the translator). |
+| ministeria (ecclesiastica) | vessels | C. 12 q. 2 c. 16; not ministries. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 8, proposed by the translator). |
+| fabrica (ecclesie) | fabric | the building fund, fourth portion; not handiwork. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 8, proposed by the translator). |
+| casus (in casu) | case, in a case | the exceptional case assigned in law. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 8, proposed by the translator). |
+| scampnum quadrupes | four-footed bench | figure of the four portions. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 8, proposed by the translator). |
+| prima iusticia (arca prime iusticie) | the first justice | C note. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 8, proposed by the translator). |
+| imitatorie (sanctus) | by imitation | holiness of rational creatures. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 8, proposed by the translator). |
+| signative (sanctus) | by way of sign | with subjectively and by way of effect; the row's significatively is of predication. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 8, proposed by the translator). |
+| alienata (hec temporalia, before Silvester) | alienated | kept apart from, not taken from; C note. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 8, proposed by the translator). |
+| connexio (civilis dominii ad clericum) | attachment | neither the logical conditional nor the affections. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 8, proposed by the translator). |
+| persone causa | the cause in the person | the reason in the donee for which a gift is made. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 8, proposed by the translator). |
+| Qua consequencia supposita | this consequence supposed | a supposed case, no inference stated; T note. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 8, proposed by the translator). |
+| perturbativum | what disturbs | beside turbativus. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 8, proposed by the translator). |
+| incestus spiritualis | spiritual incest | sin with one bound by spiritual kinship or vow. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 8, proposed by the translator). |
 | insipiens detraccio honoris domini | foolish detraction of the Lord's honour | the treatise's definition of blasphemy; recurs as the book's thesis, worth fixing as a phrase. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | homo peccati | the man of sin | Douay of 2 Thess. 2:3, Wyclif's standing name for antichrist. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | anticristus | Antichrist (capitalised as a name) | no row; capitalisation should be fixed for the volume. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
