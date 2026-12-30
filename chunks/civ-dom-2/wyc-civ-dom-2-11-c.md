@@ -67,7 +67,7 @@ Correspondingly, if [religious]{g:religiosi} men are cut off from the growth of 
 
 ## Notes
 
-[^1]: **C/T.** The fourth degree has no verb in the print, which sets a colon after *putridum*. We disregard the colon and take *membrum putridum quod … inficit* as the subject of *vocatur*; "it" is our supply. *Authonomatice*: by antonomasia, the name in its fullest use. *Proximus*: the schismatic stands next below. As a disposition hardens into a habit, so schism into heresy. The "better-known" senses are those most used.
+[^1]: **C/T.** The fourth degree has no verb in the print, which sets a colon after *putridum*. We disregard the colon and take *membrum putridum quod … inficit* as the subject of *vocatur*; "it" is our supply. *Authonomatice*: by antonomasia, the name in its fullest use. *Proximus*: the schismatic stands next below. As a disposition hardens into a habit, so schism into heresy: the gloss, on C. 24 q. 3 c. 26, says that it is first called schism, and heresy when a man has clung to his sect with pertinacity. The "better-known" senses are those most used.
 
 [^2]: **S/T.** X 2.1.10, Celestine III (Friedberg ii, 242). *In antiquis* is, we take it, no canon's opening but "in the old [Decretals]", those of Gregory IX, as against the *Sext*; the editor looked for a canon *In antiquis* in Causa 12 (LEDGER M11c-1). The decretal has *non habeat ultra quid faciat*, which we follow for *ultimate* ("in the last resort"; Cod. *ultitate*). The four steps, deposing, excommunication, anathema and the secular power, are the four degrees. "Coming into the depth of evils … contempt": Prov. 18:3.
 
@@ -83,7 +83,7 @@ Correspondingly, if [religious]{g:religiosi} men are cut off from the growth of 
 
 [^8]: **S/T.** C. 24 q. 3 c. 30, *Quid autem*, Leo to Flavian (PL 187, 1307A–B). "And more learned" is Gratian's *doctioribusque*; the print has *doctoribusque*, "and the doctors". The canon goes on: "and therefore they become masters of error, because they were not disciples of the truth".
 
-[^9]: **S.** Robert Grosseteste; Wyclif names no work, and the editor gives none (LEDGER M11c-3). Chapter 7 began from his definition of heresy (our 07-a). *Concludit*: "infers".
+[^9]: **S.** Robert Grosseteste; Wyclif names no work, the editor gives none, and a search of the printed *Letters* found nothing like it (LEDGER M11c-3, untraced). Chapter 7 began from his definition of heresy (our 07-a). *Concludit*: "infers".
 
 [^10]: **S/T.** Jer. 2:13, "have digged to themselves cisterns … that can hold no water"; the water of wisdom, Ecclus. 15:3; dung, Phil. 3:8. "To cleanse" is *defecare*, corrected in the margin of the manuscript; its text has *defedare*, "to befoul". *Elemosina*: a work of alms. The dung which fouls the fountain is taken up at 125.28.
 

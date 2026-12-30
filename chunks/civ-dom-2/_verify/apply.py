@@ -29,6 +29,7 @@ for r in rows:
         s = open(f).read()
         for old, new_ in re.findall(r'"((?:[^"\\]|\\.)*)" → "((?:[^"\\]|\\.)*)"', cm.group(2)):
             old, new_ = old.replace('\\"', '"'), new_.replace('\\"', '"')
+            if s.count(old) != 1: old = old.replace('“', '"').replace('”', '"')   # RESULTS quote glosses curly
             assert s.count(old) == 1, (rid, old)
             s = s.replace(old, new_); nch += 1
         open(f, 'w').write(s)

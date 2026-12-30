@@ -113,7 +113,7 @@ Again, in chapter 28 of the same sixth book he relates of a certain presbyter, G
 
 [^14]: **S.** Higden, *Polychronicon* V.8 (ed. Babington and Lumby, V, 308–310); in Higden the two go to Theodoric at Ravenna. *Eligencium* is the electors. Gregory, *Dialogues* IV.40 (PL 77, 396–397): Germanus of Capua finds Paschasius serving in the hot baths, and frees him by prayer (LEDGER M11a-2, verified).
 
-[^15]: **S/T.** Higden VI.8 (VI, 452–454), and for Leo’s statute the later notice of him in the same book (VII, 12); the print lacks the number of the book. "Agapetus" is Agapetus II; Leo is Leo VIII and Benedict is Benedict V. "[Malice]" is our conjecture, *maliciam*, for *minaculum*, which is no known word; if it is a form of *mina*, "threat", the sense is close (LEDGER M11a-3). *Lubricus*, elsewhere "prone to slip", is here lewd.
+[^15]: **S/T.** Higden VI.8 (VI, 452–454), and for Leo’s statute the later notice of him in the same book (VII, 12); the print lacks the number of the book. "Agapetus" is Agapetus II; Leo is Leo VIII and Benedict is Benedict V. "[Malice]" is Higden’s *maliciam*, for the print’s *minaculum*, which is no known word (LEDGER M11a-3, verified). *Lubricus*, elsewhere "prone to slip", is here lewd.
 
 [^16]: **S/T.** Higden V.27 (VI, 266), as the editor's foot corrects "105". Higden's text has Adrian I hold two councils, one at Constantinople of three hundred and fifty fathers, and another at Rome with Charles present, where the right was granted. Wyclif, or his copy, has run them together (LEDGER M11a-4).
 
