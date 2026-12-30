@@ -55,3 +55,4 @@
 - **W6** T 314K (48 calls: too many plate looks).
 - **W6 ✅** C 192K.
 - **W7** T 304K.
+- **W7 ✅** C.

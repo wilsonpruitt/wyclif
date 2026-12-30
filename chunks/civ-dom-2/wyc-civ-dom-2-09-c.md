@@ -65,7 +65,7 @@ From these things it is clear that superiors, even the [Roman pontiff]{g:romanus
 
 [^2]: **C/S.** The words from Gregory are those of 88.6 (our 09-b), with "causes" now for "cause". *Eroicis*: men above the common measure. The name of gods goes with the life, so a presbyter who falls from it falls also under the lay judge.
 
-[^3]: **S/T.** Gratian's own words after C. 2 q. 7 c. 27 (LEDGER M09c-1). *Plerique* is for *Plerumque*, the opening of c. 27 itself, which here runs on into Gratian's comment. "What cannot be proved": Loserth prints the source's *non probanda*; the manuscript has *non propalanda*, "what is not to be published".
+[^3]: **S/T.** Gratian's own words after C. 2 q. 7 c. 27 (LEDGER M09c-1, verified). *Plerique* is for *Plerumque*, the opening of c. 27 itself, which here runs on into Gratian's comment. "What cannot be proved": Loserth prints the source's *non probanda*; the manuscript has *non propalanda*, "what is not to be published".
 
 [^4]: **S/T.** They are the objections in the same comment of Gratian and its sequel (LEDGER M09c-1). Wyclif, or the copyist, counts to six but gives no "second"; Loserth, finding that the same examples stand in Gratian, thinks the scribe at fault. Gratian answers Mary's case at 92.35 below, by the figure of Moses' marriage; "Mary rashly laid a crime" is Wyclif's. In Num. 12:1 Aaron murmurs too.
 
@@ -91,7 +91,7 @@ From these things it is clear that superiors, even the [Roman pontiff]{g:romanus
 
 [^15]: **S/T.** C. 2 q. 7 c. 28, Gregory to Januarius. 1 Tim. 5:1; Isa. 42:22, where the Vulgate has "the snare of young men, all [of them]", and *vos*, "you", is Gregory's text; Isa. 65:20.
 
-[^16]: **S/C.** *Existente gracia et dignitate seniore*: in the sight of God the reprover in grace is the senior, so that the rule of 1 Tim. 5 is not broken. Thomas treats the correcting of prelates at *Summa theologiae* II-II q. 33 a. 4, but no "concords of the laws" has been identified (LEDGER M09c-5).
+[^16]: **S/C.** *Existente gracia et dignitate seniore*: in the sight of God the reprover in grace is the senior, so that the rule of 1 Tim. 5 is not broken. Thomas treats the correcting of prelates at *Summa theologiae* II-II q. 33 a. 4 and *On the Sentences* IV d. 19 q. 2 a. 2, where he brings 1 Tim. 5:1, Oza and Paul's rebuke of Peter into agreement; "concords" need not be a title. What he asks of the subject is reverence, and as a rule privacy; the condition of grace is Wyclif's (LEDGER M09c-5, verified).
 
 [^17]: **S/C.** Gratian after C. 2 q. 7 c. 32, on c. 11. Paul and Peter: from c. 33, Jerome on Galatians, that Paul would not have dared it had he not known himself Peter's equal. Gratian has only *dignitate*; "ecclesiastical" comes from his next comment.
 

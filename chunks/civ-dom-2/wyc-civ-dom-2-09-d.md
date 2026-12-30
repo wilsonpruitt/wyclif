@@ -45,7 +45,7 @@ Thirdly, it seems to me that there is among clerics no plainer [frowardness]{g:d
 
 [^4]: **S/T.** "Not to rebuke without forethought": *reprehendant*, as at 93.1, for the print's *reprehendatur*. The question is the seventh (the print has *III*). The two passages are Gratian's own words after c. 21 and before c. 43. In the second he goes on: by their example such prelates gave subjects the power to accuse them, but did not compel them to receive it. John 18:23 was said to the high priest's servant.
 
-[^5]: **S/C.** The words are not in Baruch. Baruch 3:24 has "how great is the house of God"; the letter in chapter 6 puts a sceptre, a sword and an axe in the hands of idols (6:13–14); the "great house" is also 2 Tim. 2:20 (LEDGER M09d-3). The pairing seems to be rod for lambs, staff for kids, sword for bulls. *Discolia*, frowardness, plays on *scola*, "school".
+[^5]: **S/C.** Baruch 3:24, "how great is the house of God", which Wyclif cites in the same way in *De dominio divino*; the print has chapter 4. The editor prints the next words as if they were Baruch's; they are not in that book, and we take them as Wyclif's own (LEDGER M09d-3, verified). The "great house" is also 2 Tim. 2:20. The pairing seems to be rod for lambs, staff for kids, sword for bulls. *Discolia*, frowardness, plays on *scola*, "school".
 
 [^6]: **S/T.** *Que sunt congregacio thaurorum* is Wyclif's joining of the Psalm's "the congregation of bulls". The doctors are not named. *Arundines* is taken as "of reed", for *arundineis*. "Not in vain": *non sine causa*, for which we keep the Douay's words.
 
