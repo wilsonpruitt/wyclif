@@ -2813,6 +2813,23 @@ otherwise.
 | extraneacio (ministerii ciborum) | strangeness | the row estrangement does not fit. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 16, proposed by the translator). |
 | volitiva potencia (print volita) | volitive power | by the existing row. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 16, proposed by the translator). |
 | superexistencia Dei | the super-existence of God | no row. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 16, proposed by the translator). |
+| iusticia moralis (print mortalis) | moral justice | our emendation; beside the row iuste moraliter. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 17, proposed by the translator). |
+| legacio (for legatum) | legacy | beside legatarius, legatee; not an embassy. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 17, proposed by the translator). |
+| complementum (of a reply) | supplement | the row iusticie complementum does not fit. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 17, proposed by the translator). |
+| malum moris | moral evil | MS reading restored; pair of malum de genere. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 17, proposed by the translator). |
+| lacio sentencie | the passing of the sentence | recurs; no row. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 17, proposed by the translator). |
+| error speculativus / practicus | speculative / practical error | before and in the passing of sentence. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 17, proposed by the translator). |
+| probaciones topice | topical proofs | by the evidencia topica and raciones topice rows. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 17, proposed by the translator). |
+| excipere (at law) | take exception | the row excipere (take out) does not fit. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 17, proposed by the translator). |
+| iuratur de calumpnia | an oath is taken concerning calumny | the oath of calumny; neither challenge nor false charge. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 17, proposed by the translator). |
+| arbitrium superioris | the decision of a superior | by the row arbitrium (suum); recurs at 223.5. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 17, proposed by the translator). |
+| iudicium temerarium / discretum | rash / discreet judgement | three ways in which it is rash. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 17, proposed by the translator). |
+| indicium (humilitatis) | token | by the iudicia caritatis row. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 17, proposed by the translator). |
+| allegata et probata | what is alleged and proved | standing formula, recurs in 16-e and probably 16-f. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 17, proposed by the translator). |
+| sentencia (dominii, ad penam) | sentence | judicial sense, C note. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 17, proposed by the translator). |
+| sentencia vel sciencia (Dei dono) | judgement or knowledge | the power of judging; C note. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 17, proposed by the translator). |
+| prefeccio (prepositi per prelatum) | setting of a superior over others | appointment by a prelate; rows give appointment, headship, setting-over. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 17, proposed by the translator). |
+| conscius sibi | conscious [of wrong] in himself | in 16-d conscius de is aware of. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 17, proposed by the translator). |
 | insipiens detraccio honoris domini | foolish detraction of the Lord's honour | the treatise's definition of blasphemy; recurs as the book's thesis, worth fixing as a phrase. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | homo peccati | the man of sin | Douay of 2 Thess. 2:3, Wyclif's standing name for antichrist. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | anticristus | Antichrist (capitalised as a name) | no row; capitalisation should be fixed for the volume. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
