@@ -2528,6 +2528,25 @@ otherwise.
 | simulacrum imperatorium | imperial image | the simulacrum row's idol does not fit; sense uncertain. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 1, proposed by the translator). |
 | mercenarius | hireling | Douay's word (John 10:12). Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 1, proposed by the translator). |
 | manus mortua | the dead hand | mortmain; the note gives the legal word. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 1, proposed by the translator). |
+| ierarcha / yerarcha (noun) | hierarch | Christ as supreme hierarch; tagged under ierarchia. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 2, proposed by the translator). |
+| typus (gerere typum) | type (bear the type of) | the pope bears the type of Christ, the cardinals that of the apostles. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 2, proposed by the translator). |
+| abdicator | renouncer | agent noun of abdicare; abdicator is not natural English. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 2, proposed by the translator). |
+| superedificare | build upon | Eph. 2:20, by the existing row. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 2, proposed by the translator). |
+| distractabilis | fit to be torn away | not known elsewhere; from distrahere. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 2, proposed by the translator). |
+| approprietarie | by appropriation | adverb of appropriare; the opposite of exproprietarie without property. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 2, proposed by the translator). |
+| stipendia (soldiers', Luke 3:14) | pay (Douay), carried into the comment | the row has wages, kept at 21.17 of the clergy. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 2, proposed by the translator). |
+| stipendiarius (of the emperors' soldiers) | in the pay of | the row's hired soldier would double soldiers. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 2, proposed by the translator). |
+| calumpnia (Luke 3:14) | calumny in the comment beside Douay calumniate | the row's false charge would break the tie with the verse; G note. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 2, proposed by the translator). |
+| fidelitas (to a king) | fealty | argument turns on fealty and faithfulness; G note. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 2, proposed by the translator). |
+| suspensive | by hanging | or by suspension; C note. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 2, proposed by the translator). |
+| dominium capitale fructiferum | a fruitful chief lordship | the king's reserved title that still yields. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 2, proposed by the translator). |
+| concutere (clergy) | do grave violence to | Douay's word at Luke 3:14 turned against kings. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 2, proposed by the translator). |
+| exponere (temporalia, vasa sancta) | lay out | spend or pledge; kept apart from exponere expound (23.28, 29.29). Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 2, proposed by the translator). |
+| bona minima / bona maxima | the least goods / the greatest goods | goods of fortune against goods of grace. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 2, proposed by the translator). |
+| obliqua intencio | crooked intention | against oculus simplex a single eye. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 2, proposed by the translator). |
+| messis aliena | another's harvest | proverbial, meddling in another's right. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 2, proposed by the translator). |
+| arbitrium (suum) | decision | not liberum arbitrium free choice. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 2, proposed by the translator). |
+| supple | supply | the commentator's direction to add words. Ruled 2026-12-29 (coordinator, delegated; *Civ. dom.* II wave 2, proposed by the translator). |
 | insipiens detraccio honoris domini | foolish detraction of the Lord's honour | the treatise's definition of blasphemy; recurs as the book's thesis, worth fixing as a phrase. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | homo peccati | the man of sin | Douay of 2 Thess. 2:3, Wyclif's standing name for antichrist. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | anticristus | Antichrist (capitalised as a name) | no row; capitalisation should be fixed for the volume. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |

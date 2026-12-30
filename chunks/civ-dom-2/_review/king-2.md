@@ -1,0 +1,21 @@
+# King and lords, wave 2 (De civ. dom. II, pp. 16–30)
+
+- 17.8–15 — the brother: kings hold the highest degree of the lowest hierarchy, so kings and lords are not to punish persons of a higher order.
+- 18.18–23 — it would be a foremost work of charity to bring a degenerate clergy back to its dignity; temporal lords ought to do so in a case, by their own laws.
+- 18.24–32 — as lower angels fought apostates of a higher order, men of lower rank in the church may reprove, rebuke and punish those above.
+- 18.36–19.7 — superiors cannot ordain that they be not judged, reproved or suspended by others.
+- 21.8–18 — endowed clergy exact revenues, imprison and put subjects to death more cruelly than temporal lords; they have torn the temporal empire of Christians.
+- 21.24–27 — their exemptions, privileges and dignities have drained the money of the kingdom.
+- 21.35–22.6 — it belongs to temporal lords charitably to withdraw the staff of temporal goods; a great alms to take the sword from a madman.
+- 22.12–21 — the king's lordship is incomplete while his liege men misuse riches against his peace; he ought to keep a chief lordship over endowed lands, and to repair it.
+- 22.21–26 — the king must render account to God for the temporal goods of the kingdom; the endowment has unjustly diminished his lordship.
+- 22.26–35 — king, kingdom and lord may give only so that their own lordship is more fruitful; a lord who consents to misuse loses his lordship.
+- 22.36–23.10 — the endowed religious swear fealty to the king and owe him spiritual service under pain of losing their temporal goods.
+- 23.14–16 — the king cannot give up exacting that service; if he is sluggish, the kingdom is bound to exact it.
+- 24.7–22 — lords may covet the clergy's goods in the case, take them in charity and distribute them to the poor; it is not theft, sacrilege or robbery.
+- 24.35–25.2 — whether there are lords of pure intention or not, such lords are very possible.
+- 25.17–26.4 — lords can meritoriously take goods the clergy misuse; even with a crooked intention the work is good in its kind; a secular Christian may do as Christ did.
+- 26.18–27.4 — no prohibition by lords, popes, Peter or Christ can bar the taking of misused goods (the seventeenth article condemned in 1377).
+- 27.5–15 — just lords and every just king share in the merit of their almsmen, and have a foremost interest in correcting offenders.
+- 28.9–15 — in necessity consecrated things may be laid out for the community or the prince.
+- 29.27–30 — papal and provincial laws on heaping up temporal goods are kept and defended more than God's law.
