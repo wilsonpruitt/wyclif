@@ -2887,6 +2887,13 @@ otherwise.
 | auctoritates et exequentes | the authorities and those who carry out | perhaps auctorisantes. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 20, proposed by the translator). |
 | inponere (heresim) homini | impose on a man | charge falsely. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 20, proposed by the translator). |
 | causa Dei / causa hominis | the cause of God / a cause of man | the test of irregularity. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 20, proposed by the translator). |
+| aufugium (bodily) | flight | against the row "shunning"; here beside fuga of a man attacked. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 21, proposed by the translator). |
+| aureola | aureole | the martyr's special reward; no row. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 21, proposed by the translator). |
+| excusare ab (homicidio, sacrilegio) | excuse from | argument and table. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 21, proposed by the translator). |
+| corodium | corrody | English monastic allowance; only here in the book. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 21, proposed by the translator). |
+| demoniacus | demoniac | of the religious who breaks his order. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 21, proposed by the translator). |
+| ternarius (of arguments) | threesome | keeps the older row. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 21, proposed by the translator). |
+| accomodatorii | borrowers | the table's word for ch. 15's accomodotarii. Ruled 2026-12-30 (coordinator, delegated; *Civ. dom.* II wave 21, proposed by the translator). |
 | insipiens detraccio honoris domini | foolish detraction of the Lord's honour | the treatise's definition of blasphemy; recurs as the book's thesis, worth fixing as a phrase. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | homo peccati | the man of sin | Douay of 2 Thess. 2:3, Wyclif's standing name for antichrist. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |
 | anticristus | Antichrist (capitalised as a name) | no row; capitalisation should be fixed for the volume. Ruled 2026-12-24 (coordinator, delegated; *Blasph.* wave 1, proposed by the translator). |

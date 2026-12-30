@@ -43,13 +43,13 @@ And under this [disguise]{g:fucus} the [clergy]{g:ecclesiastici} [cloak]{g:palli
 
 ## Notes
 
-[^1]: **C.** *Tercio*: the third line of objection to what has been said on war. Its five arguments are counted off here; the fifth is taken up at 260.23.
+[^1]: **C.** *Tercio*: the third line of objection to what has been said on war. Its five arguments are counted off here; the fifth is taken up at 260.23, but the second, third and fourth are not answered in the text as we have it (n. 4).
 
 [^2]: **C.** *Diffamata* here has its good sense, "made famous".
 
 [^3]: **S.** The words are the gospel’s (Matt. 12:25; compare Luke 11:17); *in se divisum* is Wyclif’s form. The plural *desolabuntur* of the manuscript is corrected by the editor.
 
-[^4]: **T.** The print has *que ipsis constringitur iudicium, si simplex fuerit …*, which does not construe. We end the sentence after *constringitur* and take *iudicium* as the subject of the next. The contrast is between the mind’s eye, which age strengthens, and the body’s.
+[^4]: **T.** The print has *que ipsis constringitur iudicium, si simplex fuerit …*, which does not construe. We end the sentence after *constringitur* and take *iudicium* as the subject of the next. The contrast is between the mind’s eye, which age strengthens, and the body’s. A passage has very probably been lost at this point. The book's own table (282.25 ff.; our reg-b ¶8) puts here, between Matt. 24:12 and the comparison of bodily and spiritual sight, an exposition of Matt. 12:43 against idleness, and a use of Baruch 3 to show that the prosperity of kingdoms stands in virtue and not in riches. Neither is in the chapter as printed, the sentence breaks at just this place, and the second, third and fourth worldly arguments get no reply (LEDGER Mregb-1).
 
 [^5]: **S/C.** The print cites Matt. 6:21; the words are in verse 22. *Simplex* is "single" in the Douay verse and "simple" of the elements: one word in the Latin, and the argument passes from one to the other. *Sentencia* (CONTEXTUAL) is the teaching.
 

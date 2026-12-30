@@ -74,3 +74,4 @@
 - **W19** T 256K; C joint W18–19 running.
 - **W18, W19 ✅** C joint 193K. De ecclesia 12-f n. 7 corrected (Origen hom. 15): needs the next deploy. P02d-4 could be settled from the online Opus imperfectum.
 - **W20** T 287K; C goes with W21.
+- **W21** T 250K. All 72 chunks translated. Running: C joint W20–21, B W18–21 (body-18192021). Then close-out.
